@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.raster/irastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 높이 | double | r | 셀 또는 픽셀 높이를 가져옵니다. 항상 양수입니다. |
 | scale_x | double | r | 셀 또는 픽셀 너비의 x-구성 요소(x-스케일)를 가져옵니다. |

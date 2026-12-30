@@ -14,17 +14,17 @@ url: /ko/python-net/aspose.gis.epsg/compoundcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [CompoundCrsEntry()](#CompoundCrsEntry__1) | CompoundCrsEntry 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 수평_좌표계_코드 | int | r |  |
+| horizontal_crs_code | int | r |  |
 | 이름 | string | r |  |
-| 수직_좌표계_코드 | int | r |  |
+| vertical_crs_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name, horizontal_crs_code, vertical_crs_code)](#create_name_horizontal_crs_code_vertical_crs_code_1) |    |
 
@@ -52,8 +52,8 @@ CompoundCrsEntry 클래스의 새 인스턴스를 초기화합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 이름 | string |  |
-| 수평_좌표계_코드 | int |  |
-| 수직_좌표계_코드 | int |  |
+| horizontal_crs_code | int |  |
+| vertical_crs_code | int |  |
 
 **Returns**
 

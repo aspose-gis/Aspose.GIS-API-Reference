@@ -14,18 +14,18 @@ url: /ko/python-net/aspose.gis.painting/paintengineoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PaintEngineOptions()](#PaintEngineOptions__1) | PaintEngineOptions 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 | 높이 | int | r/w |  |
 | 해상도 | int | r/w |  |
 | width | int | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 현재 인스턴스의 복사본인 새 객체를 생성합니다. |
 

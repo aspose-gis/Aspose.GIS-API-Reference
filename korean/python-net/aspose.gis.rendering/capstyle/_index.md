@@ -5,7 +5,7 @@ weight: 410
 url: /ko/python-net/aspose.gis.rendering/capstyle/
 ---
 
-선의 끝 부분이 어떻게 렌더링되는지 지정합니다.
+선의 끝부분이 어떻게 렌더링되는지 지정합니다.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.rendering/capstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | BUTT | 날카로운 사각형 모서리. |
 | ROUND | 둥근 모서리. |

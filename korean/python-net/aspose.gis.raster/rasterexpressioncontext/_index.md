@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.raster/rasterexpressioncontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [RasterExpressionContext()](#RasterExpressionContext__1) | RasterExpressionContext 클래스의 새 인스턴스를 초기화합니다. |
-| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | 다음의 인스턴스를 생성합니다 [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
+| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | [RasterExpressionContext]의 인스턴스를 생성합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | cell_x | int | r | 열 값(x좌표)을 가져오거나 설정합니다. 번호는 0부터 시작합니다. |
 | cell_y | int | r | 행 값(y좌표)을 가져오거나 설정합니다. 번호는 0부터 시작합니다. |
@@ -41,7 +41,7 @@ RasterExpressionContext 클래스의 새 인스턴스를 초기화합니다.
  RasterExpressionContext(cell_x, cell_y) 
 ```
 
-다음의 인스턴스를 생성합니다 [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/)
+[RasterExpressionContext]의 인스턴스를 생성합니다
 
 **Parameters:**
 

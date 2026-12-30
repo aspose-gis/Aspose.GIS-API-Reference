@@ -16,16 +16,16 @@ url: /ko/python-net/aspose.gis.rendering.symbolizers/markercluster/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [MarkerCluster(distance)](#MarkerCluster_distance_1) | 새로운 [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스 인스턴스를 초기화합니다. |
-| [MarkerCluster(other)](#MarkerCluster_other_2) | 새로운 [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스 인스턴스를 초기화합니다. |
+| [MarkerCluster(distance)](#MarkerCluster_distance_1) | 새 인스턴스를 초기화합니다. [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스. |
+| [MarkerCluster(other)](#MarkerCluster_other_2) | 새 인스턴스를 초기화합니다. [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | 클러스터 중심에 있는 마커 심볼라이저를 지정합니다. |
 | nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | 중첩된 클러스터 포인트에 대한 마커 심볼라이저를 지정합니다. 기본값은 [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/)입니다. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | 해당 [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) 은 아무것도 그리지 않으며 적용된 기하학의 렌더링을 효과적으로 건너뜁니다. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/)은 아무 것도 그리지 않으며 적용된 지오메트리의 렌더링을 효과적으로 건너뜁니다. |
 
 
 ### Constructor: MarkerCluster(distance) {#MarkerCluster_distance_1}
@@ -35,7 +35,7 @@ url: /ko/python-net/aspose.gis.rendering.symbolizers/markercluster/
  MarkerCluster(distance) 
 ```
 
-새로운 [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스 인스턴스를 초기화합니다.
+새 인스턴스를 초기화합니다. [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스.
 
 **Parameters:**
 
@@ -50,7 +50,7 @@ url: /ko/python-net/aspose.gis.rendering.symbolizers/markercluster/
  MarkerCluster(other) 
 ```
 
-새로운 [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스 인스턴스를 초기화합니다.
+새 인스턴스를 초기화합니다. [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) 클래스.
 
 **Parameters:**
 

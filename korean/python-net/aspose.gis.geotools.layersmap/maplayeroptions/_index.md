@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [MapLayerOptions()](#MapLayerOptions__1) | MapLayerOptions 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | 피처의 레이블링. 기본값은 null입니다. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | 피처 라벨링. 기본값은 null입니다. |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | 벡터 레이어. |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | 레이어 공간 참조에 대한 값을 지정합니다. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | 벡터 심볼라이저. |

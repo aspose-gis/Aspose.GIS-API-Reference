@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.geotools/generatorplaces/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
-| RANDOM | 무작위로 배치. |
-| REGULAR | 중심에 배치 |
+| RANDOM | 무작위로 배치된 위치. |
+| REGULAR | 중심에 배치된 위치 |

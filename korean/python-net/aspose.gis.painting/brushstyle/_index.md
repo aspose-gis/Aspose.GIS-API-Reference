@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.painting/brushstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | BACKWARD_DIAGONAL_HATCH |  |
 | CROSS_HATCH |  |
 | DIAGONAL_CROSS_HATCH |  |
 | FORWARD_DIAGONAL_HATCH |  |
 | HORIZONTAL_HATCH |  |
-| 없음 |  |
+| NONE |  |
 | SOLID |  |
 | VERTICAL_HATCH |  |

@@ -14,17 +14,17 @@ url: /ko/python-net/aspose.gis.labeling.line/symboltetragon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | SymbolTetragon 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 각도 | double | r |  |
 | symbol_index | int | r |  |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | translate(delta) |  |
 

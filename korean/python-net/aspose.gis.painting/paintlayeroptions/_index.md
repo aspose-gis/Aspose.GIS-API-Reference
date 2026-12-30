@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.painting/paintlayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
@@ -22,7 +22,7 @@ url: /ko/python-net/aspose.gis.painting/paintlayeroptions/
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
 | [clone()](#clone__2) | 현재 인스턴스의 복사본인 새 객체를 생성합니다. |

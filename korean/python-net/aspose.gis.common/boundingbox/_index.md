@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common/boundingbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [BoundingBox()](#BoundingBox__1) | BoundingBox 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) | r |    |
 | has_m | bool | r |  |
@@ -41,7 +41,7 @@ url: /ko/python-net/aspose.gis.common/boundingbox/
 | z_max | double | r/w |  |
 | z_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | clear() |  |
 | [clone()](#clone__1) | 현재 인스턴스의 복사본인 새 객체를 생성합니다. |

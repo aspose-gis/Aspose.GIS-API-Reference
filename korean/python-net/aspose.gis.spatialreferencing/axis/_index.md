@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.spatialreferencing/axis/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Axis(name, direction)](#Axis_name_direction_1) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | 이 축의 방향. |
 | is_east_west_axis | bool | r | 축의 방향이 동쪽 또는 서쪽인지 감지합니다. |

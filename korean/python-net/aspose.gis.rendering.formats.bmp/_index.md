@@ -9,6 +9,6 @@ url: /ko/python-net/aspose.gis.rendering.formats.bmp/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
-| [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | BMP 파일로 [Map](/psd/python-net/aspose.gis.rendering/map/)을 렌더링하는 [Renderer](/psd/python-net/aspose.gis.rendering/renderer/)입니다. |
+| [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/)는 [Map](/psd/python-net/aspose.gis.rendering/map/)을 BMP 파일로 렌더링합니다. |

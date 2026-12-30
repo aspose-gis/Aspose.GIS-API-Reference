@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [MifToken()](#MifToken__1) | MifToken 클래스의 새 인스턴스를 초기화합니다. |
+| [MifToken()](#MifToken__1) | MifToken 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | close [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
 | comma [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
@@ -28,7 +28,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | text | string | r |  |
 | token_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [is_keyword(keyword)](#is_keyword_keyword_1) |    |
 | [keyword(text)](#keyword_text_2) |    |
@@ -43,7 +43,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifToken() 
 ```
 
-MifToken 클래스의 새 인스턴스를 초기화합니다.
+MifToken 클래스의 새 인스턴스를 초기화합니다
 
 ### Method: is_keyword(keyword) {#is_keyword_keyword_1}
 

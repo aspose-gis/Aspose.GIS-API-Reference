@@ -16,18 +16,18 @@ url: /ko/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [LineLabelPlacement()](#LineLabelPlacement__1) | 새 인스턴스를 생성합니다. |
 | [LineLabelPlacement(other)](#LineLabelPlacement_other_2) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | 라벨이 선형 경로와 정렬되는 방식을 지정합니다. 기본값은 [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/)입니다. |
-| max_angle_delta | double | r/w | [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/)와 함께 사용할 때, 곡선 라벨에서 두 문자 사이의 최대 각도를 도 단위로 설정합니다.<br/>            연속된 문자에 대해. 기본값은 25입니다. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 선형 경로에서의 오프셋.<br/>            양수 값은 선의 왼쪽으로, 음수 값은 오른쪽으로 오프셋됩니다. 기본값은 0입니다. |
+| max_angle_delta | double | r/w | [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/)와 함께 사용할 때 곡선 라벨에서 연속된 두 문자 사이의 최대 각도를 도 단위로 설정합니다.<br/>            기본값은 25입니다. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 선형 경로로부터의 오프셋입니다.<br/>            양수 값은 선의 왼쪽으로, 음수 값은 오른쪽으로 오프셋됩니다. 기본값은 0입니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 이 인스턴스를 복제합니다. |
 

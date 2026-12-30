@@ -14,14 +14,14 @@ url: /ko/python-net/aspose.gis/numericformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | 숫자를 문자열로 변환하고, 해당 문자열이 동일한 숫자 값으로 다시 파싱될 수 있도록 보장하려고 시도합니다.<br/>             |
+| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | 숫자 값을 문자열로 변환하고, 해당 문자열이 동일한 숫자 값으로 다시 파싱되도록 보장합니다.<br/>             |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | 과학적 표기법 없이 숫자를 고정 소수점 텍스트로 변환합니다. |
-| [general(precision)](#general_precision_2) | 숫자를 고정 소수점 또는 과학적 표기법 중 더 간결한 형태로 변환합니다,<br/>            숫자의 유형 및 정밀도 지정자가 있는지에 따라 결정됩니다. 사용을 권장합니다. |
+| [general(precision)](#general_precision_2) | 숫자의 유형과 정밀도 지정자가 있는지에 따라 고정 소수점 또는 과학적 표기법 중 더 간결한 형태로 숫자를 변환합니다.<br/>            사용을 권장합니다. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -53,7 +53,7 @@ url: /ko/python-net/aspose.gis/numericformat/
  general(precision) 
 ```
 
-숫자를 고정 소수점 또는 과학적 표기법 중 더 간결한 형태로 변환합니다,<br/>            숫자의 유형 및 정밀도 지정자가 있는지에 따라 결정됩니다. 사용을 권장합니다.
+숫자의 유형과 정밀도 지정자가 있는지에 따라 고정 소수점 또는 과학적 표기법 중 더 간결한 형태로 숫자를 변환합니다.<br/>            사용을 권장합니다.
 
 **Parameters:**
 

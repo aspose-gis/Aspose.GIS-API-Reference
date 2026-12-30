@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.painting/paintingextensions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [customize_background_to_white(options)](#customize_background_to_white_options_1) |    |
 

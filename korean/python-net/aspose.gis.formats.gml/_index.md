@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.formats.gml/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [GmlDriver](/psd/python-net/aspose.gis.formats.gml/gmldriver/) | GML 형식용 드라이버입니다. |
 | [GmlOptions](/psd/python-net/aspose.gis.formats.gml/gmloptions/) | GML 형식에 대한 드라이버별 옵션입니다. |

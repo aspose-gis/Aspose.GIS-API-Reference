@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | fields_count | int | r |  |
 | row_number | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [is_null(field_index)](#is_null_field_index_1) |    |
 | [read_character(field_index)](#read_character_field_index_2) |    |

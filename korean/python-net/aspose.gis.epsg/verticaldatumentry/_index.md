@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.epsg/verticaldatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [VerticalDatumEntry()](#VerticalDatumEntry__1) | VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다 |
-| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다 |
+| [VerticalDatumEntry()](#VerticalDatumEntry__1) | VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다. |
+| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 이름 | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 
@@ -35,7 +35,7 @@ url: /ko/python-net/aspose.gis.epsg/verticaldatumentry/
  VerticalDatumEntry() 
 ```
 
-VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다
+VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다.
 
 ### Constructor: VerticalDatumEntry(name) {#VerticalDatumEntry_name_2}
 
@@ -44,7 +44,7 @@ VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다
  VerticalDatumEntry(name) 
 ```
 
-VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다
+VerticalDatumEntry 클래스의 새 인스턴스를 초기화합니다.
 
 **Parameters:**
 

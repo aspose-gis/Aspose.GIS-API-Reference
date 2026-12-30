@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_reader(file_name)](#get_reader_file_name_1) | EXIF 태그용 리더 인스턴스를 생성합니다 |
 | [get_reader(stream)](#get_reader_stream_2) | EXIF 태그용 리더 인스턴스를 생성합니다 |
@@ -23,15 +23,15 @@ url: /ko/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [save(file_name, format)](#save_file_name_format_5) | 원본 파일이 변경에 대해 잠겨 있으므로 새 파일에 저장합니다 |
 | [save(stream)](#save_stream_6) | 변경 사항을 별도 스트림에 저장합니다 |
 | [save(stream, format)](#save_stream_format_7) | 변경 사항을 별도 스트림에 저장합니다 |
-| [set_artist(artist)](#set_artist_artist_8) | EXIF Artist 태그를 저장하고 데이터를 추가하거나 덮어씁니다. |
+| [set_artist(artist)](#set_artist_artist_8) | EXIF Artist 태그를 저장하고, 데이터를 추가하거나 덮어씁니다. |
 | [set_description(description)](#set_description_description_9) | EXIF ImageDescription 태그를 저장하고, 데이터를 추가하거나 덮어씁니다. |
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude 및 GPSLongitude 태그를 저장하고, 데이터를 추가하거나 덮어씁니다. |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | EXIF ImageWidth 및 ImageHeight 태그를 저장하고, 데이터를 추가하거나 덮어씁니다. |
 | [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | EXIF ModifyDate (DataTime) 태그를 저장하고, 데이터를 추가하거나 덮어씁니다. |
 | [try_get_artist(artist)](#try_get_artist_artist_13) | EXIF 태그 Artist를 찾으려고 시도하며, 태그를 찾지 못하면 null을 반환합니다. |
 | [try_get_description(description)](#try_get_description_description_14) | EXIF 태그 ImageDescription을 찾으려고 시도하며, 태그를 찾지 못하면 null을 반환합니다. |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | EXIF 태그 집합 GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude를 찾으려고 시도하며, 태그가 존재하지 않으면 null을 반환합니다. |
-| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | EXIF 태그 집합 ImageWidth 및 ImageHeight를 찾으려고 시도하며, 태그가 존재하지 않으면 null을 반환합니다. |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | EXIF 태그 집합 GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude를 찾으려고 시도하며, 태그가 없으면 null을 반환합니다. |
+| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | EXIF 태그 집합 ImageWidth 및 ImageHeight를 찾으려고 시도하며, 태그가 없으면 null을 반환합니다. |
 | [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | EXIF 태그 ModifyDate (DataTime)를 찾으려고 시도하며, 태그를 찾지 못하면 기본 DataTime 값을 반환합니다. |
 
 
@@ -124,7 +124,7 @@ EXIF 태그용 리더 인스턴스를 생성합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | file_name | string | 대상 파일의 전체 이름 |
-| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | 저장 형식을 지정합니다. |
+| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | 저장 형식을 지정합니다 |
 
 ### Method: save(stream) {#save_stream_6}
 
@@ -155,7 +155,7 @@ EXIF 태그용 리더 인스턴스를 생성합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 스트림 | _io.BufferedRandom | 대상 스트림 |
-| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | 저장 형식을 지정합니다. |
+| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | 저장 형식을 지정합니다 |
 
 ### Method: set_artist(artist) {#set_artist_artist_8}
 
@@ -164,13 +164,13 @@ EXIF 태그용 리더 인스턴스를 생성합니다
  set_artist(artist) 
 ```
 
-EXIF Artist 태그를 저장하고 데이터를 추가하거나 덮어씁니다.
+EXIF Artist 태그를 저장하고, 데이터를 추가하거나 덮어씁니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 아티스트 | string | 아티스트. |
+| artist | string | 아티스트. |
 
 ### Method: set_description(description) {#set_description_description_9}
 
@@ -247,7 +247,7 @@ EXIF 태그 Artist를 찾으려고 시도하며, 태그를 찾지 못하면 null
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 아티스트 | 문자열 | 아티스트. |
+| artist | 문자열 | 아티스트. |
 
 **Returns**
 
@@ -285,7 +285,7 @@ EXIF 태그 ImageDescription을 찾으려고 시도하며, 태그를 찾지 못�
  try_get_geo_location(geo_location) 
 ```
 
-EXIF 태그 집합 GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude를 찾으려고 시도하며, 태그가 존재하지 않으면 null을 반환합니다.
+EXIF 태그 집합 GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude를 찾으려고 시도하며, 태그가 없으면 null을 반환합니다.
 
 **Parameters:**
 
@@ -307,7 +307,7 @@ EXIF 태그 집합 GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude를
  try_get_image_size(image_size) 
 ```
 
-EXIF 태그 집합 ImageWidth 및 ImageHeight를 찾으려고 시도하며, 태그가 존재하지 않으면 null을 반환합니다.
+EXIF 태그 집합 ImageWidth 및 ImageHeight를 찾으려고 시도하며, 태그가 없으면 null을 반환합니다.
 
 **Parameters:**
 

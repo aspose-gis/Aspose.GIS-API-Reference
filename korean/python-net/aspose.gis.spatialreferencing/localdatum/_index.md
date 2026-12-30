@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.spatialreferencing/localdatum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | datum_type | int | r | 사용된 측정 방법을 나타내는 정수값. |
 | epsg_code | int | r | 이 객체의 식별자가 EPSG 식별자인 경우 - 코드를 반환합니다. 그렇지 않으면 -1을 반환합니다. |

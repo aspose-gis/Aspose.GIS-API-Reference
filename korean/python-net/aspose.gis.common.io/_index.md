@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.common.io/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [BinaryDataReader](/psd/python-net/aspose.gis.common.io/binarydatareader/) |  |
 | [BinaryDataWriter](/psd/python-net/aspose.gis.common.io/binarydatawriter/) |  |
@@ -21,6 +21,6 @@ url: /ko/python-net/aspose.gis.common.io/
 | [TextIndex](/psd/python-net/aspose.gis.common.io/textindex/) |  |
 | [XmlReplacedStreamReader](/psd/python-net/aspose.gis.common.io/xmlreplacedstreamreader/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |
 | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder/) |  |

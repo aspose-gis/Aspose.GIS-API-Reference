@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.formats.topojson/topojsontransform/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | 새 인스턴스를 생성하려면 [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
+| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | 새 인스턴스를 생성합니다 [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | x_scale | double | r/w | X 좌표에 적용할 스케일. |
 | x_translate | double | r/w | X 좌표에 적용할 변환. |
@@ -33,7 +33,7 @@ url: /ko/python-net/aspose.gis.formats.topojson/topojsontransform/
  TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) 
 ```
 
-새 인스턴스를 생성하려면 [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
+새 인스턴스를 생성합니다 [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
 
 **Parameters:**
 

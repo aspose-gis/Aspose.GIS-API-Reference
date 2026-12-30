@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [WktTokenizer(text)](#WktTokenizer_text_1) | WktTokenizer 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | current_token | [WktToken](/psd/python-net/aspose.gis.common.formats.wkt/wkttoken) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | extract_next_token() |  |
 

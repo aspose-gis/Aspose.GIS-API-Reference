@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.painting/paintenginestate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PaintEngineState()](#PaintEngineState__1) | PaintEngineState 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | 폰트 | System.Drawing.Font | r/w |  |
@@ -30,7 +30,7 @@ url: /ko/python-net/aspose.gis.painting/paintenginestate/
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r/w |    |
 | transformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |

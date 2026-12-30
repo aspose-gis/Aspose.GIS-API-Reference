@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [DBaseOptions()](#DBaseOptions__1) | DBaseOptions 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | is_trim_long_data | bool | r/w |  |
 | write_code_page_file | bool | r/w |  |

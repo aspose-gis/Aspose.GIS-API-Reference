@@ -16,7 +16,7 @@ url: /ko/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [render(map, output_path)](#render_map_output_path_1) | 지도를 렌더링합니다. |
 | [render(map, output_path)](#render_map_output_path_2) | 지도를 렌더링합니다. |

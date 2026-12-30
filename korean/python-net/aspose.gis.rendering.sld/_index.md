@@ -9,6 +9,6 @@ url: /ko/python-net/aspose.gis.rendering.sld/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Styled Layer Descriptor 파일(Sld) 가져오기 옵션입니다. |

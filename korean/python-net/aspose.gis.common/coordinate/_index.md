@@ -14,19 +14,19 @@ url: /ko/python-net/aspose.gis.common/coordinate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Coordinate()](#Coordinate__1) | Coordinate 클래스의 새 인스턴스를 초기화합니다 |
 | [Coordinate(x, y)](#Coordinate_x_y_2) | Coordinate 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | max_value [static] | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_value [static] | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | x | double | r |  |
 | y | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [compare_to(other)](#compare_to_other_1) |    |
 | [distance_to(other)](#distance_to_other_2) |    |

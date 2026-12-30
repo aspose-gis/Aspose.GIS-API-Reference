@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.rendering/rastermaplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | 래스터 셀을 렌더링하는 데 사용할 컬러라이저. |
 | opacity | double | r/w | 레이어의 불투명도. |
@@ -41,6 +41,6 @@ url: /ko/python-net/aspose.gis.rendering/rastermaplayer/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | 래스터 레이어. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | 레이어를 렌더링하는 데 사용할 심볼라이저입니다. <see langword=\"null\" />인 경우 기본 컬러라이저가 사용됩니다. |
-| keep_open | bool | <see langword=\"true\" />는 [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) 객체가 해제된 후 레이어를 열어 둡니다; 그렇지 않으면 <see langword=\"false\" />입니다. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | 레이어를 렌더링하는 데 사용할 심볼라이저입니다. <see langword="null" />인 경우 기본 컬러라이저가 사용됩니다. |
+| keep_open | bool | <see langword="true" />는 [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) 객체가 해제된 후 레이어를 열어 둡니다; 그렇지 않으면 <see langword="false" />입니다. |
 

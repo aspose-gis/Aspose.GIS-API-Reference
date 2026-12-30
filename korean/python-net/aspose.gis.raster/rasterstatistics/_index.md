@@ -14,9 +14,9 @@ url: /ko/python-net/aspose.gis.raster/rasterstatistics/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 카운트 | Nullable<double> | r | 요약 통계에 사용된 셀 또는 픽셀 수. |
+| count | Nullable<double> | r | 요약 통계에 계산된 셀 또는 픽셀 수. |
 | max | Nullable<double> | r | 계산된 셀 또는 픽셀 값의 최대값. |
 | 평균 | Nullable<double> | r | 계산된 모든 셀 또는 픽셀 값의 산술 평균. |
 | min | Nullable<double> | r | 계산된 셀 또는 픽셀 값의 최소값. |

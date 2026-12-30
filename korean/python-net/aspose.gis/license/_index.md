@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis/license/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [License()](#License__1) | 이 클래스의 새 인스턴스를 초기화합니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | set_license(license_name) |  |
 | [set_license(stream)](#set_license_stream_1) | 구성 요소에 라이선스를 적용합니다. |

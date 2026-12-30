@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.painting/systemdrawingadapter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| string_format [정적] | System.Drawing.StringFormat | r |  |
+| string_format [static] | System.Drawing.StringFormat | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [convert_brush(brush)](#convert_brush_brush_1) |    |
 | [convert_coordinate(coordinate)](#convert_coordinate_coordinate_2) |    |

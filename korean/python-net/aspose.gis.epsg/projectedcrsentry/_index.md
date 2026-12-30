@@ -14,20 +14,20 @@ url: /ko/python-net/aspose.gis.epsg/projectedcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ProjectedCrsEntry 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | axises_orientation | string | r |  |
 | geographic_crs_code | int | r |  |
 | 이름 | string | r |  |
 | projection_method_code | int | r |  |
-| 투영_매개변수_값_코드 | int | r |  |
-| 단위_코드 | int | r |  |
+| projection_parameters_value_code | int | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)](#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1) |    |
 
@@ -55,10 +55,10 @@ ProjectedCrsEntry 클래스의 새 인스턴스를 초기화합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 이름 | string |  |
-| 지리_좌표계_코드 | int |  |
-| 단위_코드 | int |  |
+| geog_crs_code | int |  |
+| unit_code | int |  |
 | projection_method_code | int |  |
-| 투영_매개변수_값_코드 | int |  |
+| projection_parameters_value_code | int |  |
 | axises_orientation | string |  |
 
 **Returns**

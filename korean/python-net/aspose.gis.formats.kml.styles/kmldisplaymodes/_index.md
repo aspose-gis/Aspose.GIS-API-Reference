@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | HIDE | 요소를 숨기도록 지정합니다. |
-| SHOW | 요소를 표시하도록 지정합니다(kml 사양에서 'default'로 알려짐). |
+| SHOW | 요소를 표시하도록 지정합니다(kml 사양에서 'default' 로 알려짐). |

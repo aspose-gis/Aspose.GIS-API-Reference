@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [MapGeneratorOptions()](#MapGeneratorOptions__1) | 기본 옵션을 사용하여 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 높이 | int | r/w | 지도의 높이 (행 수). |
 | width | int | r/w | 지도의 너비 (열 수). |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 객체를 서로 복제합니다. |
 

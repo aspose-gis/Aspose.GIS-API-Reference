@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.painting/placedcharacter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PlacedCharacter()](#PlacedCharacter__1) | PlacedCharacter 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
-| rotate | double | r/w |  |
-| 기호 | char | r/w |  |
+| 회전 | double | r/w |  |
+| 심볼 | 문자 | r/w |  |
 
 
 ### Constructor: PlacedCharacter() {#PlacedCharacter__1}

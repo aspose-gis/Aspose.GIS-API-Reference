@@ -16,18 +16,18 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Polyline()](#Polyline__1) | Polyline 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| 선 | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | r/w |  |
-| pen | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| 부드러움 | bool | r/w |  |
+| 선들 | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| 펜 | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| 부드럽게 | bool | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

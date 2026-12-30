@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.raster.web/webtile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | cell_x | int | r | 타일의 X-열. |
 | cell_y | int | r | 타일의 Y-행. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | 이미지 바이트 시퀀스를 반환합니다. |
-| [as_path()](#as_path__2) | 타일 내용을 URL 또는 파일 경로로 제공합니다. |
+| [as_path()](#as_path__2) | 타일 내용을 URL 또는 파일 경로로 표시합니다. |
 | [as_raster()](#as_raster__3) | 타일 콘텐츠를 래스터 레이어로 표시합니다. |
 | [get_extent()](#get_extent__4) | 이 레이어의 공간 범위를 표시합니다. |
 
@@ -50,7 +50,7 @@ url: /ko/python-net/aspose.gis.raster.web/webtile/
  as_path() 
 ```
 
-타일 내용을 URL 또는 파일 경로로 제공합니다.
+타일 내용을 URL 또는 파일 경로로 표시합니다.
 
 **Returns**
 
@@ -88,6 +88,6 @@ url: /ko/python-net/aspose.gis.raster.web/webtile/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | 이 레이어의 공간 범위. |
+| [Extent](/psd/python-net/aspose.gis/extent) | 이 레이어의 공간 범위입니다. |
 
 

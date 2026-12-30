@@ -16,18 +16,18 @@ url: /ko/python-net/aspose.gis.painting/solidpainterbrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [SolidPainterBrush()](#SolidPainterBrush__1) | SolidPainterBrush 클래스의 새 인스턴스를 초기화합니다 |
 | [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | SolidPainterBrush 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| color | System.Drawing.Color | r |  |
+| 색상 | System.Drawing.Color | r |  |
 | no_brush [static] | [SolidPainterBrush](/psd/python-net/aspose.gis.painting/solidpainterbrush) | r |    |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -54,7 +54,7 @@ SolidPainterBrush 클래스의 새 인스턴스를 초기화합니다
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| color | System.Drawing.Color |  |
+| 색상 | System.Drawing.Color |  |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}

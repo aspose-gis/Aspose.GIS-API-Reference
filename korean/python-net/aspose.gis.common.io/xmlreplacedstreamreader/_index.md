@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | XmlReplacedStreamReader 클래스의 새 인스턴스를 초기화합니다 |
 | [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | XmlReplacedStreamReader 클래스의 새 인스턴스를 초기화합니다 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | set_symbol_to_replace_illegal(symbol_to_replace_illegal) |  |
 

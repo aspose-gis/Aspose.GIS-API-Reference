@@ -14,17 +14,17 @@ url: /ko/python-net/aspose.gis.epsg/primemeridianentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | PrimeMeridianEntry 클래스의 새 인스턴스를 초기화합니다 |
 | [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | PrimeMeridianEntry 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 경도_도 | double | r |  |
+| longitude_in_degrees | double | r |  |
 | 이름 | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name, longitude_in_degrees)](#create_name_longitude_in_degrees_1) |    |
 
@@ -52,7 +52,7 @@ PrimeMeridianEntry 클래스의 새 인스턴스를 초기화합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 이름 | string |  |
-| 경도_도 | double |  |
+| longitude_in_degrees | double |  |
 
 ### Method: create(name, longitude_in_degrees)  [static] {#create_name_longitude_in_degrees_1}
 
@@ -68,7 +68,7 @@ PrimeMeridianEntry 클래스의 새 인스턴스를 초기화합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 이름 | string |  |
-| 경도_도 | double |  |
+| longitude_in_degrees | double |  |
 
 **Returns**
 

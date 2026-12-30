@@ -14,14 +14,14 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Polygon()](#Polygon__1) | Polygon 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| exterior_ring | System.Collections.Generic.List<Coordinate> | r/w |  |
-| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| 외부_링 | System.Collections.Generic.List<Coordinate> | r/w |  |
+| 내부_링들 | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
 
 
 ### Constructor: Polygon() {#Polygon__1}

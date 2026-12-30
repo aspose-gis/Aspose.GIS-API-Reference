@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | 닫기 |  |
 | 쉼표 |  |
@@ -23,7 +23,7 @@ url: /ko/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 | EQUALS |  |
 | 잘못된 |  |
 | 키워드 |  |
-| NUMBER |  |
+| 숫자 |  |
 | 열기 |  |
 | SEMI_COLON |  |
 | STRING |  |

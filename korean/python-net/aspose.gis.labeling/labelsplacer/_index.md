@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.labeling/labelsplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | LabelsPlacer 클래스의 새 인스턴스를 초기화합니다. |
 | [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | LabelsPlacer 클래스의 새 인스턴스를 초기화합니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | add_label_to_place(label) |  |
 | add_label_to_place(text, style, positions) |  |

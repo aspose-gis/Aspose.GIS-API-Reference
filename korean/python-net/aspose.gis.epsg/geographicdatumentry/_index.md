@@ -14,17 +14,17 @@ url: /ko/python-net/aspose.gis.epsg/geographicdatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GeographicDatumEntry()](#GeographicDatumEntry__1) | GeographicDatumEntry 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 타원체_코드 | int | r |  |
+| ellipsoid_code | int | r |  |
 | 이름 | string | r |  |
-| 본초_자오선_코드 | int | r |  |
+| prime_meridian_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name, ellipsoid_code, prime_meridian_code)](#create_name_ellipsoid_code_prime_meridian_code_1) |    |
 
@@ -52,8 +52,8 @@ GeographicDatumEntry 클래스의 새 인스턴스를 초기화합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 이름 | string |  |
-| 타원체_코드 | int |  |
-| 본초_자오선_코드 | int |  |
+| ellipsoid_code | int |  |
+| prime_meridian_code | int |  |
 
 **Returns**
 

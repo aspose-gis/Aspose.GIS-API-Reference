@@ -16,15 +16,15 @@ url: /ko/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | RuleBasedSymbolizer 클래스의 새 인스턴스를 초기화합니다. |
+| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | RuleBasedSymbolizer 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | 해당 [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) 은 아무것도 그리지 않으며 적용된 기하학의 렌더링을 효과적으로 건너뜁니다. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/)은 아무 것도 그리지 않으며 적용된 지오메트리의 렌더링을 효과적으로 건너뜁니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | 규칙을 추가합니다. |
 | [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | 필터링 규칙과 일치하지 않는 피처에 적용될 심볼라이저를 추가합니다. |
@@ -37,7 +37,7 @@ url: /ko/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  RuleBasedSymbolizer() 
 ```
 
-RuleBasedSymbolizer 클래스의 새 인스턴스를 초기화합니다.
+RuleBasedSymbolizer 클래스의 새 인스턴스를 초기화합니다
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -67,5 +67,5 @@ RuleBasedSymbolizer 클래스의 새 인스턴스를 초기화합니다.
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | 심볼라이저. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | 심볼라이저입니다. |
 

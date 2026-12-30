@@ -5,7 +5,7 @@ weight: 160
 url: /ko/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 
-마커의 형태 유형입니다.
+마커의 모양 유형입니다.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 
@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | CIRCLE | 원형 모양. |
 | CROSS | 십자 모양. |

@@ -14,18 +14,18 @@ url: /ko/python-net/aspose.gis.epsg/verticalcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [VerticalCrsEntry()](#VerticalCrsEntry__1) | VerticalCrsEntry 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 기준점_코드 | int | r |  |
+| datum_code | int | r |  |
 | 이름 | string | r |  |
-| 단위_코드 | int | r |  |
+| unit_code | int | r |  |
 | 위 | bool | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name, unit_code, datum_code, up)](#create_name_unit_code_datum_code_up_1) |    |
 
@@ -53,8 +53,8 @@ VerticalCrsEntry 클래스의 새 인스턴스를 초기화합니다
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | 이름 | string |  |
-| 단위_코드 | int |  |
-| 기준점_코드 | int |  |
+| unit_code | int |  |
+| datum_code | int |  |
 | 위 | bool |  |
 
 **Returns**

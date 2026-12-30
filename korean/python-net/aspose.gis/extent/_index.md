@@ -14,25 +14,25 @@ url: /ko/python-net/aspose.gis/extent/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Extent()](#Extent__1) | 새 인스턴스를 생성합니다. |
 | [Extent(srs)](#Extent_srs_2) | 새 인스턴스를 생성합니다. |
 | [Extent(x_min, y_min, x_max, y_max, srs)](#Extent_x_min_y_min_x_max_y_max_srs_3) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Extent의 중심. |
 | 높이 | double | r | Extent의 높이. |
-| is_valid | bool | r | 이 [Extent](/psd/python-net/aspose.gis/extent/)가 유효한지 여부를 결정합니다. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) 이 Extent와 연결됩니다.<br/>            [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/)이 알 수 없는 경우 <see langword="null" /> 일 수 있습니다.<br/>            Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            서로 다른 공간 참조 시스템 간에 Extent를 변환하기 위해 사용합니다. |
+| is_valid | bool | r | 이 [Extent](/psd/python-net/aspose.gis/extent/)가 유효한지 확인합니다. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)와 연결된 이 extent.<br/>            [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/)이 알려지지 않은 경우 <see langword="null" />일 수 있습니다.<br/>            Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)를 사용하여<br/>            서로 다른 공간 참조 시스템 간에 extent를 변환합니다. |
 | width | double | r | Extent의 너비. |
 | x_max | double | r/w | X 좌표의 최대값. |
 | x_min | double | r/w | X 좌표의 최소값. |
 | y_max | double | r/w | Y 좌표의 최대값. |
 | y_min | double | r/w | Y 좌표의 최소값. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 이 인스턴스를 복제합니다. |
 | [contains(extent)](#contains_extent_2) | 이 범위가 인수를 포함하는지 여부를 결정합니다. |
@@ -45,7 +45,7 @@ url: /ko/python-net/aspose.gis/extent/
 | [grow_y(value)](#grow_y_value_9) | Y 축을 따라 이 범위를 확장하여 지정된 값을 포함하도록 합니다. |
 | [intersects(extent)](#intersects_extent_10) | 이 범위가 인수와 교차하는지 여부를 결정합니다. |
 | [intersects(geometry)](#intersects_geometry_11) | 이 범위가 인수와 교차하는지 여부를 결정합니다. |
-| normalize() | 만약 [Extent.width](/psd/python-net/aspose.gis/extent/)가 음수인 경우 [Extent.x_min](/psd/python-net/aspose.gis/extent/)와 [Extent.x_max](/psd/python-net/aspose.gis/extent/)를 교환하고<br/>            [Extent.height](/psd/python-net/aspose.gis/extent/)가 음수인 경우 [Extent.y_min](/psd/python-net/aspose.gis/extent/)와 [Extent.y_max](/psd/python-net/aspose.gis/extent/)를 교환합니다. |
+| normalize() | 폭이 음수인 경우 [Extent.x_min](/psd/python-net/aspose.gis/extent/)을 [Extent.x_max](/psd/python-net/aspose.gis/extent/)와 교환하고<br/>            높이가 음수인 경우 [Extent.y_min](/psd/python-net/aspose.gis/extent/)을 [Extent.y_max](/psd/python-net/aspose.gis/extent/)와 교환합니다. |
 | [to_polygon()](#to_polygon__12) | 이 범위를 이를 나타내는 직사각형 폴리곤으로 변환합니다. |
 
 
@@ -71,7 +71,7 @@ url: /ko/python-net/aspose.gis/extent/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) 이 범위와 연관된.<br/>            SRS가 알 수 없음을 나타내기 위해 <see langword="null" />일 수 있습니다. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)은(는) 이 범위와 연결됩니다.<br/>            SRS가 알려지지 않았음을 나타내기 위해 <see langword=\"null\" />일 수 있습니다. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -86,11 +86,11 @@ url: /ko/python-net/aspose.gis/extent/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| x_min | double | X 최소값. |
-| y_min | double | Y 최소값. |
-| x_max | double | X 최대값. |
-| y_max | double | Y 최대값. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) 이 범위와 연관된.<br/>            SRS가 알 수 없음을 나타내기 위해 <see langword="null" />일 수 있습니다. |
+| x_min | double | 최소 X 값. |
+| y_min | double | 최소 Y 값. |
+| x_max | double | 최대 X 값. |
+| y_max | double | 최대 Y 값. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)은(는) 이 범위와 연결됩니다.<br/>            SRS가 알려지지 않았음을 나타내기 위해 <see langword=\"null\" />일 수 있습니다. |
 
 ### Method: clone() {#clone__1}
 
@@ -194,7 +194,7 @@ url: /ko/python-net/aspose.gis/extent/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | 이 범위를 지정된 SRS로 변환한 결과. |
+| [Extent](/psd/python-net/aspose.gis/extent) | 이 범위를 지정된 SRS로 변환한 결과입니다. |
 
 
 ### Method: grow(extent) {#grow_extent_6}
@@ -241,7 +241,7 @@ X 축을 따라 이 범위를 확장하여 지정된 값을 포함하도록 합�
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | double | 포함할 값. |
+| value | double | 포함할 값. |
 
 ### Method: grow_y(value) {#grow_y_value_9}
 
@@ -256,7 +256,7 @@ Y 축을 따라 이 범위를 확장하여 지정된 값을 포함하도록 합�
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | double | 포함할 값. |
+| value | double | 포함할 값. |
 
 ### Method: intersects(extent) {#intersects_extent_10}
 
@@ -293,7 +293,7 @@ Y 축을 따라 이 범위를 확장하여 지정된 값을 포함하도록 합�
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 교차를 테스트하기 위한 기하학. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 교차 테스트를 위한 기하학 객체 |
 
 **Returns**
 

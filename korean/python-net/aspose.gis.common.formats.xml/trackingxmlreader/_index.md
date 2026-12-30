@@ -14,17 +14,17 @@ url: /ko/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | TrackingXmlReader 클래스의 새 인스턴스를 초기화합니다. |
+| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | TrackingXmlReader 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | file_offset | long | r |  |
 | line_number | int | r |  |
 | line_position | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [has_line_info()](#has_line_info__1) |    |
 
@@ -36,7 +36,7 @@ url: /ko/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
  TrackingXmlReader(stream, dispose_stream) 
 ```
 
-TrackingXmlReader 클래스의 새 인스턴스를 초기화합니다.
+TrackingXmlReader 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 

@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid()](#FileGdbCoordinatePrecisionGrid__1) | FileGdbCoordinatePrecisionGrid 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | m_origin | Nullable<double> | r/w | M 좌표의 원점을 가져오거나 설정합니다. <see langword="null" /> 로 설정하면 기본값이 사용됩니다. |
 | m_scale | Nullable<double> | r/w | M 좌표의 스케일을 가져오거나 설정합니다. <see langword="null" /> 로 설정하면 기본값이 사용됩니다. |
@@ -28,9 +28,9 @@ url: /ko/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 | z_origin | Nullable<double> | r/w | Z 좌표의 원점을 가져오거나 설정합니다. <see langword="null" /> 로 설정하면 기본값이 사용됩니다. |
 | z_scale | Nullable<double> | r/w | Z 좌표의 스케일을 가져오거나 설정합니다. <see langword="null" /> 로 설정하면 기본값이 사용됩니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [create_from_rectangle(p1, p2)](#create_from_rectangle_p1_p2_1) | <c>FileGdbCoordinatePrecisionGrid</c>를 새로 생성하여 사각형 내부의 모든 값이 표현 가능하도록 합니다. |
+| [create_from_rectangle(p1, p2)](#create_from_rectangle_p1_p2_1) | <c>FileGdbCoordinatePrecisionGrid</c>를 새로 생성하여 사각형 내의 모든 값이 표현될 수 있도록 합니다. |
 
 
 ### Constructor: FileGdbCoordinatePrecisionGrid() {#FileGdbCoordinatePrecisionGrid__1}
@@ -49,7 +49,7 @@ FileGdbCoordinatePrecisionGrid 클래스의 새 인스턴스를 초기화합니�
  create_from_rectangle(p1, p2) 
 ```
 
-<c>FileGdbCoordinatePrecisionGrid</c>를 새로 생성하여 사각형 내부의 모든 값이 표현 가능하도록 합니다.
+<c>FileGdbCoordinatePrecisionGrid</c>를 새로 생성하여 사각형 내의 모든 값이 표현될 수 있도록 합니다.
 
 **Parameters:**
 
@@ -62,6 +62,6 @@ FileGdbCoordinatePrecisionGrid 클래스의 새 인스턴스를 초기화합니�
 
 | 형식 | 설명 |
 | :- | :- |
-| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | <c>FileGdbCoordinatePrecisionGrid</c>는 사각형 내부의 모든 값이 표현 가능하도록 합니다.<br/>            사각형 외부의 값은 표현할 수 없으므로 FileGDB 레이어에 기록될 모든 좌표는 사각형 내부에 있어야 합니다. |
+| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | <c>FileGdbCoordinatePrecisionGrid</c>는 사각형 내의 모든 값이 표현될 수 있도록 합니다.<br/>            사각형 외부의 값은 표현될 수 없으므로 FileGDB 레이어에 기록될 모든 좌표는 사각형 내부에 있어야 합니다. |
 
 

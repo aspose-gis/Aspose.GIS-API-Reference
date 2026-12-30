@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [Arc](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/) |  |
 | [Ellipse](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/) |  |
@@ -26,6 +26,6 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/
 | [RoundedRectangle](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedrectangle/) |  |
 | [Text](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |
 | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/) |  |

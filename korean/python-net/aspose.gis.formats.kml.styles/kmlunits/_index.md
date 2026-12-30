@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmlunits/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | FRACTION | x 값이 아이콘의 일부임을 나타냅니다. |
 | INSET_PIXELS | 아이콘의 오른쪽 가장자리에서 들여쓰기 정도를 나타냅니다. |

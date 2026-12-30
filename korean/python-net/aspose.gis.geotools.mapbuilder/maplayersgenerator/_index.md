@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [MapLayersGenerator()](#MapLayersGenerator__1) | MapLayersGenerator 클래스의 새 인스턴스를 초기화합니다 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [get_list_of_layers(options)](#get_list_of_layers_options_1) | 레이어 목록 가져오기: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| [get_list_of_layers(options)](#get_list_of_layers_options_1) | 레이어 목록을 가져옵니다: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
 | [produce_map(options)](#produce_map_options_2) | 지도를 생성합니다. |
 
 
@@ -40,7 +40,7 @@ MapLayersGenerator 클래스의 새 인스턴스를 초기화합니다
  get_list_of_layers(options) 
 ```
 
-레이어 목록 가져오기: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
+레이어 목록을 가져옵니다: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
 
 **Parameters:**
 
@@ -52,7 +52,7 @@ MapLayersGenerator 클래스의 새 인스턴스를 초기화합니다
 
 | 형식 | 설명 |
 | :- | :- |
-| System.Collections.Generic.List<VectorLayer> | 생성된 기하학을 가진 레이어 목록. |
+| System.Collections.Generic.List<VectorLayer> | 생성된 기하학을 가진 레이어 목록입니다. |
 
 
 ### Method: produce_map(options)  [static] {#produce_map_options_2}
@@ -74,6 +74,6 @@ MapLayersGenerator 클래스의 새 인스턴스를 초기화합니다
 
 | 형식 | 설명 |
 | :- | :- |
-| [Map](/psd/python-net/aspose.gis.rendering/map/) | 완성된 지도. |
+| [Map](/psd/python-net/aspose.gis.rendering/map/) | 완성된 지도입니다. |
 
 

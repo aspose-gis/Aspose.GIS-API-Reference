@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.epsg/projectionmethodentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | ProjectionMethodEntry 클래스의 새 인스턴스를 초기화합니다 |
 | [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | ProjectionMethodEntry 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 이름 | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 

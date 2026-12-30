@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.raster/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband/) | 래스터 밴드에 대한 메타데이터를 포함합니다. |
 | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize/) | 지도상의 래스터 셀의 크기, 스케일 및 회전을 설명합니다. |
@@ -22,6 +22,6 @@ url: /ko/python-net/aspose.gis.raster/
 | [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | 모든 래스터 레이어에 대한 통계. |
 | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions/) | 래스터 워핑 옵션. |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |
 | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes/) | 래스터 밴드의 유형. |

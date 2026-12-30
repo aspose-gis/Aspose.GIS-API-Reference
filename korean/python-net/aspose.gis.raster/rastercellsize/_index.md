@@ -16,17 +16,17 @@ url: /ko/python-net/aspose.gis.raster/rastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [RasterCellSize()](#RasterCellSize__1) | [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/)의 인스턴스를 생성합니다. |
+| [RasterCellSize()](#RasterCellSize__1) | [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 높이 | double | r | 픽셀 높이를 계산합니다. |
-| scale_x | double | r/w | 픽셀 너비(x-스케일)의 x-구성 요소를 가져오거나 설정합니다. |
-| scale_y | double | r/w | 픽셀 높이(y-스케일)의 y-구성 요소를 가져오거나 설정합니다. 일반적으로 음수입니다. |
-| skew_x | double | r/w | 픽셀 높이(x-스큐)의 x-구성 요소를 가져오거나 설정합니다. |
-| skew_y | double | r/w | 픽셀 너비(y-스큐)의 y-구성 요소를 가져오거나 설정합니다. |
+| scale_x | double | r/w | 픽셀 너비의 x-구성 요소(x-스케일)를 가져오거나 설정합니다. |
+| scale_y | double | r/w | 픽셀 높이의 y-구성 요소(y-스케일)를 가져오거나 설정합니다. 일반적으로 음수입니다. |
+| skew_x | double | r/w | 픽셀 높이의 x-구성 요소(x-스큐)를 가져오거나 설정합니다. |
+| skew_y | double | r/w | 픽셀 너비의 y-구성 요소(y-스큐)를 가져오거나 설정합니다. |
 | width | double | r | 픽셀 너비를 계산합니다. |
 
 
@@ -37,5 +37,5 @@ url: /ko/python-net/aspose.gis.raster/rastercellsize/
  RasterCellSize() 
 ```
 
-[RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/)의 인스턴스를 생성합니다.
+[RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) 인스턴스를 생성합니다.
 

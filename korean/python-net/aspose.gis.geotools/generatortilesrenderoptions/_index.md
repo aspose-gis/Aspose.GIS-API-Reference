@@ -14,14 +14,14 @@ url: /ko/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | GeneratorTilesRenderOptions 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | 배경 색상 |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | 피처 기하학 유형에 따라 올바른 심볼라이저를 적용합니다. |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | 피처 기하학의 유형에 따라 올바른 심볼라이저를 적용합니다. |
 | tile_name_template | string | r/w | 타일 이름 템플릿 |
 | tile_size | double | r/w | 타일 크기 |
 

@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.imagemetadata/imageformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | BMP | Bmp 이미지 형식 |
 | EMF | Emf 이미지 형식 |

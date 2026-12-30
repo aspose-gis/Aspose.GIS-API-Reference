@@ -14,17 +14,17 @@ url: /ko/python-net/aspose.gis.epsg/projectionparametervalueentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다 |
-| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다 |
+| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다. |
+| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| 값 | double | r |  |
+| value | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(parameter_code, value)](#create_parameter_code_value_1) |    |
 
@@ -36,7 +36,7 @@ url: /ko/python-net/aspose.gis.epsg/projectionparametervalueentry/
  ProjectionParameterValueEntry() 
 ```
 
-ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다
+ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다.
 
 ### Constructor: ProjectionParameterValueEntry(parameter_code, value) {#ProjectionParameterValueEntry_parameter_code_value_2}
 
@@ -45,14 +45,14 @@ ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니�
  ProjectionParameterValueEntry(parameter_code, value) 
 ```
 
-ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다
+ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | parameter_code | int |  |
-| 값 | double |  |
+| value | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ ProjectionParameterValueEntry 클래스의 새 인스턴스를 초기화합니�
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | parameter_code | int |  |
-| 값 | double |  |
+| value | double |  |
 
 **Returns**
 

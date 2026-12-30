@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztiles/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [XyzTiles(connection)](#XyzTiles_connection_1) | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/)의 인스턴스를 생성합니다. |
+| [XyzTiles(connection)](#XyzTiles_connection_1) | 다음의 인스턴스를 생성합니다: [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/). |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_tile(zoom, x, y)](#get_tile_zoom_x_y_1) | 지정된 타일을 로드합니다. |
 | [get_tile(zoom, x, y, tile_size)](#get_tile_zoom_x_y_tile_size_2) | 지정된 타일을 로드합니다. |
@@ -35,13 +35,13 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztiles/
  XyzTiles(connection) 
 ```
 
-[XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/)의 인스턴스를 생성합니다.
+다음의 인스턴스를 생성합니다: [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/).
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | 웹 옵션을 포함하는 연결. |
+| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | 웹 옵션을 포함하는 연결입니다. |
 
 ### Method: get_tile(zoom, x, y) {#get_tile_zoom_x_y_1}
 
@@ -56,7 +56,7 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztiles/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| zoom | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
+| 줌 | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
 | x | int | 타일의 x-열. |
 | y | int | 타일의 y-행. |
 
@@ -80,10 +80,10 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztiles/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| zoom | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
+| 줌 | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
 | x | int | 타일의 x-열. |
 | y | int | 타일의 y-행. |
-| tile_size | int | 타일 크기이며, 기본값은 256입니다(타일 크기의 표준값). |
+| tile_size | int | 타일 크기, 기본값은 256이며(타일 크기의 표준값입니다). |
 
 **Returns**
 
@@ -105,8 +105,8 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztiles/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| zoom | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | 타일을 로드하기 위한 경계 상자입니다. 누락된 경우 Wgs84 공간 참조가 사용됩니다. |
+| 줌 | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | 타일을 로드할 경계 상자입니다. 누락된 경우 Wgs84 공간 참조가 사용됩니다. |
 
 **Returns**
 
@@ -128,9 +128,9 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztiles/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| zoom | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | 타일을 로드하기 위한 경계 상자입니다. 누락된 경우 Wgs84 공간 참조가 사용됩니다. |
-| tile_size | int | 타일 크기이며, 기본값은 256입니다(타일 크기의 표준값). |
+| 줌 | int | 타일을 로드하기 위한 줌 레벨입니다. 가장 높은 줌 레벨은 0이며, 대부분의 타일 제공자는 최대 약 22개의 줌 레벨을 가집니다. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | 타일을 로드할 경계 상자입니다. 누락된 경우 Wgs84 공간 참조가 사용됩니다. |
+| tile_size | int | 타일 크기, 기본값은 256이며(타일 크기의 표준값입니다). |
 
 **Returns**
 

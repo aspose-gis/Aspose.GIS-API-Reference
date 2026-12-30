@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Pen()](#Pen__1) | Pen 클래스의 새 인스턴스를 초기화합니다 |
 | [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Pen 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | 패턴 | int | r |  |

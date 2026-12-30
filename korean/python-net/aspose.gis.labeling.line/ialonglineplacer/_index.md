@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.labeling.line/ialonglineplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | accumulate_candidates(candidates, line) |  |
 

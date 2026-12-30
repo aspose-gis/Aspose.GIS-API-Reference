@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GdbTableException()](#GdbTableException__1) | GdbTableException 클래스의 새 인스턴스를 초기화합니다 |
 | [GdbTableException(message)](#GdbTableException_message_2) | GdbTableException 클래스의 새 인스턴스를 초기화합니다 |

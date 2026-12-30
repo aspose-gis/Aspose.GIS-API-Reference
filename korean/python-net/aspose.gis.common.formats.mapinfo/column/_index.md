@@ -14,18 +14,18 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/column/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [Column()](#Column__1) | Column 클래스의 새 인스턴스를 초기화합니다 |
+| [Column()](#Column__1) | Column 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
 | 이름 | string | r/w |  |
 | precision | int | r/w |  |
 | width | int | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_type(type_name)](#get_type_type_name_1) |    |
 
@@ -37,7 +37,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/column/
  Column() 
 ```
 
-Column 클래스의 새 인스턴스를 초기화합니다
+Column 클래스의 새 인스턴스를 초기화합니다.
 
 ### Method: get_type(type_name)  [static] {#get_type_type_name_1}
 

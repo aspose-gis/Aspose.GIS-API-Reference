@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | NORMAL | 단일 색상 값을 지정합니다. |
 | RANDOM | 무작위 색상 값을 사용하도록 지정합니다. |

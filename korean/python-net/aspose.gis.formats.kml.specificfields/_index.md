@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.formats.kml.specificfields/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo/) | KML 형식의 IconInfo 노드 |
 | [KmlGroundOverlayInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlgroundoverlayinfo/) | Kml 'GroundOverlay' 노드의 객체를 지정합니다 |

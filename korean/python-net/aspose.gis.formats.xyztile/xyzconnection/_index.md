@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyzconnection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [XyzConnection(url_template)](#XyzConnection_url_template_1) | 새 인스턴스를 생성합니다 [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| url | string | r | URL 템플릿입니다. |
+| url | string | r | Url 템플릿입니다. |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -36,5 +36,5 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyzconnection/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| url_template | string | 타일 서버 URL 템플릿입니다. 이 템플릿은 {z}, {x}, {y} 자리표시자를 포함합니다. |
+| url_template | string | Tile server URL 템플릿입니다. 이 템플릿은 {z}, {x}와 {y} 자리표시자를 포함합니다. |
 

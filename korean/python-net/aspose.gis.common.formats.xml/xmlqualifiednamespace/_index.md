@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | XmlQualifiedNamespace 클래스의 새 인스턴스를 초기화합니다. |
+| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | XmlQualifiedNamespace 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 접두사 | string | r/w |  |
 | uri | string | r/w |  |
@@ -31,5 +31,5 @@ url: /ko/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
  XmlQualifiedNamespace() 
 ```
 
-XmlQualifiedNamespace 클래스의 새 인스턴스를 초기화합니다.
+XmlQualifiedNamespace 클래스의 새 인스턴스를 초기화합니다
 

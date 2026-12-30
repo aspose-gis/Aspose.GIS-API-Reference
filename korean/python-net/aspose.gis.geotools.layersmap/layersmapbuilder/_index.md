@@ -14,9 +14,9 @@ url: /ko/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [LayersMapBuilder()](#LayersMapBuilder__1) | LayersMapBuilder 클래스의 새 인스턴스를 초기화합니다. |
+| [LayersMapBuilder()](#LayersMapBuilder__1) | LayersMapBuilder 클래스의 새 인스턴스를 초기화합니다 |
 
 
 ### Constructor: LayersMapBuilder() {#LayersMapBuilder__1}
@@ -26,5 +26,5 @@ url: /ko/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
  LayersMapBuilder() 
 ```
 
-LayersMapBuilder 클래스의 새 인스턴스를 초기화합니다.
+LayersMapBuilder 클래스의 새 인스턴스를 초기화합니다
 
