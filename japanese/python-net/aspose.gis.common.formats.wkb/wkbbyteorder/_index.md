@@ -1,5 +1,5 @@
 ---
-title: "WkbByteOrder 列挙体"
+title: "WkbByteOrder 列挙型"
 type: docs
 weight: 20
 url: /ja/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | BIG_ENDIAN |  |
 | LITTLE_ENDIAN |  |

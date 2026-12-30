@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/rule/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | このルールが "else-rule" かどうかを示す値を取得します。 |
 | is_filter_rule | bool | r | このルールが "filter-rule" かどうかを示す値を取得します。 |
 | symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | フィーチャに適用するシンボライザ。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | フィーチャにシンボライザを適用する新しいルールを作成します（フィルタールールに一致しない場合）。 |
+| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | フィルタールールに一致しない場合にシンボライザをフィーチャに適用する新しいルールを作成します。 |
 
 
 ### Method: create_else_rule(symbolizer)  [static] {#create_else_rule_symbolizer_1}
@@ -32,7 +32,7 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/rule/
  create_else_rule(symbolizer) 
 ```
 
-フィーチャにシンボライザを適用する新しいルールを作成します（フィルタールールに一致しない場合）。
+フィルタールールに一致しない場合にシンボライザをフィーチャに適用する新しいルールを作成します。
 
 **Parameters:**
 

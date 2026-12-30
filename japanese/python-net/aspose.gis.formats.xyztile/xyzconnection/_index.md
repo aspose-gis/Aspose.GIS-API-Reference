@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.formats.xyztile/xyzconnection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [XyzConnection(url_template)](#XyzConnection_url_template_1) | 新しいインスタンスを作成します [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/)。 |
+| [XyzConnection(url_template)](#XyzConnection_url_template_1) | 新しいインスタンスを作成する [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/)。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| URL | string | r | URL テンプレートです。 |
+| url | string | r | URL テンプレート。 |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -30,7 +30,7 @@ url: /ja/python-net/aspose.gis.formats.xyztile/xyzconnection/
  XyzConnection(url_template) 
 ```
 
-新しいインスタンスを作成します [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/)。
+新しいインスタンスを作成する [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/)。
 
 **Parameters:**
 

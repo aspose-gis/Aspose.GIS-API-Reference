@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/) |  |
 | [WktDateTime](/psd/python-net/aspose.gis.common.formats.wkt/wktdatetime/) |  |
@@ -22,6 +22,6 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/
 | [WktWriter](/psd/python-net/aspose.gis.common.formats.wkt/wktwriter/) |  |
 | [WktWriterOptions](/psd/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/) |  |
 ## **Enumerations**
-| **列挙** | **説明** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype/) |  |

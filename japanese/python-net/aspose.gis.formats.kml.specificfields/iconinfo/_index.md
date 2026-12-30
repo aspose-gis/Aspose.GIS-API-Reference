@@ -16,24 +16,24 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/iconinfo/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [IconInfo(link)](#IconInfo_link_1) | 新しいインスタンスを初期化します [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo/) クラス。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | 子要素を取得します。 |
-| href | string | 読み/書き | href を取得または設定します。 |
+| href | string | r/w | href を取得または設定します。 |
 | name_without_prefix | string | r | プレフィックスなしの名前を取得します。 |
-| node_name | string | 読み/書き | 名前を取得または設定します。 |
-| node_value | string | 読み/書き | 値を取得または設定します。 |
+| node_name | string | r/w | 名前を取得または設定します。 |
+| node_value | string | r/w | 値を取得または設定します。 |
 | プレフィックス | string | r | プレフィックスを取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | 子要素を追加します。 |
-| [as_bool()](#as_bool__2) | bool にキャストした値を返します |
-| [as_double()](#as_double__3) | double にキャストした値を返します。 |
+| [as_bool()](#as_bool__2) | 値を bool にキャストして返します。 |
+| [as_double()](#as_double__3) | 値を double にキャストして返します。 |
 | [as_int()](#as_int__4) | int にキャストされた値を返します。 |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | 名前で XML ノードを検索します |
 | [get_node_by_name(name)](#get_node_by_name_name_6) | 名前でノードを取得します。注意してください、このメソッドは最初に見つかった Node を返します。<br/>            見つかるレベルは関係ありません |
@@ -78,7 +78,7 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/iconinfo/
  as_bool() 
 ```
 
-bool にキャストした値を返します
+値を bool にキャストして返します。
 
 **Returns**
 
@@ -94,7 +94,7 @@ bool にキャストした値を返します
  as_double() 
 ```
 
-double にキャストした値を返します。
+値を double にキャストして返します。
 
 **Returns**
 
@@ -138,7 +138,7 @@ int にキャストされた値を返します。
 
 | 型 | 説明 |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | 名前で取得する XML ノードの配列 |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | 名前で取得した XML ノードの配列 |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -154,7 +154,7 @@ int にキャストされた値を返します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 名前 | string | 見つけたいノードの名前です。 |
+| 名前 | string | 検索したいノードの名前。 |
 
 **Returns**
 

@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.formats.inmemory/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [InMemoryDriver](/psd/python-net/aspose.gis.formats.inmemory/inmemorydriver/) | メモリ内のデータを操作するためのドライバーです。 |
+| [InMemoryDriver](/psd/python-net/aspose.gis.formats.inmemory/inmemorydriver/) | メモリ内のデータを扱うためのドライバーです。 |

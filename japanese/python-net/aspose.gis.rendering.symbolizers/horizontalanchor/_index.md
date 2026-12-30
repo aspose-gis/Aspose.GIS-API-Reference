@@ -1,5 +1,5 @@
 ---
-title: "HorizontalAnchor 列挙型"
+title: "HorizontalAnchor 列挙体"
 type: docs
 weight: 150
 url: /ja/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
@@ -14,8 +14,8 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| CENTER | 中心が揃えられるように指定します。 |
-| LEFT | 左側が揃えられるように指定します。 |
-| RIGHT | 右側が揃えられるように指定します。 |
+| CENTER | 中心が揃えられることを指定します。 |
+| LEFT | 左側が揃えられることを指定します。 |
+| RIGHT | 右側が揃えられることを指定します。 |

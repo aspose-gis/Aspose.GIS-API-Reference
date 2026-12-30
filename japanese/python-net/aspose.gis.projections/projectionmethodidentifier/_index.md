@@ -1,5 +1,5 @@
 ---
-title: "ProjectionMethodIdentifier 列挙"
+title: "ProjectionMethodIdentifier 列挙体"
 type: docs
 weight: 50
 url: /ja/python-net/aspose.gis.projections/projectionmethodidentifier/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.projections/projectionmethodidentifier/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | ALBERS_CONIC_EQUAL_AREA |  |
 | AZIMUTHAL_EQUIDISTANT |  |
@@ -23,26 +23,26 @@ url: /ja/python-net/aspose.gis.projections/projectionmethodidentifier/
 | CASSINI_SOLDNER |  |
 | COLOMBIA_URBAN |  |
 | CYLINDRICAL_EQUAL_AREA |  |
-| 等距円筒 |  |
+| 等距円形投影 |  |
 | 正射投影 |  |
-| Google メルカトル |  |
-| ホティン斜メルカトル |  |
-| ホティン斜メルカトル（方位中心） |  |
+| Google メルカトル投影 |  |
+| ホティン斜メルカトル投影 |  |
+| ホティン斜メルカトル投影（方位中心） |  |
 | 無効 |  |
-| クロヴァック |  |
-| ラボード斜メルカトル |  |
-| ランベルト方位等積図法 |  |
-| ランベルト正円錐（ベルギー） |  |
-| ランベルト正円錐（単一標準緯線） |  |
-| ランベルト正円錐（二標準緯線） |  |
-| メルカトル（単一標準緯線） |  |
-| メルカトル（二標準緯線） |  |
+| クロヴァック投影 |  |
+| ラボルド斜メルカトル投影 |  |
+| ランベルト方位等積投影 |  |
+| ランベルト正円錐投影（ベルギー） |  |
+| ランベルト正円錐投影（単一標準緯線） |  |
+| ランベルト正円錐投影（二標準緯線） |  |
+| メルカトル投影（単一標準緯線） |  |
+| メルカトル投影（二標準緯線） |  |
 | ニュージーランド地図グリッド |  |
-| 斜視ステレオ投影 |  |
+| 斜方位ステレオ投影 |  |
 | 正射投影 |  |
-| 極ステレオ投影 |  |
+| 極方位ステレオ投影 |  |
 | 多円錐投影 |  |
-| 疑似プレートカリー投影 |  |
+| 疑似プレート・カリー投影 |  |
 | ステレオ投影 |  |
 | スイス斜円筒投影 |  |
 | 横メルカトル投影 |  |

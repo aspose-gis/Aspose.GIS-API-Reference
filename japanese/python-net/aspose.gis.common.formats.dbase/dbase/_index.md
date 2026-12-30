@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.common.formats.dbase/dbase/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | エンコーディング | System.Text.Encoding | r |  |
 | フィールド | System.Collections.Generic.IList<DBaseField> | r |  |
 | records_count | long | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | add_field(name, type, width, precision) |  |
 | [add_record()](#add_record__1) |    |

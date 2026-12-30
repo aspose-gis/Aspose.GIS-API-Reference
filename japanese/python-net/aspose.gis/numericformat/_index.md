@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis/numericformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | 数値を文字列に変換し、同じ数値に再解析できるように変換と保証を試みます。<br/>             |
+| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | 数値を文字列に変換した際に、同じ数値に再度解析できるように変換し、保証しようとします。<br/>             |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | 数値を指数表記なしの固定小数点テキストに変換します。 |
 | [general(precision)](#general_precision_2) | 数値の種類と精度指定子の有無に応じて、固定小数点表記または指数表記のいずれか、よりコンパクトな形式に変換します。<br/>            使用が推奨されます。 |
@@ -37,7 +37,7 @@ url: /ja/python-net/aspose.gis/numericformat/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| significant_digits | int | 有効数字の数。利用可能な最大精度は "308" です |
+| significant_digits | int | 有効数字の桁数。利用可能な最大精度は "308" です。 |
 
 **Returns**
 
@@ -59,12 +59,12 @@ url: /ja/python-net/aspose.gis/numericformat/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| precision | int | 精度は、結果文字列に表示できる最大有効数字数を定義します。<br/>            精度が0の場合、値 "15" が使用されます。利用可能な最大精度は "17" です。 |
+| precision | int | 精度は、結果文字列に表示できる有効数字の最大数を定義します。<br/>            精度が 0 の場合、値 "15" が使用されます。利用可能な最大精度は "17" です。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | 一般フォーマット指定子です。 |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | 一般形式指定子です。 |
 
 

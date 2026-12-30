@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.rendering.colorizers/bandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [BandColor()](#BandColor__1) | 新しいインスタンスを初期化します [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) クラス。 |
+| [BandColor()](#BandColor__1) | 新しい [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) クラスのインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| band_index | int | 読み/書き | バンドのインデックスを指定します。番号は 0 から始まります。 |
-| max | double | 読み/書き | 最大値を指定します。 |
-| min | double | 読み/書き | 最小値を指定します。 |
+| band_index | int | r/w | バンドのインデックスを指定します。番号は 0 から始まります。 |
+| max | double | r/w | 最大値を指定します。 |
+| min | double | r/w | 最小値を指定します。 |
 
 
 ### Constructor: BandColor() {#BandColor__1}
@@ -32,5 +32,5 @@ url: /ja/python-net/aspose.gis.rendering.colorizers/bandcolor/
  BandColor() 
 ```
 
-新しいインスタンスを初期化します [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) クラス。
+新しい [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) クラスのインスタンスを初期化します。
 

@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.common.formats.xml/xmlname/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [XmlName(local_name)](#XmlName_local_name_1) | XmlName クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| local_name | string | r |  |
+| `local_name` | string | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [equals_name(name_of_local)](#equals_name_name_of_local_1) |    |
 
@@ -40,7 +40,7 @@ XmlName クラスの新しいインスタンスを初期化します
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| local_name | string |  |
+| `local_name` | string |  |
 
 ### Method: equals_name(name_of_local) {#equals_name_name_of_local_1}
 
@@ -55,7 +55,7 @@ XmlName クラスの新しいインスタンスを初期化します
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| name_of_local | string |  |
+| `name_of_local` | string |  |
 
 **Returns**
 

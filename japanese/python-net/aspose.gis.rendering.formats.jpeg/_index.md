@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.rendering.formats.jpeg/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) は [Map](/psd/python-net/aspose.gis.rendering/map/) を JPEG ファイルにレンダリングします。 |
+| [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | JPEG ファイルに [Map](/psd/python-net/aspose.gis.rendering/map/) をレンダリングする [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) です。 |

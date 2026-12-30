@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.geotools/generatortiles/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [generate_tiles(layer, out_directory, zoom, extent, options)](#generate_tiles_layer_out_directory_zoom_extent_options_1) | ズーム付きでタイルを生成し、出力ディレクトリに保存します |
 | [generate_tiles(layer, out_directory, zoom, options)](#generate_tiles_layer_out_directory_zoom_options_2) | ズーム付きでタイルを生成し、出力ディレクトリに保存します |
@@ -38,8 +38,8 @@ url: /ja/python-net/aspose.gis.geotools/generatortiles/
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | 出力ディレクトリ |
 | zoom | int | タイルのズームレベル |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | タイルをレンダリングするためのバウンディングボックス |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするためのオプション |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | タイルを描画するバウンディングボックス |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするオプション |
 
 ### Method: generate_tiles(layer, out_directory, zoom, options)  [static] {#generate_tiles_layer_out_directory_zoom_options_2}
 
@@ -57,7 +57,7 @@ url: /ja/python-net/aspose.gis.geotools/generatortiles/
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | 出力ディレクトリ |
 | zoom | int | タイルのズームレベル |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするためのオプション |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするオプション |
 
 ### Method: generate_tiles(layers, out_directory, zoom, extent, options)  [static] {#generate_tiles_layers_out_directory_zoom_extent_options_3}
 
@@ -75,8 +75,8 @@ url: /ja/python-net/aspose.gis.geotools/generatortiles/
 | layers | System.Collections.Generic.IEnumerable<VectorLayer> | 入力レイヤー |
 | out_directory | string | 出力ディレクトリ |
 | zoom | int | タイルのズームレベル |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | タイルをレンダリングするためのバウンディングボックス |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするためのオプション |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | タイルを描画するバウンディングボックス |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするオプション |
 
 ### Method: generate_tiles(layers, out_directory, zoom, options)  [static] {#generate_tiles_layers_out_directory_zoom_options_4}
 
@@ -94,5 +94,5 @@ url: /ja/python-net/aspose.gis.geotools/generatortiles/
 | layers | System.Collections.Generic.IEnumerable<VectorLayer> | 入力レイヤー |
 | out_directory | string | 出力ディレクトリ |
 | zoom | int | タイルのズームレベル |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするためのオプション |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | タイルをレンダリングするオプション |
 

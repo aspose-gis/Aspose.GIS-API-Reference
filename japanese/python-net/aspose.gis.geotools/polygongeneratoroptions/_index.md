@@ -14,19 +14,19 @@ url: /ja/python-net/aspose.gis.geotools/polygongeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | デフォルトで初期フィールドを持つインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| カウント | int | 読み/書き | 作成するポリゴンの数。 |
-| maximum_polygon_points | int | 読み/書き | 生成されたポリゴンの最大長さ。 |
-| minimum_polygon_points | int | 読み/書き | 生成されたポリゴンの最小長さ。 |
+| カウント | int | r/w | 作成するポリゴンの数。 |
+| maximum_polygon_points | int | r/w | 生成されたポリゴンの最大長さ。 |
+| minimum_polygon_points | int | r/w | 生成されたポリゴンの最小長さ。 |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | 生成されたセルの配置モード。 |
-| seed | int | 読み/書き | 疑似乱数列のシード値を計算するために使用される数値。 |
+| seed | int | r/w | 疑似乱数シーケンスのシード値を計算するために使用される数。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | オブジェクトを相互にクローンします。 |
 

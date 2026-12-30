@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.rendering/unit/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| インチ | インチを指定します。1インチは 25.4 ミリメートルです。 |
-| MAP_UNITS | 空間参照固有のマップ単位を指定します。 |
-| METERS_ON_EARTH | 地球上の実際のメートルで長さを指定します。 [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/) が何であっても構いません。 |
+| インチ | インチを指定します。1インチは25.4ミリメートルです。 |
+| MAP_UNITS | Spatial Reference 固有のマップ単位を指定します。 |
+| METERS_ON_EARTH | 地球上の実際のメートルで長さを指定します。[Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/) が何であっても。 |
 | ミリメートル | ミリメートルを指定します。 |
 | ピクセル | ピクセルを指定します。 |
-| ポイント | ポイントを指定します。1インチは 72 ポイントです。 |
+| ポイント | ポイントを指定します。1インチに72ポイントあります。 |

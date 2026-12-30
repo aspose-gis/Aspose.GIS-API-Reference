@@ -1,5 +1,5 @@
 ---
-title: "GraphicalObjectType 列挙体"
+title: "GraphicalObjectType 列挙型"
 type: docs
 weight: 150
 url: /ja/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | ARC |  |
 | ELLIPSE |  |

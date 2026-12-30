@@ -16,29 +16,29 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | GdbEllipticArcSegment クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 角度 | double | 読み/書き |  |
-| angle_delta | double | 読み/書き |  |
+| 角度 | double | r/w |  |
+| angle_delta | double | r/w |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| center_from | bool | 読み/書き |  |
-| center_to | bool | 読み/書き |  |
-| is_circular | bool | 読み/書き |  |
-| is_complete | bool | 読み/書き |  |
-| is_counter_clockwise | bool | 読み/書き |  |
-| is_empty | bool | 読み/書き |  |
-| is_line | bool | 読み/書き |  |
-| is_minor | bool | 読み/書き |  |
-| is_point | bool | 読み/書き |  |
-| minor_major_ratio | double | 読み/書き |  |
-| 回転 | double | 読み/書き |  |
+| center_from | bool | r/w |  |
+| center_to | bool | r/w |  |
+| is_circular | bool | r/w |  |
+| is_complete | bool | r/w |  |
+| is_counter_clockwise | bool | r/w |  |
+| is_empty | bool | r/w |  |
+| is_line | bool | r/w |  |
+| is_minor | bool | r/w |  |
+| is_point | bool | r/w |  |
+| minor_major_ratio | double | r/w |  |
+| 回転 | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| semi_major_radius | double | 読み/書き |  |
-| start_point_index | int | 読み/書き |  |
+| semi_major_radius | double | r/w |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbEllipticArcSegment() {#GdbEllipticArcSegment__1}

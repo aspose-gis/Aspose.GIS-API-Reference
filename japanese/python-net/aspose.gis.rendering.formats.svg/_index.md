@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.rendering.formats.svg/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | SVG ファイルに [Map](/psd/python-net/aspose.gis.rendering/map/) をレンダリングする [Renderer](/psd/python-net/aspose.gis.rendering/renderer/)。 |

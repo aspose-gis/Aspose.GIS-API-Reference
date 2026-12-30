@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.raster.web/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | 抽象的なWebタイルモデルです。 |
-| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Webタイルへのアクセスを提供します。 |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | 抽象的な Web タイルモデルです。 |
+| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Web タイルへのアクセスを提供します。 |

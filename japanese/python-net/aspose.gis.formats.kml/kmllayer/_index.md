@@ -16,7 +16,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | この[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)のフィーチャのカスタム属性コレクションを取得します。 |
 | カウント | int | r | このレイヤーのフィーチャ数を取得します。 |
@@ -28,22 +28,22 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
 | region_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlRegionInfo> | r | Region ノードから取得した KmlRegionInfo のリスト |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | このレイヤーの空間参照系を取得します。KML の場合、常に WGS84 です。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [add(feature)](#add_feature_1) | レイヤーに新しいフィーチャーを追加します（[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合）。 |
-| [add(feature, style)](#add_feature_style_2) | 指定されたスタイルで新しいフィーチャーをレイヤーに追加します（[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合）。 |
-| [as_in_memory()](#as_in_memory__3) | InMemory 形式でレイヤーのクローンを作成します。 |
-| [construct_feature()](#construct_feature__4) | このレイヤーの属性コレクションと一致する属性を持つ新しいフィーチャーを作成します（ただしレイヤーには追加しません）。<br/>            フィーチャーのデータ設定が完了したら、[VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) を使用してフィーチャーをレイヤーに追加してください。 |
+| [add(feature)](#add_feature_1) | レイヤーに新しいフィーチャーを追加します。これは、[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合に限ります。 |
+| [add(feature, style)](#add_feature_style_2) | 指定されたスタイルで新しいフィーチャーをレイヤーに追加します。これは、[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合に限ります。 |
+| [as_in_memory()](#as_in_memory__3) | レイヤーのクローンをインメモリ形式で作成します。 |
+| [construct_feature()](#construct_feature__4) | （レイヤーには追加せずに）このレイヤーの属性コレクションと一致する属性を持つ新しいフィーチャーを作成します。<br/>            フィーチャーのデータ設定が完了したら、[VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) を使用してフィーチャーをレイヤーに追加してください。 |
 | [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | レイヤーを別の形式に変換します。 |
 | [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | レイヤーを別の形式に変換します。 |
 | [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | レイヤーを別の形式に変換します。 |
 | [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | レイヤーを別の形式に変換します。 |
 | [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | 他の [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の属性をこのレイヤーにコピーします。 |
 | [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | 他の [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の属性をこのレイヤーにコピーします。 |
-| [create(path, driver)](#create_path_driver_11) | レイヤーを作成し、新しいフィーチャーの追加のために開きます。 |
-| [create(path, driver)](#create_path_driver_12) | レイヤーを作成し、新しいフィーチャーの追加のために開きます。 |
-| [create(path, driver, options)](#create_path_driver_options_13) | レイヤーを作成し、新しいフィーチャーの追加のために開きます。 |
-| [create(path, driver, options)](#create_path_driver_options_14) | レイヤーを作成し、新しいフィーチャーの追加のために開きます。 |
+| [create(path, driver)](#create_path_driver_11) | レイヤーを作成し、新しいフィーチャーを追加できるように開きます。 |
+| [create(path, driver)](#create_path_driver_12) | レイヤーを作成し、新しいフィーチャーを追加できるように開きます。 |
+| [create(path, driver, options)](#create_path_driver_options_13) | レイヤーを作成し、新しいフィーチャーを追加できるように開きます。 |
+| [create(path, driver, options)](#create_path_driver_options_14) | レイヤーを作成し、新しいフィーチャーを追加できるように開きます。 |
 | [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_15) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_16) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | レイヤーを作成し、追加書き込みのために開きます。 |
@@ -52,7 +52,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
 | [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | ジオメトリでレイヤーを現在のレイヤーと交差させます。 |
 | [join(layer, options)](#join_layer_options_21) | レイヤーを現在のレイヤーに結合します。 |
 | [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | ジオメトリでレイヤーを現在のレイヤーに結合します。 |
-| [nearest_to(point)](#nearest_to_point_23) | 指定されたポイントに最も近いフィーチャーを取得します。 |
+| [nearest_to(point)](#nearest_to_point_23) | 指定された点に最も近いフィーチャーを取得します。 |
 | [nearest_to(x, y)](#nearest_to_x_y_24) | 指定された座標に最も近いフィーチャーを取得します。 |
 | [open(path, driver)](#open_path_driver_25) | レイヤーを読み取り用に開きます。 |
 | [open(path, driver)](#open_path_driver_26) | レイヤーを読み取り用に開きます。 |
@@ -65,10 +65,10 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_33) | フィーチャーシーケンスをレイヤーに保存します。 |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_34) | フィーチャーシーケンスをレイヤーに保存します。 |
 | [split_to()](#split_to__35) | ジオメトリタイプでフィーチャーを分割します。 |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | 属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。 |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | 属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。 |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | 空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry) や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。 |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | 空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry) や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。 |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | 属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。 |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | 属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。 |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | 空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。 |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | 空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。 |
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | 属性値が指定された値と等しいフィーチャーを選択します。 |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | 属性値が指定された値より大きいフィーチャーを選択します。 |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | 属性値が指定された値以上のフィーチャーを選択します。 |
@@ -91,7 +91,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
  add(feature) 
 ```
 
-レイヤーに新しいフィーチャーを追加します（[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合）。
+レイヤーに新しいフィーチャーを追加します。これは、[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合に限ります。
 
 **Parameters:**
 
@@ -106,14 +106,14 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
  add(feature, style) 
 ```
 
-指定されたスタイルで新しいフィーチャーをレイヤーに追加します（[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合）。
+指定されたスタイルで新しいフィーチャーをレイヤーに追加します。これは、[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) の [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) がサポートしている場合に限ります。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | 追加するフィーチャ。 |
-| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | フィーチャのスタイル。欠落したスタイルを示すには <see langword="null" /> を使用します。 |
+| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | フィーチャのスタイル。欠落したスタイルを示すには <see langword=\"null\" /> を使用します。 |
 
 ### Method: as_in_memory() {#as_in_memory__3}
 
@@ -122,13 +122,13 @@ url: /ja/python-net/aspose.gis.formats.kml/kmllayer/
  as_in_memory() 
 ```
 
-InMemory 形式でレイヤーのクローンを作成します。
+レイヤーのクローンをインメモリ形式で作成します。
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | インメモリレイヤー。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | InMemory レイヤー。 |
 
 
 ### Method: construct_feature() {#construct_feature__4}
@@ -138,7 +138,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  construct_feature() 
 ```
 
-このレイヤーの属性コレクションと一致する属性を持つ新しいフィーチャーを作成します（ただしレイヤーには追加しません）。<br/>            フィーチャーのデータ設定が完了したら、[VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) を使用してフィーチャーをレイヤーに追加してください。
+（レイヤーには追加せずに）このレイヤーの属性コレクションと一致する属性を持つ新しいフィーチャーを作成します。<br/>            フィーチャーのデータ設定が完了したら、[VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) を使用してフィーチャーをレイヤーに追加してください。
 
 **Returns**
 
@@ -259,7 +259,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  create(path, driver) 
 ```
 
-レイヤーを作成し、新しいフィーチャーの追加のために開きます。
+レイヤーを作成し、新しいフィーチャーを追加できるように開きます。
 
 **Parameters:**
 
@@ -282,7 +282,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  create(path, driver) 
 ```
 
-レイヤーを作成し、新しいフィーチャーの追加のために開きます。
+レイヤーを作成し、新しいフィーチャーを追加できるように開きます。
 
 **Parameters:**
 
@@ -305,7 +305,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  create(path, driver, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャーの追加のために開きます。
+レイヤーを作成し、新しいフィーチャーを追加できるように開きます。
 
 **Parameters:**
 
@@ -329,7 +329,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  create(path, driver, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャーの追加のために開きます。
+レイヤーを作成し、新しいフィーチャーを追加できるように開きます。
 
 **Parameters:**
 
@@ -368,7 +368,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create(path, driver, options, spatial_reference_system)  [static] {#create_path_driver_options_spatial_reference_system_16}
@@ -393,7 +393,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create(path, driver, spatial_reference_system)  [static] {#create_path_driver_spatial_reference_system_17}
@@ -417,7 +417,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create(path, driver, spatial_reference_system)  [static] {#create_path_driver_spatial_reference_system_18}
@@ -441,7 +441,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: get_extent() {#get_extent__19}
@@ -479,7 +479,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 2つのレイヤーの交差結果としての新しいレイヤー。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 2つのレイヤーを交差させた結果の新しいレイヤー。 |
 
 
 ### Method: join(layer, options) {#join_layer_options_21}
@@ -502,7 +502,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 2つのレイヤーを結合した結果としての新しいレイヤー。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 2つのレイヤーを結合した結果の新しいレイヤー。 |
 
 
 ### Method: join_by_geometry(layer, options) {#join_by_geometry_layer_options_22}
@@ -525,7 +525,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 2つのレイヤーを結合した結果としての新しいレイヤー。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 2つのレイヤーを結合した結果の新しいレイヤー。 |
 
 
 ### Method: nearest_to(point) {#nearest_to_point_23}
@@ -535,7 +535,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  nearest_to(point) 
 ```
 
-指定されたポイントに最も近いフィーチャーを取得します。
+指定された点に最も近いフィーチャーを取得します。
 
 **Parameters:**
 
@@ -777,7 +777,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | 同じジオメトリタイプを持つレイヤー。 |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | 同じジオメトリタイプのレイヤー。 |
 
 
 ### Method: use_attributes_index(index_path, attribute_name, force_rebuild) {#use_attributes_index_index_path_attribute_name_force_rebuild_36}
@@ -787,7 +787,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。
+属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。
 
 **Parameters:**
 
@@ -804,7 +804,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。
+属性インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。
 
 **Parameters:**
 
@@ -821,7 +821,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry) や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。
+空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。
 
 **Parameters:**
 
@@ -837,7 +837,7 @@ InMemory 形式でレイヤーのクローンを作成します。
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry) や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。インデックスの再作成を強制するには <paramref name="forceRebuild" /> を使用してください。
+空間インデックスをロードして、Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            や Aspose.Gis.VectorLayer.NearestTo(float,float) のようなフィルタメソッドで属性値によるフィルタリングを高速化します。<br/>            インデックスが存在しない場合は最初に作成します。<paramref name=\"forceRebuild\" /> を使用してインデックスの再作成を強制します。
 
 **Parameters:**
 
@@ -928,7 +928,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | フィルター範囲。 |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | フィルタ範囲。 |
 
 **Returns**
 
@@ -950,7 +950,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | ジオメトリをフィルタリング。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | ジオメトリをフィルタ。 |
 
 **Returns**
 
@@ -972,13 +972,13 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャのシーケンス。 |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャシーケンス。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャシーケンス内のすべてのジオメトリのユニオンと交差するフィーチャ。 |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャシーケンス内のすべてのジオメトリの合成と交差するフィーチャ。 |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_46}
@@ -1067,7 +1067,7 @@ InMemory 形式でレイヤーのクローンを作成します。
 
 | 型 | 説明 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 属性値が設定されているフィーチャ。 |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 属性値が設定されたフィーチャ。 |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_50}

@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.common.formats.dbase/dbasefield/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [DBaseField()](#DBaseField__1) | DBaseField クラスの新しいインスタンスを初期化します |
 | [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | DBaseField クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 小数 | int | r |  |
 | 長さ | int | r |  |
 | 名前 | string | r |  |
 | オフセット | int | r |  |
-| 型 | char | r |  |
+| 型 | 文字 | r |  |
 
 
 ### Constructor: DBaseField() {#DBaseField__1}
@@ -51,7 +51,7 @@ DBaseField クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 型 | char |  |
+| 型 | 文字 |  |
 | 長さ | int |  |
 | 小数 | int |  |
 | オフセット | int |  |

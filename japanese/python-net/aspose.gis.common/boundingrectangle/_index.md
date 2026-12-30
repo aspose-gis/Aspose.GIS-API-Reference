@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common/boundingrectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [BoundingRectangle()](#BoundingRectangle__1) | BoundingRectangle クラスの新しいインスタンスを初期化します |
 | [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | BoundingRectangle クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 面積 | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -28,12 +28,12 @@ url: /ja/python-net/aspose.gis.common/boundingrectangle/
 | max_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | width | double | r |  |
-| x_max | double | 読み/書き |  |
-| x_min | double | 読み/書き |  |
-| y_max | double | 読み/書き |  |
-| y_min | double | 読み/書き |  |
+| x_max | double | r/w |  |
+| x_min | double | r/w |  |
+| y_max | double | r/w |  |
+| y_min | double | r/w |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | 現在のインスタンスのコピーである新しいオブジェクトを作成します。 |
 | [contains(c)](#contains_c_2) |    |

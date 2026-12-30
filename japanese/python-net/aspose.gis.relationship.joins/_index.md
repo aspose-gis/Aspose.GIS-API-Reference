@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.relationship.joins/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | レイヤー結合のオプションです。 |
 | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | レイヤー結合のオプションです。 |

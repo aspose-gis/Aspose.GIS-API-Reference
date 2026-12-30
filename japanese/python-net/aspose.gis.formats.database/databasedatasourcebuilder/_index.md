@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | DatabaseDataSourceBuilder クラスの新しいインスタンスを初期化します |
+| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | DatabaseDataSourceBuilder クラスの新しいインスタンスを初期化します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [from_query(query)](#from_query_query_1) | カスタムデータベースクエリ用にデータソースを構成します。 |
 
@@ -30,7 +30,7 @@ url: /ja/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
  DatabaseDataSourceBuilder() 
 ```
 
-DatabaseDataSourceBuilder クラスの新しいインスタンスを初期化します
+DatabaseDataSourceBuilder クラスの新しいインスタンスを初期化します。
 
 ### Method: from_query(query) {#from_query_query_1}
 

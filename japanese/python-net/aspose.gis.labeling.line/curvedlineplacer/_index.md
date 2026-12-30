@@ -16,11 +16,11 @@ url: /ja/python-net/aspose.gis.labeling.line/curvedlineplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | CurvedLinePlacer クラスの新しいインスタンスを初期化します |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | accumulate_candidates(candidates, line) |  |
 

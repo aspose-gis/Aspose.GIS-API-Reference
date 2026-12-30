@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.indexing.rtree/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [RTree](/psd/python-net/aspose.gis.indexing.rtree/rtree/) |  |
 | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions/) |  |

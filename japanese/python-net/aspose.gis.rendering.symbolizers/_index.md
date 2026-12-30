@@ -9,24 +9,24 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [GeometryGenerator](/psd/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/) | レンダリング前にフィーチャのジオメトリを変更するためにシンボライザーを装飾します。 |
-| [LayeredSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/) | 複数のシンボライザーをレンダリングするシンボライザーです。 |
+| [LayeredSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/) | 複数の他のシンボライザーをレンダリングするシンボライザーです。 |
 | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) | マーカークラスタシンボライザーです。 |
 | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) | マーカーラインシンボライザーです。 |
 | [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) | マーカーパターン塗りつぶしシンボライザーです。 |
-| [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | ジオメトリタイプに応じて、適切なシンボライザーをフィーチャのジオメトリに適用します。 |
-| [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) | <c>NullSymbolizer</c> は何も描画せず、適用されたジオメトリのレンダリングを実質的にスキップします。 |
+| [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | ジオメトリタイプに応じて、フィーチャジオメトリに適切なシンボライザーを適用します。 |
+| [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) | この <c>NullSymbolizer</c> は何も描画せず、適用されたジオメトリのレンダリングを実質的にスキップします。 |
 | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) | このシンボライザーは提供されたラスタ画像をレンダリングします。 |
 | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule/) | [RuleBasedSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) 用のユーザー定義ルールです。 |
-| [RuleBasedSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) | ユーザー定義ルールに従って、シンボライザーをフィーチャジオメトリに適用します。 |
+| [RuleBasedSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) | ユーザー定義ルールに従って、フィーチャジオメトリにシンボライザーを適用します。 |
 | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) | シンプルなポリゴンシンボライザーです。 |
 | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) | シンプルなラインシンボライザーです。 |
 | [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) | シンプルなポイントシンボライザーです。 |
 | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | ベクターフィーチャをレンダリングするシンボライザーの抽象ルートクラスです。 |
 ## **Enumerations**
-| **列挙** | **説明** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | 水平方向に揃える側を指定します。 |
 | [MarkerShapeType](/psd/python-net/aspose.gis.rendering.symbolizers/markershapetype/) | マーカーのシェイプタイプです。 |

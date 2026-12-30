@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.formats.worldfile/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | ワールドファイルを使用したラスタ形式のドライバーです。 |
+| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | ワールドファイルを使用したラスタ形式用ドライバー |

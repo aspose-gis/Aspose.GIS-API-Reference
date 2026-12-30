@@ -16,9 +16,9 @@ url: /ja/python-net/aspose.gis.formats.postgis/postgisdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | データソース [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) の構成プロセスの開始を許可し、以降の作業に使用できるようにします。 |
+| [from_definition(table_name)](#from_definition_table_name_1) | データソース [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) の構成プロセスの開始を可能にし、以降の作業で使用できるようにします。 |
 | [from_query(query)](#from_query_query_2) | カスタムデータベースクエリ用にデータソースを構成します。 |
 
 
@@ -29,7 +29,7 @@ url: /ja/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-データソース [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) の構成プロセスの開始を許可し、以降の作業に使用できるようにします。
+データソース [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) の構成プロセスの開始を可能にし、以降の作業で使用できるようにします。
 
 **Parameters:**
 

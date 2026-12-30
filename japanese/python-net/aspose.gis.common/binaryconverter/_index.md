@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common/binaryconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | big_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 | little_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_bytes(value)](#get_bytes_value_1) |    |
 | [get_bytes(value)](#get_bytes_value_2) |    |
@@ -145,7 +145,7 @@ url: /ja/python-net/aspose.gis.common/binaryconverter/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 値 | char |  |
+| 値 | 文字 |  |
 
 **Returns**
 
@@ -307,7 +307,7 @@ url: /ja/python-net/aspose.gis.common/binaryconverter/
 
 | 型 | 説明 |
 | :- | :- |
-| char |  |
+| 文字 |  |
 
 
 ### Method: to_double(value, start_index) {#to_double_value_start_index_13}

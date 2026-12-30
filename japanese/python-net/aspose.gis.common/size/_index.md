@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.common/size/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Size()](#Size__1) | Size クラスの新しいインスタンスを初期化します。 |
 | [Size(width, height)](#Size_width_height_2) | Size クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 高さ | double | r |  |
 | width | double | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [to_coordinate()](#to_coordinate__1) |    |
 

@@ -1,5 +1,5 @@
 ---
-title: "BrushStyle 列挙体"
+title: "BrushStyle 列挙型"
 type: docs
 weight: 210
 url: /ja/python-net/aspose.gis.painting/brushstyle/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.painting/brushstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | BACKWARD_DIAGONAL_HATCH |  |
 | CROSS_HATCH |  |

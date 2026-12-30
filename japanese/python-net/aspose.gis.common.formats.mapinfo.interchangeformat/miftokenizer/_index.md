@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MifTokenizer(path)](#MifTokenizer_path_1) | MifTokenizer クラスの新しいインスタンスを初期化します。 |
 | [MifTokenizer(path)](#MifTokenizer_path_2) | MifTokenizer クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| エンコーディング | System.Text.Encoding | 読み/書き |  |
+| エンコーディング | System.Text.Encoding | r/w |  |
 | line_number | long | r |  |
 | 位置 | long | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [peek_token()](#peek_token__1) |    |
 | [read_char(description)](#read_char_description_2) |    |
@@ -104,7 +104,7 @@ MifTokenizer クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| char |  |
+| 文字 |  |
 
 
 ### Method: read_double(description) {#read_double_description_3}

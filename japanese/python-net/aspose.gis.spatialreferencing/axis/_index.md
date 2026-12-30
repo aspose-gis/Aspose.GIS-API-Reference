@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.spatialreferencing/axis/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Axis(name, direction)](#Axis_name_direction_1) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | この軸の方向。 |
-| is_east_west_axis | bool | r | 軸の方向が東または西かどうかを検出します。 |
-| is_north_south_axis | bool | r | 軸の方向が北または南かどうかを検出します。 |
-| is_other_axis | bool | r | この軸の方向がその他かどうかを検出します。 |
-| is_up_down_axis | bool | r | 軸の方向が上または下かどうかを検出します。 |
+| is_east_west_axis | bool | r | 軸の方向が東または西かを検出します。 |
+| is_north_south_axis | bool | r | 軸の方向が北または南かを検出します。 |
+| is_other_axis | bool | r | この軸の方向がその他かを検出します。 |
+| is_up_down_axis | bool | r | 軸の方向が上または下かを検出します。 |
 | 名前 | string | r | この軸の名前。 |
 
 

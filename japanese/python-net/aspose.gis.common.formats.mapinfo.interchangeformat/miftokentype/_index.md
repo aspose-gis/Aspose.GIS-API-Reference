@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| CLOSE |  |
-| COMMA |  |
+| 閉じる |  |
+| コンマ |  |
 | EOF |  |
-| KEYWORD |  |
-| NEWLINE |  |
+| キーワード |  |
+| 改行 |  |
 | NUMBER |  |
 | 開く |  |
-| 文字列 |  |
+| STRING |  |

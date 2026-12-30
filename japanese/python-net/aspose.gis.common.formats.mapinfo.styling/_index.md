@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [Brush](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/brush/) |  |
 | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color/) |  |

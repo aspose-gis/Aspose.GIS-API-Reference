@@ -16,7 +16,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | MidReader クラスの新しいインスタンスを初期化します |
 | [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | MidReader クラスの新しいインスタンスを初期化します |
@@ -36,7 +36,7 @@ MidReader クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | path | string |  |
-| separator | char |  |
+| separator | 文字 |  |
 | エンコーディング | System.Text.Encoding |  |
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_2}
@@ -53,6 +53,6 @@ MidReader クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| separator | char |  |
+| separator | 文字 |  |
 | エンコーディング | System.Text.Encoding |  |
 

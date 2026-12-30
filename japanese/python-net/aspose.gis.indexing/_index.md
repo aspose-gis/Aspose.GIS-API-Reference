@@ -9,10 +9,10 @@ url: /ja/python-net/aspose.gis.indexing/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [IndexingException](/psd/python-net/aspose.gis.indexing/indexingexception/) |  |
 ## **Enumerations**
-| **列挙** | **説明** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [ValuesFilterType](/psd/python-net/aspose.gis.indexing/valuesfiltertype/) |  |

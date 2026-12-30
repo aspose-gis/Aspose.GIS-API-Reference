@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.painting/paintenginestate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [PaintEngineState()](#PaintEngineState__1) | PaintEngineState クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| フォント | System.Drawing.Font | 読み/書き |  |
+| フォント | System.Drawing.Font | r/w |  |
 | is_brush_dirty | bool | r |  |
 | is_dirty | bool | r |  |
 | is_font_dirty | bool | r |  |
@@ -30,7 +30,7 @@ url: /ja/python-net/aspose.gis.painting/paintenginestate/
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r/w |    |
 | transformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |

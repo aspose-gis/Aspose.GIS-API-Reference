@@ -14,25 +14,25 @@ url: /ja/python-net/aspose.gis.rendering/measurement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Measurement()](#Measurement__1) | Measurement クラスの新しいインスタンスを初期化します |
 | [Measurement(value, unit)](#Measurement_value_unit_2) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | 測定単位です。 |
-| 値 | double | r | 測定の長さを示す数値です。 |
+| 値 | double | r | 測定の長さを示す数値。 |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | 長さがゼロの測定です。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [inches(value)](#inches_value_1) | 長さをインチで表す <c>Measurement</c> の新しいインスタンスを返します。 |
-| [map_units(value)](#map_units_value_2) | 長さをマップの空間参照単位で表す <c>Measurement</c> の新しいインスタンスを返します。 |
-| [meters_on_earth(value)](#meters_on_earth_value_3) | 地球上のメートルで長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
-| [millimeters(value)](#millimeters_value_4) | 長さをミリメートルで表す <c>Measurement</c> の新しいインスタンスを返します。 |
-| [pixels(value)](#pixels_value_5) | 長さをピクセルで表す <c>Measurement</c> の新しいインスタンスを返します。 |
-| [points(value)](#points_value_6) | 長さをポイントで表す <c>Measurement</c> の新しいインスタンスを返します。 |
+| [inches(value)](#inches_value_1) | インチでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
+| [map_units(value)](#map_units_value_2) | マップの空間参照単位での長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
+| [meters_on_earth(value)](#meters_on_earth_value_3) | 地球上のメートルでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
+| [millimeters(value)](#millimeters_value_4) | ミリメートルでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
+| [pixels(value)](#pixels_value_5) | ピクセルでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
+| [points(value)](#points_value_6) | ポイントでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。 |
 
 
 ### Constructor: Measurement() {#Measurement__1}
@@ -57,7 +57,7 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 値 | double | 測定の長さを示す数値です。 |
+| 値 | double | 測定の長さを示す数値。 |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | 測定単位です。 |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -67,7 +67,7 @@ Measurement クラスの新しいインスタンスを初期化します
  inches(value) 
 ```
 
-長さをインチで表す <c>Measurement</c> の新しいインスタンスを返します。
+インチでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> クラスの新しいインスタンスです。 |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | 新しい <c>Measurement</c> クラスのインスタンス。 |
 
 
 ### Method: map_units(value)  [static] {#map_units_value_2}
@@ -89,7 +89,7 @@ Measurement クラスの新しいインスタンスを初期化します
  map_units(value) 
 ```
 
-長さをマップの空間参照単位で表す <c>Measurement</c> の新しいインスタンスを返します。
+マップの空間参照単位での長さを表す <c>Measurement</c> の新しいインスタンスを返します。
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> クラスの新しいインスタンスです。 |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | 新しい <c>Measurement</c> クラスのインスタンス。 |
 
 
 ### Method: meters_on_earth(value)  [static] {#meters_on_earth_value_3}
@@ -111,7 +111,7 @@ Measurement クラスの新しいインスタンスを初期化します
  meters_on_earth(value) 
 ```
 
-地球上のメートルで長さを表す <c>Measurement</c> の新しいインスタンスを返します。
+地球上のメートルでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> クラスの新しいインスタンスです。 |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | 新しい <c>Measurement</c> クラスのインスタンス。 |
 
 
 ### Method: millimeters(value)  [static] {#millimeters_value_4}
@@ -133,7 +133,7 @@ Measurement クラスの新しいインスタンスを初期化します
  millimeters(value) 
 ```
 
-長さをミリメートルで表す <c>Measurement</c> の新しいインスタンスを返します。
+ミリメートルでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> クラスの新しいインスタンスです。 |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | 新しい <c>Measurement</c> クラスのインスタンス。 |
 
 
 ### Method: pixels(value)  [static] {#pixels_value_5}
@@ -155,7 +155,7 @@ Measurement クラスの新しいインスタンスを初期化します
  pixels(value) 
 ```
 
-長さをピクセルで表す <c>Measurement</c> の新しいインスタンスを返します。
+ピクセルでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。
 
 **Parameters:**
 
@@ -167,7 +167,7 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> クラスの新しいインスタンスです。 |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | 新しい <c>Measurement</c> クラスのインスタンス。 |
 
 
 ### Method: points(value)  [static] {#points_value_6}
@@ -177,7 +177,7 @@ Measurement クラスの新しいインスタンスを初期化します
  points(value) 
 ```
 
-長さをポイントで表す <c>Measurement</c> の新しいインスタンスを返します。
+ポイントでの長さを表す <c>Measurement</c> の新しいインスタンスを返します。
 
 **Parameters:**
 
@@ -189,6 +189,6 @@ Measurement クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> クラスの新しいインスタンスです。 |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | 新しい <c>Measurement</c> クラスのインスタンス。 |
 
 

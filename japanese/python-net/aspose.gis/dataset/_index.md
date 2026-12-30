@@ -14,24 +14,24 @@ url: /ja/python-net/aspose.gis/dataset/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_layers | bool | r | このデータセットがベクターレイヤーを作成できるかどうかを示す値を取得します。 |
 | can_remove_layers | bool | r | このデータセットがベクターレイヤーを削除できるかどうかを示す値を取得します。 |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | このデータセットをインスタンス化した [Dataset.driver](/psd/python-net/aspose.gis/dataset/) を取得します。 |
 | layers_count | int | r | このデータセット内のレイヤー数を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(path, driver)](#create_path_driver_1) | データセットを作成します。 |
 | [create(path, driver)](#create_path_driver_2) | データセットを作成します。 |
 | [create(path, driver, options)](#create_path_driver_options_3) | データセットを作成します。 |
 | [create(path, driver, options)](#create_path_driver_options_4) | データセットを作成します。 |
-| [create_layer()](#create_layer__5) | 新しいベクターレイヤーを作成し、追加用に開きます。 |
-| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | 指定された名前で新しいベクターレイヤーを作成し、追加用に開きます。 |
-| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | 指定された名前で新しいベクターレイヤーを作成し、追加用に開きます。 |
-| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | 新しいベクターレイヤーを作成し、追加用に開きます。 |
-| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | 新しいベクターレイヤーを作成し、追加用に開きます。 |
+| [create_layer()](#create_layer__5) | 新しいベクターレイヤーを作成し、追加書き込み用に開きます。 |
+| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | 指定された名前で新しいベクターレイヤーを作成し、追加書き込み用に開きます。 |
+| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | 指定された名前で新しいベクターレイヤーを作成し、追加書き込み用に開きます。 |
+| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | 新しいベクターレイヤーを作成し、追加書き込み用に開きます。 |
+| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | 新しいベクターレイヤーを作成し、追加書き込み用に開きます。 |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | 指定された名前のレイヤーを編集用に開きます。 |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | 指定された名前のレイヤーを編集用に開きます。 |
 | [get_layer_name(index)](#get_layer_name_index_12) | 指定されたインデックスのレイヤー名を取得します。 |
@@ -67,7 +67,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_2}
@@ -90,7 +90,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_3}
@@ -114,7 +114,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_4}
@@ -138,7 +138,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -148,13 +148,13 @@ url: /ja/python-net/aspose.gis/dataset/
  create_layer() 
 ```
 
-新しいベクターレイヤーを作成し、追加用に開きます。
+新しいベクターレイヤーを作成し、追加書き込み用に開きます。
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)です。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)。 |
 
 
 ### Method: create_layer(name, options, spatial_reference_system) {#create_layer_name_options_spatial_reference_system_6}
@@ -164,21 +164,21 @@ url: /ja/python-net/aspose.gis/dataset/
  create_layer(name, options, spatial_reference_system) 
 ```
 
-指定された名前で新しいベクターレイヤーを作成し、追加用に開きます。
+指定された名前で新しいベクターレイヤーを作成し、追加書き込み用に開きます。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string | レイヤーの名前。 |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | オープンオプション。 |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 開くオプション。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 新しいレイヤーの空間参照系。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)です。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)。 |
 
 
 ### Method: create_layer(name, spatial_reference_system) {#create_layer_name_spatial_reference_system_7}
@@ -188,7 +188,7 @@ url: /ja/python-net/aspose.gis/dataset/
  create_layer(name, spatial_reference_system) 
 ```
 
-指定された名前で新しいベクターレイヤーを作成し、追加用に開きます。
+指定された名前で新しいベクターレイヤーを作成し、追加書き込み用に開きます。
 
 **Parameters:**
 
@@ -201,7 +201,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)です。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)。 |
 
 
 ### Method: create_layer(options, spatial_reference_system) {#create_layer_options_spatial_reference_system_8}
@@ -211,20 +211,20 @@ url: /ja/python-net/aspose.gis/dataset/
  create_layer(options, spatial_reference_system) 
 ```
 
-新しいベクターレイヤーを作成し、追加用に開きます。
+新しいベクターレイヤーを作成し、追加書き込み用に開きます。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | オープンオプション。 |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 開くオプション。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 新しいレイヤーの空間参照系。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)です。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)。 |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_9}
@@ -234,7 +234,7 @@ url: /ja/python-net/aspose.gis/dataset/
  create_layer(spatial_reference_system) 
 ```
 
-新しいベクターレイヤーを作成し、追加用に開きます。
+新しいベクターレイヤーを作成し、追加書き込み用に開きます。
 
 **Parameters:**
 
@@ -246,7 +246,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)です。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 書き込み用に開かれた [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)。 |
 
 
 ### Method: edit_layer(name, options, spatial_reference_system) {#edit_layer_name_options_spatial_reference_system_10}
@@ -263,14 +263,14 @@ url: /ja/python-net/aspose.gis/dataset/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string | 編集するレイヤーの名前。 |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | オープンオプション。 |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 開くオプション。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 新しいジオメトリの空間参照系。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 編集用に開かれたレイヤーです。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 編集用に開かれたレイヤー。 |
 
 
 ### Method: edit_layer_at(index, options, spatial_reference_system) {#edit_layer_at_index_options_spatial_reference_system_11}
@@ -287,14 +287,14 @@ url: /ja/python-net/aspose.gis/dataset/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | index | int | 編集するレイヤーのインデックス。 |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | オープンオプション。 |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 開くオプション。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 新しいジオメトリの空間参照系。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 編集用に開かれたレイヤーです。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 編集用に開かれたレイヤー。 |
 
 
 ### Method: get_layer_name(index) {#get_layer_name_index_12}
@@ -361,7 +361,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_15}
@@ -384,7 +384,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_16}
@@ -408,7 +408,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_17}
@@ -432,7 +432,7 @@ url: /ja/python-net/aspose.gis/dataset/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_layer(name, options) {#open_layer_name_options_18}
@@ -449,13 +449,13 @@ url: /ja/python-net/aspose.gis/dataset/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string | 開くレイヤーの名前。 |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | オープンオプション。 |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 開くオプション。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 読み取り用に開かれたレイヤーです。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 読み取り用に開かれたレイヤー。 |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_19}
@@ -472,13 +472,13 @@ url: /ja/python-net/aspose.gis/dataset/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | index | int | 開くレイヤーのインデックス。 |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | オープンオプション。 |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 開くオプション。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 読み取り用に開かれたレイヤーです。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 読み取り用に開かれたレイヤー。 |
 
 
 ### Method: remove_layer(name) {#remove_layer_name_20}

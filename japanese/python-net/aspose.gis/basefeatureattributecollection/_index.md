@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis/basefeatureattributecollection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r | [Feature](/psd/python-net/aspose.gis/feature/) の属性数を取得します。 |
-| is_locked | bool | r | この属性コレクションがロックされているかどうかを示す値を取得します。 |
+| count | int | r | 属性の数を取得します（[Feature](/psd/python-net/aspose.gis/feature/)）。 |
+| is_locked | bool | r | 属性コレクションがロックされているかどうかを示す値を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | コレクションに属性を追加します。 |
-| [contains(name)](#contains_name_2) | 属性コレクションが指定された名前の属性を含んでいるかどうかを判定します。 |
+| [contains(name)](#contains_name_2) | 属性コレクションが指定された名前の属性を含むかどうかを判断します。 |
 | [index_of(name)](#index_of_name_3) | 属性を検索し、そのゼロベースインデックスを返します。 |
-| lock() | この属性コレクションをロックし、以降の変更を防止します。 |
+| lock() | この属性コレクションをロックし、さらに変更できないようにします。 |
 | [remove(index)](#remove_index_4) | コレクションから属性を削除します。 |
 | [remove(name)](#remove_name_5) | コレクションから属性を削除します。 |
 
@@ -51,7 +51,7 @@ url: /ja/python-net/aspose.gis/basefeatureattributecollection/
  contains(name) 
 ```
 
-属性コレクションが指定された名前の属性を含んでいるかどうかを判定します。
+属性コレクションが指定された名前の属性を含むかどうかを判断します。
 
 **Parameters:**
 
@@ -63,7 +63,7 @@ url: /ja/python-net/aspose.gis/basefeatureattributecollection/
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 属性コレクションが指定された名前の属性を含む場合は <see langword="true" />、それ以外の場合は <see langword="false" />。 |
+| bool | <see langword="true" /> 属性コレクションが指定された名前の属性を含む場合; それ以外の場合は <see langword="false" />。 |
 
 
 ### Method: index_of(name) {#index_of_name_3}
@@ -85,7 +85,7 @@ url: /ja/python-net/aspose.gis/basefeatureattributecollection/
 
 | 型 | 説明 |
 | :- | :- |
-| int | 属性がコレクション内に見つかった場合のゼロベースインデックス。見つからない場合は –1。 |
+| int | 属性が見つかった場合のコレクション内のゼロベースインデックス。見つからない場合は –1。 |
 
 
 ### Method: remove(index) {#remove_index_4}

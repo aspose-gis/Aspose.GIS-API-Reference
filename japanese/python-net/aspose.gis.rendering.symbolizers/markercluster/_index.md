@@ -16,16 +16,16 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/markercluster/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MarkerCluster(distance)](#MarkerCluster_distance_1) | 新しい [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) クラスのインスタンスを初期化します。 |
 | [MarkerCluster(other)](#MarkerCluster_other_2) | 新しい [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) クラスのインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | クラスタ中心のマーカーシンボライザを指定します。 |
-| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | 入れ子になったクラスタポイントのマーカーシンボライザを指定します。デフォルトは [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) です。 |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリの描画を実質的にスキップします。 |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | クラスタ中心のマーカーシンボライザーを指定します。 |
+| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | 入れ子になったクラスタポイントのマーカーシンボライザーを指定します。デフォルトは [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) です。 |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリのレンダリングを実質的にスキップします。 |
 
 
 ### Constructor: MarkerCluster(distance) {#MarkerCluster_distance_1}

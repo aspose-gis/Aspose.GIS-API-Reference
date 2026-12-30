@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [LayersMapBuilder()](#LayersMapBuilder__1) | LayersMapBuilder クラスの新しいインスタンスを初期化します |
 

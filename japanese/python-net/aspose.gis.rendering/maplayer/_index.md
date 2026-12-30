@@ -14,8 +14,8 @@ url: /ja/python-net/aspose.gis.rendering/maplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 不透明度 | double | 読み/書き | レイヤーの不透明度です。 |
+| opacity | double | r/w | レイヤーの不透明度。 |
 
 

@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | GeographicSpatialReferenceSystemParameters クラスの新しいインスタンスを初期化します |
+| [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | GeographicSpatialReferenceSystemParameters クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | この SRS で使用される単位。デフォルトは [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/) です。 |
 | axises_order | [GeographicAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder) | r/w | 軸の順序。デフォルトは [GeographicAxisesOrder.LONGITUDE_LATITUDE](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder/) です。 |
-| datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | 地理的 SRS の基準。デフォルトは [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/) です。 |
+| datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | 地理的 SRS の測地系。デフォルトは [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/) です。 |
 | latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | 緯度を表す軸。デフォルトは北方向の軸です。 |
 | longitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | 経度を表す軸。デフォルトは東方向の軸です。 |
-| 名前 | string | 読み/書き | 地理的 SRS の名前。デフォルトは "Unnamed" です。 |
+| 名前 | string | r/w | 地理的 SRS の名前。デフォルトは "Unnamed" です。 |
 | prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | この SRS の本初子午線。デフォルトは [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/) です。 |
 
 
@@ -36,5 +36,5 @@ url: /ja/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
  GeographicSpatialReferenceSystemParameters() 
 ```
 
-GeographicSpatialReferenceSystemParameters クラスの新しいインスタンスを初期化します
+GeographicSpatialReferenceSystemParameters クラスの新しいインスタンスを初期化します。
 

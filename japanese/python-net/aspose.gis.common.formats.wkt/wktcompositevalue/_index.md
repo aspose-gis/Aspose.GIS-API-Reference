@@ -16,13 +16,13 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | カウント | int | r |  |
 | 名前 | string | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_composite_value(index)](#get_composite_value_index_2) |    |
@@ -404,7 +404,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | index | int |  |
-| output | float[] |  |
+| 出力 | float[] |  |
 
 **Returns**
 

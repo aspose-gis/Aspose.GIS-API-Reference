@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | GdbFieldDescription クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alias | string | 読み/書き |  |
-| default_value | object | 読み/書き |  |
+| エイリアス | string | r/w |  |
+| default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
-| is_nullable | bool | 読み/書き |  |
-| 名前 | string | 読み/書き |  |
-| width | uint | 読み/書き |  |
+| is_nullable | bool | r/w |  |
+| 名前 | string | r/w |  |
+| width | uint | r/w |  |
 
 
 ### Constructor: GdbFieldDescription(type) {#GdbFieldDescription_type_1}

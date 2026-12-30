@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.geotools.extensions/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [VectorLayerExtention](/psd/python-net/aspose.gis.geotools.extensions/vectorlayerextention/) | ベクターレイヤー拡張。 |

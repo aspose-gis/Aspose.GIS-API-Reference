@@ -14,16 +14,16 @@ url: /ja/python-net/aspose.gis.common/globoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GlobOptions()](#GlobOptions__1) | GlobOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| escape_char | char | 読み/書き |  |
-| match_case | bool | 読み/書き |  |
-| single_char | char | 読み/書き |  |
-| wild_card | char | 読み/書き |  |
+| escape_char | 文字 | r/w |  |
+| match_case | bool | r/w |  |
+| single_char | 文字 | r/w |  |
+| wild_card | 文字 | r/w |  |
 
 
 ### Constructor: GlobOptions() {#GlobOptions__1}

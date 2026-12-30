@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.formats.jpegw/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [JpegWDriver](/psd/python-net/aspose.gis.formats.jpegw/jpegwdriver/) | JpegW ラスタ用のドライバーです。 |
+| [JpegWDriver](/psd/python-net/aspose.gis.formats.jpegw/jpegwdriver/) | JpegW ラスター用ドライバーです。 |

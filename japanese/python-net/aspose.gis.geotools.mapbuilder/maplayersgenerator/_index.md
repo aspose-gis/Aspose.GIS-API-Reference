@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapLayersGenerator()](#MapLayersGenerator__1) | MapLayersGenerator クラスの新しいインスタンスを初期化します |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_list_of_layers(options)](#get_list_of_layers_options_1) | レイヤーのリストを取得します: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
 | [produce_map(options)](#produce_map_options_2) | マップを生成します。 |
@@ -52,7 +52,7 @@ MapLayersGenerator クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| System.Collections.Generic.List<VectorLayer> | 生成されたジオメトリを持つレイヤーのリストです。 |
+| System.Collections.Generic.List<VectorLayer> | 生成されたジオメトリを持つレイヤーのリスト。 |
 
 
 ### Method: produce_map(options)  [static] {#produce_map_options_2}
@@ -74,6 +74,6 @@ MapLayersGenerator クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Map](/psd/python-net/aspose.gis.rendering/map/) | 完成したマップです。 |
+| [Map](/psd/python-net/aspose.gis.rendering/map/) | 完成したマップ。 |
 
 

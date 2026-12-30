@@ -1,5 +1,5 @@
 ---
-title: "ValuesFilterType 列挙体"
+title: "ValuesFilterType 列挙型"
 type: docs
 weight: 70
 url: /ja/python-net/aspose.gis.indexing/valuesfiltertype/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.indexing/valuesfiltertype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | EQUAL |  |
 | GREATER |  |

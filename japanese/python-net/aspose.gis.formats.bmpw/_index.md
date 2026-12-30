@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.formats.bmpw/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | BmpW ラスター用のドライバーです。 |

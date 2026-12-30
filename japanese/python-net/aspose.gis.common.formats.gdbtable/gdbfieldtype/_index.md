@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | BINARY |  |
 | DATE_TIME |  |
@@ -27,5 +27,5 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
 | OBJECT_ID |  |
 | RASTER |  |
 | SHAPE |  |
-| 文字列 |  |
+| STRING |  |
 | XML |  |

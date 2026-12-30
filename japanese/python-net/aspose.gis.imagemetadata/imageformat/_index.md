@@ -1,5 +1,5 @@
 ---
-title: "ImageFormat 列挙型"
+title: "ImageFormat 列挙体"
 type: docs
 weight: 50
 url: /ja/python-net/aspose.gis.imagemetadata/imageformat/
@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.imagemetadata/imageformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| BMP | Bmp 画像形式 |
-| EMF | Emf 画像形式 |
-| EXIF | Exif 画像形式 |
-| GIF | Gif 画像形式 |
-| ICON | Icon 画像形式 |
-| JPEG | Jpeg 画像形式 |
+| BMP | Bmp 画像フォーマット |
+| EMF | Emf 画像フォーマット |
+| EXIF | Exif 画像フォーマット |
+| GIF | Gif 画像フォーマット |
+| ICON | Icon 画像フォーマット |
+| JPEG | Jpeg 画像フォーマット |
 | MEMORY_BMP | MemoryBmp 画像形式 |
 | PNG | Png 画像形式 |
 | TIFF | Tiff 画像形式 |

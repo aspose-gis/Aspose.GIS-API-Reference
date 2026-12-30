@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.epsg/compoundcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [CompoundCrsEntry()](#CompoundCrsEntry__1) | CompoundCrsEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 水平_CRS_コード | int | r |  |
+| horizontal_crs_code | int | r |  |
 | 名前 | string | r |  |
-| 垂直_CRS_コード | int | r |  |
+| vertical_crs_code | int | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, horizontal_crs_code, vertical_crs_code)](#create_name_horizontal_crs_code_vertical_crs_code_1) |    |
 
@@ -52,8 +52,8 @@ CompoundCrsEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 水平_CRS_コード | int |  |
-| 垂直_CRS_コード | int |  |
+| horizontal_crs_code | int |  |
+| vertical_crs_code | int |  |
 
 **Returns**
 

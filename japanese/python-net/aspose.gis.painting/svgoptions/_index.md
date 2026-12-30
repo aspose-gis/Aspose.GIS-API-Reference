@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.painting/svgoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [SvgOptions()](#SvgOptions__1) | SvgOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | 読み/書き |  |
-| 高さ | string | 読み/書き |  |
-| pixel_height | double | 読み/書き |  |
-| pixel_width | double | 読み/書き |  |
-| view_box | Nullable<Aspose.Gis.Common.Rectangle> | 読み/書き |  |
-| width | string | 読み/書き |  |
+| background_color | System.Drawing.Color | r/w |  |
+| 高さ | string | r/w |  |
+| pixel_height | double | r/w |  |
+| pixel_width | double | r/w |  |
+| view_box | Nullable<Aspose.Gis.Common.Rectangle> | r/w |  |
+| width | string | r/w |  |
 
 
 ### Constructor: SvgOptions() {#SvgOptions__1}

@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.geotools/linegeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [LineGeneratorOptions()](#LineGeneratorOptions__1) | デフォルトで初期フィールドを持つインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| カウント | int | 読み/書き | 作成するラインの数。 |
+| カウント | int | r/w | 作成する線の数。 |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | 生成されたセルの配置モード。 |
-| seed | int | 読み/書き | 疑似乱数列のシード値を計算するために使用される数値。 |
+| seed | int | r/w | 疑似乱数シーケンスのシード値を計算するために使用される数。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | オブジェクトを相互にクローンします。 |
 

@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.relationship.joins/joinoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [JoinOptions()](#JoinOptions__1) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | join_attribute_name | string | r/w | 結合されたレイヤーの属性名を指定します。その値は [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) に使用されます。 |
-| join_attribute_names | list[str] | 読み/書き | 結合する属性名のリストを指定します。<br/>            それが <see langword="null" /> または空の場合、結合されたレイヤーのすべての属性が結合されます。 |
-| joined_attributes_prefix | string | 読み/書き | 結合された属性名のプレフィックス文字列を指定します。デフォルトは "joined_" です。 |
+| join_attribute_names | list[str] | r/w | 結合する属性名のリストを指定します。<br/>            それが <see langword=\"null\" /> または空の場合、結合されたレイヤーのすべての属性が結合されます。 |
+| joined_attributes_prefix | string | r/w | 結合された属性名のプレフィックス文字列を指定します。デフォルトは \"joined_\" です。 |
 | target_attribute_name | string | r/w | メインレイヤーの属性名を指定します。その値は [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) に使用されます。 |
 
 

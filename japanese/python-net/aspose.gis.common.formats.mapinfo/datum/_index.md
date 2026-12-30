@@ -14,23 +14,23 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo/datum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Datum()](#Datum__1) | Datum クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ellipsoid_id | byte | 読み/書き |  |
-| has_datum_parameters | bool | 読み/書き |  |
-| id | short | 読み/書き |  |
-| prime_meridian | double | 読み/書き |  |
-| rotation_x | double | 読み/書き |  |
-| rotation_y | double | 読み/書き |  |
-| rotation_z | double | 読み/書き |  |
-| スケール | double | 読み/書き |  |
-| shift_x | double | 読み/書き |  |
-| shift_y | double | 読み/書き |  |
-| shift_z | double | 読み/書き |  |
+| ellipsoid_id | byte | r/w |  |
+| has_datum_parameters | bool | r/w |  |
+| id | short | r/w |  |
+| prime_meridian | double | r/w |  |
+| rotation_x | double | r/w |  |
+| rotation_y | double | r/w |  |
+| rotation_z | double | r/w |  |
+| スケール | double | r/w |  |
+| shift_x | double | r/w |  |
+| shift_y | double | r/w |  |
+| shift_z | double | r/w |  |
 
 
 ### Constructor: Datum() {#Datum__1}

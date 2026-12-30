@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_attribute(name, type)](#add_attribute_name_type_1) | フィーチャ属性情報を格納するフィールドの名前を設定します。 |
 | [build()](#build__2) | このメソッドは [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) の実装を取得します。 |
@@ -74,7 +74,7 @@ url: /ja/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 名前 | string | gemetry フィールドの名前。 |
+| 名前 | string | ジオメトリ フィールドの名前。 |
 
 **Returns**
 
@@ -97,7 +97,7 @@ url: /ja/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string | フィーチャを一意に識別する属性として扱われる属性。 |
-| overwrite_same_key | bool | このフラグが true に設定されている場合、レイヤーに既に存在する同じ一意識別子を持つ新しく追加されたフィーチャは、<br/>            現在のフィーチャで上書きされ、差分が見つかった場合はデータが更新されたものとして読み取られます。<br/>            それ以外の場合は例外がスローされます。 |
+| overwrite_same_key | bool | このフラグが true に設定されている場合、レイヤーに既に存在する一意の識別子と同じ識別子を持つ新しく追加されたフィーチャは、<br/>            現在のフィーチャで上書きされ、差分が見つかった場合はデータが更新されたものとして読み取られます。<br/>            それ以外の場合は例外がスローされます。 |
 
 **Returns**
 

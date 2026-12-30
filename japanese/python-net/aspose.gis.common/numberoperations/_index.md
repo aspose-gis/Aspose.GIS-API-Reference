@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | EPSILON [static] | double | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clamp(value, min, max)](#clamp_value_min_max_1) |    |
 | [degrees_to_radians(degrees)](#degrees_to_radians_degrees_2) |    |
@@ -113,9 +113,9 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| a | double |  |
+| 1つの | double |  |
 | b | double |  |
-| イプシロン | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -137,9 +137,9 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| a | double |  |
+| 1つの | double |  |
 | b | double |  |
-| イプシロン | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -161,9 +161,9 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| a | double |  |
+| 1つの | double |  |
 | b | double |  |
-| イプシロン | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -207,9 +207,9 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| a | double |  |
+| 1つの | double |  |
 | b | double |  |
-| イプシロン | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -231,9 +231,9 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| a | double |  |
+| 1つの | double |  |
 | b | double |  |
-| イプシロン | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /ja/python-net/aspose.gis.common/numberoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| ラジアンの経度 | double |  |
+| longitude_in_radians | double |  |
 | 許容誤差 | double |  |
 
 **Returns**

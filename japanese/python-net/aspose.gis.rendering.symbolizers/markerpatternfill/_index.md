@@ -16,18 +16,18 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MarkerPatternFill()](#MarkerPatternFill__1) | 新しい [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) クラスのインスタンスを初期化します。 |
 | [MarkerPatternFill(other)](#MarkerPatternFill_other_2) | 新しい [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) クラスのインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 偶数の水平行のマーカーの水平オフセットを指定します。 |
+| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 偶数の水平行におけるマーカーの水平オフセットを指定します。 |
 | horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | マーカー間の水平間隔を指定します。 |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | 塗りつぶしに使用するマーカーシンボライザを指定します。 |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリの描画を実質的にスキップします。 |
-| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 偶数の垂直行のマーカーの垂直オフセットを指定します。 |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | 塗りつぶしに使用するマーカーシンボライザーを指定します。 |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリのレンダリングを実質的にスキップします。 |
+| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 偶数の垂直行におけるマーカーの垂直オフセットを指定します。 |
 | vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | マーカー間の垂直間隔を指定します。 |
 
 

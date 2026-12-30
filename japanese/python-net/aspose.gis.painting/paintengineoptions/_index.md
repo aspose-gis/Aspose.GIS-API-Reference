@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.painting/paintengineoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [PaintEngineOptions()](#PaintEngineOptions__1) | PaintEngineOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | 読み/書き |  |
-| 高さ | int | 読み/書き |  |
-| 解像度 | int | 読み/書き |  |
-| width | int | 読み/書き |  |
+| background_color | System.Drawing.Color | r/w |  |
+| 高さ | int | r/w |  |
+| 解像度 | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | 現在のインスタンスのコピーである新しいオブジェクトを作成します。 |
 

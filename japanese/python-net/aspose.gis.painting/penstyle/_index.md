@@ -1,5 +1,5 @@
 ---
-title: "PenStyle 列挙体"
+title: "PenStyle 列挙型"
 type: docs
 weight: 240
 url: /ja/python-net/aspose.gis.painting/penstyle/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.painting/penstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | CUSTOM |  |
 | DASH |  |

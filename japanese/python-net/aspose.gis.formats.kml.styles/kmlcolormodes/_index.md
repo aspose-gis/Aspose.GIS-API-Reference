@@ -1,5 +1,5 @@
 ---
-title: "KmlColorModes 列挙体"
+title: "KmlColorModes Enumeration"
 type: docs
 weight: 120
 url: /ja/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | NORMAL | 単一の色値を指定します。 |
 | RANDOM | ランダムな色値を使用することを指定します。 |

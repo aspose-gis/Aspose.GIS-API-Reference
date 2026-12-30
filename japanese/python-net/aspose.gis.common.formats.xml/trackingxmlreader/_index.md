@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | TrackingXmlReader クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| file_offset | long | r |  |
+| `file_offset` | long | r |  |
 | line_number | int | r |  |
-| line_position | int | r |  |
+| `line_position` | int | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [has_line_info()](#has_line_info__1) |    |
 
@@ -43,7 +43,7 @@ TrackingXmlReader クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | ストリーム | _io.BufferedRandom |  |
-| dispose_stream | bool |  |
+| `dispose_stream` | bool |  |
 
 ### Method: has_line_info() {#has_line_info__1}
 

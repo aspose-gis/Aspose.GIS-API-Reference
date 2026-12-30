@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.imagemetadata/imagedata/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| アーティスト | string | r | EXIF タグ アーティスト |
+| アーティスト | string | r | EXIF タグ Artist |
 | 説明 | string | r | EXIF タグ ImageDescription |
 | geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | EXIF タグ GPSLatitude、GPSLongitude |
 | image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | EXIF タグ ImageWidth と ImageHeight |
-| modify_date | datetime | r | EXIF タグ ModifyDate（DataTime） |
+| modify_date | datetime | r | EXIF タグ ModifyDate (DataTime) |
 
 

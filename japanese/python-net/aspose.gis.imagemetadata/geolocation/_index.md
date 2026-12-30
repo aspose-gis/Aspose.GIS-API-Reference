@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.imagemetadata/geolocation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 緯度 | double | r | GeoLocation の緯度 |
 | 経度 | double | r | GeoLocation の経度 |

@@ -16,15 +16,15 @@ url: /ja/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RuleBasedLabeling()](#RuleBasedLabeling__1) | RuleBasedLabeling クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) のインスタンスを取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | ルールを追加します。 |
 | [add_else_rule(labeling)](#add_else_rule_labeling_2) | フィルタリングルールに一致しないフィーチャに適用されるラベリングを追加します。 |

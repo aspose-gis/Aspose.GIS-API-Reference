@@ -14,20 +14,20 @@ url: /ja/python-net/aspose.gis.epsg/projectedcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ProjectedCrsEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | axises_orientation | string | r |  |
 | geographic_crs_code | int | r |  |
 | 名前 | string | r |  |
 | projection_method_code | int | r |  |
-| 投影_パラメータ_値_コード | int | r |  |
-| 単位_コード | int | r |  |
+| projection_parameters_value_code | int | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)](#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1) |    |
 
@@ -55,10 +55,10 @@ ProjectedCrsEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 地理_CRS_コード | int |  |
-| 単位_コード | int |  |
+| geog_crs_code | int |  |
+| unit_code | int |  |
 | projection_method_code | int |  |
-| 投影_パラメータ_値_コード | int |  |
+| projection_parameters_value_code | int |  |
 | axises_orientation | string |  |
 
 **Returns**

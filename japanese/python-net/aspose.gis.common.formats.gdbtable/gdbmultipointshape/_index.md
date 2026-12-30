@@ -16,18 +16,18 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbMultiPointShape()](#GdbMultiPointShape__1) | GdbMultiPointShape クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | double | 読み/書き |  |
+| m | double | r/w |  |
 | xy | [Coordinate[]](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| z | double | 読み/書き |  |
+| z | double | r/w |  |
 
 
 ### Constructor: GdbMultiPointShape() {#GdbMultiPointShape__1}

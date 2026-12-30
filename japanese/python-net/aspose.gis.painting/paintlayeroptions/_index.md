@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.painting/paintlayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
-| 不透明度 | double | r |  |
+| opacity | double | r |  |
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
 | [clone()](#clone__2) | 現在のインスタンスのコピーである新しいオブジェクトを作成します。 |

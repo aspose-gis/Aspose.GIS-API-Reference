@@ -1,5 +1,5 @@
 ---
-title: "ペンクラス"
+title: "Pen クラス"
 type: docs
 weight: 30
 url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Pen()](#Pen__1) | Pen クラスの新しいインスタンスを初期化します |
 | [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Pen クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | パターン | int | r |  |

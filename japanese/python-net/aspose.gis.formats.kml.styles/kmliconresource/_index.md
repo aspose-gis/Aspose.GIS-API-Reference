@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlIconResource()](#KmlIconResource__1) | KmlIconResource クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | 読み/書き | リソースの場所を URL として指定します。<br/>            デフォルト値は <see langword=\"null\" /> で、href がなしであることを意味します。 |
+| href | string | r/w | リソースの場所を URL として指定します。<br/>            デフォルト値は <see langword="null" /> で、href がなしを意味します。 |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

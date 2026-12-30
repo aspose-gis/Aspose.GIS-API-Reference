@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.rendering/rastermapresampling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterMapResampling()](#RasterMapResampling__1) | RasterMapResampling クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 高さ | int | 読み/書き | マップ上のラスタの高さをピクセルと列で指定します。<br/>            値が 0 に設定されている場合、高さは自動的に計算されます。デフォルト値は "0" です。 |
-| width | int | 読み/書き | マップ上のラスタの幅をピクセルと列で指定します。<br/>            値が 0 に設定されている場合、幅は自動的に計算されます。デフォルト値は "0" です。 |
+| 高さ | int | r/w | マップ上のラスタの高さをピクセルと列で指定します。<br/>            値が 0 に設定されている場合、高さは自動的に計算されます。デフォルト値は "0" です。 |
+| width | int | r/w | マップ上のラスタの幅をピクセルと列で指定します。<br/>            値が 0 に設定されている場合、幅は自動的に計算されます。デフォルト値は "0" です。 |
 
 
 ### Constructor: RasterMapResampling() {#RasterMapResampling__1}

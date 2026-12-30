@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.common/rectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Rectangle()](#Rectangle__1) | Rectangle クラスの新しいインスタンスを初期化します |
 | [Rectangle(top_left, size)](#Rectangle_top_left_size_2) | Rectangle クラスの新しいインスタンスを初期化します |
 | [Rectangle(x, y, width, height)](#Rectangle_x_y_width_height_3) | Rectangle クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 面積 | double | r |  |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |

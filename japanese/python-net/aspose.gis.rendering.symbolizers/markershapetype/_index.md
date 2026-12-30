@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| CIRCLE | 円形。 |
-| CROSS | 十字形。 |
-| SQUARE | 正方形。 |
-| STAR | 星形。 |
-| TRIANGLE | 三角形。 |
-| X | 'X' 文字形。 |
+| CIRCLE | 円形です。 |
+| CROSS | 十字形です。 |
+| SQUARE | 正方形です。 |
+| STAR | 星形です。 |
+| TRIANGLE | 三角形です。 |
+| X | 'X' の文字形です。 |

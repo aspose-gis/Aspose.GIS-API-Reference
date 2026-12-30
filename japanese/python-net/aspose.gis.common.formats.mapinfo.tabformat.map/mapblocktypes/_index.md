@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktype
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | COORDINATES [static] | short | r |  |
 | GARBAGE [static] | short | r |  |

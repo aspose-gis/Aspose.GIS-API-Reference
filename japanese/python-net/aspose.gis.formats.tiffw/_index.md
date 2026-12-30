@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.formats.tiffw/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | TiffW ラスター用のドライバーです。 |
+| [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | TiffW ラスタ用のドライバーです。 |

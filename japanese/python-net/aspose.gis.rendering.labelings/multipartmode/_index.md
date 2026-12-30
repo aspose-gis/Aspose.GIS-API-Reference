@@ -5,7 +5,7 @@ weight: 110
 url: /ja/python-net/aspose.gis.rendering.labelings/multipartmode/
 ---
 
-マルチパートジオメトリを含むフィーチャのラベルの描画方法を指定します。
+マルチパートジオメトリを含むフィーチャのラベルがどのように描画されるかを指定します。
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 
@@ -14,8 +14,8 @@ url: /ja/python-net/aspose.gis.rendering.labelings/multipartmode/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| ALL | ジオメトリの各パーツの近くに、パーツの近くに空きがある限りラベルを配置します。 |
-| ANY | ジオメトリ全体に1つのラベルを配置します。 |
-| LARGEST | ジオメトリの最も大きなパーツに、ラベルを配置できるスペースがある限りラベルを配置します。 |
+| ALL | ジオメトリの各部品の近くにスペースがある限り、ラベルを配置します。 |
+| ANY | ジオメトリ全体に対して1つのラベルを配置します。 |
+| LARGEST | ジオメトリの最大部分に、ラベルを配置できるスペースがある限り、ラベルを配置します。 |

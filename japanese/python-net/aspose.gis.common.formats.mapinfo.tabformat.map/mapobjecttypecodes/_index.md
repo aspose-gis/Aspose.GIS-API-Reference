@@ -1,5 +1,5 @@
 ---
-title: "MapObjectTypeCodes 列挙体"
+title: "MapObjectTypeCodes 列挙型"
 type: docs
 weight: 80
 url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttypecodes/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | ARC |  |
 | コレクション |  |

@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis/iattributesconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | 対象レイヤーに必要に応じて [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) を調整します。 |
 
@@ -33,5 +33,5 @@ url: /ja/python-net/aspose.gis/iattributesconverter/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | ソースレイヤーの属性のコピーです。 |
-| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | 宛先レイヤーの属性に対するオプションの操作を指定します。<br/>            例えば、属性を除外することができます。 |
+| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | 宛先レイヤーの属性に対するオプションのアクションを指定します。<br/>            例えば、属性を除外できるようにします。 |
 

@@ -16,12 +16,12 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapReader(path, encoding)](#MapReader_path_encoding_1) | MapReader クラスの新しいインスタンスを初期化します |
 | [MapReader(path, encoding)](#MapReader_path_encoding_2) | MapReader クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |

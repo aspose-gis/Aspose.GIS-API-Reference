@@ -1,5 +1,5 @@
 ---
-title: "ブラシクラス"
+title: "Brush クラス"
 type: docs
 weight: 10
 url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Brush()](#Brush__1) | Brush クラスの新しいインスタンスを初期化します |
 | [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Brush クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | back_color | Nullable<Color> | r |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |

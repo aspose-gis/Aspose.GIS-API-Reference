@@ -16,19 +16,19 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Region()](#Region__1) | Region クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ブラシ | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | 読み/書き |  |
-| center | Nullable<Coordinate> | 読み/書き |  |
+| ブラシ | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
+| 中心 | Nullable<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| ペン | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | 読み/書き |  |
-| polygons | System.Collections.Generic.List<Polygon> | 読み/書き |  |
+| ペン | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| ポリゴン | System.Collections.Generic.List<Polygon> | r/w |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

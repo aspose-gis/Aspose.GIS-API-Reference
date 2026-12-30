@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis/abstractpath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| location | string | r | この <c>AbstractPath</c> の場所の文字列表現を取得します。 |
-| separator | char | r | ディレクトリ階層を区切るために使用される区切り文字を取得します。対象は [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 文字列です。 |
+| 位置 | string | r | この <c>AbstractPath</c> の位置の文字列表現を取得します。 |
+| separator | char | r | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 文字列のディレクトリ階層を区切るために使用される区切り文字を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [combine(location)](#combine_location_1) | この [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) と指定されたパスコンポーネントを結合します。 |
 | delete() | このパスが指すファイルを削除します。 |
@@ -69,13 +69,13 @@ url: /ja/python-net/aspose.gis/abstractpath/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| path | string | ローカルファイルシステム上のパスで、例えば <c>\"C:\\\\file.shp\"</c> や <c>\"D:\\\\directory\\\\\"</c> のようなものです。 |
+| path | string | ローカルファイルシステム上のパスで、例えば <c>"C:\\file.shp"</c> または <c>"D:\\directory\\"</c> のようなものです。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | <paramref name="path" /> で定義された場所を表す [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) です。 |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | <paramref name="path" /> で定義された場所を表す [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)です。 |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -91,7 +91,7 @@ url: /ja/python-net/aspose.gis/abstractpath/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) を作成するためのストリームです。<c>Aspose.GIS</c> はストリームを破棄しません。 |
+| stream | _io.BufferedRandom | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) を作成するためのストリームです。 <c>Aspose.GIS</c> はストリームを破棄しません。 |
 
 **Returns**
 
@@ -129,7 +129,7 @@ url: /ja/python-net/aspose.gis/abstractpath/
 
 | 型 | 説明 |
 | :- | :- |
-| string | この [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) における最後の [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 文字の後の文字列です。もし<br/>            最後の文字が [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 文字である場合、空文字列が返されます。もし<br/>            [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) に [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 文字が存在しない場合、[AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 自体が<br/>            返されます。 |
+| string | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) における最後の [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 文字の後の文字列です。もし<br/>            最後の文字が [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 文字である場合、空文字列が返されます。もし [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 文字が [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) に存在しない場合、[AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 自体が返されます。 |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -161,7 +161,7 @@ url: /ja/python-net/aspose.gis/abstractpath/
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 場所がファイルを指す場合は <see langword="true" />、それ以外の場合は <see langword="false" /> です。 |
+| bool | 場所がファイルを指す場合は <see langword="true" />、それ以外の場合は <see langword="false" />。 |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -193,7 +193,7 @@ url: /ja/python-net/aspose.gis/abstractpath/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| アクセス | System.IO.FileAccess | ストリームで実行できる操作のサブセットを指定します。 |
+| アクセス | System.IO.FileAccess | ストリーム上で実行できる操作のサブセットを指定します。 |
 
 **Returns**
 

@@ -14,34 +14,34 @@ url: /ja/python-net/aspose.gis.common/boundingbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [BoundingBox()](#BoundingBox__1) | BoundingBox クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) | r |    |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
 | m_center | double | r |  |
 | m_length | double | r |  |
-| m_max | double | 読み/書き |  |
-| m_min | double | 読み/書き |  |
+| m_max | double | r/w |  |
+| m_min | double | r/w |  |
 | x_center | double | r |  |
 | x_length | double | r |  |
-| x_max | double | 読み/書き |  |
-| x_min | double | 読み/書き |  |
+| x_max | double | r/w |  |
+| x_min | double | r/w |  |
 | xy_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | y_center | double | r |  |
 | y_length | double | r |  |
-| y_max | double | 読み/書き |  |
-| y_min | double | 読み/書き |  |
+| y_max | double | r/w |  |
+| y_min | double | r/w |  |
 | z_center | double | r |  |
 | z_length | double | r |  |
-| z_max | double | 読み/書き |  |
-| z_min | double | 読み/書き |  |
+| z_max | double | r/w |  |
+| z_min | double | r/w |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | clear() |  |
 | [clone()](#clone__1) | 現在のインスタンスのコピーである新しいオブジェクトを作成します。 |

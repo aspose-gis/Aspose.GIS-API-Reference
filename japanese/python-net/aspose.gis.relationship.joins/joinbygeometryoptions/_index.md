@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | 読み/書き | 結合された属性名のプレフィックス文字列を指定します。デフォルトは "joined_" です。 |
-| 半径 | double | 読み/書き | 結合されたジオメトリを検索する半径を指定します。 |
+| joined_attributes_prefix | string | r/w | 結合された属性名のプレフィックス文字列を指定します。デフォルトは \"joined_\" です。 |
+| 半径 | double | r/w | 結合されたジオメトリを検索する半径を指定します。 |
 
 
 ### Constructor: JoinByGeometryOptions() {#JoinByGeometryOptions__1}

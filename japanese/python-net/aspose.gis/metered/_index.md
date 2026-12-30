@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis/metered/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_consumption_credit()](#get_consumption_credit__1) | 消費クレジットを取得します |
 | [get_consumption_quantity()](#get_consumption_quantity__2) | 消費ファイルサイズを取得します |
 | reset_metered_key() | 以前に設定されたライセンスを削除します |
-| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | メータリングされた公開キーと秘密キーを設定します |
+| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | メーター制の公開キーと秘密キーを設定します |
 
 
 ### Method: get_consumption_credit()  [static] {#get_consumption_credit__1}
@@ -35,7 +35,7 @@ url: /ja/python-net/aspose.gis/metered/
 
 | 型 | 説明 |
 | :- | :- |
-| decimal | 消費量 |
+| 小数 | 消費量 |
 
 
 ### Method: get_consumption_quantity()  [static] {#get_consumption_quantity__2}
@@ -51,7 +51,7 @@ url: /ja/python-net/aspose.gis/metered/
 
 | 型 | 説明 |
 | :- | :- |
-| decimal | 消費量 |
+| 小数 | 消費量 |
 
 
 ### Method: set_metered_key(public_key, private_key)  [static] {#set_metered_key_public_key_private_key_3}
@@ -61,7 +61,7 @@ url: /ja/python-net/aspose.gis/metered/
  set_metered_key(public_key, private_key) 
 ```
 
-メータリングされた公開キーと秘密キーを設定します
+メーター制の公開キーと秘密キーを設定します
 
 **Parameters:**
 

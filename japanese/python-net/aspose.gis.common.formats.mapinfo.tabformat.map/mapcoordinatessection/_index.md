@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapCoordinatesSection()](#MapCoordinatesSection__1) | MapCoordinatesSection クラスの新しいインスタンスを初期化します |
 | [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | MapCoordinatesSection クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | coordinates_count | int | r |  |
 | holes_count | int | r |  |

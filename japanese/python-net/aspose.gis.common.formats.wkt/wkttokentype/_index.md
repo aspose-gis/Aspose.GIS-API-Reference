@@ -14,16 +14,16 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| CLOSE |  |
-| COMMA |  |
+| 閉じる |  |
+| コンマ |  |
 | DATE_TIME |  |
 | EOF |  |
 | EQUALS |  |
 | 無効 |  |
-| KEYWORD |  |
+| キーワード |  |
 | NUMBER |  |
 | 開く |  |
 | SEMI_COLON |  |
-| 文字列 |  |
+| STRING |  |

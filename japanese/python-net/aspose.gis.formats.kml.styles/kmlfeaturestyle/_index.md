@@ -16,19 +16,19 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlFeatureStyle()](#KmlFeatureStyle__1) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | プレースマークの説明バルーンの描画方法を指定します。<br/>            欠落したスタイルを示すには <see langword=\"null\" /> を使用します。<br/>            デフォルト値は <see langword=\"null\" /> です。 |
-| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | ポイントプレースマークのアイコンの描画方法を指定します。<br/>            欠落したスタイルを示すには <see langword=\"null\" /> を使用します。<br/>            デフォルト値は <see langword=\"null\" /> です。 |
-| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | フィーチャのラベルの描画方法を指定します。<br/>            欠落したスタイルを示すには <see langword=\"null\" /> を使用します。<br/>            デフォルト値は <see langword=\"null\" /> です。 |
-| line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | すべての線ジオメトリの描画スタイル（色、カラーモード、線幅）を指定します。<br/>            欠落したスタイルを示すには <see langword=\"null\" /> を使用します。<br/>            デフォルト値は <see langword=\"null\" /> です。 |
-| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | フィーチャがリストビューに表示される方法を指定します。<br/>            欠落したスタイルを示すには <see langword=\"null\" /> を使用します。<br/>            デフォルト値は <see langword=\"null\" /> です。 |
+| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | プレースマークの説明バルーンの描画方法を指定します。<br/>            欠落したスタイルを示すには <see langword="null" /> を使用します。<br/>            デフォルト値は <see langword="null" /> です。 |
+| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | ポイントプレースマークのアイコンの描画方法を指定します。<br/>            欠落したスタイルを示すには <see langword="null" /> を使用します。<br/>            デフォルト値は <see langword="null" /> です。 |
+| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | フィーチャのラベルの描画方法を指定します。<br/>            欠落したスタイルを示すには <see langword="null" /> を使用します。<br/>            デフォルト値は <see langword="null" /> です。 |
+| line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | すべてのラインジオメトリの描画スタイル（色、カラーモード、線幅）を指定します。<br/>            欠落したスタイルを示すには <see langword="null" /> を使用します。<br/>            デフォルト値は <see langword="null" /> です。 |
+| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | リストビューでフィーチャが表示される方法を指定します。<br/>            欠落したスタイルを示すには <see langword="null" /> を使用します。<br/>            デフォルト値は <see langword="null" /> です。 |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | null スタイルのインスタンスを取得します。 |
-| polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | ポリゴン（ポリゴン押し出しと線押し出しを含む）すべての描画スタイルを指定します。<br/>            欠落したスタイルを示すには <see langword=\"null\" /> を使用します。<br/>            デフォルト値は <see langword=\"null\" /> です。 |
+| polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | ポリゴン（ポリゴン押し出しとライン押し出しを含む）すべての描画スタイルを指定します。<br/>            欠落したスタイルを示すには <see langword="null" /> を使用します。<br/>            デフォルト値は <see langword="null" /> です。 |
 
 
 ### Constructor: KmlFeatureStyle() {#KmlFeatureStyle__1}

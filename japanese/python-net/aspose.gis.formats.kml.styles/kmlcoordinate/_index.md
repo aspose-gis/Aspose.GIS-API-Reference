@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlCoordinate()](#KmlCoordinate__1) | KmlCoordinate クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| x | double | 読み/書き | 点の X 成分です。デフォルト値は 0.5 です。 |
+| x | double | r/w | ポイントの X 成分です。デフォルト値は 0.5 です。 |
 | x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | X 値が指定される単位です。デフォルト値は [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/) です。 |
-| y | double | 読み/書き | 点の Y 成分です。デフォルト値は 0.5 です。 |
+| y | double | r/w | ポイントの Y 成分です。デフォルト値は 0.5 です。 |
 | y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Y 値が指定される単位です。デフォルト値は [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/) です。 |
 
 

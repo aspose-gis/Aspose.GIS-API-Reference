@@ -14,19 +14,19 @@ url: /ja/python-net/aspose.gis.painting/painterpenoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [PainterPenOptions()](#PainterPenOptions__1) | PainterPenOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
-| 色 | System.Drawing.Color | 読み/書き |  |
-| dash_offset | Nullable<double> | 読み/書き |  |
-| dash_pattern | System.Collections.Generic.IEnumerable<double> | 読み/書き |  |
+| 色 | System.Drawing.Color | r/w |  |
+| dash_offset | Nullable<double> | r/w |  |
+| dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) | r/w |    |
-| width | double | 読み/書き |  |
+| width | double | r/w |  |
 
 
 ### Constructor: PainterPenOptions() {#PainterPenOptions__1}

@@ -14,8 +14,8 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmlunits/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | FRACTION | x 値がアイコンの分数であることを示します。 |
 | INSET_PIXELS | アイコンの右端からのインデントを示します。 |
-| ピクセル | x 値をピクセル単位で示します。 |
+| ピクセル | ピクセル単位の x 値を示します。 |

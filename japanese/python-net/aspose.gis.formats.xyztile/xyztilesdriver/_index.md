@@ -16,11 +16,11 @@ url: /ja/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver クラスの新しいインスタンスを初期化します |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver クラスの新しいインスタンスを初期化します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [open_layer(connection)](#open_layer_connection_1) | タイルセットを開きます。 |
 
@@ -32,7 +32,7 @@ url: /ja/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-XyzTilesDriver クラスの新しいインスタンスを初期化します
+XyzTilesDriver クラスの新しいインスタンスを初期化します。
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 

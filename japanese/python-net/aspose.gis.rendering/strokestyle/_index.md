@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.rendering/strokestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | CUSTOM | カスタム ダッシュ パターンの線。 |
 | DASH | ダッシュ線を指定します。 |

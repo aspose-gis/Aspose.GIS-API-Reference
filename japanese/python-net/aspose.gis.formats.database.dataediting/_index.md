@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.database.dataediting/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [DatabaseEditableDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.dataediting/databaseeditabledatasourcebuilder/) | データベースデータオブジェクト [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) を構成し、変更されたフィーチャを保存する機能を提供します。 |
-| [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) | このインターフェイスを実装するオブジェクトは、レイヤーを受け入れ、変更を追跡してデータベースに保存する機能を持ちます。 |
+| [DatabaseEditableDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.dataediting/databaseeditabledatasourcebuilder/) | 変更されたフィーチャを保存できる機能を備えたデータベースデータオブジェクト [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) を構成する機能を提供します。 |
+| [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) | このインターフェイスを実装するオブジェクトは、変更を追跡しデータベースに保存する機能を持つレイヤーを受け入れることができます。 |

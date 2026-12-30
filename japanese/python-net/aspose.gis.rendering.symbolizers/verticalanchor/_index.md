@@ -14,8 +14,8 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/verticalanchor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | BOTTOM | 下側が揃えられることを指定します |
-| CENTER | 中心が揃えられるように指定します。 |
+| CENTER | 中心が揃えられることを指定します。 |
 | TOP | 上側が揃えられることを指定します。 |

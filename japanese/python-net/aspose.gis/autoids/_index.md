@@ -14,7 +14,7 @@ ID を自動生成します。
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | GUID | Guid ID を生成します。 |
 | なし | Auto ID を非表示にします。 |

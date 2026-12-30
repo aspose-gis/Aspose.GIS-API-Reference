@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.geotools.layersmap/mapoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapOptions()](#MapOptions__1) | MapOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | 読み/書き | マップの背景色。デフォルトは System.Drawing.Color.Transparent です。 |
+| background_color | System.Drawing.Color | r/w | マップの背景色。デフォルトは System.Drawing.Color.Transparent です。 |
 | height | int | r/w | マップの視覚的な高さ。デフォルトは 400 です。[MapSizeModes.CUSTOM](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) の場合に使用されます。 |
 | layers | [MapLayerOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions) | r/w | Aspose.Gis.GeoTools.LayersMap.MapLayerOptions によって表現されるベクトルレイヤーのオプションのコレクション。 |
 | rasters | [MapRasterOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions) | r/w | Aspose.Gis.GeoTools.LayersMap.MapRasterOptions によって表現されるラスターレイヤーのオプションのコレクション。 |

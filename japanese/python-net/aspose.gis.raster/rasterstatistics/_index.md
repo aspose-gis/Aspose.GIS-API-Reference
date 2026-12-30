@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.raster/rasterstatistics/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | カウント | Nullable<double> | r | 要約統計のためにカウントされたセルまたはピクセルの数。 |
 | max | Nullable<double> | r | カウントされたセルまたはピクセル値の最大値。 |

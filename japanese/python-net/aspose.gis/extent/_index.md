@@ -14,38 +14,38 @@ url: /ja/python-net/aspose.gis/extent/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Extent()](#Extent__1) | 新しいインスタンスを作成します。 |
 | [Extent(srs)](#Extent_srs_2) | 新しいインスタンスを作成します。 |
 | [Extent(x_min, y_min, x_max, y_max, srs)](#Extent_x_min_y_min_x_max_y_max_srs_3) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Extent の中心です。 |
-| 高さ | double | r | Extent の高さです。 |
-| is_valid | bool | r | この [Extent](/psd/python-net/aspose.gis/extent/) が有効かどうかを判断します。 |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) がこの extent に関連付けられています。<br/>            <see langword="null" /> になる可能性があります、[Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) が不明な場合。<br/>            Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem) を使用して、異なる空間参照系間で extent を変換します。 |
-| width | double | r | Extent の幅です。 |
-| x_max | double | 読み/書き | X 座標の最大値です。 |
-| x_min | double | 読み/書き | X 座標の最小値です。 |
-| y_max | double | 読み/書き | Y座標の最大値。 |
-| y_min | double | 読み/書き | Y座標の最小値。 |
+| center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Extent の中心。 |
+| 高さ | double | r | Extent の高さ。 |
+| is_valid | bool | r | この [Extent](/psd/python-net/aspose.gis/extent/) が有効かどうかを判定します。 |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) はこの Extent に関連付けられます。<br/>            [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) が不明な場合、<see langword="null" /> になる可能性があります。<br/>            Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem) を使用して、異なる空間参照系間で Extent を変換します。 |
+| width | double | r | Extent の幅。 |
+| x_max | double | r/w | X 座標の最大値。 |
+| x_min | double | r/w | X 座標の最小値。 |
+| y_max | double | r/w | Y座標の最大値。 |
+| y_min | double | r/w | Y座標の最小値。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | このインスタンスをクローンします。 |
-| [contains(extent)](#contains_extent_2) | この範囲が引数を含むかどうかを判断します。 |
-| [contains(geometry)](#contains_geometry_3) | この範囲が引数を含むかどうかを判断します。 |
-| [contains(x, y)](#contains_x_y_4) | この範囲が引数で定義された座標を含むかどうかを判断します。 |
+| [contains(extent)](#contains_extent_2) | この範囲が引数を含むかどうかを判定します。 |
+| [contains(geometry)](#contains_geometry_3) | この範囲が引数を含むかどうかを判定します。 |
+| [contains(x, y)](#contains_x_y_4) | この範囲が引数で定義された座標を含むかどうかを判定します。 |
 | [get_transformed(target_srs)](#get_transformed_target_srs_5) | この範囲を含む、指定された[SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)の新しい範囲を返します。 |
-| [grow(extent)](#grow_extent_6) | この範囲を拡大して引数を含むようにします。 |
-| [grow(x, y)](#grow_x_y_7) | この範囲を拡大して指定された点を含むようにします。 |
+| [grow(extent)](#grow_extent_6) | この範囲を拡大し、引数を含むようにします。 |
+| [grow(x, y)](#grow_x_y_7) | この範囲を拡大し、指定された点を含むようにします。 |
 | [grow_x(value)](#grow_x_value_8) | X軸に沿ってこの範囲を拡大し、指定された値を含むようにします。 |
 | [grow_y(value)](#grow_y_value_9) | Y軸に沿ってこの範囲を拡大し、指定された値を含むようにします。 |
-| [intersects(extent)](#intersects_extent_10) | この範囲が引数と交差するかどうかを判断します。 |
-| [intersects(geometry)](#intersects_geometry_11) | この範囲が引数と交差するかどうかを判断します。 |
-| normalize() | もし [Extent.width](/psd/python-net/aspose.gis/extent/) が負の場合、[Extent.x_min](/psd/python-net/aspose.gis/extent/) と [Extent.x_max](/psd/python-net/aspose.gis/extent/) を入れ替え、<br/>            もし [Extent.height](/psd/python-net/aspose.gis/extent/) が負の場合、[Extent.y_min](/psd/python-net/aspose.gis/extent/) と [Extent.y_max](/psd/python-net/aspose.gis/extent/) を入れ替えます。 |
+| [intersects(extent)](#intersects_extent_10) | この範囲が引数と交差するかどうかを判定します。 |
+| [intersects(geometry)](#intersects_geometry_11) | この範囲が引数と交差するかどうかを判定します。 |
+| normalize() | [Extent.x_min](/psd/python-net/aspose.gis/extent/) と [Extent.x_max](/psd/python-net/aspose.gis/extent/) を入れ替え、[Extent.width](/psd/python-net/aspose.gis/extent/) が負の場合、<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) と [Extent.y_max](/psd/python-net/aspose.gis/extent/) を入れ替え、[Extent.height](/psd/python-net/aspose.gis/extent/) が負の場合。 |
 | [to_polygon()](#to_polygon__12) | この範囲をそれを表す矩形ポリゴンに変換します。 |
 
 
@@ -71,7 +71,7 @@ url: /ja/python-net/aspose.gis/extent/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) はこの範囲に関連付けられます。<br/>            不明なSRSを示すために <see langword=\"null\" /> にすることができます。 |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) この範囲に関連付けられたもの。<br/>            不明なSRSを示すために <see langword="null" /> にすることができます。 |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -90,7 +90,7 @@ url: /ja/python-net/aspose.gis/extent/
 | y_min | double | Yの最小値。 |
 | x_max | double | Xの最大値。 |
 | y_max | double | Yの最大値。 |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) はこの範囲に関連付けられます。<br/>            不明なSRSを示すために <see langword=\"null\" /> にすることができます。 |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) この範囲に関連付けられたもの。<br/>            不明なSRSを示すために <see langword="null" /> にすることができます。 |
 
 ### Method: clone() {#clone__1}
 
@@ -115,7 +115,7 @@ url: /ja/python-net/aspose.gis/extent/
  contains(extent) 
 ```
 
-この範囲が引数を含むかどうかを判断します。
+この範囲が引数を含むかどうかを判定します。
 
 **Parameters:**
 
@@ -137,13 +137,13 @@ url: /ja/python-net/aspose.gis/extent/
  contains(geometry) 
 ```
 
-この範囲が引数を含むかどうかを判断します。
+この範囲が引数を含むかどうかを判定します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 包含テストを行うジオメトリ。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 包含をテストするジオメトリ。 |
 
 **Returns**
 
@@ -159,7 +159,7 @@ url: /ja/python-net/aspose.gis/extent/
  contains(x, y) 
 ```
 
-この範囲が引数で定義された座標を含むかどうかを判断します。
+この範囲が引数で定義された座標を含むかどうかを判定します。
 
 **Parameters:**
 
@@ -204,7 +204,7 @@ url: /ja/python-net/aspose.gis/extent/
  grow(extent) 
 ```
 
-この範囲を拡大して引数を含むようにします。
+この範囲を拡大し、引数を含むようにします。
 
 **Parameters:**
 
@@ -219,7 +219,7 @@ url: /ja/python-net/aspose.gis/extent/
  grow(x, y) 
 ```
 
-この範囲を拡大して指定された点を含むようにします。
+この範囲を拡大し、指定された点を含むようにします。
 
 **Parameters:**
 
@@ -265,7 +265,7 @@ Y軸に沿ってこの範囲を拡大し、指定された値を含むように�
  intersects(extent) 
 ```
 
-この範囲が引数と交差するかどうかを判断します。
+この範囲が引数と交差するかどうかを判定します。
 
 **Parameters:**
 
@@ -287,7 +287,7 @@ Y軸に沿ってこの範囲を拡大し、指定された値を含むように�
  intersects(geometry) 
 ```
 
-この範囲が引数と交差するかどうかを判断します。
+この範囲が引数と交差するかどうかを判定します。
 
 **Parameters:**
 
@@ -315,6 +315,6 @@ Y軸に沿ってこの範囲を拡大し、指定された値を含むように�
 
 | 型 | 説明 |
 | :- | :- |
-| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | この範囲を表す矩形の[Polygon](/psd/python-net/aspose.gis.geometries/polygon/)。無効な範囲の場合<br/>空のポリゴンが返されます。 |
+| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | この範囲を表す矩形の[Polygon](/psd/python-net/aspose.gis.geometries/polygon/)。無効な範囲の場合<br/>            空のポリゴンが返されます。 |
 
 

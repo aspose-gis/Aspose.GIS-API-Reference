@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.raster/rasterexpressioncontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterExpressionContext()](#RasterExpressionContext__1) | RasterExpressionContext クラスの新しいインスタンスを初期化します |
 | [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) のインスタンスを作成します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cell_x | int | r | 列の値（x座標）を取得または設定します。番号は 0 から始まります。 |
 | cell_y | int | r | 行の値（y座標）を取得または設定します。番号は 0 から始まります。 |

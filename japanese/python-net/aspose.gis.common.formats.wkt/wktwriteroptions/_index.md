@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [WktWriterOptions()](#WktWriterOptions__1) | WktWriterOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dispose_writer | bool | 読み/書き |  |
-| force_uppercase_keywords | bool | 読み/書き |  |
-| use_square_brackets | bool | 読み/書き |  |
+| dispose_writer | bool | r/w |  |
+| force_uppercase_keywords | bool | r/w |  |
+| use_square_brackets | bool | r/w |  |
 
 
 ### Constructor: WktWriterOptions() {#WktWriterOptions__1}
