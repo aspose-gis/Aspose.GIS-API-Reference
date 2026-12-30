@@ -11,4 +11,4 @@ url: /ar/python-net/aspose.gis.formats.tiffw/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | برنامج تشغيل لتنسيق TiffW النقطي. |
+| [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | محرك لتنسيق TiffW النقطي. |

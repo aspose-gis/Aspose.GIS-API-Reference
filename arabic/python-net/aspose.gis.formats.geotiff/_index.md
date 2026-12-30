@@ -11,5 +11,5 @@ url: /ar/python-net/aspose.gis.formats.geotiff/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [GeoTiffDriver](/psd/python-net/aspose.gis.formats.geotiff/geotiffdriver/) | برنامج تشغيل لراستر Geo TIFF. |
-| [GeoTiffOptions](/psd/python-net/aspose.gis.formats.geotiff/geotiffoptions/) | خيارات خاصة بالسائق لتنسيق GeoTiff. |
+| [GeoTiffDriver](/psd/python-net/aspose.gis.formats.geotiff/geotiffdriver/) | محرك لرستر Geo TIFF. |
+| [GeoTiffOptions](/psd/python-net/aspose.gis.formats.geotiff/geotiffoptions/) | خيارات خاصة بالمحرك لتنسيق GeoTiff. |

@@ -13,4 +13,4 @@ url: /ar/python-net/aspose.gis.formats.xyztile/
 | :- | :- |
 | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) | اتصال لتنسيق XyzTiles. |
 | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | توفر XyzTiles إمكانية الوصول إلى كائنات [XyzTile](/psd/python-net/aspose.gis.formats.xyztile/xyztile/). |
-| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | برنامج تشغيل لخرائط الويب المتقسمة XYZ. |
+| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | برنامج تشغيل لخرائط الويب المتقطعة XYZ. |

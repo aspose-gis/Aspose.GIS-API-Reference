@@ -11,5 +11,5 @@ url: /ar/python-net/aspose.gis.formats.postgis/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [PostGisDriver](/psd/python-net/aspose.gis.formats.postgis/postgisdriver/) | برنامج تشغيل لقاعدة بيانات PostGIS. |
-| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق PostGis.<br/>            في الوقت الحالي، لا يوفر برنامج التشغيل أي خيارات قابلة للتخصيص. |
+| [PostGisDriver](/psd/python-net/aspose.gis.formats.postgis/postgisdriver/) | محرك لقاعدة بيانات PostGIS. |
+| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | خيارات خاصة بالمحرك لتنسيق PostGis.<br/>            في الوقت الحالي، لا يوفر المحرك أي خيارات قابلة للتخصيص. |

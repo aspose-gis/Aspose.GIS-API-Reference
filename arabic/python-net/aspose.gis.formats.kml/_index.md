@@ -11,9 +11,9 @@ url: /ar/python-net/aspose.gis.formats.kml/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | برنامج تشغيل لتنسيق KML. |
+| [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | محرك لتنسيق KML |
 | [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | يمثل طبقة Kml بسلوك غير مدمر يدعم القراءة والكتابة للميزات والسمات في وقت واحد.<br/>            طبقة Kml هي مجموعة من الميزات الجغرافية، مخزنة في ملف. |
-| [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | خيارات خاصة بالسائق لتنسيق KML. |
+| [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | خيارات خاصة بالمحرك لتنسيق KML. |
 ## **Enumerations**
 | **Enumeration** | **Description** |
 | :- | :- |
