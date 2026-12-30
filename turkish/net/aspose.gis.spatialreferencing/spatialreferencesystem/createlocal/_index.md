@@ -1,40 +1,41 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Yerel SRS. oluştur
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Yerel Spatial Reference System oluştur"
 type: docs
 weight: 370
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-Yerel SRS. oluştur
+Yerel Uzamsal Referans Sistemi oluştur.
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
     ICollection<Axis> axises, Identifier identifier = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | SRS'nin adı. |
-| datum | LocalDatum | SRS'de kullanılacak veri. |
-| unit | Unit | SRS'de kullanılacak birim. |
-| axises | ICollection`1 | SRS'de kullanılacak eksenler. Boş olmamalıdır |
-| identifier | Identifier | Tanımlayıcı, SRS'ye eklenecek. Tanımlayıcı eklemek, diğer SRS parametrelerini değiştirmeyecektir. Tanımlayıcı ve SRS parametrelerinin tutarlılığını sağlamak size kalmıştır. |
+| ad | String | Spatial Reference System adı. |
+| datum | LocalDatum | SRS'de kullanılacak datum. |
+| birim | Birim | SRS içinde kullanılacak birim. |
+| eksenler | ICollection`1 | SRS içinde kullanılacak eksenler. Boş olmamalıdır. |
+| tanımlayıcı | Tanımlayıcı | SRS'ye eklenecek tanımlayıcı. Bir tanımlayıcı eklemek diğer SRS parametrelerini değiştirmez. Tanımlayıcı ve SRS parametrelerinin tutarlılığını sağlamak size kalmıştır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni Yerel SRS.
+Yeni Yerel Spatial Reference System.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
+| InvalidOperationException | En az bir eksen olmalıdır. |
 | InvalidOperationException | *axises* boş. |
-| ArgumentNullException | dışında herhangi bir argüman*identifier* boş. |
+| ArgumentNullException | Herhangi bir argüman, *identifier* hariç, null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [LocalDatum](../../localdatum/)
@@ -42,7 +43,7 @@ Yeni Yerel SRS.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

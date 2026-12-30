@@ -1,23 +1,23 @@
 ---
-title: Unit.Degree
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit mülk. Dereceleri temsil eden Birimi alın.
+title: "Unit.Degree"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit özelliği. Dereceleri temsil eden Unit'i al"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/unit/degree/
 ---
 ## Unit.Degree property
 
-Dereceleri temsil eden Birimi alın.
+Dereceleri temsil eden Birimi al.
 
 ```csharp
 public static Unit Degree { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MultiPolygon.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiPolygon yöntem. Bu örneği klonlar.
+title: "MultiPolygon.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiPolygon yöntemi. Bu örneği klonlar."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/multipolygon/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [MultiPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../multipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

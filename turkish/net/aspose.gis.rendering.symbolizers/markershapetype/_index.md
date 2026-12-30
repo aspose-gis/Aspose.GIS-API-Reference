@@ -1,33 +1,33 @@
 ---
-title: Enum MarkerShapeType
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType Sıralama. İşaretçinin bir şekil türü.
+title: "Enum MarkerShapeType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerShapeType enum. İşaretçinin bir şekil türü"
 type: docs
-weight: 1870
+weight: 4320
 url: /tr/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-İşaretçinin bir şekil türü.
+İşaretçinin şekil türü.
 
 ```csharp
 public enum MarkerShapeType
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| Circle | `0` | Çember şeklinde. |
-| Triangle | `1` | Üçgen formu. |
+| Circle | `0` | Daire şekli. |
+| Triangle | `1` | Üçgen şekli. |
 | Square | `2` | Kare şekli. |
 | Star | `3` | Yıldız şekli. |
-| Cross | `4` | Çapraz şekil. |
+| Cross | `4` | Çapraz şekli. |
 | X | `5` | 'X' harf şekli. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

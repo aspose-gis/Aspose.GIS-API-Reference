@@ -1,27 +1,27 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute mülk. Bu özelliğin kilitli olup olmadığını gösteren bir değer alır.
+title: "FeatureAttribute.IsLocked"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute özelliği. Bu öznitelik kilitli mi olmadığını gösteren bir değeri alır"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/featureattribute/islocked/
 ---
 ## FeatureAttribute.IsLocked property
 
-Bu özelliğin kilitli olup olmadığını gösteren bir değer alır.
+Bu öznitelik kilitli olup olmadığını gösteren bir değeri alır.
 
 ```csharp
 public bool IsLocked { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu özellik kilitliyse; aksi takdirde,`false` .
+`true` eğer bu öznitelik kilitli; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

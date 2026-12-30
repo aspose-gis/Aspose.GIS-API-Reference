@@ -1,40 +1,40 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.CreateFromRectangle
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbCoordinatePrecisionGrid yöntem. Yeni oluştururFileGdbCoordinatePrecisionGrid öyle ki bir dikdörtgen içindeki tüm değerler temsil edilebilir.
+title: "FileGdbCoordinatePrecisionGrid.CreateFromRectangle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbCoordinatePrecisionGrid yöntemi. Bir dikdörtgen içindeki tüm değerlerin temsil edilebilir olmasını sağlayan yeni bir FileGdbCoordinatePrecisionGrid oluşturur"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/
 ---
 ## FileGdbCoordinatePrecisionGrid.CreateFromRectangle method
 
-Yeni oluşturur`FileGdbCoordinatePrecisionGrid` öyle ki bir dikdörtgen içindeki tüm değerler temsil edilebilir.
+`FileGdbCoordinatePrecisionGrid` oluşturur, böylece bir dikdörtgen içindeki tüm değerler temsil edilebilir.
 
 ```csharp
 public static FileGdbCoordinatePrecisionGrid CreateFromRectangle(IPoint p1, IPoint p2)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | p1 | IPoint | Dikdörtgenin bir köşesi. |
-| p2 | IPoint | Dikdörtgenin karşı köşesi. ile aynı boyutlara sahip olmalıdır.*p1*. |
+| p2 | IPoint | Dikdörtgenin karşı köşesi. *p1* ile aynı boyutlarda olmalıdır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`FileGdbCoordinatePrecisionGrid`öyle ki bir dikdörtgen içindeki tüm değerler temsil edilebilir. Dikdörtgenin dışındaki değerler temsil edilemez, bu nedenle FileGDB layer 'ye yazılacak tüm koordinatlar dikdörtgenin içinde olmalıdır.
+Dikdörtgen içindeki tüm değerlerin temsil edilebilir olmasını sağlayan `FileGdbCoordinatePrecisionGrid`. Dikdörtgen dışındaki değerler temsil edilemez, bu yüzden FileGDB katmanına yazılacak tüm koordinatlar dikdörtgen içinde olmalıdır.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null` . |
-| ArgumentException | *p1* Ve*p2* boş olmayan geçerli bir dikdörtgen oluşturma: *p1* veya*p2* boş. HasZ'nin bayrakları*p1* 'HasZ' bayrağına eşit değil*p2* HasM' bayrakları*p1* 'HasM' bayrağına eşit değil*p2* X' koordinatı*p1* 'X' koordinatına eşittir*p2* Y' koordinatı*p1* 'Y' koordinatına eşittir*p2* Z' koordinatı*p1* 'Z' koordinatına eşittir*p2* M' koordinatı*p1* 'M' koordinatına eşittir*p2* herhangi bir koordinatNaN veya sonsuzluk. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | *p1* ve *p2* geçerli, boş olmayan bir dikdörtgen oluşturmaz: *p1* veya *p2* boş. 'HasZ' bayrağı *p1*'de 'HasZ' bayrağı *p2*'de eşit değil.'HasM' bayrağı *p1*'de 'HasM' bayrağı *p2*'de eşit değil.'X' koordinatı *p1*'de 'X' koordinatı *p2*'de eşittir.'Y' koordinatı *p1*'de 'Y' koordinatı *p2*'de eşittir.'Z' koordinatı *p1*'de 'Z' koordinatı *p2*'de eşittir.'M' koordinatı *p1*'de 'M' koordinatı *p2*'de eşittir. Herhangi bir koordinat NaN veya sonsuzdur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

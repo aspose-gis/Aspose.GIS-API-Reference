@@ -1,7 +1,7 @@
 ---
-title: LineString.StartPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString mülk. Eğrinin başlangıç noktasının bir kopyasını döndürür.
+title: "LineString.StartPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString özelliği. Eğrinin başlangıç noktasının bir kopyasını döndürür"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.geometries/linestring/startpoint/
@@ -14,17 +14,17 @@ Eğrinin başlangıç noktasının bir kopyasını döndürür.
 public override IPoint StartPoint { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Geometri boş. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

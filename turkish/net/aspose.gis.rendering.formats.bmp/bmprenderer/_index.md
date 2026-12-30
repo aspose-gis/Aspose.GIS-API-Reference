@@ -1,30 +1,30 @@
 ---
-title: Class BmpRenderer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer sınıf. birRenderer bu işlerMap BMP dosyasına.
+title: "Sınıf BmpRenderer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer sınıfı. Haritayı BMP dosyasına render eden bir Renderer."
 type: docs
-weight: 1560
+weight: 4010
 url: /tr/net/aspose.gis.rendering.formats.bmp/bmprenderer/
 ---
 ## BmpRenderer class
 
-bir[`Renderer`](../../aspose.gis.rendering/renderer/) bu işler[`Map`](../../aspose.gis.rendering/map/) BMP dosyasına.
+Bir [`Renderer`](../../aspose.gis.rendering/renderer/) , [`Map`](../../aspose.gis.rendering/map/) dosyasını BMP dosyasına render eder.
 
 ```csharp
 public class BmpRenderer : Renderer
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Haritayı oluşturur. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Haritayı oluşturur. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Haritayı render eder. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Haritayı render eder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* ad alanı [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
+* assembly [Aspose.GIS](../../)
 
 

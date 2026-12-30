@@ -1,78 +1,78 @@
 ---
-title: Polygon.Polygon
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon inşaatçı. Yeni bir örneğini başlatır.Polygon sınıf.
+title: "Polygon.Polygon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon yapıcı. Polygon sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-Yeni bir örneğini başlatır.[`Polygon`](../) sınıf.
+[`Polygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Polygon()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`Polygon`](../) sınıf.
+[`Polygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | exteriorRing | ILinearRing | Dış halka. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`Polygon`](../) sınıf.
+[`Polygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | exteriorRing | ILinearRing | Dış halka. |
 | interiorRings | IEnumerable`1 | İç halkalar. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

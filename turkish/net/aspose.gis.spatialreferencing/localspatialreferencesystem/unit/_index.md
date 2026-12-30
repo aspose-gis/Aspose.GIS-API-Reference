@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.Unit
-second_title: Aspose.GIS for .NET API Referansı
-description: LocalSpatialReferenceSystem mülk. Bu SRSnin birimi.
+title: "LocalSpatialReferenceSystem.Unit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LocalSpatialReferenceSystem özelliği. Bu SRS'nin birimi"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
@@ -14,11 +14,11 @@ Bu SRS'nin birimi.
 public Unit Unit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

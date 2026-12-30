@@ -1,29 +1,29 @@
 ---
-title: Class NullLabeling
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.NullLabeling sınıf. NullLabeling uygulandığı bir geometrinin etiketlemesini atlar.
+title: "Sınıf NullLabeling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.NullLabeling sınıf. NullLabeling, uygulandığı geometrinin etiketlenmesini atlar"
 type: docs
-weight: 1670
+weight: 4120
 url: /tr/net/aspose.gis.rendering.labelings/nulllabeling/
 ---
 ## NullLabeling class
 
-`NullLabeling` uygulandığı bir geometrinin etiketlemesini atlar.
+`NullLabeling` uygulandığı geometrinin etiketlenmesini atlar.
 
 ```csharp
 public class NullLabeling : Labeling
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Bir örneğini alır`NullLabeling` . |
+| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | `NullLabeling` örneği alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Labeling](../labeling/)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

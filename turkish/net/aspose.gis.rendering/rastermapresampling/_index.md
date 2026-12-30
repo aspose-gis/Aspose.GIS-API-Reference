@@ -1,35 +1,35 @@
 ---
-title: Class RasterMapResampling
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.RasterMapResampling sınıf. Bu sınıf bir haritayı işlerken tarama katmanının nasıl yeniden örnekleneceğini açıklar.
+title: "Sınıf RasterMapResampling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.RasterMapResampling sınıfı. Bu sınıf, bir harita renderlarken raster katmanı nasıl yeniden örneklenir açıklamaktadır."
 type: docs
-weight: 1760
+weight: 4210
 url: /tr/net/aspose.gis.rendering/rastermapresampling/
 ---
 ## RasterMapResampling class
 
-Bu sınıf, bir haritayı işlerken tarama katmanının nasıl yeniden örnekleneceğini açıklar.
+Bu sınıf, bir harita renderlarken raster katmanı nasıl yeniden örnekleyeceğinizi açıklar.
 
 ```csharp
 public class RasterMapResampling
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [RasterMapResampling](rastermapresampling/)() | Default_Constructor |
+| [RasterMapResampling](rastermapresampling/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Bir haritadaki raster yüksekliğini piksel ve sütun cinsinden belirtir. Değer 0 olarak ayarlanırsa, yükseklik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
-| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Bir haritadaki raster genişliğini piksel ve sütun cinsinden belirtir. Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
+| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Haritadaki raster yüksekliğini piksel ve sütun olarak belirtir. Değer 0 olarak ayarlanırsa, yükseklik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
+| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Haritadaki raster genişliğini piksel ve sütun olarak belirtir. Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

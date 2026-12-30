@@ -1,24 +1,24 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlBalloonStyle mülk. Balonun görüntülenmesini veya gizlenmesini kontrol eder. Varsayılan değerShow
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlBalloonStyle özelliği. Balonun gösterilip gösterilmeyeceğini kontrol eder. Varsayılan değer Göster."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-Balonun görüntülenmesini veya gizlenmesini kontrol eder. Varsayılan değer:Show
+Balonun görüntülenip gizleneceğini kontrol eder. Varsayılan değer Göster'dir.
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

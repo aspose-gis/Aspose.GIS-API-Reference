@@ -1,23 +1,23 @@
 ---
-title: XyzTiles.Dispose
-second_title: Aspose.GIS for .NET API Referansı
-description: XyzTiles yöntem. Yönetilmeyen kaynakları serbest bırakma serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir.
+title: "XyzTiles.Dispose"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "XyzTiles yöntemi. Yönetilmeyen kaynakların serbest bırakılması, bırakılması veya sıfırlanmasıyla ilgili uygulama tanımlı görevleri gerçekleştirir"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.xyztile/xyztiles/dispose/
 ---
 ## XyzTiles.Dispose method
 
-Yönetilmeyen kaynakları serbest bırakma, serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir.
+Uygulama tanımlı, yönetilmeyen kaynakları serbest bırakma, bırakma veya sıfırlama ile ilişkili görevleri gerçekleştirir.
 
 ```csharp
 public override void Dispose()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [XyzTiles](../)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

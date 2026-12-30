@@ -1,7 +1,7 @@
 ---
-title: License.SetLicense
-second_title: Aspose.GIS for .NET API Referansı
-description: License yöntem. Bileşeni lisanslar.
+title: "License.SetLicense"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "License yöntemi. Bileşeni lisanslar."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/license/setlicense/
@@ -14,29 +14,33 @@ Bileşeni lisanslar.
 public void SetLicense(string licenseName)
 ```
 
-### Notlar
+## Açıklamalar
 
 Lisansı aşağıdaki konumlarda bulmaya çalışır:
 
 1. Açık yol.
 
-2. Aspose bileşen montajını içeren klasör.
+2. Aspose bileşen derlemesini içeren klasör.
 
-3. İstemcinin çağrı derlemesini içeren klasör.
+3. İstemcinin çağıran derlemesini içeren klasör.
 
 4. Giriş (başlangıç) derlemesini içeren klasör.
 
-5. İstemcinin çağrı derlemesinde katıştırılmış bir kaynak.
+5. İstemcinin çağıran derlemesindeki gömülü kaynak.
 
-**Not:**.NET Compact Framework üzerinde, lisansı yalnızca şu konumlarda bulmaya çalışır:
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. Açık yol.
 
-2. İstemcinin çağrı derlemesinde katıştırılmış bir kaynak.
+2. İstemcinin çağıran derlemesindeki gömülü kaynak.
 
-### Örnekler
+2. Aspose bileşen JAR dosyasını içeren klasör.
 
-Bu örnekte, bileşenini içeren klasörde, çağıran derlemeyi içeren klasörde, giriş derlemesinin klasöründe ve ardından çağıran derlemenin katıştırılmış kaynakları. Tam veya kısa dosya adı veya katıştırılmış bir kaynağın adı olabilir. Değerlendirme moduna geçmek için boş bir dize kullanın.
+3. İstemcinin çağıran JAR dosyasını içeren klasör.
+
+## Örnekler
+
+Bu örnekte, bileşeni içeren klasörde, çağıran derlemeyi içeren klasörde, giriş derlemesinin klasöründe ve ardından çağıran derlemenin gömülü kaynaklarında MyLicense.lic adlı bir lisans dosyası bulunmaya çalışılacaktır.
 
 ```csharp
 [C#]
@@ -51,11 +55,20 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
-### Ayrıca bakınız
+bileşen jar dosyası:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+Tam veya kısa bir dosya adı ya da gömülü kaynağın adı olabilir. Değerlendirme moduna geçmek için boş bir dize kullanın.
+
+### Ayrıca Bakınız
 
 * class [License](../)
-* ad alanı [Aspose.Gis](../../license/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -67,15 +80,15 @@ Bileşeni lisanslar.
 public void SetLicense(Stream stream)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | stream | Stream | Lisansı içeren bir akış. |
 
-### Notlar
+## Açıklamalar
 
-Akıştan lisans yüklemek için bu yöntemi kullanın.
+Bu yöntemi bir akıştan lisans yüklemek için kullanın.
 
-### Örnekler
+## Örnekler
 
 ```csharp
 [C#]
@@ -88,12 +101,15 @@ license.SetLicense(myStream);
 
 Dim license as License = new License
 license.SetLicense(myStream)
+
+License license = new License();
+license.setLicense(myStream);
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [License](../)
-* ad alanı [Aspose.Gis](../../license/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

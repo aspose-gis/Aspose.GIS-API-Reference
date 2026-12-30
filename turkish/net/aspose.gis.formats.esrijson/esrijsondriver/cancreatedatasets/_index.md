@@ -1,27 +1,27 @@
 ---
-title: EsriJsonDriver.CanCreateDatasets
-second_title: Aspose.GIS for .NET API Referansı
-description: EsriJsonDriver mülk. Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır.
+title: "EsriJsonDriver.CanCreateDatasets"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "EsriJsonDriver özelliği. Bu sürücünün veri setleri oluşturup oluşturamayacağını gösteren bir değeri alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.esrijson/esrijsondriver/cancreatedatasets/
 ---
 ## EsriJsonDriver.CanCreateDatasets property
 
-Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır.
+Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , bu sürücü veri kümeleri oluşturabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü veri kümeleri oluşturabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [EsriJsonDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

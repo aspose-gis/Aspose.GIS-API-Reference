@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
+title: "GeometryCollection.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Belirtilen nesnenin mevcut nesneye eşit olup olmadığını belirler"
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.geometries/geometrycollection/equals/
@@ -14,43 +14,43 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public override bool Equals(object obj)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | obj | Object | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-true belirtilen nesne geçerli nesneye eşitse; Aksi takdirde, yanlış.
+true eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(IGeometryCollection) {#equals}
 
-Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir.
 
 ```csharp
 public bool Equals(IGeometryCollection other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometryCollection | Bu nesneyle karşılaştırılacak bir nesne. |
+| diğer | IGeometryCollection | Bu nesneyle karşılaştırmak için bir nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-geçerli nesne şuna eşitse true*other* parametre; Aksi takdirde, yanlış.
+true eğer mevcut nesne *other* parametresine eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: StarGeneratorOptions.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: StarGeneratorOptions yöntem. Nesneyi birbirine klonlayın.
+title: "StarGeneratorOptions.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "StarGeneratorOptions yöntemi. Nesneyi birbirine klonla"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.geotools/stargeneratoroptions/clone/
 ---
 ## StarGeneratorOptions.Clone method
 
-Nesneyi birbirine klonlayın.
+Nesneyi birbirine klonla.
 
 ```csharp
 public StarGeneratorOptions Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Nesneyi birbirine klonla[`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
+Nesneyi birbirine klonla [`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [StarGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

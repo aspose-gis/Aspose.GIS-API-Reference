@@ -1,32 +1,32 @@
 ---
-title: Rule.CreateElseRule
-second_title: Aspose.GIS for .NET API Referansı
-description: Rule yöntem. Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir sembolleştirici uygulayan yeni kural oluşturur.
+title: "Rule.CreateElseRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Rule yöntemi. Herhangi bir filter rule ile eşleşmediğinde bir sembolleyiciyi özelliğe uygulayan yeni bir kural oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir sembolleştirici uygulayan yeni kural oluşturur.
+Filtre kuralıyla eşleşmediğinde her zaman bir sembolleyiciyi özelliğe uygulayan yeni bir kural oluşturur.
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Uygulanacak simgeleştirici. |
+| symbolizer | VectorSymbolizer | Uygulanacak sembolleyici. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni Kural nesnesi.
+Yeni Rule nesnesi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

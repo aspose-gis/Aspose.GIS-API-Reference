@@ -1,24 +1,24 @@
 ---
-title: DriverOptions.XYPrecisionModel
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. birPrecisionModel geometriler eklendiğinde X ve Y koordinatlarına uygulanacakVectorLayer veya sayfadan okunduklarındaVectorLayer . Varsayılan değerExact .
+title: "DriverOptions.XYPrecisionModel"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Geometriler VectorLayer'a eklendiğinde veya VectorLayer'dan okunduğunda X ve Y koordinatlarına uygulanacak bir PrecisionModel. Varsayılan değer Exact'tir."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis/driveroptions/xyprecisionmodel/
 ---
 ## DriverOptions.XYPrecisionModel property
 
-bir[`PrecisionModel`](../../precisionmodel/) geometriler eklendiğinde X ve Y koordinatlarına uygulanacak[`VectorLayer`](../../vectorlayer/) veya sayfadan okunduklarında[`VectorLayer`](../../vectorlayer/) . Varsayılan değer:[`Exact`](../../precisionmodel/exact/) .
+Geometriler [`VectorLayer`](../../vectorlayer/)e eklendiğinde veya [`VectorLayer`](../../vectorlayer/)den okunduğunda X ve Y koordinatlarına uygulanacak bir [`PrecisionModel`](../../precisionmodel/). Varsayılan değer [`Exact`](../../precisionmodel/exact/)dır.
 
 ```csharp
 public PrecisionModel XYPrecisionModel { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

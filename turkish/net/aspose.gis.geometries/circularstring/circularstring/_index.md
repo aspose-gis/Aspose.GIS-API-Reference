@@ -1,78 +1,78 @@
 ---
-title: CircularString.CircularString
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString inşaatçı. Yeni bir örneğini başlatır.CircularString sınıf.
+title: "CircularString.CircularString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString yapıcı. CircularString sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-Yeni bir örneğini başlatır.[`CircularString`](../) sınıf.
+Yeni bir [`CircularString`](../) sınıf örneği başlatır.
 
 ```csharp
 public CircularString()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`CircularString`](../) sınıf.
+Yeni bir [`CircularString`](../) sınıf örneği başlatır.
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Puanların toplanması. |
+| koleksiyon | IEnumerable`1 | Noktaların koleksiyonu. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| InvalidOperationException | Herhangi bir nokta boş (onun[`IsEmpty`](../../igeometry/isempty/) dır-dir`true`). |
+| ArgumentNullException | Argüman `null`. |
+| InvalidOperationException | Herhangi bir nokta boşsa (onun [`IsEmpty`](../../igeometry/isempty/) `true` olur). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(ICircularString) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`CircularString`](../) sınıf.
+Yeni bir [`CircularString`](../) sınıf örneği başlatır.
 
 ```csharp
 public CircularString(ICircularString other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | ICircularString | Verilerin kopyalanacağı diğer dize. |
+| diğer | ICircularString | Verilerin kopyalanacağı diğer dize. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

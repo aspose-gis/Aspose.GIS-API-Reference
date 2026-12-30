@@ -1,7 +1,7 @@
 ---
-title: CircularString.IsEmpty
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString mülk. Bu örneğin boş olup olmadığını gösteren bir değer alır.
+title: "CircularString.IsEmpty"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString özelliği. Bu örneğin boş olup olmadığını belirten bir değer alır"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.geometries/circularstring/isempty/
@@ -14,14 +14,14 @@ Bu örneğin boş olup olmadığını gösteren bir değer alır.
 public override bool IsEmpty { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örnek boşsa; aksi takdirde,`false` .
+`true` eğer bu örnek boşsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

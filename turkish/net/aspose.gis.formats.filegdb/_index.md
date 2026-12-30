@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.FileGdb
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.FileGdbad alanı ESRI Dosyası Geodatabase format. ile çalışmak için sınıflar sağlar
+title: "Aspose.Gis.Formats.FileGdb"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.FileGdb ad alanı, ESRI File Geodatabase formatı ile çalışmak için sınıflar sağlar."
 type: docs
-weight: 50
+weight: 250
 url: /tr/net/aspose.gis.formats.filegdb/
 ---
-`Aspose.Gis.Formats.FileGdb`ad alanı, ESRI Dosyası Geodatabase format. ile çalışmak için sınıflar sağlar
+`Aspose.Gis.Formats.FileGdb` ad alanı, ESRI Dosya Coğrafi Veritabanı formatı ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | Bir FileGDB katmanı içinde bir koordinat kesinlik ızgarası. |
-| [FileGdbDriver](./filegdbdriver/) | ESRI Dosyası Geodatabase formatı için bir sürücü. |
+| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | Bir FileGDB katmanı içinde koordinat hassasiyet ızgarası. |
+| [FileGdbDriver](./filegdbdriver/) | ESRI File Geodatabase formatı için bir sürücü. |
 | [FileGdbOptions](./filegdboptions/) | FileGDB formatı için sürücüye özgü seçenekler. |
 
 

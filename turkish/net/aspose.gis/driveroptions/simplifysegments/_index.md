@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegments
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. Her geometride aynı parça üzerinde bulunan noktaların silinip silinmediğini belirler. varsayılanlarfalse .
+title: "DriverOptions.SimplifySegments"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Her geometride aynı segment üzerinde bulunan noktaların silinip silinmeyeceğini belirler. Varsayılan değer false."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/driveroptions/simplifysegments/
 ---
 ## DriverOptions.SimplifySegments property
 
-Her geometride aynı parça üzerinde bulunan noktaların silinip silinmediğini belirler. varsayılanlar`false` .
+Her geometri içinde aynı segmentte bulunan noktaları silip silmeyeceğini belirler. Varsayılan `false`.
 
 ```csharp
 public bool SimplifySegments { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu bir açma seçeneğidir - oluşturmayı etkilemez.
+Bu bir açılış seçeneğidir - oluşturmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

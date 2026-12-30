@@ -1,34 +1,34 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryOperations yöntem. Aynı segment üzerinde bulunan noktaları silin.
+title: "GeometryOperations.SimplifySegments"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryOperations yöntemi. Aynı segmentte bulunan noktaları sil"
 type: docs
-weight: 50
+weight: 90
 url: /tr/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
 
-Aynı segment üzerinde bulunan noktaları silin.
+Aynı segmentte bulunan noktaları sil.
 
 ```csharp
 public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Ekstra noktayı silmek için geometri |
-| options | SimplifySegmentsOptions | Ekstra noktayı silme seçenekleri |
+| geometri | IGeometry | Ekstra noktayı silmek için geometri |
+| seçenekler | SimplifySegmentsOptions | Ekstra noktayı silmek için seçenekler |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Ekstra nokta silindikten sonraki geometri
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* ad alanı [Aspose.Gis.GeoTools](../../geometryoperations/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

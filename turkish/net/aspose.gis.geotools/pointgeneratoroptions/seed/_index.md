@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.Seed
-second_title: Aspose.GIS for .NET API Referansı
-description: PointGeneratorOptions mülk. Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı.
+title: "PointGeneratorOptions.Seed"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointGeneratorOptions özelliği. Bir dizi sahte rastgele sayı için tohum değerini hesaplamakta kullanılan bir sayı"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geotools/pointgeneratoroptions/seed/
 ---
 ## PointGeneratorOptions.Seed property
 
-Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı.
+Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı.
 
 ```csharp
 public int Seed { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PointGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

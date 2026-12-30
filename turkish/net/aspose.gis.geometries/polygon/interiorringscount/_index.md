@@ -1,7 +1,7 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon mülk. İç halkaların sayısını alır.
+title: "Polygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon özelliği. İç halkaların sayısını alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/polygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /tr/net/aspose.gis.geometries/polygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
 İç halkaların sayısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

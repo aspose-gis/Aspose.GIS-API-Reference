@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. Bunun içinde bulunan yolları döndürürÖzetYol  eğer bu bir directory. ise
+title: "AbstractPath.ListDirectory"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bu AbstractPath bir dizinse, içinde bulunan yolları döndürür."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-Bunun içinde bulunan yolları döndürür`ÖzetYol` , eğer bu bir directory. ise
+Bu `AbstractPath` bir dizinse, içinde bulunan yolları döndürür.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bunun içinde bulunan yollar`ÖzetYol` .
+`AbstractPath` içinde bulunan yollar.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

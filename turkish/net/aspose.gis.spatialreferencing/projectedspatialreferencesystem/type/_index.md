@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Type
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystem mülk. İadeProjected .
+title: "ProjectedSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystem özelliği. Projected döndürür"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-İadeProjected .
+Projected döndürür.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [ProjectedSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

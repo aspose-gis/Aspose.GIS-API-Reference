@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters mülk. Öngörülen SRSnin adı. Varsayılan Adsızdır.
+title: "ProjectedSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters özelliği. Projeksiyonlu SRS'nin adı. Varsayılanı Unnamed."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Name property
 
-Öngörülen SRS'nin adı. Varsayılan "Adsız"dır.
+Projected SRS'nin adı. Varsayılan "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

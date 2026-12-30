@@ -1,85 +1,85 @@
 ---
-title: FileDriver.EditLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: FileDriver yöntem. Düzenleme için bir katman açar.
+title: "FileDriver.EditLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileDriver yöntemi. Bir katmanı düzenleme için açar"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/filedriver/editlayer/
 ---
 ## EditLayer(string, DriverOptions) {#editlayer_1}
 
-Düzenleme için bir katman açar.
+Bir katmanı düzenleme için açar.
 
 ```csharp
 public VectorLayer EditLayer(string path, DriverOptions options = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../vectorlayer/).
+Bir [`VectorLayer`](../../vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-Düzenleme için bir katman açar.
+Bir katmanı düzenleme için açar.
 
 ```csharp
 public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../vectorlayer/).
+Bir [`VectorLayer`](../../vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | NotSupportedException | Sürücü katmanları düzenleyemez. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Notlar
+## Açıklamalar
 
-Sürücü, tüm özellikleri içeren bir iç katman oluşturur. Ancak RAM yerine disk alanı kullanma seçeneğimiz var. Kaynakların daha optimum kullanımı için sürücüler var (sürücüyle ilgili belgelere bakın). Ayrıca sürücü, katmanları oluşturup açabiliyorsa bir katmanı düzenleyebilir.
+Sürücü, tüm özellikleri içeren bir iç katman oluşturur. Ancak RAM yerine disk alanı kullanma seçeneğimiz vardır. Kaynakların daha optimal kullanımı için sürücüler mevcuttur (belirli sürücü belgelerine bakın). Ayrıca sürücü, katmanları oluşturup açabiliyorsa bir katmanı düzenleyebilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

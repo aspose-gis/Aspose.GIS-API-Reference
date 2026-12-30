@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: CsvDriver yöntem. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler.
+title: "CsvDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CsvDriver yöntemi. Belirtilen mekansal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.formats.csv/csvdriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip destekl
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösteren Boole değeri.
+Boolean değer, belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösterir.
 
-### Notlar
+## Açıklamalar
 
-CSV için desteklenen tek uzamsal referans sistemi WGS84. 'dir.
+CSV için, desteklenen tek mekansal referans sistemi WGS84'tür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* ad alanı [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

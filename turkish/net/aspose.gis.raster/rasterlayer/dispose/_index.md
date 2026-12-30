@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.Dispose
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer yöntem. tarafından kullanılan kaynakları serbest bırakır.RasterLayer .
+title: "RasterLayer.Dispose"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer yöntemi. RasterLayer tarafından kullanılan kaynakları serbest bırakır"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.raster/rasterlayer/dispose/
 ---
 ## RasterLayer.Dispose method
 
-tarafından kullanılan kaynakları serbest bırakır.[`RasterLayer`](../) .
+[`RasterLayer`](../) tarafından kullanılan kaynakları serbest bırakır.
 
 ```csharp
 public void Dispose()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

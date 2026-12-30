@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Belirtilen geometriyi koleksiyona ekler.
+title: "GeometryCollection.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Belirtilen geometriyi koleksiyona ekler"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.geometries/geometrycollection/add/
@@ -14,23 +14,23 @@ Belirtilen geometriyi koleksiyona ekler.
 public void Add(IGeometry geometry)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Eklenecek geometri. |
+| geometri | IGeometry | Eklenecek geometri. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | Koleksiyon, bu türden geometrileri kabul etmez. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometri ve[`SpatialReferenceSystem`](../spatialreferencesystem/) bağımsız değişkenin ikisi de değil `null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Koleksiyon bu türdeki geometrileri kabul etmiyor. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` bu geometri için ve argümanın `[`SpatialReferenceSystem`](../spatialreferencesystem/)` ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

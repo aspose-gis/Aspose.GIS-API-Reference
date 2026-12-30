@@ -1,9 +1,9 @@
 ---
-title: Enum HorizontalAnchor
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor Sıralama. Yatay olarak hizalanacak tarafı belirtir.
+title: "HorizontalAnchor Enum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor enum. Yatay olarak hizalanacak tarafı belirtir."
 type: docs
-weight: 1820
+weight: 4270
 url: /tr/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
@@ -14,17 +14,17 @@ Yatay olarak hizalanacak tarafı belirtir.
 public enum HorizontalAnchor
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Center | `0` | Merkezlerin hizalanacağını belirtir. |
 | Left | `1` | Sol tarafların hizalanacağını belirtir. |
 | Right | `2` | Sağ tarafların hizalanacağını belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

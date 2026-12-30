@@ -1,35 +1,35 @@
 ---
-title: VectorLayer.RemoveAt
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. KaldırFeature belirtilen dizinde.
+title: "VectorLayer.RemoveAt"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Belirtilen indeksteki Feature'ı kaldırır"
 type: docs
-weight: 160
+weight: 180
 url: /tr/net/aspose.gis/vectorlayer/removeat/
 ---
 ## VectorLayer.RemoveAt method
 
-Kaldır[`Feature`](../../feature/) belirtilen dizinde.
+Belirtilen indeksteki [`Feature`](../../feature/) öğesini kaldır.
 
 ```csharp
 public virtual void RemoveAt(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | Özelliğin dizini. |
+| indeks | Int32 | Özelliğin indeksi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman düzenlenebilir değilse atılır. |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| InvalidOperationException | Katman düzenlenebilir değilse fırlatılır. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

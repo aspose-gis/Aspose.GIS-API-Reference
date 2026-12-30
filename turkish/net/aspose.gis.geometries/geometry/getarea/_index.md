@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetArea
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin alanını hesaplar.
+title: "Geometry.GetArea"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometrinin alanını hesaplar"
 type: docs
 weight: 200
 url: /tr/net/aspose.gis.geometries/geometry/getarea/
@@ -14,14 +14,14 @@ Bu geometrinin alanını hesaplar.
 public double GetArea()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin alanı. Bu geometrinin elemanlarının alanlarının toplamı, eğer bu geometri bir[`GeometryCollection`](../../geometrycollection/) .
+Bu geometrinin alanı. Bu geometri bir [`GeometryCollection`](../../geometrycollection/) ise, bu geometrinin öğelerinin alanlarının toplamı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

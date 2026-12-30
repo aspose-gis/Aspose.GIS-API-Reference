@@ -1,36 +1,36 @@
 ---
-title: Feature.UnsetValue
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Öznitelik değerini bu özellikten kaldırır.
+title: "Feature.UnsetValue"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Bu özelliğin öznitelik değerini kaldırır."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis/feature/unsetvalue/
 ---
 ## Feature.UnsetValue method
 
-Öznitelik değerini bu özellikten kaldırır.
+Bu özelliğin öznitelik değerini kaldırır.
 
 ```csharp
 public void UnsetValue(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attributeName | String | Özelliğin adı. |
+| attributeName | String | Öznitelik adı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| InvalidOperationException | Bu özelliğin değeri değiştirilemez. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
-| ArgumentNullException | öznitelik adı`null`. |
+| InvalidOperationException | Bu öznitelik değeri kaldırılamaz. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
+| ArgumentNullException | Öznitelik adı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

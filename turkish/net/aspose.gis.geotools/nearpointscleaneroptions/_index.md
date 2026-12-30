@@ -1,41 +1,41 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions sınıf. Birbirine çok yakın noktaları silme seçenekleri.
+title: "Sınıf NearPointsCleanerOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.NearPointsCleanerOptions sınıfı. Birbirine çok yakın noktaları silmek için seçenekler"
 type: docs
-weight: 830
+weight: 2590
 url: /tr/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
 
-Birbirine çok yakın noktaları silme seçenekleri.
+Birbirine çok yakın olan noktaları silmek için seçenekler.
 
 ```csharp
 public class NearPointsCleanerOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Varsayılan olarak başlangıç alanlarıyla bir örnek oluşturun. |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Örneğin kopyasını oluştur`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | `NearPointsCleanerOptions` örneğinin bir kopyasını oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Kontrol için parametre başka bir noktaya yakın bir noktadır. Varsayılan değer 0. |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Bir noktanın başka bir noktaya yakın olup olmadığını kontrol etmek için parametre. Varsayılan değer 0'dır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Nesnenin kopyasını oluştur. |
+| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Nesnenin bir kopyasını oluştur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

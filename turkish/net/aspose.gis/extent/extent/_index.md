@@ -1,69 +1,69 @@
 ---
-title: Extent.Extent
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent inşaatçı. Yeni örnek oluşturur.
+title: "Extent.Extent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/extent/extent/
 ---
 ## Extent() {#constructor}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public Extent()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Extent(SpatialReferenceSystem) {#constructor_1}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public Extent(SpatialReferenceSystem srs)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkili. Olabilir`null` SRS'nin bilinmediğini belirtmek için. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkilidir. SRS'nin bilinmediğini göstermek için `null` olabilir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Extent(double, double, double, double, SpatialReferenceSystem) {#constructor_2}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public Extent(double xMin, double yMin, double xMax, double yMax, SpatialReferenceSystem srs = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | xMin | Double | Minimum X değeri. |
-| yMin | Double | Asgari Y değeri. |
-| xMax | Double | Maksimum X değeri. |
-| yMax | Double | Maksimum Y değeri. |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkili. Olabilir`null` SRS'nin bilinmediğini belirtmek için. |
+| yMin | Double | Minimum Y değeri. |
+| xMax | Double | Maximum X değeri. |
+| yMax | Double | Maximum Y değeri. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkilidir. SRS'nin bilinmediğini göstermek için `null` olabilir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

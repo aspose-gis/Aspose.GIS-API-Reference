@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: PolygonGeneratorOptions mülk. Oluşturulacak çokgen sayısı.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PolygonGeneratorOptions özelliği. Oluşturulacak çokgen sayısı"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geotools/polygongeneratoroptions/count/
@@ -14,10 +14,10 @@ Oluşturulacak çokgen sayısı.
 public int Count { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PolygonGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

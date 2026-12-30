@@ -1,33 +1,33 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MScale
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbCoordinatePrecisionGrid mülk. M koordinatının ölçeğini alır veya ayarlar. olarak ayarlanırsanull varsayılan kullanılır.
+title: "FileGdbCoordinatePrecisionGrid.MScale"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbCoordinatePrecisionGrid özelliği. M koordinatının ölçeğini alır veya ayarlar. Null olarak ayarlanırsa varsayılan kullanılır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-M koordinatının ölçeğini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır.
+M koordinatının ölçeğini alır veya ayarlar. `null` olarak ayarlanırsa varsayılan kullanılır.
 
 ```csharp
 public double? MScale { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Argüman olumlu değil. |
+| ArgumentOutOfRangeException | Argüman pozitif değil. |
 
-### Notlar
+## Açıklamalar
 
-Varsayılan değer:`MSölçek = 1 / MTolerans * 10` .
+Varsayılan değer `MScale = 1 / MTolerance * 10`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

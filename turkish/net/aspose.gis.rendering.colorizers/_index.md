@@ -1,21 +1,21 @@
 ---
-title: Aspose.Gis.Rendering.Colorizers
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Colorizers ad alanı tarama hücrelerinin oluşturulmasını yapılandırmak için sınıflar sağlar.
+title: "Aspose.Gis.Rendering.Colorizers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Colorizers ad alanı, raster hücrelerinin render edilmesini yapılandırmak için sınıflar sağlar."
 type: docs
-weight: 290
+weight: 670
 url: /tr/net/aspose.gis.rendering.colorizers/
 ---
-`Aspose.Gis.Rendering.Colorizers` ad alanı tarama hücrelerinin oluşturulmasını yapılandırmak için sınıflar sağlar.
+`Aspose.Gis.Rendering.Colorizers` ad alanı, render raster hücrelerini yapılandırmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [BandColor](./bandcolor/) | Belirtilen bant indeksi için bant değerlerini ve bir renk bileşenini ilişkilendirir. Minimum ve maksimum arasında doğrusal olarak enterpolasyon yapılacak bant değerleri vardır. |
-| [MultiBandColor](./multibandcolor/) | Çok bantlı renklendirici, raster için kırmızı, yeşil ve mavi bileşenleri belirtir. |
-| [NullColorizer](./nullcolorizer/) | `Boş Renklendirici` hiçbir şey çizmez ve uygulandığı tarama hücresinin oluşturulmasını etkili bir şekilde atlar. |
-| [RasterColorizer](./rastercolorizer/) | Bir raster oluşturan renklendirici için soyut kök sınıf. |
-| [SingleBandColor](./singlebandcolor/) | Tek bantlı renklendirici, raster için gri bir bileşen belirtir. |
+| [BandColor](./bandcolor/) | Belirtilen bant indeksi için bant değerlerini ve bir renk bileşenini ilişkilendirir. Minimum ve maksimum arasındaki bant değerleri doğrusal olarak ara değerlenir. |
+| [MultiBandColor](./multibandcolor/) | Multiband renkleyici, bir raster için kırmızı, yeşil ve mavi bileşenleri belirtir. |
+| [NullColorizer](./nullcolorizer/) | `NullColorizer` hiçbir şey çizmez ve uygulandığı raster hücresinin render edilmesini etkili bir şekilde atlar. |
+| [RasterColorizer](./rastercolorizer/) | Raster render eden renkleyici için soyut kök sınıf. |
+| [SingleBandColor](./singlebandcolor/) | Tek bant renkleyici, bir raster için gri bir bileşen belirtir. |
 
 

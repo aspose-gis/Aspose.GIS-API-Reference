@@ -1,9 +1,9 @@
 ---
-title: FileGdbOptions.ObjectIdFieldName
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbOptions mülk. Nesne kimliği alanının adı.
+title: "FileGdbOptions.ObjectIdFieldName"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbOptions özelliği. Nesne kimliği alanının adı"
 type: docs
-weight: 60
+weight: 90
 url: /tr/net/aspose.gis.formats.filegdb/filegdboptions/objectidfieldname/
 ---
 ## FileGdbOptions.ObjectIdFieldName property
@@ -14,20 +14,20 @@ Nesne kimliği alanının adı.
 public string ObjectIdFieldName { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Değer geçerli bir alan adı değil. Geçerli bir alan adı: olmalıdır Olma`null` ve boş değilLatin harfi veya alt çizgi ile başlayınYalnızca Latin harflerini, rakamları veya alt çizgileri içerir |
+| ArgumentException | Değer geçerli bir alan adı değildir. Geçerli bir alan adı şunları sağlamalıdır: `null` olmamalı ve boş olmamalıdır; Latin harfi veya alt çizgi ile başlamalıdır; yalnızca Latin harfleri, rakamlar veya alt çizgiler içermelidir. |
 
-### Notlar
+## Açıklamalar
 
-Bu bir oluşturma seçeneğidir ve okumayı etkilemez. Nesne kimliği alanının (sütun) adını tanımlar. Varsayılanlar "OBJECTID" şeklindedir. İçinde herhangi bir öznitelik varsa[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) bu özelliğin değerine eşit bir ada sahipse, o zaman bu öznitelik yeniden adlandırılır.
+Bu bir oluşturma seçeneğidir ve okuma ve düzenlemeyi etkilemez. Nesne kimliği alanının (sütun) adını tanımlar. Varsayılan değer "OBJECTID"'dır. [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) içinde bu özelliğin değeriyle aynı ada sahip herhangi bir öznitelik varsa, o öznitelik yeniden adlandırılır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbOptions](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

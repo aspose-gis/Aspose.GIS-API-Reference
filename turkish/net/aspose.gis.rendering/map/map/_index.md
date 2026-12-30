@@ -1,36 +1,52 @@
 ---
-title: Map.Map
-second_title: Aspose.GIS for .NET API Referansı
-description: Map inşaatçı. Yeni örneğini oluştururHarita sınıf.
+title: "Map.Map"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map yapıcı. Map sınıfının yeni bir örneğini oluşturur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering/map/map/
 ---
-## Map constructor
+## Map(Measurement, Measurement) {#constructor_1}
 
-Yeni örneğini oluşturur`Harita` sınıf.
+`Map` sınıfının yeni bir örneğini oluşturur.
 
 ```csharp
 public Map(Measurement width, Measurement height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | width | Measurement | Haritanın genişliği. |
 | height | Measurement | Haritanın yüksekliği. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Genişlik veya yükseklik birimiMapUnits . |
-| ArgumentOutOfRangeException | Genişlik veya yükseklik negatif veya sıfırdır. |
+| ArgumentException | Genişlik veya yüksekliğin birimi MapUnits'tir. |
+| ArgumentOutOfRangeException | Genişlik veya yükseklik negatif ya da sıfırdır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Map() {#constructor}
+
+`Map` sınıfının yeni bir örneğini oluşturur.
+
+```csharp
+public Map()
+```
+
+### Ayrıca Bakınız
+
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

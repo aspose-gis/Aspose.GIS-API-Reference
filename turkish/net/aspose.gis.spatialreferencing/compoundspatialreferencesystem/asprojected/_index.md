@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundSpatialReferenceSystem mülk. Bu SRSnin tahmini gösterimini döndürür. Bu bileşik SRS gerçekten de yansıtılmış bir SRSyi temsil ediyorsa sonuç üç boyutlu yansıtılmış SRS olacaktır X Y yükseklik boyutları ile. Aksi takdirde bir istisna atılacaktır.
+title: "CompoundSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundSpatialReferenceSystem özelliği. Bu SRS'nin izdüşüm temsili döndürür. Eğer bu birleşik SRS gerçekten bir izdüşüm SRS'si ise, sonuç X Y yükseklik boyutlarına sahip üç boyutlu bir izdüşüm SRS olacaktır. Aksi takdirde bir istisna fırlatılacaktır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asprojected/
 ---
 ## CompoundSpatialReferenceSystem.AsProjected property
 
-Bu SRS'nin tahmini gösterimini döndürür. Bu bileşik SRS gerçekten de yansıtılmış bir SRS'yi temsil ediyorsa, sonuç üç boyutlu yansıtılmış SRS olacaktır (X, Y, yükseklik boyutları ile). Aksi takdirde bir istisna atılacaktır.
+Bu SRS'nin projeksiyonlu temsili döndürülür. Bu birleşik SRS gerçekten bir projeksiyonlu SRS temsil ediyorsa, sonuç üç boyutlu bir projeksiyonlu SRS (X, Y, yükseklik boyutlarıyla) olacaktır. Aksi takdirde bir istisna fırlatılır.
 
 ```csharp
 public override ProjectedSpatialReferenceSystem AsProjected { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

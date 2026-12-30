@@ -1,34 +1,34 @@
 ---
-title: Enum StrokeStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.StrokeStyle Sıralama. Bir kontur stili belirtir.
+title: "Enum StrokeStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.StrokeStyle enum. Bir çizgi stilini belirtir"
 type: docs
-weight: 1800
+weight: 4250
 url: /tr/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
 
-Bir kontur stili belirtir.
+Vuruş stilini belirtir.
 
 ```csharp
 public enum StrokeStyle
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Solid | `0` | Düz bir çizgi belirtir. |
 | None | `1` | Çizgi çizilmemesi gerektiğini belirtir. |
-| Dash | `2` | Bir kesik çizgi belirtir. |
+| Dash | `2` | Kesikli bir çizgi belirtir. |
 | Dot | `3` | Noktalı bir çizgi belirtir. |
-| DashDot | `4` | Alternatif noktaları ve tireleri belirtir. |
-| DashDotDot | `5` | Bir tire-nokta-nokta çizgisini belirtir. |
-| Custom | `6` | Özel çizgi desen çizgisi. |
+| DashDot | `4` | Nokta ve kesik çizgilerin alternatifini belirtir . |
+| DashDotDot | `5` | Kesik-nokta-nokta çizgiyi belirtir. |
+| Custom | `6` | Özel kesik desenli çizgi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: MapInfoInterchangeOptions inşaatçı. Yeni örnek oluştur.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapInfoInterchangeOptions yapıcı. Yeni bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
 ---
 ## MapInfoInterchangeOptions constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public MapInfoInterchangeOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapInfoInterchangeOptions](../)
-* ad alanı [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

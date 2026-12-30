@@ -1,65 +1,117 @@
 ---
-title: InMemoryDriver.CreateLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: InMemoryDriver yöntem. Bir katman oluşturur ve yeni özellikler eklemek için açar.
+title: "InMemoryDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "InMemoryDriver yöntemi. Bir katman oluşturur ve yeni özellikler eklemek için açar"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
 ---
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Bir katman oluşturur ve yeni özellikler eklemek için açar.
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Katman zaten var. |
+| InvalidOperationException | Katman zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* ad alanı [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(FeaturesSequence) {#createlayer_5}
+
+Özellikler dizisinden bir katman oluşturur ve yeni özellikler eklemek için açar.
+
+```csharp
+public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
+```
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| featuresSequence | FeaturesSequence | Özellikler dizisi. |
+
+### Dönüş Değeri
+
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
+
+### Ayrıca Bakınız
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [FeaturesSequence](../../../aspose.gis/featuressequence/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(SpatialReferenceSystem) {#createlayer_6}
+
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
+
+```csharp
+public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
+
+### Dönüş Değeri
+
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
+
+### Ayrıca Bakınız
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer() {#createlayer}
 
-Bir katman oluşturur ve yeni özellikler eklemek için açar.
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
 
 ```csharp
 public VectorLayer CreateLayer()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [InMemoryDriver](../)
-* ad alanı [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

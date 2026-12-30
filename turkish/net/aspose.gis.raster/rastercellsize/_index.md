@@ -1,46 +1,46 @@
 ---
-title: Class RasterCellSize
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.RasterCellSize sınıf. Bir haritadaki raster hücrenin boyutunu ölçeğini ve dönüşünü tanımlar.
+title: "Sınıf RasterCellSize"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.RasterCellSize sınıfı. Bir haritada raster hücresinin boyut ölçeğini ve dönüşünü tanımlar"
 type: docs
-weight: 1370
+weight: 3810
 url: /tr/net/aspose.gis.raster/rastercellsize/
 ---
 ## RasterCellSize class
 
-Bir haritadaki raster hücrenin boyutunu, ölçeğini ve dönüşünü tanımlar.
+Haritadaki bir raster hücresinin boyutunu, ölçeğini ve dönüşünü tanımlar.
 
 ```csharp
 public class RasterCellSize : IRasterCellSize
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | Default_Constructor |
+| [RasterCellSize](rastercellsize/)() | Bir `RasterCellSize` örneği oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Piksel yüksekliğini hesaplayın. |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Piksel genişliğinin (x ölçeği) x bileşenini alır veya ayarlar. |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Piksel yüksekliğinin (y ölçeği) y bileşenini alır veya ayarlar, genellikle negatiftir. |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Piksel yüksekliğinin x bileşenini (x eğriliği) alır veya ayarlar. |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Piksel genişliğinin y bileşenini alır veya ayarlar (y-çarpık). |
-| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Piksel genişliğini hesaplayın. |
+| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Piksel yüksekliğini hesapla. |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Piksel genişliğinin x bileşenini alır veya ayarlar (x ölçeği). |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Piksel yüksekliğinin y bileşenini alır veya ayarlar (y ölçeği), genellikle negatif. |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Piksel yüksekliğinin x bileşenini alır veya ayarlar (x eğimi). |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Piksel genişliğinin y bileşenini alır veya ayarlar (y eğimi). |
+| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Piksel genişliğini hesapla. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterCellSize](../irastercellsize/)
-* ad alanı [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

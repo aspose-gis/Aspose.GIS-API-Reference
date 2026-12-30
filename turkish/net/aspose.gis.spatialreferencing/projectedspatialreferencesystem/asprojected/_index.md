@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystem mülk. Bunu iade et.
+title: "ProjectedSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystem özelliği. Bunu döndür"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/
 ---
 ## ProjectedSpatialReferenceSystem.AsProjected property
 
-Bunu iade et.
+Bunu döndür.
 
 ```csharp
 public ProjectedSpatialReferenceSystem AsProjected { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ProjectedSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

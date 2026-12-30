@@ -1,7 +1,7 @@
 ---
-title: MultiSurface.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiSurface mülk. Geometrinin türünü alır.
+title: "MultiSurface.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiSurface özelliği. Geometrinin tipini alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/multisurface/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiSurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../multisurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

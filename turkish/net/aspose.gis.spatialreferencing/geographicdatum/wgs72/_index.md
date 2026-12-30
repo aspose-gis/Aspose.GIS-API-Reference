@@ -1,23 +1,23 @@
 ---
-title: GeographicDatum.Wgs72
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicDatum mülk. WGS 72 verisi.
+title: "GeographicDatum.Wgs72"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicDatum özelliği. WGS 72 datum"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.spatialreferencing/geographicdatum/wgs72/
 ---
 ## GeographicDatum.Wgs72 property
 
-WGS 72 verisi.
+WGS 72 datum.
 
 ```csharp
 public static GeographicDatum Wgs72 { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicDatum](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

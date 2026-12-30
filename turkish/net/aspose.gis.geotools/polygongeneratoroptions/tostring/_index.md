@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: PolygonGeneratorOptions yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "PolygonGeneratorOptions.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PolygonGeneratorOptions yöntemi. Geçerli nesneyi temsil eden bir dize döndürür"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PolygonGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

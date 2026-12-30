@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. Bunu açarÖzetYoldosya olarak.
+title: "AbstractPath.Open"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bu AbstractPath'i dosya olarak açar."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-Bunu açar`ÖzetYol`dosya olarak.
+Bu `AbstractPath`'i bir dosya olarak açar.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| access | FileAccess | üzerinde gerçekleştirilebilecek işlemlerin bir alt kümesini belirtir.Stream. |
+| erişim | FileAccess | Bir Stream üzerinde gerçekleştirilebilecek işlem alt kümesini belirtir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-AStream belirtilen ile açıldıFileAccess .
+Belirtilen FileAccess ile açılmış bir Stream.
 
-### Notlar
+## Açıklamalar
 
-Eğer*access* bayrağa sahipWrite ayarlandı ve dosya mevcut değil, bir mirasçının onu oluşturması gerekir. bir`ÖzetYol` tarafından birden çok kez açılabilir.`Aspose.GIS` . Bu, bir file dosyasını birden çok akışla bağımsız olarak okumak için gereklidir. Sonucu önbelleğe almamalı, bunun yerine yeni döndürmelisinizStream her seferinde bu yöntem çağrılır.
+*access* bayrağı Write olarak ayarlanmışsa ve dosya mevcut değilse, bir türev sınıf bunu oluşturmalıdır. `AbstractPath`, `Aspose.GIS` tarafından birden çok kez açılabilir. Bu, bir dosyayı bağımsız birden çok stream ile okuyabilmek için gereklidir. Sonucu önbelleğe almamalı, bu yöntemin her çağrıldığında yeni bir Stream döndürmelisiniz.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

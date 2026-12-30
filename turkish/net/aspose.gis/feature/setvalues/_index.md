@@ -1,46 +1,46 @@
 ---
-title: Feature.SetValues
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Tüm nitelikler için yeni değerler ayarlar. Ayrıca kullanmayı düşününCopyValues ayar değerlerini tek bir çağrıda düzene sokma yöntemi.
+title: "Feature.SetValues"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Tüm özellikler için yeni değerler ayarlar. Ayrıca tek bir çağrıda değer ayarlamayı kolaylaştırmak için CopyValues yöntemini kullanmayı düşünün."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis/feature/setvalues/
 ---
 ## Feature.SetValues method
 
-Tüm nitelikler için yeni değerler ayarlar. Ayrıca kullanmayı düşünün[`CopyValues`](../copyvalues/) ayar değerlerini tek bir çağrıda düzene sokma yöntemi.
+Tüm özellikler için yeni değerler ayarlar. Ayrıca tek bir çağrıda değer ayarlamayı kolaylaştırmak için [`CopyValues`](../copyvalues/) yöntemini kullanmayı düşünün.
 
 ```csharp
 public int SetValues(object[] values)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| values | Object[] | Yeni değerler dizisi. |
+| değerler | Object[] | Yeni değerlerin dizisi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Ayarlanan özellik değerlerinin sayısı.
+Ayarlanan özellik değeri sayısı.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman olamaz`null`. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
+| ArgumentNullException | Argüman `null` olamaz. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| InvalidCastException | Değerin türü uygulanmıyorIConvertible. |
-| FormatException | Değer yanlış biçimde olduğundan dönüştürme başarısız oldu. |
-| OverflowException | Taşma nedeniyle dönüştürme başarısız oldu. |
+| InvalidCastException | Değerin türü IConvertible arayüzünü uygulamıyor. |
+| FormatException | Değer hatalı formatta olduğu için dönüşüm başarısız oldu. |
+| OverflowException | Taşma nedeniyle dönüşüm başarısız oldu. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, her değeri otomatik olarak özniteliğin türüne dönüştürür.  Değerler dizisinin uzunluğunun özellikteki öznitelik sayısıyla eşleşmesi gerekmez. Dizinin uzunluğu öznitelik sayısından büyükse, dizi değerlerinin tümü özniteliklere kopyalanır; daha azsa, 0. sıralı öznitelik değerinden başlayarak, özniteliklerine yalnızca dizi uzunluğu değer sayısı kopyalanır
+Bu yöntem, her bir değeri otomatik olarak özelliğin türüne dönüştürür. Değerler dizisinin uzunluğunun özellik sayısıyla eşleşmesi gerekmez. Dizi uzunluğu özellik sayısından büyükse, dizi değerlerinin tümü özelliklere kopyalanır; daha küçükse, yalnızca dizi uzunluğu kadar değer özelliklere, sıralama 0 olan özellik değerinden başlayarak kopyalanır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IRasterValues.IsNull
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterValues yöntem. Raster değerinin belirtilen bantta ayarlanıp ayarlanmadığını kontrol eder.
+title: "IRasterValues.IsNull"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterValues yöntemi. Raster değerinin belirtilen bandda ayarlanıp ayarlanmadığını kontrol eder"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.raster/irastervalues/isnull/
@@ -14,18 +14,18 @@ Raster değerinin belirtilen bantta ayarlanıp ayarlanmadığını kontrol eder.
 public bool IsNull(int bandIndex = 0)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bandIndex | Int32 | Grubun indeksi. Numaralandırma 0'dan başlar. |
+| bandIndex | Int32 | Bandın indeksi. Numaralandırma 0'dan başlar. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Mevcut değilse 'yanlış' döndürün.
+Mevcut değilse 'false' döndür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterValues](../)
-* ad alanı [Aspose.Gis.Raster](../../irastervalues/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "IGeometry.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 340
 url: /tr/net/aspose.gis.geometries/igeometry/toeditable/
@@ -14,16 +14,16 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public Geometry ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -36,25 +36,25 @@ public T ToEditable<T>()
     where T : Geometry
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| T | Alınacak geometrinin türü. mirasçısı olmalı[`Geometry`](../../geometry/) sınıf. |
+| T | Alınacak geometrinin tipi. [`Geometry`](../../geometry/) sınıfının bir türevi olmalıdır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidCastException | Bu geometrinin düzenlenebilir bir kopyası yazıya aktarılamıyor*T* . |
+| InvalidCastException | Bu geometrinin düzenlenebilir bir kopyasını *T* tipine dönüştürme başarısız. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

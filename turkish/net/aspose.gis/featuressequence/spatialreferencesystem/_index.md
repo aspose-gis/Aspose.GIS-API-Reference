@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence mülk. Bu özellik dizisinin uzamsal referans sistemini alır.
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence özelliği. Bu özellik dizisinin uzamsal referans sistemini alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/featuressequence/spatialreferencesystem/
@@ -14,15 +14,15 @@ Bu özellik dizisinin uzamsal referans sistemini alır.
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Mekansal referans sistemi. Olabilir`null` eğer bilinmiyorsa.
+Uzamsal referans sistemi. Bilinmiyorsa `null` olabilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

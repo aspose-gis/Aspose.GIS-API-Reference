@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.Size
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleMarker mülk. İşaretçinin boyutunu belirtir.
+title: "SimpleMarker.Size"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleMarker özelliği. İşaretçinin boyutunu belirtir."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/size/
@@ -14,17 +14,17 @@ url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/size/
 public Measurement Size { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Değer sıfırdan küçük. |
+| ArgumentOutOfRangeException | Değer sıfırdan küçüktür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

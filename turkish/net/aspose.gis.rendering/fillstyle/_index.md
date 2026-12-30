@@ -1,35 +1,35 @@
 ---
-title: Enum FillStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.FillStyle Sıralama. Bir doldurma modeli belirtir.
+title: "Enum FillStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.FillStyle enum. Bir doldurma desenini belirtir"
 type: docs
-weight: 1550
+weight: 4000
 url: /tr/net/aspose.gis.rendering/fillstyle/
 ---
 ## FillStyle enumeration
 
-Bir doldurma modeli belirtir.
+Doldurma desenini belirtir.
 
 ```csharp
 public enum FillStyle
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Solid | `0` | Katı dolgu. |
-| None | `1` | doldurmayın. |
-| HorizontalHatch | `2` | Yatay çizgilerden oluşan bir model. |
-| VerticalHatch | `3` | Dikey çizgilerden oluşan bir model. |
-| CrossHatch | `4` | Kesişen yatay ve dikey çizgilerden oluşan bir model. |
-| ForwardDiagonalHatch | `5` | Sol üst köşeden sağ alt köşeye uzanan bir çizgi deseni. |
-| BackwardDiagonalHatch | `6` | Sağ üst köşeden sol alt köşeye uzanan bir çizgi deseni. |
-| DiagonalCrossHatch | `7` | Çapraz çapraz çizgilerden oluşan bir model. |
+| None | `1` | Doldurmayın. |
+| HorizontalHatch | `2` | Yatay çizgilerden oluşan bir desen. |
+| VerticalHatch | `3` | Dikey çizgilerden oluşan bir desen. |
+| CrossHatch | `4` | Kesişen yatay ve dikey çizgilerden oluşan bir desen. |
+| ForwardDiagonalHatch | `5` | Sol üstten sağ alta doğru bir köşegen üzerindeki çizgilerden oluşan bir desen. |
+| BackwardDiagonalHatch | `6` | Sağ üstten sol alta doğru bir köşegen üzerindeki çizgilerden oluşan bir desen. |
+| DiagonalCrossHatch | `7` | Kesişen köşegen çizgilerden oluşan bir desen. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

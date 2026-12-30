@@ -1,9 +1,9 @@
 ---
-title: Drivers.PostGis
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. PostGIS veritabanı için bir sürücü.
+title: "Drivers.PostGis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. PostGIS veritabanı için bir sürücü"
 type: docs
-weight: 150
+weight: 200
 url: /tr/net/aspose.gis/drivers/postgis/
 ---
 ## Drivers.PostGis property
@@ -14,11 +14,11 @@ PostGIS veritabanı için bir sürücü.
 public static PostGisDriver PostGis { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PostGisDriver](../../../aspose.gis.formats.postgis/postgisdriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

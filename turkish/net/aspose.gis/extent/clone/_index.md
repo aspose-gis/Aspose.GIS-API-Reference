@@ -1,7 +1,7 @@
 ---
-title: Extent.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Bu örneği klonlar.
+title: "Extent.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Bu örneği klonlar"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis/extent/clone/
@@ -14,14 +14,14 @@ Bu örneği klonlar.
 public Extent Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

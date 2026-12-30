@@ -1,28 +1,28 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: Aspose.GIS for .NET API Referansı
-description: DatabaseDriverOptions mülk. Katmana eklendiklerinde veritabanı için bilinmeyen geometrilerin SRSsinin nasıl ele alınması gerektiğini belirler. Varsayılan değerThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DatabaseDriverOptions özelliği. Veritabanı için bilinmeyen geometrilerin SRS'inin katmana eklendiğinde nasıl ele alınacağını belirler. Varsayılan değer ThrowException'dır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-Katmana eklendiklerinde veritabanı için bilinmeyen geometrilerin SRS'sinin nasıl ele alınması gerektiğini belirler. Varsayılan değer:ThrowException .
+Bilinmeyen geometrilerin veritabanı SRS'sinin katmana eklendiğinde nasıl ele alınacağını belirler. Varsayılan değer ThrowException.
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu bir oluşturma seçeneğidir - açılmasını etkilemez.
+Bu bir oluşturma seçeneğidir - açmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* ad alanı [Aspose.Gis](../../databasedriveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

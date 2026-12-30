@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.DateAsString
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoJsonOptions mülk. JSon tarih/saat/tarihsaatinin string. olarak gösterilip gösterilmeyeceği
+title: "GeoJsonOptions.DateAsString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoJsonOptions özelliği. JSon tarih/zaman/datetime değerlerini dize olarak ortaya çıkarmak"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.geojson/geojsonoptions/dateasstring/
 ---
 ## GeoJsonOptions.DateAsString property
 
-JSon tarih/saat/tarih-saatinin string. olarak gösterilip gösterilmeyeceği
+JSon tarih/saat/tarih-saat değerlerini string olarak ortaya çıkarmak isteyip istemediği.
 
 ```csharp
 public bool DateAsString { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MultiSurface.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiSurface yöntem. Bu örneği klonlar.
+title: "MultiSurface.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiSurface yöntemi. Bu örneği klonlar"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/multisurface/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [MultiSurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../multisurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

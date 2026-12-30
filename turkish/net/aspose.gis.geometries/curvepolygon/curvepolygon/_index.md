@@ -1,78 +1,78 @@
 ---
-title: CurvePolygon.CurvePolygon
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon inşaatçı. Yeni bir örneğini başlatır.CurvePolygon sınıf.
+title: "CurvePolygon.CurvePolygon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon yapıcı. CurvePolygon sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/curvepolygon/curvepolygon/
 ---
 ## CurvePolygon() {#constructor}
 
-Yeni bir örneğini başlatır.[`CurvePolygon`](../) sınıf.
+[`CurvePolygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CurvePolygon()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`CurvePolygon`](../) sınıf.
+[`CurvePolygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | exteriorRing | ICurve | Dış halka. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve, IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`CurvePolygon`](../) sınıf.
+[`CurvePolygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | exteriorRing | ICurve | Dış halka. |
 | interiorRings | IEnumerable`1 | İç halkalar. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

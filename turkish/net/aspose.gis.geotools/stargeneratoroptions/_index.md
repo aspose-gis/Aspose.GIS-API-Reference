@@ -1,45 +1,45 @@
 ---
-title: Class StarGeneratorOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.StarGeneratorOptions sınıf. için Jeneratöre özgü seçeneklerProducePolygons .
+title: "Sınıf StarGeneratorOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.StarGeneratorOptions sınıfı. ProducePolygons için üreticiye özgü seçenekler."
 type: docs
-weight: 870
+weight: 2630
 url: /tr/net/aspose.gis.geotools/stargeneratoroptions/
 ---
 ## StarGeneratorOptions class
 
-için Jeneratöre özgü seçenekler[`ProducePolygons`](../geogenerator/producepolygons/) .
+[`ProducePolygons`](../geogenerator/producepolygons/) için üreticiye özgü seçenekler.
 
 ```csharp
 public class StarGeneratorOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [StarGeneratorOptions](stargeneratoroptions/)() | Default_Constructor |
+| [StarGeneratorOptions](stargeneratoroptions/)() | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | Oluşturulacak çokgen sayısı. |
-| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | Oluşturulan tarafın maksimum dış tepe noktası. |
-| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | Oluşturulan tarafın minimum dış tepe noktası. |
-| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | Oluşturulan hücrelere yerleştirme modu. |
-| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı. |
+| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | Oluşturulan kenarın en büyük dış köşesi. |
+| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | Oluşturulan kenarın en küçük dış köşesi. |
+| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | Oluşturulan hücrelerde yerleştirme modu. |
+| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/stargeneratoroptions/clone/)() | Nesneyi birbirine klonlayın. |
+| [Clone](../../aspose.gis.geotools/stargeneratoroptions/clone/)() | Nesneyi birbirine klonla. |
 | override [ToString](../../aspose.gis.geotools/stargeneratoroptions/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

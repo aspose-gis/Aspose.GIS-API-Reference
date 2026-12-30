@@ -1,7 +1,7 @@
 ---
-title: Geometry.RoundZ
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Z koordinatını belirtilen sayıda kesirli basamağa yuvarlar.
+title: "Geometry.RoundZ"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Z koordinatını belirtilen sayıda kesirli basamağa yuvarlar."
 type: docs
 weight: 340
 url: /tr/net/aspose.gis.geometries/geometry/roundz/
@@ -14,20 +14,20 @@ Z koordinatını belirtilen sayıda kesirli basamağa yuvarlar.
 public void RoundZ(int digits)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| digits | Int32 | Kesirli basamak sayısı. |
+| basamak | Int32 | Kesirli basamak sayısı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | *digits* 0'dan küçük veya 15. 'den büyük |
+| ArgumentOutOfRangeException | *digits* 0'dan küçük veya 15'ten büyük. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

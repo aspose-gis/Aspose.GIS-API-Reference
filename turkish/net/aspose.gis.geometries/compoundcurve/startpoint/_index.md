@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.StartPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve mülk. Eğrinin başlangıç noktasının bir kopyasını döndürür.
+title: "CompoundCurve.StartPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve özelliği. Eğrinin başlangıç noktasının bir kopyasını döndürür."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.geometries/compoundcurve/startpoint/
@@ -14,17 +14,17 @@ Eğrinin başlangıç noktasının bir kopyasını döndürür.
 public override IPoint StartPoint { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Geometri boş. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,41 +1,41 @@
 ---
-title: Class RasterBand
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.RasterBand sınıf. Tarama Bandı hakkında veri içerir.
+title: "Sınıf RasterBand"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.RasterBand sınıfı. Bir raster Band hakkında veri içerir."
 type: docs
-weight: 1360
+weight: 3800
 url: /tr/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
 
-Tarama Bandı hakkında veri içerir.
+Bir raster Bandı hakkında veri içerir.
 
 ```csharp
 public class RasterBand : IRasterBand
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Bir örneğini oluşturun`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | `RasterBand` örneği oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Her hücrede depolanan değerlerin türünü alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterBand](../irasterband/)
-* ad alanı [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

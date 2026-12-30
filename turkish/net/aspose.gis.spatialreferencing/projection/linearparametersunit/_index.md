@@ -1,7 +1,7 @@
 ---
-title: Projection.LinearParametersUnit
-second_title: Aspose.GIS for .NET API Referansı
-description: Projection mülk. Doğrusal parametreler için kullanılan birim.
+title: "Projection.LinearParametersUnit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Projection özelliği. Doğrusal parametreler için kullanılan birim"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/projection/linearparametersunit/
@@ -14,11 +14,11 @@ Doğrusal parametreler için kullanılan birim.
 public Unit LinearParametersUnit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

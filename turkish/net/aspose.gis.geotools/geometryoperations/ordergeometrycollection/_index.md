@@ -1,32 +1,32 @@
 ---
-title: GeometryOperations.OrderGeometryCollection
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryOperations yöntem. Geometri koleksiyonunu türe göre dört koleksiyona göre sıralayın nokta çizgi çokgen ve diğer tür
+title: "GeometryOperations.OrderGeometryCollection"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryOperations yöntemi. Geometri koleksiyonunu türe göre dört koleksiyon (nokta, çizgi, çokgen ve diğer tip) olarak sırala"
 type: docs
-weight: 40
+weight: 80
 url: /tr/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-Geometri koleksiyonunu türe göre dört koleksiyona göre sıralayın (nokta, çizgi, çokgen ve diğer tür)
+Geometri koleksiyonunu türüne göre dört koleksiyona (nokta, çizgi, poligon ve diğer tür) sırala
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Sipariş için geometri koleksiyonu |
+| geometri | IGeometry | Sıralama için geometri koleksiyonu |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Koleksiyon dört koleksiyon içerir (nokta, çizgi, çokgen ve diğer tip)
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* ad alanı [Aspose.Gis.GeoTools](../../geometryoperations/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

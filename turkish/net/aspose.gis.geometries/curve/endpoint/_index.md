@@ -1,30 +1,30 @@
 ---
-title: Curve.EndPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: Curve mülk. Eğrinin bitiş noktasının bir kopyasını döndürür.
+title: "Curve.EndPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Curve özelliği. Eğrinin bitiş noktasının bir kopyasını döndürür."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/curve/endpoint/
 ---
 ## Curve.EndPoint property
 
-Eğrinin bitiş noktasının bir kopyasını döndürür.
+Eğrinin son noktasının bir kopyasını döndürür.
 
 ```csharp
 public abstract IPoint EndPoint { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Geometri boş. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* ad alanı [Aspose.Gis.Geometries](../../curve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

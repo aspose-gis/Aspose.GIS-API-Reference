@@ -1,7 +1,7 @@
 ---
-title: ISurface.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: ISurface yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "ISurface.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ISurface yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/isurface/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public Surface ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Surface](../../surface/)
 * interface [ISurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../isurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

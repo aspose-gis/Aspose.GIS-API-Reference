@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Scale
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters mülk. Milyonda parça olarak ölçeklendirin.
+title: "BursaWolfParameters.Scale"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters özelliği. Scale milyonda birim"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
 ---
 ## BursaWolfParameters.Scale property
 
-Milyonda parça olarak ölçeklendirin.
+Milyonda birim olarak ölçek.
 
 ```csharp
 public double Scale { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

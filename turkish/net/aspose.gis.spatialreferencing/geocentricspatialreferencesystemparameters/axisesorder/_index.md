@@ -1,30 +1,30 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystemParameters mülk. Eksen sırası. varsayılanlarXYZ .
+title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystemParameters özelliği. Eksenlerin sırası. Varsayılanı XYZ."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystemParameters.AxisesOrder property
 
-Eksen sırası. varsayılanlarXYZ .
+Eksenlerin sırası. Varsayılan değer XYZ'dir.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Argüman geçerli bir enum üyesi olmadığında ayarlayıcıya atılır. |
+| ArgumentException | Argüman geçerli bir enum üyesi değilse ayarlayıcıda fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

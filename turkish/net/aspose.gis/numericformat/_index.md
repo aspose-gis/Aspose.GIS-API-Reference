@@ -1,39 +1,39 @@
 ---
-title: Class NumericFormat
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.NumericFormat sınıf. NumericFormat metindeki yaygın sayısal türleri biçimlendirmek için kullanılır.
+title: "NumericFormat sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.NumericFormat sınıfı. NumericFormat, metinde yaygın sayısal tipleri biçimlendirmek için kullanılır"
 type: docs
-weight: 1290
+weight: 3440
 url: /tr/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
 
-`NumericFormat` metindeki yaygın sayısal türleri biçimlendirmek için kullanılır.
+`NumericFormat`, metinde yaygın sayısal tipleri biçimlendirmek için kullanılır.
 
 ```csharp
 public abstract class NumericFormat
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Dönüştürür ve bir dizeye dönüştürülen sayısal bir değerin aynı sayısal değere ayrıştırılmasını sağlamaya çalışır. |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Bir sayısal değeri dizeye dönüştürür ve aynı sayısal değere geri ayrıştırılmasını sağlamaya çalışır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Bir sayıyı bilimsel gösterim olmadan sabit noktalı bir metne dönüştürür. |
-| static [General](../../aspose.gis/numericformat/general/)(int) | Bir sayıyı, sayının türüne ve kesinlik belirticisi olup olmadığına bağlı olarak, sabit noktalı veya bilimsel gösterimin daha kompaktına, dönüştürür. kullanılması önerilir. |
+| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Bir sayıyı bilimsel gösterim olmadan sabit noktalı metne dönüştürür. |
+| static [General](../../aspose.gis/numericformat/general/)(int) | Bir sayıyı, sayının türüne ve bir hassasiyet belirteci olup olmamasına bağlı olarak sabit noktalı veya bilimsel gösterimden daha kompakt olana dönüştürür. Kullanılması önerilir. |
 
-### Notlar
+## Açıklamalar
 
-Üç tür vardır`NumericFormat` :  Genel - sabit nokta veya bilimsel gösterim. Bazı basamak sayıları önemlidir. RoundTrip - sabit nokta veya bilimsel gösterim. Maks. basamak anlamlıdır. Düz - sabit nokta gösterimi. Bazı basamak sayıları önemlidir. bir`NumericFormat` olarak ayarlanabilir[`IGeometry`](../../aspose.gis.geometries/igeometry/) aracılığıyla[`AsText`](../../aspose.gis.geometries/igeometry/astext/) , geometriyi İyi Bilinen Metin (WKT) temsiline çevirirken sayısal biçimi belirtmek için.
+`NumericFormat`'in üç türü vardır: General - sabit noktalı veya bilimsel gösterim. Bazı basamaklar anlamlıdır. RoundTrip - sabit noktalı veya bilimsel gösterim. En fazla basamak anlamlıdır. Flat - sabit noktalı gösterim. Bazı basamaklar anlamlıdır.  Bir `NumericFormat`, [`IGeometry`](../../aspose.gis.geometries/igeometry/) üzerine, [`AsText`](../../aspose.gis.geometries/igeometry/astext/) aracılığıyla, geometrinin Well-Known Text (WKT) temsiline dönüştürülürken sayısal formatı belirtmek için ayarlanabilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

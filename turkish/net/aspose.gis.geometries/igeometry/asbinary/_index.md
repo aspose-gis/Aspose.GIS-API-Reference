@@ -1,63 +1,63 @@
 ---
-title: IGeometry.AsBinary
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometriyi İyi Bilinen İkili gösterimine çevirir.
+title: "IGeometry.AsBinary"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometriyi WellKnown Binary temsiline dönüştürür."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.geometries/igeometry/asbinary/
 ---
 ## AsBinary() {#asbinary}
 
-Bu geometriyi İyi Bilinen İkili gösterimine çevirir.
+Bu geometrinin Well-Known Binary temsiline dönüştürür.
 
 ```csharp
 public byte[] AsBinary()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin İyi Bilinen İkili gösterimi.
+Bu geometrinin Well-Known Binary temsili.
 
-### Notlar
+## Açıklamalar
 
-Bu yöntemin çıktısıIso WKB varyantı.
+Bu yöntemin çıktısı Iso WKB varyantında.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsBinary(WkbVariant) {#asbinary_1}
 
-Bu geometriyi İyi Bilinen İkili gösterimine çevirir.
+Bu geometrinin Well-Known Binary temsiline dönüştürür.
 
 ```csharp
 public byte[] AsBinary(WkbVariant variant)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| variant | WkbVariant | Kullanılacak İyi Bilinen İkili varyant. |
+| varyant | WkbVariant | Kullanılacak Well-Known Binary varyantı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin İyi Bilinen İkili gösterimi.
+Bu geometrinin Well-Known Binary temsili.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| NotSupportedException | Geometri, istenen WKB varyantında temsil edilemez. Şu anda bu, olduğunda gerçekleşir[`HasCurveGeometry`](../hascurvegeometry/) geometrinin`true` ve WKB varyantı is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* geçerli değil[`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | Geometry istenen WKB varyantında temsil edilemez. Şu anda bu, geometrinin [`HasCurveGeometry`](../hascurvegeometry/) özelliği `true` olduğunda ve WKB varyantı SimpleFeatureAccessOutdated olduğunda gerçekleşir. |
+| ArgumentOutOfRangeException | *varyant* geçerli bir [`WkbVariant`](../../wkbvariant/) değildir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [WkbVariant](../../wkbvariant/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

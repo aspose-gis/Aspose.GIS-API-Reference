@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterRect mülk. Genişliği alır sütun sayısı.
+title: "RasterRect.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterRect özelliği. Genişlik sütun sayısını alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-Genişliği alır (sütun sayısı).
+Genişliği (sütun sayısını) al.
 
 ```csharp
 public int Width { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterRect](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterrect/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

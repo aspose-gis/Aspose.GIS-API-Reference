@@ -1,7 +1,7 @@
 ---
-title: SqlServerDriver.OpenDataset
-second_title: Aspose.GIS for .NET API Referansı
-description: SqlServerDriver yöntem. Veri kümesini açar.
+title: "SqlServerDriver.OpenDataset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SqlServerDriver yöntemi. Veri setini açar."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
@@ -14,27 +14,27 @@ Veri kümesini açar.
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| connection | IDbConnection | Veritabanı bağlantısı açıldı. |
+| bağlantı | IDbConnection | Veritabanına açılmış bağlantı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../../aspose.gis/dataset/).
+Bir [`Dataset`](../../../aspose.gis/dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağlantı`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentNullException | Bağlantı `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [SqlServerDriver](../)
-* ad alanı [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

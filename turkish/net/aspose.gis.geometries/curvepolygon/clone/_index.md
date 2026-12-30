@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon yöntem. Bu örneği klonlar.
+title: "CurvePolygon.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon yöntemi. Bu örneği klonlar"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.geometries/curvepolygon/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,102 +1,102 @@
 ---
-title: CircularString.AddPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString yöntem. Dairesel dizinin sonuna bir nokta ekler.
+title: "CircularString.AddPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString yöntemi. Dairesel dize sonuna bir nokta ekler"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.geometries/circularstring/addpoint/
 ---
 ## AddPoint(IPoint) {#addpoint}
 
-Dairesel dizinin sonuna bir nokta ekler.
+Dairesel dizeğin sonuna bir nokta ekler.
 
 ```csharp
 public void AddPoint(IPoint point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | IPoint | Eklenecek nokta. |
+| nokta | IPoint | Eklenecek nokta. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | Argüman boş (kendi[`IsEmpty`](../../igeometry/isempty/) dır-dir`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometri ve[`SpatialReferenceSystem`](../spatialreferencesystem/) tartışmanın ikisi de değil`null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Argüman boş (onun [`IsEmpty`](../../igeometry/isempty/) `true`). |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` bu geometri için ve argümanın `[`SpatialReferenceSystem`](../spatialreferencesystem/)` ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double) {#addpoint_1}
 
-Dairesel dizinin sonuna bir nokta ekler.
+Dairesel dizeğin sonuna bir nokta ekler.
 
 ```csharp
 public void AddPoint(double x, double y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Double | X koordinatı için değer. |
 | y | Double | Y koordinatı için değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double) {#addpoint_2}
 
-Dairesel dizinin sonuna bir nokta ekler.
+Dairesel dizeğin sonuna bir nokta ekler.
 
 ```csharp
 public void AddPoint(double x, double y, double z)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Double | X koordinatı için değer. |
 | y | Double | Y koordinatı için değer. |
 | z | Double | Z koordinatı için değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double, double) {#addpoint_3}
 
-Dairesel dizinin sonuna bir nokta ekler.
+Dairesel dizeğin sonuna bir nokta ekler.
 
 ```csharp
 public void AddPoint(double x, double y, double z, double m)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Double | X koordinatı için değer. |
 | y | Double | Y koordinatı için değer. |
 | z | Double | Z koordinatı için değer. |
 | m | Double | M koordinatı için değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

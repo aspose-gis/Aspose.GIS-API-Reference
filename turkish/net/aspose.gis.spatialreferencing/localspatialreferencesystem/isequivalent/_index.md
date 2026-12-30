@@ -1,32 +1,32 @@
 ---
-title: LocalSpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS for .NET API Referansı
-description: LocalSpatialReferenceSystem yöntem. Bu SRSnin diğer SRSye eşdeğer olup olmadığını tespit eder. .
+title: "LocalSpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LocalSpatialReferenceSystem yöntemi. Bu SRS'nin diğer SRS ile eşdeğer olup olmadığını algılar."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/isequivalent/
 ---
 ## LocalSpatialReferenceSystem.IsEquivalent method
 
-Bu SRS'nin diğer SRS'ye eşdeğer olup olmadığını tespit eder. .
+Bu SRS'nin diğer SRS ile eşdeğer olup olmadığını algılar.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Diğer SRS. |
+| diğer | SpatialReferenceSystem | Diğer SRS. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bool değeri, bu SRS'nin diğer SRS'ye eşdeğer olup olmadığını gösterir.
+bool değer, bu SRS'nin diğer SRS ile eşdeğer olup olmadığını gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [LocalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

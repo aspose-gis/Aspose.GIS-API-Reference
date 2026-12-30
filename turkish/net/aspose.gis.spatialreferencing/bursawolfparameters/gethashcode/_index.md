@@ -1,31 +1,31 @@
 ---
-title: BursaWolfParameters.GetHashCode
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters yöntem. Varsayılan karma işlevi olarak işlev görür.
+title: "BursaWolfParameters.GetHashCode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters yöntemi. Varsayılan hash işlevi olarak hizmet eder"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
 ---
 ## BursaWolfParameters.GetHashCode method
 
-Varsayılan karma işlevi olarak işlev görür.
+Varsayılan hash işlevi olarak hizmet verir.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Geçerli nesne için bir karma kod.
+Mevcut nesne için bir hash kodu.
 
-### Notlar
+## Açıklamalar
 
-Bu sınıfın Equals, çiftlerin delta ile karşılaştırılmasını kullandığından, bu yöntem için bir sabitten daha iyisi kullanılamaz. Performans losidentifier2s. 'den kaçınmak için bu sınıfın nesnelerini karma tabloda anahtar olarak kullanmamanız önerilir.
+Bu sınıfın Equals yöntemi, çiftlerin delta ile karşılaştırmasını kullandığından, bu yöntem için sabitten daha iyi bir şey kullanılamaz. Performans kayıplarını önlemek için bu sınıfın nesnelerini hash tablosunda anahtar olarak kullanmamanız önerilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

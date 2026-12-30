@@ -1,9 +1,9 @@
 ---
-title: Enum KmlColorModes
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlColorModes Sıralama. Bir grafik öğesi için renk modunu belirtir.
+title: "Enum KmlColorModes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlColorModes enum. Grafik öğesi için renk modunu belirtir"
 type: docs
-weight: 440
+weight: 2080
 url: /tr/net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 ## KmlColorModes enumeration
@@ -14,16 +14,16 @@ Bir grafik öğesi için renk modunu belirtir.
 public enum KmlColorModes
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| Normal | `0` | Tek bir renk değeri belirtir. |
-| Random | `1` | Rastgele bir renk değeri kullanmayı belirtir. |
+| Normal | `0` | Tek bir renk değerini belirtir. |
+| Random | `1` | Rastgele bir renk değeri kullanılmasını belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

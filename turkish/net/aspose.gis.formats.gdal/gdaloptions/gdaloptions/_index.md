@@ -1,27 +1,27 @@
 ---
-title: GdalOptions.GdalOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: GdalOptions inşaatçı. Yeni bir örnek oluşturun.
+title: "GdalOptions.GdalOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GdalOptions yapıcı. Yeni bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.gdal/gdaloptions/gdaloptions/
 ---
 ## GdalOptions constructor
 
-Yeni bir örnek oluşturun.
+Yeni bir örnek oluştur.
 
 ```csharp
 public GdalOptions(string tempDirectory = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| tempDirectory | String | Geçici dosyaların yolu. Varsayılan olarak kullanıcıların geçici klasörü. |
+| tempDirectory | String | Geçici dosyaların yolu. Kullanıcının geçici klasörü varsayılan olarak. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GdalOptions](../)
-* ad alanı [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

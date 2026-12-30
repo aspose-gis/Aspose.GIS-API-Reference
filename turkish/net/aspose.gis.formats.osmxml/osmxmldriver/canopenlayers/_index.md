@@ -1,27 +1,27 @@
 ---
-title: OsmXmlDriver.CanOpenLayers
-second_title: Aspose.GIS for .NET API Referansı
-description: OsmXmlDriver mülk. Bu sürücünün vektör katmanlarını açıp açamayacağını gösteren bir değer alır.
+title: "OsmXmlDriver.CanOpenLayers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "OsmXmlDriver özelliği. Bu sürücünün vektör katmanlarını açıp açamayacağını gösteren bir değer döndürür."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.osmxml/osmxmldriver/canopenlayers/
 ---
 ## OsmXmlDriver.CanOpenLayers property
 
-Bu sürücünün vektör katmanlarını açıp açamayacağını gösteren bir değer alır.
+Bu sürücünün vektör katmanlarını açıp açamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , eğer bu sürücü vektör katmanlarını açabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü vektör katmanlarını açabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [OsmXmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

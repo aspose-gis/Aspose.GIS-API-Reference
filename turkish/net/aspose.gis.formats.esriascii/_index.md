@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriAscii
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.EsriAscii ad alanı EsriAscii format. ile çalışmak için sınıflar sağlar
+title: "Aspose.Gis.Formats.EsriAscii"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.EsriAscii ad alanı, EsriAscii formatı ile çalışmak için sınıflar sağlar"
 type: docs
-weight: 30
+weight: 230
 url: /tr/net/aspose.gis.formats.esriascii/
 ---
-`Aspose.Gis.Formats.EsriAscii` ad alanı, EsriAscii format. ile çalışmak için sınıflar sağlar
+`Aspose.Gis.Formats.EsriAscii` ad alanı, EsriAscii formatı ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [EsriAsciiDriver](./esriasciidriver/) | Esri ASCII Grid. için bir sürücü |
-| [EsriAsciiOptions](./esriasciioptions/) | EsriAscii formatı için sürücüye özel seçenekler. |
+| [EsriAsciiDriver](./esriasciidriver/) | Esri ASCII Grid için bir sürücü. |
+| [EsriAsciiOptions](./esriasciioptions/) | EsriAscii formatı için sürücüye özgü seçenekler. |
 
 

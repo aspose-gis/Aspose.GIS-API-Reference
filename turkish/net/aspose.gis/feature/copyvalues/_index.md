@@ -1,41 +1,41 @@
 ---
-title: Feature.CopyValues
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Başka bir özellikten özniteliklerin değerlerini kopyalar.
+title: "Feature.CopyValues"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Başka bir özelliğin öznitelik değerlerini kopyalar."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/feature/copyvalues/
 ---
 ## Feature.CopyValues method
 
-Başka bir özellikten özniteliklerin değerlerini kopyalar.
+Özelliklerden bir başkasının öznitelik değerlerini kopyalar.
 
 ```csharp
 public void CopyValues(Feature inputFeature)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | inputFeature | Feature | Değerlerin kopyalanacağı özellik. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| InvalidOperationException | Giriş değeri boştur ve bu özellikteki öznitelik boş olamaz. |
-| [GisException](../../gisexception/) | Bir öznitelik, özelliklerde aynı ada ancak farklı veri türlerine sahiptir. |
+| InvalidOperationException | Giriş değeri null ve bu özellikteki öznitelik null olamaz. |
+| [GisException](../../gisexception/) | Bir öznitelik aynı ada sahip ancak özelliklerde farklı veri tiplerine sahiptir. |
 
-### Notlar
+## Açıklamalar
 
 Bu yöntem yalnızca eşleşen adlara sahip öznitelikleri kopyalar.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

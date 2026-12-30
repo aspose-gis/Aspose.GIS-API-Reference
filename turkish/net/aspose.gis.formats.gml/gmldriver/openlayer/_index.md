@@ -1,90 +1,90 @@
 ---
-title: GmlDriver.OpenLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: GmlDriver yöntem. Okumak için bir katman açar.
+title: "GmlDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GmlDriver yöntemi. Okuma için bir katman açar"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.gml/gmldriver/openlayer/
 ---
 ## OpenLayer(string, GmlOptions) {#openlayer_5}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public VectorLayer OpenLayer(string path, GmlOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | GmlOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | GmlOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GmlOptions](../../gmloptions/)
 * class [GmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, GmlOptions) {#openlayer_2}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, GmlOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | GmlOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | GmlOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GmlOptions](../../gmloptions/)
 * class [GmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

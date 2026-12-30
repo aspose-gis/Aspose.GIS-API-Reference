@@ -1,7 +1,7 @@
 ---
-title: Curve.StartPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: Curve mülk. Eğrinin başlangıç noktasının bir kopyasını döndürür.
+title: "Curve.StartPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Curve özelliği. Eğrinin başlangıç noktasının bir kopyasını döndürür."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/curve/startpoint/
@@ -14,17 +14,17 @@ Eğrinin başlangıç noktasının bir kopyasını döndürür.
 public abstract IPoint StartPoint { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Geometri boş. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* ad alanı [Aspose.Gis.Geometries](../../curve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,44 +1,44 @@
 ---
-title: GeoGenerator.ProducePolygons
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoGenerator yöntem. Hepsi belirli bir kapsamda olmak üzere belirli sayıda rasgele öğe içeren yeni bir IPolygon Numaralandırıcı oluşturur.
+title: "GeoGenerator.ProducePolygons"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoGenerator yöntemi. Belirli bir kapsam içinde, verilen sayıda rastgele öğe içeren yeni bir IPolygon Enumerator oluşturur."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geotools/geogenerator/producepolygons/
 ---
 ## GeoGenerator.ProducePolygons method
 
-Hepsi belirli bir kapsamda olmak üzere, belirli sayıda rasgele öğe içeren yeni bir IPolygon Numaralandırıcı oluşturur.
+Belirli bir sayıda rastgele öğe içeren yeni bir IPolygon Enumerator oluşturur, tümü verilen bir kapsam içinde.
 
 ```csharp
 public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGeneratorOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | Extent | Belirtilen alan (bkz.[`Kapsam`](../../../aspose.gis/extent/)) |
-| options | PolygonGeneratorOptions | Çokgen oluşturma seçenekleri (bkz.[`Poligon Oluşturucu Seçenekleri`](../../polygongeneratoroptions/)) |
+| rect | Extent | Belirtilen alan (bkz. [`Extent`](../../../aspose.gis/extent/)) |
+| options | PolygonGeneratorOptions | Poligon oluşturma seçenekleri (bkz. [`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Çokgen dizisi (bkz.[`IPoligon`](../../../aspose.gis.geometries/ipolygon/))
+Poligon dizisi (bkz. [`IPolygon`](../../../aspose.gis.geometries/ipolygon/) enumerasyonu)
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Poligon sayısı birden fazla olmalıdır. |
-| NullReferenceException | Kapsam bir değere sahip olmalıdır (NULL olmamalıdır) |
-| ArgumentException | Minimum ve maksimum uzunluklar eşit olmamalı ve 0'dan büyük olmalıdır |
-| ArgumentException | Maksimum uzunluk minimumdan daha büyük olmalıdır |
+| ArgumentOutOfRangeException | Poligon sayısı birden büyük olmalıdır. |
+| NullReferenceException | Extent bir değere sahip olmalıdır (NULL olmamalıdır) |
+| ArgumentException | Minimum ve maksimum uzunluklar eşit olmamalı ve 0'dan büyük olmalıdır. |
+| ArgumentException | Maksimum uzunluk minimumdan büyük olmalıdır |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [PolygonGeneratorOptions](../../polygongeneratoroptions/)
 * class [GeoGenerator](../)
-* ad alanı [Aspose.Gis.GeoTools](../../geogenerator/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

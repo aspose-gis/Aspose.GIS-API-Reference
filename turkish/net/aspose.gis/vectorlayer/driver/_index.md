@@ -1,24 +1,24 @@
 ---
-title: VectorLayer.Driver
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer mülk. Şunu alırDriver bu katmanı başlatan.
+title: "VectorLayer.Driver"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer özelliği. Bu katmanı oluşturan Driver'ı alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis/vectorlayer/driver/
 ---
 ## VectorLayer.Driver property
 
-Şunu alır:`Driver` bu katmanı başlatan.
+Bu katmanı oluşturan `Driver`'ı alır.
 
 ```csharp
 public abstract Driver Driver { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Driver](../../driver/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

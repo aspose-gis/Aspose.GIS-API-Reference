@@ -1,69 +1,69 @@
 ---
-title: SimpleLabeling.SimpleLabeling
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling inşaatçı. Yeni bir örneğini başlatır.SimpleLabeling sınıf.
+title: "SimpleLabeling.SimpleLabeling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling kurucusu. SimpleLabeling sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-Yeni bir örneğini başlatır.[`SimpleLabeling`](../) sınıf.
+[`SimpleLabeling`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public SimpleLabeling()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(string) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`SimpleLabeling`](../) sınıf.
+[`SimpleLabeling`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| labelAttribute | String | Etiketlerin kaynağı olarak kullanılacak özellik adı. |
+| labelAttribute | String | Etiketlerin kaynağı olarak kullanılacak öznitelik adı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`SimpleLabeling`](../) sınıf.
+[`SimpleLabeling`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SimpleLabeling | diğer[`SimpleLabeling`](../) veri kopyalamak için. |
+| other | SimpleLabeling | Veri kopyalanacak diğer [`SimpleLabeling`](../). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

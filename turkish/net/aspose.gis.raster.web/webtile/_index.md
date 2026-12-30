@@ -1,9 +1,9 @@
 ---
-title: Class WebTile
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.Web.WebTile sınıf. Soyut Web Döşeme Modeli.
+title: "Sınıf WebTile"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.Web.WebTile sınıfı. Soyut Web Karo Modeli"
 type: docs
-weight: 1440
+weight: 3880
 url: /tr/net/aspose.gis.raster.web/webtile/
 ---
 ## WebTile class
@@ -14,24 +14,24 @@ Soyut Web Döşeme Modeli.
 public abstract class WebTile
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | Bir döşemenin X Sütunu. |
-| abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | Bir karonun Y-Sırası. |
+| abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | Bir karonun X-Sütunu. |
+| abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | Bir karonun Y-Satırı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Döşeme içeriğini bir dosyaya URL veya Yol olarak sunar. |
-| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Döşeme içeriğini Raster katmanı olarak sunar. |
-| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Bu katmanın uzamsal bir kapsamını sunar. |
+| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Karo içeriğini bir URL veya dosya yolu olarak sunar. |
+| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Karo içeriğini bir Raster katman olarak sunar. |
+| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Bu katmanın uzamsal kapsamını sunar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

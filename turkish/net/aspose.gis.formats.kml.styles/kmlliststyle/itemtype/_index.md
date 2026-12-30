@@ -1,24 +1,24 @@
 ---
-title: KmlListStyle.ItemType
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlListStyle mülk. Bir kmlKlasör ve içeriğinin liste görünümünde öğeler olarak nasıl görüntüleneceğini belirtir. Varsayılan değerCheck .
+title: "KmlListStyle.ItemType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlListStyle özelliği. Bir kmlFolder ve içeriğinin liste görünümünde öğe olarak nasıl görüntüleneceğini belirtir. Varsayılan değer Check."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.kml.styles/kmlliststyle/itemtype/
 ---
 ## KmlListStyle.ItemType property
 
-Bir kml:Klasör ve içeriğinin liste görünümünde öğeler olarak nasıl görüntüleneceğini belirtir. Varsayılan değer:Check .
+Bir kml:Folder ve içeriğinin liste görünümünde öğe olarak nasıl görüntüleneceğini belirtir. Varsayılan değer Check.
 
 ```csharp
 public KmlItemTypes ItemType { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [KmlItemTypes](../../kmlitemtypes/)
 * class [KmlListStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

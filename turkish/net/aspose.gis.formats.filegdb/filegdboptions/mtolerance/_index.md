@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.MTolerance
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbOptions mülk. M yapışma toleransı.
+title: "FileGdbOptions.MTolerance"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbOptions özelliği. M yakalama toleransı"
 type: docs
-weight: 50
+weight: 80
 url: /tr/net/aspose.gis.formats.filegdb/filegdboptions/mtolerance/
 ---
 ## FileGdbOptions.MTolerance property
 
-M yapışma toleransı.
+M yakalama toleransı.
 
 ```csharp
 public double? MTolerance { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu bir oluşturma seçeneğidir ve okumayı etkilemez. Bu parametre, gelişmiş ArcGIS özellikleri için kullanılan bir yakalama toleransını kontrol eder. Aspose.GIS davranışını etkilemez, ancak ArcGIS tarafından kullanılabilir. Parametrenin birimi uzamsal referans sisteminin birimidir. Olarak ayarlanırsa`null` , varsayılan kullanılır. Varsayılan 0.001.
+Bu bir oluşturma seçeneğidir ve okuma ve düzenlemeyi etkilemez. Bu parametre, gelişmiş ArcGIS özellikleri için kullanılan bir yakalama toleransını kontrol eder. Aspose.GIS davranışını etkilemez, ancak ArcGIS tarafından kullanılabilir. Parametrenin birimi, mekansal referans sisteminin birimidir. `null` olarak ayarlanırsa, varsayılan değer kullanılır. Varsayılan değer 0.001'dir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbOptions](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

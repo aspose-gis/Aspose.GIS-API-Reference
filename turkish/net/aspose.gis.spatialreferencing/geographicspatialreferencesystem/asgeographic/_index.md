@@ -1,7 +1,7 @@
 ---
-title: GeographicSpatialReferenceSystem.AsGeographic
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystem mülk. Bunu döndürür.
+title: "GeographicSpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystem özelliği. this değerini döndürür"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/
@@ -14,10 +14,10 @@ Bunu döndürür.
 public GeographicSpatialReferenceSystem AsGeographic { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Unit.Radian
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit mülk. Radyanı temsil eden Birimi alın.
+title: "Unit.Radian"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit özelliği. Radyanları temsil eden Unit'i al"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.spatialreferencing/unit/radian/
 ---
 ## Unit.Radian property
 
-Radyanı temsil eden Birimi alın.
+Radyanları temsil eden Birimi al.
 
 ```csharp
 public static Unit Radian { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

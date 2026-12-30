@@ -1,7 +1,7 @@
 ---
-title: IPoint.M
-second_title: Aspose.GIS for .NET API Referansı
-description: IPoint mülk. mkoordinatını alır.
+title: "IPoint.M"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IPoint özelliği. mcoordinate değerini alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/ipoint/m/
@@ -14,10 +14,10 @@ m-koordinatını alır.
 public double M { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../)
-* ad alanı [Aspose.Gis.Geometries](../../ipoint/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

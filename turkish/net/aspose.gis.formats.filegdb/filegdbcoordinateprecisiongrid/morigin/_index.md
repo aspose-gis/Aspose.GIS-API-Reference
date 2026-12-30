@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MOrigin
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbCoordinatePrecisionGrid mülk. M koordinatının orijinini alır veya ayarlar. olarak ayarlanırsanull varsayılan kullanılır.
+title: "FileGdbCoordinatePrecisionGrid.MOrigin"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbCoordinatePrecisionGrid özelliği. M koordinatının başlangıç noktasını alır veya ayarlar. Null olarak ayarlanırsa varsayılan kullanılır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.MOrigin property
 
-M koordinatının orijinini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır.
+M koordinatının başlangıç noktasını alır veya ayarlar. `null` olarak ayarlanırsa varsayılan kullanılır.
 
 ```csharp
 public double? MOrigin { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
 Varsayılan değer -1e5.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

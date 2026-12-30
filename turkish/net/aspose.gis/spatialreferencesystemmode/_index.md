@@ -1,30 +1,30 @@
 ---
-title: Enum SpatialReferenceSystemMode
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferenceSystemMode Sıralama. Bilinmeyen bir SRS. ise database içinde yazan bir Uzamsal Referans Sistemi SRS modu belirtir.
+title: "Enum SpatialReferenceSystemMode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferenceSystemMode enum. Veritabanında bilinmeyen bir SRS ise Spatial Reference System (SRS) yazma modunu belirtir"
 type: docs
-weight: 2020
+weight: 4470
 url: /tr/net/aspose.gis/spatialreferencesystemmode/
 ---
 ## SpatialReferenceSystemMode enumeration
 
-Bilinmeyen bir SRS. ise database içinde yazan bir Uzamsal Referans Sistemi (SRS) modu belirtir.
+Veritabanında bilinmeyen bir SRS ise Spatial Reference System (SRS) yazma modunu belirtir.
 
 ```csharp
 public enum SpatialReferenceSystemMode
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| ThrowException | `0` | Veritabanı için bilinmeyen bir SRS ise istisnalar atın. |
-| WriteInSystemTable | `1` | Veritabanı için bilinmeyen bir SRS ise SRS bilgisini sistem tablosuna yazın. |
-| SetupToZero | `2` | Veritabanı için bilinmeyen bir SRS ise, bir geometrinin SRID'sini 'sıfır' olarak ayarlayın. |
+| ThrowException | `0` | Veritabanı için bilinmeyen bir SRS ise istisnalar fırlat. |
+| WriteInSystemTable | `1` | Veritabanı için bilinmeyen bir SRS ise SRS bilgilerini sistem tablosuna yaz. |
+| SetupToZero | `2` | Veritabanı için bilinmeyen bir SRS ise bir geometrinin SRID'sini 'zero' (sıfır) olarak ayarla. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

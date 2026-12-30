@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPointsDistance
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. için mesafeyi belirlerDeleteNearPoints . varsayılanlar0 .
+title: "DriverOptions.DeleteNearPointsDistance"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. DeleteNearPoints için mesafeyi belirler. Varsayılan değer 0'dır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/driveroptions/deletenearpointsdistance/
 ---
 ## DriverOptions.DeleteNearPointsDistance property
 
-için mesafeyi belirler[`DeleteNearPoints`](../deletenearpoints/) . varsayılanlar`0` .
+[`DeleteNearPoints`](../deletenearpoints/) için mesafeyi belirler. Varsayılan değer `0`.
 
 ```csharp
 public double DeleteNearPointsDistance { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Aşağıdakileri etkilemez[`DeleteNearPoints`](../deletenearpoints/) yanlış.
+[`DeleteNearPoints`](../deletenearpoints/) false ise etkilenmez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

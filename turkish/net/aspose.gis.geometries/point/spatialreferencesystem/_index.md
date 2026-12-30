@@ -1,24 +1,24 @@
 ---
-title: Point.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: Point mülk. Bu örneğin SpatialReferenceSystemını alır. Bu özellik şu şekilde olabilirnull  SpatialReferenceSystem isknown. Yeni SpatialReferenceSystem ataması herhangi bir koordinat dönüşümü gerçekleştirmeyecek sadece referans değişecek.
+title: "Point.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point özelliği. Bu örneğin SpatialReferenceSystem'ini alır. SpatialReferenceSystem bilinmiyorsa bu özellik null olabilir. Yeni bir SpatialReferenceSystem atamak herhangi bir koordinat dönüşümü yapmaz, sadece referans değişir."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.geometries/point/spatialreferencesystem/
 ---
 ## Point.SpatialReferenceSystem property
 
-Bu örneğin SpatialReferenceSystem'ını alır. Bu özellik şu şekilde olabilir:`null` , SpatialReferenceSystem isknown. Yeni SpatialReferenceSystem ataması herhangi bir koordinat dönüşümü gerçekleştirmeyecek, sadece referans değişecek.
+Bu örneğin SpatialReferenceSystem'ini alır. Bu özellik `null` olabilir, SpatialReferenceSystem bilinmiyorsa. Yeni bir SpatialReferenceSystem atamak herhangi bir koordinat dönüşümü yapmaz, yalnızca referans değişir.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

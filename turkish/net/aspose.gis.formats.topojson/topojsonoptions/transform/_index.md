@@ -1,28 +1,28 @@
 ---
-title: TopoJsonOptions.Transform
-second_title: Aspose.GIS for .NET API Referansı
-description: TopoJsonOptions mülk. TopoJSON. çıktısında koordinatları nicelemek ve yayları delta kodlamak için kullanılacak dönüştürme nesnesini belirtir
+title: "TopoJsonOptions.Transform"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "TopoJsonOptions özelliği. Çıktı TopoJSON'da koordinatları kuantize etmek ve yayları deltaencode kullanmak için kullanılacak dönüşüm nesnesini belirtir"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.formats.topojson/topojsonoptions/transform/
 ---
 ## TopoJsonOptions.Transform property
 
-TopoJSON. çıktısında koordinatları nicelemek ve yayları delta kodlamak için kullanılacak dönüştürme nesnesini belirtir
+Çıktı TopoJSON'da koordinatları kantitlemek ve yayları delta kodlamak için kullanılacak dönüştürme nesnesini belirtir.
 
 ```csharp
 public TopoJsonTransform Transform { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu yazma seçeneğidir - okumayı etkilemez. Bu seçenek ile birbirini dışlar[`QuantizationNumber`](../quantizationnumber/) - bu iki seçenekten sadece biri olamaz`null` . Bu değilse`null` - çıktı TopoJSON koordinatları nicelleştirilir ve yaylar, belirtilen dönüştürme nesnesiyle delta kodlanır. Dönüştürme nesnesi hakkında daha fazla ayrıntı için TopoJSON belirtimine bakın. Varsayılanlar:`null` .
+Bu bir yazma seçeneğidir - okuma üzerinde etkisi yoktur. Bu seçenek, [`QuantizationNumber`](../quantizationnumber/) ile karşılıklı olarak birbirini dışlar - bu iki seçenekten yalnız biri `null` olmamalıdır. Eğer bu `null` değilse - çıktı TopoJSON koordinatları belirtilen dönüşüm nesnesi ile kuantize edilir ve yaylar delta-encoded olur. Dönüşüm nesnesi hakkında daha fazla ayrıntı için TopoJSON spesifikasyonuna bakın. Varsayılan değer `null`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TopoJsonTransform](../../topojsontransform/)
 * class [TopoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

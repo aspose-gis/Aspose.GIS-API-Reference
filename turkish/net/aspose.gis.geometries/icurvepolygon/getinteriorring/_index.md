@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.GetInteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: ICurvePolygon yöntem. İç halkayı indeksine göre alır.
+title: "ICurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ICurvePolygon yöntemi. İç içe halkayı indeksine göre alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
@@ -14,19 +14,19 @@ url: /tr/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
 public ICurve GetInteriorRing(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | İçerik. |
+| indeks | Int32 | İndeks. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-İç halka.
+İç halka değeri
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../icurvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

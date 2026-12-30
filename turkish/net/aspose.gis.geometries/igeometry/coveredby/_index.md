@@ -1,49 +1,49 @@
 ---
-title: IGeometry.CoveredBy
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin belirli bir geometri tarafından kapsanıp kapsanmadığını belirler.
+title: "IGeometry.CoveredBy"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometrinin belirtilen bir geometri tarafından kapsanıp kapsanmadığını belirler."
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.geometries/igeometry/coveredby/
 ---
 ## IGeometry.CoveredBy method
 
-Bu geometrinin belirli bir geometri tarafından kapsanıp kapsanmadığını belirler.
+Bu geometrinin belirtilen bir geometri tarafından kapsanıp kapsanmadığını belirler.
 
 ```csharp
 public bool CoveredBy(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true`bu geometri başka bir geometri tarafından "uzaysal olarak kapsanıyorsa".`false` aksi halde.
+`true` eğer bu geometri başka bir geometri tarafından "mekansal olarak kapsanıyorsa". Aksi takdirde `false`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, DE-9IM kesişim matrisi açısından bir geometrinin bir başkası tarafından kapsanıp kapsanmadığını test eder. Bu yöntem şuna eşdeğerdir:
+Bu yöntem, bir geometrinin DE-9IM kesişim matrisi açısından başka bir geometri tarafından kapsanıp kapsanmadığını test eder. Bu yöntem şuna eşittir:
 
 ```csharp
 other.Covers(this);
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [Covers](../covers/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

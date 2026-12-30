@@ -1,52 +1,53 @@
 ---
-title: Class VectorMapLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.VectorMapLayer sınıf. İçinde bir katmanMap bu bir vektör katmanı verisini temsil eder.
+title: "Sınıf VectorMapLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.VectorMapLayer sınıfı. Harita içinde bir vektör katman verisini temsil eden bir katman."
 type: docs
-weight: 2000
+weight: 4450
 url: /tr/net/aspose.gis.rendering/vectormaplayer/
 ---
 ## VectorMapLayer class
 
-İçinde bir katman[`Map`](../map/) bu, bir vektör katmanı verisini temsil eder.
+[`Map`](../map/) içinde bir vektör katman verisini temsil eden bir katman.
 
 ```csharp
 public class VectorMapLayer : MapLayer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [VectorMapLayer](vectormaplayer/#constructor)(FeaturesSequence) | Varsayılan symbolr. ile yeni örnek oluşturur. |
-| [VectorMapLayer](vectormaplayer/#constructor_1)(FeaturesSequence, VectorSymbolizer) | Varsayılan symbolr. ile yeni örnek oluşturur. |
-| [VectorMapLayer](vectormaplayer/#constructor_5)(VectorLayer, bool) | Varsayılan symbolr. ile yeni örnek oluşturur. |
-| [VectorMapLayer](vectormaplayer/#constructor_2)(FeaturesSequence, VectorSymbolizer, Labeling) | Varsayılan symbolr. ile yeni örnek oluşturur. |
-| [VectorMapLayer](vectormaplayer/#constructor_4)(VectorLayer, VectorSymbolizer, bool) | Yeni örnek oluşturur. |
-| [VectorMapLayer](vectormaplayer/#constructor_3)(VectorLayer, VectorSymbolizer, Labeling, bool) | Yeni örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor)(FeaturesSequence) | Varsayılan sembolleyici ile yeni bir örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor_1)(FeaturesSequence, VectorSymbolizer) | Varsayılan sembolleyici ile yeni bir örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor_6)(VectorLayer, bool) | Varsayılan sembolleyici ile yeni bir örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor_5)(VectorLayer, VectorSymbolizer, bool) | Yeni bir örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor_2)(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) | Varsayılan sembolleyici ile yeni bir örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor_4)(VectorLayer, VectorSymbolizer, Labeling, bool) | Yeni bir örnek oluşturur. |
+| [VectorMapLayer](vectormaplayer/#constructor_3)(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | Bununla temsil edilen özellikler sırası`VektörHarita Katmanı` . |
-| [Labeling](../../aspose.gis.rendering/vectormaplayer/labeling/) { get; set; } | Harita katmanının çarpıtma seçeneklerini belirtir. |
+| [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | Bu `VectorMapLayer` tarafından temsil edilen özellikler dizisi. |
+| [Labeling](../../aspose.gis.rendering/vectormaplayer/labeling/) { get; set; } | Harita katmanının warp seçeneklerini belirtir. |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Katmanın opaklığı. |
-| [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | Katmanın özelliklerini oluşturmak için kullanılacak Simgeleştirici. |
+| [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | Katmanın özelliklerini render etmek için kullanılacak sembolleyici. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/vectormaplayer/dispose/)() | Kaynakları atar. |
-| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld)(AbstractPath, SldImportOptions) | Belirtilen yolda bulunan Tarzlı Katman Tanımlayıcı dosyasından stili içe aktarır. |
-| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld_1)(string, SldImportOptions) | Belirtilen yolda bulunan Tarzlı Katman Tanımlayıcı dosyasından stili içe aktarır. |
-| [ImportSldFromString](../../aspose.gis.rendering/vectormaplayer/importsldfromstring/)(string, SldImportOptions) | Belirtilen Tarzlı Katman Tanımlayıcı dizesinden stili içe aktarır. |
+| override [Dispose](../../aspose.gis.rendering/vectormaplayer/dispose/)() | Kaynakları serbest bırakır. |
+| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld)(AbstractPath, SldImportOptions) | Belirtilen yoldaki Styled Layer Descriptor dosyasından stili içe aktarır. |
+| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld_1)(string, SldImportOptions) | Belirtilen yoldaki Styled Layer Descriptor dosyasından stili içe aktarır. |
+| [ImportSldFromString](../../aspose.gis.rendering/vectormaplayer/importsldfromstring/)(string, SldImportOptions) | Belirtilen Styled Layer Descriptor dizesinden stili içe aktarır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapLayer](../maplayer/)
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

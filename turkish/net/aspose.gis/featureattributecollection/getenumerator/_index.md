@@ -1,28 +1,28 @@
 ---
-title: FeatureAttributeCollection.GetEnumerator
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttributeCollection yöntem. Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür.
+title: "FeatureAttributeCollection.GetEnumerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttributeCollection yöntemi. Koleksiyon içinde yineleme yapan bir enumerator döndürür"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/featureattributecollection/getenumerator/
 ---
 ## FeatureAttributeCollection.GetEnumerator method
 
-Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür.
+Koleksiyon içinde yineleme yapan bir enumerator döndürür.
 
 ```csharp
 public IEnumerator<FeatureAttribute> GetEnumerator()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Koleksiyon boyunca yineleme yapmak için kullanılabilecek bir Numaralandırıcı.
+Koleksiyon içinde yineleme yapmak için kullanılabilecek bir enumerator.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

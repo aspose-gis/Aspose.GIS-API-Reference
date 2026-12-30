@@ -1,242 +1,277 @@
 ---
-title: Map.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: Map yöntem. oluştururVectorMapLayer varsayılan sembolleştirici ile ve haritaya ekler. Katmanlar ek sırayla işlenir.
+title: "Map.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map yöntemi. Varsayılan sembolleyici ile bir VectorMapLayer oluşturur ve haritaya ekler. Katmanlar ekleme sırasına göre işlenir."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-oluşturur[`VectorMapLayer`](../../vectormaplayer/) varsayılan sembolleştirici ile ve haritaya ekler. Katmanlar ek sırayla işlenir.
+Varsayılan sembolleyici ile bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve haritaya ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| layer | VectorLayer | Temsil edilecek bir vektör katmanı[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` sonra vektör katmanını açık bırakmak için[`Map`](../) nesne atıldı; `false` katmanı atmak için. |
+| layer | VectorLayer | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir vektör katmanı. |
+| keepOpen | Boolean | `true` vektör katmanını [`Map`](../) nesnesi yok edildikten sonra açık bırakmak için; `false` katmanı yok etmek için. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | katman`null`. |
+| ArgumentNullException | Katman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-Bir oluşturur ve ekler[`VectorMapLayer`](../../vectormaplayer/) haritaya Katmanlar ek sırayla işlenir.
+Haritaya bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| layer | VectorLayer | Temsil edilecek bir vektör katmanı[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | İşleme için kullanılacak bir sembolleştirici. Eğer`null`, varsayılan simgeleyici kullanılır. |
-| keepOpen | Boolean | `true` sonra vektör katmanını açık bırakmak için[`Map`](../) nesne atıldı; `false` katmanı atmak için. |
+| layer | VectorLayer | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir vektör katmanı. |
+| symbolizer | VectorSymbolizer | Renderleme için kullanılacak bir sembolleyici. `null` ise, varsayılan sembolleyici kullanılır. |
+| keepOpen | Boolean | `true` vektör katmanını [`Map`](../) nesnesi yok edildikten sonra açık bırakmak için; `false` katmanı yok etmek için. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | katman`null`. |
+| ArgumentNullException | Katman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-Bir oluşturur ve ekler[`VectorMapLayer`](../../vectormaplayer/) haritaya Katmanlar ek sırayla işlenir.
+Haritaya bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
     bool keepOpen = false)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| layer | VectorLayer | Temsil edilecek bir vektör katmanı[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | İşleme için kullanılacak bir sembolleştirici. Eğer`null`, varsayılan simgeleyici kullanılır. |
-| labeling | Labeling | Katmandaki özellikleri etiketlemek için kullanılacak etiketleme. Eğer`null` , varsayılan[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kullanılacak. |
-| keepOpen | Boolean | `true` sonra katmanı açık bırakmak için[`Map`](../) nesne atılır; aksi takdirde,`false` . |
+| layer | VectorLayer | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir vektör katmanı. |
+| symbolizer | VectorSymbolizer | Renderleme için kullanılacak bir sembolleyici. `null` ise, varsayılan sembolleyici kullanılır. |
+| labeling | Labeling | Katmandaki öznitelikleri etiketlemek için kullanılacak etiketleme. `null` ise, varsayılan [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kullanılacaktır. |
+| keepOpen | Boolean | `true` katmanı [`Map`](../) nesnesi yok edildikten sonra açık bırakmak için; aksi takdirde `false`. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | katman`null`. |
+| ArgumentNullException | Katman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+Haritaya bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve ekler. Katmanlar ekleme sırasına göre işlenir.
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| layer | VectorLayer | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir vektör katmanı. |
+| symbolizer | VectorSymbolizer | Renderleme için kullanılacak bir sembolleyici. `null` ise, varsayılan sembolleyici kullanılır. |
+| labeling | Labeling | Katmandaki öznitelikleri etiketlemek için kullanılacak etiketleme. `null` ise, varsayılan [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kullanılacaktır. |
+| defaultReferenceSystem | SpatialReferenceSystem | Eksikse kaynak uzamsal referans (layer\sequence) için bir değer belirtir. Varsayılan olarak **null** kullanılacaktır. |
+| keepOpen | Boolean | `true` katmanı [`Map`](../) nesnesi yok edildikten sonra açık bırakmak için; aksi takdirde `false`. |
+
+### İstisnalar
+
+| istisna | koşul |
+| --- | --- |
+| ArgumentNullException | Katman `null`. |
+
+### Ayrıca Bakınız
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-Bir oluşturur ve ekler[`VectorMapLayer`](../../vectormaplayer/) haritaya Katmanlar ek sırayla işlenir.
+Haritaya bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Temsil edilecek bir özellik dizisi[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir öznitelik dizisi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Özellikler sırası`null`. |
+| ArgumentNullException | Öznitelik dizisi `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-Bir oluşturur ve ekler[`VectorMapLayer`](../../vectormaplayer/) haritaya Katmanlar ek sırayla işlenir.
+Haritaya bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Temsil edilecek bir özellik dizisi[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | İşleme için kullanılacak bir sembolleştirici. Eğer`null`, varsayılan simgeleyici kullanılır. |
+| featuresSequence | FeaturesSequence | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir öznitelik dizisi. |
+| symbolizer | VectorSymbolizer | Renderleme için kullanılacak bir sembolleyici. `null` ise, varsayılan sembolleyici kullanılır. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Özellikler sırası`null`. |
+| ArgumentNullException | Öznitelik dizisi `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-Bir oluşturur ve ekler[`VectorMapLayer`](../../vectormaplayer/) haritaya Katmanlar ek sırayla işlenir.
+Haritaya bir [`VectorMapLayer`](../../vectormaplayer/) oluşturur ve ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Temsil edilecek bir özellik dizisi[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | İşleme için kullanılacak bir sembolleştirici. |
-| labeling | Labeling | Katmandaki özellikleri etiketlemek için kullanılacak etiketleme. Eğer`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kullanılacak. |
+| featuresSequence | FeaturesSequence | [`VectorMapLayer`](../../vectormaplayer/) tarafından temsil edilecek bir öznitelik dizisi. |
+| symbolizer | VectorSymbolizer | İşleme için kullanılacak bir sembolleyici. |
+| labeling | Labeling | Katmandaki öznitelikleri etiketlemek için kullanılacak etiketleme. `null` ise, [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kullanılacaktır. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Özellikler sırası`null`. |
+| ArgumentNullException | Öznitelik dizisi `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-Haritaya bir katman ekler. Katmanlar ek sırayla işlenir.
+Haritaya bir katman ekler. Katmanlar ekleme sırasına göre işlenir.
 
 ```csharp
 public void Add(MapLayer mapLayer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | mapLayer | MapLayer | Eklenecek katman. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-oluşturur[`RasterMapLayer`](../../rastermaplayer/) varsayılan renklendirici ile ve haritaya ekler.
+Varsayılan renkleyici ile bir [`RasterMapLayer`](../../rastermaplayer/) oluşturur ve haritaya ekler.
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| layer | RasterLayer | Temsil edilecek bir vektör katmanı[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | İşleme için kullanılacak bir renklendirici. Eğer`null`, varsayılan renklendirici kullanılır. |
-| keepOpen | Boolean | `true` sonra raster katmanını açık bırakmak için[`Map`](../) nesne atıldı; `false` katmanı atmak için. |
+| layer | RasterLayer | [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) tarafından temsil edilecek bir vektör katmanı. |
+| renklendirici | RasterColorizer | İşleme için kullanılacak bir renkleyici. `null` ise, varsayılan renkleyici kullanılır. |
+| keepOpen | Boolean | `true` raster katmanını [`Map`](../) nesnesi yok edildikten sonra açık bırakmak için; `false` katmanı yok etmek için. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | katman`null`. |
+| ArgumentNullException | Katman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.VerticalInterval
-second_title: Aspose.GIS for .NET API Referansı
-description: MarkerPatternFill mülk. İşaretçiler arasındaki dikey aralığı belirtir.
+title: "MarkerPatternFill.VerticalInterval"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MarkerPatternFill özelliği. İşaretçiler arasındaki dikey aralığı belirtir"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticalinterval/
@@ -14,11 +14,11 @@ url: /tr/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticalinterval
 public Measurement VerticalInterval { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

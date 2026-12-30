@@ -1,30 +1,30 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.YAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystemParameters mülk. Y boyutunu tanımlayan jeosantrik SRS ekseni ekvator düzleminde X ekseninin solunu veya sağını işaret eden eksen. Varsayılan olarak aşağıdaki eksenEast yön.
+title: "GeocentricSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystemParameters özelliği. Ekvatoral düzlemde X ekseninin soluna ya da sağına işaret eden Y boyut eksenini tanımlayan jeosantrik SRS ekseni. Varsayılan olarak Doğu yönündeki eksen."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/yaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.YAxis property
 
-'Y' boyutunu tanımlayan jeosantrik SRS ekseni (ekvator düzleminde X ekseninin solunu veya sağını işaret eden eksen). Varsayılan olarak aşağıdaki eksenEast yön.
+Geocentrik SRS'nin 'Y' boyutunu tanımlayan eksen (ekvatoral düzlemde X ekseninin soluna ya da sağına işaret eden eksen). Varsayılan değer Doğu yönündeki eksendir.
 
 ```csharp
 public Axis YAxis { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Eksen yönü değilWest veyaEast . |
+| ArgumentException | Eksen yönü Batı ya da Doğu değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

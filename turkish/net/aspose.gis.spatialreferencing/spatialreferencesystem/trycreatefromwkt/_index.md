@@ -1,33 +1,33 @@
 ---
-title: SpatialReferenceSystem.TryCreateFromWkt
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Yeni bir tane oluştururMekansal Referans Sistemi WKT İyi Bilinen Metin string. ye dayalı
+title: "SpatialReferenceSystem.TryCreateFromWkt"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. WKT WellKnown Text dizesine dayalı yeni bir SpatialReferenceSystem oluşturur"
 type: docs
 weight: 410
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromwkt/
 ---
 ## SpatialReferenceSystem.TryCreateFromWkt method
 
-Yeni bir tane oluşturur`Mekansal Referans Sistemi` WKT (İyi Bilinen Metin) string. 'ye dayalı
+Yeni bir `SpatialReferenceSystem` oluşturur, WKT (Well-Known Text) dizesine dayanarak.
 
 ```csharp
 public static bool TryCreateFromWkt(string wkt, out SpatialReferenceSystem value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wkt | String | WKT dizisi. |
-| value | SpatialReferenceSystem& | Bu yöntem geri döndüğünde`true` , WKT'den oluşturulmuş bir SRS içerir; aksi takdirde, şunları içerir:`null` . |
+| wkt | String | WKT dizesi. |
+| değer | SpatialReferenceSystem& | Bu yöntem `true` döndürdüğünde, WKT'den oluşturulmuş bir SRS içerir; aksi takdirde `null` içerir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` SRS başarıyla oluşturulduysa;`false` aksi takdirde.
+`true` eğer SRS başarıyla oluşturuldu; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [CreateFromWkt](../createfromwkt/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CreateDataset
-second_title: Aspose.GIS for .NET API Referansı
-description: FileDriver yöntem. Bir veri kümesi oluşturur.
+title: "FileDriver.CreateDataset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileDriver yöntemi. Bir veri kümesi oluşturur"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis/filedriver/createdataset/
@@ -14,30 +14,30 @@ Bir veri kümesi oluşturur.
 public Dataset CreateDataset(string path)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Veri kümesinin yolu. |
+| yol | String | Veri kümesinin yolu. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../dataset/).
+Bir [`Dataset`](../../dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
+| ArgumentNullException | Yol `null`. |
 | [GisException](../../gisexception/) | Veri kümesi oluşturulurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,31 +49,31 @@ Bir veri kümesi oluşturur.
 public Dataset CreateDataset(AbstractPath path)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Veri kümesinin yolu. |
+| yol | AbstractPath | Veri kümesinin yolu. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../dataset/).
+Bir [`Dataset`](../../dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
+| ArgumentNullException | Yol `null`. |
 | [GisException](../../gisexception/) | Veri kümesi oluşturulurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,33 +85,33 @@ Bir veri kümesi oluşturur.
 public Dataset CreateDataset(string path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Veri kümesinin yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | String | Veri kümesinin yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../dataset/).
+Bir [`Dataset`](../../dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
 | [GisException](../../gisexception/) | Veri kümesi oluşturulurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -123,33 +123,33 @@ Bir veri kümesi oluşturur.
 public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Veri kümesinin yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Veri kümesinin yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../dataset/).
+Bir [`Dataset`](../../dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
 | [GisException](../../gisexception/) | Veri kümesi oluşturulurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

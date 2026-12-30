@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.StrokeStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleMarker mülk. Sembol çizgilerinin nasıl çizilmesi gerektiğini belirtir.
+title: "SimpleMarker.StrokeStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleMarker özelliği. Sembol çizgilerinin nasıl çizileceğini belirtir."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/strokestyle/
 ---
 ## SimpleMarker.StrokeStyle property
 
-Sembol çizgilerinin nasıl çizilmesi gerektiğini belirtir.
+Sembol çizgilerinin nasıl çizileceğini belirtir.
 
 ```csharp
 public StrokeStyle StrokeStyle { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

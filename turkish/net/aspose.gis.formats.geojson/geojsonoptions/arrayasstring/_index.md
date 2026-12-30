@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.ArrayAsString
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoJsonOptions mülk. Dizilerin tam sayıların veya gerçeklerin JSon dizilerinin dize olarak gösterilip gösterilmeyeceği.
+title: "GeoJsonOptions.ArrayAsString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoJsonOptions özelliği. JSon dize, tam sayı veya gerçek sayı dizilerini dize olarak ortaya çıkarmak"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.geojson/geojsonoptions/arrayasstring/
 ---
 ## GeoJsonOptions.ArrayAsString property
 
-Dizilerin, tam sayıların veya gerçeklerin JSon dizilerinin dize olarak gösterilip gösterilmeyeceği.
+JSon dizi (string, tamsayı veya gerçek) değerlerini string olarak ortaya çıkarmak isteyip istemediği.
 
 ```csharp
 public bool ArrayAsString { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

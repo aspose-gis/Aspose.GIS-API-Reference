@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.ScaleY
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterCellSize mülk. Piksel yüksekliğinin y ölçeği y bileşenini alır veya ayarlar genellikle negatiftir.
+title: "RasterCellSize.ScaleY"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterCellSize özelliği. Piksel yüksekliğinin y bileşeni (yscale) alır veya ayarlar, genellikle negatif"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster/rastercellsize/scaley/
 ---
 ## RasterCellSize.ScaleY property
 
-Piksel yüksekliğinin (y ölçeği) y bileşenini alır veya ayarlar, genellikle negatiftir.
+Piksel yüksekliğinin y bileşenini alır veya ayarlar (y ölçeği), genellikle negatif.
 
 ```csharp
 public double ScaleY { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterCellSize](../)
-* ad alanı [Aspose.Gis.Raster](../../rastercellsize/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

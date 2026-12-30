@@ -1,7 +1,7 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: FileDriver yöntem. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileDriver yöntemi. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis/filedriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip destekl
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösteren Boole değeri. `null` herhangi bir sürücü tarafından desteklendiği kabul edilir.
+Boolean değer, belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösterir. `null` herhangi bir sürücü tarafından desteklenmiş kabul edilir.
 
-### Notlar
+## Açıklamalar
 
-Uzamsal referans sistemi desteklenmiyorsa ve bunu[`CreateLayer`](../createlayer/) yöntem, birNotSupportedException atılacak.
+Uzamsal referans sistemi desteklenmiyorsa ve bunu [`CreateLayer`](../createlayer/) yöntemine geçirirseniz, bir NotSupportedException fırlatılacaktır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

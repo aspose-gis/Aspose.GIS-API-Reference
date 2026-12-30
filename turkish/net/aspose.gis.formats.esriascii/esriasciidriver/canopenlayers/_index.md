@@ -1,27 +1,27 @@
 ---
-title: EsriAsciiDriver.CanOpenLayers
-second_title: Aspose.GIS for .NET API Referansı
-description: EsriAsciiDriver mülk. Bu sürücünün tarama katmanlarını açıp açamayacağını gösteren bir değer alır.
+title: "EsriAsciiDriver.CanOpenLayers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "EsriAsciiDriver özelliği. Bu sürücünün raster katmanlarını açıp açamayacağını gösteren bir değer alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/
 ---
 ## EsriAsciiDriver.CanOpenLayers property
 
-Bu sürücünün tarama katmanlarını açıp açamayacağını gösteren bir değer alır.
+Bu sürücünün raster katmanlarını açıp açamayacağını gösteren bir değer alır.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , eğer bu sürücü raster katmanları açabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü raster katmanlarını açabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [EsriAsciiDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

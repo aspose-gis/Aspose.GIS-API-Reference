@@ -1,90 +1,90 @@
 ---
-title: EsriJsonDriver.OpenLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: EsriJsonDriver yöntem. Okumak için bir katman açar.
+title: "EsriJsonDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "EsriJsonDriver metodu. Bir katmanı okuma için açar"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.esrijson/esrijsondriver/openlayer/
 ---
 ## OpenLayer(string, EsriJsonOptions) {#openlayer_5}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public VectorLayer OpenLayer(string path, EsriJsonOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | EsriJsonOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | EsriJsonOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [EsriJsonDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [EsriJsonDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, EsriJsonOptions) {#openlayer_2}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, EsriJsonOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | EsriJsonOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | EsriJsonOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [EsriJsonDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

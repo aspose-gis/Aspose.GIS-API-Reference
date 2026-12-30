@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiPoint mülk. Geometrinin türünü alır.
+title: "MultiPoint.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiPoint özelliği. Geometrinin tipini alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/multipoint/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPoint](../)
-* ad alanı [Aspose.Gis.Geometries](../../multipoint/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

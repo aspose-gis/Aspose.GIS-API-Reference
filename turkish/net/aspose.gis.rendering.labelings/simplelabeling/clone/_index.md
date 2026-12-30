@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling yöntem. Bu örneği klonlar.
+title: "SimpleLabeling.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling yöntemi. Bu örneği klonlar."
 type: docs
 weight: 150
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/clone/
@@ -14,14 +14,14 @@ Bu örneği klonlar.
 public SimpleLabeling Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin bir klonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

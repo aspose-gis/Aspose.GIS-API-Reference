@@ -1,23 +1,23 @@
 ---
-title: Unit.Factor
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit mülk. Uzunluk birimi ise metreden metreye açı birimi ise radyandan faktöre.
+title: "Unit.Factor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit özelliği. Eğer bu bir uzunluk birimi ise metreye faktör, eğer bu bir açı birimi ise radyana faktör"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.spatialreferencing/unit/factor/
 ---
 ## Unit.Factor property
 
-Uzunluk birimi ise metreden metreye, açı birimi ise radyandan faktöre.
+Bu bir uzunluk birimi ise metreye çarpan, bu bir açı birimi ise radyana çarpan.
 
 ```csharp
 public double Factor { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

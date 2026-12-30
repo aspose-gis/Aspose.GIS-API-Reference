@@ -1,24 +1,24 @@
 ---
-title: MarkerLine.OffsetAlongLine
-second_title: Aspose.GIS for .NET API Referansı
-description: MarkerLine mülk. İlk işaretçi için çizgi boyunca ötelemeyi belirtir.
+title: "MarkerLine.OffsetAlongLine"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MarkerLine özelliği. İlk işaretçi için çizgi boyunca offseti belirtir."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
 ---
 ## MarkerLine.OffsetAlongLine property
 
-İlk işaretçi için çizgi boyunca ötelemeyi belirtir.
+İlk işaretçi için çizgi boyunca ofseti belirtir.
 
 ```csharp
 public Measurement OffsetAlongLine { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IPoint.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: IPoint yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "IPoint.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IPoint yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/ipoint/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public Point ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../../point/)
 * interface [IPoint](../)
-* ad alanı [Aspose.Gis.Geometries](../../ipoint/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

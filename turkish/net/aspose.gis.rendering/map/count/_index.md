@@ -1,7 +1,7 @@
 ---
-title: Map.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: Map mülk. Haritadaki katman sayısını alır.
+title: "Map.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map özelliği. Haritadaki katman sayısını alır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering/map/count/
@@ -14,14 +14,14 @@ Haritadaki katman sayısını alır.
 public int Count { get; }
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Haritadaki katman sayısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

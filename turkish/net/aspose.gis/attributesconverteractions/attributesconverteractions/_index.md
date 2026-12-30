@@ -1,23 +1,23 @@
 ---
-title: AttributesConverterActions.AttributesConverterActions
-second_title: Aspose.GIS for .NET API Referansı
-description: AttributesConverterActions inşaatçı. Default_Constructor
+title: "AttributesConverterActions.AttributesConverterActions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AttributesConverterActions yapıcı. Varsayılan yapıcı."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/attributesconverteractions/attributesconverteractions/
 ---
 ## AttributesConverterActions constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public AttributesConverterActions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AttributesConverterActions](../)
-* ad alanı [Aspose.Gis](../../attributesconverteractions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

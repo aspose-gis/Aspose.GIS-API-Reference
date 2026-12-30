@@ -1,23 +1,23 @@
 ---
-title: RasterRect.X
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterRect mülk. Başlangıç sütununu xkoordinatı alır.
+title: "RasterRect.X"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterRect özelliği. Başlangıç sütunu x koordinatını alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster/rasterrect/x/
 ---
 ## RasterRect.X property
 
-Başlangıç sütununu (x-koordinatı) alır.
+Başlangıç sütununu (x koordinatı) al.
 
 ```csharp
 public int X { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterRect](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterrect/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

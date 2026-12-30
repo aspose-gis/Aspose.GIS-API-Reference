@@ -1,7 +1,7 @@
 ---
-title: Point.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: Point yöntem. Bu örneği klonlar.
+title: "Point.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point yöntemi. Bu örneği klonlar"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.geometries/point/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

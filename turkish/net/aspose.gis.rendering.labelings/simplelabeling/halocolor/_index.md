@@ -1,23 +1,23 @@
 ---
-title: SimpleLabeling.HaloColor
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Metnin etrafındaki halenin vuruş rengi.
+title: "SimpleLabeling.HaloColor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Metnin etrafındaki halo çizgisinin rengi"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/halocolor/
 ---
 ## SimpleLabeling.HaloColor property
 
-Metnin etrafındaki halenin (vuruş) rengi.
+Metnin etrafındaki halo (çizgi) rengi.
 
 ```csharp
 public Color HaloColor { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

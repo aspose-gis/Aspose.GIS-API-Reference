@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Bu SRSnin geçerli olup olmadığını belirleyin.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Bu SRS'nin geçerli olup olmadığını belirler"
 type: docs
 weight: 240
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
@@ -14,22 +14,22 @@ Bu SRS'nin geçerli olup olmadığını belirleyin.
 public abstract bool Validate(out string errorMessage)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| errorMessage | String& | Eğer yöntem dönüşü`false` o zaman bu geçersizliğin açıklamasıdır. |
+| errorMessage | String& | Yöntem `false` döndürürse, bu geçersizlik açıklamasıdır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` SRS geçerliyse,`false` aksi takdirde.
+SRS geçerliyse `true`, aksi takdirde `false`.
 
-### Notlar
+## Açıklamalar
 
-Geçerli SRS'de geçerli bir elipsoid olmalıdır. - Coğrafi SRS'nin tam olarak bir Doğu/Batı ekseni, tam olarak bir Kuzey/Güney ekseni ve isteğe bağlı Yukarı/Aşağı ekseni olmalıdır (coğrafi SRS, 2B coğrafi SRS'nin bir bileşimi olduğunda isteğe bağlı eksen mevcuttur ve dikey SRS). - Öngörülen SRS'nin tam olarak bir Doğu/Batı ekseni, tam olarak bir Kuzey/Güney ekseni ve isteğe bağlı Yukarı/Aşağı ekseni olmalıdır (yansıtılan SRS, 2B coğrafi SRS ve dikey SRS'nin bir bileşimi olduğunda isteğe bağlı eksen mevcuttur). - Geocentric SRS tam olarak bir Doğu/Batı eksenine, tam olarak bir Kuzey/Güney eksenine ve tam olarak bir Diğer eksene sahip olmalıdır. - Dikey SRS tam olarak bir Yukarı/Aşağı eksene sahip olmalıdır. - Yerel SRS en az bir eksene sahip olmalıdır. Eksen yönleri ölçülmez. - Bileşik SRS, geçerli bir Coğrafi/Öngörülen ve geçerli bir Dikey SRS'nin birleşimi olmalıdır.
+Geçerli SRS geçerli bir elipsoide sahip olmalıdır. - Coğrafi SRS, tam olarak bir Doğu/Batı ekseni, tam olarak bir Kuzey/Güney ekseni ve isteğe bağlı bir Yukarı/Aşağı ekseni (isteğe bağlı eksen, coğrafi SRS 2D coğrafi SRS ve dikey SRS'nin bir bileşimi olduğunda bulunur) içermelidir. - Projeksiyonlu SRS, tam olarak bir Doğu/Batı ekseni, tam olarak bir Kuzey/Güney ekseni ve isteğe bağlı bir Yukarı/Aşağı ekseni (isteğe bağlı eksen, projeksiyonlu SRS 2D coğrafi SRS ve dikey SRS'nin bir bileşimi olduğunda bulunur) içermelidir. - Jeosantrik SRS, tam olarak bir Doğu/Batı ekseni, tam olarak bir Kuzey/Güney ekseni ve tam olarak bir Diğer eksen içermelidir. - Dikey SRS, tam olarak bir Yukarı/Aşağı ekseni içermelidir. - Yerel SRS en az bir eksen içermelidir. Eksen yönleri ölçülmez. - Bileşik SRS, geçerli bir Coğrafi/Projeksiyonlu ve geçerli bir Dikey SRS'nin bir kombinasyonu olmalıdır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Nitelik ayarlı özellikleri seçer.
+title: "FeaturesSequence.WhereSet"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Özniteliği ayarlanmış özellikleri seçer."
 type: docs
-weight: 140
+weight: 150
 url: /tr/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Nitelik ayarlı özellikleri seçer.
+Özelliği ayarlanmış olan öğeleri seçer.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | attributeName | String | Filtrelenecek öznitelik. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Özellik değeri ayarlanmış özellikler.
+Ayarlanmış öznitelik değerine sahip özellikler.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Bu özellikler dizisinde böyle bir ada sahip hiçbir özellik mevcut değil. |
+| ArgumentException | Bu özellik dizisinde böyle bir ada sahip öznitelik bulunmuyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

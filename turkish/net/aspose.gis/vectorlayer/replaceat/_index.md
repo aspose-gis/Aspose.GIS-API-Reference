@@ -1,37 +1,37 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. DeğiştirFeature belirtilen dizinde.
+title: "VectorLayer.ReplaceAt"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Belirtilen indeksteki Feature'ı değiştir."
 type: docs
-weight: 170
+weight: 190
 url: /tr/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-Değiştir[`Feature`](../../feature/) belirtilen dizinde.
+Belirtilen indeksteki [`Feature`](../../feature/) değiştir.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | Özelliğin dizini. |
+| indeks | Int32 | Özelliğin indeksi. |
 | feature | Feature | Ayarlanacak özellik. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman düzenlenebilir değilse atılır. |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| InvalidOperationException | Katman düzenlenebilir değilse fırlatılır. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

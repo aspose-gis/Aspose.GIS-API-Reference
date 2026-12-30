@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.Seed
-second_title: Aspose.GIS for .NET API Referansı
-description: PolygonGeneratorOptions mülk. Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı.
+title: "PolygonGeneratorOptions.Seed"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PolygonGeneratorOptions özelliği. Pseudo rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geotools/polygongeneratoroptions/seed/
 ---
 ## PolygonGeneratorOptions.Seed property
 
-Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı.
+Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı.
 
 ```csharp
 public int Seed { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PolygonGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiCurve mülk. Bu eğrinin kapalı olup olmadığını belirler.
+title: "MultiCurve.IsClosed"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiCurve özelliği. Bu eğrinin kapalı olup olmadığını belirler"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/multicurve/isclosed/
@@ -14,14 +14,14 @@ Bu eğrinin kapalı olup olmadığını belirler.
 public virtual bool IsClosed { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örnek kapatılırsa; aksi takdirde,`false` .
+`true` eğer bu örnek kapalıysa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MultiCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../multicurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

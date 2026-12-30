@@ -1,28 +1,28 @@
 ---
-title: MarkerPatternFill.FeatureBasedConfiguration
-second_title: Aspose.GIS for .NET API Referansı
-description: MarkerPatternFill mülk. Bir özelliği oluşturmadan önce bu sembolleştiriciyi yapılandırmak için kullanılan bir geri çağırma.
+title: "MarkerPatternFill.FeatureBasedConfiguration"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MarkerPatternFill özelliği. Bir özelliği işleme almadan önce bu sembolleyiciyi yapılandırmak için kullanılan bir geri arama işlevi"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering.symbolizers/markerpatternfill/featurebasedconfiguration/
 ---
 ## MarkerPatternFill.FeatureBasedConfiguration property
 
-Bir özelliği oluşturmadan önce bu sembolleştiriciyi yapılandırmak için kullanılan bir geri çağırma.
+Bu sembolleyiciyi bir özelliği işleme almadan önce yapılandırmak için kullanılan bir geri çağırma.
 
 ```csharp
 public Action<Feature, MarkerPatternFill> FeatureBasedConfiguration { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu geri arama, her özellik işlenmeden önce çağrılır. Oluşturulmak üzere olan bir özelliği ve bu simgeleyicinin bir klonunu kabul eder. Klonun özelliklerini değiştirerek, özelliğin özniteliklerine dayalı olarak sembolleştiricinin davranışını güncellemek mümkündür.
+Bu geri çağırma, her özelliği render etmeden önce çağrılır. Render edilmek üzere olan bir özelliği ve bu sembolleyicinin bir klonunu kabul eder. Klonun özelliklerini değiştirerek, sembolleyicinin davranışı özelliklerin niteliklerine göre güncellenebilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [MarkerPatternFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

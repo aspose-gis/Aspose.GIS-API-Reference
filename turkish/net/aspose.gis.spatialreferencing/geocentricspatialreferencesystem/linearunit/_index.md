@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.LinearUnit
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystem mülk. Bu SRSde kullanılan birim.
+title: "GeocentricSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystem özelliği. Bu SRS'de kullanılan birim"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/
@@ -14,11 +14,11 @@ Bu SRS'de kullanılan birim.
 public Unit LinearUnit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

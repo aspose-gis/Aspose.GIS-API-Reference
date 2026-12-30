@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiPoint yöntem. Bu örneği klonlar.
+title: "MultiPoint.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiPoint yöntemi. Bu örneği klonlar"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/multipoint/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [MultiPoint](../)
-* ad alanı [Aspose.Gis.Geometries](../../multipoint/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

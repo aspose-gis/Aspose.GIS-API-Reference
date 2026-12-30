@@ -1,7 +1,7 @@
 ---
-title: BandColor.Max
-second_title: Aspose.GIS for .NET API Referansı
-description: BandColor mülk. Maksimum değeri belirtir.
+title: "BandColor.Max"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BandColor özelliği. Maksimum değeri belirtir"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.colorizers/bandcolor/max/
@@ -14,10 +14,10 @@ Maksimum değeri belirtir.
 public double Max { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BandColor](../)
-* ad alanı [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

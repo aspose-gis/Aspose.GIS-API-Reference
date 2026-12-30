@@ -1,165 +1,165 @@
 ---
-title: Dataset.CreateLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset yöntem. Yeni bir vektör katmanı oluşturur ve onu ekleme için açar.
+title: "Dataset.CreateLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset yöntemi. Yeni bir vektör katmanı oluşturur ve ekleme için açar"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/dataset/createlayer/
 ---
 ## CreateLayer() {#createlayer}
 
-Yeni bir vektör katmanı oluşturur ve onu ekleme için açar.
+Yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public virtual VectorLayer CreateLayer()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-A[`VectorLayer`](../../vectorlayer/) yazmak için açıldı.
+Yazma için açılmış bir [`VectorLayer`](../../vectorlayer/).
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(SpatialReferenceSystem) {#createlayer_2}
 
-Yeni bir vektör katmanı oluşturur ve onu ekleme için açar.
+Yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Yeni katmanın uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-A[`VectorLayer`](../../vectorlayer/) yazmak için açıldı.
+Yazma için açılmış bir [`VectorLayer`](../../vectorlayer/).
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(DriverOptions, SpatialReferenceSystem) {#createlayer_1}
 
-Yeni bir vektör katmanı oluşturur ve onu ekleme için açar.
+Yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public virtual VectorLayer CreateLayer(DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| options | DriverOptions | Seçenekleri açın. |
+| seçenekler | DriverOptions | Açma seçenekleri. |
 | spatialReferenceSystem | SpatialReferenceSystem | Yeni katmanın uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-A[`VectorLayer`](../../vectorlayer/) yazmak için açıldı.
+Yazma için açılmış bir [`VectorLayer`](../../vectorlayer/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | NotSupportedException | Bu veri kümesi için katman oluşturma desteklenmiyor. |
 | IOException | Bir G/Ç hatası oluştu. |
 | [GisException](../../gisexception/) | Katman oluşturulurken hata oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-Belirtilen ada sahip yeni bir vektör katmanı oluşturur ve onu ekleme için açar.
+Belirtilen adla yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Katmanın adı. |
+| ad | String | Katmanın adı. |
 | spatialReferenceSystem | SpatialReferenceSystem | Yeni katmanın uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-A[`VectorLayer`](../../vectorlayer/) yazmak için açıldı.
+Yazma için açılmış bir [`VectorLayer`](../../vectorlayer/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | NotSupportedException | Bu veri kümesi için katman oluşturma desteklenmiyor. |
 | IOException | Bir G/Ç hatası oluştu. |
 | [GisException](../../gisexception/) | Katman oluşturulurken hata oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Belirtilen ada sahip yeni bir vektör katmanı oluşturur ve onu ekleme için açar.
+Belirtilen adla yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Katmanın adı. |
-| options | DriverOptions | Seçenekleri açın. |
+| ad | String | Katmanın adı. |
+| seçenekler | DriverOptions | Açma seçenekleri. |
 | spatialReferenceSystem | SpatialReferenceSystem | Yeni katmanın uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-A[`VectorLayer`](../../vectorlayer/) yazmak için açıldı.
+Yazma için açılmış bir [`VectorLayer`](../../vectorlayer/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | NotSupportedException | Bu veri kümesi için katman oluşturma desteklenmiyor. |
 | IOException | Bir G/Ç hatası oluştu. |
 | [GisException](../../gisexception/) | Katman oluşturulurken hata oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

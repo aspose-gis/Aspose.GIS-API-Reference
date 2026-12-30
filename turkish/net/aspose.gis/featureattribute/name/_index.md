@@ -1,34 +1,34 @@
 ---
-title: FeatureAttribute.Name
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute mülk. Özniteliğin adını alır.
+title: "FeatureAttribute.Name"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute özelliği. Özniteliğin adını alır"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/featureattribute/name/
 ---
 ## FeatureAttribute.Name property
 
-Özniteliğin adını alır.
+Öznitelik adını alır.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Özniteliğin adı.
+Öznitelik adı.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
-| InvalidOperationException | Öznitelik kilitli. |
+| ArgumentNullException | Öznitelik adı `null`. |
+| InvalidOperationException | Öznitelik kilitlidir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

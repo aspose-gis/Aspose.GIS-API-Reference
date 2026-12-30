@@ -1,44 +1,44 @@
 ---
-title: Class LineLabelPlacement
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement sınıf. Satır etiketi yerleşimi etiketleri hat boyunca yerleştirir.
+title: "Sınıf LineLabelPlacement"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement sınıfı. Çizgi etiket yerleştirme, etiketleri çizgi boyunca konumlandırır"
 type: docs
-weight: 1650
+weight: 4100
 url: /tr/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-Satır etiketi yerleşimi, etiketleri hat boyunca yerleştirir.
+Çizgi etiket yerleşimi, etiketleri çizgi boyunca yerleştirir.
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LineLabelPlacement](linelabelplacement/#constructor)() | Yeni örnek oluşturur. |
-| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Yeni örnek oluşturur. |
+| [LineLabelPlacement](linelabelplacement/#constructor)() | Yeni bir örnek oluşturur. |
+| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Etiketin doğrusal yolla nasıl hizalandığını belirtir. varsayılanParallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | ile kullanıldığındaCurvedkavisli bir etikette iki sonraki karakter arasındaki derece cinsinden maksimum açıyı ayarlar. Varsayılan 25. |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | Doğrusal yoldan sapma. Pozitif değerler satırın soluna, negatif sağa kaydırılır. Varsayılan 0. |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Etiketin doğrusal yol ile nasıl hizalanacağını belirtir. Varsayılan Parallel'dir. |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Curved ile kullanıldığında, eğimli bir etikette iki ardışık karakter arasındaki maksimum açı (derece) ayarlar. Varsayılan 25'tir. |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | Doğrusal yoldan offset. Pozitif değerler çizginin soluna, negatif değerler sağına offset verir. Varsayılan 0'dır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | Bu örneği klonlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelPlacement](../labelplacement/)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

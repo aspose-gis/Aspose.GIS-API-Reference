@@ -1,7 +1,7 @@
 ---
-title: MultiLineString.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiLineString mülk. Geometrinin türünü alır.
+title: "MultiLineString.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiLineString özelliği. Geometry'nin tipini alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/multilinestring/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiLineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../multilinestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

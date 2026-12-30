@@ -1,23 +1,23 @@
 ---
-title: KmlFeatureStyle.KmlFeatureStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlFeatureStyle inşaatçı. Default_Constructor
+title: "KmlFeatureStyle.KmlFeatureStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlFeatureStyle yapıcı. Yeni bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle constructor
 
-Default_Constructor
+Yeni bir örnek oluştur.
 
 ```csharp
 public KmlFeatureStyle()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlFeatureStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

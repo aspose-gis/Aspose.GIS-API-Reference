@@ -1,27 +1,27 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: Aspose.GIS for .NET API Referansı
-description: XyzConnection inşaatçı. Yeni bir örnek oluşturXyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "XyzConnection yapıcı. XyzConnection'ın yeni bir örneğini oluşturun"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-Yeni bir örnek oluştur[`XyzConnection`](../) .
+Yeni bir örnek oluşturun [`XyzConnection`](../).
 
 ```csharp
 public XyzConnection(string urlTemplate)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| urlTemplate | String | Döşeme sunucusu URL şablonu. Bu şablon {z}, {x} ve {y} yer tutucularını içerir. |
+| urlTemplate | String | Tile sunucu URL şablonu. Bu şablon {z}, {x} ve {y} yer tutucularını içerir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [XyzConnection](../)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

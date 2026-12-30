@@ -1,31 +1,31 @@
 ---
-title: GeocentricSpatialReferenceSystem.Validate
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystem yöntem. Bu SRSnin geçerli olup olmadığını belirleyin. GörmekValidate geçerlilik açıklaması için.
+title: "GeocentricSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystem yöntemi. Bu SRS'nin geçerli olup olmadığını belirler. Geçerlilik açıklaması için Validate'e bakın."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/validate/
 ---
 ## GeocentricSpatialReferenceSystem.Validate method
 
-Bu SRS'nin geçerli olup olmadığını belirleyin. Görmek[`Validate`](../../spatialreferencesystem/validate/) geçerlilik açıklaması için.
+Bu SRS'nin geçerli olup olmadığını belirleyin. Geçerlilik açıklaması için [`Validate`](../../spatialreferencesystem/validate/) adresine bakın.
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| errorMessage | String& | Geçersizliğin açıklaması (eğer sonuç`false`) |
+| errorMessage | String& | Geçersizlik açıklaması (sonuç `false` ise) |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu SRS geçerliyse -`true` , aksi takdirde -`false`.
+Bu SRS geçerli ise - `true`, aksi takdirde - `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

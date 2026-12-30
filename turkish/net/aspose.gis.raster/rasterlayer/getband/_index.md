@@ -1,36 +1,36 @@
 ---
-title: RasterLayer.GetBand
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer yöntem. Belirtilen dizine göre bir bant alır.
+title: "RasterLayer.GetBand"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer yöntemi. Belirtilen indeksle bir band alır"
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.raster/rasterlayer/getband/
 ---
 ## RasterLayer.GetBand method
 
-Belirtilen dizine göre bir bant alır.
+Belirtilen indeksle bir band alır.
 
 ```csharp
 public abstract IRasterBand GetBand(int index = 0)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | Bant numaraları 0'dan başlar ve belirtilmezse bant 0 olarak kabul edilir. |
+| indeks | Int32 | Band numaraları 0'dan başlar ve band belirtilmezse 0 varsayılır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bir tarama bandı hakkında temel meta verileri döndürür.
+Bir raster bandı hakkında temel meta verileri döndürür.
 
-### Notlar
+## Açıklamalar
 
-Raster bant içermiyorsa, bir hata verilir.
+Raster hiçbir band içermiyorsa bir hata fırlatılır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

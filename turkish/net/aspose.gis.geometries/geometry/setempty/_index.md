@@ -1,23 +1,23 @@
 ---
-title: Geometry.SetEmpty
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bunu yaparGeometry boş.
+title: "Geometry.SetEmpty"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu Geometry'yi boş hâle getirir"
 type: docs
 weight: 350
 url: /tr/net/aspose.gis.geometries/geometry/setempty/
 ---
 ## Geometry.SetEmpty method
 
-Bunu yapar[`Geometry`](../) boş.
+Bu [`Geometry`](../) nesnesini boş hâle getirir.
 
 ```csharp
 public virtual void SetEmpty()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

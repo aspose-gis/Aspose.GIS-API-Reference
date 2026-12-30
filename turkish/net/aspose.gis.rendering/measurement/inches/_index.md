@@ -1,31 +1,31 @@
 ---
-title: Measurement.Inches
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm bu inç cinsinden uzunluğu temsil eder.
+title: "Measurement.Inches"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Uzunluğu inç cinsinden temsil eden yeni bir Measurement örneği döndürür."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering/measurement/inches/
 ---
 ## Measurement.Inches method
 
-Yeni bir örneğini döndürür`Ölçüm` bu, inç cinsinden uzunluğu temsil eder.
+`Measurement`'in inç cinsinden uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static Measurement Inches(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | İnç sayısı. |
+| değer | Double | İnç sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

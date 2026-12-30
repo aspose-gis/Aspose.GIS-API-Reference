@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Bu katmanın uzamsal kapsamını alır.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Bu katmanın uzamsal kapsamını alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/featuressequence/getextent/
@@ -14,21 +14,21 @@ Bu katmanın uzamsal kapsamını alır.
 public virtual Extent GetExtent()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu katmanın uzamsal bir uzantısı.
+Bu katmanın uzamsal kapsamı.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman salt yazılır açılırsa atılır. |
+| InvalidOperationException | Katman yalnızca yazma olarak açılırsa fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

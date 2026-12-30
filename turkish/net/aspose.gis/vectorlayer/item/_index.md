@@ -1,41 +1,41 @@
 ---
-title: VectorLayer.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer mülk. Şunu alırFeature belirtilen dizinde.
+title: "VectorLayer.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer özelliği. Belirtilen indeksteki Feature'ı alır."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Şunu alır:[`Feature`](../../feature/) belirtilen dizinde.
+Belirtilen indeksteki [`Feature`](../../feature/) alır.
 
 ```csharp
 public virtual Feature this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | Özelliğin dizini. |
+| indeks | Özelliğin indeksi. |
 
-### Mülk değeri
+### Property Value
 
-[`Feature`](../../feature/) .
+Bu [`Feature`](../../feature/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman salt yazılır açılırsa atılır. |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| InvalidOperationException | Katman yalnızca yazma olarak açılırsa fırlatılır. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

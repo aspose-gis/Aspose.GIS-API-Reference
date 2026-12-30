@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Min
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterStatistics mülk. Sayılan hücrelerin veya piksel değerlerinin minimum değeri.
+title: "RasterStatistics.Min"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterStatistics özelliği. Sayılan hücrelerin veya piksel değerlerinin minimum değeri"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster/rasterstatistics/min/
@@ -14,10 +14,10 @@ Sayılan hücrelerin veya piksel değerlerinin minimum değeri.
 public double? Min { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterStatistics](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterstatistics/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

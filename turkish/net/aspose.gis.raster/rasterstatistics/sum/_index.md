@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Sum
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterStatistics mülk. Sayılan tüm hücrelerin veya piksel değerlerinin toplamı.
+title: "RasterStatistics.Sum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterStatistics özelliği. Sayılan tüm hücre veya piksel değerlerinin toplamı"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.raster/rasterstatistics/sum/
@@ -14,10 +14,10 @@ Sayılan tüm hücrelerin veya piksel değerlerinin toplamı.
 public double? Sum { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterStatistics](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterstatistics/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

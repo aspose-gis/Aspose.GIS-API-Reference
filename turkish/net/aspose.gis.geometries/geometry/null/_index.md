@@ -1,9 +1,9 @@
 ---
-title: Geometry.Null
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Boş geometri örneğini alır.
+title: "Geometry.Null"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Null bir geometrinin örneğini alır"
 type: docs
-weight: 450
+weight: 460
 url: /tr/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
@@ -14,11 +14,11 @@ Boş geometri örneğini alır.
 public static IGeometry Null { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

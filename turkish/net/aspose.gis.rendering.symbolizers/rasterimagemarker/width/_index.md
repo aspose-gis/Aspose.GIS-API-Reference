@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterImageMarker mülk. İşaretçinin genişliğini belirtir.
+title: "RasterImageMarker.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterImageMarker özelliği. İşaretçinin genişliğini belirtir."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
@@ -14,17 +14,17 @@ url: /tr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
 public Measurement Width { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Değer sıfırdan küçük. |
+| ArgumentOutOfRangeException | Değer sıfırdan küçüktür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

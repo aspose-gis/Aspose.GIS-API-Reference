@@ -1,32 +1,32 @@
 ---
-title: Polygon.op_Inequality
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon yöntem. . operatörünü uygular
+title: "Polygon.op_Inequality"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon yöntemi. Operatörü uygular"
 type: docs
 weight: 180
 url: /tr/net/aspose.gis.geometries/polygon/op_inequality/
 ---
 ## Polygon Inequality operator
 
-!=. operatörünü uygular
+!= operatörünü uygular.
 
 ```csharp
 public static bool operator !=(Polygon a, Polygon b)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | a | Polygon | A örneği. |
 | b | Polygon | B örneği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Operatörün sonucu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

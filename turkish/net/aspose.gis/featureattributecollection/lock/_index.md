@@ -1,23 +1,23 @@
 ---
-title: FeatureAttributeCollection.Lock
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttributeCollection yöntem. Daha fazla değişikliği önlemek için bu öznitelik koleksiyonunu kilitler.
+title: "FeatureAttributeCollection.Lock"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttributeCollection yöntemi. Bu öznitelik koleksiyonunu kilitleyerek daha fazla değişikliği önler"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/featureattributecollection/lock/
 ---
 ## FeatureAttributeCollection.Lock method
 
-Daha fazla değişikliği önlemek için bu öznitelik koleksiyonunu kilitler.
+Bu öznitelik koleksiyonunu kilitleyerek daha fazla değişikliği önler.
 
 ```csharp
 public void Lock()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

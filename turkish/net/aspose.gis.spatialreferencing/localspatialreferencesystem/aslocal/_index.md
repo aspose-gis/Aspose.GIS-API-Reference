@@ -1,23 +1,23 @@
 ---
-title: LocalSpatialReferenceSystem.AsLocal
-second_title: Aspose.GIS for .NET API Referansı
-description: LocalSpatialReferenceSystem mülk. Bunu iade et.
+title: "LocalSpatialReferenceSystem.AsLocal"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LocalSpatialReferenceSystem özelliği. Bunu döndürür."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
 ---
 ## LocalSpatialReferenceSystem.AsLocal property
 
-Bunu iade et.
+Bunu döndür.
 
 ```csharp
 public override LocalSpatialReferenceSystem AsLocal { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LocalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ConversionOptions.DestinationDriverOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: ConversionOptions mülk. Hedef katman için sürücüye özgü seçenekler.
+title: "ConversionOptions.DestinationDriverOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ConversionOptions özelliği. Hedef katman için sürücüye özgü seçenekler."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/conversionoptions/destinationdriveroptions/
@@ -14,11 +14,11 @@ Hedef katman için sürücüye özgü seçenekler.
 public DriverOptions DestinationDriverOptions { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* ad alanı [Aspose.Gis](../../conversionoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

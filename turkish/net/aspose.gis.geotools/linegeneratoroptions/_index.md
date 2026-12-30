@@ -1,43 +1,43 @@
 ---
-title: Class LineGeneratorOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.LineGeneratorOptions sınıf. Yüzey veya alan üzerinde üretim çizgilerinden seçenekler.
+title: "LineGeneratorOptions sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.LineGeneratorOptions sınıfı. Yüzey veya alanda çizgiler üretmek için seçenekler."
 type: docs
-weight: 800
+weight: 2560
 url: /tr/net/aspose.gis.geotools/linegeneratoroptions/
 ---
 ## LineGeneratorOptions class
 
-Yüzey veya alan üzerinde üretim çizgilerinden seçenekler.
+Yüzeyde veya alanda çizgi üretmek için seçenekler.
 
 ```csharp
 public class LineGeneratorOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LineGeneratorOptions](linegeneratoroptions/)() | Default_Constructor |
+| [LineGeneratorOptions](linegeneratoroptions/)() | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | Oluşturulacak satır sayısı. |
-| [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | Oluşturulan hücrelere yerleştirme modu. |
-| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı. |
+| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | Oluşturulacak çizgi sayısı. |
+| [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | Oluşturulan hücrelerde yerleştirme modu. |
+| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/linegeneratoroptions/clone/)() | Nesneyi birbirine klonlayın. |
+| [Clone](../../aspose.gis.geotools/linegeneratoroptions/clone/)() | Nesneyi birbirine klonla. |
 | override [ToString](../../aspose.gis.geotools/linegeneratoroptions/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

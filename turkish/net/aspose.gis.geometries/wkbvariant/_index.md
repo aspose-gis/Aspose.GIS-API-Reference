@@ -1,30 +1,30 @@
 ---
-title: Enum WkbVariant
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.WkbVariant Sıralama. İyi Bilinen Binary varyantı
+title: "Enum WkbVariant"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.WkbVariant enum. WellKnown Binary'in varyantı."
 type: docs
-weight: 1220
+weight: 3000
 url: /tr/net/aspose.gis.geometries/wkbvariant/
 ---
 ## WkbVariant enumeration
 
-İyi Bilinen Binary varyantı
+Well-Known Binary varyantı
 
 ```csharp
 public enum WkbVariant
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Basit Özellik Erişimi belirtimi, sürüm 1.1. ile uyumlu İyi Bilinen İkili Dosya |
-| Iso | `1` | ISO standardı "SQL Multimedya ve uygulama paketleri - Bölüm 3: Mekansal" ile uyumlu İyi Bilinen İkili dosya ve Basit Özellik Erişimi belirtimi, sürüm 1.2. |
-| ExtendedPostGis | `2` | PostGIS tarafından tasarlanan ve Uzamsal Referans Sistemi tanımlayıcısını (EPSG kodu) dışa aktaran Genişletilmiş İyi Bilinen İkili varyant. |
+| SimpleFeatureAccessOutdated | `0` | Simple Feature Access spesifikasyonuna uygun Well-Known Binary, sürüm 1.1. |
+| Iso | `1` | ISO standardı "SQL Multimedia and application packages - Part 3: Spatial" ve Simple Feature Access spesifikasyonuna uygun Well-Known Binary, sürüm 1.2. |
+| ExtendedPostGis | `2` | PostGIS tarafından tasarlanmış, Spatial Reference System tanımlayıcısını (EPSG kodu) dışa aktaran genişletilmiş Well-Known Binary varyantı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

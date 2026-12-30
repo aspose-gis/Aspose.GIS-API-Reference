@@ -1,28 +1,28 @@
 ---
-title: Surface.GetPointOnSurface
-second_title: Aspose.GIS for .NET API Referansı
-description: Surface yöntem. Bu yüzeyde olması garanti olan bir nokta bulur.
+title: "Surface.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Surface yöntemi. Bu yüzeyde olması garanti edilen bir nokta bulur"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/surface/getpointonsurface/
 ---
 ## Surface.GetPointOnSurface method
 
-Bu yüzeyde olması garanti olan bir nokta bulur.
+Bu yüzeyde bulunması garantili bir nokta bulur.
 
 ```csharp
 public abstract IPoint GetPointOnSurface()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yüzeyde bir nokta. Bu yüzeyin içi yoksa boş bir nokta.
+Bu yüzeyde bir nokta. Yüzeyin içi yoksa boş bir nokta.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [Surface](../)
-* ad alanı [Aspose.Gis.Geometries](../../surface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

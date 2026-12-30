@@ -1,7 +1,7 @@
 ---
-title: IMultiPolygon.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: IMultiPolygon yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "IMultiPolygon.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IMultiPolygon yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/imultipolygon/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public MultiPolygon ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MultiPolygon](../../multipolygon/)
 * interface [IMultiPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../imultipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

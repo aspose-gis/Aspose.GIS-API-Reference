@@ -1,9 +1,9 @@
 ---
-title: Class License
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.License sınıf. Bileşeni lisanslamak için yöntemler sağlar.
+title: "Sınıf License"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.License sınıfı. Bileşeni lisanslamak için yöntemler sağlar"
 type: docs
-weight: 1270
+weight: 3410
 url: /tr/net/aspose.gis/license/
 ---
 ## License class
@@ -14,22 +14,22 @@ Bileşeni lisanslamak için yöntemler sağlar.
 public class License
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [License](license/)() | Default_Constructor |
+| [License](license/)() | Bu sınıfın yeni bir örneğini başlatır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | Bileşeni lisanslar. |
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | Bileşeni lisanslar. |
 
-### Örnekler
+## Örnekler
 
-Bu örnekte, bileşenini içeren klasörde, çağıran derlemeyi içeren klasörde, giriş derlemesinin klasöründe ve ardından çağıran derlemenin katıştırılmış kaynakları.
+Bu örnekte, bileşeni içeren klasörde, çağıran derlemeyi içeren klasörde, giriş derlemesinin klasöründe ve ardından çağıran derlemenin gömülü kaynaklarında MyLicense.lic adlı bir lisans dosyası bulunmaya çalışılacaktır.
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-### Ayrıca bakınız
+bileşen jar dosyası:
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### Ayrıca Bakınız
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

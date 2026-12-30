@@ -1,33 +1,33 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZScale
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbCoordinatePrecisionGrid mülk. Z koordinatının ölçeğini alır veya ayarlar. olarak ayarlanırsanull varsayılan kullanılır.
+title: "FileGdbCoordinatePrecisionGrid.ZScale"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbCoordinatePrecisionGrid özelliği. Z koordinatının ölçeğini alır veya ayarlar. Null olarak ayarlanırsa varsayılan kullanılır"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZScale property
 
-Z koordinatının ölçeğini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır.
+Z koordinatının ölçeğini alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır.
 
 ```csharp
 public double? ZScale { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Argüman olumlu değil. |
+| ArgumentOutOfRangeException | Argüman pozitif değil. |
 
-### Notlar
+## Açıklamalar
 
-Varsayılan değer:`ZÖlçek = 1 / ZTolerans * 10` .
+Varsayılan değer `ZScale = 1 / ZTolerance * 10`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

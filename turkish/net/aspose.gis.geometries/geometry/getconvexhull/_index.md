@@ -1,28 +1,28 @@
 ---
-title: Geometry.GetConvexHull
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin dışbükey gövdesini hesaplar.
+title: "Geometry.GetConvexHull"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometrinin konveks kılıfını (convex hull) hesaplar"
 type: docs
 weight: 230
 url: /tr/net/aspose.gis.geometries/geometry/getconvexhull/
 ---
 ## Geometry.GetConvexHull method
 
-Bu geometrinin dışbükey gövdesini hesaplar.
+Bu geometrinin konveks kılıfını hesaplar.
 
 ```csharp
 public IGeometry GetConvexHull()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin dışbükey gövdesini temsil eden bir geometri. Bu geometrinin hiç noktası yoksa, sonuç şu şekildedir:[`Null`](../null/) . Bu geometrinin sadece bir noktası varsa, sonuç bu noktadır. Bu geometrinin sadece iki noktası varsa, sonuç şu şekildedir:[`ILineString`](../../ilinestring/) points. Bu geometrinin üç veya daha fazla noktası varsa, sonuç şu şekildedir:[`ILinearRing`](../../ilinearring/) bu, tüm geometri noktalarının etrafındaki bir dışbükey gövdeyi temsil eder.
+Bu geometrinin konveks kılıfını temsil eden bir geometri. Eğer bu geometrinin hiç noktası yoksa sonuç [`Null`](../null/) olur. Eğer sadece bir noktası varsa sonuç o noktadır. Eğer sadece iki noktası varsa sonuç bu noktalarla bir [`ILineString`](../../ilinestring/) olur. Eğer üç veya daha fazla noktası varsa sonuç, tüm geometri noktalarının etrafında bir konveks kılıf temsil eden bir [`ILinearRing`](../../ilinearring/) olur.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

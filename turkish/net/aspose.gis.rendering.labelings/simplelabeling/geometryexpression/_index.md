@@ -1,25 +1,25 @@
 ---
-title: SimpleLabeling.GeometryExpression
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Özellik geometrisini etiketleme için değiştirilmiş bir geometriyle değiştirmenin bir yolunu sağlar. Bu geri çağırma bundan sonraki ilk çağrılırFeatureBasedConfiguration . Varsayılan değernull olduğu gibi özellik geometrisini kullanın.
+title: "SimpleLabeling.GeometryExpression"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Özellik geometrisini etiketleme için değiştirilmiş bir geometriyle değiştirme yolu sağlar. Bu geri çağırma, FeatureBasedConfiguration'dan sonra ilk kez tetiklenir. Varsayılan değer null, özellik geometrisi olduğu gibi kullanılır."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/geometryexpression/
 ---
 ## SimpleLabeling.GeometryExpression property
 
-Özellik geometrisini, etiketleme için değiştirilmiş bir geometriyle değiştirmenin bir yolunu sağlar. Bu geri çağırma, bundan sonraki ilk çağrılır[`FeatureBasedConfiguration`](../featurebasedconfiguration/) . Varsayılan değer`null` (olduğu gibi özellik geometrisini kullanın).
+Özellik geometrisini etiketleme için değiştirilmiş bir geometriyle değiştirme yolu sağlar. Bu geri çağırma, [`FeatureBasedConfiguration`](../featurebasedconfiguration/) sonrası ilk kez tetiklenir. Varsayılan değer `null` (özellik geometrisi olduğu gibi kullanılır).
 
 ```csharp
 public Func<Feature, IGeometry> GeometryExpression { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

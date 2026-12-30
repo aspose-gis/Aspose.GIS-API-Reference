@@ -1,7 +1,7 @@
 ---
-title: KmlLabelStyle.Scale
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlLabelStyle mülk. Etikete uygulanacak ölçek faktörünü belirtir. Varsayılan değer 1dir.
+title: "KmlLabelStyle.Scale"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlLabelStyle özelliği. Etikete uygulanacak bir ölçek faktörünü belirtir. Varsayılan değer 1'dir."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.kml.styles/kmllabelstyle/scale/
@@ -14,10 +14,10 @@ Etikete uygulanacak ölçek faktörünü belirtir. Varsayılan değer '1'dir.
 public double Scale { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlLabelStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.StartLineNumber
-second_title: Aspose.GIS for .NET API Referansı
-description: CsvOptions mülk. Verileri okurken ilk olacak sıfır tabanlı bir satır sayısını alır veya ayarlar. Varsayılan değer 0.
+title: "CsvOptions.StartLineNumber"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CsvOptions özelliği. Veriyi okurken ilk olacak satırın sıfır tabanlı numarasını alır veya ayarlar. Varsayılan 0."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.formats.csv/csvoptions/startlinenumber/
 ---
 ## CsvOptions.StartLineNumber property
 
-Verileri okurken ilk olacak sıfır tabanlı bir satır sayısını alır veya ayarlar. Varsayılan değer 0.
+Veri okunduğunda ilk olacak satırın sıfır tabanlı numarasını alır veya ayarlar. Varsayılan 0'dır.
 
 ```csharp
 public int StartLineNumber { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CsvOptions](../)
-* ad alanı [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

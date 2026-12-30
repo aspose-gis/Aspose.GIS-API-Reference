@@ -1,33 +1,33 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute mülk. Bu öznitelik için değerin atlanıp atlanamayacağını gösteren bir değer alır veya ayarlar.
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute özelliği. Bu öznitelik için değerin atlanıp atlanamayacağını gösteren bir değeri alır veya ayarlar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/featureattribute/canbeunset/
 ---
 ## FeatureAttribute.CanBeUnset property
 
-Bu öznitelik için değerin atlanıp atlanamayacağını gösteren bir değer alır veya ayarlar.
+Bu öznitelik için değerin atlanıp atlanamayacağını gösteren bir değeri alır veya ayarlar.
 
 ```csharp
 public bool CanBeUnset { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` eğer bu örnek kaldırılabilirse; aksi takdirde,`false` .
+`true` eğer bu örnek kaldırılabilir; aksi takdirde `false`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Öznitelik kilitli. |
+| InvalidOperationException | Öznitelik kilitlidir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

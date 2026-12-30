@@ -1,41 +1,41 @@
 ---
-title: Class SpatialReferenceSystemTransformation
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation sınıf. Uzamsal referans sistemi dönüşümü geometrileri kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür.
+title: "Sınıf SpatialReferenceSystemTransformation"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation sınıfı. Uzamsal referans sistemi dönüşümü, geometrileri kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür."
 type: docs
-weight: 2260
+weight: 4710
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation class
 
-Uzamsal referans sistemi dönüşümü, geometrileri kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür.
+Mekânsal referans sistemi dönüşümü, geometrileri kaynak mekânsal referans sisteminden hedef mekânsal referans sistemine dönüştürür.
 
 ```csharp
 public class SpatialReferenceSystemTransformation
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Yeni örnek oluşturur. |
+| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Kaynak uzamsal referans sistemi. |
-| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Hedef uzamsal referans sistemi. |
+| [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Kaynak mekansal referans sistemi. |
+| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Hedef mekansal referans sistemi. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Geometriyi kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür. |
+| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Geometrileri kaynak mekansal referans sisteminden hedef mekansal referans sistemine dönüştürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

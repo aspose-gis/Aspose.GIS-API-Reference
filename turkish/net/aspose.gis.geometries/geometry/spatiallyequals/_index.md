@@ -1,48 +1,50 @@
 ---
-title: Geometry.SpatiallyEquals
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin uzamsal olarak belirtilen bir geometriye eşit olup olmadığını belirler.
+title: "Geometry.SpatiallyEquals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometrinin belirtilen bir geometriye mekânsal olarak eşit olup olmadığını belirler"
 type: docs
 weight: 370
 url: /tr/net/aspose.gis.geometries/geometry/spatiallyequals/
 ---
 ## Geometry.SpatiallyEquals method
 
-Bu geometrinin uzamsal olarak belirtilen bir geometriye eşit olup olmadığını belirler.
+Bu geometrinin belirtilen geometriyle mekânsal olarak eşit olup olmadığını belirler.
 
 ```csharp
 public bool SpatiallyEquals(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` bu geometri belirtilen geometriye "uzaysal olarak eşitse".`false` aksi halde.
+`true` eğer bu geometri belirtilen geometriye "spatially equals" ise. `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | Geometrilerin [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) eşdeğer değildir. Geometrileri aynı mekansal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, eşitliği DE-9IM kesişim matrisi açısından test eder. Bileşenlerin order (örneğin çokgendeki iç halkaların sırası), Z ve M değerlerine bağlı değildir. Temel olarak, iki boyutlu uzaya yansıtıldığında iki geometrinin aynı "boşluğu" işgal ettiğini test eder . Bu yöntem şuna eşdeğerdir: DE-9IM. hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın.
+Bu yöntem DE-9IM kesişim matrisine göre eşitliği test eder. Bileşenlerin sırasına (ör. çokgenin iç halkalarının sırası), Z ve M değerlerine bağlı değildir. Temelde, iki geometrinin iki boyutlu uzaya yansıtıldığında aynı "space"i (uzayı) doldurup doldurmadığını test eder. Bu yöntem şuna eşdeğerdir:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
-### Ayrıca bakınız
+DE-9IM hakkında daha fazla ayrıntı için OpenGIS Simple Features Specification'a bakın.
+
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Class PngRenderer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer sınıf. birRenderer bu işlerMap PNG dosyasına.
+title: "Sınıf PngRenderer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Formats.Png.PngRenderer sınıf. Haritayı PNG dosyasına render eden bir Renderer"
 type: docs
-weight: 1580
+weight: 4030
 url: /tr/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-bir[`Renderer`](../../aspose.gis.rendering/renderer/) bu işler[`Map`](../../aspose.gis.rendering/map/) PNG dosyasına.
+Bir [`Renderer`](../../aspose.gis.rendering/renderer/), [`Map`](../../aspose.gis.rendering/map/) haritasını PNG dosyasına render eder.
 
 ```csharp
 public class PngRenderer : Renderer
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Haritayı oluşturur. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Haritayı oluşturur. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Haritayı render eder. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Haritayı render eder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* ad alanı [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

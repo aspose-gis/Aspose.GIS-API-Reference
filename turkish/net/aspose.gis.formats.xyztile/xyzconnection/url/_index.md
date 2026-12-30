@@ -1,7 +1,7 @@
 ---
-title: XyzConnection.Url
-second_title: Aspose.GIS for .NET API Referansı
-description: XyzConnection mülk. URL şablonu.
+title: "XyzConnection.Url"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "XyzConnection özelliği. Url şablonu"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.xyztile/xyzconnection/url/
@@ -14,10 +14,10 @@ URL şablonu.
 public string Url { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [XyzConnection](../)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

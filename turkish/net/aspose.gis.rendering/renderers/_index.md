@@ -1,31 +1,31 @@
 ---
-title: Class Renderers
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Renderers sınıf. Desteklenen tüm biçimler için oluşturucular.
+title: "Sınıf Renderers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Renderers sınıfı. Desteklenen tüm formatlar için renderlayıcılar"
 type: docs
-weight: 1780
+weight: 4230
 url: /tr/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
 
-Desteklenen tüm biçimler için oluşturucular.
+Tüm desteklenen formatlar için renderlayıcılar.
 
 ```csharp
 public static class Renderers
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | BMP biçiminde işleyen bir oluşturucu. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | JPEG biçiminde işleyen bir oluşturucu. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | PNG biçiminde işleyen bir oluşturucu. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | SVG biçiminde işleyen bir oluşturucu. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | BMP formatına render yapan bir renderlayıcı. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | JPEG formatına render yapan bir renderlayıcı. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | PNG formatına render yapan bir renderlayıcı. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | SVG formatına render yapan bir renderlayıcı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

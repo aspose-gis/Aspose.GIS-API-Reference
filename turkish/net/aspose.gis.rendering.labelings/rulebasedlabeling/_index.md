@@ -1,46 +1,46 @@
 ---
-title: Class RuleBasedLabeling
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.RuleBasedLabeling sınıf. Kullanıcı tanımlı kurallara göre özelliğe bir etiketleme uygular.
+title: "Sınıf RuleBasedLabeling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.RuleBasedLabeling sınıfı. Kullanıcı tanımlı kurallara göre özelliğe bir etiketleme uygular."
 type: docs
-weight: 1690
+weight: 4140
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ---
 ## RuleBasedLabeling class
 
-Kullanıcı tanımlı kurallara göre özelliğe bir etiketleme uygular.
+Kullanıcı tanımlı kurallara göre bir özelliğe etiketleme uygular.
 
 ```csharp
 public class RuleBasedLabeling : Labeling, IReadOnlyList<LabelingRule>
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [RuleBasedLabeling](rulebasedlabeling/)() | Default_Constructor |
+| [RuleBasedLabeling](rulebasedlabeling/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.gis.rendering.labelings/rulebasedlabeling/count/) { get; } | Kural sayısını alır. |
-| [Item](../../aspose.gis.rendering.labelings/rulebasedlabeling/item/) { get; } | Belirtilen dizindeki kuralı alır. |
+| [Count](../../aspose.gis.rendering.labelings/rulebasedlabeling/count/) { get; } | Kuralların sayısını alır. |
+| [Item](../../aspose.gis.rendering.labelings/rulebasedlabeling/item/) { get; } | Belirtilen indeksteki kuralı alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add)(LabelingRule) | Bir kural ekler. |
-| [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add_1)(Func&lt;Feature, bool&gt;, Labeling) | Yeni ekler[`LabelingRule`](../labelingrule/) . |
-| [AddElseRule](../../aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/)(Labeling) | Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir etiketleme ekler. |
-| [GetEnumerator](../../aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/)() | Kurallar arasında yinelenen bir Numaralandırıcı döndürür. |
+| [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add_1)(Func&lt;Feature, bool&gt;, Labeling) | Yeni [`LabelingRule`](../labelingrule/) ekler. |
+| [AddElseRule](../../aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/)(Labeling) | Filtreleme kuralına uymayan özelliklere uygulanacak bir etiketleme ekler. |
+| [GetEnumerator](../../aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/)() | Kurallar arasında yineleme yapan bir enumerator döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Labeling](../labeling/)
 * class [LabelingRule](../labelingrule/)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

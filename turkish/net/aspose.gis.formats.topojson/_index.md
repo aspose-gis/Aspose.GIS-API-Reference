@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.TopoJson
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.TopoJson ad alanı TopoJSON format. ile çalışmak için sınıflar sağlar
+title: "Aspose.Gis.Formats.TopoJson"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.TopoJson ad alanı, TopoJSON formatı ile çalışmak için sınıflar sağlar."
 type: docs
-weight: 200
+weight: 450
 url: /tr/net/aspose.gis.formats.topojson/
 ---
-`Aspose.Gis.Formats.TopoJson` ad alanı, TopoJSON format. ile çalışmak için sınıflar sağlar
+`Aspose.Gis.Formats.TopoJson` ad alanı, TopoJSON formatı ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [TopoJsonDriver](./topojsondriver/) | TopoJSON biçimi için bir sürücü. |
-| [TopoJsonOptions](./topojsonoptions/) | TopoJSON biçimi için sürücüye özgü seçenekler. |
-| [TopoJsonTransform](./topojsontransform/) | Bir TopoJSON dosyası yazarken koordinatları ölçmek için kullanılabilen bir dönüştürme nesnesi. |
+| [TopoJsonDriver](./topojsondriver/) | TopoJSON formatı için bir sürücü. |
+| [TopoJsonOptions](./topojsonoptions/) | TopoJSON formatı için sürücüye özgü seçenekler. |
+| [TopoJsonTransform](./topojsontransform/) | TopoJSON dosyası yazarken koordinatları nicelleştirmek için kullanılabilecek bir dönüşüm nesnesi. |
 
 

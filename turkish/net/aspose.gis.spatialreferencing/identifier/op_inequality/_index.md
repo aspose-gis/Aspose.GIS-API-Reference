@@ -1,32 +1,32 @@
 ---
-title: Identifier.op_Inequality
-second_title: Aspose.GIS for .NET API Referansı
-description: Identifier yöntem. . operatörünü uygular
+title: "Identifier.op_Inequality"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Identifier yöntemi. Operatörü uygular."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.spatialreferencing/identifier/op_inequality/
 ---
 ## Identifier Inequality operator
 
-!=. operatörünü uygular
+!= operatörünü uygular.
 
 ```csharp
 public static bool operator !=(Identifier a, Identifier b)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| a | Identifier | A örneği. |
-| b | Identifier | B örneği. |
+| a | Tanımlayıcı | A örneği. |
+| b | Tanımlayıcı | B örneği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Operatörün sonucu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../identifier/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

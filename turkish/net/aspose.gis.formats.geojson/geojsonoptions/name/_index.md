@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.Name
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoJsonOptions mülk. Özellik koleksiyonu seviyesindeki ad katman oluşturma için
+title: "GeoJsonOptions.Name"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoJsonOptions özelliği. Katman oluşturma sırasında özellik koleksiyonu seviyesinde ad."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.formats.geojson/geojsonoptions/name/
@@ -14,10 +14,10 @@ url: /tr/net/aspose.gis.formats.geojson/geojsonoptions/name/
 public string Name { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: XyzTilesDriver.XyzTilesDriver
-second_title: Aspose.GIS for .NET API Referansı
-description: XyzTilesDriver inşaatçı. Default_Constructor
+title: "XyzTilesDriver.XyzTilesDriver"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "XyzTilesDriver yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/
 ---
 ## XyzTilesDriver constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public XyzTilesDriver()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [XyzTilesDriver](../)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

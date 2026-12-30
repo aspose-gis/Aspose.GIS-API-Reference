@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "Geometry.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 390
 url: /tr/net/aspose.gis.geometries/geometry/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public Geometry ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -35,24 +35,24 @@ public T ToEditable<T>()
     where T : Geometry
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| T | Alınacak geometrinin türü. mirasçısı olmalı[`Geometry`](../) sınıf. |
+| T | Alınacak geometrinin tipi. [`Geometry`](../) sınıfının bir türevi olmalıdır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidCastException | Bu geometrinin düzenlenebilir bir kopyası yazıya aktarılamıyor*T* . |
+| InvalidCastException | Bu geometrinin düzenlenebilir bir kopyasını *T* tipine dönüştürme başarısız. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.AsFloat
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterValues yöntem. Belirtilen bant verilerini birfloat değer.
+title: "IRasterValues.AsFloat"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterValues yöntemi. Belirtilen band verisini float bir değere dönüştürür"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.raster/irastervalues/asfloat/
 ---
 ## IRasterValues.AsFloat method
 
-Belirtilen bant verilerini bir`float` değer.
+Belirtilen bant verisini `float` değerine dönüştürür.
 
 ```csharp
 public float AsFloat(int bandIndex = 0)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bandIndex | Int32 | Grubun indeksi. Numaralandırma 0'dan başlar. |
+| bandIndex | Int32 | Bandın indeksi. Numaralandırma 0'dan başlar. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Dönüştürülen değer.
+Dönüştürülmüş değer.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterValues](../)
-* ad alanı [Aspose.Gis.Raster](../../irastervalues/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

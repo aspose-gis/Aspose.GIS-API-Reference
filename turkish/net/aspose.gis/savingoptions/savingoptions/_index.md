@@ -1,23 +1,23 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: SavingOptions inşaatçı. Default_Constructor
+title: "SavingOptions.SavingOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SavingOptions yapıcı. Varsayılan yapıcı."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/savingoptions/savingoptions/
 ---
 ## SavingOptions constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public SavingOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SavingOptions](../)
-* ad alanı [Aspose.Gis](../../savingoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

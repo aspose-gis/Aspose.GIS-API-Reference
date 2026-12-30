@@ -1,28 +1,28 @@
 ---
-title: WebTile.AsRaster
-second_title: Aspose.GIS for .NET API Referansı
-description: WebTile yöntem. Döşeme içeriğini Raster katmanı olarak sunar.
+title: "WebTile.AsRaster"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WebTile yöntemi. Döşeme içeriğini bir Raster katmanı olarak sunar"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster.web/webtile/asraster/
 ---
 ## WebTile.AsRaster method
 
-Döşeme içeriğini Raster katmanı olarak sunar.
+Karo içeriğini bir Raster katman olarak sunar.
 
 ```csharp
 public abstract RasterLayer AsRaster()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Raster.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [WebTile](../)
-* ad alanı [Aspose.Gis.Raster.Web](../../webtile/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

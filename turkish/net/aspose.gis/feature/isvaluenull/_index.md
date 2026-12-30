@@ -1,39 +1,39 @@
 ---
-title: Feature.IsValueNull
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Belirtilen özniteliğin açıkça olarak ayarlanıp ayarlanmadığını belirler.hükümsüz değer.
+title: "Feature.IsValueNull"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Belirtilen öznitelğin açıkça null değerine ayarlanıp ayarlanmadığını belirler."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/feature/isvaluenull/
 ---
 ## Feature.IsValueNull method
 
-Belirtilen özniteliğin açıkça olarak ayarlanıp ayarlanmadığını belirler.`hükümsüz` değer.
+Belirtilen öznitelik açıkça `null` değerine ayarlanıp ayarlanmadığını belirler.
 
 ```csharp
 public bool IsValueNull(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attributeName | String | Özelliğin adı. |
+| attributeName | String | Öznitelik adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` öznitelik değeri ise`hükümsüz` ; aksi takdirde,`false` .
+`true` eğer öznitelik değeri `null` ise; aksi takdirde `false`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
-| ArgumentNullException | öznitelik adı`hükümsüz`. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
+| ArgumentNullException | Öznitelik adı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

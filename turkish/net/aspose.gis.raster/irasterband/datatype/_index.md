@@ -1,7 +1,7 @@
 ---
-title: IRasterBand.DataType
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterBand mülk. Her hücrede depolanan değerlerin türünü alır.
+title: "IRasterBand.DataType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterBand özelliği. Her hücrede depolanan değerlerin türünü alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.raster/irasterband/datatype/
@@ -14,11 +14,11 @@ Her hücrede depolanan değerlerin türünü alır.
 public BandTypes DataType { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterBand](../)
-* ad alanı [Aspose.Gis.Raster](../../irasterband/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

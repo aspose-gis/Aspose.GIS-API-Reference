@@ -1,29 +1,29 @@
 ---
-title: Interface IMultiLineString
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.IMultiLineString arayüz. birMultiLineString tek boyutluGeometryCollection öğeleri olan LineString s.
+title: "Arayüz IMultiLineString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.IMultiLineString arayüzü. Bir MultiLineString, elemanları LineString olan tek boyutlu bir GeometryCollection'dır."
 type: docs
-weight: 1050
+weight: 2830
 url: /tr/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-bir[`MultiLineString`](../multilinestring/) tek boyutlu[`GeometryCollection`](../geometrycollection/) öğeleri olan [`LineString`](../linestring/) s.
+Bir [`MultiLineString`](../multilinestring/) bir boyutlu [`GeometryCollection`](../geometrycollection/) olup öğeleri [`LineString`](../linestring/)lerdir.
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Bu geometrinin düzenlenebilir bir kopyasını alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IMultiCurve](../imulticurve/)
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

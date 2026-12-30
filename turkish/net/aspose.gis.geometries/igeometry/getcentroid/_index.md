@@ -1,28 +1,28 @@
 ---
-title: IGeometry.GetCentroid
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin ağırlık merkezini hesaplar.
+title: "IGeometry.GetCentroid"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry metodu. Bu geometrinin ağırlık merkezini hesaplar"
 type: docs
 weight: 210
 url: /tr/net/aspose.gis.geometries/igeometry/getcentroid/
 ---
 ## IGeometry.GetCentroid method
 
-Bu geometrinin ağırlık merkezini hesaplar.
+Bu geometrinin merkez noktasını hesaplar.
 
 ```csharp
 public IPoint GetCentroid()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin ağırlık merkezi. Bu geometri boşsa, boş bir nokta döndürülür. Centroid, bu geometrideki en yüksek boyutlu geometrilerin ağırlık merkezine eşittir (örneğin, geometride hem noktalar hem de çizgiler varsa, yalnızca çizgiler ağırlık merkezine katkıda bulunur).
+Bu geometrinin ağırlık merkezi. Geometri boş ise boş bir nokta döndürülür. Ağırlık merkezi, bu geometrideki en yüksek boyutlu geometrilerin ağırlık merkezine eşittir (ör. geometri içinde hem noktalar hem de çizgiler varsa, sadece çizgiler ağırlık merkezine katkıda bulunur).
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

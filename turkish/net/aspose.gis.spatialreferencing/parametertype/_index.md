@@ -1,30 +1,30 @@
 ---
-title: Enum ParameterType
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.ParameterType Sıralama. parametre türünü belirlerProjection .
+title: "Enum ParameterType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.ParameterType enum. Projeksiyondaki parametrenin tipini belirler"
 type: docs
-weight: 2190
+weight: 4640
 url: /tr/net/aspose.gis.spatialreferencing/parametertype/
 ---
 ## ParameterType enumeration
 
-parametre türünü belirler[`Projection`](../projection/) .
+Parametrenin tipini [`Projection`](../projection/) içinde belirler.
 
 ```csharp
 public enum ParameterType
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| Other | `0` | Parametre türü bilinmiyor veya aşağıdakilerden hiçbiri bilinmiyor. |
-| Linear | `1` | Parametre türü doğrusaldır (örneğin "false_easting"). |
-| Angular | `2` | Parametre türü açısaldır (örneğin, "menşe_boylam"). |
+| Other | `0` | Parametrenin tipi bilinmiyor veya aşağıdakilerden hiçbiri değil. |
+| Linear | `1` | Parametrenin tipi lineerdir (örneğin "false_easting"). |
+| Angular | `2` | Parametrenin tipi açısaldır (örneğin "longitude_of_origin"). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

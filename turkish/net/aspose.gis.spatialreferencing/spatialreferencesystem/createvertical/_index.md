@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Dikey SRS. oluştur
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Dikey SRS oluştur"
 type: docs
 weight: 390
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
 ---
 ## SpatialReferenceSystem.CreateVertical method
 
-Dikey SRS. oluştur
+Dikey SRS oluştur.
 
 ```csharp
 public static VerticalSpatialReferenceSystem CreateVertical(string name, 
@@ -16,26 +16,26 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
     Identifier identifier = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | SRS'nin adı. Eğer`null` . |
-| verticalDatum | VerticalDatum | SRS'de kullanılacak veri. |
-| verticalUnit | Unit | SRS'de kullanılacak birim. Eğer`null` ,[`Meter`](../../unit/meter/) kullanılacak. |
-| verticalAxis | Axis | SRS'de kullanılmak üzere "yukarı" veya "aşağı" yönlü eksen. Eğer`null` , yukarı yönlü eksen kullanılacaktır. |
-| identifier | Identifier | Tanımlayıcı, SRS'ye eklenecek. Tanımlayıcı eklemek, diğer SRS parametrelerini değiştirmeyecektir. Tanımlayıcı ve SRS parametrelerinin tutarlılığını sağlamak size kalmıştır. |
+| ad | String | SRS'nin adı. `null` ise. |
+| verticalDatum | VerticalDatum | SRS'de kullanılacak datum. |
+| verticalUnit | Unit | SRS'de kullanılacak birim. `null` ise, [`Meter`](../../unit/meter/) kullanılacaktır. |
+| verticalAxis | Eksen | SRS'de kullanılacak, \"up\" (yukarı) veya \"down\" (aşağı) yönlü eksen. `null` ise, yukarı yönlü eksen kullanılacaktır. |
+| tanımlayıcı | Tanımlayıcı | SRS'ye eklenecek tanımlayıcı. Bir tanımlayıcı eklemek diğer SRS parametrelerini değiştirmez. Tanımlayıcı ve SRS parametrelerinin tutarlılığını sağlamak size kalmıştır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Yeni Dikey SRS.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* yön yukarı veya aşağı değildir. |
-| ArgumentNullException | Gerekli parametrelerden bazıları boş. |
+| InvalidOperationException | *verticalAxis* yönü yukarı ya da aşağı değil. |
+| ArgumentNullException | Gerekli parametrelerden bazıları null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [VerticalDatum](../../verticaldatum/)
@@ -43,7 +43,7 @@ Yeni Dikey SRS.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

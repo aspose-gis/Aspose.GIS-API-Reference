@@ -1,7 +1,7 @@
 ---
-title: Measurement.Unit
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement mülk. Bir ölçü birimi.
+title: "Measurement.Unit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement özelliği. Bir ölçüm birimi"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.rendering/measurement/unit/
@@ -14,11 +14,11 @@ Bir ölçü birimi.
 public Unit Unit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

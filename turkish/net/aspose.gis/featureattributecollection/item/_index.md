@@ -1,70 +1,70 @@
 ---
-title: FeatureAttributeCollection.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttributeCollection mülk. Şunu alır veya ayarlarFeatureAttribute belirtilen dizinde.
+title: "FeatureAttributeCollection.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttributeCollection özelliği. Belirtilen indeksteki FeatureAttribute'ı alır veya ayarlar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-Şunu alır veya ayarlar:[`FeatureAttribute`](../../featureattribute/) belirtilen dizinde.
+Belirtilen indeksteki [`FeatureAttribute`](../../featureattribute/) alır veya ayarlar.
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | Alınacak veya ayarlanacak özniteliğin sıfır tabanlı dizini. |
+| indeks | Alınacak veya ayarlanacak özniteliğin sıfır tabanlı indeksi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen dizindeki öznitelik.
+Belirtilen indeksteki öznitelik.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Endeks aralığın dışında. |
-| InvalidOperationException | Kilitli bir koleksiyonu değiştirmeyi deneyin. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
+| InvalidOperationException | Kilitli bir koleksiyonu değiştirmeye çalışma. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-Şunu alır veya ayarlar:[`FeatureAttribute`](../../featureattribute/) belirtilen bir adla.
+Belirtilen adla [`FeatureAttribute`](../../featureattribute/) alır veya ayarlar.
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| name | Niteliklerin adı. |
+| ad | Özniteliklerin adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen ada sahip öznitelik veya`null` eğer bulunmazsa
+Belirtilen ada sahip öznitelik, bulunamazsa `null`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
+| ArgumentNullException | Öznitelik adı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

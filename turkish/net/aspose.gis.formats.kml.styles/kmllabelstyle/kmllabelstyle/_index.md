@@ -1,23 +1,23 @@
 ---
-title: KmlLabelStyle.KmlLabelStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlLabelStyle inşaatçı. Default_Constructor
+title: "KmlLabelStyle.KmlLabelStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlLabelStyle yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.kml.styles/kmllabelstyle/kmllabelstyle/
 ---
 ## KmlLabelStyle constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public KmlLabelStyle()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlLabelStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

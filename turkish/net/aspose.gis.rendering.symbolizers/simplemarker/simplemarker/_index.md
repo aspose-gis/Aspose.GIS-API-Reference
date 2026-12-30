@@ -1,49 +1,49 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleMarker inşaatçı. Yeni bir örneğini başlatır.SimpleMarker sınıf.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleMarker yapıcı. SimpleMarker sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-Yeni bir örneğini başlatır.[`SimpleMarker`](../) sınıf.
+[`SimpleMarker`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public SimpleMarker()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`SimpleMarker`](../) sınıf.
+[`SimpleMarker`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SimpleMarker | diğer[`SimpleMarker`](../) veri kopyalamak için. |
+| other | SimpleMarker | Veri kopyalanacak diğer [`SimpleMarker`](../). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Ry
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters mülk. Saniyeler içinde Ry.
+title: "BursaWolfParameters.Ry"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters özelliği. Ry saniye cinsinden"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/ry/
 ---
 ## BursaWolfParameters.Ry property
 
-Saniyeler içinde Ry.
+Ry saniye cinsinden.
 
 ```csharp
 public double Ry { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

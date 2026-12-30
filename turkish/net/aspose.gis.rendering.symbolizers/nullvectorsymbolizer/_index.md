@@ -1,29 +1,29 @@
 ---
-title: Class NullVectorSymbolizer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer sınıf. NullSymbolizer hiçbir şey çizmez ve uygulandığı bir geometrinin oluşturulmasını etkili bir şekilde atlar.
+title: "Sınıf NullVectorSymbolizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer sınıfı. NullSymbolizer hiçbir şey çizmez ve uygulandığı geometrinin render edilmesini etkili bir şekilde atlar"
 type: docs
-weight: 1890
+weight: 4340
 url: /tr/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ---
 ## NullVectorSymbolizer class
 
-`NullSymbolizer` hiçbir şey çizmez ve uygulandığı bir geometrinin oluşturulmasını etkili bir şekilde atlar.
+`NullSymbolizer` hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde işleme atlar.
 
 ```csharp
 public class NullVectorSymbolizer : VectorSymbolizer
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Bir örneğini alır`NullSymbolizer` . |
+| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | `NullSymbolizer` örneğini alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

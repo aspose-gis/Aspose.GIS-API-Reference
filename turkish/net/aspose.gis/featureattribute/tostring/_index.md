@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "FeatureAttribute.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute metodu. Geçerli nesneyi temsil eden bir dize döndürür"
 type: docs
-weight: 120
+weight: 130
 url: /tr/net/aspose.gis/featureattribute/tostring/
 ---
 ## FeatureAttribute.ToString method
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

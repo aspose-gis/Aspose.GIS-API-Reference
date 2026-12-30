@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystem mülk. Bu SRSnin ana meridyenini döndür.
+title: "GeocentricSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystem özelliği. Bu SRS'nin baş meridyenini döndürür"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/primemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.PrimeMeridian property
 
-Bu SRS'nin ana meridyenini döndür.
+Bu SRS'nin baş meridyenini döndürür.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeocentricSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: MultiPoint.Dimension
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiPoint mülk. Bunun topolojik boyutunu alırGeometry .
+title: "MultiPoint.Dimension"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiPoint özelliği. Bu Geometri'nin topolojik boyutunu alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/multipoint/dimension/
 ---
 ## MultiPoint.Dimension property
 
-Bunun topolojik boyutunu alır[`Geometry`](../../geometry/) .
+Bu [`Geometry`](../../geometry/) nesnesinin topolojik boyutunu alır.
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiPoint](../)
-* ad alanı [Aspose.Gis.Geometries](../../multipoint/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

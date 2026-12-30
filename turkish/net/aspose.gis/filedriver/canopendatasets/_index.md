@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenDatasets
-second_title: Aspose.GIS for .NET API Referansı
-description: FileDriver mülk. Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer alır.
+title: "FileDriver.CanOpenDatasets"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileDriver özelliği. Bu sürücünün veri setlerini açıp açamayacağını gösteren bir değer döndürür"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/filedriver/canopendatasets/
 ---
 ## FileDriver.CanOpenDatasets property
 
-Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer alır.
+Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public virtual bool CanOpenDatasets { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , bu sürücü veri kümelerini açabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü veri setlerini açabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class DatabaseDriver
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.DatabaseDriver sınıf. Belirli bir veritabanı tabanlı format için bir sürücü.
+title: "DatabaseDriver sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.DatabaseDriver sınıfı. Belirli bir veritabanı tabanlı format için bir sürücü"
 type: docs
-weight: 60
+weight: 1410
 url: /tr/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
@@ -14,16 +14,16 @@ Belirli bir veritabanı tabanlı format için bir sürücü.
 public abstract class DatabaseDriver : Driver
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Veri kümesini açar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Driver](../driver/)
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

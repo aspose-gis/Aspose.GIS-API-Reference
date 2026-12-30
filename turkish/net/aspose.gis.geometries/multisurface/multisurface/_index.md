@@ -1,23 +1,23 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiSurface inşaatçı. Yeni bir örneğini başlatır.MultiSurface sınıf.
+title: "MultiSurface.MultiSurface"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiSurface yapıcı. MultiSurface sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-Yeni bir örneğini başlatır.[`MultiSurface`](../) sınıf.
+[`MultiSurface`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public MultiSurface()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MultiSurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../multisurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

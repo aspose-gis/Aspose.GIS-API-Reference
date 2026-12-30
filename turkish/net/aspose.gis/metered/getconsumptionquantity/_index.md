@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.GIS for .NET API Referansı
-description: Metered yöntem. Tüketim dosyası boyutunu alır
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Metered yöntemi. Tüketim dosya boyutunu alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-Tüketim dosyası boyutunu alır
+Tüketim dosya boyutunu alır
 
 ```csharp
 public static decimal GetConsumptionQuantity()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 tüketim miktarı
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Metered](../)
-* ad alanı [Aspose.Gis](../../metered/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

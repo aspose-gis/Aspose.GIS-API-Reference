@@ -1,34 +1,34 @@
 ---
-title: FeaturesSequence.SplitTo
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Unsurları geometri türüne göre ayırın.
+title: "FeaturesSequence.SplitTo"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Özellikleri geometri türüne göre böl."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/featuressequence/splitto/
 ---
 ## FeaturesSequence.SplitTo method
 
-Unsurları geometri türüne göre ayırın.
+Özellikleri geometri türüne göre böl.
 
 ```csharp
 public VectorLayer[] SplitTo()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Aynı tür geometriye sahip katmanlar.
+Aynı geometri türüne sahip katmanlar.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| [GisException](../../gisexception/) | Özelliği dosyaya/dosyadan okurken veya yazarken hata oluştu. |
+| [GisException](../../gisexception/) | Özelliği dosyaya okuma veya yazma hatası. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

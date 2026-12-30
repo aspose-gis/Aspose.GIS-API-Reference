@@ -1,70 +1,70 @@
 ---
-title: Extent.Intersects
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Bu kapsamın bağımsız değişkenle kesişip kesişmediğini belirler.
+title: "Extent.Intersects"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Bu extent'in argümanla kesişip kesişmediğini belirler"
 type: docs
 weight: 190
 url: /tr/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Bu kapsamın bağımsız değişkenle kesişip kesişmediğini belirler.
+Bu kapsamın argümanla kesişip kesişmediğini belirler.
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| extent | Extent | Başka bir ölçüde. |
+| kapsam | Kapsam | Başka bir extent. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Değer, bu kapsamın bağımsız değişkenle kesişip kesişmediğini gösterir.
+Bu extent'in argümanla kesişip kesişmediğini gösteren değer.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu ölçüde ve argümanın her ikisi de değil`null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu extent'in ve argümanın her ikisi de `null` değildir ve birbirine eşit değildir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Bu kapsamın bağımsız değişkenle kesişip kesişmediğini belirler.
+Bu kapsamın argümanla kesişip kesişmediğini belirler.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Kesişim için test edilecek bir geometri |
+| geometri | IGeometry | Kesişmeyi test etmek için bir geometri |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Değer, bu kapsamın bağımsız değişkenle kesişip kesişmediğini gösterir.
+Bu extent'in argümanla kesişip kesişmediğini gösteren değer.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu ölçüde ve argümanın her ikisi de değil`null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu extent'in ve argümanın her ikisi de `null` değildir ve birbirine eşit değildir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

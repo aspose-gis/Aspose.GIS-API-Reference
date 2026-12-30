@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.TargetAttributeName
-second_title: Aspose.GIS for .NET API Referansı
-description: JoinOptions mülk. Değerin kullanılacağı ana katmanın öznitelik adını belirtir.ConditionComparer.
+title: "JoinOptions.TargetAttributeName"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "JoinOptions özelliği. Ana katmanın, ConditionComparer içinde kullanılacak değerine sahip bir öznitelik adını belirtir."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.relationship.joins/joinoptions/targetattributename/
 ---
 ## JoinOptions.TargetAttributeName property
 
-Değerin kullanılacağı ana katmanın öznitelik adını belirtir.[`ConditionComparer`](../conditioncomparer/).
+Ana katmanın, [`ConditionComparer`](../conditioncomparer/) içinde kullanılacak değerine sahip bir öznitelik adını belirtir.
 
 ```csharp
 public string TargetAttributeName { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [JoinOptions](../)
-* ad alanı [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

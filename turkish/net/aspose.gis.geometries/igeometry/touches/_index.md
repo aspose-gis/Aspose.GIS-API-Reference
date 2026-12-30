@@ -1,47 +1,49 @@
 ---
-title: IGeometry.Touches
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometri ile belirli bir geometrinin birbirine değip değmediğini belirler.
+title: "IGeometry.Touches"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometri ile belirtilen bir geometrinin temas edip etmediğini belirler"
 type: docs
 weight: 360
 url: /tr/net/aspose.gis.geometries/igeometry/touches/
 ---
 ## IGeometry.Touches method
 
-Bu geometri ile belirli bir geometrinin birbirine değip değmediğini belirler.
+Bu geometri ile belirtilen geometrinin temas edip etmediğini belirler.
 
 ```csharp
 public bool Touches(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` eğer bu geometri başka bir geometriye "uzaysal olarak dokunuyorsa".`false` aksi halde.
+`true` eğer bu geometri başka bir geometriyi "spatially touches" ise. `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, DE-9IM kesişim matrisi açısından geometrilerin birbirine değip değmediğini test eder. İki geometri, en az bir ortak sınır noktasına sahiplerse, ancak iç noktaları yoksa birbirine temas eder. Yani: iki[`LineString`](../../linestring/)s, bir uç noktayı paylaşıyorlarsa, ancak bir parçayı paylaşmıyorlarsa, birbirine dokunun, iki çokgen, dış veya iç halkanın bir kısmını paylaşıyorlarsa, ancak içleri çakışmıyorsa, birbirine dokunun. Bu yöntem şuna eşdeğerdir: DE-9IM ve "uzaysal dokunuşlar" ilişkisi hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın.
+Bu yöntem, geometrilerin DE-9IM kesişim matrisi açısından birbirine dokunup dokunmadığını test eder. İki geometri, ortak en az bir sınır noktası paylaşır ancak iç nokta paylaşmazsa birbirine dokunur. Yani: iki [`LineString`](../../linestring/) bir uç nokta paylaşırsa ancak bir segment paylaşmazsa birbirine dokunur, iki çokgen dış veya iç halka kısmını paylaşırsa ancak içleri çakışmazsa birbirine dokunur. Bu yöntem şuna eşittir:
 
 ```csharp
 this.Relate(other, "FT*******") || this.Relate(other, "F**T*****") || this.Relate(other, "F***T****");
 ```
 
-### Ayrıca bakınız
+DE-9IM ve "spatially touches" ilişkisi hakkında daha fazla ayrıntı için OpenGIS Simple Features Specification'a bakın.
+
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

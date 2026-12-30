@@ -1,30 +1,30 @@
 ---
-title: Delegate RasterReadExpression
-second_title: Aspose.GIS for .NET API Referansı
-description: İfadeyi okuyan bir temsilciyi temsil eder.
+title: "Temsilci RasterReadExpression"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Okuma ifadesi yapan bir temsilciyi temsil eder."
 type: docs
-weight: 1400
+weight: 3840
 url: /tr/net/aspose.gis.raster/rasterreadexpression/
 ---
 ## RasterReadExpression delegate
 
-İfadeyi okuyan bir temsilciyi temsil eder.
+İfade okuyan bir temsilciyi temsil eder.
 
 ```csharp
 public delegate void RasterReadExpression(RasterExpressionContext context, 
     IRasterValues rasterValues);
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| context | RasterExpressionContext | Değer bağlamı. |
+| bağlam | RasterExpressionContext | Değer bağlamı. |
 | rasterValues | IRasterValues | Okunan değerler. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [RasterExpressionContext](../rasterexpressioncontext/)
 * interface [IRasterValues](../irastervalues/)
-* ad alanı [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

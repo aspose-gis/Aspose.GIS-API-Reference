@@ -1,36 +1,36 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset yöntem. Belirtilen ada sahip vektör katmanını kaldırır.
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset yöntemi. Belirtilen ada sahip vektör katmanını kaldırır"
 type: docs
-weight: 130
+weight: 150
 url: /tr/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-Belirtilen ada sahip vektör katmanını kaldırır.
+Belirtilen adla vektör katmanını kaldırır.
 
 ```csharp
 public virtual void RemoveLayer(string name)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | katmanın adı |
+| ad | String | Katmanın adı |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | ArgumentException | Belirtilen ada sahip katman bulunamadı. |
-| NotSupportedException | Katman kaldırma desteklenmez. |
+| NotSupportedException | Katman kaldırma desteklenmiyor. |
 | IOException | Bir G/Ç hatası oluştu. |
 | [GisException](../../gisexception/) | Katman kaldırılırken hata oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

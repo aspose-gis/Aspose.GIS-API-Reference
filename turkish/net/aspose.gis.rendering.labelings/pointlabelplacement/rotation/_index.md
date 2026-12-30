@@ -1,23 +1,23 @@
 ---
-title: PointLabelPlacement.Rotation
-second_title: Aspose.GIS for .NET API Referansı
-description: PointLabelPlacement mülk. Etiketin dönüşünü derece cinsinden belirtir.
+title: "PointLabelPlacement.Rotation"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointLabelPlacement özelliği. Etiketin derece cinsinden dönüşünü belirtir"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.labelings/pointlabelplacement/rotation/
 ---
 ## PointLabelPlacement.Rotation property
 
-Etiketin dönüşünü derece cinsinden belirtir.
+Etiketin derece cinsinden dönüşünü belirtir.
 
 ```csharp
 public double Rotation { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PointLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

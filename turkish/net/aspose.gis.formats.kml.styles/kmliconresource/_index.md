@@ -1,9 +1,9 @@
 ---
-title: Class KmlIconResource
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource sınıf. Bir simge kaynağı konumunu belirtir
+title: "Sınıf KmlIconResource"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconResource sınıfı. Bir simge kaynağı konumunu belirtir"
 type: docs
-weight: 480
+weight: 2120
 url: /tr/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
@@ -14,21 +14,21 @@ Bir simge kaynağı konumunu belirtir
 public class KmlIconResource
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [KmlIconResource](kmliconresource/)() | Default_Constructor |
+| [KmlIconResource](kmliconresource/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Kaynak konumunu bir URL olarak belirtir. Varsayılan değer:`null` href'in hiçbiri olmadığı anlamına gelir. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Kaynak konumunu bir URL olarak belirtir. Varsayılan değer `null` ise href yok demektir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalUnit
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem mülk. Bu SRSde kullanılan birim.
+title: "VerticalSpatialReferenceSystem.VerticalUnit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem özelliği. Bu SRS'de kullanılan birim"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticalunit/
@@ -14,11 +14,11 @@ Bu SRS'de kullanılan birim.
 public Unit VerticalUnit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: RasterLayer.GetSpatialPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer yöntem. Belirtilen sütunu ve satırı uzamsal koordinata dönüştürür.
+title: "RasterLayer.GetSpatialPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer yöntemi. Belirtilen sütun ve satırı mekansal koordinata dönüştürür"
 type: docs
 weight: 150
 url: /tr/net/aspose.gis.raster/rasterlayer/getspatialpoint/
 ---
 ## RasterLayer.GetSpatialPoint method
 
-Belirtilen sütunu ve satırı uzamsal koordinata dönüştürür.
+Belirtilen sütun ve satırı uzamsal koordinata dönüştürür.
 
 ```csharp
 public IPoint GetSpatialPoint(int cellX, int cellY)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| cellX | Int32 | Sütunun değeri (x-koordinatı). Numaralandırma 0'dan başlar. |
-| cellY | Int32 | Satır değeri (y koordinatı). Numaralandırma 0'dan başlar. |
+| cellX | Int32 | Sütun (x-koordinatı) için değer. Numaralandırma 0'dan başlar. |
+| cellY | Int32 | Satır (y-koordinatı) için değer. Numaralandırma 0'dan başlar. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bir sütun ve satır verildiğinde sol üst köşenin x koordinatını verir.
+Bir sütun ve satır verildiğinde sol üst köşenin x-koordinatını döndürür.
 
-### Notlar
+## Açıklamalar
 
-Parametrelerden herhangi biri rasterin ilgili boyutunun aralığının dışına geçirilirse, , raster ızgarasının raster sınırları dışında geçerli olduğunu varsayarak raster dışındaki koordinatları döndürür.
+Eğer herhangi bir parametre rasterin ilgili boyutunun aralığının dışına verilirse, rasterin ızgarasının sınırların dışına da uygulanabilir olduğu varsayılarak rasterin dışındaki koordinatları döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

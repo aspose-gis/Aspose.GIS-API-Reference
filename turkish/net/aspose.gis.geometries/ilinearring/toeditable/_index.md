@@ -1,7 +1,7 @@
 ---
-title: ILinearRing.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: ILinearRing yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "ILinearRing.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ILinearRing yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/ilinearring/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public LinearRing ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LinearRing](../../linearring/)
 * interface [ILinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../ilinearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

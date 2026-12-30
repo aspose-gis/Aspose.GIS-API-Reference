@@ -1,24 +1,24 @@
 ---
-title: Rule.Filter
-second_title: Aspose.GIS for .NET API Referansı
-description: Rule mülk. Filtre kuralının özelliğe sembolleştirici uygulayıp uygulamayacağını belirler. Dönersetrue sembolize edici kullanılır aksi halde özellik atlanır.
+title: "Rule.Filter"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Rule özelliği. Filterrule'un özelliğe sembolleyiciyi uygulayıp uygulamayacağını belirler. True dönerse sembolleyici kullanılır, aksi takdirde özellik atlanır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-"Filtre kuralı"nın özelliğe sembolleştirici uygulayıp uygulamayacağını belirler. Dönerse`true` sembolize edici kullanılır; aksi halde özellik atlanır.
+Determines if \"filter-rule\" öğesinin özelliğe sembolleyici uygulayıp uygulamayacağını belirler. `true` dönerse sembolleyici kullanılır; aksi takdirde özellik atlanır.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Rule](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

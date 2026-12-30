@@ -1,35 +1,35 @@
 ---
-title: Class SingleBandColor
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Colorizers.SingleBandColor sınıf. Tek bantlı renklendirici raster için gri bir bileşen belirtir.
+title: "Sınıf SingleBandColor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Colorizers.SingleBandColor sınıfı. Tek bant renkleyici bir raster için gri bileşen belirtir."
 type: docs
-weight: 1540
+weight: 3990
 url: /tr/net/aspose.gis.rendering.colorizers/singlebandcolor/
 ---
 ## SingleBandColor class
 
-Tek bantlı renklendirici, raster için gri bir bileşen belirtir.
+Tek bant renkleyici, bir raster için gri bir bileşen belirtir.
 
 ```csharp
 public class SingleBandColor : RasterColorizer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [SingleBandColor](singlebandcolor/)() | Default_Constructor |
+| [SingleBandColor](singlebandcolor/)() | `SingleBandColor` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Taramamız için gri bileşeni belirtir. |
+| [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Raster'ımız için gri bileşeni belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterColorizer](../rastercolorizer/)
-* ad alanı [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasCurveGeometry
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve mülk. Bu geometrinin eğri doğrusal olmayan geometri olup olmadığını veya içerip içermediğini gösteren bir değer alır.
+title: "CompoundCurve.HasCurveGeometry"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve özelliği. Bu geometrinin eğri olup olmadığını veya doğrusal olmayan bir eğri içerip içermediğini gösteren bir değer alır."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/compoundcurve/hascurvegeometry/
 ---
 ## CompoundCurve.HasCurveGeometry property
 
-Bu geometrinin eğri (doğrusal olmayan) geometri olup olmadığını veya içerip içermediğini gösteren bir değer alır.
+Bu geometrinin eğri (doğrusal olmayan) geometri içerip içermediğini gösteren bir değer alır.
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`false` bu geometri ve içerdiği tüm geometriler lineer ise; aksi takdirde,`true` .
+`false` eğer bu geometri ve içerdiği tüm geometriler doğrusal ise; aksi takdirde, `true`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

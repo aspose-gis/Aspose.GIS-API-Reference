@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.CloseLinearRing
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. Kapatılmayanların kapatılıp kapatılmadığını belirlerLinearRing her geometride varsayılanlarfalse .
+title: "DriverOptions.CloseLinearRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Her geometride kapalı olmayan bir LinearRing'i kapatıp kapatmayacağını belirler. Varsayılan değer false'tur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/driveroptions/closelinearring/
 ---
 ## DriverOptions.CloseLinearRing property
 
-Kapatılmayanların kapatılıp kapatılmadığını belirlerLinearRing her geometride varsayılanlar`false` .
+Her geometri içinde kapatılmamış bir LinearRing'i kapatıp kapatmayacağını belirler. Varsayılan `false`.
 
 ```csharp
 public bool CloseLinearRing { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu bir açma seçeneğidir - oluşturmayı etkilemez.
+Bu bir açılış seçeneğidir - oluşturmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

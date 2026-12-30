@@ -1,7 +1,7 @@
 ---
-title: IPolygon.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: IPolygon yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "IPolygon.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IPolygon yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/ipolygon/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public Polygon ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Polygon](../../polygon/)
 * interface [IPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../ipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

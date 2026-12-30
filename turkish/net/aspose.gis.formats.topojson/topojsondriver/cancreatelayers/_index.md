@@ -1,27 +1,27 @@
 ---
-title: TopoJsonDriver.CanCreateLayers
-second_title: Aspose.GIS for .NET API Referansı
-description: TopoJsonDriver mülk. Bu sürücünün vektör katmanları oluşturup oluşturamayacağını gösteren bir değer alır.
+title: "TopoJsonDriver.CanCreateLayers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "TopoJsonDriver özelliği. Bu sürücünün vektör katmanları oluşturup oluşturamayacağını gösteren bir değer döndürür"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.topojson/topojsondriver/cancreatelayers/
 ---
 ## TopoJsonDriver.CanCreateLayers property
 
-Bu sürücünün vektör katmanları oluşturup oluşturamayacağını gösteren bir değer alır.
+Bu sürücünün vektör katmanları oluşturup oluşturamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , eğer bu sürücü vektör katmanları oluşturabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü vektör katmanları oluşturabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TopoJsonDriver](../)
-* ad alanı [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

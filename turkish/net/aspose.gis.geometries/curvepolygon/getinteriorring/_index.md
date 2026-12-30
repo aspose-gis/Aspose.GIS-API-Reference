@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.GetInteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon yöntem. İç halkayı indeksine göre alır.
+title: "CurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon yöntemi. İç halkayı indeksine göre alır"
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.geometries/curvepolygon/getinteriorring/
@@ -14,25 +14,25 @@ url: /tr/net/aspose.gis.geometries/curvepolygon/getinteriorring/
 public ICurve GetInteriorRing(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | İçerik. |
+| indeks | Int32 | İndeks. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 İç halka.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Endeks aralığın dışında. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

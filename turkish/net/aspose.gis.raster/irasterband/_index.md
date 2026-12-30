@@ -1,28 +1,28 @@
 ---
-title: Interface IRasterBand
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.IRasterBand arayüz. Tarama bandı hakkında meta veriler içerir.
+title: "Arayüz IRasterBand"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.IRasterBand arabirimi. Bir raster bandı hakkında meta verileri içerir"
 type: docs
-weight: 1330
+weight: 3770
 url: /tr/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
 
-Tarama bandı hakkında meta veriler içerir.
+Bir raster bandı hakkında meta verileri içerir.
 
 ```csharp
 public interface IRasterBand
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | Her hücrede depolanan değerlerin türünü alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

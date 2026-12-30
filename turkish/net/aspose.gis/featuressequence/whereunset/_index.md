@@ -1,31 +1,31 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Belirtilen özniteliğin ayarlanmadığı özellikleri seçer.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Belirtilen öznitelik ayarlanmamış olan özellikleri seçer"
 type: docs
-weight: 170
+weight: 180
 url: /tr/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Belirtilen özniteliğin ayarlanmadığı özellikleri seçer.
+Belirtilen özelliğin ayarlanmadığı öğeleri seçer.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | attributeName | String | Filtrelenecek öznitelik. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Öznitelik değeri ayarlanmayan özellikler.
+Ayarlanmamış öznitelik değerine sahip özellikler.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

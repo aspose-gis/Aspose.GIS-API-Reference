@@ -1,40 +1,40 @@
 ---
-title: RasterLayer.Warp
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer yöntem. Raster katmanını başka bir katmana çözer.
+title: "RasterLayer.Warp"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer yöntemi. Raster katmanını başka birine dönüştürür"
 type: docs
 weight: 210
 url: /tr/net/aspose.gis.raster/rasterlayer/warp/
 ---
 ## RasterLayer.Warp method
 
-Raster katmanını başka bir katmana çözer.
+Raster katmanını başka birine dönüştürür.
 
 ```csharp
 public RasterLayer Warp(WarpOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| options | WarpOptions | Yeniden yansıtma prosedürü için seçenekler. |
+| seçenekler | WarpOptions | Yeniden projeksiyon prosedürü için seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Warp tarama katmanı.
+Bükülmüş raster katmanı.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş olamaz. Parametre adı: seçenekler. |
+| ArgumentNullException | Argüman null olamaz. Parametre adı: options. |
 | ArgumentException | Bilinmeyen kaynak mekansal referans sistemi. |
 | InvalidOperationException | Orijinal katman başka bir WarpRasterLayer olamaz. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [WarpOptions](../../warpoptions/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

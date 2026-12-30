@@ -1,7 +1,7 @@
 ---
-title: Point.HasZ
-second_title: Aspose.GIS for .NET API Referansı
-description: Point mülk. Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alır.
+title: "Point.HasZ"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point özelliği. Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/point/hasz/
@@ -14,14 +14,14 @@ Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alı
 public override bool HasZ { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örneğin Z koordinatı varsa; aksi takdirde,`false` .
+`true` bu örnek Z koordinatına sahipse; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

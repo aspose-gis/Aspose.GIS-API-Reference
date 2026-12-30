@@ -1,9 +1,9 @@
 ---
-title: Class Metered
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Metered sınıf. Ölçülen anahtarı ayarlamak için yöntemler sağlar.
+title: "Sınıf Metered"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Metered sınıfı. Ölçümlü anahtarı ayarlamak için yöntemler sağlar"
 type: docs
-weight: 1280
+weight: 3420
 url: /tr/net/aspose.gis/metered/
 ---
 ## Metered class
@@ -14,18 +14,18 @@ url: /tr/net/aspose.gis/metered/
 public class Metered
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Tüketim kredisi alır |
-| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Tüketim dosyası boyutunu alır |
-| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Önceki kurulum lisansını kaldırır |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Tarifeli genel ve özel anahtarı ayarlar |
+| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Tüketim kredisini alır |
+| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Tüketim dosya boyutunu alır |
+| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Önceden ayarlanmış lisansı kaldırır |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Ölçümlü genel ve özel anahtarı ayarlar |
 
-### Örnekler
+## Örnekler
 
-Bu örnekte, ölçülü genel ve özel anahtar ayarlanmaya çalışılacaktır.
+Bu örnekte, ölçümlü genel ve özel anahtarı ayarlamaya çalışılacak
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
-### Ayrıca bakınız
+bileşen jar dosyası:
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
+### Ayrıca Bakınız
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

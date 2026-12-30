@@ -1,23 +1,23 @@
 ---
-title: ConversionOptions.ConversionOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: ConversionOptions inşaatçı. Default_Constructor
+title: "ConversionOptions.ConversionOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ConversionOptions yapıcı. Varsayılan yapıcı."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/conversionoptions/conversionoptions/
 ---
 ## ConversionOptions constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public ConversionOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ConversionOptions](../)
-* ad alanı [Aspose.Gis](../../conversionoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

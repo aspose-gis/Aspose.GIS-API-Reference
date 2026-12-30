@@ -1,7 +1,7 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon yöntem. Bir iç halka ekler.
+title: "Polygon.AddInteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon yöntemi. Bir iç halka ekler."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.geometries/polygon/addinteriorring/
@@ -14,22 +14,22 @@ Bir iç halka ekler.
 public void AddInteriorRing(ILinearRing ring)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ring | ILinearRing | Eklenecek yüzük. |
+| halka | ILinearRing | Eklenecek halka. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometri ve[`SpatialReferenceSystem`](../spatialreferencesystem/) bağımsız değişkenin ikisi de değil `null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` bu geometri için ve argümanın `[`SpatialReferenceSystem`](../spatialreferencesystem/)` ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

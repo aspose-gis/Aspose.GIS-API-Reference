@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. Bunun dosya adını ve uzantısını döndürür.AbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bu AbstractPath'in dosya adını ve uzantısını döndürür."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-Bunun dosya adını ve uzantısını döndürür.[`AbstractPath`](../) .
+Bu [`AbstractPath`](../) nesnesinin dosya adını ve uzantısını döndürür.
 
 ```csharp
 public string GetFileName()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Sondan sonraki karakterler[`Separator`](../separator/) karakter[`Location`](../location/) . the son karakteri ise[`Separator`](../separator/) karakter, boş bir dize döndürülür. yoksa[`Separator`](../separator/) içindeki karakterler[`Location`](../location/) ,[`Location`](../location/) own döndürülür.
+`[`Location`](../location/)` içindeki son [`Separator`](../separator/) karakterinden sonraki karakterler. Eğer son karakter [`Separator`](../separator/) ise, boş bir dize döndürülür. Eğer [`Location`](../location/) içinde hiç [`Separator`](../separator/) karakteri yoksa, [`Location`](../location/) kendisi döndürülür.
 
-### Örnekler
+## Örnekler
 
-için`ÖzetYol` ile[`Location`](../location/) eşittir`"/dizin/dosya.txt"` ve[`Separator`](../separator/) eşittir`/'` , bu yöntem döndürür`"dosya.txt"` .
+`[`Location`](../location/)` değeri `\"/directory/file.txt\"` ve [`Separator`](../separator/) değeri '/' olan bir `AbstractPath` için, bu yöntem `\"file.txt\"` döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

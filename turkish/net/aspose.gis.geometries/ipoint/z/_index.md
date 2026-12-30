@@ -1,23 +1,23 @@
 ---
-title: IPoint.Z
-second_title: Aspose.GIS for .NET API Referansı
-description: IPoint mülk. z koordinatını alır.
+title: "IPoint.Z"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IPoint özelliği. zcoordinate değerini alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/ipoint/z/
 ---
 ## IPoint.Z property
 
-z koordinatını alır.
+z-koordinatını alır.
 
 ```csharp
 public double Z { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../)
-* ad alanı [Aspose.Gis.Geometries](../../ipoint/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedLabeling inşaatçı. Default_Constructor
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedLabeling yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
 ---
 ## RuleBasedLabeling constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public RuleBasedLabeling()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

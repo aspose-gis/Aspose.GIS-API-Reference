@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Metne uygulanacak stil.
+title: "SimpleLabeling.FontStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Metne uygulanacak stil"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
@@ -14,11 +14,11 @@ Metne uygulanacak stil.
 public FontStyle FontStyle { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

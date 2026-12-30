@@ -1,36 +1,36 @@
 ---
-title: Class KmlItemIcon
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIcon sınıf. Listedeki bir simge kaynağı konumunu belirtir.
+title: "Sınıf KmlItemIcon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIcon sınıfı. Bir listede simge kaynak konumunu belirtir."
 type: docs
-weight: 500
+weight: 2140
 url: /tr/net/aspose.gis.formats.kml.styles/kmlitemicon/
 ---
 ## KmlItemIcon class
 
-Listedeki bir simge kaynağı konumunu belirtir.
+Listede bir ikon kaynağı konumunu belirtir.
 
 ```csharp
 public class KmlItemIcon
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [KmlItemIcon](kmlitemicon/)() | Default_Constructor |
+| [KmlItemIcon](kmlitemicon/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | Kaynak konumunu bir URL olarak belirtir. Varsayılan değer:`null` href'in hiçbiri olmadığı anlamına gelir. |
-| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | NetworkLink veya Klasörün mevcut durumunu belirtir. Varsayılan değer:None . |
-| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | NetworkLink veya Klasörün ek durumunu belirtir. Varsayılan değer:None . |
+| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | Kaynak konumunu bir URL olarak belirtir. Varsayılan değer `null` ise href yoktur. |
+| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | NetworkLink veya Klasörün mevcut durumunu belirtir. Varsayılan değer None'dur. |
+| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | NetworkLink veya Klasörün ek durumunu belirtir. Varsayılan değer None'dur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

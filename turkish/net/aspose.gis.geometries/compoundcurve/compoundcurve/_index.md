@@ -1,78 +1,78 @@
 ---
-title: CompoundCurve.CompoundCurve
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve inşaatçı. Yeni bir örneğini başlatır.CompoundCurve sınıf.
+title: "CompoundCurve.CompoundCurve"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve yapıcı. CompoundCurve sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-Yeni bir örneğini başlatır.[`CompoundCurve`](../) sınıf.
+[`CompoundCurve`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CompoundCurve()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`CompoundCurve`](../) sınıf.
+[`CompoundCurve`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| curves | IEnumerable`1 | Eğrilerin toplanması. |
+| eğriler | IEnumerable`1 | Eğrilerin koleksiyonu. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman veya öğelerinden herhangi biri`null`. |
-| ArgumentException | Birbirine eşit olmayan en az iki boş olmayan uzamsal referans sistemi var. |
+| ArgumentNullException | Argüman ya da herhangi bir öğesi `null`. |
+| ArgumentException | Birbirine eşit olmayan, null olmayan en az iki mekansal referans sistemi vardır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`CompoundCurve`](../) sınıf.
+[`CompoundCurve`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | ICompoundCurve | Verilerin kopyalanacağı diğer satır. |
+| diğer | ICompoundCurve | Veri kopyalanacak diğer çizgi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

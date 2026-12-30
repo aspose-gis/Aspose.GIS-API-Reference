@@ -1,39 +1,39 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Özellik değeri sağlanan değerden daha küçük olan özellikleri seçer.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Sağlanan değerden daha küçük öznitelik değerine sahip özellikleri seçer."
 type: docs
-weight: 150
+weight: 160
 url: /tr/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
 
-Özellik değeri sağlanan değerden daha küçük olan özellikleri seçer.
+Sağlanan değerden küçük özellik değerine sahip öğeleri seçer.
 
 ```csharp
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
 | T | Karşılaştırılacak değerin türü. |
 | attributeName | Filtrelenecek öznitelik. |
-| value | Karşılaştırılacak değer. |
+| değer | Karşılaştırılacak değer. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Özellik değeri sağlanan değerden küçük olan özellikler.
+Sağlanan değerden daha küçük öznitelik değerine sahip özellikler.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Bu özellikler dizisinde böyle bir ada sahip hiçbir özellik mevcut değil. |
+| ArgumentException | Bu özellik dizisinde böyle bir ada sahip öznitelik bulunmuyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

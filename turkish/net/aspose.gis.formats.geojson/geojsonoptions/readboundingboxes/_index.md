@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.ReadBoundingBoxes
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoJsonOptions mülk. Sınırlayıcı Kutuların bbox bbox_0 bbox_1 vb. adlı nitelikler olarak okunup okunmayacağını belirler. Varsayılan değerfalse . NestedPropertiesSeparator dize bbox_0 bbox_1.. içinde kullanılır. name.
+title: "GeoJsonOptions.ReadBoundingBoxes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoJsonOptions özelliği. Bounding Boxes (bbox) öğelerinin bbox_0, bbox_1 vb. adlarla öznitelik olarak okunup okunmayacağını belirler. Varsayılan değer false. NestedPropertiesSeparator dizesi bbox_0, bbox_1.. adlarında kullanılır"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.formats.geojson/geojsonoptions/readboundingboxes/
 ---
 ## GeoJsonOptions.ReadBoundingBoxes property
 
-Sınırlayıcı Kutuların ('bbox') 'bbox_0', 'bbox_1', vb. adlı nitelikler olarak okunup okunmayacağını belirler. Varsayılan değer:`false` . [`NestedPropertiesSeparator`](../nestedpropertiesseparator/) dize bbox_0, bbox_1,.. içinde kullanılır. name.
+Bounding Boxes ('bbox') öğelerinin 'bbox_0', 'bbox_1', vb. adlarla öznitelik olarak okunup okunmayacağını belirler. Varsayılan değer `false`. [`NestedPropertiesSeparator`](../nestedpropertiesseparator/) dizesi bbox_0, bbox_1,.. adlarında kullanılır.
 
 ```csharp
 public bool ReadBoundingBoxes { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu okuma seçeneğidir - yazmayı etkilemez.
+Bu bir okuma seçeneğidir - yazmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

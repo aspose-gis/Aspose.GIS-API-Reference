@@ -1,52 +1,56 @@
 ---
-title: Geometry.Overlaps
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin belirtilen bir geometri ile örtüşüp örtüşmediğini belirler.
+title: "Geometry.Overlaps"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometrinin belirtilen bir geometriyle çakışıp çakışmadığını belirler."
 type: docs
 weight: 290
 url: /tr/net/aspose.gis.geometries/geometry/overlaps/
 ---
 ## Geometry.Overlaps method
 
-Bu geometrinin belirtilen bir geometri ile örtüşüp örtüşmediğini belirler.
+Bu geometrinin belirtilen geometriyle örtüşüp örtüşmediğini belirler.
 
 ```csharp
 public bool Overlaps(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` bu geometri başka bir geometriyle "uzaysal olarak örtüşüyorsa".`false` aksi halde.
+`true` bu geometri başka bir geometriyle "spatially overlaps" ise. `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | Geometrilerin [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) eşdeğer değildir. Geometrileri aynı mekansal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, DE-9IM kesişim matrisi açısından geometrilerin örtüşüp örtüşmediğini test eder. İki geometri, iç noktaların tamamı olmasa da bazılarına sahipse ve geometrilerin kesişimi , geometrilerin kendileriyle aynı boyuta sahipse örtüşür. iki kişilikPoint geometriler veya ikiSurface geometriler this yöntemi şuna eşdeğerdir: iki kişilikLine Bu yöntemin eşdeğer olduğu geometriler: Eşit olmayan iki geometri için[`Dimension`](../../igeometry/dimension/) bu yöntem her zaman döndürür`false`. DE-9IM ve "uzaysal örtüşmeler" ilişkisi hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın.
+Bu yöntem, geometrilerin DE-9IM kesişim matrisi açısından çakışıp çakışmadığını test eder. İki geometri, bazı ancak tüm iç noktaları ortak değilse ve geometrilerin kesişimi, geometrilerin kendileriyle aynı boyutta ise çakışır. İki Point geometrisi veya iki Surface geometrisi için bu yöntem şuna eşdeğerdir:
 
 ```csharp
 this.Relate(other, "T*T***T**");
 ```
 
+İki Line geometrisi için bu yöntem şuna eşdeğerdir:
+
 ```csharp
 this.Relate(other, "1*T***T**");
 ```
 
-### Ayrıca bakınız
+Eşit olmayan [`Dimension`](../../igeometry/dimension/) değerine sahip iki geometri için bu yöntem her zaman `false` döndürür. DE-9IM ve "spatially overlaps" ilişkisi hakkında daha fazla detay için OpenGIS Simple Features Specification'a bakın.
+
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

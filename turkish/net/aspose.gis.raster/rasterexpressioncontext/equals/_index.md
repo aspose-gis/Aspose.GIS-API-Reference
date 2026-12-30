@@ -1,55 +1,55 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterExpressionContext yöntem. Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+title: "RasterExpressionContext.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterExpressionContext yöntemi. Geçerli nesnenin aynı tipteki başka bir nesneye eşit olup olmadığını gösterir"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster/rasterexpressioncontext/equals/
 ---
 ## Equals(RasterExpressionContext) {#equals}
 
-Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir.
 
 ```csharp
 public bool Equals(RasterExpressionContext other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | RasterExpressionContext | Bu nesneyle karşılaştırılacak bir nesne. |
+| diğer | RasterExpressionContext | Bu nesneyle karşılaştırmak için bir nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-geçerli nesne şuna eşitse true*other* parametre; Aksi takdirde, yanlış.
+true eğer mevcut nesne *other* parametresine eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [RasterExpressionContext](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(object) {#equals_1}
 
-Bu örneğin ve belirtilen nesnenin eşit olup olmadığını gösterir.
+Bu örnek ile belirtilen nesnenin eşit olup olmadığını gösterir.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| obj | Object | Geçerli örnekle karşılaştırılacak nesne. |
+| obj | Object | Geçerli örnek ile karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-doğru ise*obj* ve bu örnek aynı türdedir ve aynı değeri temsil eder; Aksi takdirde, yanlış.
+eğer *obj* ve bu örnek aynı tipe sahipse ve aynı değeri temsil ediyorsa doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [RasterExpressionContext](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

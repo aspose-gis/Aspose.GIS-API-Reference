@@ -1,37 +1,37 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttributeCollection yöntem. Özniteliği arar ve sıfır tabanlı dizinini döndürür.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttributeCollection yöntemi. Özniteliği arar ve onun sıfır tabanlı indeksini döndürür"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-Özniteliği arar ve sıfır tabanlı dizinini döndürür.
+Özniteliği arar ve sıfır tabanlı indeksini döndürür.
 
 ```csharp
 public int IndexOf(string name)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Özelliğin adı. |
+| ad | String | Öznitelik adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bulunursa, koleksiyondaki özniteliğin sıfır tabanlı dizini; aksi takdirde -1.
+Koleksiyon içinde bulunan özniteliğin sıfır tabanlı indeksi; bulunamazsa –1.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
+| ArgumentNullException | Öznitelik adı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

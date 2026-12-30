@@ -1,63 +1,63 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. Diğerlerinin özniteliklerini kopyalarVectorLayer buna.
+title: "VectorLayer.CopyAttributes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Diğer VectorLayer'ın özniteliklerini buna kopyalar"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-Diğerlerinin özniteliklerini kopyalar[`VectorLayer`](../) buna.
+Diğer [`VectorLayer`](../) özniteliklerini buna kopyalar.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Niteliklerin kopyalanacağı özellikler sırası. |
+| featuresSequence | FeaturesSequence | Özniteliklerin kopyalanacağı özellikler dizisi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | giriş katmanı`null`. |
+| ArgumentNullException | Girdi katmanı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-Diğerlerinin özniteliklerini kopyalar[`VectorLayer`](../) buna.
+Diğer [`VectorLayer`](../) özniteliklerini buna kopyalar.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Niteliklerin kopyalanacağı özellikler sırası. |
-| converter | IAttributesConverter | Özel bir örnek[`IAttributesConverter`](../../iattributesconverter/) nitelikleri birer birer işleyecektir. |
+| featuresSequence | FeaturesSequence | Özniteliklerin kopyalanacağı özellikler dizisi. |
+| converter | IAttributesConverter | Öznitelikleri tek tek işleyecek özel bir [`IAttributesConverter`](../../iattributesconverter/) örneği. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | giriş katmanı`null`. |
+| ArgumentNullException | Girdi katmanı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

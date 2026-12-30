@@ -1,75 +1,75 @@
 ---
-title: Geometry.FromText
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. İyi Bilinen Metin gösteriminden bir geometri oluşturur.
+title: "Geometry.FromText"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bir geometriyi WellKnown Text temsili üzerinden oluşturur."
 type: docs
-weight: 470
+weight: 480
 url: /tr/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-İyi Bilinen Metin gösteriminden bir geometri oluşturur.
+Bir geometriyi Well-Known Text temsilinden oluşturur.
 
 ```csharp
 public static IGeometry FromText(string wkt)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wkt | String | Bir geometrinin İyi Bilinen Metin gösterimi. |
+| wkt | String | Bir geometrinin Well-Known Text temsili. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bağımsız değişken tarafından temsil edilen bir geometri.
+Argüman tarafından temsil edilen bir geometri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
-| NotSupportedException | Bağımsız değişken, desteklenmeyen türde bir geometriyi temsil ediyor. |
-| FormatException | Argüman geçerli bir İyi Bilinen Metin değil. |
+| ArgumentNullException | Argüman null. |
+| NotSupportedException | Argüman desteklenmeyen bir tipte bir geometriyi temsil ediyor. |
+| FormatException | Argüman geçerli bir Well-Known Text değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-İyi Bilinen Metin gösteriminden bir geometri oluşturur.
+Bir geometriyi Well-Known Text temsilinden oluşturur.
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wkt | String | Bir geometrinin İyi Bilinen Metin gösterimi. |
+| wkt | String | Bir geometrinin Well-Known Text temsili. |
 | spatialReferenceSystem | SpatialReferenceSystem | Geometriye atanacak Uzamsal Referans Sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bağımsız değişken tarafından temsil edilen bir geometri.
+Argüman tarafından temsil edilen bir geometri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
-| NotSupportedException | Bağımsız değişken, desteklenmeyen türde bir geometriyi temsil ediyor. |
-| FormatException | Argüman geçerli bir İyi Bilinen Metin değil. |
+| ArgumentNullException | Argüman null. |
+| NotSupportedException | Argüman desteklenmeyen bir tipte bir geometriyi temsil ediyor. |
+| FormatException | Argüman geçerli bir Well-Known Text değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

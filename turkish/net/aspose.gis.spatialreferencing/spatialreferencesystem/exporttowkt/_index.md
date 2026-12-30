@@ -1,33 +1,33 @@
 ---
-title: SpatialReferenceSystem.ExportToWkt
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Bu SRSnin WKT dizesi olarak temsilini döndürür. Sonuç WKT dizesi genellikle WKT1 olarak adlandırılan OGC 01009 belirtimi ile eşleşir.
+title: "SpatialReferenceSystem.ExportToWkt"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem metodu. Bu SRS'nin WKT dizesi olarak temsili döndürür. Sonuç WKT dizesi genellikle WKT1 olarak adlandırılan OGC 01009 spesifikasyonuna uyar."
 type: docs
 weight: 190
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/
 ---
 ## SpatialReferenceSystem.ExportToWkt method
 
-Bu SRS'nin WKT dizesi olarak temsilini döndürür. Sonuç WKT dizesi, genellikle "WKT1" olarak adlandırılan OGC 01-009 belirtimi ile eşleşir.
+Bu SRS'nin WKT dizesi olarak temsili döndürülür. Sonuç WKT dizesi OGC 01-009 spesifikasyonuna uygun olacaktır, genellikle "WKT1" olarak adlandırılır.
 
 ```csharp
 public string ExportToWkt()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu SRS'nin WKT gösterimi.
+Bu SRS'nin WKT temsili.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Bu SRS gösterimi şunları içerir:NaN ,PositiveInfinity veyaNegativeInfinity . |
+| InvalidOperationException | Bu SRS temsili NaN, PositiveInfinity veya NegativeInfinity içerebilir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.FillStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleFill mülk. Dolgu stilini belirtir.
+title: "SimpleFill.FillStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleFill özelliği. Dolgu stilini belirtir"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.symbolizers/simplefill/fillstyle/
@@ -14,11 +14,11 @@ Dolgu stilini belirtir.
 public FillStyle FillStyle { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [FillStyle](../../../aspose.gis.rendering/fillstyle/)
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

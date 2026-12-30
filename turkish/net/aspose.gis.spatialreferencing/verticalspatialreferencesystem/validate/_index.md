@@ -1,31 +1,31 @@
 ---
-title: VerticalSpatialReferenceSystem.Validate
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem yöntem. Bu SRSnin geçerli olup olmadığını belirleyin. GörmekValidate geçerlilik açıklaması için.
+title: "VerticalSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem yöntemi. Bu SRS'nin geçerli olup olmadığını belirleyin. Geçerlilik açıklaması için Validate yöntemine bakın."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/validate/
 ---
 ## VerticalSpatialReferenceSystem.Validate method
 
-Bu SRS'nin geçerli olup olmadığını belirleyin. Görmek[`Validate`](../../spatialreferencesystem/validate/) geçerlilik açıklaması için.
+Bu SRS'nin geçerli olup olmadığını belirleyin. Geçerlilik açıklaması için [`Validate`](../../spatialreferencesystem/validate/) adresine bakın.
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| errorMessage | String& | Geçersizliğin açıklaması (eğer sonuç`false`) |
+| errorMessage | String& | Geçersizlik açıklaması (sonuç `false` ise) |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu SRS geçerliyse -`true` , aksi takdirde -`false`.
+Bu SRS geçerli ise - `true`, aksi takdirde - `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

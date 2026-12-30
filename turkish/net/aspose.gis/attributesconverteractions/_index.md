@@ -1,34 +1,34 @@
 ---
-title: Class AttributesConverterActions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.AttributesConverterActions sınıf. Hedef katmanın öznitelikleriyle isteğe bağlı eylemler.
+title: "Sınıf AttributesConverterActions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.AttributesConverterActions sınıfı. Hedef katmanın öznitelikleriyle ilgili isteğe bağlı eylemler"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/attributesconverteractions/
 ---
 ## AttributesConverterActions class
 
-Hedef katmanın öznitelikleriyle isteğe bağlı eylemler.
+Hedef katmanın öznitelikleriyle ilgili isteğe bağlı eylemler.
 
 ```csharp
 public class AttributesConverterActions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AttributesConverterActions](attributesconverteractions/)() | Default_Constructor |
+| [AttributesConverterActions](attributesconverteractions/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Kümeler`true` özniteliği hedef katmandan dışlamak için. Başlangıç değeri`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | `true` ayarlanarak öznitelik hedef katmandan dışlanır. Başlangıç değeri `false`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

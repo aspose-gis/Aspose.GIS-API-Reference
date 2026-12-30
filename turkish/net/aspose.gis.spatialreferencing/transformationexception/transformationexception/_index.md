@@ -1,64 +1,64 @@
 ---
-title: TransformationException.TransformationException
-second_title: Aspose.GIS for .NET API Referansı
-description: TransformationException inşaatçı. Yeni örnek oluştur.
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "TransformationException yapıcı. Yeni bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
 ---
 ## TransformationException() {#constructor}
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public TransformationException()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TransformationException](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string) {#constructor_1}
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public TransformationException(string message)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | message | String | Hata mesajı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TransformationException](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string, Exception) {#constructor_2}
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public TransformationException(string message, Exception inner)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | message | String | Hata mesajı. |
-| inner | Exception | İç istisna |
+| inner | İstisna | İç istisna |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TransformationException](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetExtent
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin sınırlayıcı kapsamını hesaplar ve döndürür.
+title: "IGeometry.GetExtent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry metodu. Bu geometrinin sınırlayıcı kapsamını hesaplar ve döndürür"
 type: docs
 weight: 240
 url: /tr/net/aspose.gis.geometries/igeometry/getextent/
@@ -14,15 +14,15 @@ Bu geometrinin sınırlayıcı kapsamını hesaplar ve döndürür.
 public Extent GetExtent()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin sınırlayıcı bir uzantısı.
+Bu geometrinin sınırlayıcı kapsamı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

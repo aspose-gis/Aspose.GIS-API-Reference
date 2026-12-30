@@ -1,66 +1,66 @@
 ---
-title: Geometry.ToLinearGeometry
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Varsayılanı kullanarak bu geometrinin yaklaşık veya eşdeğer eğri olmayan sürümünü alırhata payı .
+title: "Geometry.ToLinearGeometry"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometriyi varsayılan tolerans kullanarak yaklaşık veya eşdeğer eğrisiz bir sürümünü alır."
 type: docs
 weight: 400
 url: /tr/net/aspose.gis.geometries/geometry/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Varsayılanı kullanarak bu geometrinin yaklaşık veya eşdeğer eğri olmayan sürümünü alır`hata payı` .
+Bu geometrinin varsayılan `tolerance` kullanılarak yaklaşık veya eşdeğer eğri olmayan sürümünü alır.
 
 ```csharp
 public IGeometry ToLinearGeometry()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Eğri geometrisi olmayan bir geometri. bu eşdeğerdir[`ToLinearGeometry`](../../igeometry/tolineargeometry/) with varsayılan`hata payı` . Varsayılan`hata payı` tarafından tanımlanır[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) Bu geometrinin 'si:  Öngörülen SRS Toleransı için 0,001 metredir (SRS birimlerinde) Coğrafi SRS Toleransı için`1e-5` derece (SRS birimlerinde) Bilinmeyen SRS Toleransı için`1e-5` Hangi dönüşümlerin uygulandığına ilişkin daha fazla ayrıntı için bkz.[`ToLinearGeometry`](../../igeometry/tolineargeometry/) belirtim.
+Çevrim geometrileri olmayan bir geometri. Bu, varsayılan `tolerance` ile [`ToLinearGeometry`](../../igeometry/tolineargeometry/) eşdeğeridir. Varsayılan `tolerance`, bu geometrinin [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) tarafından tanımlanır:  Projeksiyonlu SRS için Tolerans 0.001 metre (SRS birimlerinde)  Coğrafi SRS için Tolerans `1e-5` derece (SRS birimlerinde)  Bilinmeyen SRS için Tolerans `1e-5`  Uygulanan dönüşümler hakkında daha fazla ayrıntı için [`ToLinearGeometry`](../../igeometry/tolineargeometry/) spesifikasyonuna bakın.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Bu geometri o kadar geçersiz ki işlem tamamlanamıyor. |
+| InvalidOperationException | Bu geometri, işlemin tamamlanamamasına neden olacak şekilde geçersizdir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Belirtilen geometriyi kullanarak bu geometrinin yaklaşık veya eşdeğer eğri olmayan versiyonunu alır.`hata payı` .
+Bu geometrinin belirtilen `tolerance` kullanılarak yaklaşık veya eşdeğer eğri olmayan sürümünü alır.
 
 ```csharp
 public IGeometry ToLinearGeometry(double tolerance)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| tolerance | Double | `hata payı`kullanmak. Sonucun şundan daha az olması garanti edilir:`hata payı` geometriyi doğrusallaştırmak için gereken nokta sayısı, şu anda 10000 noktaya eşit olan çeyrek başına maksimum değerini aşmadığı sürece, kavisli geometriden uzağa. |
+| tolerans | Double | Kullanılacak `tolerance`. Sonuç, eğrisel geometriden `tolerance` değerinden daha az bir mesafede olacağı garanti edilir, ancak geometriyi doğrusal hale getirmek için gereken nokta sayısı şu anda 10000 nokta olan çeyrek başına maksimum değeri aşarsa bu garanti geçerli değildir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Eğri geometrisi olmayan bir geometri. Aşağıdaki dönüşümler uygulanır: CircularString s doğrusallaştırılır (şuna dönüştürülür:LineString s ile belirtilen*tolerance* )CompoundCurve s birleştirilir`SatırDizesi` SCurvePolygon s dönüştürülürPolygon SMultiCurve s dönüştürülürMultiLineString SMultiSurface s dönüştürülürMultiPolygon S Sonuç olarak,[`HasCurveGeometry`](../../igeometry/hascurvegeometry/) çıkış geometrisinin`false` .
+Çevrim geometrileri olmayan bir geometri. Aşağıdaki dönüşümler uygulanır: CircularStrings belirtilen *tolerance* ile doğrusal hale getirilir (LineStrings'lere dönüştürülür) CompoundCurves `LineString`s'lere birleştirilir CurvePolygons Poligonlara dönüştürülür MultiCurves MultiLineStrings'lere dönüştürülür MultiSurfaces MultiPolygons'lara dönüştürülür  Sonuç olarak, çıktı geometrisinin [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) değeri `false` olur.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | `hata payı` küçüktür veya eşittir`0` . |
-| InvalidOperationException | Bu geometri o kadar geçersiz ki işlem tamamlanamıyor. |
+| ArgumentOutOfRangeException | `tolerance` `0`'a eşit veya daha küçüktür. |
+| InvalidOperationException | Bu geometri, işlemin tamamlanamamasına neden olacak şekilde geçersizdir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

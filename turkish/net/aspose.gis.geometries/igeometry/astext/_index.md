@@ -1,97 +1,97 @@
 ---
-title: IGeometry.AsText
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometriyi İyi Bilinen Metin temsiline çevirir.
+title: "IGeometry.AsText"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometriyi WellKnown Text temsiline dönüştürür"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.geometries/igeometry/astext/
 ---
 ## AsText() {#astext}
 
-Bu geometriyi İyi Bilinen Metin temsiline çevirir.
+Bu geometrinin Well-Known Text temsiline dönüştürür.
 
 ```csharp
 public string AsText()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin İyi Bilinen Metin gösterimi.
+Bu geometrinin Well-Known Text temsili.
 
-### Notlar
+## Açıklamalar
 
-Bu yöntemin çıktısıIso WKT varyantı.
+Bu yöntemin çıktısı Iso WKT varyantında olur.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-Bu geometriyi İyi Bilinen Metin temsiline çevirir.
+Bu geometrinin Well-Known Text temsiline dönüştürür.
 
 ```csharp
 public string AsText(WktVariant variant)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| variant | WktVariant | Kullanılacak İyi Bilinen Metin varyantı. |
+| varyant | WktVariant | Kullanılacak Well-Known Text varyantı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin İyi Bilinen Metin gösterimi.
+Bu geometrinin Well-Known Text temsili.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| NotSupportedException | Geometri, istenen WKT varyantı tarafından desteklenmiyor. Aşağıdaki geometriler yalnızca tarafından destekleniyorIsoWKT varyantı: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Diğer tüm geometriler, herhangi bir WKT varyantı tarafından desteklenir. |
-| ArgumentOutOfRangeException | *variant* geçerli değil[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Geometri, istenen WKT varyantı tarafından desteklenmiyor. Aşağıdaki geometriler yalnızca Iso WKT varyantı tarafından desteklenir: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Diğer tüm geometriler herhangi bir WKT varyantı tarafından desteklenir. |
+| ArgumentOutOfRangeException | *variant* geçerli bir [`WktVariant`](../../wktvariant/) değildir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [WktVariant](../../wktvariant/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-Bu geometriyi İyi Bilinen Metin temsiline çevirir.
+Bu geometrinin Well-Known Text temsiline dönüştürür.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| variant | WktVariant | Kullanılacak İyi Bilinen Metin varyantı. |
-| format | NumericFormat | Dizeye dönüştürme için koordinat formatı. Bkz.[`NumericFormat`](../../../aspose.gis/numericformat/) Onu almak için. |
+| varyant | WktVariant | Kullanılacak Well-Known Text varyantı. |
+| format | NumericFormat | Koordinat formatı, dizeye dönüştürme için. Bunu elde etmek için [`NumericFormat`](../../../aspose.gis/numericformat/) bakın. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin İyi Bilinen Metin gösterimi.
+Bu geometrinin Well-Known Text temsili.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| NotSupportedException | Geometri, istenen WKT varyantında temsil edilemez. Şu anda bu, ne zaman gerçekleşir [`HasCurveGeometry`](../hascurvegeometry/) geometrinin`true` ve WKT varyantı is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* geçerli değil[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Geometri, istenen WKT varyantında temsil edilemez. Şu anda bu, geometrinin [`HasCurveGeometry`](../hascurvegeometry/) `true` olduğu ve WKT varyantının SimpleFeatureAccessOutdated olduğu durumlarda meydana gelir. |
+| ArgumentOutOfRangeException | *variant* geçerli bir [`WktVariant`](../../wktvariant/) değildir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

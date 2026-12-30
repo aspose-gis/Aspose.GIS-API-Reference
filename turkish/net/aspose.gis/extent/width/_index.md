@@ -1,7 +1,7 @@
 ---
-title: Extent.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent mülk. Kapsamın genişliği.
+title: "Extent.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent özelliği. Kapsamın genişliği."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/extent/width/
@@ -14,10 +14,10 @@ Kapsamın genişliği.
 public double Width { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

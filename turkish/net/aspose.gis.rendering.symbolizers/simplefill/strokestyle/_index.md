@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleFill mülk. Sembol çizgilerinin nasıl çizilmesi gerektiğini belirtir.
+title: "SimpleFill.StrokeStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleFill özelliği. Sembol çizgilerinin nasıl çizileceğini belirtir"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/
 ---
 ## SimpleFill.StrokeStyle property
 
-Sembol çizgilerinin nasıl çizilmesi gerektiğini belirtir.
+Sembol çizgilerinin nasıl çizileceğini belirtir.
 
 ```csharp
 public StrokeStyle StrokeStyle { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

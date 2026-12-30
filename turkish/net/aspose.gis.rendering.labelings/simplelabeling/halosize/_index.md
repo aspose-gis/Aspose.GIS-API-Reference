@@ -1,30 +1,30 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Metnin etrafındaki halenin vuruş boyutu.
+title: "SimpleLabeling.HaloSize"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Metnin etrafındaki halo çizgisinin boyutu"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-Metnin etrafındaki halenin (vuruş) boyutu.
+Metnin etrafındaki halo (çizgi) boyutu.
 
 ```csharp
 public Measurement HaloSize { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Değer negatif. |
+| ArgumentException | Değer negatiftir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

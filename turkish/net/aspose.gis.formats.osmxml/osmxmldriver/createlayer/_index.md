@@ -1,114 +1,152 @@
 ---
-title: OsmXmlDriver.CreateLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: OsmXmlDriver yöntem. Bir katman oluşturur ve yeni özellikler eklemek için açar.
+title: "OsmXmlDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "OsmXmlDriver yöntemi. Yeni özellikler eklemek için bir katman oluşturur ve açar."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.osmxml/osmxmldriver/createlayer/
 ---
-## CreateLayer(string, OsmXmlOptions) {#createlayer_7}
+## CreateLayer(string, OsmXmlOptions) {#createlayer_8}
 
-Bir katman oluşturur ve yeni özellikler eklemek için açar.
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
 
 ```csharp
 public VectorLayer CreateLayer(string path, OsmXmlOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | OsmXmlOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | OsmXmlOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Katman zaten var. |
+| InvalidOperationException | Katman zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Bir katman oluşturur ve yeni özellikler eklemek için açar.
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Katman zaten var. |
+| InvalidOperationException | Katman zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## CreateLayer(string, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_8}
+## CreateLayer(string, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_9}
 
-Bir katman oluşturur ve yeni özellikler eklemek için açar.
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
 
 ```csharp
 public VectorLayer CreateLayer(string path, OsmXmlOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | OsmXmlOptions | Sürücüye özel seçenekler. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | OsmXmlOptions | Sürücüye özgü seçenekler. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Katman zaten var. |
+| InvalidOperationException | Katman zaten mevcut. |
 | NotSupportedException | Uzamsal referans sistemi sürücü tarafından desteklenmiyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(AbstractPath, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_3}
+
+Bir katman oluşturur ve yeni öznitelikler eklemek için açar.
+
+```csharp
+public VectorLayer CreateLayer(AbstractPath path, OsmXmlOptions options, 
+    SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | OsmXmlOptions | Sürücüye özgü seçenekler. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
+
+### Dönüş Değeri
+
+Bir [`VectorLayer`](../../../aspose.gis/vectorlayer/) örneği.
+
+### İstisnalar
+
+| istisna | koşul |
+| --- | --- |
+| InvalidOperationException | Katman zaten mevcut. |
+| NotSupportedException | Uzamsal referans sistemi sürücü tarafından desteklenmiyor. |
+
+### Ayrıca Bakınız
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [AbstractPath](../../../aspose.gis/abstractpath/)
+* class [OsmXmlOptions](../../osmxmloptions/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [OsmXmlDriver](../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

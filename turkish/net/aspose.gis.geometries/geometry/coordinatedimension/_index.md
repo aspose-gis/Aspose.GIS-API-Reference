@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Bunun için koordinat boyutlarının sayısını alırGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Bu Geometry için koordinat boyutlarının sayısını alır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-Bunun için koordinat boyutlarının sayısını alır[`Geometry`](../) .
+Bu [`Geometry`](../) için koordinat boyutlarının sayısını alır.
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
 Koordinat boyutlarının sayısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

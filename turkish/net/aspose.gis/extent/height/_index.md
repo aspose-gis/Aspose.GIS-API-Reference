@@ -1,23 +1,23 @@
 ---
-title: Extent.Height
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent mülk. Kapsamın yüksekliği.
+title: "Extent.Height"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent özelliği. Kapsamın yüksekliği"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/extent/height/
 ---
 ## Extent.Height property
 
-Kapsamın yüksekliği.
+Extent'in yüksekliği.
 
 ```csharp
 public double Height { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

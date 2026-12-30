@@ -1,7 +1,7 @@
 ---
-title: ConversionOptions.SourceDriverOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: ConversionOptions mülk. Kaynak katman için sürücüye özgü seçenekler.
+title: "ConversionOptions.SourceDriverOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ConversionOptions özelliği. Kaynak katman için sürücüye özgü seçenekler."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis/conversionoptions/sourcedriveroptions/
@@ -14,11 +14,11 @@ Kaynak katman için sürücüye özgü seçenekler.
 public DriverOptions SourceDriverOptions { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* ad alanı [Aspose.Gis](../../conversionoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

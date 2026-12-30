@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Nad83
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. NAD 83 EPSG4269 uzamsal referans sistemi.
+title: "SpatialReferenceSystem.Nad83"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. NAD 83 EPSG4269 spatial reference system"
 type: docs
 weight: 280
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/nad83/
@@ -14,11 +14,11 @@ NAD 83 (EPSG:4269) uzamsal referans sistemi.
 public static GeographicSpatialReferenceSystem Nad83 { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

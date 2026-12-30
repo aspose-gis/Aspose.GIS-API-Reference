@@ -1,32 +1,32 @@
 ---
-title: Measurement.op_Multiply
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Ölçümü faktörle çarpar.
+title: "Measurement.op_Multiply"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Ölçümü faktörle çarpar"
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.rendering/measurement/op_multiply/
 ---
 ## Measurement Multiply operator
 
-Ölçümü faktörle çarpar.
+Ölçümü faktörle çarp.
 
 ```csharp
 public static Measurement operator *(Measurement measurement, double factor)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| measurement | Measurement | Çarpmak için ölçüm. |
-| factor | Double | Bölünecek faktör. |
+| measurement | Measurement | Çarpılacak ölçüm. |
+| factor | Double | Bölme faktörü. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ile bir ölçüm[`Value`](../value/) faktörü ile çarpılır.
+Faktörle çarpılmış [`Value`](../value/) içeren bir ölçüm.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

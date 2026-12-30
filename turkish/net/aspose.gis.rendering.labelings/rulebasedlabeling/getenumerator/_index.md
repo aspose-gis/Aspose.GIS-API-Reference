@@ -1,28 +1,28 @@
 ---
-title: RuleBasedLabeling.GetEnumerator
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedLabeling yöntem. Kurallar arasında yinelenen bir Numaralandırıcı döndürür.
+title: "RuleBasedLabeling.GetEnumerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedLabeling yöntemi. Kurallar arasında yineleme yapan bir enumerator döndürür."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/
 ---
 ## RuleBasedLabeling.GetEnumerator method
 
-Kurallar arasında yinelenen bir Numaralandırıcı döndürür.
+Kurallar arasında yineleme yapan bir enumerator döndürür.
 
 ```csharp
 public IEnumerator<LabelingRule> GetEnumerator()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Kurallar arasında yineleme yapmak için kullanılabilecek bir numaralandırıcı.
+Kurallar arasında yineleme yapmak için kullanılabilecek bir enumerator.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

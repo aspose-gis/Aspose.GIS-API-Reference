@@ -1,41 +1,41 @@
 ---
-title: NumericFormat.Flat
-second_title: Aspose.GIS for .NET API Referansı
-description: NumericFormat yöntem. Bir sayıyı bilimsel gösterim olmadan sabit noktalı bir metne dönüştürür.
+title: "NumericFormat.Flat"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "NumericFormat yöntemi. Bir sayıyı bilimsel gösterim olmadan sabit noktalı metne dönüştürür"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-Bir sayıyı bilimsel gösterim olmadan sabit noktalı bir metne dönüştürür.
+Bir sayıyı bilimsel gösterim olmadan sabit noktalı metne dönüştürür.
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| significantDigits | Int32 | Anlamlı basamak sayısı. Mevcut maksimum hassasiyet "308" |
+| anlamlıBasamaklar | Int32 | Anlamlı basamak sayısı. Kullanılabilir azami hassasiyet "308"'dir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yuvarlama Kesinliği Belirleyicisi.
+Yuvarlama Hassasiyet Belirteci.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Anlamlı basamak sayısı 0'dan küçük veya 308. 'den büyük |
+| ArgumentOutOfRangeException | Önemli basamak sayısı 0'dan küçük veya 308'den büyük. |
 
-### Notlar
+## Açıklamalar
 
-Dahili kod, WKT için sayı dizileri oluşturuyor:
+İçeride kod, WKT için sayı dizgelerini şu şekilde üretiyor: coordinate.ToString(\"0.##..\", CultureInfo.InvariantCulture) kararı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [NumericFormat](../)
-* ad alanı [Aspose.Gis](../../numericformat/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: LineGeneratorOptions.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: LineGeneratorOptions yöntem. Nesneyi birbirine klonlayın.
+title: "LineGeneratorOptions.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineGeneratorOptions yöntemi. Nesneyi birbirine kopyala"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geotools/linegeneratoroptions/clone/
 ---
 ## LineGeneratorOptions.Clone method
 
-Nesneyi birbirine klonlayın.
+Nesneyi birbirine klonla.
 
 ```csharp
 public LineGeneratorOptions Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Nesneyi birbirine klonla[`LineGeneratorOptions`](../).
+Nesneyi birbirine kopyala [`LineGeneratorOptions`](../).
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Polygon.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon yöntem. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
+title: "Polygon.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon yöntemi. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.geometries/polygon/equals/
@@ -14,20 +14,20 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public bool Equals(ICurvePolygon other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | ICurvePolygon | Geçerli nesneyle karşılaştırılacak nesne. |
+| diğer | ICurvePolygon | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-true belirtilen nesne geçerli nesneye eşitse; Aksi takdirde, yanlış.
+true eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,20 +39,20 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public bool Equals(IPolygon other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IPolygon | Geçerli nesneyle karşılaştırılacak nesne. |
+| diğer | IPolygon | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-true belirtilen nesne geçerli nesneye eşitse; Aksi takdirde, yanlış.
+true eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -64,18 +64,18 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public override bool Equals(object obj)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | obj | Object | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-true belirtilen nesne geçerli nesneye eşitse; Aksi takdirde, yanlış.
+true eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

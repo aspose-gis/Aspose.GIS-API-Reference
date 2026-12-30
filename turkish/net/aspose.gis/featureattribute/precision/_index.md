@@ -1,29 +1,29 @@
 ---
-title: FeatureAttribute.Precision
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute mülk. Depolanacak maksimum ondalık basamak sayısını alır veya ayarlar.
+title: "FeatureAttribute.Precision"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute özelliği. Depolanacak azami ondalık basamak sayısını alır veya ayarlar"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis/featureattribute/precision/
 ---
 ## FeatureAttribute.Precision property
 
-Depolanacak maksimum ondalık basamak sayısını alır veya ayarlar.
+Depolanacak azami ondalık basamak sayısını alır veya ayarlar.
 
 ```csharp
 public int? Precision { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Öznitelik kilitli. |
+| InvalidOperationException | Öznitelik kilitlidir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

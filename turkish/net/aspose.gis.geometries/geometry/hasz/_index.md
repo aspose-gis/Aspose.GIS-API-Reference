@@ -1,7 +1,7 @@
 ---
-title: Geometry.HasZ
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alır.
+title: "Geometry.HasZ"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alır."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/geometry/hasz/
@@ -14,14 +14,14 @@ Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alı
 public virtual bool HasZ { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örneğin Z koordinatı varsa; aksi takdirde,`false` .
+`true` bu örnek Z koordinatına sahipse; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

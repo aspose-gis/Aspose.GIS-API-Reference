@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLine mülk. Çizginin genişliğini belirtir.
+title: "SimpleLine.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLine özelliği. Çizginin genişliğini belirtir."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.rendering.symbolizers/simpleline/width/
@@ -14,11 +14,11 @@ url: /tr/net/aspose.gis.rendering.symbolizers/simpleline/width/
 public Measurement Width { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

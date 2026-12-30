@@ -1,31 +1,31 @@
 ---
-title: Projection.IsEquivalent
-second_title: Aspose.GIS for .NET API Referansı
-description: Projection yöntem. İki projeksiyonun eşdeğer olduğunu belirler. Eşdeğer projeksiyonlar boylam enlem ile x yyi the aynı şekilde eşler.
+title: "Projection.IsEquivalent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Projection yöntemi. İki projeksiyonun eşdeğer olup olmadığını belirler. Eşdeğer projeksiyonlar, enlem boylamı aynı şekilde x y'ye haritalar."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-İki projeksiyonun eşdeğer olduğunu belirler. Eşdeğer projeksiyonlar (boylam, enlem) ile (x, y)'yi the aynı şekilde eşler.
+İki projeksiyonun eşdeğer olup olmadığını belirler. Eşdeğer projeksiyonlar (boylam, enlem) koordinatlarını aynı şekilde (x, y) koordinatlarına dönüştürür.
 
 ```csharp
 public bool IsEquivalent(Projection other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | Projection | Diğer projeksiyon |
+| diğer | Projection | Diğer projeksiyon |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` projeksiyonlar eşdeğer ise,`false` aksi takdirde.
+`true` eşdeğer projeksiyonlar için, aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Projection](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

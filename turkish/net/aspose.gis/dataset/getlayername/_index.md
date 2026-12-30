@@ -1,37 +1,37 @@
 ---
-title: Dataset.GetLayerName
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset yöntem. Belirtilen dizindeki katmanın adını alır.
+title: "Dataset.GetLayerName"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset yöntemi. Belirtilen indeksteki katmanın adını alır"
 type: docs
-weight: 100
+weight: 110
 url: /tr/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
 
-Belirtilen dizindeki katmanın adını alır.
+Belirtilen indeksteki katmanın adını alır.
 
 ```csharp
 public abstract string GetLayerName(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | Katman dizini. |
+| indeks | Int32 | Katmanın indeksi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Katmanın adı.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

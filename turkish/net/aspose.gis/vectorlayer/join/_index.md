@@ -1,39 +1,39 @@
 ---
-title: VectorLayer.Join
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. Bir katmanı geçerli katmanla birleştirir.
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Bir katmanı mevcut katmana birleştirir"
 type: docs
-weight: 140
+weight: 150
 url: /tr/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Bir katmanı geçerli katmanla birleştirir.
+Bir katmanı mevcut katmana birleştirir.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| layer | VectorLayer | Katılmak için bir katman. |
-| options | JoinOptions | Birleştirme parametreleri. |
+| katman | VectorLayer | Birleştirilecek katman. |
+| seçenekler | JoinOptions | Birleştirme parametreleri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-İki katmanın birleştirilmesi sonucu yeni bir katman.
+İki katmanı birleştirmenin sonucu olarak yeni bir katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
+| ArgumentNullException | Argüman null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

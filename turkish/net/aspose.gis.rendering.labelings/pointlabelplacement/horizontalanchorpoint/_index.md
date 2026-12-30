@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.HorizontalAnchorPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: PointLabelPlacement mülk. Bir etiketin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir.
+title: "PointLabelPlacement.HorizontalAnchorPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointLabelPlacement özelliği. Bir etiketin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/
@@ -14,11 +14,11 @@ Bir etiketin hangi tarafının nokta konumuyla yatay olarak hizalanacağını be
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [HorizontalAnchor](../../../aspose.gis.rendering.symbolizers/horizontalanchor/)
 * class [PointLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

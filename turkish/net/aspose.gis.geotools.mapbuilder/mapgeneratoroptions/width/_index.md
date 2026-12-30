@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: MapGeneratorOptions mülk. Haritanın genişliği sütun sayısı.
+title: "MapGeneratorOptions.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapGeneratorOptions özelliği. Harita sütun sayısının genişliği"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
@@ -14,10 +14,10 @@ Haritanın genişliği (sütun sayısı).
 public int Width { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.IsSimple
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry mülk. Bu örneğin SFA açısından basit olup olmadığını gösteren bir değer alır.
+title: "IGeometry.IsSimple"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry özelliği. Bu örneğin SFA bakış açısından basit olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.geometries/igeometry/issimple/
@@ -14,10 +14,10 @@ Bu örneğin SFA açısından basit olup olmadığını gösteren bir değer al�
 public bool IsSimple { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

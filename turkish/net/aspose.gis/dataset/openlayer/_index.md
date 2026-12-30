@@ -1,44 +1,44 @@
 ---
-title: Dataset.OpenLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset yöntem. Belirtilen ada sahip katmanı okumak için açar.
+title: "Dataset.OpenLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset yöntemi. Belirtilen adla katmanı okuma için açar"
 type: docs
-weight: 110
+weight: 130
 url: /tr/net/aspose.gis/dataset/openlayer/
 ---
 ## Dataset.OpenLayer method
 
-Belirtilen ada sahip katmanı okumak için açar.
+Belirtilen adla katmanı okuma için açar.
 
 ```csharp
 public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Açılacak katmanın adı. |
-| options | DriverOptions | Seçenekleri açın. |
+| ad | String | Açılacak katmanın adı. |
+| seçenekler | DriverOptions | Açma seçenekleri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Katman okuma için açıldı.
+Okuma için açılan katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Belirtilen ada sahip katman mevcut değil; Seçenekler nesnesi bu veri kümesi için yanlış bir türe sahip. |
-| ArgumentException | Seçenekler nesnesi, bu veri kümesi için yanlış bir türe sahip. |
-| ArgumentNullException | İsmi`null`. |
-| [GisException](../../gisexception/) | Katmandan özellik okunurken hata oluştu. |
+| ArgumentException | Belirtilen ada sahip katman mevcut değil; Options nesnesi bu veri kümesi için hatalı bir türe sahip. |
+| ArgumentException | Options nesnesi bu veri kümesi için hatalı bir türe sahip. |
+| ArgumentNullException | İsim `null`. |
+| [GisException](../../gisexception/) | Katmandan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

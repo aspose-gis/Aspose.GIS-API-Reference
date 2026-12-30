@@ -1,7 +1,7 @@
 ---
-title: Extent.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "Extent.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Geçerli nesneyi temsil eden bir dize döndürür."
 type: docs
 weight: 220
 url: /tr/net/aspose.gis/extent/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

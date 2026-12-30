@@ -1,39 +1,39 @@
 ---
-title: Projection.TryGetParameterValue
-second_title: Aspose.GIS for .NET API Referansı
-description: Projection yöntem. Bu projeksiyonun belirtilen adına sahip parametreyi alır. Böyle bir parametre yoksa  döndürürnull .
+title: "Projection.TryGetParameterValue"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Projection yöntemi. Bu projeksiyonun belirtilen adındaki parametreyi alır. Böyle bir parametre yoksa null döndürür."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/projection/trygetparametervalue/
 ---
 ## Projection.TryGetParameterValue method
 
-Bu projeksiyonun belirtilen adına sahip parametreyi alır. Böyle bir parametre yoksa - döndürür`null` .
+Bu projeksiyonun belirtilen adındaki parametreyi alır. Böyle bir parametre yoksa - `null` döndürür.
 
 ```csharp
 public double? TryGetParameterValue(string name, ParameterType type = ParameterType.Other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Parametrenin adı. |
-| type | ParameterType | Parametre türü. Uygulanmayacak birim faktörünü tanımlar: , eğer tür iseLinear Daha sonra[`LinearParametersUnit`](../linearparametersunit/) tip ise uygulamadan kaldırılacak ve sonuç metre cinsinden olacaktır. Angular Daha sonra[`AngularParametersUnit`](../angularparametersunit/) tip ise uygulamadan kaldırılacak ve sonuç radyan cinsinden olacaktır. Otherparametre değeri 'olduğu gibi' döndürülecektir. |
+| ad | String | Parametrenin adı. |
+| type | ParameterType | Parametrenin türü. Uygulanacak birim çarpanını tanımlar: tip Linear ise [`LinearParametersUnit`](../linearparametersunit/) uygulanmayacak ve sonuç metre cinsinden olacaktır. tip Angular ise [`AngularParametersUnit`](../angularparametersunit/) uygulanmayacak ve sonuç radyan cinsinden olacaktır. tip Other ise parametre değeri olduğu gibi döndürülecektir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen ada sahip parametre veya`null` mevcut değilse.
+Belirtilen ada sahip parametre. Yoksa `null`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
+| ArgumentNullException | Argüman null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

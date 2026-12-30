@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.DefaultSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: WarpOptions mülk. Eksikse bir kaynak uzamsal referans için bir değer belirtir.
+title: "WarpOptions.DefaultSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WarpOptions özelliği. Kaynak mekansal referans eksikse bir değer belirtir."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster/warpoptions/defaultspatialreferencesystem/
 ---
 ## WarpOptions.DefaultSpatialReferenceSystem property
 
-Eksikse, bir kaynak uzamsal referans için bir değer belirtir.
+Eksikse kaynak mekansal referans için bir değer belirtir.
 
 ```csharp
 public SpatialReferenceSystem DefaultSpatialReferenceSystem { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* ad alanı [Aspose.Gis.Raster](../../warpoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

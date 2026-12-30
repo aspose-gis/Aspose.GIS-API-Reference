@@ -1,53 +1,55 @@
 ---
-title: Geometry.Relate
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin ve belirli bir geometrinin DE9IM kesişim matrisinin sağlanan desenle eşleşip eşleşmediğini belirler.
+title: "Geometry.Relate"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometri ile belirtilen bir geometrinin DE9IM kesişim matrisinin sağlanan desenle eşleşip eşleşmediğini belirler."
 type: docs
 weight: 300
 url: /tr/net/aspose.gis.geometries/geometry/relate/
 ---
 ## Geometry.Relate method
 
-Bu geometrinin ve belirli bir geometrinin DE-9IM kesişim matrisinin sağlanan desenle eşleşip eşleşmediğini belirler.
+Bu geometri ve belirtilen geometri için DE-9IM kesişim matrisinin sağlanan desenle eşleşip eşleşmediğini belirler.
 
 ```csharp
 public bool Relate(IGeometry other, string intersectionPatternMatrix)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
-| intersectionPatternMatrix | String | Eşleşecek bir bilmece. Bu, 9'a eşit uzunlukta bir dize olmalıdır. Dizinin her karakteri, bir kesişmenin beklenen boyutunu temsil eder: karakter 0 - geometrilerin içleri arasında.karakter 1 - bu geometrinin içi ile başka bir geometrinin sınırı arasında.karakter 2 - bu geometrinin içi ile başka bir geometrinin dışı arasında.karakter 3 - bu geometrinin sınırı ile başka bir geometrinin içi arasında.karakter 4 - geometrilerin sınırları arasında.karakter 5 - bu geometrinin sınırı ile başka bir geometrinin dışı arasında.karakter 6 - bu geometrinin dışı ile başka bir geometrinin içi arasında.karakter 7 - bu geometrinin dışı ile başka bir geometrinin sınırı arasında.karakter 8 - geometrilerin dışları arasında. Her karakterin olası değerleri: * - herhangi bir değer;F - kesişme yok;T - herhangi bir kavşak;0 - nokta kesişimi (örn. ortak nokta);1 - hat kesişimi (örneğin, hattın paylaşılan bölümü);2 - alan kesişimi (örneğin, çokgenin paylaşılan kısmı); Örneğin, "F0******" bir kesişme modeli, interiors geometrileri arasında kesişme olmaması gerektiği ve geometriler arasındaki kesişme sınırlarının bir nokta olması gerektiği anlamına gelir. Kesişim matrisi hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın. desen. |
+| diğer | IGeometry | Bir geometri. |
+| intersectionPatternMatrix | String | Uyması gereken bir desen. Bu, uzunluğu 9 olan bir dize olmalıdır. Dizedeki her karakter, bir kesişimin beklenen boyutunu temsil eder: karakter 0 - geometrilerin iç kısımları arasında. karakter 1 - bu geometrinin iç kısmı ile başka bir geometrinin sınırı arasında. karakter 2 - bu geometrinin iç kısmı ile başka bir geometrinin dış kısmı arasında. karakter 3 - bu geometrinin sınırı ile başka bir geometrinin iç kısmı arasında. karakter 4 - geometrilerin sınırları arasında. karakter 5 - bu geometrinin sınırı ile başka bir geometrinin dış kısmı arasında. karakter 6 - bu geometrinin dış kısmı ile başka bir geometrinin iç kısmı arasında. karakter 7 - bu geometrinin dış kısmı ile başka bir geometrinin sınırı arasında. karakter 8 - geometrilerin dış kısımları arasında. Her karakter için olası değerler: * - herhangi bir değer;F - kesişim yok;T - herhangi bir kesişim;0 - nokta kesişimi (ör. ortak nokta);1 - çizgi kesişimi (ör. ortak çizgi segmenti);2 - alan kesişimi (ör. ortak çokgen bölgesi); Örneğin, "F0*******" kesişim deseni, geometrilerin iç kısımları arasında kesişim olmaması ve geometrilerin sınırları arasında bir nokta kesişimi olması gerektiği anlamına gelir. Daha fazla detay için OpenGIS Simple Features Specification'daki kesişim matrisi deseni bölümüne bakınız. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` bu kesişim matrisi pıtırtı ile eşleşirse;`false` aksi halde.
+`true` eğer bu kesişim matrisi desene uyuyorsa; `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | *other* dır-dir`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | *other* `null` değerindedir. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | Geometrilerin [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) eşdeğer değildir. Geometrileri aynı mekansal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, DE-9IM kesişim matrisini oluşturur ve bunu pattern ile eşleştirir. DE-9IM kesişim matrisi hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın.
+Bu yöntem DE-9IM kesişim matrisini oluşturur ve desene karşılaştırır. DE-9IM kesişim matrisi hakkında daha fazla ayrıntı için OpenGIS Simple Features Specification'a bakın.
 
-### Örnekler
+## Örnekler
 
-Şu kod:  , geometrilerin uzamsal olarak eşit olup olmadığını algılar.
+Aşağıdaki kod:
 
 ```csharp
 geometry.Relate(other, "T*F**FFF*");
 ```
 
-### Ayrıca bakınız
+geometrilerin mekansal olarak eşit olup olmadığını tespit eder.
+
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

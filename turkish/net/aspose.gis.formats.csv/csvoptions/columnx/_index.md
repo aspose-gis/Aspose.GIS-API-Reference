@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnX
-second_title: Aspose.GIS for .NET API Referansı
-description: CsvOptions mülk. X koordinat değeri içeren bir sütun adı alır veya ayarlar. Varsayılannull .
+title: "CsvOptions.ColumnX"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CsvOptions özelliği. X koordinat değeri içeren sütunun adını alır veya ayarlar. Varsayılan değer null."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.csv/csvoptions/columnx/
 ---
 ## CsvOptions.ColumnX property
 
-X koordinat değeri içeren bir sütun adı alır veya ayarlar. Varsayılan:`null` .
+X koordinat değerini içeren sütun adını alır veya ayarlar. Varsayılan `null`'dır.
 
 ```csharp
 public string ColumnX { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Eğer sütun değeri`null` veya`empty string` a Nokta geometrisi oluşturulmayacak.
+Sütun değeri `null` veya `empty string` ise bir Point geometrisi oluşturulmayacaktır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CsvOptions](../)
-* ad alanı [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

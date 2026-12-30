@@ -1,7 +1,7 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: Aspose.GIS for .NET API Referansı
-description: Projection mülk. Açısal parametreler için kullanılan birim.
+title: "Projection.AngularParametersUnit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Projection özelliği. Açısal parametreler için kullanılan birim"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
@@ -14,11 +14,11 @@ Açısal parametreler için kullanılan birim.
 public Unit AngularParametersUnit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

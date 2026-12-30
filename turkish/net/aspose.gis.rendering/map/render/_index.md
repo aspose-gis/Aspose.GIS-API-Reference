@@ -1,60 +1,60 @@
 ---
-title: Map.Render
-second_title: Aspose.GIS for .NET API Referansı
-description: Map yöntem. Haritayı bir dosyaya dönüştürür.
+title: "Map.Render"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map yöntemi. Haritayı bir dosyaya renderlar."
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.rendering/map/render/
 ---
 ## Render(string, Renderer) {#render_1}
 
-Haritayı bir dosyaya dönüştürür.
+Haritayı bir dosyaya render eder.
 
 ```csharp
 public void Render(string outputPath, Renderer renderer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | outputPath | String | Çıktı dosyasının yolu. |
-| renderer | Renderer | Kullanılacak oluşturucu. |
+| renderer | Renderer | Kullanılacak Renderer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Render(AbstractPath, Renderer) {#render}
 
-Haritayı bir dosyaya dönüştürür.
+Haritayı bir dosyaya render eder.
 
 ```csharp
 public void Render(AbstractPath outputPath, Renderer renderer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | outputPath | AbstractPath | Çıktı dosyasının yolu. |
-| renderer | Renderer | Kullanılacak oluşturucu. |
+| renderer | Renderer | Kullanılacak Renderer. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Herhangi bir argüman`null`. |
+| ArgumentNullException | Herhangi bir argüman `null`. |
 | IOException | Bir G/Ç hatası oluştu. |
-| [GisException](../../../aspose.gis/gisexception/) | CBS verilerini işlerken veya okurken bir hata oluştu. |
+| [GisException](../../../aspose.gis/gisexception/) | GIS verileri işlenirken veya okunurken bir hata oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

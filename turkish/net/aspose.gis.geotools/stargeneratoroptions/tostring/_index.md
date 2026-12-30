@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: StarGeneratorOptions yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "StarGeneratorOptions.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "StarGeneratorOptions yöntemi. Geçerli nesneyi temsil eden bir dize döndürür"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.geotools/stargeneratoroptions/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [StarGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

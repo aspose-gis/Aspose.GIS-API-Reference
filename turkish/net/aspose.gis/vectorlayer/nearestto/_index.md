@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. Sağlanan koordinata en yakın özelliği alır.
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Sağlanan koordinata en yakın feature'ı alır"
 type: docs
-weight: 150
+weight: 170
 url: /tr/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
@@ -14,21 +14,21 @@ Sağlanan koordinata en yakın özelliği alır.
 public Feature NearestTo(double x, double y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | Double | koordinatın X'i. |
-| y | Double | Y koordinatı. |
+| x | Double | Koordinatın X'i. |
+| y | Double | Koordinatın Y'si. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Sağlanan koordinata en yakın özellik.
+Sağlanan koordinata en yakın feature.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,27 +40,27 @@ Sağlanan noktaya en yakın özelliği alır.
 public Feature NearestTo(IPoint point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | IPoint | Nokta. |
+| nokta | IPoint | Nokta. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Sağlanan noktaya en yakın özellik.
+Sağlanan noktaya en yakın feature.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Nokta`null`. |
-| ArgumentException | Puan boş veya geçerli değil. |
+| ArgumentNullException | Nokta `null`. |
+| ArgumentException | Nokta boş veya geçerli değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

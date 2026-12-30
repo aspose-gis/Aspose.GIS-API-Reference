@@ -1,27 +1,27 @@
 ---
-title: NumericFormat.RoundTrip
-second_title: Aspose.GIS for .NET API Referansı
-description: NumericFormat mülk. Dönüştürür ve bir dizeye dönüştürülen sayısal bir değerin aynı sayısal değere ayrıştırılmasını sağlamaya çalışır.
+title: "NumericFormat.RoundTrip"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "NumericFormat özelliği. Sayısal bir değerin dizeye dönüştürülüp aynı sayısal değere geri ayrıştırılmasını sağlamaya çalışır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-Dönüştürür ve bir dizeye dönüştürülen sayısal bir değerin aynı sayısal değere ayrıştırılmasını sağlamaya çalışır.
+Bir sayısal değeri dizeye dönüştürür ve aynı sayısal değere geri ayrıştırılmasını sağlamaya çalışır.
 
 ```csharp
 public static NumericFormat RoundTrip { get; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Dahili kod, WKT için sayı dizileri oluşturuyor:
+Kod dahili olarak WKT için sayı dizelerini şu şekilde oluşturuyor: coordinate.ToString("R", CultureInfo.InvariantCulture) kararı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [NumericFormat](../)
-* ad alanı [Aspose.Gis](../../numericformat/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

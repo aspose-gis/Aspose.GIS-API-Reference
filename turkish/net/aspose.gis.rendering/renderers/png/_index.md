@@ -1,24 +1,24 @@
 ---
-title: Renderers.Png
-second_title: Aspose.GIS for .NET API Referansı
-description: Renderers mülk. PNG biçiminde işleyen bir oluşturucu.
+title: "Renderers.Png"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Renderers özelliği. PNG formatına render yapan bir renderlayıcı"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering/renderers/png/
 ---
 ## Renderers.Png property
 
-PNG biçiminde işleyen bir oluşturucu.
+PNG formatına render yapan bir renderlayıcı.
 
 ```csharp
 public static PngRenderer Png { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PngRenderer](../../../aspose.gis.rendering.formats.png/pngrenderer/)
 * class [Renderers](../)
-* ad alanı [Aspose.Gis.Rendering](../../renderers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

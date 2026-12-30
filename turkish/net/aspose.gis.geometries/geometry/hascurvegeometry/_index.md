@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasCurveGeometry
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Bu geometrinin eğri doğrusal olmayan geometri olup olmadığını veya içerip içermediğini gösteren bir değer alır.
+title: "Geometry.HasCurveGeometry"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Bu geometrinin eğri içerip içermediğini gösteren bir değer alır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/geometry/hascurvegeometry/
 ---
 ## Geometry.HasCurveGeometry property
 
-Bu geometrinin eğri (doğrusal olmayan) geometri olup olmadığını veya içerip içermediğini gösteren bir değer alır.
+Bu geometrinin eğri (doğrusal olmayan) geometri içerip içermediğini gösteren bir değer alır.
 
 ```csharp
 public virtual bool HasCurveGeometry { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`false` bu geometri ve içerdiği tüm geometriler lineer ise; aksi takdirde,`true` .
+`false` eğer bu geometri ve içerdiği tüm geometriler doğrusal ise; aksi takdirde, `true`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

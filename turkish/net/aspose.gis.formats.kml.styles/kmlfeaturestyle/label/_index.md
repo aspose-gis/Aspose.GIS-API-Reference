@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Label
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlFeatureStyle mülk. Bir Özelliğin etiketlerinin nasıl çizildiğini belirtir. Kullanımnull eksik bir stili belirtmek için. Varsayılan Değernull .
+title: "KmlFeatureStyle.Label"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlFeatureStyle özelliği. Bir Özelliğin etiketlerinin nasıl çizildiğini belirtir. Eksik bir stil göstermek için null kullanın. Varsayılan değer null'dur."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/label/
 ---
 ## KmlFeatureStyle.Label property
 
-Bir Özelliğin etiketlerinin nasıl çizildiğini belirtir. Kullanım`null` eksik bir stili belirtmek için. Varsayılan Değer:`null` .
+Bir Özelliğin etiketlerinin nasıl çizildiğini belirtir. Eksik bir stil göstermek için `null` kullanın. Varsayılan değer `null`dır.
 
 ```csharp
 public KmlLabelStyle Label { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlLabelStyle](../../kmllabelstyle/)
 * class [KmlFeatureStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

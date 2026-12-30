@@ -1,7 +1,7 @@
 ---
-title: LabelPlacement.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: LabelPlacement yöntem. Bu örneği klonlar.
+title: "LabelPlacement.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LabelPlacement yöntemi. Bu örneği klonlar."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.labelings/labelplacement/clone/
@@ -14,14 +14,14 @@ Bu örneği klonlar.
 public abstract LabelPlacement Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin bir klonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

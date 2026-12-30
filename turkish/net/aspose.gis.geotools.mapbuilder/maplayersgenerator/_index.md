@@ -1,9 +1,9 @@
 ---
-title: Class MapLayersGenerator
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator sınıf. Harita katmanları oluşturucu
+title: "Sınıf MapLayersGenerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator sınıf. Harita katmanları oluşturucu"
 type: docs
-weight: 820
+weight: 2580
 url: /tr/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ---
 ## MapLayersGenerator class
@@ -14,21 +14,22 @@ Harita katmanları oluşturucu
 public class MapLayersGenerator
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MapLayersGenerator](maplayersgenerator/)() | Default_Constructor |
+| [MapLayersGenerator](maplayersgenerator/)() | Varsayılan yapıcı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Harita oluştur. |
+| static [GetListOfLayers](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/)(MapGeneratorOptions) | Katmanların listesini al: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Harita üret. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

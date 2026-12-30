@@ -1,7 +1,7 @@
 ---
-title: RasterRect.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterRect yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "RasterRect.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterRect yöntemi. Geçerli nesneyi temsil eden bir dize döndürür"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.raster/rasterrect/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterRect](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterrect/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

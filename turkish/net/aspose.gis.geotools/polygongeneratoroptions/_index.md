@@ -1,45 +1,45 @@
 ---
-title: Class PolygonGeneratorOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.PolygonGeneratorOptions sınıf. Yüzey veya alan üzerinde üretim çizgilerinden seçenekler.
+title: "Sınıf PolygonGeneratorOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.PolygonGeneratorOptions sınıfı. Yüzeyde veya alanda çizgi üretmek için seçenekler."
 type: docs
-weight: 850
+weight: 2610
 url: /tr/net/aspose.gis.geotools/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions class
 
-Yüzey veya alan üzerinde üretim çizgilerinden seçenekler.
+Yüzeyde veya alanda çizgi üretmek için seçenekler.
 
 ```csharp
 public class PolygonGeneratorOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Default_Constructor |
+| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | Oluşturulacak çokgen sayısı. |
-| [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | Oluşturulan çokgenin maksimum uzunluğu. |
-| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Oluşturulan çokgenin minimum uzunluğu. |
-| [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | Oluşturulan hücrelere yerleştirme modu. |
-| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Sözde rasgele sayılar dizisi için çekirdek değeri hesaplamak için kullanılan bir sayı. |
+| [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | Oluşturulan çokgenin en büyük uzunluğu. |
+| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Oluşturulan çokgenin en küçük uzunluğu. |
+| [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | Oluşturulan hücrelerde yerleştirme modu. |
+| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Nesneyi birbirine klonlayın. |
+| [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Nesneyi birbirine klonla. |
 | override [ToString](../../aspose.gis.geotools/polygongeneratoroptions/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

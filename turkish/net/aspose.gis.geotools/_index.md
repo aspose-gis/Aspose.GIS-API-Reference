@@ -1,29 +1,31 @@
 ---
-title: Aspose.Gis.GeoTools
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools ad alanı coğrafi araçları temsil eden sınıflar içerir.
+title: "Aspose.Gis.GeoTools"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools ad alanı, coğrafi araçları temsil eden sınıflar içerir."
 type: docs
-weight: 230
+weight: 490
 url: /tr/net/aspose.gis.geotools/
 ---
-`Aspose.Gis.GeoTools` ad alanı coğrafi araçları temsil eden sınıflar içerir.
+`Aspose.Gis.GeoTools` ad alanı, coğrafi araçları temsil eden sınıflar içerir.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [GeoGenerator](./geogenerator/) | Verilen düzlemlerde rastgele noktalar, çizgiler ve çokgenler üreteci. |
-| [GeometryOperations](./geometryoperations/) | Geometri işlemleri sınıfı, geometriler için ek coğrafi işleme algoritmaları sağlar. |
-| [LineGeneratorOptions](./linegeneratoroptions/) | Yüzey veya alan üzerinde üretim çizgilerinden seçenekler. |
-| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | Birbirine çok yakın noktaları silme seçenekleri. |
-| [PointGeneratorOptions](./pointgeneratoroptions/) | Yüzey veya alan üzerinde üretim noktalarından seçenekler. |
-| [PolygonGeneratorOptions](./polygongeneratoroptions/) | Yüzey veya alan üzerinde üretim çizgilerinden seçenekler. |
-| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | için seçenekler[`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/) . |
-| [StarGeneratorOptions](./stargeneratoroptions/) | için Jeneratöre özgü seçenekler[`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/) . |
-## numaralandırma
+| [GeneratorTiles](./generatortiles/) | Döşeme oluşturucu |
+| [GeneratorTilesRenderOptions](./generatortilesrenderoptions/) | Döşemeleri oluşturmak için seçenekler. |
+| [GeoGenerator](./geogenerator/) | Verilen düzlemlerde rastgele noktalar, çizgiler ve çokgenler üreten bir oluşturucu. |
+| [GeometryOperations](./geometryoperations/) | Geometri işlemleri sınıfı, geometriler için ek coğrafi işlem algoritmaları sağlar. |
+| [LineGeneratorOptions](./linegeneratoroptions/) | Yüzeyde veya alanda çizgi üretmek için seçenekler. |
+| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | Birbirine çok yakın olan noktaları silmek için seçenekler. |
+| [PointGeneratorOptions](./pointgeneratoroptions/) | Yüzeyde veya alanda nokta üretmek için seçenekler. |
+| [PolygonGeneratorOptions](./polygongeneratoroptions/) | Yüzeyde veya alanda çizgi üretmek için seçenekler. |
+| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | [`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/) için seçenekler. |
+| [StarGeneratorOptions](./stargeneratoroptions/) | [`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/) için oluşturucuya özgü seçenekler. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
-| [GeneratorPlaces](./generatorplaces/) | tarafından kullanılan nesne yerlerini açıklar.[`GeoGenerator`](../aspose.gis.geotools/geogenerator/) . |
+| [GeneratorPlaces](./generatorplaces/) | Nesne konumlarını, [`GeoGenerator`](../aspose.gis.geotools/geogenerator/) kullanarak açıklar. |
 
 

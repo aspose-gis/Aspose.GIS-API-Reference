@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.IsFile
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. Bu yolun okuma için açılabilen mevcut bir dosyaya işaret edip etmediğini gösteren bir değer alır.
+title: "AbstractPath.IsFile"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bu yolun okuma için açılabilecek mevcut bir dosyaya işaret edip etmediğini gösteren bir değer alır."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis/abstractpath/isfile/
 ---
 ## AbstractPath.IsFile method
 
-Bu yolun, okuma için açılabilen mevcut bir dosyaya işaret edip etmediğini gösteren bir değer alır.
+Bu yolun, okunmak üzere açılabilecek mevcut bir dosyaya işaret edip etmediğini gösteren bir değer alır.
 
 ```csharp
 public abstract bool IsFile()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` konum bir dosyaya işaret ediyorsa;`false` aksi takdirde.
+`true` eğer konum bir dosyaya işaret ediyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

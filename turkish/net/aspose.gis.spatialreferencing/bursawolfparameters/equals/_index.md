@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters yöntem. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
+title: "BursaWolfParameters.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters yöntemi. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/equals/
@@ -14,42 +14,42 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public override bool Equals(object obj)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | obj | Object | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-true belirtilen nesne geçerli nesneye eşitse; Aksi takdirde, yanlış.
+true eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(BursaWolfParameters) {#equals}
 
-Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir.
 
 ```csharp
 public bool Equals(BursaWolfParameters other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | BursaWolfParameters | Bu nesneyle karşılaştırılacak bir nesne. |
+| diğer | BursaWolfParameters | Bu nesneyle karşılaştırmak için bir nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-geçerli nesne şuna eşitse true*other* parametre; Aksi takdirde, yanlış.
+true eğer mevcut nesne *other* parametresine eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

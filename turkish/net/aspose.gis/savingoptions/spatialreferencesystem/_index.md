@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: SavingOptions mülk. Çıkış katmanı için sürücüye özel seçenekler.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SavingOptions özelliği. Çıktı katmanı için sürücüye özgü seçenekler."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/savingoptions/spatialreferencesystem/
 ---
 ## SavingOptions.SpatialReferenceSystem property
 
-Çıkış katmanı için sürücüye özel seçenekler.
+Çıktı katmanı için sürücüye özgü seçenekler.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-belirtilmemişse`SpatialReferenceSystem` giriş özellikleri sırası kullanılır.
+Belirtilmezse giriş özellikleri dizisinin `SpatialReferenceSystem` değeri kullanılır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* ad alanı [Aspose.Gis](../../savingoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

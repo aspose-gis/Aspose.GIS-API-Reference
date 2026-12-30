@@ -1,27 +1,27 @@
 ---
-title: PointGeneratorOptions.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: PointGeneratorOptions yöntem. Nesneyi birbirine klonlayın.
+title: "PointGeneratorOptions.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointGeneratorOptions yöntemi. Nesneyi birbirine kopyala"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geotools/pointgeneratoroptions/clone/
 ---
 ## PointGeneratorOptions.Clone method
 
-Nesneyi birbirine klonlayın.
+Nesneyi birbirine klonla.
 
 ```csharp
 public PointGeneratorOptions Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Nesneyi birbirine klonla[`PointGeneratorOptions`](../).
+Nesneyi birbirine kopyala [`PointGeneratorOptions`](../).
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PointGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

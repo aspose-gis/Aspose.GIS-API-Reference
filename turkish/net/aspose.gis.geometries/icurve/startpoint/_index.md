@@ -1,7 +1,7 @@
 ---
-title: ICurve.StartPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: ICurve mülk. Eğrinin başlangıç noktasının bir kopyasını döndürür.
+title: "ICurve.StartPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ICurve özelliği. Eğrinin başlangıç noktasının bir kopyasını döndürür"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/icurve/startpoint/
@@ -14,17 +14,17 @@ Eğrinin başlangıç noktasının bir kopyasını döndürür.
 public IPoint StartPoint { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Geometri boş. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../icurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

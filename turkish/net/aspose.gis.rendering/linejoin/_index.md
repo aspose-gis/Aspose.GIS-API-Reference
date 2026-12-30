@@ -1,30 +1,30 @@
 ---
-title: Enum LineJoin
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.LineJoin Sıralama. Çizgi parçalarının kesişme noktalarında çizgilerin nasıl oluşturulacağını belirler.
+title: "Enum LineJoin"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.LineJoin enum'ı. Çizgi segmentlerinin kesişimlerinde çizgilerin nasıl render edildiğini belirler."
 type: docs
-weight: 1710
+weight: 4160
 url: /tr/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-Çizgi parçalarının kesişme noktalarında çizgilerin nasıl oluşturulacağını belirler.
+Çizgi segmentlerinin kesişimlerinde çizgilerin nasıl işlendiğini belirler.
 
 ```csharp
 public enum LineJoin
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Miter | `0` | Keskin köşe. |
-| Round | `1` | Yuvarlak köşe. |
-| Bevel | `2` | Çapraz köşe. |
+| Round | `1` | Yuvarlatılmış köşe. |
+| Bevel | `2` | Köşegen köşe. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ICompoundCurve.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: ICompoundCurve mülk. Eğri sayısını alırICompoundCurve .
+title: "ICompoundCurve.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ICompoundCurve özelliği. ICompoundCurve içindeki eğrilerin sayısını alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/icompoundcurve/count/
 ---
 ## ICompoundCurve.Count property
 
-Eğri sayısını alır[`ICompoundCurve`](../) .
+`[`ICompoundCurve`](../)` içindeki eğrilerin sayısını alır.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../icompoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

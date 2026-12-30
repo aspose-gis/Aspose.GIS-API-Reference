@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.UpperLeftY
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer mülk. Rasterin sol üst köşesinin y koordinatını alır.
+title: "RasterLayer.UpperLeftY"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer özelliği. Rasterin sol üst köşesinin y koordinatını alır"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.raster/rasterlayer/upperlefty/
@@ -14,10 +14,10 @@ Rasterin sol üst köşesinin y koordinatını alır.
 public abstract double UpperLeftY { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.FromStream
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. oluştururAbstractPath birStream .
+title: "AbstractPath.FromStream"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bir Stream'tan bir AbstractPath oluşturur"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-oluşturur[`AbstractPath`](../) birStream .
+Bir Stream'tan bir [`AbstractPath`](../) oluşturur.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | oluşturmak için bir akış[`AbstractPath`](../) itibaren.`Aspose.GIS` akışı elden çıkarmaz. |
+| stream | Stream | `Aspose.GIS` akışı serbest bırakmaz. Bir [`AbstractPath`](../) oluşturmak için bir akış. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bir örneği[`AbstractPath`](../) belirtilen ileStream içeriği olarak.
+Belirtilen Stream'i içeriği olarak kullanan bir [`AbstractPath`](../) örneği.
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, tek dosya biçimindeki (GeoJSON veya KML gibi) bir veri akışını,[`AbstractPath`](../) .
+Bu yöntem, tek dosya biçiminde (ör. GeoJSON veya KML) veri akışı geçirmeyi, bir [`AbstractPath`](../) bekleyen yöntemlere iletmek için kullanışlıdır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

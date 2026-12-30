@@ -1,99 +1,99 @@
 ---
-title: EsriAsciiDriver.OpenLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: EsriAsciiDriver yöntem. Okumak için katmanı açar.
+title: "EsriAsciiDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "EsriAsciiDriver yöntemi. Katmanı okuma için açar"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.esriascii/esriasciidriver/openlayer/
 ---
 ## OpenLayer(AbstractPath, RasterDriverOptions) {#openlayer_2}
 
-Okumak için katmanı açar.
+Katmanı okumak için açar.
 
 ```csharp
 public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | RasterDriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | RasterDriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Bir [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü tarama katmanlarını açamıyor (bkz.[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Sürücü raster katmanlarını açamaz (bkz. [`CanOpenLayers`](../canopenlayers/)). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterDriverOptions](../../../aspose.gis/rasterdriveroptions/)
 * class [EsriAsciiDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, EsriAsciiOptions) {#openlayer_4}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public RasterLayer OpenLayer(string path, EsriAsciiOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | EsriAsciiOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | EsriAsciiOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Bir [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, EsriAsciiOptions) {#openlayer_1}
 
-Okumak için bir katman açar.
+Bir katmanı okuma için açar.
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | EsriAsciiOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | EsriAsciiOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Bir [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* ad alanı [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

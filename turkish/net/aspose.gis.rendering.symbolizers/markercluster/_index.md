@@ -1,38 +1,38 @@
 ---
-title: Class MarkerCluster
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.MarkerCluster sınıf. İşaret kümesi sembolleştiricisi.
+title: "Sınıf MarkerCluster"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerCluster sınıfı. İşaretçi küme sembolleyicisi"
 type: docs
-weight: 1840
+weight: 4290
 url: /tr/net/aspose.gis.rendering.symbolizers/markercluster/
 ---
 ## MarkerCluster class
 
-İşaret kümesi sembolleştiricisi.
+İşaretçi küme sembolizatörü.
 
 ```csharp
 public class MarkerCluster : VectorSymbolizer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Yeni bir örneğini başlatır.`MarkerCluster` sınıf. |
-| [MarkerCluster](markercluster/#constructor)(Measurement) | Yeni bir örneğini başlatır.`MarkerCluster` sınıf. |
+| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | `MarkerCluster` sınıfının yeni bir örneğini başlatır. |
+| [MarkerCluster](markercluster/#constructor)(Measurement) | `MarkerCluster` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Bir küme merkezi oluşturmadan önce bu sembolleştiriciyi yapılandırmak için kullanılan bir geri çağırma. |
-| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Küme merkezindeki işaretleyici simgeleyiciyi belirtir. |
-| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | İç içe geçmiş küme noktaları için işaretleyici simgeleyiciyi belirtir. varsayılan[`Null`](../vectorsymbolizer/null/). |
+| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Bir küme merkezini renderlemeden önce bu sembolleyiciyi yapılandırmak için kullanılan bir geri çağırma. |
+| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Küme merkezindeki işaretçi sembolleyicisini belirtir. |
+| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | İç içe küme noktaları için işaretçi sembolleyicisini belirtir. Varsayılan [`Null`](../vectorsymbolizer/null/) 'dır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

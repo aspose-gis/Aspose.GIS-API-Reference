@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnY
-second_title: Aspose.GIS for .NET API Referansı
-description: CsvOptions mülk. Y koordinat değeri içeren sütunun adını alır veya ayarlar. Varsayılannull .
+title: "CsvOptions.ColumnY"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CsvOptions özelliği. Y koordinat değeri içeren sütunun adını alır veya ayarlar. Varsayılan değer null."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.csv/csvoptions/columny/
 ---
 ## CsvOptions.ColumnY property
 
-Y koordinat değeri içeren sütunun adını alır veya ayarlar. Varsayılan:`null` .
+Y koordinat değerini içeren sütun adını alır veya ayarlar. Varsayılan `null`'dır.
 
 ```csharp
 public string ColumnY { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Eğer sütun değeri`null` veya`empty string` a Nokta geometrisi oluşturulmayacak.
+Sütun değeri `null` veya `empty string` ise bir Point geometrisi oluşturulmayacaktır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CsvOptions](../)
-* ad alanı [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

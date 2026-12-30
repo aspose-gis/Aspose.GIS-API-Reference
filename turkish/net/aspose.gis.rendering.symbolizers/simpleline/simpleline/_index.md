@@ -1,49 +1,49 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLine inşaatçı. Yeni örnek oluşturur.
+title: "SimpleLine.SimpleLine"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLine yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
 ---
 ## SimpleLine() {#constructor}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public SimpleLine()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`SimpleLine`](../) sınıf.
+Yeni bir [`SimpleLine`](../) sınıfı örneği başlatır.
 
 ```csharp
 public SimpleLine(SimpleLine other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SimpleLine | diğer[`SimpleLine`](../) veri kopyalamak için. |
+| other | SimpleLine | Veri kopyalanacak diğer [`SimpleLine`](../). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

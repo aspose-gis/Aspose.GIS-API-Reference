@@ -1,27 +1,27 @@
 ---
-title: Measurement.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Dizeye dönüştürülmüş bu örneği döndürür.
+title: "Measurement.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Bu örneği stringe dönüştürülmüş olarak döndürür."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.rendering/measurement/tostring/
 ---
 ## Measurement.ToString method
 
-Dizeye dönüştürülmüş bu örneği döndürür.
+Bu örneği dizeye dönüştürerek döndürür.
 
 ```csharp
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu örneğin dize gösterimi.
+Bu örneğin string temsili.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: PostGisOptions inşaatçı. Yeni örnek oluştur.
+title: "PostGisOptions.PostGisOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PostGisOptions yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
 ---
 ## PostGisOptions constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public PostGisOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PostGisOptions](../)
-* ad alanı [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

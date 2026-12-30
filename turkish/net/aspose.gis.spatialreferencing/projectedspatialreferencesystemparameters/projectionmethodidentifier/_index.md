@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters mülk. Projeksiyon yönteminin tanımlayıcısı. Varsayılan bir değer yoktur bu parametreyi değil olarak ayarlayabilirsiniz.null Projeksiyona tanımlayıcı eklemek istiyorsanız value . Bunu yaparsanız  tanımlayıcının tutarlı projeksiyonda olmasını sağlamak size kalmış method name bu özelliği ayarladığınızda projeksiyon yöntemi adı değişmeyecektir.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters özelliği. Projeksiyon yönteminin tanımlayıcısı. Varsayılan bir değer yok; bu parametreyi boş olmayan bir değere ayarlayabilirsiniz, eğer projeksiyona bir tanımlayıcı eklemek istiyorsanız. Bunu yaparsanız, tanımlayıcının tutarlı bir projeksiyon yöntemi adıyla eşleşmesini sağlamaktan siz sorumlusunuz; bu özelliği ayarladığınızda projeksiyon yöntemi adı değişmeyecektir."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodidentifier/
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier property
 
-Projeksiyon yönteminin tanımlayıcısı. Varsayılan bir değer yoktur, bu parametreyi değil olarak ayarlayabilirsiniz.`null` Projeksiyona tanımlayıcı eklemek istiyorsanız, value, . Bunu yaparsanız - tanımlayıcının tutarlı projeksiyonda olmasını sağlamak size kalmış method name (bu özelliği ayarladığınızda projeksiyon yöntemi adı değişmeyecektir).
+Projeksiyon yönteminin tanımlayıcısı. Varsayılan bir değer yoktur, bu parametreyi `null` olmayan bir değere ayarlayabilirsiniz, eğer projeksiyona bir tanımlayıcı eklemek istiyorsanız. Bunu yaparsanız, tanımlayıcının tutarlı bir projeksiyon yöntemi adıyla eşleştiğinden emin olmanız size kalmıştır (projeksiyon yöntemi adı, bu özelliği ayarladığınızda değişmez).
 
 ```csharp
 public Identifier ProjectionMethodIdentifier { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../../identifier/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

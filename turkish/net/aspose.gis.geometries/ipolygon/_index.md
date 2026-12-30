@@ -1,36 +1,36 @@
 ---
-title: Interface IPolygon
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.IPolygon arayüz. birICurvePolygon sınırları doğrusal halkalarla tanımlanır.
+title: "Arayüz IPolygon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.IPolygon arayüzü. Sınırları doğrusal halkalarla tanımlanan bir IPolygon"
 type: docs
-weight: 1100
+weight: 2880
 url: /tr/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-bir[`ICurvePolygon`](../icurvepolygon/) sınırları doğrusal halkalarla tanımlanır.
+`IPolygon`, sınırları doğrusal halkalarla tanımlanmış bir nesnedir.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Dış halkayı alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | İç halkayı indeksine göre alır. |
 | [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Bu geometrinin düzenlenebilir bir kopyasını alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

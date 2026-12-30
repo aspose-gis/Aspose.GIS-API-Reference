@@ -1,46 +1,46 @@
 ---
-title: Class PointLabelPlacement
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.PointLabelPlacement sınıf. Nokta etiketi yerleşimi etiketleri geometri merkezlerinin yakınına yerleştirir.
+title: "Sınıf PointLabelPlacement"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.PointLabelPlacement sınıfı. Nokta etiket yerleştirme, etiketleri geometrilerin merkezlerine yakın konumlandırır"
 type: docs
-weight: 1680
+weight: 4130
 url: /tr/net/aspose.gis.rendering.labelings/pointlabelplacement/
 ---
 ## PointLabelPlacement class
 
-Nokta etiketi yerleşimi, etiketleri geometri merkezlerinin yakınına yerleştirir.
+Nokta etiket yerleşimi, etiketleri geometrilerin merkezlerine yakın konumlandırır.
 
 ```csharp
 public class PointLabelPlacement : LabelPlacement
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PointLabelPlacement](pointlabelplacement/#constructor)() | Yeni örnek oluşturur. |
-| [PointLabelPlacement](pointlabelplacement/#constructor_1)(PointLabelPlacement) | Yeni örnek oluşturur. |
+| [PointLabelPlacement](pointlabelplacement/#constructor)() | Yeni bir örnek oluşturur. |
+| [PointLabelPlacement](pointlabelplacement/#constructor_1)(PointLabelPlacement) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Bir etiketin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir. |
-| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Bir nokta konumundan etiketlerin bağlantı noktasına kadar olan yatay ötelemeyi belirtir. |
-| [Rotation](../../aspose.gis.rendering.labelings/pointlabelplacement/rotation/) { get; set; } | Etiketin dönüşünü derece cinsinden belirtir. |
+| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Nokta konumundan etiketin bağlama noktasına yatay offseti belirtir. |
+| [Rotation](../../aspose.gis.rendering.labelings/pointlabelplacement/rotation/) { get; set; } | Etiketin derece cinsinden dönüşünü belirtir. |
 | [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Bir etiketin hangi tarafının nokta konumuyla dikey olarak hizalanacağını belirtir. |
-| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Bir nokta konumundan etiketlerin bağlantı noktasına dikey ofseti belirtir. |
+| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Nokta konumundan etiketin bağlama noktasına dikey offseti belirtir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Bu örneği klonlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelPlacement](../labelplacement/)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

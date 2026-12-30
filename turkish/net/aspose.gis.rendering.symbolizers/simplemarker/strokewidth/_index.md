@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeWidth
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleMarker mülk. Çizginin genişliğini belirtir.
+title: "SimpleMarker.StrokeWidth"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleMarker özelliği. Çizginin genişliğini belirtir."
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/strokewidth/
@@ -14,17 +14,17 @@ url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/strokewidth/
 public Measurement StrokeWidth { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Değer sıfırdan küçük. |
+| ArgumentOutOfRangeException | Değer sıfırdan küçüktür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

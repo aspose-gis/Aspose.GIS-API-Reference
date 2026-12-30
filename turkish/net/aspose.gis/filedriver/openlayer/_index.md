@@ -1,151 +1,151 @@
 ---
-title: FileDriver.OpenLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: FileDriver yöntem. Okumak için katmanı açar.
+title: "FileDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileDriver yöntemi. Katmanı okuma için açar"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis/filedriver/openlayer/
 ---
 ## OpenLayer(string) {#openlayer_2}
 
-Okumak için katmanı açar.
+Katmanı okumak için açar.
 
 ```csharp
 public VectorLayer OpenLayer(string path)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
+| yol | String | Dosyanın yolu. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../vectorlayer/).
+Bir [`VectorLayer`](../../vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz.[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz. [`CanOpenLayers`](../canopenlayers/)). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-Okumak için katmanı açar.
+Katmanı okumak için açar.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
+| yol | AbstractPath | Dosyanın yolu. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../vectorlayer/).
+Bir [`VectorLayer`](../../vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz.[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz. [`CanOpenLayers`](../canopenlayers/)). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, DriverOptions) {#openlayer_3}
 
-Okumak için katmanı açar.
+Katmanı okumak için açar.
 
 ```csharp
 public VectorLayer OpenLayer(string path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../vectorlayer/).
+Bir [`VectorLayer`](../../vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz.[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz. [`CanOpenLayers`](../canopenlayers/)). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Okumak için katmanı açar.
+Katmanı okumak için açar.
 
 ```csharp
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../../vectorlayer/).
+Bir [`VectorLayer`](../../vectorlayer/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Dosyadan özellik okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Dosyadan özelliği okurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz.[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Sürücü vektör katmanlarını açamıyor (bkz. [`CanOpenLayers`](../canopenlayers/)). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ad alanı [Aspose.Gis](../../filedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

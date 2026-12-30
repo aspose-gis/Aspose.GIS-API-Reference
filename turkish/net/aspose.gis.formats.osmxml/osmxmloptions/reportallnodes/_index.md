@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.ReportAllNodes
-second_title: Aspose.GIS for .NET API Referansı
-description: OsmXmlOptions mülk. Önemli etiketleri olmasa bile tüm düğümleri özellik olarak bildirin.
+title: "OsmXmlOptions.ReportAllNodes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "OsmXmlOptions özelliği. Önemli etiketleri olmasa bile tüm düğümleri özellik olarak raporlar"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.osmxml/osmxmloptions/reportallnodes/
 ---
 ## OsmXmlOptions.ReportAllNodes property
 
-Önemli etiketleri olmasa bile tüm düğümleri özellik olarak bildirin.
+Önemli etiketleri olmasa bile tüm düğümleri özellik olarak raporla.
 
 ```csharp
 public bool ReportAllNodes { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [OsmXmlOptions](../)
-* ad alanı [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

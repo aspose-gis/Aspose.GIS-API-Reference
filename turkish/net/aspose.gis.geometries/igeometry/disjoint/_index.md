@@ -1,48 +1,50 @@
 ---
-title: IGeometry.Disjoint
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin belirli bir geometriden ayrık olup olmadığını belirler.
+title: "IGeometry.Disjoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry metodu. Bu geometrinin belirtilen bir geometriyle ayrık olup olmadığını belirler"
 type: docs
 weight: 180
 url: /tr/net/aspose.gis.geometries/igeometry/disjoint/
 ---
 ## IGeometry.Disjoint method
 
-Bu geometrinin belirli bir geometriden ayrık olup olmadığını belirler.
+Bu geometrinin belirtilen bir geometriden ayrık olup olmadığını belirler.
 
 ```csharp
 public bool Disjoint(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` bu geometri başka bir geometriden "uzaysal olarak ayrık" ise.`false` aksi halde.
+`true` eğer bu geometri başka bir geometriden "spatially disjoint" ise. `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, DE-9IM kesişim matrisi açısından geometrilerin ayrık olup olmadığını test eder. Temel olarak, iki geometrinin ortak noktalarının olmadığını test eder. Bu yöntem şuna eşdeğerdir: DE-9IM. hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın.
+Bu yöntem, geometrilerin DE-9IM kesişim matrisi açısından ayrı olup olmadığını test eder. Temelde, iki geometrinin ortak noktasının olmadığını test eder. Bu yöntem şuna eşdeğerdir:
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
-### Ayrıca bakınız
+DE-9IM hakkında daha fazla ayrıntı için OpenGIS Simple Features Specification'a bakın.
+
+### Ayrıca Bakınız
 
 * method [Intersects](../intersects/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

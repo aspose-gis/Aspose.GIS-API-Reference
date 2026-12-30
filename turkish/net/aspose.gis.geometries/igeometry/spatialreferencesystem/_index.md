@@ -1,24 +1,24 @@
 ---
-title: IGeometry.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry mülk. Bu örneğin SpatialReferenceSystemını alır. Bu özellik şu şekilde olabilirnull  SpatialReferenceSystem bilinmiyorsa.
+title: "IGeometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry özelliği. Bu örneğin SpatialReferenceSystem'ini alır. SpatialReferenceSystem bilinmiyorsa bu özellik null olabilir."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.geometries/igeometry/spatialreferencesystem/
 ---
 ## IGeometry.SpatialReferenceSystem property
 
-Bu örneğin SpatialReferenceSystem'ını alır. Bu özellik şu şekilde olabilir:`null` , SpatialReferenceSystem bilinmiyorsa.
+Bu örneğin SpatialReferenceSystem'ini alır. SpatialReferenceSystem bilinmiyorsa bu özellik `null` olabilir.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

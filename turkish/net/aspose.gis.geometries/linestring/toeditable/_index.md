@@ -1,7 +1,7 @@
 ---
-title: LineString.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "LineString.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 180
 url: /tr/net/aspose.gis.geometries/linestring/toeditable/
@@ -14,14 +14,14 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public LineString ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

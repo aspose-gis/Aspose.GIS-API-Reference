@@ -1,27 +1,27 @@
 ---
-title: IGeometryCollection.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometryCollection mülk. Bu koleksiyondaki geometrilerin sayısını alır.
+title: "IGeometryCollection.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometryCollection özelliği. Bu koleksiyondaki geometri sayısını alır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/igeometrycollection/count/
 ---
 ## IGeometryCollection.Count property
 
-Bu koleksiyondaki geometrilerin sayısını alır.
+Bu koleksiyondaki geometri sayısını alır.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
 Geometrilerin sayısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

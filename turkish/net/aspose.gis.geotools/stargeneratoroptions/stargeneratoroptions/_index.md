@@ -1,23 +1,23 @@
 ---
-title: StarGeneratorOptions.StarGeneratorOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: StarGeneratorOptions inşaatçı. Default_Constructor
+title: "StarGeneratorOptions.StarGeneratorOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "StarGeneratorOptions yapıcı. Varsayılan olarak başlangıç alanlarıyla bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-Default_Constructor
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ```csharp
 public StarGeneratorOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [StarGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

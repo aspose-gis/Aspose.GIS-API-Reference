@@ -1,50 +1,51 @@
 ---
-title: Class FeatureAttribute
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.FeatureAttribute sınıf. Bir öznitelikFeature .
+title: "Sınıf FeatureAttribute"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.FeatureAttribute sınıfı. Bir Özelliğin özniteliği"
 type: docs
-weight: 140
+weight: 1630
 url: /tr/net/aspose.gis/featureattribute/
 ---
 ## FeatureAttribute class
 
-Bir öznitelik[`Feature`](../feature/) .
+Bir [`Feature`](../feature/) özniteliği.
 
 ```csharp
 public class FeatureAttribute
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FeatureAttribute](featureattribute/#constructor)(string, AttributeDataType) | Yeni bir örneğini başlatır.`FeatureAttribute` sınıf. |
-| [FeatureAttribute](featureattribute/#constructor_1)(string, AttributeDataType, bool) | Yeni bir örneğini başlatır.`FeatureAttribute` sınıf. |
+| [FeatureAttribute](featureattribute/#constructor)(string, AttributeDataType) | `FeatureAttribute` sınıfının yeni bir örneğini başlatır. |
+| [FeatureAttribute](featureattribute/#constructor_1)(string, AttributeDataType, bool) | `FeatureAttribute` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [CanBeNull](../../aspose.gis/featureattribute/canbenull/) { get; set; } | Bu örneğin null olup olamayacağını gösteren bir değer alır. |
-| [CanBeUnset](../../aspose.gis/featureattribute/canbeunset/) { get; set; } | Bu öznitelik için değerin atlanıp atlanamayacağını gösteren bir değer alır veya ayarlar. |
-| [DataType](../../aspose.gis/featureattribute/datatype/) { get; set; } | Özniteliğin veri türünü alır. |
-| [DefaultValue](../../aspose.gis/featureattribute/defaultvalue/) { get; set; } | Öznitelik için eksik verileri gösteren bir değer alır veya ayarlar. |
-| [HasCustomDefaultValue](../../aspose.gis/featureattribute/hascustomdefaultvalue/) { get; } | Bu öznitelik için önceden tanımlanmış varsayılan değerin özel bir değerle geçersiz kılınıp kılınmadığını gösteren bir değer alır. |
-| [IsLocked](../../aspose.gis/featureattribute/islocked/) { get; } | Bu özelliğin kilitli olup olmadığını gösteren bir değer alır. |
-| [Name](../../aspose.gis/featureattribute/name/) { get; set; } | Özniteliğin adını alır. |
-| [Precision](../../aspose.gis/featureattribute/precision/) { get; set; } | Depolanacak maksimum ondalık basamak sayısını alır veya ayarlar. |
-| [Width](../../aspose.gis/featureattribute/width/) { get; set; } | Özniteliğin izin verilen maksimum karakter gösterimi genişliğini alır veya ayarlar. |
+| [CanBeNull](../../aspose.gis/featureattribute/canbenull/) { get; set; } | Bu örneğin null olabileceğini gösteren bir değeri alır. |
+| [CanBeUnset](../../aspose.gis/featureattribute/canbeunset/) { get; set; } | Bu öznitelik için değerin atlanıp atlanamayacağını gösteren bir değeri alır veya ayarlar. |
+| [DataType](../../aspose.gis/featureattribute/datatype/) { get; set; } | Öznitelik veri tipini alır. |
+| [DefaultValue](../../aspose.gis/featureattribute/defaultvalue/) { get; set; } | Eksik veriyi gösteren bir değeri öznitelik için alır veya ayarlar. |
+| [HasCustomDefaultValue](../../aspose.gis/featureattribute/hascustomdefaultvalue/) { get; } | Bu öznitelik için önceden tanımlı varsayılan değerin özel bir değerle geçersiz kılınıp kılınmadığını gösteren bir değeri alır. |
+| [IsLocked](../../aspose.gis/featureattribute/islocked/) { get; } | Bu öznitelik kilitli olup olmadığını gösteren bir değeri alır. |
+| [Name](../../aspose.gis/featureattribute/name/) { get; set; } | Öznitelik adını alır. |
+| [Precision](../../aspose.gis/featureattribute/precision/) { get; set; } | Depolanacak azami ondalık basamak sayısını alır veya ayarlar. |
+| [TypeName](../../aspose.gis/featureattribute/typename/) { get; set; } | Özniteliğin tip adı. |
+| [Width](../../aspose.gis/featureattribute/width/) { get; set; } | Özniteliğin karakter temsili için izin verilen azami genişliği alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Lock](../../aspose.gis/featureattribute/lock/)() | Bu özelliği kilitler. |
+| [Lock](../../aspose.gis/featureattribute/lock/)() | Bu özniteliği kilitler. |
 | override [ToString](../../aspose.gis/featureattribute/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

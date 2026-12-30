@@ -1,35 +1,35 @@
 ---
-title: Class XyzTilesDriver
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver sınıf. XYZ döşemeli web haritaları için bir sürücü.
+title: "XyzTilesDriver sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver sınıfı. XYZ döşeli web haritaları için bir sürücü"
 type: docs
-weight: 750
+weight: 2420
 url: /tr/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-XYZ döşemeli web haritaları için bir sürücü.
+XYZ döşeli web haritaları için bir sürücü.
 
 ```csharp
 public class XyzTilesDriver : Driver
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [XyzTilesDriver](xyztilesdriver/)() | Default_Constructor |
+| [XyzTilesDriver](xyztilesdriver/)() | Varsayılan yapıcı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Döşeme setini açar. |
+| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Döşeme kümesini açar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Driver](../../aspose.gis/driver/)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

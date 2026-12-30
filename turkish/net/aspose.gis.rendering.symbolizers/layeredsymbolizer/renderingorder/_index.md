@@ -1,24 +1,24 @@
 ---
-title: LayeredSymbolizer.RenderingOrder
-second_title: Aspose.GIS for .NET API Referansı
-description: LayeredSymbolizer mülk. İşleme sırasını belirler. ByFeatures  özellik için tüm sembolleri işleyin ardından bir sonraki özelliğe geçin.ByLayers  tüm özellikleri sembolleştirici ile işleyin ardından bir sonraki sembolleştiriciye geçin.
+title: "LayeredSymbolizer.RenderingOrder"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LayeredSymbolizer özelliği. İşleme sırasını belirler. ByFeatures  özelliğin tüm sembolizatörlerini işler, ardından bir sonraki özelliğe geçer. ByLayers  sembolizatörle tüm özellikleri işler, ardından bir sonraki sembolizatöre geçer."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/
 ---
 ## LayeredSymbolizer.RenderingOrder property
 
-İşleme sırasını belirler. ByFeatures - özellik için tüm sembolleri işleyin, ardından bir sonraki özelliğe geçin.ByLayers - tüm özellikleri sembolleştirici ile işleyin, ardından bir sonraki sembolleştiriciye geçin.
+Renderleme sırasını belirler. ByFeatures - özellik için tüm sembolleyicileri render eder, ardından bir sonraki özelliğe geçer. ByLayers - sembolleyici ile tüm özellikleri render eder, ardından bir sonraki sembolleyiciye geçer.
 
 ```csharp
 public RenderingOrder RenderingOrder { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

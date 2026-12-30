@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegmentsDistance
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. için mesafeyi belirlerSimplifySegments . varsayılanlar0 .
+title: "DriverOptions.SimplifySegmentsDistance"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. SimplifySegments için mesafeyi belirler. Varsayılan değer 0."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/driveroptions/simplifysegmentsdistance/
 ---
 ## DriverOptions.SimplifySegmentsDistance property
 
-için mesafeyi belirler[`SimplifySegments`](../simplifysegments/) . varsayılanlar`0` .
+[`SimplifySegments`](../simplifysegments/) için mesafeyi belirler. Varsayılan değer `0`.
 
 ```csharp
 public double SimplifySegmentsDistance { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Aşağıdakileri etkilemez[`SimplifySegments`](../simplifysegments/) yanlış.
+[`SimplifySegments`](../simplifysegments/) false olduğunda etkisi yoktur.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

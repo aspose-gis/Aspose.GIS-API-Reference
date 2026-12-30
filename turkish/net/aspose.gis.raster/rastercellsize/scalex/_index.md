@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.ScaleX
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterCellSize mülk. Piksel genişliğinin x ölçeği x bileşenini alır veya ayarlar.
+title: "RasterCellSize.ScaleX"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterCellSize özelliği. Piksel genişliğinin x bileşeni (xscale) alır veya ayarlar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster/rastercellsize/scalex/
 ---
 ## RasterCellSize.ScaleX property
 
-Piksel genişliğinin (x ölçeği) x bileşenini alır veya ayarlar.
+Piksel genişliğinin x bileşenini alır veya ayarlar (x ölçeği).
 
 ```csharp
 public double ScaleX { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterCellSize](../)
-* ad alanı [Aspose.Gis.Raster](../../rastercellsize/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

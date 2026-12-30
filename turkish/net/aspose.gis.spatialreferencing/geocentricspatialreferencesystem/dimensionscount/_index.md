@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystem mülk. Yer merkezli SRS her zaman üç boyutlu olduğundan 3ü döndür.
+title: "GeocentricSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystem özelliği. Geocentric SRS her zaman üç boyutlu olduğu için 3 döndürür"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/dimensionscount/
 ---
 ## GeocentricSpatialReferenceSystem.DimensionsCount property
 
-Yer merkezli SRS her zaman üç boyutlu olduğundan 3'ü döndür.
+Geocentric SRS her zaman üç boyutlu olduğu için 3 döndürür.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

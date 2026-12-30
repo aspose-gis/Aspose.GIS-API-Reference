@@ -1,27 +1,27 @@
 ---
-title: ILinearRing.IsClockwise
-second_title: Aspose.GIS for .NET API Referansı
-description: ILinearRing yöntem. Halkanın saat yönünde sarımı olup olmadığını belirler
+title: "ILinearRing.IsClockwise"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ILinearRing yöntemi. Halkanın saat yönünde sarılıp sarılmadığını belirler"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/ilinearring/isclockwise/
 ---
 ## ILinearRing.IsClockwise method
 
-Halkanın saat yönünde sarımı olup olmadığını belirler
+Halkanın saat yönünde sarılıp sarılmadığını belirler
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` saat yönünde ise; aksi takdirde`false`.
+`true` eğer saat yönündeyse; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../ilinearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

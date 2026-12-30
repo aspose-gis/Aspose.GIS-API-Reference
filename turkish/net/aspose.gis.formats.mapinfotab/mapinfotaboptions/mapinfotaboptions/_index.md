@@ -1,23 +1,23 @@
 ---
-title: MapInfoTabOptions.MapInfoTabOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: MapInfoTabOptions inşaatçı. Yeni örnek oluştur.
+title: "MapInfoTabOptions.MapInfoTabOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapInfoTabOptions yapıcı. Yeni bir örnek oluşturur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
 ---
 ## MapInfoTabOptions constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public MapInfoTabOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapInfoTabOptions](../)
-* ad alanı [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

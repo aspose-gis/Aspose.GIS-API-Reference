@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.CellY
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterExpressionContext mülk. Satır değerini ykoordinatı alır veya ayarlar. Numaralandırma 0dan başlar.
+title: "RasterExpressionContext.CellY"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterExpressionContext özelliği. Satır değeri y koordinatını alır veya ayarlar. Numaralandırma 0'dan başlar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster/rasterexpressioncontext/celly/
@@ -14,10 +14,10 @@ Satır değerini (y-koordinatı) alır veya ayarlar. Numaralandırma 0'dan başl
 public int CellY { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [RasterExpressionContext](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

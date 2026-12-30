@@ -1,32 +1,32 @@
 ---
-title: VerticalSpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem yöntem. Bu SRSnin diğer SRSye eşdeğer olup olmadığını tespit eder. .
+title: "VerticalSpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem yöntemi. Bu SRS'nin diğer SRS ile eşdeğer olup olmadığını belirler."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/isequivalent/
 ---
 ## VerticalSpatialReferenceSystem.IsEquivalent method
 
-Bu SRS'nin diğer SRS'ye eşdeğer olup olmadığını tespit eder. .
+Bu SRS'nin diğer SRS ile eşdeğer olup olmadığını algılar.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Diğer SRS. |
+| diğer | SpatialReferenceSystem | Diğer SRS. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bool değeri, bu SRS'nin diğer SRS'ye eşdeğer olup olmadığını gösterir.
+bool değer, bu SRS'nin diğer SRS ile eşdeğer olup olmadığını gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

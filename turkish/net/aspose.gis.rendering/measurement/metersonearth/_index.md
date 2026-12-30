@@ -1,31 +1,31 @@
 ---
-title: Measurement.MetersOnEarth
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm bu Dünyada metre cinsinden uzunluğu temsil eder.
+title: "Measurement.MetersOnEarth"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Uzunluğu Dünya üzerindeki metre cinsinden temsil eden yeni bir Measurement örneği döndürür."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering/measurement/metersonearth/
 ---
 ## Measurement.MetersOnEarth method
 
-Yeni bir örneğini döndürür`Ölçüm` bu, Dünya'da metre cinsinden uzunluğu temsil eder.
+`Measurement`'in Dünya üzerindeki metre cinsinden uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static Measurement MetersOnEarth(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Metre sayısı. |
+| değer | Double | Metre sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

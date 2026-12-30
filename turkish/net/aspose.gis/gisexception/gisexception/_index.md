@@ -1,64 +1,64 @@
 ---
-title: GisException.GisException
-second_title: Aspose.GIS for .NET API Referansı
-description: GisException inşaatçı. Yeni bir örneğini başlatır.GisException sınıf.
+title: "GisException.GisException"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GisException yapıcı. GisException sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Yeni bir örneğini başlatır.[`GisException`](../) sınıf.
+[`GisException`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GisException()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GisException](../)
-* ad alanı [Aspose.Gis](../../gisexception/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`GisException`](../) sınıf.
+[`GisException`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GisException(string message)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| message | String | Hatayı açıklayan mesaj. |
+| message | String | Hata açıklamasını içeren mesaj. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GisException](../)
-* ad alanı [Aspose.Gis](../../gisexception/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`GisException`](../) sınıf.
+[`GisException`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GisException(string message, Exception inner)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| message | String | Hatayı açıklayan mesaj. |
-| inner | Exception | Geçerli istisnanın nedeni olan istisna. |
+| message | String | Hata açıklamasını içeren mesaj. |
+| inner | İstisna | Geçerli istisnanın nedeni olan istisna. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GisException](../)
-* ad alanı [Aspose.Gis](../../gisexception/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection mülk. Geometrinin türünü alır.
+title: "GeometryCollection.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection özelliği. Geometrinin türünü alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/geometrycollection/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

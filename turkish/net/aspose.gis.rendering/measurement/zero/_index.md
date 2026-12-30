@@ -1,7 +1,7 @@
 ---
-title: Measurement.Zero
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement mülk. Sıfır uzunlukta bir ölçüm.
+title: "Measurement.Zero"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement özelliği. Sıfır uzunlukta bir ölçüm"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering/measurement/zero/
@@ -14,10 +14,10 @@ Sıfır uzunlukta bir ölçüm.
 public static Measurement Zero { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: MultiCurve.Dimension
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiCurve mülk. Bunun topolojik boyutunu alırGeometry .
+title: "MultiCurve.Dimension"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiCurve özelliği. Bu Geometry'nin topolojik boyutunu alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/multicurve/dimension/
 ---
 ## MultiCurve.Dimension property
 
-Bunun topolojik boyutunu alır[`Geometry`](../../geometry/) .
+Bu [`Geometry`](../../geometry/) nesnesinin topolojik boyutunu alır.
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../multicurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

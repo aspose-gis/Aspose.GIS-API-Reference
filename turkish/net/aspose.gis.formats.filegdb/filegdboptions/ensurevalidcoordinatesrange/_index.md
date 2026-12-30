@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.EnsureValidCoordinatesRange
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbOptions mülk. Koordinatların geçerli aralıkta olup olmayacağı.
+title: "FileGdbOptions.EnsureValidCoordinatesRange"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbOptions özelliği. Koordinatların geçerli aralıkta olup olmaması"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesrange/
 ---
 ## FileGdbOptions.EnsureValidCoordinatesRange property
 
-Koordinatların geçerli aralıkta olup olmayacağı.
+Koordinatların geçerli aralıkta olup olmaması.
 
 ```csharp
 public bool EnsureValidCoordinatesRange { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu bir oluşturma seçeneğidir ve okumayı etkilemez. Olarak ayarlanırsa`true` geçerli aralığın dışında değerler ile bir koordinat yazma girişiminde bir istisna atılacaktır. olarak ayarlanırsa`false` bu koordinat sessizce yazılacaktır. Geçerli aralık şu şekilde tanımlanır:[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) . bakın[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) Geçerli aralığın koordinat kesinlik ızgarasından nasıl belirlendiğini okumak için belgeleri. Varsayılan değer:`false` .
+Bu bir oluşturma seçeneğidir ve okuma ve düzenlemeyi etkilemez. `true` olarak ayarlanırsa, geçerli aralığın dışındaki değerlerle bir koordinat yazılmaya çalışıldığında bir istisna fırlatılır. `false` olarak ayarlanırsa, böyle bir koordinat sessizce yazılır. Geçerli aralık, [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) tarafından tanımlanır. Geçerli aralığın koordinat hassasiyet ızgarasından nasıl belirlendiğini okumak için [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) belgesine bakın. Varsayılan değer `false`'dur.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbOptions](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

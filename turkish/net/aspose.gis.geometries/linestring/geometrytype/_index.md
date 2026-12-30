@@ -1,7 +1,7 @@
 ---
-title: LineString.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString mülk. Geometrinin türünü alır.
+title: "LineString.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString özelliği. Geometrinin tipini alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/linestring/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

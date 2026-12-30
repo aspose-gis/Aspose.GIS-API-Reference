@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.Tail
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundSpatialReferenceSystem mülk. Alttaki ikinci SRS.
+title: "CompoundSpatialReferenceSystem.Tail"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundSpatialReferenceSystem özelliği. İkinci temel SRS."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/tail/
 ---
 ## CompoundSpatialReferenceSystem.Tail property
 
-Alttaki ikinci SRS.
+İkinci alt SRS.
 
 ```csharp
 public SpatialReferenceSystem Tail { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

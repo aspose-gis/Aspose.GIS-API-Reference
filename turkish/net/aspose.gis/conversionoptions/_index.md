@@ -1,37 +1,37 @@
 ---
-title: Class ConversionOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.ConversionOptions sınıf. Biçimler arasında veri dönüştürme seçenekleri.
+title: "Class ConversionOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.ConversionOptions class. Veri formatları arasında dönüştürme seçenekleri."
 type: docs
-weight: 50
+weight: 1400
 url: /tr/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
 
-Biçimler arasında veri dönüştürme seçenekleri.
+Verileri formatlar arasında dönüştürmek için seçenekler.
 
 ```csharp
 public class ConversionOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ConversionOptions](conversionoptions/)() | Default_Constructor |
+| [ConversionOptions](conversionoptions/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Nitelikler için özel bir dönüştürücü. Hedef niteliklerini yeniden adlandırmamıza veya hariç tutmamıza izin verir. Değilse`null` kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirmesi beklenir. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Özellikler için özel bir dönüştürücü. Hedef özellikleri yeniden adlandırmamıza veya hariç tutmamıza olanak tanır. `null` değilse, kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirilmesi beklenir. |
 | [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Hedef katman için sürücüye özgü seçenekler. |
 | [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Hedef katmana atanacak uzamsal referans sistemi. |
 | [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Kaynak katman için sürücüye özgü seçenekler. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

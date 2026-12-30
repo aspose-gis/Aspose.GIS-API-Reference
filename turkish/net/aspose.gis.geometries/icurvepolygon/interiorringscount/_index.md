@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS for .NET API Referansı
-description: ICurvePolygon mülk. İç halkaların sayısını alır.
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ICurvePolygon özelliği. İç içe halkaların sayısını alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /tr/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
 İç halkaların sayısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../icurvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

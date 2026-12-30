@@ -1,45 +1,45 @@
 ---
-title: Class LayeredSymbolizer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer sınıf. Diğer birçok sembolleştiriciyi oluşturan bir sembol.
+title: "Sınıf LayeredSymbolizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer sınıfı. Birden fazla diğer sembolleyiciyi render eden bir sembolleyici"
 type: docs
-weight: 1830
+weight: 4280
 url: /tr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ---
 ## LayeredSymbolizer class
 
-Diğer birçok sembolleştiriciyi oluşturan bir sembol.
+Birden fazla diğer sembolizatörü render eden bir sembolizatör.
 
 ```csharp
 public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolizer>
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LayeredSymbolizer](layeredsymbolizer/#constructor)() | Yeni örnek oluşturur. |
-| [LayeredSymbolizer](layeredsymbolizer/#constructor_1)(RenderingOrder) | Yeni örnek oluşturur. |
+| [LayeredSymbolizer](layeredsymbolizer/#constructor)() | Yeni bir örnek oluşturur. |
+| [LayeredSymbolizer](layeredsymbolizer/#constructor_1)(RenderingOrder) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Sembollerin sayısını alır. |
-| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Sembolleştiriciyi belirtilen dizinde alır. |
-| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | İşleme sırasını belirler. ByFeatures - özellik için tüm sembolleri işleyin, ardından bir sonraki özelliğe geçin.ByLayers - tüm özellikleri sembolleştirici ile işleyin, ardından bir sonraki sembolleştiriciye geçin. |
+| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Sembolleyicilerin sayısını alır. |
+| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Belirtilen dizindeki sembolleyiciyi alır. |
+| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Renderleme sırasını belirler. ByFeatures - özellik için tüm sembolleyicileri render eder, ardından bir sonraki özelliğe geçer. ByLayers - sembolleyici ile tüm özellikleri render eder, ardından bir sonraki sembolleyiciye geçer. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Belirtilen sembolleştiriciyi ekler. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür. |
+| [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Belirtilen sembolleyiciyi ekler. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Koleksiyon içinde yineleme yapan bir enumerator döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

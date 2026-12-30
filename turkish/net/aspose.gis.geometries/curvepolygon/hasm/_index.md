@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.HasM
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon mülk. Bu örneğin M koordinatına sahip olup olmadığını gösteren bir değer alır.
+title: "CurvePolygon.HasM"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon özelliği. Bu örneğin M koordinatına sahip olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/curvepolygon/hasm/
@@ -14,14 +14,14 @@ Bu örneğin M koordinatına sahip olup olmadığını gösteren bir değer alı
 public bool HasM { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örneğin M koordinatı varsa; aksi takdirde,`false` .
+`true` eğer bu örnek M koordinatına sahipse; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

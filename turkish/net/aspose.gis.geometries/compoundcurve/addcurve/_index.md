@@ -1,35 +1,35 @@
 ---
-title: CompoundCurve.AddCurve
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve yöntem. Bunun sonuna bir eğri eklerCompoundCurve .
+title: "CompoundCurve.AddCurve"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve yöntemi. Bu CompoundCurve'in sonuna bir eğri ekler."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.geometries/compoundcurve/addcurve/
 ---
 ## CompoundCurve.AddCurve method
 
-Bunun sonuna bir eğri ekler[`CompoundCurve`](../) .
+Bu [`CompoundCurve`](../)'in sonuna bir eğri ekler.
 
 ```csharp
 public void AddCurve(ICurve curve)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| curve | ICurve | Eklenecek eğri. |
+| eğri | ICurve | Eklenecek eğri. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | bağımsız değişken türü[`CompoundCurve`](../) Argüman boş[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometrinin and [`SpatialReferenceSystem`](../spatialreferencesystem/) tartışmanın ikisi de değil`null` ve birbirine eşit değil |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Argüman türü [`CompoundCurve`](../) Argüman bu geometriye ait boş [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) ve argümana ait [`SpatialReferenceSystem`](../spatialreferencesystem/) ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

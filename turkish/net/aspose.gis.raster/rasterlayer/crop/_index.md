@@ -1,72 +1,72 @@
 ---
-title: RasterLayer.Crop
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer yöntem. Bir şekil formu ve bant maskesi kullanarak tarama katmanını kırpar.
+title: "RasterLayer.Crop"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer yöntemi. Şekil formu ve bant maskesi kullanarak raster katmanını kırpar"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-Bir şekil formu (ve bant maskesi) kullanarak tarama katmanını kırpar.
+Raster katmanını bir şekil formu (ve bant maskesi) kullanarak kırpar.
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri şekil formunu temsil ediyordu. |
-| masks | Double[] | Kırpma katmanı için maske |
+| geometri | IGeometry | Geometri, şekil formunu temsil eder. |
+| maskeler | Double[] | Kırpma katmanı için maske |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Kırpılmış tarama katmanı. Hiçbir kavşak bulunamazsa geri döner`null`.
+Kırpılmış raster katmanı. Kesişim bulunamazsa `null` döndürür.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş olamaz. Parametre adı: geometri. |
-| NotSupportedException | Argüman poligon veya yüzeyden farklı olamaz. Parametre adı: geometri. |
+| ArgumentNullException | Argüman null olamaz. Parametre adı: geometry. |
+| NotSupportedException | Argüman çokgen veya yüzeyden farklı olamaz. Parametre adı: geometry. |
 | InvalidOperationException | Orijinal katman başka bir CropRasterLayer olamaz. |
-| [GisException](../../../aspose.gis/gisexception/) | Katman kırpılırken hata oluştu. |
+| [GisException](../../../aspose.gis/gisexception/) | Katmanı kırpma sırasında hata oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Crop(double[]) {#crop_1}
 
-Bir bant maskesi kullanarak tarama katmanını kırpar).
+Raster katmanını bir bant maskesi kullanarak kırpar).
 
 ```csharp
 public RasterLayer Crop(double[] masks)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| masks | Double[] | Kırpma katmanı için maske |
+| maskeler | Double[] | Kırpma katmanı için maske |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Kırpılmış tarama katmanı. Hiçbir kavşak bulunamazsa geri döner`null`.
+Kırpılmış raster katmanı. Kesişim bulunamazsa `null` döndürür.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException |  |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

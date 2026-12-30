@@ -1,7 +1,7 @@
 ---
-title: IPolygon.GetInteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: IPolygon yöntem. İç halkayı indeksine göre alır.
+title: "IPolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IPolygon yöntemi. İç halkayı indeksine göre alır."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/ipolygon/getinteriorring/
@@ -14,19 +14,19 @@ url: /tr/net/aspose.gis.geometries/ipolygon/getinteriorring/
 public ILinearRing GetInteriorRing(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | İçerik. |
+| indeks | Int32 | İndeks. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 İç halka.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../ipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

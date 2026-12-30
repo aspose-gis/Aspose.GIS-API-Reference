@@ -1,27 +1,27 @@
 ---
-title: WebTile.AsPath
-second_title: Aspose.GIS for .NET API Referansı
-description: WebTile yöntem. Döşeme içeriğini bir dosyaya URL veya Yol olarak sunar.
+title: "WebTile.AsPath"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WebTile yöntemi. Döşeme içeriğini bir URL veya dosya yolu olarak sunar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-Döşeme içeriğini bir dosyaya URL veya Yol olarak sunar.
+Karo içeriğini bir URL veya dosya yolu olarak sunar.
 
 ```csharp
 public abstract string AsPath()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bir dosyanın URL'si veya Yolu
+URL veya dosya yolu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [WebTile](../)
-* ad alanı [Aspose.Gis.Raster.Web](../../webtile/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

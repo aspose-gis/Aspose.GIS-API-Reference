@@ -1,43 +1,43 @@
 ---
-title: Class RasterMapLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.RasterMapLayer sınıf. İçinde bir katmanMap bu bir tarama katmanı verisini temsil eder.
+title: "Sınıf RasterMapLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.RasterMapLayer sınıfı. Harita içinde raster katman verisini temsil eden bir katman."
 type: docs
-weight: 1750
+weight: 4200
 url: /tr/net/aspose.gis.rendering/rastermaplayer/
 ---
 ## RasterMapLayer class
 
-İçinde bir katman[`Map`](../map/) bu bir tarama katmanı verisini temsil eder.
+[`Map`](../map/) içinde raster katman verisini temsil eden bir katman.
 
 ```csharp
 public class RasterMapLayer : MapLayer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | Yeni örnek oluşturur. |
+| [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Raster hücrelerini işlemek için kullanılacak renklendirici. |
+| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Raster hücrelerini renderlemek için kullanılacak renkleyici. |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Katmanın opaklığı. |
-| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Bir haritadaki katmanın çarpıtma seçeneklerini belirtir. |
+| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Harita üzerindeki katmanın bükülme seçeneklerini belirtir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Kaynakları bertaraf eder. |
+| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Kaynakları serbest bırakır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapLayer](../maplayer/)
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

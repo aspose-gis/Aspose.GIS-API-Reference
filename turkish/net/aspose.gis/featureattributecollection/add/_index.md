@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttributeCollection yöntem. Koleksiyona bir öznitelik ekler.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttributeCollection yöntemi. Koleksiyona bir öznitelik ekler"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/featureattributecollection/add/
@@ -14,23 +14,23 @@ Koleksiyona bir öznitelik ekler.
 public void Add(FeatureAttribute attribute)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Eklenecek öznitelik. |
+| öznitelik | FeatureAttribute | Eklenecek öznitelik. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik`null`. |
-| InvalidOperationException | Koleksiyon kilitlendi. |
-| ArgumentException | Koleksiyonda aynı ada sahip bir özellik zaten var. |
+| ArgumentNullException | Öznitelik `null` değerindedir. |
+| InvalidOperationException | Koleksiyon kilitlenmiştir. |
+| ArgumentException | Aynı ada sahip bir öznitelik zaten koleksiyonda mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

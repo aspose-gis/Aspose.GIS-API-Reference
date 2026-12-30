@@ -1,30 +1,30 @@
 ---
-title: SpatialReferenceSystem.AsGeocentric
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Dönüştürülmüş bu SRSyi döndürürGeocentricSpatialReferenceSystem . KullanımType dönüşümün mümkün olup olmadığını öğrenmek için.
+title: "SpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'yi GeocentricSpatialReferenceSystem'e dönüştürülmüş olarak döndürür. Dönüşümün mümkün olup olmadığını öğrenmek için Type'ı kullanın"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/
 ---
 ## SpatialReferenceSystem.AsGeocentric property
 
-Dönüştürülmüş bu SRS'yi döndürür[`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/) . Kullanım[`Type`](../type/) dönüşümün mümkün olup olmadığını öğrenmek için.
+Bu SRS'yi [`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/) olarak dönüştürür. Dönüşümün mümkün olup olmadığını öğrenmek için [`Type`](../type/) kullanın.
 
 ```csharp
 public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Dönüşüm mümkün değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

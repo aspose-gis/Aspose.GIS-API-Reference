@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.HorizontalAnchorPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleMarker mülk. İşaretçi şeklinin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir.
+title: "SimpleMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleMarker özelliği. İşaretçi şeklinin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/
@@ -14,11 +14,11 @@ url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

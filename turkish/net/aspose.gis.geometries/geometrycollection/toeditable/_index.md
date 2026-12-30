@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "GeometryCollection.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 210
 url: /tr/net/aspose.gis.geometries/geometrycollection/toeditable/
@@ -14,14 +14,14 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public GeometryCollection ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 
