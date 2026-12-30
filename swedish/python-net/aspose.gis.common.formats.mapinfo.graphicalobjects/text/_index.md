@@ -1,5 +1,5 @@
 ---
-title: "Text klass"
+title: "Text-klass"
 type: docs
 weight: 140
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
@@ -25,7 +25,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| text_string | string | läs/skriv |  |
+| text_string | string | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

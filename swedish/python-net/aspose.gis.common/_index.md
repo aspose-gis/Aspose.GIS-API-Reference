@@ -33,6 +33,6 @@ url: /sv/python-net/aspose.gis.common/
 | [Size](/psd/python-net/aspose.gis.common/size/) |  |
 | [StringOperations](/psd/python-net/aspose.gis.common/stringoperations/) |  |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [Quadrant](/psd/python-net/aspose.gis.common/quadrant/) |  |

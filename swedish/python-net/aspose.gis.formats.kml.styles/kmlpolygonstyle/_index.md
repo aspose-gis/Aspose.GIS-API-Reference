@@ -18,14 +18,14 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [KmlPolygonStyle()](#KmlPolygonStyle__1) | Initierar en ny instans av KmlPolygonStyle klass |
+| [KmlPolygonStyle()](#KmlPolygonStyle__1) | Initierar en ny instans av KmlPolygonStyle-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| färg | System.Drawing.Color | läs/skriv | Anger färgen på det grafiska elementet. Standardvärde . |
+| färg | System.Drawing.Color | r/w | Anger färgen på det grafiska elementet. Standardvärde . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Anger färgläget för det grafiska elementet. Standardvärde: normal. |
-| fill | bool | läs/skriv | Anger om polygonen ska fyllas. Standardvärdet är <see langword=\"true\" />. |
-| outline | bool | läs/skriv | Anger om polygonen ska kontureras. Standardvärdet är <see langword=\"true\" />. |
+| fill | bool | r/w | Anger om polygonen ska fyllas. Standardvärdet är <see langword=\"true\" />. |
+| outline | bool | r/w | Anger om polygonen ska kontureras. Standardvärdet är <see langword=\"true\" />. |
 
 
 ### Constructor: KmlPolygonStyle() {#KmlPolygonStyle__1}
@@ -35,5 +35,5 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
  KmlPolygonStyle() 
 ```
 
-Initierar en ny instans av KmlPolygonStyle klass
+Initierar en ny instans av KmlPolygonStyle-klassen
 

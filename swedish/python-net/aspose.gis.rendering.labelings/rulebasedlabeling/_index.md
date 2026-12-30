@@ -27,7 +27,7 @@ url: /sv/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Lägger till en regel. |
-| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Lägger till en märkning som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel. |
+| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Lägger till en etikettering som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel. |
 
 
 ### Constructor: RuleBasedLabeling() {#RuleBasedLabeling__1}
@@ -61,11 +61,11 @@ Lägger till en regel.
  add_else_rule(labeling) 
 ```
 
-Lägger till en märkning som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
+Lägger till en etikettering som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | En märkning. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | En etikettering. |
 

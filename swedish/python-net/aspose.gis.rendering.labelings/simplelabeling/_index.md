@@ -24,17 +24,17 @@ url: /sv/python-net/aspose.gis.rendering.labelings/simplelabeling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| font_color | System.Drawing.Color | läs/skriv | Bestämmer färgen på texten. |
-| font_family | string | läs/skriv | Typsnittsfamilj att använda för att rendera text. Standardvärdet beror på systemet. |
+| font_color | System.Drawing.Color | r/w | Bestämmer färgen på texten. |
+| font_family | string | r/w | Typsnittsfamilj att använda för att rendera text. Standardvärdet är systemberoende. |
 | font_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Textens storlek. |
 | font_style | [FontStyle](/psd/python-net/aspose.gis.rendering.labelings/fontstyle) | r/w | Stil att tillämpa på text. |
-| halo_color | System.Drawing.Color | läs/skriv | Färgen på halo (kontur) runt texten. |
+| halo_color | System.Drawing.Color | r/w | Färgen på halo (kontur) runt texten. |
 | halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Storleken på halo (kontur) runt texten. |
-| label_attribute | string | r/w | Attributnamn att använda som källa för etiketter. Ignoreras om [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) är angivet.<br/>            Antingen [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) eller [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) måste vara angivet innan rendering;<br/>            InvalidOperationException kastas annars. |
+| label_attribute | string | r/w | Attributnamn att använda som källa för etiketter. Ignoreras om [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) är angivet.<br/>            Antingen [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) eller [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) måste vara angivet före rendering;<br/>            InvalidOperationException kastas annars. |
 | multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Anger renderingsbeteende för multipart-geometrier. Standard är [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
 | null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Hämtar en instans av [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Etikettplacering specificerar hur etiketter placeras relativt till objektets geometrier. |
-| prioritet | int | läs/skriv | Anger prioriteten för denna etikett om den överlappar en annan etikett. Etiketten med lägre prioritet renderas inte.<br/>            Standard är 1000. |
+| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Etikettplacering specificerar hur etiketter placeras relativt till funktionens geometrier. |
+| priority | int | r/w | Anger prioriteten för denna etikett om den överlappar med en annan etikett. Etiketten med lägre prioritet renderas inte.<br/>            Standard är 1000. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -93,6 +93,6 @@ Klonar detta objekt.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | En klon av denna instans. |
+| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | En klon av den här instansen. |
 
 

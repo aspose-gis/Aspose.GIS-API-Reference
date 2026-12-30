@@ -1,5 +1,5 @@
 ---
-title: "Symbol Klass"
+title: "Symbol-klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/

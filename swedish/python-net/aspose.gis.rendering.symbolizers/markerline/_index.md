@@ -24,11 +24,11 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/markerline/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger intervallet mellan markörer längs linjen. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Anger markörsymboliseraren längs linjen. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Anger markörsymbolisatorn längs linjen. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Den [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över rendering av en geometri som den tillämpas på. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger förskjutning från den ursprungliga linjen.<br/>            För ett positivt avstånd kommer förskjutningen att vara på vänster sida av indatalinjen (relativt linjeriktningen).<br/>            För ett negativt avstånd kommer den att vara på höger sida. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger förskjutning från den ursprungliga linjen.<br/>            För positivt avstånd kommer förskjutningen att vara på vänster sida av indatalinjen (relativt linjens riktning).<br/>            För ett negativt avstånd kommer den att vara på höger sida. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger förskjutningen längs linjen för den första markören. |
-| rotate_markers | bool | läs/skriv | Anger om markörer ska roteras längs linjen. |
+| rotate_markers | bool | r/w | Anger om markörer ska roteras längs linjen. |
 
 
 ### Constructor: MarkerLine() {#MarkerLine__1}

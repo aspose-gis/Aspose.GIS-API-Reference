@@ -1,5 +1,5 @@
 ---
-title: "ProjectedCrsEntry klass"
+title: "ProjectedCrsEntry-klass"
 type: docs
 weight: 80
 url: /sv/python-net/aspose.gis.epsg/projectedcrsentry/

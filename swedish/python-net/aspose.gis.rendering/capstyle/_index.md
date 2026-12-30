@@ -14,8 +14,8 @@ Anger hur linjer renderas i sina ändar.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BUTT | Skarp fyrkantig kant. |
 | ROUND | Avrundad kant. |
-| SQUARE | Lätt förlängd fyrkantig kant. |
+| KVADRAT | Lätt utdragen fyrkantig kant. |

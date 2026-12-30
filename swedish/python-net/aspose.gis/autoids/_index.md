@@ -1,11 +1,11 @@
 ---
-title: "AutoIds-enumeration"
+title: "AutoIds uppräkning"
 type: docs
 weight: 4430
 url: /sv/python-net/aspose.gis/autoids/
 ---
 
-Generera ID:n automatiskt.
+Autogenerera ID:n.
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 
@@ -14,8 +14,8 @@ Generera ID:n automatiskt.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| GUID | Generera Guid Ids. |
-| INGEN | Dölj Auto Ids. |
-| NUMMER | Öka nummer-ID:n. |
+| GUID | Generera Guid-ID:n. |
+| INGEN | Dölj automatiska ID:n. |
+| NUMMER | Öka nummer‑ID:n. |

@@ -1,5 +1,5 @@
 ---
-title: "PngWDriver-klass"
+title: "PngWDriver klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.pngw/pngwdriver/

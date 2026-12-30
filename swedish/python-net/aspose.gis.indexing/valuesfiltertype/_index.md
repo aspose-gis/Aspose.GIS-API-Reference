@@ -14,10 +14,10 @@ url: /sv/python-net/aspose.gis.indexing/valuesfiltertype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| EQUAL |  |
-| GREATER |  |
+| LIKADAN |  |
+| STÖRRE |  |
 | GREATER_OR_EQUAL |  |
 | NOT_EQUAL |  |
 | SMALLER |  |

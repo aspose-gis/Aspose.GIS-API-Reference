@@ -1,5 +1,5 @@
 ---
-title: "LineGeometryUtils Klass"
+title: "LineGeometryUtils klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.labeling.line/linegeometryutils/

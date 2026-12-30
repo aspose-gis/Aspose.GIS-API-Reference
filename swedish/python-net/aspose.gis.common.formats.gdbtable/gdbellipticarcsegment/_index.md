@@ -18,27 +18,27 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | Initierar en ny instans av GdbEllipticArcSegment-klassen |
+| [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | Initierar en ny instans av GdbEllipticArcSegment klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| vinkel | double | läs/skriv |  |
-| angle_delta | double | läs/skriv |  |
+| vinkel | double | r/w |  |
+| angle_delta | double | r/w |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| center_from | bool | läs/skriv |  |
-| center_to | bool | läs/skriv |  |
-| is_circular | bool | läs/skriv |  |
-| is_complete | bool | läs/skriv |  |
-| is_counter_clockwise | bool | läs/skriv |  |
-| is_empty | bool | läs/skriv |  |
-| is_line | bool | läs/skriv |  |
-| is_minor | bool | läs/skriv |  |
-| is_point | bool | läs/skriv |  |
-| minor_major_ratio | double | läs/skriv |  |
-| rotation | double | läs/skriv |  |
+| center_from | bool | r/w |  |
+| center_to | bool | r/w |  |
+| is_circular | bool | r/w |  |
+| is_complete | bool | r/w |  |
+| is_counter_clockwise | bool | r/w |  |
+| is_empty | bool | r/w |  |
+| is_line | bool | r/w |  |
+| is_minor | bool | r/w |  |
+| is_point | bool | r/w |  |
+| minor_major_ratio | double | r/w |  |
+| rotation | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| semi_major_radius | double | läs/skriv |  |
-| start_point_index | int | läs/skriv |  |
+| semi_major_radius | double | r/w |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbEllipticArcSegment() {#GdbEllipticArcSegment__1}
@@ -48,5 +48,5 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
  GdbEllipticArcSegment() 
 ```
 
-Initierar en ny instans av GdbEllipticArcSegment-klassen
+Initierar en ny instans av GdbEllipticArcSegment klass
 

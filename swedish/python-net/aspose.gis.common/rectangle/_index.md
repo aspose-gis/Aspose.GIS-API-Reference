@@ -1,5 +1,5 @@
 ---
-title: "Rectangle-klass"
+title: "Rectangle klass"
 type: docs
 weight: 810
 url: /sv/python-net/aspose.gis.common/rectangle/
@@ -22,7 +22,7 @@ url: /sv/python-net/aspose.gis.common/rectangle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| yta | double | r |  |
+| area | double | r |  |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | bottom_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -30,7 +30,7 @@ url: /sv/python-net/aspose.gis.common/rectangle/
 | size | [Size](/psd/python-net/aspose.gis.common/size) | r |    |
 | top_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | top_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| bredd | double | r |  |
+| width | double | r |  |
 | x | double | r |  |
 | y | double | r |  |
 
@@ -75,6 +75,6 @@ Initierar en ny instans av Rectangle-klassen
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| bredd | double |  |
+| width | double |  |
 | höjd | double |  |
 

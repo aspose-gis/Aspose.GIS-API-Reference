@@ -1,5 +1,5 @@
 ---
-title: "WkbType-enumeration"
+title: "WkbType enumeration"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.common.formats.wkb/wkbtype/
@@ -14,7 +14,7 @@ url: /sv/python-net/aspose.gis.common.formats.wkb/wkbtype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CIRCULAR_STRING |  |
 | COMPOUND_CURVE |  |
@@ -23,10 +23,10 @@ url: /sv/python-net/aspose.gis.common.formats.wkb/wkbtype/
 | LINE_STRING |  |
 | MULTI_CURVE |  |
 | MULTI_LINE_STRING |  |
-| FLER_PUNKT |  |
+| MULTI_POINT |  |
 | MULTI_POLYGON |  |
 | MULTI_SURFACE |  |
-| PUNKT |  |
+| POINT |  |
 | POLYGON |  |
 | POLYHEDRAL_SURFACE |  |
 | TIN |  |

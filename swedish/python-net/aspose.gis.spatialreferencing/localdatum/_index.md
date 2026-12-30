@@ -23,7 +23,7 @@ url: /sv/python-net/aspose.gis.spatialreferencing/localdatum/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | datum_type | int | r | Ett heltal som indikerar den mätmetod som har använts. |
-| epsg_code | int | r | Om detta objekts identifierare är en EPSG‑identifierare – returnera dess kod. Annars – returnera -1. |
+| epsg_code | int | r | Om detta objekts identifierare är en EPSG-identifierare - returnera dess kod. Annars - returnera -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifierare för detta identifierbara objekt. |
 | namn | string | r | Namn på detta objekt. |
 

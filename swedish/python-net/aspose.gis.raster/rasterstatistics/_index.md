@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.raster/rasterstatistics/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| antal | Nullable<double> | r | Antal celler eller pixlar som räknas för sammanfattningsstatistiken. |
+| antal | Nullable<double> | r | Antal celler eller pixlar som räknas för sammanfattande statistik. |
 | max | Nullable<double> | r | Maximalt värde för räknade celler eller pixelvärden. |
 | medelvärde | Nullable<double> | r | Aritmetiskt medelvärde för alla räknade celler eller pixelvärden. |
 | min | Nullable<double> | r | Minimalt värde för räknade celler eller pixelvärden. |

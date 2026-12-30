@@ -5,7 +5,7 @@ weight: 150
 url: /sv/python-net/aspose.gis.formats.kml.styles/kmlitemtypes/
 ---
 
-Anger hur ett kml:Feature och dess innehåll ska visas som objekt i en listvy.
+Anger hur en kml:Feature och dess innehåll ska visas som objekt i en listvy.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -14,7 +14,7 @@ Anger hur ett kml:Feature och dess innehåll ska visas som objekt i en listvy.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CHECK | Synligheten är knuten till objektets kryssruta |
 | CHECK_HIDE_CHILDREN | Använd en normal kryssruta för synlighet men visa inte objektets barn i listvyn. |

@@ -1,5 +1,5 @@
 ---
-title: "Klassen WayLayerGenerator"
+title: "WayLayerGenerator-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
@@ -90,8 +90,8 @@ Hitta vägen från startpunkt till mål
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | startpunkten |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | mål Point |
-| radie | double | radien att leta efter |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | målpunkten |
+| radie | double | radien att söka efter |
 
 **Returns**
 

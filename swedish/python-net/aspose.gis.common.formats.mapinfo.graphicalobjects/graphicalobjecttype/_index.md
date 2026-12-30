@@ -1,5 +1,5 @@
 ---
-title: "GraphicalObjectType-enumeration"
+title: "GraphicalObjectType enumeration"
 type: docs
 weight: 150
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/
@@ -14,17 +14,17 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | ARC |  |
-| ELIPSE |  |
-| GRAFISK_SAMLING |  |
-| LINJE |  |
-| FLER_PUNKT |  |
+| ELLIPSE |  |
+| GRAPHICAL_COLLECTION |  |
+| LINE |  |
+| MULTI_POINT |  |
 | INGEN |  |
-| PUNKT |  |
-| POLYLINJE |  |
-| REKTANGEL |  |
+| POINT |  |
+| POLYLINE |  |
+| RECTANGLE |  |
 | REGION |  |
-| AVRUNDA_REKTANGEL |  |
+| ROUNDED_RECTANGLE |  |
 | TEXT |  |

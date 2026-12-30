@@ -1,5 +1,5 @@
 ---
-title: "RenderingOrder-uppräkning"
+title: "RenderingOrder enumeration"
 type: docs
 weight: 170
 url: /sv/python-net/aspose.gis.rendering.symbolizers/renderingorder/
@@ -14,7 +14,7 @@ Bestämmer renderingsordningen.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| BY_FEATURES | Rita objekt med alla symboliserare, fortsätt sedan till nästa objekt. |
-| BY_LAYERS | Rita alla objekt med en symboliserare, fortsätt sedan med att rita objekt till nästa symboliserare. |
+| BY_FEATURES | Rita ut feature med alla symboliserare, fortsätt sedan till nästa feature. |
+| BY_LAYERS | Rita ut alla features med en symboliserare, fortsätt sedan med att rita features till nästa symboliserare. |

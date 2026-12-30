@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine Klass"
+title: "MeasuredLine-klass"
 type: docs
 weight: 60
 url: /sv/python-net/aspose.gis.labeling.line/measuredline/
@@ -16,13 +16,13 @@ url: /sv/python-net/aspose.gis.labeling.line/measuredline/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MeasuredLine(line)](#MeasuredLine_line_1) | Initierar en ny instans av MeasuredLine klass |
+| [MeasuredLine(line)](#MeasuredLine_line_1) | Initierar en ny instans av klassen MeasuredLine |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | distance_to_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | is_closed | bool | r |  |
-| linje | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
+| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
 | middle_of_line | double | r |  |
 | segment_lengths | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | total_line_length | double | r |  |
@@ -40,13 +40,13 @@ url: /sv/python-net/aspose.gis.labeling.line/measuredline/
  MeasuredLine(line) 
 ```
 
-Initierar en ny instans av MeasuredLine klass
+Initierar en ny instans av klassen MeasuredLine
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| linje | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
+| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
 
 ### Method: get_point_by_distance(distance_along_line) {#get_point_by_distance_distance_along_line_1}
 

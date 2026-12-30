@@ -13,4 +13,4 @@ url: /sv/python-net/aspose.gis.formats.xyztile/
 | :- | :- |
 | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) | En anslutning för XyzTiles-formatet. |
 | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | En XyzTiles ger åtkomst till [XyzTile](/psd/python-net/aspose.gis.formats.xyztile/xyztile/) objekt. |
-| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | En drivrutin för XYZ-kaklade webbkartor. |
+| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | En drivrutin för XYZ-tilldelade webbkartor. |

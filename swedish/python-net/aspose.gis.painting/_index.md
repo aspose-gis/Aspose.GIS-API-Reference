@@ -32,7 +32,7 @@ url: /sv/python-net/aspose.gis.painting/
 | [SystemDrawingPaintEngine](/psd/python-net/aspose.gis.painting/systemdrawingpaintengine/) |  |
 | [SystemDrawingTextureBrush](/psd/python-net/aspose.gis.painting/systemdrawingtexturebrush/) |  |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle/) |  |
 | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle/) |  |

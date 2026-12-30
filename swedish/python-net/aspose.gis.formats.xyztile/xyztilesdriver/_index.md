@@ -1,5 +1,5 @@
 ---
-title: "XyzTilesDriver-klass"
+title: "XyzTilesDriver klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -18,11 +18,11 @@ url: /sv/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | Initierar en ny instans av XyzTilesDriver‑klassen |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | Initierar en ny instans av XyzTilesDriver-klassen |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [open_layer(connection)](#open_layer_connection_1) | Öppnar tile‑uppsättningen. |
+| [open_layer(connection)](#open_layer_connection_1) | Öppnar tilesuppsättningen. |
 
 
 ### Constructor: XyzTilesDriver() {#XyzTilesDriver__1}
@@ -32,7 +32,7 @@ url: /sv/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-Initierar en ny instans av XyzTilesDriver‑klassen
+Initierar en ny instans av XyzTilesDriver-klassen
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -41,7 +41,7 @@ Initierar en ny instans av XyzTilesDriver‑klassen
  open_layer(connection) 
 ```
 
-Öppnar tile‑uppsättningen.
+Öppnar tilesuppsättningen.
 
 **Parameters:**
 

@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Enhet som används för vinkelvärden i detta SRS och för vinkelparametrar av [ProjectedSpatialReferenceSystem.projection](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/).<br/>            Matchar vinkelenhet av [ProjectedSpatialReferenceSystem.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/). |
+| angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Enhet som används för vinkelvärden i detta SRS och för vinkelparametrar av [ProjectedSpatialReferenceSystem.projection](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/).<br/>            Matchar vinkelenhet för [ProjectedSpatialReferenceSystem.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/). |
 | as_compound | [CompoundSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem) | r | Returnerar detta SRS konverterat till [CompoundSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/).<br/>            Använd [SpatialReferenceSystem.is_compound](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) för att ta reda på om konvertering är möjlig. |
 | as_geocentric | [GeocentricSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem) | r | Returnerar detta SRS konverterat till [GeocentricSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/).<br/>            Använd [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) för att ta reda på om konvertering är möjlig. |
 | as_geographic | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Returnerar detta SRS konverterat till [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/).<br/>            Använd [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) för att ta reda på om konvertering är möjlig. |
@@ -26,26 +26,26 @@ url: /sv/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 | as_projected | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Returnera detta. |
 | as_vertical | [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem) | r | Returnerar detta SRS konverterat till [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/).<br/>            Använd [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) för att ta reda på om konvertering är möjlig. |
 | axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r | Ordning av axlar i detta SRS.<br/>            Om detta SRS inte är giltigt och har felaktiga axelriktningar, returneras [ProjectedAxisesOrder.INVALID](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
-| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Geografiskt SRS till vilket [ProjectedSpatialReferenceSystem.projection](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/) tillämpades för att få detta SRS. |
-| dimensions_count | int | r | Returnerar antalet dimensioner i detta SRS. För projicerat SRS kan detta vara:<br/>            två - om detta är ett enkelt projicerat SRS.<br/>            tre - om detta är ett sammansatt SRS, som består av ett enkelt, tvådimensionellt, projicerat SRS och ett vertikalt SRS, som lägger till en tredje dimension. |
-| epsg_code | int | r | Om detta objekts identifierare är en EPSG‑identifierare – returnera dess kod. Annars – returnera -1. |
+| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Geografiskt SRS till vilket [ProjectedSpatialReferenceSystem.projection](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/) tillämpades för att erhålla detta SRS. |
+| dimensions_count | int | r | Returnerar dimensionsantal i detta SRS. För projicerade SRS kan detta vara:<br/>            två - om detta är ett enkelt projicerat SRS.<br/>            tre - om detta är ett sammansatt SRS, som består av ett enkelt, tvådimensionellt, projicerat SRS och ett vertikalt SRS, som lägger till en tredje dimension. |
+| epsg_code | int | r | Om detta objekts identifierare är en EPSG-identifierare - returnera dess kod. Annars - returnera -1. |
 | etrs89 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | ETRS 89 (EPSG:4258) rumsligt referenssystem. |
 | etrs_89_lambert_azimuthal_equal_area [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / ETRS Lambert Azimutal Likarea (EPSG:3035) rumsligt referenssystem. |
-| etrs_89_lambert_conformal_conic [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / Lambert Conformal Conic (EPSG:3034) rumsligt referenssystem. |
-| geographic_datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Returnerar geografiskt datum för detta SRS. |
+| etrs_89_lambert_conformal_conic [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / Lambert Konform Konisk (EPSG:3034) rumsligt referenssystem. |
+| geographic_datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Returnerar geografisk datum för detta SRS. |
 | has_geographic_datum | bool | r | Returnerar true, eftersom projicerade SRS alltid har en primär meridian. |
 | has_prime_meridian | bool | r | Returnerar true, eftersom projicerade SRS alltid har en primär meridian. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifierare för detta identifierbara objekt. |
-| is_compound | bool | r | Returnerar om detta SRS är sammansatt (en union av två SRS).<br/>            Följande kombinationer av SRS i ett sammansatt SRS anses vara giltiga:<br/>            Geographic SRS + Vertical SRS, i detta fall blir typen av sammansatt SRS [SpatialReferenceSystemType.GEOGRAPHIC](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/).<br/>            Projected SRS + Vertical SRS, i detta fall blir typen av sammansatt SRS [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/).<br/>            Om kombinationen av SRS skiljer sig, blir typen av sammansatt SRS [SpatialReferenceSystemType.UNKNOWN](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/). |
-| is_single | bool | r | Returnerar om detta SRS är enkelt (inte en union av två SRS). |
-| is_valid | bool | r | Samma som <see cref="M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)" />, men returnerar inte felmeddelande. |
-| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Enhet som används för linjära dimensioner i detta SRS och för linjära parametrar för [ProjectedSpatialReferenceSystem.projection](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/). |
+| is_compound | bool | r | Returnerar huruvida detta SRS är sammansatt (en union av två SRS).<br/>            Följande kombinationer av SRS i ett sammansatt SRS anses vara giltiga:<br/>            Geographic SRS + Vertical SRS, i så fall blir typen av sammansatt SRS [SpatialReferenceSystemType.GEOGRAPHIC](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/).<br/>            Projected SRS + Vertical SRS, i så fall blir typen av sammansatt SRS [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/).<br/>            Om kombinationen av SRS:er skiljer sig, blir typen av sammansatt SRS [SpatialReferenceSystemType.UNKNOWN](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/). |
+| is_single | bool | r | Returnerar huruvida detta SRS är enkelt (inte en union av två SRS). |
+| is_valid | bool | r | Samma som <see cref=\"M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)\" />, men returnerar inte felmeddelande. |
+| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Enhet som används för linjära dimensioner i detta SRS och för linjära parametrar av [ProjectedSpatialReferenceSystem.projection](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/). |
 | nad83 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | NAD 83 (EPSG:4269) rumsligt referenssystem. |
 | namn | string | r | Namn på detta objekt. |
 | osgb36 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | OSGB 36 (EPSG:4277) rumsligt referenssystem. |
 | osgb_36_british_national_grid [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | OSGB 36 / British National Grid (EPSG:27700) rumsligt referenssystem. |
-| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Returnerar primär meridian för detta SRS. |
-| projection | [Projection](/psd/python-net/aspose.gis.spatialreferencing/projection) | r | Projektion som tillämpades på [ProjectedSpatialReferenceSystem.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/) för att få detta SRS. |
+| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Returnerar primärmeridianen för detta SRS. |
+| projection | [Projection](/psd/python-net/aspose.gis.spatialreferencing/projection) | r | Projektion som tillämpades på [ProjectedSpatialReferenceSystem.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/) för att erhålla detta SRS. |
 | type | [SpatialReferenceSystemType](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype) | r | Returnerar [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/). |
 | web_mercator [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Web Mercator (EPSG:3857) rumsligt referenssystem. |
 | wgs72 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | WGS 72 (EPSG:4322) rumsligt referenssystem. |
@@ -56,15 +56,15 @@ url: /sv/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 | [create_compound(name, head, tail, identifier)](#create_compound_name_head_tail_identifier_1) | Skapa sammansatt SRS. |
 | [create_from_epsg(epsg)](#create_from_epsg_epsg_2) | Skapa ett rumsligt referenssystem baserat på den angivna EPSG-koden. |
 | [create_from_wkt(wkt)](#create_from_wkt_wkt_3) | Skapar ett nytt <c>SpatialReferenceSystem</c> baserat på en WKT (Well-Known Text)-sträng. |
-| [create_geocentric(parameters, identifier)](#create_geocentric_parameters_identifier_4) | Skapa geocentrisk SRS från anpassade parametrar. |
-| [create_geographic(parameters, identifier)](#create_geographic_parameters_identifier_5) | Skapa geografisk SRS från anpassade parametrar. |
+| [create_geocentric(parameters, identifier)](#create_geocentric_parameters_identifier_4) | Skapa geocentriskt SRS från anpassade parametrar. |
+| [create_geographic(parameters, identifier)](#create_geographic_parameters_identifier_5) | Skapa geografiskt SRS från anpassade parametrar. |
 | [create_local(name, datum, unit, axises, identifier)](#create_local_name_datum_unit_axises_identifier_6) | Skapa lokalt Spatial Reference System. |
-| [create_projected(parameters, identifier)](#create_projected_parameters_identifier_7) | Skapa projicerad SRS från anpassade parametrar. |
+| [create_projected(parameters, identifier)](#create_projected_parameters_identifier_7) | Skapa projicerat SRS från anpassade parametrar. |
 | [create_transformation_to(target_srs)](#create_transformation_to_target_srs_8) | Skapar en transformation från detta <c>SpatialReferenceSystem</c> till ett annat <c>SpatialReferenceSystem</c>. |
-| [create_vertical(name, vertical_datum, vertical_unit, vertical_axis, identifier)](#create_vertical_name_vertical_datum_vertical_unit_vertical_axis_identifier_9) | Skapa vertikal SRS. |
-| [export_to_wkt()](#export_to_wkt__10) | Returnerar representation av detta SRS som en WKT-sträng.<br/>            Resultat‑WKT‑strängen kommer att följa OGC 01-009-specifikationen, vanligtvis benämnd "WKT1". |
+| [create_vertical(name, vertical_datum, vertical_unit, vertical_axis, identifier)](#create_vertical_name_vertical_datum_vertical_unit_vertical_axis_identifier_9) | Skapa vertikalt SRS. |
+| [export_to_wkt()](#export_to_wkt__10) | Returnerar en representation av detta SRS som WKT-sträng.<br/>            Resultat‑WKT‑strängen kommer att följa OGC 01-009-specifikationen, vanligtvis benämnd \"WKT1\". |
 | [get_axis(dimension)](#get_axis_dimension_11) | Hämta [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis/) som beskriver dimensionen. |
-| [get_unit(dimension)](#get_unit_dimension_12) | Hämta [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) för dimensionen. |
+| [get_unit(dimension)](#get_unit_dimension_12) | Hämta [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) för dimension. |
 | [is_equivalent(other)](#is_equivalent_other_13) | Detekterar om detta SRS är ekvivalent med ett annat SRS. [SpatialReferenceSystem.is_equivalent(srs1, srs2)](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/). |
 | [is_equivalent(srs1, srs2)](#is_equivalent_srs1_srs2_14) | Bestämmer om två SRS är ekvivalenta.<br/>            Samma koordinater för ekvivalenta SRS motsvarar samma plats på jorden.<br/>            Vissa parametrar för ekvivalenta SRS kan vara olika, till exempel [IdentifiableObject.name](/psd/python-net/aspose.gis.spatialreferencing/identifiableobject/). |
 | [try_create_from_epsg(epsg, value)](#try_create_from_epsg_epsg_value_15) | Skapa ett rumsligt referenssystem baserat på den angivna EPSG-koden. |
@@ -87,9 +87,9 @@ Skapa sammansatt SRS.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | namn | string | Namn på nytt SRS. |
-| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Huvud-SRS för nytt SRS. |
-| tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Svans-SRS för nytt SRS. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifieraren och SRS‑parametrarna. |
+| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Huvud‑SRS för nytt SRS. |
+| tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Svans‑SRS för nytt SRS. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 **Returns**
 
@@ -111,13 +111,13 @@ Skapa ett rumsligt referenssystem baserat på den angivna EPSG-koden.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| epsg | int | EPSG-kod för det rumsliga referenssystemet. |
+| epsg | int | EPSG‑kod för det rumsliga referenssystemet. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Ett nytt rumsligt referenssystem med den angivna EPSG-koden. |
+| [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Ett nytt rumsligt referenssystem med den angivna EPSG‑koden. |
 
 
 ### Method: create_from_wkt(wkt)  [static] {#create_from_wkt_wkt_3}
@@ -133,13 +133,13 @@ Skapar ett nytt <c>SpatialReferenceSystem</c> baserat på en WKT (Well-Known Tex
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| wkt | string | WKT-sträng. |
+| wkt | string | WKT‑sträng. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Ny <c>SpatialReferenceSystem</c>. |
+| [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Nytt <c>SpatialReferenceSystem</c>. |
 
 
 ### Method: create_geocentric(parameters, identifier)  [static] {#create_geocentric_parameters_identifier_4}
@@ -149,14 +149,14 @@ Skapar ett nytt <c>SpatialReferenceSystem</c> baserat på en WKT (Well-Known Tex
  create_geocentric(parameters, identifier) 
 ```
 
-Skapa geocentrisk SRS från anpassade parametrar.
+Skapa geocentriskt SRS från anpassade parametrar.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | parameters | [GeocentricSpatialReferenceSystemParameters](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters) | Parametrar att skapa från. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifieraren och SRS‑parametrarna. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 **Returns**
 
@@ -172,14 +172,14 @@ Skapa geocentrisk SRS från anpassade parametrar.
  create_geographic(parameters, identifier) 
 ```
 
-Skapa geografisk SRS från anpassade parametrar.
+Skapa geografiskt SRS från anpassade parametrar.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | parameters | [GeographicSpatialReferenceSystemParameters](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters) | Parametrar att skapa från. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifieraren och SRS‑parametrarna. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 **Returns**
 
@@ -201,17 +201,17 @@ Skapa lokalt Spatial Reference System.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namn på det rumsliga referenssystemet. |
+| namn | string | Namn på Spatial Reference System. |
 | datum | [LocalDatum](/psd/python-net/aspose.gis.spatialreferencing/localdatum) | Datum som ska användas i SRS. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Enhet som ska användas i SRS. |
-| axlar | System.Collections.Generic.ICollection<Axis> | Axlar som ska användas i SRS. Måste vara icke tom. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifieraren och SRS‑parametrarna. |
+| axlar | System.Collections.Generic.ICollection<Axis> | Axlar som ska användas i SRS. Måste vara icke‑tom. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | Nytt lokalt rumsligt referenssystem. |
+| [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | Nytt lokalt Spatial Reference System. |
 
 
 ### Method: create_projected(parameters, identifier)  [static] {#create_projected_parameters_identifier_7}
@@ -221,14 +221,14 @@ Skapa lokalt Spatial Reference System.
  create_projected(parameters, identifier) 
 ```
 
-Skapa projicerad SRS från anpassade parametrar.
+Skapa projicerat SRS från anpassade parametrar.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | parameters | [ProjectedSpatialReferenceSystemParameters](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters) | Parametrar att skapa från. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifieraren och SRS‑parametrarna. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 **Returns**
 
@@ -256,7 +256,7 @@ Skapar en transformation från detta <c>SpatialReferenceSystem</c> till ett anna
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SpatialReferenceSystemTransformation](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | Transformation från detta <c>SpatialReferenceSystem</c> till ett annat <c>SpatialReferenceSystem</c>. |
+| [SpatialReferenceSystemTransformation](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | Transformation från detta <c>SpatialReferenceSystem</c> till en annan <c>SpatialReferenceSystem</c>. |
 
 
 ### Method: create_vertical(name, vertical_datum, vertical_unit, vertical_axis, identifier)  [static] {#create_vertical_name_vertical_datum_vertical_unit_vertical_axis_identifier_9}
@@ -266,7 +266,7 @@ Skapar en transformation från detta <c>SpatialReferenceSystem</c> till ett anna
  create_vertical(name, vertical_datum, vertical_unit, vertical_axis, identifier) 
 ```
 
-Skapa vertikal SRS.
+Skapa vertikalt SRS.
 
 **Parameters:**
 
@@ -274,15 +274,15 @@ Skapa vertikal SRS.
 | :- | :- | :- |
 | namn | string | Namn på SRS. Om <see langword="null" />. |
 | vertical_datum | [VerticalDatum](/psd/python-net/aspose.gis.spatialreferencing/verticaldatum) | Datum som ska användas i SRS. |
-| vertical_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Enhet som ska användas i SRS. Om <see langword="null" />, [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/) kommer att användas. |
-| vertical_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | Axel med "upp" eller "ned"-riktning, som ska användas i SRS. Om <see langword="null" />, en axel med uppåtriktning kommer att användas. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifieraren och SRS‑parametrarna. |
+| vertical_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Enhet som ska användas i SRS. Om <see langword="null" />, kommer [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/) att användas. |
+| vertical_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | Axel med "upp" eller "ned"-riktning, som ska användas i SRS. Om <see langword="null" />, kommer en axel med upp-riktning att användas. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare som kommer att bifogas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS‑parametrar.<br/>            Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem) | Nytt vertikalt SRS. |
+| [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem) | Ny vertikal SRS. |
 
 
 ### Method: export_to_wkt() {#export_to_wkt__10}
@@ -292,7 +292,7 @@ Skapa vertikal SRS.
  export_to_wkt() 
 ```
 
-Returnerar representation av detta SRS som en WKT-sträng.<br/>            Resultat‑WKT‑strängen kommer att följa OGC 01-009-specifikationen, vanligtvis benämnd "WKT1".
+Returnerar en representation av detta SRS som WKT-sträng.<br/>            Resultat‑WKT‑strängen kommer att följa OGC 01-009-specifikationen, vanligtvis benämnd \"WKT1\".
 
 **Returns**
 
@@ -330,7 +330,7 @@ Hämta [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis/) som beskriver
  get_unit(dimension) 
 ```
 
-Hämta [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) för dimensionen.
+Hämta [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) för dimension.
 
 **Parameters:**
 
@@ -342,7 +342,7 @@ Hämta [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) för dimensio
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Enhet för dimension. |
+| [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Enhet för dimensionen. |
 
 
 ### Method: is_equivalent(other) {#is_equivalent_other_13}
@@ -364,7 +364,7 @@ Detekterar om detta SRS är ekvivalent med ett annat SRS. [SpatialReferenceSyste
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | bool‑värde som anger om denna SRS är ekvivalent med annan SRS. |
+| bool | bool-värde som indikerar om detta SRS är ekvivalent med annan SRS. |
 
 
 ### Method: is_equivalent(srs1, srs2)  [static] {#is_equivalent_srs1_srs2_14}
@@ -387,7 +387,7 @@ Bestämmer om två SRS är ekvivalenta.<br/>            Samma koordinater för e
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | bool‑värde som anger om två SRS är ekvivalenta. |
+| bool | bool-värde som indikerar om två SRS är ekvivalenta. |
 
 
 ### Method: try_create_from_epsg(epsg, value)  [static] {#try_create_from_epsg_epsg_value_15}
@@ -403,14 +403,14 @@ Skapa ett rumsligt referenssystem baserat på den angivna EPSG-koden.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| epsg | int | EPSG-kod för det rumsliga referenssystemet. |
-| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | När den här metoden returnerar <see langword=\"true\" />, innehåller den en SRS med den angivna EPSG‑koden; annars,<br/>            innehåller <see langword=\"null\" />. |
+| epsg | int | EPSG‑kod för det rumsliga referenssystemet. |
+| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | När den här metoden returnerar <see langword="true" />, innehåller den ett SRS med den angivna EPSG-koden; annars,<br/>            innehåller den <see langword="null" />. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om den angivna EPSG‑koden är känd och SRS skapades; <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om den angivna EPSG-koden är känd och SRS skapades; <see langword="false" /> annars. |
 
 
 ### Method: try_create_from_wkt(wkt, value)  [static] {#try_create_from_wkt_wkt_value_16}
@@ -426,14 +426,14 @@ Skapar ett nytt <c>SpatialReferenceSystem</c> baserat på en WKT (Well-Known Tex
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| wkt | string | WKT-sträng. |
-| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | När den här metoden returnerar <see langword=\"true\" />, innehåller den en SRS skapad från WKT; annars,<br/>            innehåller <see langword=\"null\" />. |
+| wkt | string | WKT‑sträng. |
+| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | När den här metoden returnerar <see langword="true" />, innehåller den ett SRS skapat från WKT; annars,<br/>            innehåller den <see langword="null" />. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om SRS skapades framgångsrikt; <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om SRS skapades framgångsrikt; <see langword="false" /> annars. |
 
 
 ### Method: try_create_transformation_to(target_srs, value) {#try_create_transformation_to_target_srs_value_17}
@@ -450,13 +450,13 @@ Skapar en transformation från detta <c>SpatialReferenceSystem</c> till ett anna
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | En annan <c>SpatialReferenceSystem</c>. |
-| value | [SpatialReferenceSystemTransformation[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | När den här metoden returnerar <see langword=\"true\" />, innehåller den en transformation; annars innehåller <see langword=\"null\" />. |
+| value | [SpatialReferenceSystemTransformation[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | När den här metoden returnerar <see langword="true" />, innehåller den en transformation; annars innehåller den <see langword="null" />. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | Transformation från detta <c>SpatialReferenceSystem</c> till ett annat <c>SpatialReferenceSystem</c>. |
+| bool | Transformation från detta <c>SpatialReferenceSystem</c> till en annan <c>SpatialReferenceSystem</c>. |
 
 
 ### Method: validate(error_message) {#validate_error_message_18}
@@ -472,12 +472,12 @@ Bestäm om detta SRS är giltigt.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| error_message | Sträng | Om metoden returnerar <see langword=\"false\" />, är detta beskrivningen av ogiltigheten. |
+| felmeddelande | Sträng | Om metoden returnerar <see langword="false" />, är detta beskrivning av ogiltigheten. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om SRS är giltig, <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om SRS är giltigt, <see langword="false" /> annars. |
 
 

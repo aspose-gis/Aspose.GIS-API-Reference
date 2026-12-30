@@ -14,8 +14,8 @@ Topologisk dimension av en [Geometry](/psd/python-net/aspose.gis.geometries/geom
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| LINJE | 1-dimensionell (en linje). |
-| PUNKT | 0-dimensionell (en punkt). |
+| LINE | 1-dimensionell (en linje). |
+| POINT | 0-dimensionell (en punkt). |
 | YTA | 2-dimensionell (en yta). |

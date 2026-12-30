@@ -1,5 +1,5 @@
 ---
-title: "Brush Klass"
+title: "Brush-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.styling/brush/

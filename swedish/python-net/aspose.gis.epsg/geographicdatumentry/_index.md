@@ -1,5 +1,5 @@
 ---
-title: "GeographicDatumEntry Klass"
+title: "GeographicDatumEntry klass"
 type: docs
 weight: 60
 url: /sv/python-net/aspose.gis.epsg/geographicdatumentry/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.epsg/geographicdatumentry/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GeographicDatumEntry()](#GeographicDatumEntry__1) | Initierar en ny instans av GeographicDatumEntry-klass |
+| [GeographicDatumEntry()](#GeographicDatumEntry__1) | Initierar en ny instans av klassen GeographicDatumEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /sv/python-net/aspose.gis.epsg/geographicdatumentry/
  GeographicDatumEntry() 
 ```
 
-Initierar en ny instans av GeographicDatumEntry-klass
+Initierar en ny instans av klassen GeographicDatumEntry
 
 ### Method: create(name, ellipsoid_code, prime_meridian_code)  [static] {#create_name_ellipsoid_code_prime_meridian_code_1}
 

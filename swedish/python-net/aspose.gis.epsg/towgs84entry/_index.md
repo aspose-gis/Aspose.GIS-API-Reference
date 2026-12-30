@@ -1,5 +1,5 @@
 ---
-title: "ToWgs84Entry klass"
+title: "ToWgs84Entry-klass"
 type: docs
 weight: 110
 url: /sv/python-net/aspose.gis.epsg/towgs84entry/
@@ -20,13 +20,13 @@ url: /sv/python-net/aspose.gis.epsg/towgs84entry/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| dx | flyttal | r |  |
-| dy | flyttal | r |  |
-| dz | flyttal | r |  |
-| rx | flyttal | r |  |
-| ry | flyttal | r |  |
-| rz | flyttal | r |  |
-| skala | flyttal | r |  |
+| dx | float | r |  |
+| dy | float | r |  |
+| dz | float | r |  |
+| rx | float | r |  |
+| ry | float | r |  |
+| rz | float | r |  |
+| skala | float | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -55,13 +55,13 @@ Initierar en ny instans av klassen ToWgs84Entry
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| dx | flyttal |  |
-| dy | flyttal |  |
-| dz | flyttal |  |
-| rx | flyttal |  |
-| ry | flyttal |  |
-| rz | flyttal |  |
-| skala | flyttal |  |
+| dx | float |  |
+| dy | float |  |
+| dz | float |  |
+| rx | float |  |
+| ry | float |  |
+| rz | float |  |
+| skala | float |  |
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "PurifyingXmlReader klass"
+title: "PurifyingXmlReader-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.common.formats.xml/purifyingxmlreader/

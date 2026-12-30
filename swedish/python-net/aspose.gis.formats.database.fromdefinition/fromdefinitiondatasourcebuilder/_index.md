@@ -19,7 +19,7 @@ url: /sv/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 | [add_attribute(name, type)](#add_attribute_name_type_1) | Konfigurerar namnet på fältet som kommer att innehålla information för funktionens attribut. |
 | [build()](#build__2) | Metoden hämtar en implementation av [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 | [geometry_field(name)](#geometry_field_name_3) | Konfigurerar namnet på fältet från vilket geometrin kommer att extraheras. |
-| [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Obligatorisk inställning som möjliggör spårning av ändringar. |
+| [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Obligatorisk inställning som möjliggör spårning av förändringar. |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -36,7 +36,7 @@ Konfigurerar namnet på fältet som kommer att innehålla information för funkt
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | namn | string | Namn på databasfält för attribut. |
-| type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Datatyp som data från databasen ska konverteras till. |
+| type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Typ av data som data från databasen ska konverteras till. |
 
 **Returns**
 
@@ -58,7 +58,7 @@ Metoden hämtar en implementation av [IFromDefinitionDataSource](/psd/python-net
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Implementering av [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
+| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Implementation av [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_3}
@@ -74,7 +74,7 @@ Konfigurerar namnet på fältet från vilket geometrin kommer att extraheras.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namn på geometrifältet. |
+| namn | string | Namn på geometrifält. |
 
 **Returns**
 
@@ -90,14 +90,14 @@ Konfigurerar namnet på fältet från vilket geometrin kommer att extraheras.
  identity_attribute(name, overwrite_same_key) 
 ```
 
-Obligatorisk inställning som möjliggör spårning av ändringar.
+Obligatorisk inställning som möjliggör spårning av förändringar.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Ett attribut för ett objekt som kommer att behandlas som unikt identifierande objektet. |
-| overwrite_same_key | bool | Om denna flagga är satt till true, kommer nyss tillagda funktioner med en unik identifierare som redan finns i lagret, <br/>            den aktuella kommer att skrivas över, och data kommer att läsas som uppdaterade om skillnader hittas.<br/>            Annars kommer ett undantag att kastas. |
+| namn | string | Ett attribut för en funktion som kommer att behandlas som unikt identifierande för funktionen. |
+| overwrite_same_key | bool | Om denna flagga är satt till true, så kommer nyinlagda funktioner med en unik identifierare som redan finns i lagret, <br/>            den aktuella kommer att skrivas över, och data kommer att läsas som uppdaterade om skillnader hittas.<br/>            Annars kommer ett undantag att kastas. |
 
 **Returns**
 

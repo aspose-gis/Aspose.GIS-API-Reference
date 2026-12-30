@@ -1,5 +1,5 @@
 ---
-title: "UnitId enumeration"
+title: "UnitId uppräkning"
 type: docs
 weight: 440
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -14,21 +14,21 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/unitid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CENTIMETER |  |
-| CHAIN |  |
-| DEGREE |  |
-| EMPTY |  |
-| INCH |  |
-| INTERNATIONAL_FOOT |  |
+| KEDJA |  |
+| GRAD |  |
+| TOM |  |
+| TUM |  |
+| INTERNATIONELL_FOT |  |
 | KILOMETER |  |
-| LINK |  |
+| LÄNK |  |
 | METER |  |
 | MIL |  |
 | MILLIMETER |  |
 | NAUTISK_MIL |  |
 | ROD |  |
 | OKÄND |  |
-| US_SURVEY_FOOT |  |
+| US_SURVEY_FOT |  |
 | YARD |  |

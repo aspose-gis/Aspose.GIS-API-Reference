@@ -1,5 +1,5 @@
 ---
-title: "ByteOrder uppräkning"
+title: "ByteOrder‑enumeration"
 type: docs
 weight: 100
 url: /sv/python-net/aspose.gis.common.io/byteorder/
@@ -14,7 +14,7 @@ url: /sv/python-net/aspose.gis.common.io/byteorder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BIG_ENDIAN |  |
 | LITTLE_ENDIAN |  |

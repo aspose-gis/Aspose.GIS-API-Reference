@@ -1,5 +1,5 @@
 ---
-title: "PrimeMeridianEntry Klass"
+title: "PrimeMeridianEntry klass"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.epsg/primemeridianentry/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.epsg/primemeridianentry/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | Initierar en ny instans av PrimeMeridianEntry-klass |
-| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | Initierar en ny instans av PrimeMeridianEntry-klass |
+| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | Initierar en ny instans av klassen PrimeMeridianEntry |
+| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | Initierar en ny instans av klassen PrimeMeridianEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /sv/python-net/aspose.gis.epsg/primemeridianentry/
  PrimeMeridianEntry() 
 ```
 
-Initierar en ny instans av PrimeMeridianEntry-klass
+Initierar en ny instans av klassen PrimeMeridianEntry
 
 ### Constructor: PrimeMeridianEntry(name, longitude_in_degrees) {#PrimeMeridianEntry_name_longitude_in_degrees_2}
 
@@ -45,7 +45,7 @@ Initierar en ny instans av PrimeMeridianEntry-klass
  PrimeMeridianEntry(name, longitude_in_degrees) 
 ```
 
-Initierar en ny instans av PrimeMeridianEntry-klass
+Initierar en ny instans av klassen PrimeMeridianEntry
 
 **Parameters:**
 

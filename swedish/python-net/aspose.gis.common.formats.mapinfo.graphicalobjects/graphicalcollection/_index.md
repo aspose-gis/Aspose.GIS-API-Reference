@@ -1,5 +1,5 @@
 ---
-title: "GraphicalCollection klass"
+title: "GraphicalCollection-klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalcollection/
@@ -22,7 +22,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| element | System.Collections.Generic.List<GraphicalObject> | läs/skriv |  |
+| element | System.Collections.Generic.List<GraphicalObject> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 ## **Methods**
 | **Name** | **Beskrivning** |

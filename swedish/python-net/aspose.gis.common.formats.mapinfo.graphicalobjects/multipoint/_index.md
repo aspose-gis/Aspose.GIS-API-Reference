@@ -1,5 +1,5 @@
 ---
-title: "MultiPoint klass"
+title: "MultiPoint-klass"
 type: docs
 weight: 60
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/
@@ -22,9 +22,9 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| koordinater | System.Collections.Generic.List<Coordinate> | läs/skriv |  |
+| koordinater | System.Collections.Generic.List<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| symbol | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | läs/skriv |  |
+| symbol | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

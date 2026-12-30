@@ -1,5 +1,5 @@
 ---
-title: "Polygon-klass"
+title: "Polygon klass"
 type: docs
 weight: 90
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
@@ -20,8 +20,8 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| exterior_ring | System.Collections.Generic.List<Coordinate> | läs/skriv |  |
-| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | läs/skriv |  |
+| exterior_ring | System.Collections.Generic.List<Coordinate> | r/w |  |
+| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
 
 
 ### Constructor: Polygon() {#Polygon__1}

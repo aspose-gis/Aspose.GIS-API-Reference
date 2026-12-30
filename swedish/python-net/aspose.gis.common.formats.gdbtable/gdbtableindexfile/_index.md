@@ -46,7 +46,7 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| förskjutning | long |  |
+| offset | long |  |
 
 **Returns**
 

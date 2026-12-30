@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions klass"
+title: "SvgOptions Klass"
 type: docs
 weight: 160
 url: /sv/python-net/aspose.gis.painting/svgoptions/
@@ -20,12 +20,12 @@ url: /sv/python-net/aspose.gis.painting/svgoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | läs/skriv |  |
-| höjd | string | läs/skriv |  |
-| pixel_height | double | läs/skriv |  |
-| pixel_width | double | läs/skriv |  |
-| view_box | Nullable<Aspose.Gis.Common.Rectangle> | läs/skriv |  |
-| bredd | string | läs/skriv |  |
+| background_color | System.Drawing.Color | r/w |  |
+| höjd | string | r/w |  |
+| pixel_height | double | r/w |  |
+| pixel_width | double | r/w |  |
+| view_box | Nullable<Aspose.Gis.Common.Rectangle> | r/w |  |
+| width | string | r/w |  |
 
 
 ### Constructor: SvgOptions() {#SvgOptions__1}

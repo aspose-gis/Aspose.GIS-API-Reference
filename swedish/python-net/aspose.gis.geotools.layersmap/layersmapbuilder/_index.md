@@ -1,5 +1,5 @@
 ---
-title: "LayersMapBuilder klass"
+title: "LayersMapBuilder-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/

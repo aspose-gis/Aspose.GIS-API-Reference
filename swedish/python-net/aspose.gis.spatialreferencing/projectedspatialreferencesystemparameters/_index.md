@@ -20,18 +20,18 @@ url: /sv/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Ordning av axlar. Standard är [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
-| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Basgeografisk SRS (SRS som projektionen tillämpas på).<br/>            Du MÅSTE sätta detta egenskap till ett icke-<see langword=\"null\" /> värde för att skapa en giltig SRS,<br/>            denna egenskap har inget standardvärde. |
-| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Enheter som ska användas i denna SRS. Standard är [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| namn | string | läs/skriv | Namn på projicerad SRS. Standard är \"Unnamed\". |
-| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Identifierare för projektionmetod. Det finns inget standardvärde, du kan sätta denna parameter till ett icke-<see langword=\"null\" /> värde,<br/>            om du vill bifoga identifierare till projektionen. Om du gör det är det upp till dig att säkerställa att identifieraren är i en konsekvent projektionmetod<br/>            namn (projektionmetodens namn kommer inte att ändras när du sätter denna egenskap). |
-| projection_method_name | string | läs/skriv | Namn på projektionmetod. Det finns inget standardvärde och du MÅSTE sätta detta parameter till ett icke <see langword="null" /> värde, eftersom<br/>            projicerat SRS utan projektionnamn är värdelöst. |
-| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axel som beskriver X‑dimensionen (horisontell). Standard är axel med östlig riktning. |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axel som beskriver Y‑dimensionen (vertikal). Standard är axel med nordlig riktning. |
+| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Ordning på axlar. Standard är [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
+| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Basgeografiskt SRS (SRS som projektionen appliceras på).<br/>            Du MÅSTE sätta denna egenskap till ett icke <see langword="null" /> värde för att skapa ett giltigt SRS,<br/>            denna egenskap har inget standardvärde. |
+| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Enheter som ska användas i detta SRS. Standard är [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| namn | string | r/w | Namn på projicerat SRS. Standard är "Unnamed". |
+| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Identifierare för projektionmetod. Det finns inget standardvärde, du kan sätta denna parameter till ett icke <see langword="null" /> värde,<br/>            om du vill bifoga identifierare till projektionen. Om du gör det är det upp till dig att säkerställa att identifieraren är i en konsekvent projektionmetod<br/>            namn (projektionmetodens namn kommer inte att ändras när du sätter denna egenskap). |
+| projection_method_name | string | r/w | Namn på projektionmetod. Det finns ingen standard och du MÅSTE sätta denna parameter till ett icke <see langword="null" /> värde, eftersom<br/>            projicerat SRS utan projektionnamn är värdelöst. |
+| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axel som beskriver X (horisontell) dimension. Standard är en axel med östlig riktning. |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axel som beskriver Y (vertikal) dimension. Standard är en axel med nordlig riktning. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [add_projection_parameter(parameter_name, value)](#add_projection_parameter_parameter_name_value_1) | Lägger till projektionparameter till detta SRS. Om en parameter med samma namn redan har lagts till – uppdatera den. |
+| [add_projection_parameter(parameter_name, value)](#add_projection_parameter_parameter_name_value_1) | Lägger till projektionparameter till detta SRS. Om en parameter med sådant namn redan har lagts till - uppdatera den. |
 | [get_projection_parameter(parameter_name)](#get_projection_parameter_parameter_name_2) | Hämtar projektionparameter med angivet namn. |
 
 
@@ -51,14 +51,14 @@ Skapar ny instans.
  add_projection_parameter(parameter_name, value) 
 ```
 
-Lägger till projektionparameter till detta SRS. Om en parameter med samma namn redan har lagts till – uppdatera den.
+Lägger till projektionparameter till detta SRS. Om en parameter med sådant namn redan har lagts till - uppdatera den.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | parameter_name | string | Namn på projektionparameter. |
-| value | double | Värde på parametern. Enheten för värdet bör vara i [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            eller [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) av [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
+| value | double | Värde på parameter. Enheten för värdet bör vara i [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            eller [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) av [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
 
 ### Method: get_projection_parameter(parameter_name) {#get_projection_parameter_parameter_name_2}
 

@@ -19,13 +19,13 @@ url: /sv/python-net/aspose.gis.raster/rasterlayer/
 | band_count | int | r | Hämtar antalet band i rasterlagret. |
 | bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Hämtar rastergränserna. |
 | cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Hämtar cell- eller pixelstorleken för raster. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Hämtar [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) som instansierade detta lager. |
-| höjd | int | r | Hämtar rasterhöjden i pixlar. Den är också känd som radantal. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Hämtar [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) som skapade detta lager. |
+| höjd | int | r | Hämtar rasterns höjd i pixlar. Den är också känd som radantal. |
 | no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Hämtar värdena som representerar bakgrund eller 'ingen data' för raster. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Hämtar ett rumsligt referenssystem för raster.<br/>            Kan vara <see langword="null" /> om det är okänt. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Hämtar ett rumsligt referenssystem för raster.<br/>            Kan vara <see langword=\"null\" /> om det är okänt. |
 | upper_left_x | double | r | Hämtar x-koordinaten för rasterns övre vänstra hörn. |
 | upper_left_y | double | r | Hämtar y-koordinaten för rasterns övre vänstra hörn. |
-| bredd | int | r | Hämtar rasterbredden i pixlar. Den är också känd som kolumnantal. |
+| width | int | r | Hämtar rasterns bredd i pixlar. Den är också känd som kolumnantal. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -33,11 +33,11 @@ url: /sv/python-net/aspose.gis.raster/rasterlayer/
 | [crop(masks)](#crop_masks_2) | Beskär rasterlagret med en bandmask). |
 | [get_band(index)](#get_band_index_3) | Hämtar ett band med det angivna indexet. |
 | [get_extent()](#get_extent__4) | Beräknar ett rumsligt omfång för detta lager. |
-| [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Omvandlar den angivna kolumnen och raden till den rumsliga koordinaten. |
+| [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Konverterar den angivna kolumnen och raden till den rumsliga koordinaten. |
 | [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Beräkna sammanfattande statistik bestående av antal, summa, medelvärde, min, max. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Läser värdena i den angivna cellen. |
 | [get_values_dump(rect)](#get_values_dump_rect_8) | Läser värdena i det angivna blocket som en endimensionell array. |
-| [warp(options)](#warp_options_9) | Warpar rasterlagret till ett annat. |
+| [warp(options)](#warp_options_9) | Förvränger rasterlagret till ett annat. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -60,7 +60,7 @@ Beskär rasterlagret med en form (och bandmask).
 
 | Typ | Beskrivning |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Det beskurna rasterlagret. Om inga korsningar hittas returneras <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Det beskärda rasterlagret. Om inga korsningar hittas returneras <see langword="null" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -82,7 +82,7 @@ Beskär rasterlagret med en bandmask).
 
 | Typ | Beskrivning |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Det beskurna rasterlagret. Om inga korsningar hittas returneras <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Det beskärda rasterlagret. Om inga korsningar hittas returneras <see langword="null" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -130,7 +130,7 @@ Beräknar ett rumsligt omfång för detta lager.
  get_spatial_point(cell_x, cell_y) 
 ```
 
-Omvandlar den angivna kolumnen och raden till den rumsliga koordinaten.
+Konverterar den angivna kolumnen och raden till den rumsliga koordinaten.
 
 **Parameters:**
 
@@ -205,7 +205,7 @@ Läser värdena i det angivna blocket som en endimensionell array.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | Block av rasterceller där dump läses. |
+| rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | Block av rasterceller där dumpen läses. |
 
 **Returns**
 
@@ -221,13 +221,13 @@ Läser värdena i det angivna blocket som en endimensionell array.
  warp(options) 
 ```
 
-Warpar rasterlagret till ett annat.
+Förvränger rasterlagret till ett annat.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| options | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions) | Alternativ för reprojektionproceduren. |
+| options | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions) | Alternativ för omprojekteringsproceduren. |
 
 **Returns**
 

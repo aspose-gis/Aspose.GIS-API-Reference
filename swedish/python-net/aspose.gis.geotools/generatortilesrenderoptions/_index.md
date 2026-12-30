@@ -16,14 +16,14 @@ url: /sv/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | Initierar en ny instans av GeneratorTilesRenderOptions-klassen |
+| [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | Initierar en ny instans av klassen GeneratorTilesRenderOptions. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | läs/skriv | Bakgrundsfärg |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Tillämpar korrekt symbolizer på en funktionsgeometri enligt dess geometrityp |
-| tile_name_template | string | läs/skriv | Mall för tile-namn |
-| tile_size | double | läs/skriv | Storlek på tile |
+| background_color | System.Drawing.Color | r/w | Bakgrundsfärg |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Tillämpar korrekt symboliserare på en funktionsgeometri enligt dess geometrityp. |
+| tile_name_template | string | r/w | Mall för kakelnamn |
+| tile_size | double | r/w | Storlek på kakel |
 
 
 ### Constructor: GeneratorTilesRenderOptions() {#GeneratorTilesRenderOptions__1}
@@ -33,5 +33,5 @@ url: /sv/python-net/aspose.gis.geotools/generatortilesrenderoptions/
  GeneratorTilesRenderOptions() 
 ```
 
-Initierar en ny instans av GeneratorTilesRenderOptions-klassen
+Initierar en ny instans av klassen GeneratorTilesRenderOptions.
 

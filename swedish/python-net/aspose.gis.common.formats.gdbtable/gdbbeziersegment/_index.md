@@ -18,14 +18,14 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GdbBezierSegment()](#GdbBezierSegment__1) | Initierar en ny instans av GdbBezierSegment-klassen |
+| [GdbBezierSegment()](#GdbBezierSegment__1) | Initierar en ny instans av GdbBezierSegment-klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | int | läs/skriv |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbBezierSegment() {#GdbBezierSegment__1}
@@ -35,5 +35,5 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
  GdbBezierSegment() 
 ```
 
-Initierar en ny instans av GdbBezierSegment-klassen
+Initierar en ny instans av GdbBezierSegment-klass
 

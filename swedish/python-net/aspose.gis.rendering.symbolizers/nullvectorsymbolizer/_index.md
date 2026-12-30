@@ -1,5 +1,5 @@
 ---
-title: "NullVectorSymbolizer-klass"
+title: "NullVectorSymbolizer class"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/

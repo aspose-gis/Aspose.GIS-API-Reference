@@ -1,5 +1,5 @@
 ---
-title: "GraphicalObject klass"
+title: "GraphicalObject-klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobject/

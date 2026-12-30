@@ -11,5 +11,5 @@ url: /sv/python-net/aspose.gis.raster.web/
 ## **Classes**
 | **Klass** | **Beskrivning** |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Abstrakt webbplattformsmodell. |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Abstrakt Web Tile-modell. |
 | [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Tillhandahåller åtkomst till webbplattor. |

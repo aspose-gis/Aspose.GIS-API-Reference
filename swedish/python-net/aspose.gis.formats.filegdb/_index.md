@@ -11,6 +11,6 @@ url: /sv/python-net/aspose.gis.formats.filegdb/
 ## **Classes**
 | **Klass** | **Beskrivning** |
 | :- | :- |
-| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | Ett koordinatprecisionnät inom ett FileGDB-lager. |
+| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | Ett koordinatprecisionrutnät i ett FileGDB-lager. |
 | [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | En drivrutin för ESRI File Geodatabase-formatet. |
 | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions/) | Drivrutinsspecifika alternativ för FileGDB-format. |

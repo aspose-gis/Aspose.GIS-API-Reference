@@ -26,7 +26,7 @@ url: /sv/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | can_remove_layers | bool | r | Hämtar ett värde som indikerar om detta dataset kan ta bort vektorlager. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Hämtar [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) som skapade detta dataset. |
 | layers_count | int | r | Hämtar antalet lager i detta dataset. |
-| tile_layers_count | int | r | Hämtar antalet tile-lager i detta dataset. |
+| tile_layers_count | int | r | Hämtar antalet kakellager i detta dataset. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -42,7 +42,7 @@ url: /sv/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Denna metod är fortfarande under utveckling. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Denna metod är fortfarande under utveckling. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Hämtar namnet på lagret vid angivet index. |
-| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Hämtar namnet på tile-lagret på angivet index. |
+| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Hämtar namnet på kakellagret på angivet index. |
 | [has_layer_with_name(name)](#has_layer_with_name_name_14) | Kontrollera om det aktuella datasetet har ett lager med specifikt namn |
 | [open(path, driver)](#open_path_driver_15) | Öppnar datasetet. |
 | [open(path, driver)](#open_path_driver_16) | Öppnar datasetet. |
@@ -52,11 +52,11 @@ url: /sv/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [open_layer(name, options)](#open_layer_name_options_20) | Öppnar lagret med angivet namn för läsning. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_21) | Öppnar lagret vid angivet index för läsning. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_22) | Öppnar lagret vid angivet index för läsning. |
-| [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Öppnar tile-lagret med angivet namn för läsning. |
-| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Öppnar tile-lagret på angivet index för läsning. |
+| [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Öppnar kakellagret med angivet namn för läsning. |
+| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Öppnar kakellagret på angivet index för läsning. |
 | [remove_layer(name)](#remove_layer_name_25) | Tar bort vektorlager med angivet namn. |
 | [remove_layer_at(index)](#remove_layer_at_index_26) | Tar bort vektorlager vid angivet index. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | Byt namn på lager i datasetet |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | Byt namn på lager i dataset |
 
 
 ### Constructor: GeoPackageDataset(path, options) {#GeoPackageDataset_path_options_1}
@@ -73,7 +73,7 @@ Skapar ny instans.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till gpkg-filen. |
-| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Inställningar angående särdragen för att läsa gpkg-filen. |
+| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Inställningar för läsningens särskilda egenskaper för gpkg-filen. |
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
 
@@ -198,9 +198,9 @@ Skapar ett nytt vektorlager med angivet namn och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Lagrets namn. |
+| namn | string | Namn på lagret. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -222,8 +222,8 @@ Skapar ett nytt vektorlager med angivet namn och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Lagrets namn. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| namn | string | Namn på lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -246,7 +246,7 @@ Skapar ett nytt vektorlager och öppnar det för tillägg.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -268,7 +268,7 @@ Skapar ett nytt vektorlager och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -290,9 +290,9 @@ Denna metod är fortfarande under utveckling.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namnet på lagret att redigera. |
+| namn | string | Namn på lagret att redigera. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för nya geometrier. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för nya geometrier. |
 
 **Returns**
 
@@ -316,7 +316,7 @@ Denna metod är fortfarande under utveckling.
 | :- | :- | :- |
 | index | int | Index för lagret att redigera. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för nya geometrier. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för nya geometrier. |
 
 **Returns**
 
@@ -344,7 +344,7 @@ Hämtar namnet på lagret vid angivet index.
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Lagrets namn. |
+| string | Namn på lagret. |
 
 
 ### Method: get_tile_layer_name(index) {#get_tile_layer_name_index_13}
@@ -354,7 +354,7 @@ Hämtar namnet på lagret vid angivet index.
  get_tile_layer_name(index) 
 ```
 
-Hämtar namnet på tile-lagret på angivet index.
+Hämtar namnet på kakellagret på angivet index.
 
 **Parameters:**
 
@@ -366,7 +366,7 @@ Hämtar namnet på tile-lagret på angivet index.
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Lagrets namn. |
+| string | Namn på lagret. |
 
 
 ### Method: has_layer_with_name(name) {#has_layer_with_name_name_14}
@@ -388,7 +388,7 @@ Kontrollera om det aktuella datasetet har ett lager med specifikt namn
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" />, om datasetet har ett lager med detta namn; annars, <see langword=\"false\" /> |
+| bool | <see langword="true" />, om dataset har lager med detta namn; annars, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_15}
@@ -499,7 +499,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till gpkg-filen. |
-| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Inställningar angående särdragen för att läsa gpkg-filen. |
+| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Inställningar för läsningens särskilda egenskaper för gpkg-filen. |
 
 **Returns**
 
@@ -528,7 +528,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för läsning. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för läsning. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_21}
@@ -551,7 +551,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för läsning. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för läsning. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_22}
@@ -574,7 +574,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för läsning. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för läsning. |
 
 
 ### Method: open_tile_layer(name, options) {#open_tile_layer_name_options_23}
@@ -584,7 +584,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
  open_tile_layer(name, options) 
 ```
 
-Öppnar tile-lagret med angivet namn för läsning.
+Öppnar kakellagret med angivet namn för läsning.
 
 **Parameters:**
 
@@ -597,7 +597,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Tile-lagret öppnades för läsning. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Kakellagret öppnat för läsning. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}
@@ -607,7 +607,7 @@ Fabrikmetod för att skapa ett dataset från en gpkg-fil.
  open_tile_layer_at(index, options) 
 ```
 
-Öppnar tile-lagret på angivet index för läsning.
+Öppnar kakellagret på angivet index för läsning.
 
 **Parameters:**
 
@@ -651,7 +651,7 @@ Tar bort vektorlager vid angivet index.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| index | int | Index för lagret |
+| index | int | Lagrets index |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_27}
 
@@ -660,7 +660,7 @@ Tar bort vektorlager vid angivet index.
  rename_layer(current_name, new_name) 
 ```
 
-Byt namn på lager i datasetet
+Byt namn på lager i dataset
 
 **Parameters:**
 

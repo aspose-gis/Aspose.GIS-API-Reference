@@ -22,8 +22,8 @@ url: /sv/python-net/aspose.gis.rendering/rastermaplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer att använda för att rendera rasterceller. |
-| opacitet | double | läs/skriv | Opacitet för lagret. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Färgsättare att använda för att rendera rasterceller. |
+| opacitet | double | r/w | Opacitet för lagret. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Anger warp-alternativ för lagret på en karta. |
 
 
@@ -41,6 +41,6 @@ Skapar ny instans.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Rasterlager. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer att använda för att rendera lagret. Om <see langword="null" />, används standard‑colorizer. |
-| keep_open | bool | <see langword="true" /> för att lämna lagret öppet efter att [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/)-objektet har frigjorts; annars <see langword="false" />. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer att använda för att rendera lagret. Om <see langword="null" />, används standardfärgsättare. |
+| keep_open | bool | <see langword="true" /> för att lämna lagret öppet efter att [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/)‑objektet har frigjorts; annars, <see langword="false" />. |
 

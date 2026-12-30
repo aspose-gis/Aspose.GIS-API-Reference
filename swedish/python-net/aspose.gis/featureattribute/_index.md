@@ -1,5 +1,5 @@
 ---
-title: "FeatureAttribute klass"
+title: "FeatureAttribute-klass"
 type: docs
 weight: 840
 url: /sv/python-net/aspose.gis/featureattribute/
@@ -21,16 +21,16 @@ url: /sv/python-net/aspose.gis/featureattribute/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| can_be_null | bool | läs/skriv | Hämtar ett värde som indikerar om detta objekt kan vara null. |
-| can_be_unset | bool | läs/skriv | Hämtar eller anger ett värde som indikerar om värdet för detta attribut kan utelämnas. |
+| can_be_null | bool | r/w | Hämtar ett värde som indikerar om den här instansen kan vara null. |
+| can_be_unset | bool | r/w | Hämtar eller anger ett värde som indikerar om värdet för detta attribut kan utelämnas. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Hämtar datatypen för attributet. |
-| default_value | objekt | läs/skriv | Hämtar eller anger ett värde för attributet som indikerar saknad data. |
+| default_value | object | r/w | Hämtar eller anger ett värde för attributet som indikerar saknad data. |
 | has_custom_default_value | bool | r | Hämtar ett värde som indikerar om det fördefinierade standardvärdet för detta attribut har ersatts med ett anpassat värde. |
 | is_locked | bool | r | Hämtar ett värde som indikerar om detta attribut är låst. |
-| namn | string | läs/skriv | Hämtar namnet på attributet. |
-| precision | Nullable<int> | läs/skriv | Hämtar eller anger maximalt antal decimaler som ska lagras. |
-| type_name | string | läs/skriv | Typnamnet för attributet. |
-| bredd | Nullable<int> | läs/skriv | Hämtar eller anger maximal tillåten bredd för teckenrepresentationen av attributet. |
+| namn | string | r/w | Hämtar namnet på attributet. |
+| precision | Nullable<int> | r/w | Hämtar eller anger maximalt antal decimaler som ska lagras. |
+| type_name | string | r/w | Typnamnet för attributet. |
+| width | Nullable<int> | r/w | Hämtar eller anger maximal tillåten bredd för teckenrepresentationen av attributet. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -68,5 +68,5 @@ Initierar en ny instans av klassen [FeatureAttribute](/psd/python-net/aspose.gis
 | :- | :- | :- |
 | namn | string | Namnet på attributet. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Datatypen för attributet. |
-| can_be_null | bool | <see langword=\"true\" /> om detta objekt kan vara null; annars <see langword=\"false\" />. |
+| can_be_null | bool | <see langword="true" /> om detta objekt kan vara null; annars, <see langword="false" />. |
 

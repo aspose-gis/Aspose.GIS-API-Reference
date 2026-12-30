@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.indexing/indexingexception/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [IndexingException()](#IndexingException__1) | Initierar en ny instans av IndexingException-klass |
-| [IndexingException(message)](#IndexingException_message_2) | Initierar en ny instans av IndexingException-klass |
+| [IndexingException()](#IndexingException__1) | Initierar en ny instans av klassen IndexingException |
+| [IndexingException(message)](#IndexingException_message_2) | Initierar en ny instans av klassen IndexingException |
 
 
 ### Constructor: IndexingException() {#IndexingException__1}
@@ -27,7 +27,7 @@ url: /sv/python-net/aspose.gis.indexing/indexingexception/
  IndexingException() 
 ```
 
-Initierar en ny instans av IndexingException-klass
+Initierar en ny instans av klassen IndexingException
 
 ### Constructor: IndexingException(message) {#IndexingException_message_2}
 
@@ -36,7 +36,7 @@ Initierar en ny instans av IndexingException-klass
  IndexingException(message) 
 ```
 
-Initierar en ny instans av IndexingException-klass
+Initierar en ny instans av klassen IndexingException
 
 **Parameters:**
 

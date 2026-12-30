@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.labeling.line/symboltetragon/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | Initierar en ny instans av SymbolTetragon-klass |
+| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | Initierar en ny instans av SymbolTetragon-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /sv/python-net/aspose.gis.labeling.line/symboltetragon/
  SymbolTetragon(x, y, width, height, angle, symbol_index) 
 ```
 
-Initierar en ny instans av SymbolTetragon-klass
+Initierar en ny instans av SymbolTetragon-klassen
 
 **Parameters:**
 
@@ -44,7 +44,7 @@ Initierar en ny instans av SymbolTetragon-klass
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| bredd | double |  |
+| width | double |  |
 | höjd | double |  |
 | vinkel | double |  |
 | symbol_index | int |  |

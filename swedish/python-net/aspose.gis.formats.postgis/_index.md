@@ -12,4 +12,4 @@ url: /sv/python-net/aspose.gis.formats.postgis/
 | **Klass** | **Beskrivning** |
 | :- | :- |
 | [PostGisDriver](/psd/python-net/aspose.gis.formats.postgis/postgisdriver/) | En drivrutin för PostGIS-databasen. |
-| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | Drivrutinsspecifika alternativ för PostGis-format.<br/>            För närvarande erbjuder drivrutinen inga anpassningsbara alternativ. |
+| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | Drivrutinsspecifika alternativ för PostGis-format.<br/>            För närvarande tillhandahåller drivrutinen inga anpassningsbara alternativ. |

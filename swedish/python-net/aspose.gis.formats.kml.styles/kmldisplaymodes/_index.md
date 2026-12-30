@@ -1,5 +1,5 @@
 ---
-title: "KmlDisplayModes uppräkning"
+title: "KmlDisplayModes Enumeration"
 type: docs
 weight: 130
 url: /sv/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/
@@ -14,7 +14,7 @@ Styr om elementet visas eller är dolt.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | HIDE | Anger att elementet ska döljas. |
-| SHOW | Anger att elementet ska visas (kallas 'default' i kml-specifikationen). |
+| SHOW | Anger att elementet ska visas (känt som 'default' i kml-specifikationen). |

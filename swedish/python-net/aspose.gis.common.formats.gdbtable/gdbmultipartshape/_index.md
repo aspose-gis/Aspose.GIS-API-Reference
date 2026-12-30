@@ -27,10 +27,10 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 | has_curves | bool | r |  |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | double | läs/skriv |  |
-| parts_sizes | int | läs/skriv |  |
+| m | double | r/w |  |
+| parts_sizes | int | r/w |  |
 | xy | [Coordinate[]](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| z | double | läs/skriv |  |
+| z | double | r/w |  |
 
 
 ### Constructor: GdbMultiPartShape() {#GdbMultiPartShape__1}

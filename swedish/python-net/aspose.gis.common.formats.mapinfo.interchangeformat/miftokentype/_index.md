@@ -1,5 +1,5 @@
 ---
-title: "MifTokenType-enumeration"
+title: "MifTokenType enumeration"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/
@@ -14,13 +14,13 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| STÄNG |  |
-| KOMMA |  |
+| CLOSE |  |
+| COMMA |  |
 | EOF |  |
-| NYCKELORD |  |
-| NY RAD |  |
+| KEYWORD |  |
+| NEWLINE |  |
 | NUMMER |  |
 | ÖPPNA |  |
-| STRÄNG |  |
+| STRING |  |

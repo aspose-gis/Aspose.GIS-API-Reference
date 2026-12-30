@@ -16,6 +16,6 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/) |  |
 | [MifTokenizer](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/) |  |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/) |  |

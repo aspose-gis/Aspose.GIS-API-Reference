@@ -1,5 +1,5 @@
 ---
-title: "Drivrutiner klass"
+title: "Drivrutinsklass"
 type: docs
 weight: 640
 url: /sv/python-net/aspose.gis/drivers/
@@ -17,7 +17,7 @@ url: /sv/python-net/aspose.gis/drivers/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | bmp_w [static] | [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | r | En drivrutin för rasterformatet BmpW. |
-| csv [static] | [CsvDriver](/psd/python-net/aspose.gis.formats.csv/csvdriver/) | r | En drivrutin för CSV‑formatet. |
+| csv [static] | [CsvDriver](/psd/python-net/aspose.gis.formats.csv/csvdriver/) | r | En drivrutin för CSV-formatet. |
 | esri_ascii [static] | [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | r | En drivrutin för rasterformatet Esri AscII. |
 | esri_json [static] | [EsriJsonDriver](/psd/python-net/aspose.gis.formats.esrijson/esrijsondriver/) | r | En drivrutin för EsriJson-formatet. |
 | file_gdb [static] | [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | r | En drivrutin för ESRI File Geodatabase-formatet. |
@@ -33,15 +33,15 @@ url: /sv/python-net/aspose.gis/drivers/
 | jpeg_w [static] | [JpegWDriver](/psd/python-net/aspose.gis.formats.jpegw/jpegwdriver/) | r | En drivrutin för rasterformatet JpegW. |
 | kml [static] | [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | r | En drivrutin för KML-formatet. |
 | map_info_interchange [static] | [MapInfoInterchangeDriver](/psd/python-net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/) | r | En drivrutin för MapInfo Interchange-formatet. |
-| map_info_tab [static] | [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | r | En drivrutin för MapInfo Tab‑formatet. |
+| map_info_tab [static] | [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | r | En drivrutin för MapInfo Tab-formatet. |
 | osm_xml [static] | [OsmXmlDriver](/psd/python-net/aspose.gis.formats.osmxml/osmxmldriver/) | r | En drivrutin för OSM XML-formatet. |
 | png_w [static] | [PngWDriver](/psd/python-net/aspose.gis.formats.pngw/pngwdriver/) | r | En drivrutin för rasterformatet PngW. |
 | post_gis [static] | [PostGisDriver](/psd/python-net/aspose.gis.formats.postgis/postgisdriver/) | r | En drivrutin för PostGIS-databasen. |
-| shapefile [static] | [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | r | En drivrutin för Shapefile‑formatet. |
-| sql_server [static] | [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | r | En drivrutin för SQL Server‑databasen. |
+| shapefile [static] | [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | r | En drivrutin för Shapefile-formatet. |
+| sql_server [static] | [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | r | En drivrutin för SQL Server-databasen. |
 | tiff_w [static] | [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | r | En drivrutin för rasterformatet TiffW. |
 | topo_json [static] | [TopoJsonDriver](/psd/python-net/aspose.gis.formats.topojson/topojsondriver/) | r | En drivrutin för TopoJSON-formatet. |
-| world_raster [static] | [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | r | En drivrutin för raster.format med world-fil |
+| world_raster [static] | [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | r | En drivrutin för raster.formats med world‑fil. |
 | xyz_tiles [static] | [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | r | En drivrutin för den kaklade webbkartan som OpenStreetMaps, Google Maps osv. |
 
 

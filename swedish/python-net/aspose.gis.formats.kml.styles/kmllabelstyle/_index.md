@@ -22,9 +22,9 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| färg | System.Drawing.Color | läs/skriv | Anger färgen på det grafiska elementet. Standardvärde . |
+| färg | System.Drawing.Color | r/w | Anger färgen på det grafiska elementet. Standardvärde . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Anger färgläget för det grafiska elementet. Standardvärde: normal. |
-| skala | double | läs/skriv | Anger en skalningsfaktor som ska tillämpas på etiketten. Standardvärdet är '1'. |
+| skala | double | r/w | Anger en skalningsfaktor som ska tillämpas på etiketten. Standardvärdet är '1'. |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

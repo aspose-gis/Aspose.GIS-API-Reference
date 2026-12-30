@@ -1,5 +1,5 @@
 ---
-title: "RasterMapResampling klass"
+title: "RasterMapResampling-klass"
 type: docs
 weight: 260
 url: /sv/python-net/aspose.gis.rendering/rastermapresampling/
@@ -20,8 +20,8 @@ url: /sv/python-net/aspose.gis.rendering/rastermapresampling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| höjd | int | läs/skriv | Anger rasterhöjd på en karta i pixlar och kolumner.<br/>            Om värdet är satt till 0 beräknas höjden automatiskt. Standardvärdet är "0". |
-| bredd | int | läs/skriv | Anger rasterbredd på en karta i pixlar och kolumner.<br/>            Om värdet är satt till 0 beräknas bredden automatiskt. Standardvärdet är "0". |
+| höjd | int | r/w | Anger rasterhöjd på en karta i pixlar och kolumner.<br/>            Om värdet är satt till 0 beräknas höjden automatiskt. Standardvärdet är "0". |
+| width | int | r/w | Anger rasterbredd på en karta i pixlar och kolumner.<br/>            Om värdet är satt till 0 beräknas bredden automatiskt. Standardvärdet är "0". |
 
 
 ### Constructor: RasterMapResampling() {#RasterMapResampling__1}

@@ -1,5 +1,5 @@
 ---
-title: "Unit enumeration"
+title: "Unit‑enumeration"
 type: docs
 weight: 510
 url: /sv/python-net/aspose.gis.rendering/unit/
@@ -14,11 +14,11 @@ En enhet för mätning.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | INCHES | Anger tum. En tum är 25,4 millimeter. |
-| MAP_UNITS | Anger Spatial Reference‑specifika kartenheter. |
-| METERS_ON_EARTH | Anger en längd i faktiska meter på jorden oavsett vad som är [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/). |
+| MAP_UNITS | Anger Spatial Reference‑specifika kartunit. |
+| METERS_ON_EARTH | Anger en längd i faktiska meter på jorden oavsett vad [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/) är. |
 | MILLIMETERS | Anger millimeter. |
-| PIXELER | Anger pixlar. |
-| POINTS | Anger punkter. Det finns 72 punkter per tum. |
+| PIXELS | Anger pixlar. |
+| PUNKTER | Anger punkter. Det finns 72 punkter per tum. |

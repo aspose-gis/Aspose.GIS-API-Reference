@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.common.io/outputbuffer/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Initierar en ny instans av klassen OutputBuffer |
+| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Initierar en ny instans av OutputBuffer-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /sv/python-net/aspose.gis.common.io/outputbuffer/
  OutputBuffer(initial_size) 
 ```
 
-Initierar en ny instans av klassen OutputBuffer
+Initierar en ny instans av OutputBuffer-klassen
 
 **Parameters:**
 

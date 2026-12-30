@@ -1,5 +1,5 @@
 ---
-title: "XmlIndex2 klass"
+title: "XmlIndex2-klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.common.formats.xml/xmlindex2/

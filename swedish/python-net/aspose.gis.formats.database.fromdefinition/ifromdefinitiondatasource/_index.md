@@ -1,5 +1,5 @@
 ---
-title: "IFromDefinitionDataSource klass"
+title: "IFromDefinitionDataSource-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [get_empty_layer()](#get_empty_layer__1) | Tillåter att skapa ett tomt lager. Detta kan vara användbart när man bara lägger till en ny post i databasen.<br/>            Men senare kan lagret användas för att redigera nyligen tillagda poster. |
+| [get_empty_layer()](#get_empty_layer__1) | Tillåter att skapa ett tomt lager. Detta kan vara användbart när man bara lägger till en ny post i databasen.<br/>            Men senare kan lagret användas för att redigera nyinlagda poster. |
 
 
 ### Method: get_empty_layer() {#get_empty_layer__1}
@@ -26,7 +26,7 @@ url: /sv/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
  get_empty_layer() 
 ```
 
-Tillåter att skapa ett tomt lager. Detta kan vara användbart när man bara lägger till en ny post i databasen.<br/>            Men senare kan lagret användas för att redigera nyligen tillagda poster.
+Tillåter att skapa ett tomt lager. Detta kan vara användbart när man bara lägger till en ny post i databasen.<br/>            Men senare kan lagret användas för att redigera nyinlagda poster.
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "GmlDriver klass"
+title: "GmlDriver-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.gml/gmldriver/
@@ -53,7 +53,7 @@ url: /sv/python-net/aspose.gis.formats.gml/gmldriver/
 | [open_layer(path, options)](#open_layer_path_options_26) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_27) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_28) | Öppnar ett lager för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_29) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_29) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -703,7 +703,7 @@ Skapar lagret och öppnar det för tillägg.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 

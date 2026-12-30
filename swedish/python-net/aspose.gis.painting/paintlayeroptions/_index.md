@@ -1,5 +1,5 @@
 ---
-title: "PaintLayerOptions klass"
+title: "PaintLayerOptions Klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.painting/paintlayeroptions/

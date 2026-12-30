@@ -1,5 +1,5 @@
 ---
-title: "XmlName klass"
+title: "XmlName-klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.common.formats.xml/xmlname/

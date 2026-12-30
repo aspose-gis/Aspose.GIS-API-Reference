@@ -1,5 +1,5 @@
 ---
-title: "SingleBandColor-klass"
+title: "SingleBandColor klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [SingleBandColor()](#SingleBandColor__1) | Initierar en ny instans av [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) klassen. |
+| [SingleBandColor()](#SingleBandColor__1) | Initierar en ny instans av [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) klass. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /sv/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
  SingleBandColor() 
 ```
 
-Initierar en ny instans av [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) klassen.
+Initierar en ny instans av [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) klass.
 

@@ -1,5 +1,5 @@
 ---
-title: "GeographicCrsEntry Klass"
+title: "GeographicCrsEntry klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.epsg/geographiccrsentry/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.epsg/geographiccrsentry/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GeographicCrsEntry()](#GeographicCrsEntry__1) | Initierar en ny instans av GeographicCrsEntry-klass |
+| [GeographicCrsEntry()](#GeographicCrsEntry__1) | Initierar en ny instans av klassen GeographicCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /sv/python-net/aspose.gis.epsg/geographiccrsentry/
  GeographicCrsEntry() 
 ```
 
-Initierar en ny instans av GeographicCrsEntry-klass
+Initierar en ny instans av klassen GeographicCrsEntry
 
 ### Method: create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)  [static] {#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1}
 

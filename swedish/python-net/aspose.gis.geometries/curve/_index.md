@@ -23,11 +23,11 @@ url: /sv/python-net/aspose.gis.geometries/curve/
 | end_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | Returnerar en kopia av kurvans slutpunkt. |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype) | r | Hämtar geometrins typ. |
 | has_curve_geometry | bool | r | Hämtar ett värde som indikerar om denna geometri är eller innehåller kurvgeometri (inte linjär). |
-| has_m | bool | läs/skriv | Hämtar ett värde som indikerar om detta objekt har M-koordinat. |
-| has_z | bool | läs/skriv | Hämtar ett värde som indikerar om detta objekt har Z-koordinat. |
+| has_m | bool | r/w | Hämtar ett värde som indikerar om detta objekt har M-koordinat. |
+| has_z | bool | r/w | Hämtar ett värde som indikerar om detta objekt har Z-koordinat. |
 | is_closed | bool | r | Hämtar ett värde som indikerar om en kurva är sluten. <br/>            En kurva är sluten om dess startpunkt är lika med dess slutpunkt. |
 | is_empty | bool | r | Hämtar ett värde som indikerar om detta objekt är tomt. |
-| is_simple | bool | r | Hämtar ett värde som indikerar om detta objekt är enkelt ur SFA:s synvinkel. |
+| is_simple | bool | r | Hämtar ett värde som indikerar om detta objekt är enkel ur SFA:s synvinkel. |
 | is_valid | bool | r | Hämtar ett värde som indikerar om detta objekt är giltigt. |
 | null [static] | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | r | Hämtar en instans av null-geometri. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Hämtar SpatialReferenceSystem för detta objekt.<br/>            Denna egenskap kan vara <see langword=\"null\" />, om SpatialReferenceSystem är okänt.<br/>            Tilldelning av ett nytt SpatialReferenceSystem kommer inte att utföra någon koordinattransformation, endast referensen kommer att ändras. |
@@ -37,16 +37,16 @@ url: /sv/python-net/aspose.gis.geometries/curve/
 | :- | :- |
 | [as_binary()](#as_binary__1) | Översätter denna geometri till dess Well-Known Binary-representation. |
 | [as_binary(variant)](#as_binary_variant_2) | Översätter denna geometri till dess Well-Known Binary-representation. |
-| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_3) | Exporterar denna geometri till en bildrepresentation. |
-| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_4) | Exporterar denna geometri till en bildrepresentation. |
-| [as_image(width, height, renderer, symbolizer)](#as_image_width_height_renderer_symbolizer_5) | Exporterar denna geometri till en bildrepresentation. |
+| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_3) | Exportera denna geometri till en bildrepresentation. |
+| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_4) | Exportera denna geometri till en bildrepresentation. |
+| [as_image(width, height, renderer, symbolizer)](#as_image_width_height_renderer_symbolizer_5) | Exportera denna geometri till en bildrepresentation. |
 | [as_text()](#as_text__6) | Översätter denna geometri till dess Well-Known Text-representation. |
 | [as_text(variant)](#as_text_variant_7) | Översätter denna geometri till dess Well-Known Text-representation. |
 | [as_text(variant, format)](#as_text_variant_format_8) | Översätter denna geometri till dess Well-Known Text-representation. |
 | [clone()](#clone__9) | Klonar detta objekt. |
 | [covered_by(other)](#covered_by_other_10) | Bestämmer om denna geometri täcks av en specificerad geometri. |
 | [covers(other)](#covers_other_11) | Bestämmer om denna geometri täcker en specificerad geometri. |
-| [crosses(other)](#crosses_other_12) | Bestämmer om denna geometri och en specificerad geometri korsar. |
+| [crosses(other)](#crosses_other_12) | Bestämmer om denna geometri och en specificerad geometri skär varandra. |
 | [difference(other)](#difference_other_13) | Subtraherar en specificerad geometri från denna geometri. |
 | [disjoint(other)](#disjoint_other_14) | Bestämmer om denna geometri är disjunkt från en specificerad geometri. |
 | [from_binary(wkb)](#from_binary_wkb_15) | Skapar en geometri från dess Well-Known Binary-representation. |
@@ -58,15 +58,15 @@ url: /sv/python-net/aspose.gis.geometries/curve/
 | [get_centroid()](#get_centroid__21) | Beräknar centroiden för denna geometri. |
 | [get_convex_hull()](#get_convex_hull__22) | Beräknar den konvexa höljet för denna geometri. |
 | [get_distance_to(other)](#get_distance_to_other_23) | Beräknar det minsta avståndet mellan denna geometri och en specificerad geometri. |
-| [get_extent()](#get_extent__24) | Beräknar och returnerar en omgivande utbredning av denna geometri. |
+| [get_extent()](#get_extent__24) | Beräknar och returnerar ett omfång som avgränsar denna geometri. |
 | [get_length()](#get_length__25) | Beräknar längden på denna geometri. |
 | [intersection(other)](#intersection_other_26) | Bygger en skärning mellan denna geometri och en specificerad geometri. |
-| [intersects(extent)](#intersects_extent_27) | Bestämmer om denna geometri skär ett specificerat område. |
+| [intersects(extent)](#intersects_extent_27) | Bestämmer om denna geometri skär ett specificerat omfång. |
 | [intersects(other)](#intersects_other_28) | Bestämmer om denna geometri och en specificerad geometri skär varandra. |
 | [overlaps(other)](#overlaps_other_29) | Bestämmer om denna geometri överlappar med en specificerad geometri. |
-| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_30) | Bestämmer om DE-9IM-skärningsmatrisen för denna geometri och en specificerad geometri matchar det angivna mönstret. |
+| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_30) | Bestämmer om DE-9IM-intersectionsmatrisen för denna geometri och en specificerad geometri matchar det angivna mönstret. |
 | [replace_polygons_by_lines()](#replace_polygons_by_lines__31) | Hämtar polygoner som representeras som linjer i denna geometri. |
-| reverse() | Vänder denna kurva. |
+| reverse() | Vänder på denna kurva. |
 | [round_m(digits)](#round_m_digits_32) | Avrundar M-koordinaten till ett specificerat antal decimaler. |
 | [round_xy(digits)](#round_xy_digits_33) | Avrundar X- och Y-koordinaterna till ett specificerat antal decimaler. |
 | [round_z(digits)](#round_z_digits_34) | Avrundar Z-koordinaten till ett specificerat antal decimaler. |
@@ -75,13 +75,13 @@ url: /sv/python-net/aspose.gis.geometries/curve/
 | [spatially_equals(other)](#spatially_equals_other_36) | Bestämmer om denna geometri är rumsligt lika med en specificerad geometri. |
 | [sym_difference(other)](#sym_difference_other_37) | Skapar en symmetrisk differens mellan denna geometri och en specificerad geometri. |
 | [to_editable()](#to_editable__38) | Hämtar en redigerbar kopia av denna geometri. |
-| [to_linear_geometry()](#to_linear_geometry__39) | Hämtar en ungefärlig eller motsvarande icke-kurv version av denna geometri med standard <c>tolerance</c>. |
-| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_40) | Hämtar en ungefärlig eller motsvarande icke-kurv version av denna geometri med den angivna <c>tolerance</c>. |
+| [to_linear_geometry()](#to_linear_geometry__39) | Hämtar en ungefärlig eller motsvarande icke‑kurv version av denna geometri med standard <c>tolerance</c>. |
+| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_40) | Hämtar en ungefärlig eller motsvarande icke‑kurv version av denna geometri med den specificerade <c>tolerance</c>. |
 | [to_svg(extent)](#to_svg_extent_41) | Översätter denna geometri till Svg-representation. |
 | [touches(other)](#touches_other_42) | Bestämmer om denna geometri och en specificerad geometri rör varandra. |
 | [union(other)](#union_other_43) | Förenar denna geometri och en specificerad geometri. |
 | [union(other)](#union_other_44) | Förenar denna geometri och en specificerad geometri. |
-| [within(extent)](#within_extent_45) | Bestämmer om denna geometri ligger inom ett specificerat omfång. |
+| [within(extent)](#within_extent_45) | Bestämmer om denna geometri ligger inom ett specificerat område. |
 | [within(other)](#within_other_46) | Bestämmer om denna geometri ligger inom en specificerad geometri. |
 
 
@@ -130,17 +130,17 @@ url: /sv/python-net/aspose.gis.geometries/curve/
  as_image(output_path, width, height, renderer, symbolizer) 
 ```
 
-Exporterar denna geometri till en bildrepresentation.
+Exportera denna geometri till en bildrepresentation.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till utdata bilden. |
+| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till den utgående bilden. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Bredd på kartan. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Höjd på kartan. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderare att använda. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | En symbolizer att använda för rendering. Om <see langword="null" />, används standard symbolizer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | En symbolizer att använda för rendering. Om <see langword=\"null\" /> används standard‑symbolizer. |
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_4}
 
@@ -149,17 +149,17 @@ Exporterar denna geometri till en bildrepresentation.
  as_image(output_path, width, height, renderer, symbolizer) 
 ```
 
-Exporterar denna geometri till en bildrepresentation.
+Exportera denna geometri till en bildrepresentation.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| utdata_sökväg | string | Sökväg till utdata bilden. |
+| output_path | string | Sökväg till den utgående bilden. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Bredd på kartan. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Höjd på kartan. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderare att använda. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | En symbolizer att använda för rendering. Om <see langword="null" />, används standard symbolizer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | En symbolizer att använda för rendering. Om <see langword=\"null\" /> används standard‑symbolizer. |
 
 ### Method: as_image(width, height, renderer, symbolizer) {#as_image_width_height_renderer_symbolizer_5}
 
@@ -168,7 +168,7 @@ Exporterar denna geometri till en bildrepresentation.
  as_image(width, height, renderer, symbolizer) 
 ```
 
-Exporterar denna geometri till en bildrepresentation.
+Exportera denna geometri till en bildrepresentation.
 
 **Parameters:**
 
@@ -177,7 +177,7 @@ Exporterar denna geometri till en bildrepresentation.
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Bredd på kartan. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Höjd på kartan. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderare att använda. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | En symbolizer att använda för rendering. Om <see langword="null" />, används standard symbolizer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | En symbolizer att använda för rendering. Om <see langword=\"null\" /> används standard‑symbolizer. |
 
 **Returns**
 
@@ -260,7 +260,7 @@ Klonar detta objekt.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Geometry](/psd/python-net/aspose.gis.geometries/geometry) | Klona av detta objekt |
+| [Geometry](/psd/python-net/aspose.gis.geometries/geometry) | Klonen av detta objekt |
 
 
 ### Method: covered_by(other) {#covered_by_other_10}
@@ -282,7 +282,7 @@ Bestämmer om denna geometri täcks av en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword="true" /> om denna geometri är "spatially covered by" en annan geometri. <see langword="false" /> annars. |
+| bool | <see langword=\"true\" /> om denna geometri är \"spatially covered by\" en annan geometri. <see langword=\"false\" /> annars. |
 
 
 ### Method: covers(other) {#covers_other_11}
@@ -304,7 +304,7 @@ Bestämmer om denna geometri täcker en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword="true" /> om denna geometri "spatially covers" en annan geometri. <see langword="false" /> annars. |
+| bool | <see langword=\"true\" /> om denna geometri \"spatially covers\" en annan geometri. <see langword=\"false\" /> annars. |
 
 
 ### Method: crosses(other) {#crosses_other_12}
@@ -314,7 +314,7 @@ Bestämmer om denna geometri täcker en specificerad geometri.
  crosses(other) 
 ```
 
-Bestämmer om denna geometri och en specificerad geometri korsar.
+Bestämmer om denna geometri och en specificerad geometri skär varandra.
 
 **Parameters:**
 
@@ -326,7 +326,7 @@ Bestämmer om denna geometri och en specificerad geometri korsar.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword="true" /> om denna geometri "spatially crosses" en annan geometri. <see langword="false" /> annars. |
+| bool | <see langword=\"true\" /> om denna geometri \"spatially crosses\" en annan geometri. <see langword=\"false\" /> annars. |
 
 
 ### Method: difference(other) {#difference_other_13}
@@ -370,7 +370,7 @@ Bestämmer om denna geometri är disjunkt från en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri är \"rumsligt åtskild\" från en annan geometri. <see langword=\"false\" /> annars. |
+| bool | <see langword=\"true\" /> om denna geometri är \"spatialt åtskild\" från en annan geometri. <see langword=\"false\" /> annars. |
 
 
 ### Method: from_binary(wkb)  [static] {#from_binary_wkb_15}
@@ -392,7 +392,7 @@ Skapar en geometri från dess Well-Known Binary-representation.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri representerad av argumentet. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representeras av argumentet. |
 
 
 ### Method: from_binary(wkb, spatial_reference_system)  [static] {#from_binary_wkb_spatial_reference_system_16}
@@ -415,7 +415,7 @@ Skapar en geometri från dess Well-Known Binary-representation.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri representerad av argumentet. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representeras av argumentet. |
 
 
 ### Method: from_text(wkt)  [static] {#from_text_wkt_17}
@@ -437,7 +437,7 @@ Skapar en geometri från dess Well-Known Text-representation.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri representerad av argumentet. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representeras av argumentet. |
 
 
 ### Method: from_text(wkt, spatial_reference_system)  [static] {#from_text_wkt_spatial_reference_system_18}
@@ -460,7 +460,7 @@ Skapar en geometri från dess Well-Known Text-representation.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri representerad av argumentet. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representeras av argumentet. |
 
 
 ### Method: get_area() {#get_area__19}
@@ -476,7 +476,7 @@ Beräknar arean av denna geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| double | Arean av denna geometri.<br/>            Summan av områdena för element i denna geometri om denna geometri är en [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
+| double | Arean av denna geometri.<br/>            Summan av områdena för elementen i denna geometri om denna geometri är en [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
 
 
 ### Method: get_buffer(distance, quadrant_segments) {#get_buffer_distance_quadrant_segments_20}
@@ -492,8 +492,8 @@ Beräknar ett buffertområde runt denna geometri.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| avstånd | double | Bredden på buffertområdet. |
-| quadrant_segments | int | Antal segment som används för att approximera en 90-graders kurvatur.<br/>            Ju större detta tal är, desto bättre blir kurvaproximationen.<br/>            Standardvärdet är 30. |
+| avstånd | double | Bredden på buffertregionen. |
+| quadrant_segments | int | Antal segment som används för att approximera en 90-graders krökning.<br/>            Ju större detta tal är, desto bättre blir approximationen av kurvor.<br/>            Standardvärdet är 30. |
 
 **Returns**
 
@@ -515,7 +515,7 @@ Beräknar centroiden för denna geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Centroiden för denna geometri. Om denna geometri är tom returneras en tom punkt.<br/>            Centroiden är lika med centroiden för de geometriska objekt med högst dimension i denna geometri<br/>            (t.ex. om både punkter och linjer finns i geometrin, bidrar endast linjer till centroiden). |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Centroiden för denna geometri. Om denna geometri är tom returneras en tom punkt.<br/>            Centroiden är lika med centroiden för de geometrier med högst dimension i denna geometri<br/>            (t.ex. om både punkter och linjer finns i geometrin, bidrar endast linjer till centroiden). |
 
 
 ### Method: get_convex_hull() {#get_convex_hull__22}
@@ -531,7 +531,7 @@ Beräknar den konvexa höljet för denna geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar ett konvext hölje för denna geometri.<br/>            Om denna geometri saknar punkter är resultatet [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Om denna geometri har endast en punkt är resultatet den punkten.<br/>            Om denna geometri har två punkter är resultatet ett [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) med punkterna.<br/>            Om denna geometri har tre eller fler punkter är resultatet ett [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) som representerar ett konvext<br/>            hölje runt alla geometripunkter. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar ett konvext hölje av denna geometri.<br/>            Om denna geometri saknar punkter är resultatet [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Om denna geometri har endast en punkt är resultatet den punkten.<br/>            Om denna geometri har två punkter är resultatet en [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) med punkterna.<br/>            Om denna geometri har tre eller fler punkter är resultatet en [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) som representerar ett konvext<br/>            hölje runt alla geometripunkter. |
 
 
 ### Method: get_distance_to(other) {#get_distance_to_other_23}
@@ -563,7 +563,7 @@ Beräknar det minsta avståndet mellan denna geometri och en specificerad geomet
  get_extent() 
 ```
 
-Beräknar och returnerar en omgivande utbredning av denna geometri.
+Beräknar och returnerar ett omfång som avgränsar denna geometri.
 
 **Returns**
 
@@ -585,7 +585,7 @@ Beräknar längden på denna geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| double | Längden på denna geometri.<br/>            Perimeter om detta är en [Polygon](/psd/python-net/aspose.gis.geometries/polygon/).<br/>            Summan av längderna för element i denna geometri om denna geometri är en [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
+| double | Längden på denna geometri.<br/>            Omkretsen om detta är en [Polygon](/psd/python-net/aspose.gis.geometries/polygon/).<br/>            Summan av längderna för elementen i denna geometri om denna geometri är en [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
 
 
 ### Method: intersection(other) {#intersection_other_26}
@@ -617,7 +617,7 @@ Bygger en skärning mellan denna geometri och en specificerad geometri.
  intersects(extent) 
 ```
 
-Bestämmer om denna geometri skär ett specificerat område.
+Bestämmer om denna geometri skär ett specificerat omfång.
 
 **Parameters:**
 
@@ -629,7 +629,7 @@ Bestämmer om denna geometri skär ett specificerat område.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri skär avgränsningen; <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri skär avgränsningen; <see langword="false" /> annars. |
 
 
 ### Method: intersects(other) {#intersects_other_28}
@@ -651,7 +651,7 @@ Bestämmer om denna geometri och en specificerad geometri skär varandra.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri \"rumsligt skär\" en annan geometri. <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri "spatialt skär" en annan geometri. <see langword="false" /> annars. |
 
 
 ### Method: overlaps(other) {#overlaps_other_29}
@@ -673,7 +673,7 @@ Bestämmer om denna geometri överlappar med en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri \"rumsligt överlappar\" en annan geometri. <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri "spatialt överlappar" en annan geometri. <see langword="false" /> annars. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_30}
@@ -683,20 +683,20 @@ Bestämmer om denna geometri överlappar med en specificerad geometri.
  relate(other, intersection_pattern_matrix) 
 ```
 
-Bestämmer om DE-9IM-skärningsmatrisen för denna geometri och en specificerad geometri matchar det angivna mönstret.
+Bestämmer om DE-9IM-intersectionsmatrisen för denna geometri och en specificerad geometri matchar det angivna mönstret.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri. |
-| intersection_pattern_matrix | string | Ett mönster att matcha mot.<br/> Detta bör vara en sträng med längd lika med 9.<br/> Varje tecken i strängen representerar förväntad dimension av en skärning:<ul><br/><li>character 0 - mellan interiörerna hos geometrierna.</li><br/><li>character 1 - mellan interiören av denna geometri och gränsen av en annan geometri.</li><br/><li>character 2 - mellan interiören av denna geometri och exteriören av en annan geometri.</li><br/><li>character 3 - mellan gränsen av denna geometri och interiören av en annan geometri.</li><br/><li>character 4 - mellan gränserna hos geometrierna.</li><br/><li>character 5 - mellan gränsen av denna geometri och exteriören av en annan geometri.</li><br/><li>character 6 - mellan exteriören av denna geometri och interiören av en annan geometri.</li><br/><li>character 7 - mellan exteriören av denna geometri och gränsen av en annan geometri.</li><br/><li>character 8 - mellan exteriörerna hos geometrierna.</li><br/></ul><br/> Möjliga värden för varje tecken är:<ul><br/><li>* - vilket värde som helst;</li><br/><li>F - ingen skärning;</li><br/><li>T - någon skärning;</li><br/><li>0 - punktskärning (t.ex. gemensam punkt);</li><br/><li>1 - linjeskärning (t.ex. gemensamt linjesegment);</li><br/><li>2 - områdesskärning (t.ex. gemensam del av polygon);</li><br/></ul><br/> Till exempel betyder ett skärningsmönster \"F0*******\" att det inte får finnas någon skärning mellan geometriernas interiörer och att skärningen mellan geometriernas gränser måste vara en punkt. Se OpenGIS Simple Features Specification för mer detaljer om skärningsmatrisens mönster. |
+| intersection_pattern_matrix | string | Ett mönster att matcha mot.<br/>            Detta bör vara en sträng med längd lika med 9.<br/>            Varje tecken i strängen representerar förväntad dimension av en skärning:<br/>            <ul><br/>            <li>tecken 0 - mellan geometriernas interiörer.</li><br/>            <li>tecken 1 - mellan interiören av denna geometri och gränsen av en annan geometri.</li><br/>            <li>tecken 2 - mellan interiören av denna geometri och exteriören av en annan geometri.</li><br/>            <li>tecken 3 - mellan gränsen av denna geometri och interiören av en annan geometri.</li><br/>            <li>tecken 4 - mellan geometriernas gränser.</li><br/>            <li>tecken 5 - mellan gränsen av denna geometri och exteriören av en annan geometri.</li><br/>            <li>tecken 6 - mellan exteriören av denna geometri och interiören av en annan geometri.</li><br/>            <li>tecken 7 - mellan exteriören av denna geometri och gränsen av en annan geometri.</li><br/>            <li>tecken 8 - mellan geometriernas exteriörer.</li><br/>            </ul><br/>            Möjliga värden för varje tecken är:<br/>            <ul><br/>            <li>* - vilket värde som helst;</li><br/>            <li>F - ingen skärning;</li><br/>            <li>T - någon skärning;</li><br/>            <li>0 - punktskärning (t.ex. gemensam punkt);</li><br/>            <li>1 - linjeskärning (t.ex. gemensam linjesegment);</li><br/>            <li>2 - områdesskärning (t.ex. gemensam del av polygon);</li><br/>            </ul><br/>            Till exempel betyder ett skärningsmönster "F0*******" att det inte får finnas någon skärning mellan geometriernas interiörer<br/>            och att skärningen mellan geometriernas gränser måste vara en punkt.<br/>            Se OpenGIS Simple Features Specification för mer detaljer om skärningsmatrisens mönster. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna skärningsmatris matchar mönstret; <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna skärningsmatris matchar mönstret; <see langword="false" /> annars. |
 
 
 ### Method: replace_polygons_by_lines() {#replace_polygons_by_lines__31}
@@ -712,7 +712,7 @@ Hämtar polygoner som representeras som linjer i denna geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som saknar polygongeometrier. Följande transformationer tillämpas:<br/> <ul><br/><li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s linjäriseras<br/> (omvandlas till [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/><li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s slås samman till [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/></ul> |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som inte har några polygongeometrier. Följande transformationer tillämpas:<br/>            <ul><br/>            <li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s linjäriseras<br/>            (omvandlas till [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/>            <li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s slås ihop till [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/>            </ul> |
 
 
 ### Method: round_m(digits) {#round_m_digits_32}
@@ -779,7 +779,7 @@ Bestämmer om denna geometri rumsligt innehåller en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri \"rumsligt innehåller\" en annan geometri. <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri "spatialt innehåller" en annan geometri. <see langword="false" /> annars. |
 
 
 ### Method: spatially_equals(other) {#spatially_equals_other_36}
@@ -801,7 +801,7 @@ Bestämmer om denna geometri är rumsligt lika med en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri \"rumsligt är lika med\" den angivna geometrin. <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri "spatialt är lika med" den angivna geometrin. <see langword="false" /> annars. |
 
 
 ### Method: sym_difference(other) {#sym_difference_other_37}
@@ -823,7 +823,7 @@ Skapar en symmetrisk differens mellan denna geometri och en specificerad geometr
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar en symmetrisk differens av denna geometri och ett argument. Resultatgeometrin innehåller<br/> en punktmängd som finns i en av geometrierna men inte i båda. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar en symmetrisk differens av denna geometri och ett argument. Resultatgeometrin innehåller<br/>            punktmängd som finns i en av geometrierna men inte i båda. |
 
 
 ### Method: to_editable() {#to_editable__38}
@@ -849,13 +849,13 @@ Hämtar en redigerbar kopia av denna geometri.
  to_linear_geometry() 
 ```
 
-Hämtar en ungefärlig eller motsvarande icke-kurv version av denna geometri med standard <c>tolerance</c>.
+Hämtar en ungefärlig eller motsvarande icke‑kurv version av denna geometri med standard <c>tolerance</c>.
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | En [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) som approximerar eller är motsvarande denna kurva.<br/>            Detta är motsvarigheten till <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) med<br/>            standard <c>tolerance</c>. Standardvärdet för <c>tolerance</c> beror på [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/>            av denna geometri:<br/>            <ul><br/>            <li> För projicerade SRS är toleransen 0.001 meter (i SRS-enheter) </li><br/>            <li> För geografiska SRS är toleransen <c>1e-5</c> grader (i SRS-enheter) </li><br/>            <li> För okända SRS är toleransen <c>1e-5</c> </li><br/>            </ul><br/>            För mer detaljer om vilka transformationer som tillämpas, se <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) specifikation. |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | En [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) som approximerar eller är ekvivalent med denna kurva.<br/>            Detta är motsvarigheten till <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) med<br/>            standard <c>tolerance</c>. Standardvärdet för <c>tolerance</c> beror på [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) för denna geometri:<br/>            <ul><br/>            <li> För projicerade SRS är toleransen 0.001 meter (i SRS-enheter) </li><br/>            <li> För geografiska SRS är toleransen <c>1e-5</c> grader (i SRS-enheter) </li><br/>            <li> För okända SRS är toleransen <c>1e-5</c> </li><br/>            </ul><br/>            För mer detaljer om vilka transformationer som tillämpas, se specifikationen för <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float). |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_40}
@@ -865,19 +865,19 @@ Hämtar en ungefärlig eller motsvarande icke-kurv version av denna geometri med
  to_linear_geometry(tolerance) 
 ```
 
-Hämtar en ungefärlig eller motsvarande icke-kurv version av denna geometri med den angivna <c>tolerance</c>.
+Hämtar en ungefärlig eller motsvarande icke‑kurv version av denna geometri med den specificerade <c>tolerance</c>.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| tolerans | double | Den <c>tolerance</c> som ska användas. Resultatet garanteras vara mindre än <c>tolerance</c> från den<br/> kurviga geometrin, såvida inte antalet punkter som behövs för att linjärisera geometrin överstiger per‑kvadrant‑maximaltalet,<br/> som för närvarande är 10000 punkter. |
+| tolerans | double | Den <c>tolerance</c> som ska användas. Resultatet garanteras vara mindre än <c>tolerance</c> från den<br/>             krökta geometrin, såvida inte antalet punkter som behövs för att linjärisera geometrin överstiger per‑kvadrant‑maximaltalet,<br/>             som för närvarande är 10000 punkter. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | En [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) som approximerar eller är ekvivalent med denna kurva:<br/>             <ul><br/>             Om detta objekt är [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) självt är resultatet ekvivalent med detta objekt<br/>             Om detta objekt är [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) är resultatet den cirkulära strängen linjäriserad med den angivna <paramref name="tolerance" /><br/>             Om detta objekt är [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) - linjäriseras alla kurvor från det och sammanfogas sedan till [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | En [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) som approximerar eller är ekvivalent med denna kurva:<br/>             <ul><br/>             Om detta objekt är [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) självt är resultatet ekvivalent med detta objekt<br/>             Om detta objekt är [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) är resultatet den cirkulära strängen linjäriserad med den angivna <paramref name=\"tolerance\" /><br/>             Om detta objekt är [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) - alla kurvor från den linjäriseras och sedan sammanfogas till en [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
 
 
 ### Method: to_svg(extent) {#to_svg_extent_41}
@@ -921,7 +921,7 @@ Bestämmer om denna geometri och en specificerad geometri rör varandra.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri \"rumsligt rör\" en annan geometri. <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri "spatially touches" en annan geometri. <see langword="false" /> annars. |
 
 
 ### Method: union(other) {#union_other_43}
@@ -943,7 +943,7 @@ Förenar denna geometri och en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar en union av denna geometri och ett argument. Resultatgeometrin innehåller<br/> en punktmängd som finns i denna geometri eller i ett argument. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar en union av denna geometri och ett argument. Resultatgeometrin innehåller<br/>            punktmängd som finns i denna geometri eller i ett argument. |
 
 
 ### Method: union(other) {#union_other_44}
@@ -965,7 +965,7 @@ Förenar denna geometri och en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar en union av denna geometri och ett argument. Resultatgeometrin innehåller<br/> en punktmängd som finns i denna geometri eller i ett argument. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | En geometri som representerar en union av denna geometri och ett argument. Resultatgeometrin innehåller<br/>            punktmängd som finns i denna geometri eller i ett argument. |
 
 
 ### Method: within(extent) {#within_extent_45}
@@ -975,7 +975,7 @@ Förenar denna geometri och en specificerad geometri.
  within(extent) 
 ```
 
-Bestämmer om denna geometri ligger inom ett specificerat omfång.
+Bestämmer om denna geometri ligger inom ett specificerat område.
 
 **Parameters:**
 
@@ -987,7 +987,7 @@ Bestämmer om denna geometri ligger inom ett specificerat omfång.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri är inom omfånget; <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri är inom omfånget; <see langword="false" /> annars. |
 
 
 ### Method: within(other) {#within_other_46}
@@ -1009,6 +1009,6 @@ Bestämmer om denna geometri ligger inom en specificerad geometri.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" /> om denna geometri \"rumsligt ligger inom\" en annan geometri. <see langword=\"false\" /> annars. |
+| bool | <see langword="true" /> om denna geometri är "spatially within" en annan geometri. <see langword="false" /> annars. |
 
 

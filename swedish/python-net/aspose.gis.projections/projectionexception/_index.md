@@ -1,5 +1,5 @@
 ---
-title: "ProjectionException klass"
+title: "ProjectionException-klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.projections/projectionexception/

@@ -1,5 +1,5 @@
 ---
-title: "MapCoordinatesSection klass"
+title: "MapCoordinatesSection-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinatessection/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MapCoordinatesSection()](#MapCoordinatesSection__1) | Initierar en ny instans av MapCoordinatesSection klass |
-| [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | Initierar en ny instans av MapCoordinatesSection klass |
+| [MapCoordinatesSection()](#MapCoordinatesSection__1) | Initierar en ny instans av MapCoordinatesSection-klassen |
+| [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | Initierar en ny instans av MapCoordinatesSection-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -32,7 +32,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
  MapCoordinatesSection() 
 ```
 
-Initierar en ny instans av MapCoordinatesSection klass
+Initierar en ny instans av MapCoordinatesSection-klassen
 
 ### Constructor: MapCoordinatesSection(coordinates_count, holes_count) {#MapCoordinatesSection_coordinates_count_holes_count_2}
 
@@ -41,7 +41,7 @@ Initierar en ny instans av MapCoordinatesSection klass
  MapCoordinatesSection(coordinates_count, holes_count) 
 ```
 
-Initierar en ny instans av MapCoordinatesSection klass
+Initierar en ny instans av MapCoordinatesSection-klassen
 
 **Parameters:**
 

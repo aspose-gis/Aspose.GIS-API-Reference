@@ -1,5 +1,5 @@
 ---
-title: "KmlItemIconStates uppräkning"
+title: "KmlItemIconStates Enumeration"
 type: docs
 weight: 140
 url: /sv/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -14,7 +14,7 @@ Anger det aktuella tillståndet för en kml:NetworkLink eller kml:Folder.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CLOSED | Stängd mapp. |
 | ERROR | Fel vid hämtning. |

@@ -1,5 +1,5 @@
 ---
-title: "UnitEntry klass"
+title: "UnitEntry-klass"
 type: docs
 weight: 120
 url: /sv/python-net/aspose.gis.epsg/unitentry/

@@ -1,5 +1,5 @@
 ---
-title: "WktTokenType enumeration"
+title: "WktTokenType-enumeration"
 type: docs
 weight: 110
 url: /sv/python-net/aspose.gis.common.formats.wkt/wkttokentype/
@@ -14,16 +14,16 @@ url: /sv/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| STÄNG |  |
-| KOMMA |  |
+| CLOSE |  |
+| COMMA |  |
 | DATE_TIME |  |
 | EOF |  |
 | EQUALS |  |
 | OGILTIG |  |
-| NYCKELORD |  |
+| KEYWORD |  |
 | NUMMER |  |
 | ÖPPNA |  |
 | SEMI_COLON |  |
-| STRÄNG |  |
+| STRING |  |

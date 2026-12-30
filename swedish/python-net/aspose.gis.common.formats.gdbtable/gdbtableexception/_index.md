@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GdbTableException()](#GdbTableException__1) | Initierar en ny instans av GdbTableException-klassen |
-| [GdbTableException(message)](#GdbTableException_message_2) | Initierar en ny instans av GdbTableException-klassen |
+| [GdbTableException()](#GdbTableException__1) | Initierar en ny instans av GdbTableException klass |
+| [GdbTableException(message)](#GdbTableException_message_2) | Initierar en ny instans av GdbTableException klass |
 
 
 ### Constructor: GdbTableException() {#GdbTableException__1}
@@ -27,7 +27,7 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
  GdbTableException() 
 ```
 
-Initierar en ny instans av GdbTableException-klassen
+Initierar en ny instans av GdbTableException klass
 
 ### Constructor: GdbTableException(message) {#GdbTableException_message_2}
 
@@ -36,7 +36,7 @@ Initierar en ny instans av GdbTableException-klassen
  GdbTableException(message) 
 ```
 
-Initierar en ny instans av GdbTableException-klassen
+Initierar en ny instans av GdbTableException klass
 
 **Parameters:**
 

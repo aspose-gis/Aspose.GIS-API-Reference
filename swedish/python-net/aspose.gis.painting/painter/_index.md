@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.painting/painter/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| teckensnitt | System.Drawing.Font | läs/skriv |  |
+| teckensnitt | System.Drawing.Font | r/w |  |
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r/w |    |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
@@ -40,7 +40,7 @@ url: /sv/python-net/aspose.gis.painting/painter/
 | [measure_text(text, font)](#measure_text_text_font_1) |    |
 | [measure_text_characters(text, font)](#measure_text_characters_text_font_2) |    |
 | rotate(cos, sin) |  |
-| rotate(grader) |  |
+| rotate(degrees) |  |
 | scale(zoom_x, zoom_y) |  |
 | start_new_layer(opacity) |  |
 | start_new_layer(options) |  |

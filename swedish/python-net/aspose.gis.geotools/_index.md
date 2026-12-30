@@ -11,8 +11,8 @@ url: /sv/python-net/aspose.gis.geotools/
 ## **Classes**
 | **Klass** | **Beskrivning** |
 | :- | :- |
-| [GeneratorTiles](/psd/python-net/aspose.gis.geotools/generatortiles/) | Generator för kakel |
-| [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions/) | Alternativ för att rendera kakel |
+| [GeneratorTiles](/psd/python-net/aspose.gis.geotools/generatortiles/) | Generator av kartplattor |
+| [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions/) | Alternativ för att rendera kartplattor |
 | [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) | Generator för slumpmässiga punkter, linjer och polygoner på givna plan. |
 | [GeometryOperations](/psd/python-net/aspose.gis.geotools/geometryoperations/) | Geometrioperationsklassen tillhandahåller ytterligare geoprocesseringsalgoritmer för geometrier. |
 | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/) | Alternativ för att producera linjer på yta eller område. |
@@ -22,6 +22,6 @@ url: /sv/python-net/aspose.gis.geotools/
 | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/) | Alternativ för Aspose.Gis.GeoTools.GeometryOperations.SimplifySegments(Aspose.Gis.Geometries.IGeometry,Aspose.Gis.GeoTools.SimplifySegmentsOptions). |
 | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions/) | Generator-specifika alternativ för [GeoGenerator.produce_polygons(rect, options)](/psd/python-net/aspose.gis.geotools/geogenerator/). |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
-| [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces/) | Beskriver de objektplatser som används av [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/). |
+| [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces/) | Beskriver objektplaceringar som används av [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/). |

@@ -1,5 +1,5 @@
 ---
-title: "MapObjectTypeCodes uppräkning"
+title: "MapObjectTypeCodes enumeration"
 type: docs
 weight: 80
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttypecodes/
@@ -14,27 +14,27 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | ARC |  |
 | SAMLING |  |
-| ANPASSAD_PUNKT |  |
-| ELIPSE |  |
-| FONT_PUNKT |  |
-| LINJE |  |
-| FLER_PUNKT |  |
-| MULTI_POLYLINJE |  |
+| CUSTOM_POINT |  |
+| ELLIPSE |  |
+| FONT_POINT |  |
+| LINE |  |
+| MULTI_POINT |  |
+| MULTI_POLYLINE |  |
 | INGEN |  |
-| PUNKT |  |
-| POLYLINJE |  |
-| REKTANGEL |  |
+| POINT |  |
+| POLYLINE |  |
+| RECTANGLE |  |
 | REGION |  |
-| AVRUNDA_REKTANGEL |  |
+| ROUNDED_RECTANGLE |  |
 | TEXT |  |
-| OKÄND1 |  |
-| V450_MULTI_POLYLINJE |  |
+| UNKNOWN1 |  |
+| V450_MULTI_POLYLINE |  |
 | V450_REGION |  |
-| V800_SAMLING |  |
-| V800_MULTI_PUNKT |  |
-| V800_MULTI_POLYLINJE |  |
+| V800_COLLECTION |  |
+| V800_MULTI_POINT |  |
+| V800_MULTI_POLYLINE |  |
 | V800_REGION |  |

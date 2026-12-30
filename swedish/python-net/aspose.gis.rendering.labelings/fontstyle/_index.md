@@ -14,10 +14,10 @@ Specificerar stil som ska tillämpas på text.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| BOLD | Fet text. |
-| ITALIC | Kursiv text. |
+| FET | Fet text. |
+| KURSIV | Kursiv text. |
 | REGULAR | Vanlig text. |
-| STRIKEOUT | Text med ett streck genom mitten. |
-| UNDERLINE | Understruken text. |
+| GENOMSTRUKEN | Text med en linje genom mitten. |
+| UNDERSTRUKEN | Understruken text. |

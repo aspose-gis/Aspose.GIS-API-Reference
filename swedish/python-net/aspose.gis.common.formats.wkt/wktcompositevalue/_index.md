@@ -1,5 +1,5 @@
 ---
-title: "WktCompositeValue klass"
+title: "WktCompositeValue-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
@@ -404,7 +404,7 @@ url: /sv/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | index | int |  |
-| output | float[] |  |
+| utdata | float[] |  |
 
 **Returns**
 

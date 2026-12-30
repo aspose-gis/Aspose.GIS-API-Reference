@@ -18,13 +18,13 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | Initierar en ny instans av KmlLineStyle-klassen |
+| [KmlLineStyle()](#KmlLineStyle__1) | Initierar en ny instans av KmlLineStyle‑klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| färg | System.Drawing.Color | läs/skriv | Anger färgen på det grafiska elementet. Standardvärde . |
+| färg | System.Drawing.Color | r/w | Anger färgen på det grafiska elementet. Standardvärde . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Anger färgläget för det grafiska elementet. Standardvärde: normal. |
-| bredd | double | läs/skriv | Linjens bredd i pixlar. Standardvärdet är '1'. |
+| width | double | r/w | Linjens bredd i pixlar. Standardvärdet är '1'. |
 
 
 ### Constructor: KmlLineStyle() {#KmlLineStyle__1}
@@ -34,5 +34,5 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-Initierar en ny instans av KmlLineStyle-klassen
+Initierar en ny instans av KmlLineStyle‑klassen
 

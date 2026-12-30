@@ -1,5 +1,5 @@
 ---
-title: "GdbCurveSegmentType uppräkning"
+title: "GdbCurveSegmentType Uppräkning"
 type: docs
 weight: 180
 url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
@@ -14,10 +14,10 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BEZIER |  |
 | CIRCULAR_ARC |  |
 | ELLIPTIC_ARC |  |
-| LINJE |  |
+| LINE |  |
 | SPIRAL |  |

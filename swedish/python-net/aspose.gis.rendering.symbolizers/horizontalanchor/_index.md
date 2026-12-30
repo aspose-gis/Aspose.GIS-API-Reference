@@ -1,5 +1,5 @@
 ---
-title: "HorizontalAnchor uppräkning"
+title: "HorizontalAnchor-enumeration"
 type: docs
 weight: 150
 url: /sv/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
@@ -14,8 +14,8 @@ Anger sidan som ska justeras horisontellt.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| MITT | Anger att centra kommer att justeras. |
-| VÄNSTER | Anger att vänstra sidor kommer att justeras. |
-| HÖGER | Anger att högra sidor kommer att justeras. |
+| CENTER | Anger att centra kommer att justeras. |
+| LEFT | Anger att vänstra sidor kommer att justeras. |
+| RIGHT | Anger att högra sidor kommer att justeras. |

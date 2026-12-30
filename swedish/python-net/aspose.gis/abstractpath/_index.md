@@ -1,5 +1,5 @@
 ---
-title: "AbstractPath-klass"
+title: "AbstractPath klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis/abstractpath/
@@ -17,7 +17,7 @@ url: /sv/python-net/aspose.gis/abstractpath/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | plats | string | r | Hämtar en strängrepresentation av platsen för detta <c>AbstractPath</c>. |
-| separator | char | r | Hämtar ett separator‑tecken som används för att separera katalognivåer i [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)-strängen. |
+| separator | char | r | Hämtar ett separator-tecken som används för att separera katalognivåer i [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) strängen. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /sv/python-net/aspose.gis/abstractpath/
 | [is_file()](#is_file__7) | Hämtar ett värde som indikerar om denna sökväg pekar på en befintlig fil som kan öppnas för läsning. |
 | [list_directory()](#list_directory__8) | Returnerar sökvägar som finns inuti detta <c>AbstractPath</c>, om det är en katalog. |
 | [open(access)](#open_access_9) | Öppnar detta <c>AbstractPath</c> som en fil. |
-| [with_extension(new_extension)](#with_extension_new_extension_10) | Returnerar ett nytt [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) med filändelsen ändrad till det angivna värdet. |
+| [with_extension(new_extension)](#with_extension_new_extension_10) | Returnerar en ny [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) med filändelsen ändrad till det angivna värdet. |
 
 
 ### Method: combine(location) {#combine_location_1}
@@ -69,13 +69,13 @@ Skapar ett [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) som represen
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| path | string | En sökväg på det lokala filsystemet, till exempel <c>"C:\\file.shp"</c> eller <c>"D:\\directory\\"</c>. |
+| path | string | En sökväg på det lokala filsystemet, till exempel <c>\"C:\\file.shp\"</c> eller <c>\"D:\\directory\\\"</c>. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | En [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) som representerar platsen som definieras av <paramref name="path" />. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | En [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) som representerar platsen som definieras av <paramref name=\"path\" />. |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -91,13 +91,13 @@ Skapar ett [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) från en str
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | En ström för att skapa en [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) från. <c>Aspose.GIS</c> disponerar inte strömmen. |
+| stream | _io.BufferedRandom | En ström för att skapa en [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) från. <c>Aspose.GIS</c> frigör inte strömmen. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | En instans av [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) med den angivna strömmen som innehåll. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | En instans av [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) med den angivna strömmen som dess innehåll. |
 
 
 ### Method: get_extension() {#get_extension__4}
@@ -113,7 +113,7 @@ Returnerar filändelsen för detta [AbstractPath](/psd/python-net/aspose.gis/abs
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Filändelsen för denna [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (inklusive punkten ".") eller<br/>            en tom sträng om [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) saknar filändelse. |
+| string | Filändelsen för detta [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (inklusive punkten \".\") eller<br/>            en tom sträng om [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) saknar filändelse. |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -129,7 +129,7 @@ Returnerar filnamnet och filändelsen för detta [AbstractPath](/psd/python-net/
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Tecknen efter det sista [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tecknet i [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). Om det<br/>            sista tecknet är [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tecknet, returneras en tom sträng. Om det inte finns några<br/>            [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tecken i [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/), returneras själva [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
+| string | Tecknen efter det sista [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tecknet i [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). Om det<br/>            sista tecknet är [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tecknet, returneras en tom sträng. Om det inte finns någon<br/>            [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tecken i [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/), returneras själva [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -145,7 +145,7 @@ Returnerar filnamnet för detta [AbstractPath](/psd/python-net/aspose.gis/abstra
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Strängen som returneras av [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) utan den sista punkten och alla efterföljande tecken. |
+| string | Strängen som returneras av [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) minus den sista punkten och alla efterföljande tecken. |
 
 
 ### Method: is_file() {#is_file__7}
@@ -161,7 +161,7 @@ Hämtar ett värde som indikerar om denna sökväg pekar på en befintlig fil so
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword="true" /> om platsen pekar på en fil; <see langword="false" /> annars. |
+| bool | <see langword=\"true\" /> om platsen pekar på en fil; <see langword=\"false\" /> annars. |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -209,7 +209,7 @@ Returnerar sökvägar som finns inuti detta <c>AbstractPath</c>, om det är en k
  with_extension(new_extension) 
 ```
 
-Returnerar ett nytt [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) med filändelsen ändrad till det angivna värdet.
+Returnerar en ny [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) med filändelsen ändrad till det angivna värdet.
 
 **Parameters:**
 

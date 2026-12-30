@@ -57,7 +57,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | bool |  |
+| värde | bool |  |
 
 **Returns**
 
@@ -79,7 +79,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | short |  |
+| värde | short |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | int |  |
+| värde | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | long |  |
+| värde | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | char |  |
+| värde | char |  |
 
 **Returns**
 
@@ -167,7 +167,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | ushort |  |
+| värde | ushort |  |
 
 **Returns**
 
@@ -189,7 +189,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | uint |  |
+| värde | uint |  |
 
 **Returns**
 
@@ -211,7 +211,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | ulong |  |
+| värde | ulong |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | flyttal |  |
+| värde | float |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double |  |
+| värde | double |  |
 
 **Returns**
 
@@ -277,7 +277,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -300,7 +300,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -323,7 +323,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -346,7 +346,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -369,7 +369,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -392,7 +392,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -415,7 +415,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 
 **Returns**
 
@@ -437,14 +437,14 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| flyttal |  |
+| float |  |
 
 
 ### Method: to_u_int16(value, start_index) {#to_u_int16_value_start_index_19}
@@ -460,7 +460,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -483,7 +483,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -506,7 +506,7 @@ url: /sv/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | byte |  |
+| värde | byte |  |
 | start_index | int |  |
 
 **Returns**

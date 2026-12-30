@@ -1,5 +1,5 @@
 ---
-title: "FileGdbDriver klass"
+title: "FileGdbDriver-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.formats.filegdb/filegdbdriver/
@@ -56,7 +56,7 @@ url: /sv/python-net/aspose.gis.formats.filegdb/filegdbdriver/
 | [open_layer(path, options)](#open_layer_path_options_29) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_30) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_31) | Öppnar ett lager för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_32) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_32) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -775,7 +775,7 @@ Skapar lagret och öppnar det för tillägg.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 

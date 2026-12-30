@@ -1,5 +1,5 @@
 ---
-title: "GeographicDatum-klass"
+title: "GeographicDatum klass"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.spatialreferencing/geographicdatum/
@@ -22,8 +22,8 @@ url: /sv/python-net/aspose.gis.spatialreferencing/geographicdatum/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoid, som används i detta datum för att approximera jorden. |
-| epsg_code | int | r | Om detta objekts identifierare är en EPSG‑identifierare – returnera dess kod. Annars – returnera -1. |
+| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoid som används i detta datum för att approximera jorden. |
+| epsg_code | int | r | Om detta objekts identifierare är en EPSG-identifierare - returnera dess kod. Annars - returnera -1. |
 | etrs89 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | ETRS 89-datum. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifierare för detta identifierbara objekt. |
 | nad83 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | NAD 83-datum. |
@@ -53,8 +53,8 @@ Skapar ny instans.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | namn | string | Namn på detta datum. |
-| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | Ellipsoid för detta datum. Får inte vara null. |
-| to_wgs_84_parameters | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | Parametrar som kan ges till bursa wolf-formeln för att konvertera koordinater i detta datum till koordinater i WGS84-datum.<br/>            Om detta datum ligger nära WGS84 och ingen transformation behövs, skicka bursa wolf-parametrar med alla värden satta till 0.<br/>            Om null kommer ToWgs84 att sättas till [BursaWolfParameters.is_null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) parametrar. |
+| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | Ellipsoid för detta datum. Kan inte vara null. |
+| to_wgs_84_parameters | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | Parametrar som kan ges till bursa wolf-formeln för att konvertera koordinater i detta datum till koordinater i WGS84-datum.<br/>            Om detta datum är nära WGS84 och ingen transformation behövs, skicka bursa wolf-parametrar med alla värden satta till 0.<br/>            Om null, kommer ToWgs84 att sättas till [BursaWolfParameters.is_null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) parametrar. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifierare för detta datum. |
 
 ### Method: is_equivalent(datum1, datum2)  [static] {#is_equivalent_datum1_datum2_1}
@@ -77,7 +77,7 @@ Bestämmer om två datum är ekvivalenta.<br/>            Samma koordinater för
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | bool-värde som indikerar om två datum är ekvivalenta. |
+| bool | bool‑värde, som indikerar om två datum är ekvivalenta. |
 
 
 ### Method: is_equivalent(other) {#is_equivalent_other_2}
@@ -99,6 +99,6 @@ Bestämmer om två datum är ekvivalenta.<br/>            Samma koordinater för
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | bool-värde som indikerar om två datum är ekvivalenta. |
+| bool | bool‑värde, som indikerar om två datum är ekvivalenta. |
 
 

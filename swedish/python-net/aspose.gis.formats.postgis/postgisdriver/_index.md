@@ -1,5 +1,5 @@
 ---
-title: "PostGisDriver klass"
+title: "PostGisDriver-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.postgis/postgisdriver/
@@ -35,7 +35,7 @@ Tillåter påbörjandet av processen att konfigurera datakällan [IFromDefinitio
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| table_name | string | Namnet på databastabellen som datan ska extraheras från |
+| table_name | string | Namn på databastabellen från vilken data kommer att extraheras |
 
 **Returns**
 

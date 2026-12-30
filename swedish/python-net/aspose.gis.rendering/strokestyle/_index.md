@@ -1,11 +1,11 @@
 ---
-title: "StrokeStyle enumeration"
+title: "StrokeStyle-uppräkning"
 type: docs
 weight: 500
 url: /sv/python-net/aspose.gis.rendering/strokestyle/
 ---
 
-Anger en streckstil.
+Anger en linjestil.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -14,12 +14,12 @@ Anger en streckstil.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| CUSTOM | Anpassad streckmönsterlinje. |
-| DASH | Anger en strecklinje. |
-| DASH_DOT | Anger alternerande punkter och streck. |
-| DASH_DOT_DOT | Anger en streck-punkt-punktlinje. |
-| DOT | Anger en prickad linje. |
+| ANPASSAD | Anpassad streckmönsterlinje. |
+| STRECK | Anger en strecklinje. |
+| STRECK_PUNKT | Anger alternerande punkter och streck. |
+| STRECK_PUNKT_PUNKT | Anger en streck-punkt-punktlinje. |
+| PUNKT | Anger en prickad linje. |
 | INGEN | Anger att ingen linje ska ritas. |
-| SOLID | Anger en enkel linje. |
+| FAST | Anger en enkel linje. |

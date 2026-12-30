@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.common/localfilepath/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [LocalFilePath(path)](#LocalFilePath_path_1) | Initierar en ny instans av LocalFilePath‑klassen |
+| [LocalFilePath(path)](#LocalFilePath_path_1) | Initierar en ny instans av LocalFilePath-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -43,7 +43,7 @@ url: /sv/python-net/aspose.gis.common/localfilepath/
  LocalFilePath(path) 
 ```
 
-Initierar en ny instans av LocalFilePath‑klassen
+Initierar en ny instans av LocalFilePath-klassen
 
 **Parameters:**
 

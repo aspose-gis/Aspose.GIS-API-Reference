@@ -23,7 +23,7 @@ url: /sv/python-net/aspose.gis.raster.web/webtile/
 | :- | :- |
 | [as_binary()](#as_binary__1) | Returnerar bildens byte-sekvens |
 | [as_path()](#as_path__2) | Visar tile-innehållet som en URL eller sökväg till en fil. |
-| [as_raster()](#as_raster__3) | Visar tile-innehållet som ett Raster-lager. |
+| [as_raster()](#as_raster__3) | Visar tile-innehållet som ett rasterlager. |
 | [get_extent()](#get_extent__4) | Visar ett rumsligt omfång för detta lager. |
 
 
@@ -56,7 +56,7 @@ Visar tile-innehållet som en URL eller sökväg till en fil.
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Url eller sökväg till en fil |
+| string | URL eller sökväg till en fil |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Visar tile-innehållet som en URL eller sökväg till en fil.
  as_raster() 
 ```
 
-Visar tile-innehållet som ett Raster-lager.
+Visar tile-innehållet som ett rasterlager.
 
 **Returns**
 

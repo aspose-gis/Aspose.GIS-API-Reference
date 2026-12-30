@@ -1,5 +1,5 @@
 ---
-title: "Axis-klass"
+title: "Axis klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.spatialreferencing/axis/
@@ -23,7 +23,7 @@ url: /sv/python-net/aspose.gis.spatialreferencing/axis/
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Riktning för denna axel. |
 | is_east_west_axis | bool | r | Detekterar om axelns riktning är öst eller väst. |
 | is_north_south_axis | bool | r | Detekterar om axelns riktning är norr eller söder. |
-| is_other_axis | bool | r | Detekterar om denna axels riktning är annan. |
+| is_other_axis | bool | r | Detekterar om denna axels riktning är Annan. |
 | is_up_down_axis | bool | r | Detekterar om axelns riktning är upp eller ner. |
 | namn | string | r | Namn på denna axel. |
 

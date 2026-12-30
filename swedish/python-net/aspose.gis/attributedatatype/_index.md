@@ -1,11 +1,11 @@
 ---
-title: "AttributeDataType-enumeration"
+title: "AttributeDataType uppräkning"
 type: docs
 weight: 4420
 url: /sv/python-net/aspose.gis/attributedatatype/
 ---
 
-Datatypen för ett feature‑attribut.
+Datatypen för ett funktionattribut.
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 
@@ -14,14 +14,14 @@ Datatypen för ett feature‑attribut.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BOOLEAN | Boolean (true/false) värde. |
 | DATE | Datumvärde. |
 | DATE_TIME | Datum- och tidsvärde. |
 | DOUBLE | Dubbelprecision flyttal. |
 | GUID | En globalt unik identifierare (GUID). |
-| HELTAL | 32-bit heltal. |
-| LÅNG | 64-bit heltal. |
-| STRÄNG | Strängvärde. |
-| TID | Tidsvärde. |
+| INTEGER | 32-bitars heltal. |
+| LONG | 64-bitars heltal. |
+| STRING | Strängvärde. |
+| TIME | Tidsvärde. |

@@ -1,5 +1,5 @@
 ---
-title: "Klassen MapGeneratorOptions"
+title: "MapGeneratorOptions-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
@@ -20,8 +20,8 @@ url: /sv/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| höjd | int | läs/skriv | Karthöjd (antal rader). |
-| bredd | int | läs/skriv | Kartbredd (antal kolumner). |
+| höjd | int | r/w | Höjd på kartan (antal rader). |
+| width | int | r/w | Bredd på kartan (antal kolumner). |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

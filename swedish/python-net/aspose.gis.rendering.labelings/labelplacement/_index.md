@@ -32,6 +32,6 @@ Klonar detta objekt.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | En klon av denna instans. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | En klon av den här instansen. |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "XmlReplacedStreamReader-klass"
+title: "XmlReplacedStreamReader klass"
 type: docs
 weight: 90
 url: /sv/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Initierar en ny instans av klassen XmlReplacedStreamReader |
-| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Initierar en ny instans av klassen XmlReplacedStreamReader |
+| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Initierar en ny instans av XmlReplacedStreamReader-klassen |
+| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Initierar en ny instans av XmlReplacedStreamReader-klassen |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /sv/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
  XmlReplacedStreamReader(stream) 
 ```
 
-Initierar en ny instans av klassen XmlReplacedStreamReader
+Initierar en ny instans av XmlReplacedStreamReader-klassen
 
 **Parameters:**
 
@@ -46,7 +46,7 @@ Initierar en ny instans av klassen XmlReplacedStreamReader
  XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) 
 ```
 
-Initierar en ny instans av klassen XmlReplacedStreamReader
+Initierar en ny instans av XmlReplacedStreamReader-klassen
 
 **Parameters:**
 

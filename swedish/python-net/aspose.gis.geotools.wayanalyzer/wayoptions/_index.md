@@ -1,5 +1,5 @@
 ---
-title: "WayOptions klass"
+title: "WayOptions-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
@@ -21,10 +21,10 @@ url: /sv/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Målpunkten för vägen |
-| is_move_only_road | bool | läs/skriv | Hitta vägen endast via väg |
+| is_move_only_road | bool | r/w | Hitta vägen endast via väg |
 | is_scale_fixed | bool | r | Är skalan konstant |
-| radie | double | läs/skriv | Radie för sökning |
-| skala | int | läs/skriv | Skala för kartan |
+| radie | double | r/w | Radie för sökning |
+| skala | int | r/w | Skala för kartan |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Startpunkt för vägen |
 ## **Methods**
 | **Name** | **Beskrivning** |
@@ -60,6 +60,6 @@ Klona objekt till varandra.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Klona objekt till varandra [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Klonar objekt till varandra [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
 
 

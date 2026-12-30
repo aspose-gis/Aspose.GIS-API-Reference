@@ -16,11 +16,11 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Initierar en ny instans av KmlAbstractColorStyle-klassen |
+| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Initierar en ny instans av KmlAbstractColorStyle‑klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| färg | System.Drawing.Color | läs/skriv | Anger färgen på det grafiska elementet. Standardvärde . |
+| färg | System.Drawing.Color | r/w | Anger färgen på det grafiska elementet. Standardvärde . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Anger färgläget för det grafiska elementet. Standardvärde: normal. |
 
 
@@ -31,5 +31,5 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
  KmlAbstractColorStyle() 
 ```
 
-Initierar en ny instans av KmlAbstractColorStyle-klassen
+Initierar en ny instans av KmlAbstractColorStyle‑klassen
 

@@ -1,5 +1,5 @@
 ---
-title: "Licensklass"
+title: "License-klass"
 type: docs
 weight: 2240
 url: /sv/python-net/aspose.gis/license/

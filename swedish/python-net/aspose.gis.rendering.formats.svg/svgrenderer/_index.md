@@ -1,5 +1,5 @@
 ---
-title: "SvgRenderer klass"
+title: "SvgRenderer-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.rendering.formats.svg/svgrenderer/
@@ -36,7 +36,7 @@ Renderar karta.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | map | [Map](/psd/python-net/aspose.gis.rendering/map) | Karta att rendera. |
-| utdata_sökväg | string | Sökväg till utdatafilen. |
+| output_path | string | Sökväg till utdatafilen. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
 

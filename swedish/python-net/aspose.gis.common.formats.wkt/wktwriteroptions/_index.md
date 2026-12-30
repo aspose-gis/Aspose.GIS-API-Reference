@@ -1,5 +1,5 @@
 ---
-title: "WktWriterOptions klass"
+title: "WktWriterOptions-klass"
 type: docs
 weight: 100
 url: /sv/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
@@ -20,9 +20,9 @@ url: /sv/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| dispose_writer | bool | läs/skriv |  |
-| force_uppercase_keywords | bool | läs/skriv |  |
-| use_square_brackets | bool | läs/skriv |  |
+| dispose_writer | bool | r/w |  |
+| force_uppercase_keywords | bool | r/w |  |
+| use_square_brackets | bool | r/w |  |
 
 
 ### Constructor: WktWriterOptions() {#WktWriterOptions__1}

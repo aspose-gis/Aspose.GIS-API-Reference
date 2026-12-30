@@ -1,5 +1,5 @@
 ---
-title: "RoundedRectangle klass"
+title: "RoundedRectangle-klass"
 type: docs
 weight: 130
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedrectangle/
@@ -22,13 +22,13 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| pensel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | läs/skriv |  |
+| pensel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | läs/skriv |  |
-| x_radius | double | läs/skriv |  |
-| y_radius | double | läs/skriv |  |
+| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| x_radius | double | r/w |  |
+| y_radius | double | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

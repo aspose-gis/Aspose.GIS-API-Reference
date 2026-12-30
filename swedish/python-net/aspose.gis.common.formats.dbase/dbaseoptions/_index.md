@@ -16,12 +16,12 @@ url: /sv/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [DBaseOptions()](#DBaseOptions__1) | Initierar en ny instans av DBaseOptions-klassen |
+| [DBaseOptions()](#DBaseOptions__1) | Initialiserar en ny instans av DBaseOptions-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| is_trim_long_data | bool | läs/skriv |  |
-| write_code_page_file | bool | läs/skriv |  |
+| is_trim_long_data | bool | r/w |  |
+| write_code_page_file | bool | r/w |  |
 
 
 ### Constructor: DBaseOptions() {#DBaseOptions__1}
@@ -31,5 +31,5 @@ url: /sv/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
  DBaseOptions() 
 ```
 
-Initierar en ny instans av DBaseOptions-klassen
+Initialiserar en ny instans av DBaseOptions-klassen
 

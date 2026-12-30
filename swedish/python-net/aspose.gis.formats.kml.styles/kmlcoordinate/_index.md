@@ -16,13 +16,13 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [KmlCoordinate()](#KmlCoordinate__1) | Initierar en ny instans av KmlCoordinate-klassen |
+| [KmlCoordinate()](#KmlCoordinate__1) | Initierar en ny instans av KmlCoordinate‑klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| x | double | läs/skriv | X‑komponenten för en punkt. Standardvärdet är 0,5. |
+| x | double | r/w | X‑komponenten för en punkt. Standardvärdet är 0,5. |
 | x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Enheter som X‑värdet anges i. Standardvärdet är [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
-| y | double | läs/skriv | Y‑komponenten för en punkt. Standardvärdet är 0,5. |
+| y | double | r/w | Y‑komponenten för en punkt. Standardvärdet är 0,5. |
 | y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Enheter som Y‑värdet anges i. Standardvärdet är [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
 
 
@@ -33,5 +33,5 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
  KmlCoordinate() 
 ```
 
-Initierar en ny instans av KmlCoordinate-klassen
+Initierar en ny instans av KmlCoordinate‑klassen
 

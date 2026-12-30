@@ -1,5 +1,5 @@
 ---
-title: "GeneratorTiles klass"
+title: "GeneratorTiles-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.geotools/generatortiles/
@@ -38,8 +38,8 @@ Generera tiles med zoom till utdatamappen
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Utdatamapp |
 | zoom | int | Zoomnivå för tiles |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Den avgränsningsruta som används för att rendera tiles |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kakel |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Den avgränsningsruta som ska rendera kakel |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kartplattor |
 
 ### Method: generate_tiles(layer, out_directory, zoom, options)  [static] {#generate_tiles_layer_out_directory_zoom_options_2}
 
@@ -57,7 +57,7 @@ Generera tiles med zoom till utdatamappen
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Utdatamapp |
 | zoom | int | Zoomnivå för tiles |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kakel |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kartplattor |
 
 ### Method: generate_tiles(layers, out_directory, zoom, extent, options)  [static] {#generate_tiles_layers_out_directory_zoom_extent_options_3}
 
@@ -75,8 +75,8 @@ Generera tiles med zoom till utdatamappen
 | lager | System.Collections.Generic.IEnumerable<VectorLayer> | Inmatningslager |
 | out_directory | string | Utdatamapp |
 | zoom | int | Zoomnivå för tiles |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Den avgränsningsruta som används för att rendera tiles |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kakel |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Den avgränsningsruta som ska rendera kakel |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kartplattor |
 
 ### Method: generate_tiles(layers, out_directory, zoom, options)  [static] {#generate_tiles_layers_out_directory_zoom_options_4}
 
@@ -94,5 +94,5 @@ Generera tiles med zoom till utdatamappen
 | lager | System.Collections.Generic.IEnumerable<VectorLayer> | Inmatningslager |
 | out_directory | string | Utdatamapp |
 | zoom | int | Zoomnivå för tiles |
-| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kakel |
+| options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Alternativ för att rendera kartplattor |
 

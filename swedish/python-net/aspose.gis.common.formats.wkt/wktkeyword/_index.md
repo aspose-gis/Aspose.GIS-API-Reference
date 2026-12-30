@@ -1,5 +1,5 @@
 ---
-title: "WktKeyword klass"
+title: "WktKeyword-klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.common.formats.wkt/wktkeyword/
@@ -23,7 +23,7 @@ url: /sv/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | string | r |  |
+| värde | string | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -45,7 +45,7 @@ Initierar en ny instans av WktKeyword-klassen
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | string |  |
+| värde | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineOptions klass"
+title: "PaintEngineOptions Klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.painting/paintengineoptions/
@@ -20,10 +20,10 @@ url: /sv/python-net/aspose.gis.painting/paintengineoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | läs/skriv |  |
-| höjd | int | läs/skriv |  |
-| upplösning | int | läs/skriv |  |
-| bredd | int | läs/skriv |  |
+| background_color | System.Drawing.Color | r/w |  |
+| höjd | int | r/w |  |
+| upplösning | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
