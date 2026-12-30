@@ -16,11 +16,11 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [KmlItemIcon()](#KmlItemIcon__1) | Menginisialisasi instance baru dari kelas KmlItemIcon |
+| [KmlItemIcon()](#KmlItemIcon__1) | Menginisialisasi sebuah instance baru dari kelas KmlItemIcon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| href | string | r/w | Menentukan lokasi sumber daya sebagai URL.<br/>            Nilai default adalah <see langword="null" /> yang berarti href tidak ada. |
+| href | string | r/w | Menentukan lokasi sumber daya sebagai URL.<br/>            Nilai default adalah <see langword=\"null\" /> berarti href tidak ada. |
 | state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Menentukan status saat ini dari NetworkLink atau Folder.<br/>            Nilai default adalah [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 | sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Menentukan status tambahan dari NetworkLink atau Folder.<br/>            Nilai default adalah [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 
@@ -32,5 +32,5 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
  KmlItemIcon() 
 ```
 
-Menginisialisasi instance baru dari kelas KmlItemIcon
+Menginisialisasi sebuah instance baru dari kelas KmlItemIcon
 

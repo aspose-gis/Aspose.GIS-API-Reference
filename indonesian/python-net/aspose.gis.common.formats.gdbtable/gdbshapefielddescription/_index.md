@@ -1,5 +1,5 @@
 ---
-title: "GdbShapeFieldDescription Kelas"
+title: "Kelas GdbShapeFieldDescription"
 type: docs
 weight: 120
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
@@ -18,13 +18,13 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | Menginisialisasi instance baru dari kelas GdbShapeFieldDescription |
+| [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | Menginisialisasi sebuah instance baru dari kelas GdbShapeFieldDescription |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | alias | string | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| default_value | object | r/w |  |
+| default_value | objek | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | has_m | bool | r/w |  |
 | has_z | bool | r/w |  |
@@ -52,5 +52,5 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
  GdbShapeFieldDescription() 
 ```
 
-Menginisialisasi instance baru dari kelas GdbShapeFieldDescription
+Menginisialisasi sebuah instance baru dari kelas GdbShapeFieldDescription
 

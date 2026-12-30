@@ -23,7 +23,7 @@ url: /id/python-net/aspose.gis.common/localfilepath/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | lokasi | string | r |  |
-| separator | char | r |  |
+| pemisah | char | r |  |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -49,7 +49,7 @@ Menginisialisasi sebuah instance baru dari kelas LocalFilePath
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 ### Method: combine(filename) {#combine_filename_1}
 

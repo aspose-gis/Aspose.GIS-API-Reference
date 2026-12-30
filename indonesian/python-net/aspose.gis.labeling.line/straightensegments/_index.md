@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.labeling.line/straightensegments/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | Menginisialisasi sebuah instance baru dari kelas StraightenSegments |
+| [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | Menginisialisasi instance baru dari kelas StraightenSegments |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -31,7 +31,7 @@ url: /id/python-net/aspose.gis.labeling.line/straightensegments/
  StraightenSegments(measured_line) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas StraightenSegments
+Menginisialisasi instance baru dari kelas StraightenSegments
 
 **Parameters:**
 

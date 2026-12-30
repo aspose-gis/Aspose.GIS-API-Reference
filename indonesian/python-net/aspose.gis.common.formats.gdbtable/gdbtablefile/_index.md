@@ -1,5 +1,5 @@
 ---
-title: "GdbTableFile Kelas"
+title: "Kelas GdbTableFile"
 type: docs
 weight: 140
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
@@ -79,7 +79,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 
@@ -207,7 +207,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 

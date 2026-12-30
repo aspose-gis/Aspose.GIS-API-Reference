@@ -20,7 +20,7 @@ Menentukan pola pengisian.
 | CROSS_HATCH | Polanya garis horizontal dan vertikal yang saling bersilangan. |
 | DIAGONAL_CROSS_HATCH | Polanya garis diagonal bersilangan. |
 | FORWARD_DIAGONAL_HATCH | Polanya garis pada diagonal dari kiri atas ke kanan bawah. |
-| HORIZONTAL_HATCH | Pola garis horizontal. |
-| NONE | Jangan isi. |
+| HORIZONTAL_HATCH | Polanya garis horizontal. |
+| TIDAK ADA | Jangan isi. |
 | SOLID | Isi padat. |
-| VERTICAL_HATCH | Pola garis vertikal. |
+| VERTICAL_HATCH | Polanya garis vertikal. |

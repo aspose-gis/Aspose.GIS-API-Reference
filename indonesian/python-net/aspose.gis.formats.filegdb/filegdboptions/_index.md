@@ -1,5 +1,5 @@
 ---
-title: "Kelas FileGdbOptions"
+title: "FileGdbOptions Kelas"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.formats.filegdb/filegdboptions/
@@ -22,16 +22,16 @@ url: /id/python-net/aspose.gis.formats.filegdb/filegdboptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Nilai default <see langword=\"false\" />. |
-| coordinate_precision_grid | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | r/w | Grid presisi koordinat untuk digunakan pada lapisan baru. |
-| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Nilai default <see langword=\"false\" />. |
-| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai default <see langword=\"false\" />. |
+| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
+| coordinate_precision_grid | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | r/w | Sebuah grid presisi koordinat untuk digunakan di lapisan baru. |
+| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Defaultnya <see langword=\"false\" />. |
+| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
 | delete_near_points_distance | double | r/w | Menentukan jarak untuk [DriverOptions.delete_near_points](/psd/python-net/aspose.gis/driveroptions/). Nilai default <see langword="0" />. |
 | ensure_valid_coordinates_range | bool | r/w | Apakah koordinat harus berada dalam rentang yang valid. |
-| expected_geometry_type | Nullable<Aspose.Gis.Geometries.GeometryType> | r/w | Tipe geometri yang diharapkan untuk lapisan. Jika opsi ini diatur, maka hanya geometri dengan tipe ini yang diizinkan untuk ditambahkan. |
+| expected_geometry_type | Nullable<Aspose.Gis.Geometries.GeometryType> | r/w | Tipe geometri yang diharapkan untuk lapisan. Jika opsi ini diatur maka kami hanya mengizinkan penambahan geometri dengan tipe ini. |
 | geometry_field_name | string | r/w | Nama bidang geometri. |
-| has_m | bool | r/w | Apakah geometri pada lapisan dapat memiliki koordinat 'm'. Secara default bernilai true |
-| has_z | bool | r/w | Apakah geometri pada lapisan dapat memiliki koordinat 'z'. Secara default bernilai true |
+| has_m | bool | r/w | Apakah geometri lapisan dapat memiliki koordinat 'm'. Secara default adalah true. |
+| has_z | bool | r/w | Apakah geometri lapisan dapat memiliki koordinat 'z'. Secara default adalah true. |
 | linearization_tolerance | double | r/w | Toleransi yang digunakan untuk melinierkan geometri kurva. |
 | m_precision_model | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r/w | Sebuah [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel/) yang akan diterapkan pada koordinat M<br/>            ketika geometri ditambahkan ke [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) atau ketika dibaca dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/).<br/>            Nilai default adalah [PrecisionModel.exact](/psd/python-net/aspose.gis/precisionmodel/). |
 | m_tolerance | Nullable<double> | r/w | Toleransi snapping M. |

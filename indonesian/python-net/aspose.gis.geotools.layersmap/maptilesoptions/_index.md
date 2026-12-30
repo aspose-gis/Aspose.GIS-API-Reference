@@ -1,5 +1,5 @@
 ---
-title: "MapTilesOptions Kelas"
+title: "Kelas MapTilesOptions"
 type: docs
 weight: 50
 url: /id/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
@@ -20,8 +20,8 @@ url: /id/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| level | int | r/w | Tingkat zoom untuk memuat ubin. Defaultnya 3. |
-| url | string | r/w | Url atau Jalur ke sebuah file. |
+| tingkat | int | r/w | Tingkat zoom untuk memuat ubin. Defaultnya 3. |
+| url | string | r/w | Url atau Path ke sebuah file. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}

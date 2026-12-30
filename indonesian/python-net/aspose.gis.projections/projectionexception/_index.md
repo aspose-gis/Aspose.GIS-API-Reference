@@ -1,5 +1,5 @@
 ---
-title: "ProjectionException Kelas"
+title: "Kelas ProjectionException"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.projections/projectionexception/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.projections/projectionexception/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [ProjectionException()](#ProjectionException__1) | Menginisialisasi instance baru dari kelas ProjectionException |
-| [ProjectionException(message)](#ProjectionException_message_2) | Menginisialisasi instance baru dari kelas ProjectionException |
+| [ProjectionException()](#ProjectionException__1) | Menginisialisasi sebuah instance baru dari kelas ProjectionException |
+| [ProjectionException(message)](#ProjectionException_message_2) | Menginisialisasi sebuah instance baru dari kelas ProjectionException |
 
 
 ### Constructor: ProjectionException() {#ProjectionException__1}
@@ -27,7 +27,7 @@ url: /id/python-net/aspose.gis.projections/projectionexception/
  ProjectionException() 
 ```
 
-Menginisialisasi instance baru dari kelas ProjectionException
+Menginisialisasi sebuah instance baru dari kelas ProjectionException
 
 ### Constructor: ProjectionException(message) {#ProjectionException_message_2}
 
@@ -36,7 +36,7 @@ Menginisialisasi instance baru dari kelas ProjectionException
  ProjectionException(message) 
 ```
 
-Menginisialisasi instance baru dari kelas ProjectionException
+Menginisialisasi sebuah instance baru dari kelas ProjectionException
 
 **Parameters:**
 

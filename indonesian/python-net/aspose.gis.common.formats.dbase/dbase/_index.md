@@ -1,5 +1,5 @@
 ---
-title: "DBase Kelas"
+title: "Kelas DBase"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.common.formats.dbase/dbase/
@@ -83,7 +83,7 @@ url: /id/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
@@ -198,7 +198,7 @@ url: /id/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 | pengkodean | System.Text.Encoding |  |
 
 **Returns**

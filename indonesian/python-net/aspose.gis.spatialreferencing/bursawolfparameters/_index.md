@@ -24,7 +24,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | dx | double | r | Dx dalam meter. |
 | dy | double | r | Dy dalam meter. |
 | dz | double | r | Dz dalam meter. |
-| is_null | bool | r | Menentukan apakah instance ini adalah [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| is_null | bool | r | Tentukan apakah instance ini adalah [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Nilai khusus, menunjukkan bahwa parameter tidak diketahui. |
 | rx | double | r | Rx dalam detik. |
 | ry | double | r | Ry dalam detik. |

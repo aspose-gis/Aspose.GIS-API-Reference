@@ -24,9 +24,9 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/markerline/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan interval antara penanda sepanjang garis. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer penanda sepanjang garis. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan symbolizer penanda sepanjang garis. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkannya. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan offset dari garis asli.<br/>            Untuk jarak positif, offset akan berada di sisi kiri garis input (relatif terhadap arah garis).<br/>            Untuk jarak negatif, offset akan berada di sisi kanan. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan offset dari garis asli.<br/>            Untuk jarak positif offset akan berada di sisi kiri garis masukan (relatif terhadap arah garis).<br/>            Untuk jarak negatif akan berada di sisi kanan. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan offset sepanjang garis untuk penanda pertama. |
 | rotate_markers | bool | r/w | Menentukan apakah penanda harus diputar sepanjang garis. |
 

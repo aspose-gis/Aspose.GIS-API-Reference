@@ -1,5 +1,5 @@
 ---
-title: "Enumerasi BrushStyle"
+title: "BrushStyle Enumerasi"
 type: docs
 weight: 210
 url: /id/python-net/aspose.gis.painting/brushstyle/
@@ -21,6 +21,6 @@ url: /id/python-net/aspose.gis.painting/brushstyle/
 | DIAGONAL_CROSS_HATCH |  |
 | FORWARD_DIAGONAL_HATCH |  |
 | HORIZONTAL_HATCH |  |
-| NONE |  |
+| TIDAK ADA |  |
 | SOLID |  |
 | VERTICAL_HATCH |  |

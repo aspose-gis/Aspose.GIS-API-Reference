@@ -22,7 +22,7 @@ Jenis-jenis pita raster.
 | FLOAT | Float 64-bit. float. Dikenal sebagai float. |
 | INTEGER | Integer 32-bit. Dikenal sebagai int. |
 | LONG | Integer 64-bit. Dikenal sebagai int. |
-| RAW_BITS | Jenis pita tidak diketahui. Lihat Aspose.Gis.Raster.IRasterValues.AsRawBits untuk nilai. |
+| RAW_BITS | Tipe band tidak diketahui. Lihat Aspose.Gis.Raster.IRasterValues.AsRawBits untuk nilai. |
 | SHORT | Integer bertanda 16-bit. Dikenal sebagai int. |
 | S_BYTE | Integer bertanda 8-bit. Dikenal sebagai int. |
 | U_INTEGER | Integer tak bertanda 32-bit. Dikenal sebagai int. |

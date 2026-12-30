@@ -1,5 +1,5 @@
 ---
-title: "Kelas WktTokenizer"
+title: "WktTokenizer Kelas"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.common.formats.wkt/wkttokenizer/

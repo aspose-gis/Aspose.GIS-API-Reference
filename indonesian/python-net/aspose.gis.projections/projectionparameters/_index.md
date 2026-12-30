@@ -1,5 +1,5 @@
 ---
-title: "ProjectionParameters Kelas"
+title: "Kelas ProjectionParameters"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.projections/projectionparameters/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.projections/projectionparameters/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [ProjectionParameters()](#ProjectionParameters__1) | Menginisialisasi instance baru dari kelas ProjectionParameters |
+| [ProjectionParameters()](#ProjectionParameters__1) | Menginisialisasi sebuah instance baru dari kelas ProjectionParameters |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -41,5 +41,5 @@ url: /id/python-net/aspose.gis.projections/projectionparameters/
  ProjectionParameters() 
 ```
 
-Menginisialisasi instance baru dari kelas ProjectionParameters
+Menginisialisasi sebuah instance baru dari kelas ProjectionParameters
 

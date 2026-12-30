@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis/license/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [License()](#License__1) | Menginisialisasi sebuah instance baru dari kelas ini. |
+| [License()](#License__1) | Menginisialisasi instance baru dari kelas ini. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /id/python-net/aspose.gis/license/
  License() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas ini.
+Menginisialisasi instance baru dari kelas ini.
 
 ### Method: set_license(stream) {#set_license_stream_1}
 

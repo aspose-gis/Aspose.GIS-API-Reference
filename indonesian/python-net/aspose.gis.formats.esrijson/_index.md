@@ -11,5 +11,5 @@ url: /id/python-net/aspose.gis.formats.esrijson/
 ## **Classes**
 | **Kelas** | **Deskripsi** |
 | :- | :- |
-| [EsriJsonDriver](/psd/python-net/aspose.gis.formats.esrijson/esrijsondriver/) | Sebuah driver untuk format EsriJson. |
+| [EsriJsonDriver](/psd/python-net/aspose.gis.formats.esrijson/esrijsondriver/) | Driver untuk format EsriJson. |
 | [EsriJsonOptions](/psd/python-net/aspose.gis.formats.esrijson/esrijsonoptions/) | Opsi khusus driver untuk format EsriJson. |

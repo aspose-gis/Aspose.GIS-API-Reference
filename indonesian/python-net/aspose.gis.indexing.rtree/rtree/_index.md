@@ -1,5 +1,5 @@
 ---
-title: "Kelas RTree"
+title: "RTree Kelas"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.indexing.rtree/rtree/

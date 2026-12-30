@@ -18,4 +18,4 @@ Menentukan satuan untuk sistem koordinat gambar.
 | :- | :- |
 | FRACTION | Menunjukkan nilai x adalah fraksi dari ikon. |
 | INSET_PIXELS | Menunjukkan indentasi dari tepi kanan ikon. |
-| PIXEL | Menunjukkan nilai x dalam pixel. |
+| PIXEL | Menunjukkan nilai x dalam piksel. |

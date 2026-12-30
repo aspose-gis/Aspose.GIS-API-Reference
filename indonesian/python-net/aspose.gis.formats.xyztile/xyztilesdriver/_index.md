@@ -1,5 +1,5 @@
 ---
-title: "Kelas XyzTilesDriver"
+title: "XyzTilesDriver Kelas"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -18,11 +18,11 @@ url: /id/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | Menginisialisasi instance baru dari kelas XyzTilesDriver |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | Menginisialisasi sebuah instance baru dari kelas XyzTilesDriver |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [open_layer(connection)](#open_layer_connection_1) | Membuka kumpulan ubin. |
+| [open_layer(connection)](#open_layer_connection_1) | Membuka set ubin. |
 
 
 ### Constructor: XyzTilesDriver() {#XyzTilesDriver__1}
@@ -32,7 +32,7 @@ url: /id/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-Menginisialisasi instance baru dari kelas XyzTilesDriver
+Menginisialisasi sebuah instance baru dari kelas XyzTilesDriver
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -41,7 +41,7 @@ Menginisialisasi instance baru dari kelas XyzTilesDriver
  open_layer(connection) 
 ```
 
-Membuka kumpulan ubin.
+Membuka set ubin.
 
 **Parameters:**
 

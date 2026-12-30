@@ -16,7 +16,7 @@ Mode ketinggian untuk geometri KML.
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| ABSOLUTE | Menafsirkan ketinggian sebagai nilai dalam meter di atas permukaan laut. |
-| CLAMP_TO_GROUND | Untuk kamera, pengaturan ini juga menempatkan kamera relatif ke tanah, <br/>            karena menempatkan kamera tepat pada ketinggian medan berarti mata akan menembus medan (dan pandangan akan terhalang). |
-| NONE | Tanpa mode ketinggian. |
-| RELATIVE_TO_GROUND | Menafsirkan ketinggian sebagai nilai dalam meter di atas tanah. |
+| ABSOLUTE | Menginterpretasikan ketinggian sebagai nilai dalam meter di atas permukaan laut. |
+| CLAMP_TO_GROUND | Untuk kamera, pengaturan ini juga menempatkan kamera relativeToGround, <br/>            karena menempatkan kamera tepat pada ketinggian terrain berarti bahwa <br/>            mata akan menembus terrain (dan tampilan akan terhalang). |
+| TIDAK ADA | Tanpa mode ketinggian. |
+| RELATIVE_TO_GROUND | Menginterpretasikan ketinggian sebagai nilai dalam meter di atas tanah. |

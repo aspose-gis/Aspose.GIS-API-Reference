@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.rendering.colorizers/bandcolor/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [BandColor()](#BandColor__1) | Menginisialisasi sebuah instance baru dari kelas [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) class. |
+| [BandColor()](#BandColor__1) | Menginisialisasi sebuah instance baru dari kelas [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -32,5 +32,5 @@ url: /id/python-net/aspose.gis.rendering.colorizers/bandcolor/
  BandColor() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) class.
+Menginisialisasi sebuah instance baru dari kelas [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/).
 

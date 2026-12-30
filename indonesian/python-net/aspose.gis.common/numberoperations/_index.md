@@ -1,5 +1,5 @@
 ---
-title: "Kelas NumberOperations"
+title: "NumberOperations Kelas"
 type: docs
 weight: 740
 url: /id/python-net/aspose.gis.common/numberoperations/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common/numberoperations/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| EPSILON [static] | double | r |  |
+| EPSILON [statis] | double | r |  |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -255,8 +255,8 @@ url: /id/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
-| tolerance | double |  |
+| longitude_dalam_radian | double |  |
+| toleransi | double |  |
 
 **Returns**
 

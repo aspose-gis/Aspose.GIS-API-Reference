@@ -23,9 +23,9 @@ url: /id/python-net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeopti
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | charset | string | r/w | Menentukan charset, secara default adalah Neutral |
-| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Nilai default <see langword=\"false\" />. |
-| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Nilai default <see langword=\"false\" />. |
-| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai default <see langword=\"false\" />. |
+| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
+| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Defaultnya <see langword=\"false\" />. |
+| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
 | delete_near_points_distance | double | r/w | Menentukan jarak untuk [DriverOptions.delete_near_points](/psd/python-net/aspose.gis/driveroptions/). Nilai default <see langword="0" />. |
 | delimiter | string | r/w | Menentukan delimiter untuk atribut dalam file mid, secara default adalah karakter tab |
 | linearization_tolerance | double | r/w | Toleransi yang digunakan untuk melinierkan geometri kurva. |

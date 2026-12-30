@@ -1,5 +1,5 @@
 ---
-title: "ColumnType Enumerasi"
+title: "Enumerasi ColumnType"
 type: docs
 weight: 400
 url: /id/python-net/aspose.gis.common.formats.mapinfo/columntype/
@@ -25,4 +25,4 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/columntype/
 | LARGE_INTEGER |  |
 | LOGICAL |  |
 | SMALL_INTEGER |  |
-| TIME |  |
+| WAKTU |  |

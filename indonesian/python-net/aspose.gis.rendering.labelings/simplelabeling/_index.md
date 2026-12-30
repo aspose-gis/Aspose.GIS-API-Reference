@@ -31,10 +31,10 @@ url: /id/python-net/aspose.gis.rendering.labelings/simplelabeling/
 | halo_color | System.Drawing.Color | r/w | Warna halo (garis tepi) di sekitar teks. |
 | halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Ukuran halo (garis tepi) di sekitar teks. |
 | label_attribute | string | r/w | Nama atribut yang digunakan sebagai sumber label. Diabaikan jika [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) diatur.<br/>            Baik [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) atau [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) harus diatur sebelum rendering;<br/>            InvalidOperationException dilemparkan sebaliknya. |
-| multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Menentukan perilaku rendering untuk geometri multipart. Defaultnya adalah [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Mendapatkan instance dari [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Menentukan perilaku rendering untuk geometri multipart. Default adalah [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Mengambil instance dari [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 | placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Penempatan label menentukan bagaimana label ditempatkan relatif terhadap geometri fitur. |
-| prioritas | int | r/w | Menunjukkan prioritas label ini jika tumpang tindih dengan label lain. Label dengan prioritas lebih rendah tidak akan dirender.<br/>            Defaultnya adalah 1000. |
+| priority | int | r/w | Menunjukkan prioritas label ini jika tumpang tindih dengan label lain. Label dengan prioritas lebih rendah tidak akan dirender.<br/>            Default adalah 1000. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -63,7 +63,7 @@ Menginisialisasi sebuah instance baru dari kelas [SimpleLabeling](/psd/python-ne
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| label_attribute | string | Nama atribut yang digunakan sebagai sumber label. |
+| label_attribute | string | Nama atribut untuk digunakan sebagai sumber label. |
 
 ### Constructor: SimpleLabeling(other) {#SimpleLabeling_other_3}
 
@@ -78,7 +78,7 @@ Menginisialisasi sebuah instance baru dari kelas [SimpleLabeling](/psd/python-ne
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| other | [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Yang lain [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) untuk menyalin data darinya. |
+| other | [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Lainnya [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) untuk menyalin data dari. |
 
 ### Method: clone() {#clone__1}
 
@@ -93,6 +93,6 @@ Menggandakan instance ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Klon dari instance ini. |
+| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Sebuah klon dari instance ini. |
 
 

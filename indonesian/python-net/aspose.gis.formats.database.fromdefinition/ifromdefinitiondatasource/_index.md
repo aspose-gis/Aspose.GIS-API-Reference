@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [get_empty_layer()](#get_empty_layer__1) | Memungkinkan pembuatan lapisan kosong. Ini dapat berguna saat hanya menambahkan catatan baru ke basis data.<br/>            Namun kemudian lapisan tersebut dapat digunakan untuk mengedit catatan yang baru ditambahkan. |
+| [get_empty_layer()](#get_empty_layer__1) | Memungkinkan pembuatan lapisan kosong. Ini dapat berguna saat hanya menambahkan catatan baru ke basis data.<br/>            Namun kemudian lapisan dapat digunakan untuk mengedit catatan yang baru ditambahkan. |
 
 
 ### Method: get_empty_layer() {#get_empty_layer__1}
@@ -26,7 +26,7 @@ url: /id/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
  get_empty_layer() 
 ```
 
-Memungkinkan pembuatan lapisan kosong. Ini dapat berguna saat hanya menambahkan catatan baru ke basis data.<br/>            Namun kemudian lapisan tersebut dapat digunakan untuk mengedit catatan yang baru ditambahkan.
+Memungkinkan pembuatan lapisan kosong. Ini dapat berguna saat hanya menambahkan catatan baru ke basis data.<br/>            Namun kemudian lapisan dapat digunakan untuk mengedit catatan yang baru ditambahkan.
 
 **Returns**
 

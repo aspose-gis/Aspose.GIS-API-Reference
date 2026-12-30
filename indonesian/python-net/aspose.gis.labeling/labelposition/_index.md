@@ -17,6 +17,6 @@ url: /id/python-net/aspose.gis.labeling/labelposition/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
-| biaya | double | r |  |
+| cost | double | r |  |
 
 

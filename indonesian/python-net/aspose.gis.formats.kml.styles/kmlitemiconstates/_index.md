@@ -1,11 +1,11 @@
 ---
-title: "KmlItemIconStates Enumeration"
+title: "KmlItemIconStates Enumerasi"
 type: docs
 weight: 140
 url: /id/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 ---
 
-Menentukan status saat ini dari kml:NetworkLink atau kml:Folder.
+Menentukan keadaan saat ini dari kml:NetworkLink atau kml:Folder.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -17,9 +17,9 @@ Menentukan status saat ini dari kml:NetworkLink atau kml:Folder.
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
 | CLOSED | Folder tertutup. |
-| ERROR | Kesalahan saat mengambil data. |
+| ERROR | Kesalahan saat mengambil. |
 | FETCHING0 | Status pengambilan 0. |
 | FETCHING1 | Status pengambilan 1. |
 | FETCHING2 | Status pengambilan 2. |
-| NONE | Tidak terdefinisi (none). |
-| OPEN | Buka folder. |
+| TIDAK ADA | Tidak terdefinisi (tidak ada). |
+| BUKA | Buka folder. |

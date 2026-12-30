@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| href | string | r/w | Menentukan lokasi sumber daya sebagai URL.<br/>            Nilai default adalah <see langword="null" /> berarti href tidak ada. |
+| href | string | r/w | Menentukan lokasi sumber daya sebagai URL.<br/>            Nilai default adalah <see langword="null" /> yang berarti href tidak ada. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

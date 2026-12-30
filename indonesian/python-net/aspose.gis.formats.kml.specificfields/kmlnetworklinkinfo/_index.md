@@ -1,5 +1,5 @@
 ---
-title: "Kelas KmlNetworkLinkInfo"
+title: "KmlNetworkLinkInfo Kelas"
 type: docs
 weight: 60
 url: /id/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
@@ -18,12 +18,12 @@ url: /id/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Mendapatkan anak-anak. |
+| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Mengambil anak-anak. |
 | link | [LinkInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/linkinfo) | r/w |    |
-| name_without_prefix | string | r | Mendapatkan nama tanpa awalan. |
-| node_name | string | r/w | Mendapatkan atau mengatur nama. |
-| node_value | string | r/w | Mendapatkan atau mengatur nilai. |
-| awalan | string | r | Mendapatkan awalan. |
+| name_without_prefix | string | r | Mengambil nama tanpa awalan. |
+| node_name | string | r/w | Mengambil atau mengatur nama. |
+| node_value | string | r/w | Mengambil atau mengatur nilai. |
+| awalan | string | r | Mengambil awalan. |
 | region | [KmlRegionInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo) | r/w |    |
 ## **Methods**
 | **Name** | **Deskripsi** |
@@ -33,9 +33,9 @@ url: /id/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
 | [as_double()](#as_double__3) | Mengembalikan nilai yang dikonversi ke double. |
 | [as_int()](#as_int__4) | Mengembalikan nilai yang dikonversi ke int. |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Menemukan node XML berdasarkan nama |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Mendapatkan node berdasarkan nama. Harap perhatikan, metode ini akan mengembalikan Node pertama yang ditemukan.<br/>            Tidak peduli pada level apa node tersebut ditemukan |
-| [get_node_content()](#get_node_content__7) | Mendapatkan konten node. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Mendapatkan semua node dengan nama yang ditentukan. <br/>            Tidak peduli pada level apa node tersebut ditemukan |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Mengambil node berdasarkan nama. Harap perhatikan, metode ini akan mengembalikan Node pertama yang ditemukan.<br/>            Tidak masalah pada level apa itu ditemukan |
+| [get_node_content()](#get_node_content__7) | Mengambil konten node. |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Mengambil semua node dengan nama yang ditentukan. <br/>            Tidak masalah pada level apa itu ditemukan |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -66,7 +66,7 @@ Mengembalikan nilai yang dikonversi ke bool
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | Nilai bool node |
+| bool | Nilai bool dari node |
 
 
 ### Method: as_double() {#as_double__3}
@@ -82,7 +82,7 @@ Mengembalikan nilai yang dikonversi ke double.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| double | Nilai double node |
+| double | Nilai double dari node |
 
 
 ### Method: as_int() {#as_int__4}
@@ -98,7 +98,7 @@ Mengembalikan nilai yang dikonversi ke int.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| int | Nilai int node |
+| int | Nilai int dari node |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -130,7 +130,7 @@ Menemukan node XML berdasarkan nama
  get_node_by_name(name) 
 ```
 
-Mendapatkan node berdasarkan nama. Harap perhatikan, metode ini akan mengembalikan Node pertama yang ditemukan.<br/>            Tidak peduli pada level apa node tersebut ditemukan
+Mengambil node berdasarkan nama. Harap perhatikan, metode ini akan mengembalikan Node pertama yang ditemukan.<br/>            Tidak masalah pada level apa itu ditemukan
 
 **Parameters:**
 
@@ -152,7 +152,7 @@ Mendapatkan node berdasarkan nama. Harap perhatikan, metode ini akan mengembalik
  get_node_content() 
 ```
 
-Mendapatkan konten node.
+Mengambil konten node.
 
 **Returns**
 
@@ -168,7 +168,7 @@ Mendapatkan konten node.
  get_nodes_by_name(names) 
 ```
 
-Mendapatkan semua node dengan nama yang ditentukan. <br/>            Tidak peduli pada level apa node tersebut ditemukan
+Mengambil semua node dengan nama yang ditentukan. <br/>            Tidak masalah pada level apa itu ditemukan
 
 **Parameters:**
 

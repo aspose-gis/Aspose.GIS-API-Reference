@@ -25,28 +25,28 @@ url: /id/python-net/aspose.gis/extent/
 | center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Pusat extent. |
 | tinggi | double | r | Tinggi extent. |
 | is_valid | bool | r | Menentukan apakah [Extent](/psd/python-net/aspose.gis/extent/) ini valid. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) terkait dengan extent ini.<br/>            Bisa <see langword="null" /> jika [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) tidak diketahui.<br/>            Gunakan Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            untuk mentransformasi extent antara sistem referensi spasial yang berbeda. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) terkait dengan extent ini.<br/>            Bisa <see langword="null" /> jika [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) tidak diketahui.<br/>            Gunakan Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            untuk mengubah extent antara sistem referensi spasial yang berbeda. |
 | width | double | r | Lebar extent. |
 | x_max | double | r/w | Nilai maksimum koordinat X. |
 | x_min | double | r/w | Nilai minimum koordinat X. |
-| y_max | double | r/w | Nilai maksimum dari koordinat Y. |
-| y_min | double | r/w | Nilai minimum dari koordinat Y. |
+| y_max | double | r/w | Nilai maksimum koordinat Y. |
+| y_min | double | r/w | Nilai minimum koordinat Y. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [clone()](#clone__1) | Menggandakan instance ini. |
-| [contains(extent)](#contains_extent_2) | Menentukan apakah rentang ini mengandung argumen. |
-| [contains(geometry)](#contains_geometry_3) | Menentukan apakah rentang ini mengandung argumen. |
-| [contains(x, y)](#contains_x_y_4) | Menentukan apakah rentang ini mengandung koordinat yang didefinisikan oleh argumen. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Mengembalikan rentang baru dalam [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang ditentukan yang mengandung rentang ini. |
-| [grow(extent)](#grow_extent_6) | Memperluas rentang ini sehingga mencakup argumen. |
-| [grow(x, y)](#grow_x_y_7) | Memperluas rentang ini sehingga mencakup titik yang ditentukan. |
-| [grow_x(value)](#grow_x_value_8) | Memperluas rentang ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan. |
-| [grow_y(value)](#grow_y_value_9) | Memperluas rentang ini sepanjang sumbu Y sehingga mencakup nilai yang ditentukan. |
-| [intersects(extent)](#intersects_extent_10) | Menentukan apakah rentang ini berpotongan dengan argumen. |
-| [intersects(geometry)](#intersects_geometry_11) | Menentukan apakah rentang ini berpotongan dengan argumen. |
-| normalize() | Menukar [Extent.x_min](/psd/python-net/aspose.gis/extent/) dengan [Extent.x_max](/psd/python-net/aspose.gis/extent/) jika [Extent.width](/psd/python-net/aspose.gis/extent/) negatif dan<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) dengan [Extent.y_max](/psd/python-net/aspose.gis/extent/) jika [Extent.height](/psd/python-net/aspose.gis/extent/) negatif. |
-| [to_polygon()](#to_polygon__12) | Mengonversi rentang ini menjadi poligon persegi panjang yang mewakilinya. |
+| [contains(extent)](#contains_extent_2) | Menentukan apakah extent ini berisi argumen. |
+| [contains(geometry)](#contains_geometry_3) | Menentukan apakah extent ini berisi argumen. |
+| [contains(x, y)](#contains_x_y_4) | Menentukan apakah extent ini berisi koordinat yang didefinisikan oleh argumen. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Mengembalikan extent baru dalam [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang berisi extent ini. |
+| [grow(extent)](#grow_extent_6) | Memperluas extent ini sehingga mencakup argumen. |
+| [grow(x, y)](#grow_x_y_7) | Memperluas ekstensi ini sehingga mencakup titik yang ditentukan. |
+| [grow_x(value)](#grow_x_value_8) | Memperluas ekstensi ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan. |
+| [grow_y(value)](#grow_y_value_9) | Memperluas ekstensi ini sepanjang sumbu Y sehingga mencakup nilai yang ditentukan. |
+| [intersects(extent)](#intersects_extent_10) | Menentukan apakah ekstensi ini berpotongan dengan argumen. |
+| [intersects(geometry)](#intersects_geometry_11) | Menentukan apakah ekstensi ini berpotongan dengan argumen. |
+| normalize() | Menukar [Extent.x_min](/psd/python-net/aspose.gis/extent/) dengan [Extent.x_max](/psd/python-net/aspose.gis/extent/) jika [Extent.width](/psd/python-net/aspose.gis/extent/) bernilai negatif dan<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) dengan [Extent.y_max](/psd/python-net/aspose.gis/extent/) jika [Extent.height](/psd/python-net/aspose.gis/extent/) bernilai negatif. |
+| [to_polygon()](#to_polygon__12) | Mengonversi ekstensi ini menjadi poligon persegi panjang yang mewakilinya. |
 
 
 ### Constructor: Extent() {#Extent__1}
@@ -71,7 +71,7 @@ Membuat instance baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang terkait dengan rentang ini.<br/>            Dapat menjadi <see langword="null" /> untuk menunjukkan bahwa SRS tidak diketahui. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang terkait dengan ekstensi ini.<br/>            Dapat berupa <see langword=\"null\" /> untuk menunjukkan bahwa SRS tidak diketahui. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -90,7 +90,7 @@ Membuat instance baru.
 | y_min | double | Nilai Y minimum. |
 | x_max | double | Nilai X maksimum. |
 | y_max | double | Nilai Y maksimum. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang terkait dengan rentang ini.<br/>            Dapat menjadi <see langword="null" /> untuk menunjukkan bahwa SRS tidak diketahui. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang terkait dengan ekstensi ini.<br/>            Dapat berupa <see langword=\"null\" /> untuk menunjukkan bahwa SRS tidak diketahui. |
 
 ### Method: clone() {#clone__1}
 
@@ -115,19 +115,19 @@ Menggandakan instance ini.
  contains(extent) 
 ```
 
-Menentukan apakah rentang ini mengandung argumen.
+Menentukan apakah extent ini berisi argumen.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Rentang lain. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Ekstensi lain. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | Nilai, yang menunjukkan apakah rentang ini mengandung argumen. |
+| bool | Nilai, yang menunjukkan apakah ekstensi ini berisi argumen. |
 
 
 ### Method: contains(geometry) {#contains_geometry_3}
@@ -137,7 +137,7 @@ Menentukan apakah rentang ini mengandung argumen.
  contains(geometry) 
 ```
 
-Menentukan apakah rentang ini mengandung argumen.
+Menentukan apakah extent ini berisi argumen.
 
 **Parameters:**
 
@@ -149,7 +149,7 @@ Menentukan apakah rentang ini mengandung argumen.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | Nilai, yang menunjukkan apakah rentang ini mengandung argumen. |
+| bool | Nilai, yang menunjukkan apakah ekstensi ini berisi argumen. |
 
 
 ### Method: contains(x, y) {#contains_x_y_4}
@@ -159,7 +159,7 @@ Menentukan apakah rentang ini mengandung argumen.
  contains(x, y) 
 ```
 
-Menentukan apakah rentang ini mengandung koordinat yang didefinisikan oleh argumen.
+Menentukan apakah extent ini berisi koordinat yang didefinisikan oleh argumen.
 
 **Parameters:**
 
@@ -182,7 +182,7 @@ Menentukan apakah rentang ini mengandung koordinat yang didefinisikan oleh argum
  get_transformed(target_srs) 
 ```
 
-Mengembalikan rentang baru dalam [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang ditentukan yang mengandung rentang ini.
+Mengembalikan extent baru dalam [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) yang berisi extent ini.
 
 **Parameters:**
 
@@ -204,7 +204,7 @@ Mengembalikan rentang baru dalam [SpatialReferenceSystem](/psd/python-net/aspose
  grow(extent) 
 ```
 
-Memperluas rentang ini sehingga mencakup argumen.
+Memperluas extent ini sehingga mencakup argumen.
 
 **Parameters:**
 
@@ -219,14 +219,14 @@ Memperluas rentang ini sehingga mencakup argumen.
  grow(x, y) 
 ```
 
-Memperluas rentang ini sehingga mencakup titik yang ditentukan.
+Memperluas ekstensi ini sehingga mencakup titik yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| x | double | Koordinat X yang disertakan. |
-| y | double | Koordinat Y yang disertakan. |
+| x | double | Koordinat X untuk disertakan. |
+| y | double | Koordinat Y untuk disertakan. |
 
 ### Method: grow_x(value) {#grow_x_value_8}
 
@@ -235,13 +235,13 @@ Memperluas rentang ini sehingga mencakup titik yang ditentukan.
  grow_x(value) 
 ```
 
-Memperluas rentang ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan.
+Memperluas ekstensi ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nilai | double | Nilai yang disertakan. |
+| nilai | double | Nilai untuk disertakan. |
 
 ### Method: grow_y(value) {#grow_y_value_9}
 
@@ -250,13 +250,13 @@ Memperluas rentang ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan
  grow_y(value) 
 ```
 
-Memperluas rentang ini sepanjang sumbu Y sehingga mencakup nilai yang ditentukan.
+Memperluas ekstensi ini sepanjang sumbu Y sehingga mencakup nilai yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nilai | double | Nilai yang disertakan. |
+| nilai | double | Nilai untuk disertakan. |
 
 ### Method: intersects(extent) {#intersects_extent_10}
 
@@ -265,13 +265,13 @@ Memperluas rentang ini sepanjang sumbu Y sehingga mencakup nilai yang ditentukan
  intersects(extent) 
 ```
 
-Menentukan apakah rentang ini berpotongan dengan argumen.
+Menentukan apakah ekstensi ini berpotongan dengan argumen.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Rentang lain. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Ekstensi lain. |
 
 **Returns**
 
@@ -287,13 +287,13 @@ Menentukan apakah rentang ini berpotongan dengan argumen.
  intersects(geometry) 
 ```
 
-Menentukan apakah rentang ini berpotongan dengan argumen.
+Menentukan apakah ekstensi ini berpotongan dengan argumen.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometri untuk menguji perpotongan |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Sebuah geometri untuk menguji interseksi |
 
 **Returns**
 
@@ -309,12 +309,12 @@ Menentukan apakah rentang ini berpotongan dengan argumen.
  to_polygon() 
 ```
 
-Mengonversi rentang ini menjadi poligon persegi panjang yang mewakilinya.
+Mengonversi ekstensi ini menjadi poligon persegi panjang yang mewakilinya.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Poligon persegi panjang [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) yang mewakili ekstensi ini. Untuk ekstensi yang tidak valid<br/>            poligon kosong dikembalikan. |
+| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Sebuah [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) persegi panjang yang mewakili rentang ini. Untuk rentang yang tidak valid<br/>            poligon kosong dikembalikan. |
 
 

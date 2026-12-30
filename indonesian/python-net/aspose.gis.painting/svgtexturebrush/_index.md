@@ -1,5 +1,5 @@
 ---
-title: "SvgTextureBrush Kelas"
+title: "Kelas SvgTextureBrush"
 type: docs
 weight: 170
 url: /id/python-net/aspose.gis.painting/svgtexturebrush/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.painting/svgtexturebrush/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Menginisialisasi sebuah instance baru dari kelas SvgTextureBrush |
+| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Menginisialisasi instance baru dari kelas SvgTextureBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.painting/svgtexturebrush/
  SvgTextureBrush(url_pattern_id) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas SvgTextureBrush
+Menginisialisasi instance baru dari kelas SvgTextureBrush
 
 **Parameters:**
 

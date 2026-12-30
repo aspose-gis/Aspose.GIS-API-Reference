@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.epsg/geocentriccrsentry/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | Menginisialisasi sebuah instance baru dari kelas GeocentricCrsEntry |
+| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | Menginisialisasi instance baru dari kelas GeocentricCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.epsg/geocentriccrsentry/
  GeocentricCrsEntry() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas GeocentricCrsEntry
+Menginisialisasi instance baru dari kelas GeocentricCrsEntry
 
 ### Method: create(name, unit_code, datum_code)  [static] {#create_name_unit_code_datum_code_1}
 

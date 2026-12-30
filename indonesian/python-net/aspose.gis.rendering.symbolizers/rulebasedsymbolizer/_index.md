@@ -1,5 +1,5 @@
 ---
-title: "RuleBasedSymbolizer Kelas"
+title: "Kelas RuleBasedSymbolizer"
 type: docs
 weight: 100
 url: /id/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
@@ -27,7 +27,7 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Menambahkan aturan. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Menambahkan sebuah symbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan apa pun. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Menambahkan simbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan apa pun. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -61,11 +61,11 @@ Menambahkan aturan.
  add_else_rule(symbolizer) 
 ```
 
-Menambahkan sebuah symbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan apa pun.
+Menambahkan simbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan apa pun.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Sebuah symbolizer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Sebuah simbolizer. |
 

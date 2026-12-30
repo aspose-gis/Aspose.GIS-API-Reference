@@ -1,5 +1,5 @@
 ---
-title: "GdbCircularArcSegment Kelas"
+title: "Kelas GdbCircularArcSegment"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/

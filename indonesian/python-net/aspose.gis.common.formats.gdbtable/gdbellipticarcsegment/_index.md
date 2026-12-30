@@ -22,7 +22,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| sudut | double | r/w |  |
+| angle | double | r/w |  |
 | angle_delta | double | r/w |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | center_from | bool | r/w |  |

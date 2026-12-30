@@ -1,5 +1,5 @@
 ---
-title: "Kelas BoundingRectangle"
+title: "BoundingRectangle Kelas"
 type: docs
 weight: 100
 url: /id/python-net/aspose.gis.common/boundingrectangle/
@@ -21,7 +21,7 @@ url: /id/python-net/aspose.gis.common/boundingrectangle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| luas | double | r |  |
+| area | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | has_values | bool | r |  |
 | tinggi | double | r |  |

@@ -1,5 +1,5 @@
 ---
-title: "Kelas DatabaseExternalSrsSettingsBuilder"
+title: "DatabaseExternalSrsSettingsBuilder Kelas"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuilder/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [end_external_srs()](#end_external_srs__1) | Selesaikan konfigurasi srs eksternal dan kembalikan konteks induk. |
-| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Menentukan nama bidang khusus yang digunakan untuk membaca informasi tentang sistem referensi spasial yang diminta tambahan. |
+| [end_external_srs()](#end_external_srs__1) | Lengkapi konfigurasi srs eksternal dan kembalikan konteks induk. |
+| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Menentukan nama bidang khusus dari mana membaca informasi tentang sistem referensi spasial yang diminta tambahan. |
 
 
 ### Method: end_external_srs() {#end_external_srs__1}
@@ -27,7 +27,7 @@ url: /id/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
  end_external_srs() 
 ```
 
-Selesaikan konfigurasi srs eksternal dan kembalikan konteks induk.
+Lengkapi konfigurasi srs eksternal dan kembalikan konteks induk.
 
 **Returns**
 
@@ -43,7 +43,7 @@ Selesaikan konfigurasi srs eksternal dan kembalikan konteks induk.
  external_srs_fields(auth_srid_field, sr_text_field) 
 ```
 
-Menentukan nama bidang khusus yang digunakan untuk membaca informasi tentang sistem referensi spasial yang diminta tambahan.
+Menentukan nama bidang khusus dari mana membaca informasi tentang sistem referensi spasial yang diminta tambahan.
 
 **Parameters:**
 

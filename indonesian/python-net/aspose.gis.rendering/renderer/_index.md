@@ -33,7 +33,7 @@ Merender peta.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| map | [Map](/psd/python-net/aspose.gis.rendering/map) | Peta untuk dirender. |
+| map | [Map](/psd/python-net/aspose.gis.rendering/map) | Peta yang akan dirender. |
 | output_path | string | Jalur ke file output. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
@@ -49,6 +49,6 @@ Merender peta.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| map | [Map](/psd/python-net/aspose.gis.rendering/map) | Peta untuk dirender. |
+| map | [Map](/psd/python-net/aspose.gis.rendering/map) | Peta yang akan dirender. |
 | output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke file output. |
 

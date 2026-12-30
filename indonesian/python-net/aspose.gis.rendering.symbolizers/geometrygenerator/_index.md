@@ -23,7 +23,7 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkannya. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang akan diterapkan pada geometri yang dimodifikasi.<br/>            Default adalah <see langword=\"NullVectorSymbolizer\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang akan diterapkan pada geometri yang dimodifikasi.<br/>            Default adalah <see langword="NullVectorSymbolizer" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}

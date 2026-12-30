@@ -1,5 +1,5 @@
 ---
-title: "CompoundLabelPosition Kelas"
+title: "Kelas CompoundLabelPosition"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.labeling.line/compoundlabelposition/
@@ -18,12 +18,12 @@ url: /id/python-net/aspose.gis.labeling.line/compoundlabelposition/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | Menginisialisasi sebuah instance baru dari kelas CompoundLabelPosition |
+| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | Menginisialisasi instance baru dari kelas CompoundLabelPosition |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
-| biaya | double | r |  |
+| cost | double | r |  |
 | parts | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
 
 
@@ -34,12 +34,12 @@ url: /id/python-net/aspose.gis.labeling.line/compoundlabelposition/
  CompoundLabelPosition(parts, cost) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas CompoundLabelPosition
+Menginisialisasi instance baru dari kelas CompoundLabelPosition
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | parts | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
-| biaya | double |  |
+| cost | double |  |
 

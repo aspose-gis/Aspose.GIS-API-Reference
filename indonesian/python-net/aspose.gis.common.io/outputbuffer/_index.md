@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.io/outputbuffer/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Menginisialisasi sebuah instance baru dari kelas OutputBuffer |
+| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Menginisialisasi instance baru dari kelas OutputBuffer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /id/python-net/aspose.gis.common.io/outputbuffer/
  OutputBuffer(initial_size) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas OutputBuffer
+Menginisialisasi instance baru dari kelas OutputBuffer
 
 **Parameters:**
 

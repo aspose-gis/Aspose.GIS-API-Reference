@@ -1,5 +1,5 @@
 ---
-title: "GdbPointShape Kelas"
+title: "Kelas GdbPointShape"
 type: docs
 weight: 100
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [GdbPointShape()](#GdbPointShape__1) | Menginisialisasi instance baru dari kelas GdbPointShape |
+| [GdbPointShape()](#GdbPointShape__1) | Menginisialisasi sebuah instance baru dari kelas GdbPointShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -38,5 +38,5 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
  GdbPointShape() 
 ```
 
-Menginisialisasi instance baru dari kelas GdbPointShape
+Menginisialisasi sebuah instance baru dari kelas GdbPointShape
 

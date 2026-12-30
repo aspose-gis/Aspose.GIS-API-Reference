@@ -16,6 +16,6 @@ Menentukan mode penulisan Sistem Referensi Spasial (SRS) dalam basis data<br/>  
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| SETUP_TO_ZERO | Atur SRID dari geometri menjadi 'zero' jika SRS tidak dikenal untuk basis data. |
-| THROW_EXCEPTION | Lempar pengecualian jika SRS tidak dikenal untuk basis data. |
-| WRITE_IN_SYSTEM_TABLE | Tuliskan info SRS ke tabel sistem jika SRS tidak dikenal untuk basis data. |
+| SETUP_TO_ZERO | Atur SRID dari sebuah geometri menjadi 'zero' jika itu merupakan SRS yang tidak dikenal untuk basis data. |
+| THROW_EXCEPTION | Lemparkan pengecualian jika itu merupakan SRS yang tidak dikenal untuk basis data. |
+| WRITE_IN_SYSTEM_TABLE | Tuliskan informasi SRS ke tabel sistem jika itu merupakan SRS yang tidak dikenal untuk basis data. |

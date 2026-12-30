@@ -16,16 +16,16 @@ url: /id/python-net/aspose.gis/feature/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Mendapatkan atau mengatur geometri dari fitur.<br/>            Tidak boleh <see langword=\"null\" />, gunakan [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) untuk menunjukkan geometri yang hilang. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Mendapatkan atau mengatur geometri fitur.<br/>            Tidak boleh <see langword=\"null\" />, gunakan [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) untuk menunjukkan geometri yang hilang. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [copy_values(input_feature)](#copy_values_input_feature_1) | Menyalin nilai atribut dari fitur lain. |
-| [get_value(attribute_name)](#get_value_attribute_name_2) | Mendapatkan nilai sebuah atribut. |
-| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_3) | Mendapatkan nilai dari sebuah atribut, atau [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) jika nilai belum diatur atau <c>null</c>. |
-| [get_values(values, default_value)](#get_values_values_default_value_4) | Mengembalikan nilai untuk semua atribut dalam sebuah array. |
-| [get_values(values_count, default_value)](#get_values_values_count_default_value_5) | Mengembalikan nilai untuk semua atribut dalam sebuah array. |
-| [get_values_dump(default_value)](#get_values_dump_default_value_6) | Mengembalikan nilai untuk semua atribut dalam sebuah array.<br/>            Pertimbangkan untuk menggunakan metode Aspose.Gis.Feature.GetValues(int,System.Object) untuk menghindari alokasi memori tambahan. |
+| [get_value(attribute_name)](#get_value_attribute_name_2) | Mendapatkan nilai atribut. |
+| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_3) | Mendapatkan nilai atribut, atau [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) jika nilai belum diatur atau <c>null</c>. |
+| [get_values(values, default_value)](#get_values_values_default_value_4) | Mengembalikan nilai semua atribut dalam sebuah array. |
+| [get_values(values_count, default_value)](#get_values_values_count_default_value_5) | Mengembalikan nilai semua atribut dalam sebuah array. |
+| [get_values_dump(default_value)](#get_values_dump_default_value_6) | Mengembalikan nilai semua atribut dalam sebuah array.<br/>            Pertimbangkan untuk menggunakan metode Aspose.Gis.Feature.GetValues(int,System.Object) untuk menghindari alokasi memori tambahan. |
 | [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_7) | Mendapatkan daftar nilai. Analogi non-generic dari List T GetValuesList |
 | [is_value_null(attribute_name)](#is_value_null_attribute_name_8) | Menentukan apakah atribut yang ditentukan telah secara eksplisit diatur ke nilai <c>null</c>. |
 | [is_value_set(attribute_name)](#is_value_set_attribute_name_9) | Memeriksa apakah nilai atribut telah diatur dalam fitur ini. |
@@ -48,7 +48,7 @@ Menyalin nilai atribut dari fitur lain.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | Fitur yang akan disalin nilainya. |
+| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | Fitur untuk menyalin nilai darinya. |
 
 ### Method: get_value(attribute_name) {#get_value_attribute_name_2}
 
@@ -57,7 +57,7 @@ Menyalin nilai atribut dari fitur lain.
  get_value(attribute_name) 
 ```
 
-Mendapatkan nilai sebuah atribut.
+Mendapatkan nilai atribut.
 
 **Parameters:**
 
@@ -69,7 +69,7 @@ Mendapatkan nilai sebuah atribut.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| object | Nilai atribut. |
+| objek | Nilai atribut. |
 
 
 ### Method: get_value_or_default(attribute_name, default_value) {#get_value_or_default_attribute_name_default_value_3}
@@ -79,20 +79,20 @@ Mendapatkan nilai sebuah atribut.
  get_value_or_default(attribute_name, default_value) 
 ```
 
-Mendapatkan nilai dari sebuah atribut, atau [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) jika nilai belum diatur atau <c>null</c>.
+Mendapatkan nilai atribut, atau [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) jika nilai belum diatur atau <c>null</c>.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Nama atribut. |
-| default_value | object | Nilai yang akan dikembalikan jika nilai atribut tidak ada. Nilai default adalah <see langword="null" />. |
+| default_value | objek | Nilai yang dikembalikan jika nilai atribut tidak ada. Nilai default adalah <see langword="null" />. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| object | Nilai atribut. |
+| objek | Nilai atribut. |
 
 
 ### Method: get_values(values, default_value) {#get_values_values_default_value_4}
@@ -102,14 +102,14 @@ Mendapatkan nilai dari sebuah atribut, atau [FeatureAttribute.default_value](/ps
  get_values(values, default_value) 
 ```
 
-Mengembalikan nilai untuk semua atribut dalam sebuah array.
+Mengembalikan nilai semua atribut dalam sebuah array.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| values | object |  |
-| default_value | object | Nilai yang akan dikembalikan jika nilai atribut tidak ada (belum diatur). Nilai default adalah <see langword="null" />.<br/>            Pertimbangkan untuk menggunakan '.Value' untuk memisahkan nilai 'belum diatur' dan '<see langword="null" />' values. |
+| nilai | objek |  |
+| default_value | objek | Nilai yang dikembalikan jika nilai atribut tidak ada (belum disetel). Nilai default adalah <see langword="null" />.<br/>            Pertimbangkan untuk menggunakan '.Value' untuk memisahkan nilai 'belum disetel' dan '<see langword="null" />'. |
 
 **Returns**
 
@@ -125,20 +125,20 @@ Mengembalikan nilai untuk semua atribut dalam sebuah array.
  get_values(values_count, default_value) 
 ```
 
-Mengembalikan nilai untuk semua atribut dalam sebuah array.
+Mengembalikan nilai semua atribut dalam sebuah array.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | values_count | int | Jumlah nilai. |
-| default_value | object | Nilai yang akan dikembalikan jika nilai atribut tidak ada (belum diatur). Nilai default adalah <see langword="null" />.<br/>            Pertimbangkan untuk menggunakan '.Value' untuk memisahkan nilai 'belum diatur' dan '<see langword="null" />' values. |
+| default_value | objek | Nilai yang dikembalikan jika nilai atribut tidak ada (belum disetel). Nilai default adalah <see langword="null" />.<br/>            Pertimbangkan untuk menggunakan '.Value' untuk memisahkan nilai 'belum disetel' dan '<see langword="null" />'. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| object | Sejumlah atribut yang disalin. |
+| objek | Sejumlah atribut yang disalin. |
 
 
 ### Method: get_values_dump(default_value) {#get_values_dump_default_value_6}
@@ -148,19 +148,19 @@ Mengembalikan nilai untuk semua atribut dalam sebuah array.
  get_values_dump(default_value) 
 ```
 
-Mengembalikan nilai untuk semua atribut dalam sebuah array.<br/>            Pertimbangkan untuk menggunakan metode Aspose.Gis.Feature.GetValues(int,System.Object) untuk menghindari alokasi memori tambahan.
+Mengembalikan nilai semua atribut dalam sebuah array.<br/>            Pertimbangkan untuk menggunakan metode Aspose.Gis.Feature.GetValues(int,System.Object) untuk menghindari alokasi memori tambahan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| default_value | object | Nilai yang akan dikembalikan jika nilai atribut tidak ada (belum diatur). Nilai default adalah <see langword="null" />.<br/>            Pertimbangkan untuk menggunakan '.Value' untuk memisahkan nilai 'belum diatur' dan '<see langword="null" />' values. |
+| default_value | objek | Nilai yang dikembalikan jika nilai atribut tidak ada (belum disetel). Nilai default adalah <see langword="null" />.<br/>            Pertimbangkan untuk menggunakan '.Value' untuk memisahkan nilai 'belum disetel' dan '<see langword="null" />'. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| object | Array baru yang akan menyalin nilai-nilai atribut. |
+| objek | Array baru yang akan menyalin nilai-nilai atribut. |
 
 
 ### Method: get_values_list(attribute_name, separator, count) {#get_values_list_attribute_name_separator_count_7}
@@ -177,14 +177,14 @@ Mendapatkan daftar nilai. Analogi non-generic dari List T GetValuesList
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Nama atribut. |
-| separator | string | String yang digunakan untuk memisahkan nama atribut dan nilai indeks urutan. |
-| jumlah | int | Jumlah nilai yang akan dikembalikan (nilai yang hilang diisi sebagai null) |
+| pemisah | string | String yang digunakan untuk memisahkan nama atribut dan nilai indeks urutan. |
+| jumlah | int | Jumlah nilai yang dikembalikan (nilai yang hilang diisi dengan null) |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| object | Daftar nilai atribut yang namanya berbeda berdasarkan nilai indeks urutan. |
+| objek | Daftar nilai atribut yang namanya berbeda berdasarkan nilai indeks urutan. |
 
 
 ### Method: is_value_null(attribute_name) {#is_value_null_attribute_name_8}
@@ -228,7 +228,7 @@ Memeriksa apakah nilai atribut telah diatur dalam fitur ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword="true" /> jika nilai untuk atribut yang ditentukan telah diatur; jika tidak, <see langword="false" />. |
+| bool | <see langword="true" /> jika nilai untuk atribut yang ditentukan sudah disetel; jika tidak, <see langword="false" />. |
 
 
 ### Method: set_value(attribute_name, value) {#set_value_attribute_name_value_10}
@@ -245,7 +245,7 @@ Mengatur nilai. Analogi non-generic dari void SetValue (string attributeName, T 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Nama atribut. |
-| nilai | object | Nilai atribut. |
+| nilai | objek | Nilai atribut. |
 
 ### Method: set_value_null(attribute_name) {#set_value_null_attribute_name_11}
 
@@ -275,13 +275,13 @@ Mengatur nilai baru untuk semua atribut.<br/>            Juga pertimbangkan untu
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| values | object | Array nilai baru. |
+| nilai | objek | Array nilai baru. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| int | Jumlah nilai atribut yang diatur. |
+| int | Jumlah nilai atribut yang disetel. |
 
 
 ### Method: unset_value(attribute_name) {#unset_value_attribute_name_13}

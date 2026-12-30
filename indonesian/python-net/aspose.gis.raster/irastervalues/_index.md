@@ -16,16 +16,16 @@ url: /id/python-net/aspose.gis.raster/irastervalues/
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"bool\" />. |
-| [as_byte(band_index)](#as_byte_band_index_2) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"byte\" />. |
-| [as_double(band_index)](#as_double_band_index_3) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"double\" />. |
-| [as_float(band_index)](#as_float_band_index_4) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"float\" />. |
-| [as_integer(band_index)](#as_integer_band_index_5) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"int\" />. |
-| [as_long(band_index)](#as_long_band_index_6) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"long\" />. |
-| [as_short(band_index)](#as_short_band_index_7) | Mengonversi data band yang ditentukan menjadi nilai <see langword=\"short\" />. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Memeriksa apakah nilai mewakili latar belakang atau 'tidak ada data' dalam band yang ditentukan. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | Mengonversi data band yang ditentukan menjadi nilai <see langword="bool" />. |
+| [as_byte(band_index)](#as_byte_band_index_2) | Mengonversi data band yang ditentukan menjadi nilai <see langword="byte" />. |
+| [as_double(band_index)](#as_double_band_index_3) | Mengonversi data band yang ditentukan menjadi nilai <see langword="double" />. |
+| [as_float(band_index)](#as_float_band_index_4) | Mengonversi data band yang ditentukan menjadi nilai <see langword="float" />. |
+| [as_integer(band_index)](#as_integer_band_index_5) | Mengonversi data band yang ditentukan menjadi nilai <see langword="int" />. |
+| [as_long(band_index)](#as_long_band_index_6) | Mengonversi data band yang ditentukan menjadi nilai <see langword="long" />. |
+| [as_short(band_index)](#as_short_band_index_7) | Mengonversi data pita yang ditentukan menjadi nilai <see langword="short" />. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Memeriksa apakah nilai mewakili latar belakang atau 'no data' dalam pita yang ditentukan. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Mendapatkan tipe nilai. |
-| [is_null(band_index)](#is_null_band_index_10) | Memeriksa apakah nilai raster telah diatur dalam band yang ditentukan. |
+| [is_null(band_index)](#is_null_band_index_10) | Memeriksa apakah nilai raster telah diatur dalam pita yang ditentukan. |
 
 
 ### Method: as_boolean(band_index) {#as_boolean_band_index_1}
@@ -35,13 +35,13 @@ url: /id/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"bool\" />.
+Mengonversi data band yang ditentukan menjadi nilai <see langword="bool" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -57,13 +57,13 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"bool\" />.
  as_byte(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"byte\" />.
+Mengonversi data band yang ditentukan menjadi nilai <see langword="byte" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -79,13 +79,13 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"byte\" />.
  as_double(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"double\" />.
+Mengonversi data band yang ditentukan menjadi nilai <see langword="double" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -101,13 +101,13 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"double\" />.
  as_float(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"float\" />.
+Mengonversi data band yang ditentukan menjadi nilai <see langword="float" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -123,13 +123,13 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"float\" />.
  as_integer(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"int\" />.
+Mengonversi data band yang ditentukan menjadi nilai <see langword="int" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -145,13 +145,13 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"int\" />.
  as_long(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"long\" />.
+Mengonversi data band yang ditentukan menjadi nilai <see langword="long" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -167,13 +167,13 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"long\" />.
  as_short(band_index) 
 ```
 
-Mengonversi data band yang ditentukan menjadi nilai <see langword=\"short\" />.
+Mengonversi data pita yang ditentukan menjadi nilai <see langword="short" />.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -189,19 +189,19 @@ Mengonversi data band yang ditentukan menjadi nilai <see langword=\"short\" />.
  equals_no_data(band_index) 
 ```
 
-Memeriksa apakah nilai mewakili latar belakang atau 'tidak ada data' dalam band yang ditentukan.
+Memeriksa apakah nilai mewakili latar belakang atau 'no data' dalam pita yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | Kembalikan 'true' jika mewakili latar belakang atau 'tidak ada data'. |
+| bool | Kembalikan 'true' jika mewakili latar belakang atau 'no data'. |
 
 
 ### Method: get_data_type(band_index) {#get_data_type_band_index_9}
@@ -217,7 +217,7 @@ Mendapatkan tipe nilai.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -233,13 +233,13 @@ Mendapatkan tipe nilai.
  is_null(band_index) 
 ```
 
-Memeriksa apakah nilai raster telah diatur dalam band yang ditentukan.
+Memeriksa apakah nilai raster telah diatur dalam pita yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 
 **Returns**
 

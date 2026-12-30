@@ -1,5 +1,5 @@
 ---
-title: "Renderers Kelas"
+title: "Kelas Renderers"
 type: docs
 weight: 280
 url: /id/python-net/aspose.gis.rendering/renderers/
@@ -16,9 +16,9 @@ url: /id/python-net/aspose.gis.rendering/renderers/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| bmp [static] | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | r | Renderer yang merender ke format BMP. |
-| jpeg [static] | [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | r | Renderer yang merender ke format JPEG. |
-| png [static] | [PngRenderer](/psd/python-net/aspose.gis.rendering.formats.png/pngrenderer/) | r | Renderer yang merender ke format PNG. |
-| svg [static] | [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | r | Renderer yang merender ke format SVG. |
+| bmp [static] | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | r | Sebuah renderer yang merender ke format BMP. |
+| jpeg [static] | [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | r | Sebuah renderer yang merender ke format JPEG. |
+| png [static] | [PngRenderer](/psd/python-net/aspose.gis.rendering.formats.png/pngrenderer/) | r | Sebuah renderer yang merender ke format PNG. |
+| svg [static] | [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | r | Sebuah renderer yang merender ke format SVG. |
 
 

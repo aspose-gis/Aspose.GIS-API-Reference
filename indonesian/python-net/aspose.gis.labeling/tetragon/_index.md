@@ -16,13 +16,13 @@ url: /id/python-net/aspose.gis.labeling/tetragon/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Tetragon()](#Tetragon__1) | Menginisialisasi sebuah instance baru dari kelas Tetragon |
-| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Menginisialisasi sebuah instance baru dari kelas Tetragon |
-| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Menginisialisasi sebuah instance baru dari kelas Tetragon |
+| [Tetragon()](#Tetragon__1) | Menginisialisasi instance baru dari kelas Tetragon |
+| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Menginisialisasi instance baru dari kelas Tetragon |
+| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Menginisialisasi instance baru dari kelas Tetragon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| sudut | double | r |  |
+| angle | double | r |  |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | c0 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
@@ -42,7 +42,7 @@ url: /id/python-net/aspose.gis.labeling/tetragon/
  Tetragon() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas Tetragon
+Menginisialisasi instance baru dari kelas Tetragon
 
 ### Constructor: Tetragon(rectangle, angle) {#Tetragon_rectangle_angle_2}
 
@@ -51,14 +51,14 @@ Menginisialisasi sebuah instance baru dari kelas Tetragon
  Tetragon(rectangle, angle) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas Tetragon
+Menginisialisasi instance baru dari kelas Tetragon
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | rectangle | [Rectangle](/psd/python-net/aspose.gis.common/rectangle/) |  |
-| sudut | double |  |
+| angle | double |  |
 
 ### Constructor: Tetragon(x, y, width, height, angle) {#Tetragon_x_y_width_height_angle_3}
 
@@ -67,7 +67,7 @@ Menginisialisasi sebuah instance baru dari kelas Tetragon
  Tetragon(x, y, width, height, angle) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas Tetragon
+Menginisialisasi instance baru dari kelas Tetragon
 
 **Parameters:**
 
@@ -77,7 +77,7 @@ Menginisialisasi sebuah instance baru dari kelas Tetragon
 | y | double |  |
 | width | double |  |
 | tinggi | double |  |
-| sudut | double |  |
+| angle | double |  |
 
 ### Method: intersects(tetragon) {#intersects_tetragon_1}
 

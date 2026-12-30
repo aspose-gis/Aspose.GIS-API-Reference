@@ -35,8 +35,8 @@ Mengembalikan posisi yang dihitung sebagai string dalam format yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| latitude | double | Lintang posisi. |
-| longitude | double | Bujur posisi. |
+| garis lintang | double | Posisi lintang. |
+| garis bujur | double | Posisi bujur. |
 | format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | Format hasil. |
 
 **Returns**
@@ -88,7 +88,7 @@ Mengonversi string yang berisi koordinat menjadi objek IPoint.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Objek IPoint dengan koordinat yang setara dengan string input. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Objek IPoint dengan koordinat yang setara dengan string masukan. |
 
 
 ### Method: try_parse_point_text(text, point)  [static] {#try_parse_point_text_text_point_4}

@@ -5,7 +5,7 @@ weight: 90
 url: /id/python-net/aspose.gis.rendering.labelings/fontstyle/
 ---
 
-Menentukan gaya yang akan diterapkan pada teks.
+Menentukan gaya yang diterapkan pada teks.
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 
@@ -16,8 +16,8 @@ Menentukan gaya yang akan diterapkan pada teks.
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| BOLD | Teks tebal. |
-| ITALIC | Teks miring. |
+| TEBAL | Teks tebal. |
+| MIRING | Teks miring. |
 | REGULAR | Teks biasa. |
 | STRIKEOUT | Teks dengan garis melalui tengah. |
-| UNDERLINE | Teks bergaris bawah. |
+| GARIS BAWAH | Teks bergaris bawah. |

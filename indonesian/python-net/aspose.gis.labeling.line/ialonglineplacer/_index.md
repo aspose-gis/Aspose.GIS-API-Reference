@@ -1,5 +1,5 @@
 ---
-title: "IAlongLinePlacer Kelas"
+title: "Kelas IAlongLinePlacer"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.labeling.line/ialonglineplacer/

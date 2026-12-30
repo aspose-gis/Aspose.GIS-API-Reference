@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.labeling.line/lineplacercontext/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [LinePlacerContext()](#LinePlacerContext__1) | Menginisialisasi sebuah instance baru dari kelas LinePlacerContext |
+| [LinePlacerContext()](#LinePlacerContext__1) | Menginisialisasi instance baru dari kelas LinePlacerContext |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /id/python-net/aspose.gis.labeling.line/lineplacercontext/
  LinePlacerContext() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas LinePlacerContext
+Menginisialisasi instance baru dari kelas LinePlacerContext
 

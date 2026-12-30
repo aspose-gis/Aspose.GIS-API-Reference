@@ -1,5 +1,5 @@
 ---
-title: "Kelas WayOptions"
+title: "WayOptions Kelas"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
@@ -16,14 +16,14 @@ url: /id/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [WayOptions(scale)](#WayOptions_scale_1) | Buat instance menggunakan opsi default. |
+| [WayOptions(scale)](#WayOptions_scale_1) | Buat sebuah instance menggunakan opsi default. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Titik tujuan jalur |
-| is_move_only_road | bool | r/w | Temukan jalur hanya melalui jalan |
-| is_scale_fixed | bool | r | Apakah skala konstan |
-| jari-jari | double | r/w | Jari-jari pencarian |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | titik tujuan jalur |
+| is_move_only_road | bool | r/w | Temukan jalur hanya lewat jalan |
+| is_scale_fixed | bool | r | Apakah skala tetap |
+| jari-jari | double | r/w | Jari-jari untuk pencarian |
 | skala | int | r/w | Skala peta |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Titik awal jalur |
 ## **Methods**
@@ -39,7 +39,7 @@ url: /id/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
  WayOptions(scale) 
 ```
 
-Buat instance menggunakan opsi default.
+Buat sebuah instance menggunakan opsi default.
 
 **Parameters:**
 

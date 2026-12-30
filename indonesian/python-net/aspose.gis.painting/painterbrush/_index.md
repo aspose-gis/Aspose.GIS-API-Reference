@@ -1,5 +1,5 @@
 ---
-title: "PainterBrush Kelas"
+title: "Kelas PainterBrush"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.painting/painterbrush/

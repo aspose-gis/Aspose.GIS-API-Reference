@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Buat instance dari [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
+| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Buat sebuah instance dari [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /id/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
  WayLayerGenerator(options) 
 ```
 
-Buat instance dari [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
+Buat sebuah instance dari [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
 
 **Parameters:**
 
@@ -91,7 +91,7 @@ Temukan jalur dari titik awal ke tujuan
 | :- | :- | :- |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | titik awal |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | titik tujuan |
-| jari-jari | double | jari-jari yang dicari |
+| jari-jari | double | jari-jari untuk dicari |
 
 **Returns**
 

@@ -17,9 +17,9 @@ url: /id/python-net/aspose.gis.raster/rasterstatistics/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | jumlah | Nullable<double> | r | Jumlah sel atau piksel yang dihitung untuk statistik ringkasan. |
-| max | Nullable<double> | r | Nilai maksimum dari sel yang dihitung atau nilai piksel. |
-| rata-rata | Nullable<double> | r | Rata-rata aritmetika dari semua sel yang dihitung atau nilai piksel. |
-| min | Nullable<double> | r | Nilai minimum dari sel yang dihitung atau nilai piksel. |
-| jumlah | Nullable<double> | r | Jumlah dari semua sel yang dihitung atau nilai piksel. |
+| max | Nullable<double> | r | Nilai maksimum dari sel atau nilai piksel yang dihitung. |
+| rata-rata | Nullable<double> | r | Rata-rata aritmetika dari semua sel atau nilai piksel yang dihitung. |
+| min | Nullable<double> | r | Nilai minimum dari sel atau nilai piksel yang dihitung. |
+| jumlah | Nullable<double> | r | Jumlah semua sel yang dihitung atau nilai piksel. |
 
 

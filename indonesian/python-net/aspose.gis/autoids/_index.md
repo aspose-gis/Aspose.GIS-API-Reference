@@ -16,6 +16,6 @@ Menghasilkan id secara otomatis.
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| GUID | Hasilkan Guid Id. |
-| NONE | Sembunyikan Auto Ids. |
-| NUMBER | Tingkatkan Number Ids. |
+| GUID | Hasilkan Id Guid. |
+| TIDAK ADA | Sembunyikan Id Auto. |
+| NUMBER | Tingkatkan Id Number. |

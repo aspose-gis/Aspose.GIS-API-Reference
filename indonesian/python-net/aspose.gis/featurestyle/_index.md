@@ -1,5 +1,5 @@
 ---
-title: "FeatureStyle Kelas"
+title: "Kelas FeatureStyle"
 type: docs
 weight: 860
 url: /id/python-net/aspose.gis/featurestyle/

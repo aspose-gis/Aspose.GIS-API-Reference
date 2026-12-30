@@ -20,14 +20,14 @@ url: /id/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Urutan sumbu. Default ke [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
-| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | SRS geografis dasar (SRS tempat proyeksi diterapkan).<br/>            Anda HARUS mengatur properti ini agar tidak bernilai <see langword=\"null\" /> untuk membuat SRS yang valid,<br/>            properti ini tidak memiliki nilai default. |
-| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unit yang akan digunakan dalam SRS ini. Default adalah [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| nama | string | r/w | Nama SRS terproyeksi. Default adalah "Unnamed". |
-| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Pengidentifikasi metode proyeksi. Tidak ada nilai default, Anda dapat mengatur parameter ini agar tidak bernilai <see langword=\"null\" />,<br/>            jika Anda ingin menambahkan pengidentifikasi ke proyeksi. Jika Anda melakukannya - terserah Anda untuk memastikan bahwa pengidentifikasi konsisten dengan metode proyeksi<br/>            nama (nama metode proyeksi tidak akan berubah ketika Anda mengatur properti ini). |
-| projection_method_name | string | r/w | Nama metode proyeksi. Tidak ada nilai default dan Anda HARUS mengatur parameter ini ke nilai yang tidak <see langword="null" />, karena<br/>            SRS terproyeksi tanpa nama proyeksi tidak berguna. |
-| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Sumbu yang menggambarkan dimensi X (horizontal). Default ke sumbu dengan arah timur. |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Sumbu yang menggambarkan dimensi Y (vertikal). Default ke sumbu dengan arah utara. |
+| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Urutan sumbu. Defaultnya adalah [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
+| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | SRS geografis dasar (SRS tempat proyeksi diterapkan).<br/>            Anda HARUS mengatur properti ini ke nilai selain <see langword="null" /> untuk membuat SRS yang valid,<br/>            properti ini tidak memiliki nilai default apa pun. |
+| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unit yang akan digunakan dalam SRS ini. Defaultnya adalah [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| nama | string | r/w | Nama SRS terproyeksi. Defaultnya adalah "Unnamed". |
+| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Pengidentifikasi metode proyeksi. Tidak ada nilai default, Anda dapat mengatur parameter ini ke nilai selain <see langword="null" />,<br/>            jika Anda ingin menambahkan pengidentifikasi ke proyeksi. Jika Anda melakukannya - terserah Anda untuk memastikan bahwa pengidentifikasi konsisten dengan metode proyeksi<br/>            nama (nama metode proyeksi tidak akan berubah ketika Anda mengatur properti ini). |
+| projection_method_name | string | r/w | Nama metode proyeksi. Tidak ada nilai default dan Anda HARUS mengatur parameter ini ke nilai selain <see langword="null" />, karena<br/>            SRS terproyeksi tanpa nama proyeksi tidak berguna. |
+| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Sumbu yang menggambarkan dimensi X (horizontal). Defaultnya adalah sumbu dengan arah timur. |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Sumbu yang menggambarkan dimensi Y (vertikal). Defaultnya adalah sumbu dengan arah utara. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -58,7 +58,7 @@ Menambahkan parameter proyeksi ke SRS ini. Jika parameter dengan nama tersebut s
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | parameter_name | string | Nama parameter proyeksi. |
-| value | double | Nilai parameter. Satuan nilai harus berada dalam [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            atau [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) dari [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
+| value | double | Nilai parameter. Unit nilai harus berada dalam [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            atau [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) dari [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
 
 ### Method: get_projection_parameter(parameter_name) {#get_projection_parameter_parameter_name_2}
 

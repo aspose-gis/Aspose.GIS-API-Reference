@@ -68,7 +68,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 

@@ -21,10 +21,10 @@ url: /id/python-net/aspose.gis.raster/rasterlayer/
 | cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Mendapatkan ukuran sel atau piksel raster. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Mendapatkan [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) yang menginstansiasi lapisan ini. |
 | tinggi | int | r | Mendapatkan tinggi raster dalam piksel. Juga dikenal sebagai jumlah baris. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Mendapatkan nilai yang mewakili latar belakang atau 'tidak ada data' raster. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Mendapatkan sistem referensi spasial raster.<br/>            Dapat berupa <see langword="null" /> jika tidak diketahui. |
-| upper_left_x | double | r | Mendapatkan koordinat x sudut kiri atas raster. |
-| upper_left_y | double | r | Mendapatkan koordinat y sudut kiri atas raster. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Mendapatkan nilai yang mewakili latar belakang atau 'no data' raster. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Mendapatkan sistem referensi spasial raster.<br/>            Bisa <see langword="null" /> jika tidak diketahui. |
+| upper_left_x | double | r | Mendapatkan koordinat x dari sudut kiri atas raster. |
+| upper_left_y | double | r | Mendapatkan koordinat y dari sudut kiri atas raster. |
 | width | int | r | Mendapatkan lebar raster dalam piksel. Juga dikenal sebagai jumlah kolom. |
 ## **Methods**
 | **Name** | **Deskripsi** |
@@ -32,12 +32,12 @@ url: /id/python-net/aspose.gis.raster/rasterlayer/
 | [crop(geometry, masks)](#crop_geometry_masks_1) | Memotong lapisan raster menggunakan bentuk geometris (dan masker pita). |
 | [crop(masks)](#crop_masks_2) | Memotong lapisan raster menggunakan masker pita). |
 | [get_band(index)](#get_band_index_3) | Mendapatkan pita berdasarkan indeks yang ditentukan. |
-| [get_extent()](#get_extent__4) | Menghitung jangkauan spasial lapisan ini. |
+| [get_extent()](#get_extent__4) | Menghitung ekstensi spasial lapisan ini. |
 | [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Mengonversi kolom dan baris yang ditentukan ke koordinat spasial. |
-| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Menghitung statistik ringkasan yang terdiri dari jumlah, total, rata-rata, min, maks. |
-| [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Membaca nilai dalam sel yang ditentukan. |
-| [get_values_dump(rect)](#get_values_dump_rect_8) | Membaca nilai dalam blok yang ditentukan sebagai array satu dimensi. |
-| [warp(options)](#warp_options_9) | Membengkokkan lapisan raster ke lapisan lain. |
+| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Menghitung statistik ringkasan yang terdiri dari jumlah, total, rata-rata, min, max. |
+| [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Membaca nilai pada sel yang ditentukan. |
+| [get_values_dump(rect)](#get_values_dump_rect_8) | Membaca nilai pada blok yang ditentukan sebagai array satu dimensi. |
+| [warp(options)](#warp_options_9) | Membengkokkan lapisan raster ke yang lain. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -54,13 +54,13 @@ Memotong lapisan raster menggunakan bentuk geometris (dan masker pita).
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometri mewakili bentuk geometris. |
-| masker | double | Mask untuk lapisan pemotongan |
+| masker | double | Masker untuk lapisan potongan |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Lapisan raster yang dipotong. Jika tidak ada irisan yang ditemukan, mengembalikan <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Lapisan raster yang dipotong. Jika tidak ada irisan yang ditemukan mengembalikan <see langword="null" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -76,13 +76,13 @@ Memotong lapisan raster menggunakan masker pita).
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| masker | double | Mask untuk lapisan pemotongan |
+| masker | double | Masker untuk lapisan potongan |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Lapisan raster yang dipotong. Jika tidak ada irisan yang ditemukan, mengembalikan <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Lapisan raster yang dipotong. Jika tidak ada irisan yang ditemukan mengembalikan <see langword="null" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -98,13 +98,13 @@ Mendapatkan pita berdasarkan indeks yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| index | int | Nomor band dimulai dari 0 dan band diasumsikan 0 jika tidak ditentukan. |
+| index | int | Nomor pita dimulai dari 0 dan pita diasumsikan 0 jika tidak ditentukan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Mengembalikan metadata dasar tentang sebuah band raster. |
+| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Mengembalikan metadata dasar tentang pita raster. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -114,13 +114,13 @@ Mendapatkan pita berdasarkan indeks yang ditentukan.
  get_extent() 
 ```
 
-Menghitung jangkauan spasial lapisan ini.
+Menghitung ekstensi spasial lapisan ini.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Batas spasial lapisan ini. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ekstensi spasial lapisan ini. |
 
 
 ### Method: get_spatial_point(cell_x, cell_y) {#get_spatial_point_cell_x_cell_y_5}
@@ -137,13 +137,13 @@ Mengonversi kolom dan baris yang ditentukan ke koordinat spasial.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | cell_x | int | Nilai untuk kolom (koordinat x). Penomoran dimulai dari 0. |
-| cell_y | int | Nilai untuk baris (koordinat y). Penomoran dimulai dari 0. |
+| cell_y | int | Nilai untuk baris (koordinat-y). Penomoran dimulai dari 0. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Mengembalikan koordinat x sudut kiri atas berdasarkan kolom dan baris. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Mengembalikan koordinat-x dari sudut kiri atas yang diberikan kolom dan baris. |
 
 
 ### Method: get_statistics(band_index, exclude_nodata_value) {#get_statistics_band_index_exclude_nodata_value_6}
@@ -153,13 +153,13 @@ Mengonversi kolom dan baris yang ditentukan ke koordinat spasial.
  get_statistics(band_index, exclude_nodata_value) 
 ```
 
-Menghitung statistik ringkasan yang terdiri dari jumlah, total, rata-rata, min, maks.
+Menghitung statistik ringkasan yang terdiri dari jumlah, total, rata-rata, min, max.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| band_index | int | Indeks band. Penomoran dimulai dari 0. |
+| band_index | int | Indeks pita. Penomoran dimulai dari 0. |
 | exclude_nodata_value | bool | Mengizinkan pengecualian nilai 'nodata'. Jika 'excludeNodataValue' diatur ke false, maka semua piksel akan dipertimbangkan. |
 
 **Returns**
@@ -176,14 +176,14 @@ Menghitung statistik ringkasan yang terdiri dari jumlah, total, rata-rata, min, 
  get_values(cell_x, cell_y) 
 ```
 
-Membaca nilai dalam sel yang ditentukan.
+Membaca nilai pada sel yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | cell_x | int | Nilai untuk kolom (koordinat x). Penomoran dimulai dari 0. |
-| cell_y | int | Nilai untuk baris (koordinat y). Penomoran dimulai dari 0. |
+| cell_y | int | Nilai untuk baris (koordinat-y). Penomoran dimulai dari 0. |
 
 **Returns**
 
@@ -199,7 +199,7 @@ Membaca nilai dalam sel yang ditentukan.
  get_values_dump(rect) 
 ```
 
-Membaca nilai dalam blok yang ditentukan sebagai array satu dimensi.
+Membaca nilai pada blok yang ditentukan sebagai array satu dimensi.
 
 **Parameters:**
 
@@ -221,7 +221,7 @@ Membaca nilai dalam blok yang ditentukan sebagai array satu dimensi.
  warp(options) 
 ```
 
-Membengkokkan lapisan raster ke lapisan lain.
+Membengkokkan lapisan raster ke yang lain.
 
 **Parameters:**
 

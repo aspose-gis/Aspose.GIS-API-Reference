@@ -1,5 +1,5 @@
 ---
-title: "Kelas GeographicDatum"
+title: "GeographicDatum Class"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.spatialreferencing/geographicdatum/
@@ -22,7 +22,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/geographicdatum/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoid, digunakan dalam datum ini untuk mendekati Bumi. |
+| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoid, digunakan dalam datum ini untuk memperkirakan Bumi. |
 | epsg_code | int | r | Jika pengenal objek ini adalah pengenal EPSG - kembalikan kodenya. Jika tidak - kembalikan -1. |
 | etrs89 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Datum ETRS 89. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Pengenal objek yang dapat diidentifikasi ini. |
@@ -53,8 +53,8 @@ Membuat instance baru.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | nama | string | Nama datum ini. |
-| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | Ellipsoid dari datum ini. Tidak boleh null. |
-| to_wgs_84_parameters | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | Parameter, yang dapat diberikan ke formula bursa wolf, untuk mengonversi koordinat dalam datum ini menjadi koordinat dalam datum WGS84.<br/>            Jika datum ini dekat dengan WGS84 dan tidak diperlukan transformasi, berikan parameter bursa wolf dengan semua nilai diatur ke 0.<br/>            Jika null, ToWgs84 akan diatur ke parameter [BursaWolfParameters.is_null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | Elipsoid dari datum ini. Tidak boleh null. |
+| to_wgs_84_parameters | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | Parameter yang dapat diberikan ke formula bursa wolf, untuk mengonversi koordinat dalam datum ini ke koordinat dalam datum WGS84.<br/>            Jika datum ini dekat dengan WGS84 dan tidak diperlukan transformasi, berikan parameter bursa wolf dengan semua nilai diatur ke 0.<br/>            Jika null, ToWgs84 akan diatur ke parameter [BursaWolfParameters.is_null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Pengidentifikasi datum ini. |
 
 ### Method: is_equivalent(datum1, datum2)  [static] {#is_equivalent_datum1_datum2_1}

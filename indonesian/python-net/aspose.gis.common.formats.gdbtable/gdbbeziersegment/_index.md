@@ -1,5 +1,5 @@
 ---
-title: "GdbBezierSegment Kelas"
+title: "Kelas GdbBezierSegment"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [GdbBezierSegment()](#GdbBezierSegment__1) | Menginisialisasi instance baru dari kelas GdbBezierSegment |
+| [GdbBezierSegment()](#GdbBezierSegment__1) | Menginisialisasi sebuah instance baru dari kelas GdbBezierSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
  GdbBezierSegment() 
 ```
 
-Menginisialisasi instance baru dari kelas GdbBezierSegment
+Menginisialisasi sebuah instance baru dari kelas GdbBezierSegment
 

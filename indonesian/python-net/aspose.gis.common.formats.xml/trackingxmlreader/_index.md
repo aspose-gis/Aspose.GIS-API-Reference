@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Menginisialisasi instance baru dari kelas TrackingXmlReader |
+| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Menginisialisasi sebuah instance baru dari kelas TrackingXmlReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
  TrackingXmlReader(stream, dispose_stream) 
 ```
 
-Menginisialisasi instance baru dari kelas TrackingXmlReader
+Menginisialisasi sebuah instance baru dari kelas TrackingXmlReader
 
 **Parameters:**
 

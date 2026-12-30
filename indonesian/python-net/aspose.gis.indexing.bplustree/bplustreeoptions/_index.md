@@ -1,5 +1,5 @@
 ---
-title: "BPlusTreeOptions Kelas"
+title: "Kelas BPlusTreeOptions"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/

@@ -22,9 +22,9 @@ url: /id/python-net/aspose.gis.formats.gdal/gdaloptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Nilai default <see langword=\"false\" />. |
-| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Nilai default <see langword=\"false\" />. |
-| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai default <see langword=\"false\" />. |
+| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
+| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Defaultnya <see langword=\"false\" />. |
+| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
 | delete_near_points_distance | double | r/w | Menentukan jarak untuk [DriverOptions.delete_near_points](/psd/python-net/aspose.gis/driveroptions/). Nilai default <see langword="0" />. |
 | file_name | string | r/w | Nama aplikasi yang akan dijalankan |
 | linearization_tolerance | double | r/w | Toleransi yang digunakan untuk melinierkan geometri kurva. |
@@ -51,5 +51,5 @@ Buat instance baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| temp_directory | string | Jalur ke file sementara. Folder sementara pengguna secara default. |
+| temp_directory | string | Jalur ke file sementara. Folder sementara pengguna secara Default. |
 

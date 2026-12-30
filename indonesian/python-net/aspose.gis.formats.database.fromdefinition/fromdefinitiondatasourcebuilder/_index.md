@@ -74,7 +74,7 @@ Mengonfigurasi nama bidang dari mana geometri akan diekstrak.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nama | string | Nama bidang gemetry. |
+| nama | string | Nama bidang geometri. |
 
 **Returns**
 
@@ -96,7 +96,7 @@ Pengaturan wajib yang memungkinkan pelacakan perubahan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nama | string | Sebuah atribut dari fitur yang akan diperlakukan sebagai pengidentifikasi unik fitur tersebut. |
+| nama | string | Atribut sebuah fitur yang akan diperlakukan sebagai identifikasi unik fitur tersebut. |
 | overwrite_same_key | bool | Jika flag ini diatur ke true, maka fitur yang baru ditambahkan dengan pengidentifikasi unik yang sama yang sudah ada di lapisan, <br/>            yang saat ini akan ditimpa, dan data akan dibaca sebagai diperbarui jika ditemukan perbedaan.<br/>            Jika tidak, sebuah pengecualian akan dilempar. |
 
 **Returns**

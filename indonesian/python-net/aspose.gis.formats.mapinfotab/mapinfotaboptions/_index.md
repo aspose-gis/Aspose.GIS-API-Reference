@@ -22,12 +22,12 @@ url: /id/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| block_size | int | r/w | Ukuran blok untuk file '*.map' (kelipatan 512). Defaultnya 16384. Nilai yang valid: 512 hingga 32256. |
-| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Nilai default <see langword=\"false\" />. |
-| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Nilai default <see langword=\"false\" />. |
-| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai default <see langword=\"false\" />. |
+| block_size | int | r/w | Ukuran blok untuk file '*.map' (kelipatan 512). Default 16384. Nilai yang valid: 512 hingga 32256. |
+| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
+| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Defaultnya <see langword=\"false\" />. |
+| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
 | delete_near_points_distance | double | r/w | Menentukan jarak untuk [DriverOptions.delete_near_points](/psd/python-net/aspose.gis/driveroptions/). Nilai default <see langword="0" />. |
-| is_ignore_wrong_data | bool | r/w | Menentukan apakah kita harus melempar pengecualian saat bekerja dengan data yang salah atau menetapkan nilai default untuknya. |
+| is_ignore_wrong_data | bool | r/w | Menentukan apakah kita harus melempar pengecualian saat bekerja dengan data yang salah atau menetapkan nilai default untuknya |
 | linearization_tolerance | double | r/w | Toleransi yang digunakan untuk melinierkan geometri kurva. |
 | m_precision_model | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r/w | Sebuah [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel/) yang akan diterapkan pada koordinat M<br/>            ketika geometri ditambahkan ke [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) atau ketika dibaca dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/).<br/>            Nilai default adalah [PrecisionModel.exact](/psd/python-net/aspose.gis/precisionmodel/). |
 | simplify_segments | bool | r/w | Menentukan apakah menghapus titik yang berada pada segmen yang sama di setiap geometri. Nilai default <see langword="false" />. |

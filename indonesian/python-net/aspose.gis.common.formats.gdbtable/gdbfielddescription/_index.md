@@ -21,7 +21,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | alias | string | r/w |  |
-| default_value | object | r/w |  |
+| default_value | objek | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | is_nullable | bool | r/w |  |
 | nama | string | r/w |  |

@@ -11,8 +11,8 @@ url: /id/python-net/aspose.gis/
 ## **Classes**
 | **Kelas** | **Deskripsi** |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) | <c>AbstractPath</c> adalah kelas dasar untuk kelas yang menentukan lokasi unik dalam lingkungan yang mirip dengan sistem berkas,<br/> seperti sistem berkas lokal, penyimpanan berkas remote, atau arsip ZIP, di antara lainnya. |
-| [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions/) | Tindakan opsional dengan atribut lapisan tujuan. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) | Sebuah <c>AbstractPath</c> adalah kelas dasar untuk kelas-kelas yang menentukan lokasi unik dalam lingkungan yang mirip dengan sistem berkas,<br/>            seperti sistem berkas lokal, penyimpanan berkas remote, atau arsip ZIP, di antara lainnya. |
+| [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions/) | Aksi opsional dengan atribut lapisan tujuan. |
 | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection/) | Sebuah [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) mendefinisikan atribut apa yang tersedia untuk sebuah [Feature](/psd/python-net/aspose.gis/feature/). |
 | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions/) | Opsi untuk mengonversi data antar format. |
 | [DatabaseDriver](/psd/python-net/aspose.gis/databasedriver/) | Driver untuk format berbasis basis data tertentu. |
@@ -21,9 +21,9 @@ url: /id/python-net/aspose.gis/
 | [Driver](/psd/python-net/aspose.gis/driver/) | Kelas dasar untuk driver ke data GIS. |
 | [DriverOptions](/psd/python-net/aspose.gis/driveroptions/) | Opsi untuk sebuah [Driver](/psd/python-net/aspose.gis/driver/). |
 | [Drivers](/psd/python-net/aspose.gis/drivers/) | Driver untuk semua format yang didukung. |
-| [DynamicFeature](/psd/python-net/aspose.gis/dynamicfeature/) | Fitur geografis yang terdiri dari geometri dan atribut yang ditentukan pengguna. |
+| [DynamicFeature](/psd/python-net/aspose.gis/dynamicfeature/) | Fitur geografis yang terdiri dari geometri dan atribut yang didefinisikan pengguna. |
 | [Extent](/psd/python-net/aspose.gis/extent/) | Kotak pembatas spasial dua dimensi. |
-| [Feature](/psd/python-net/aspose.gis/feature/) | Fitur geografis yang terdiri dari geometri dan atribut yang ditentukan pengguna. |
+| [Feature](/psd/python-net/aspose.gis/feature/) | Fitur geografis yang terdiri dari geometri dan atribut yang didefinisikan pengguna. |
 | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) | Sebuah atribut dari sebuah [Feature](/psd/python-net/aspose.gis/feature/). |
 | [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) | Sebuah [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) mendefinisikan atribut apa yang tersedia untuk sebuah [Feature](/psd/python-net/aspose.gis/feature/). |
 | [FeatureStyle](/psd/python-net/aspose.gis/featurestyle/) | Kelas akar abstrak dari hierarki gaya fitur. |

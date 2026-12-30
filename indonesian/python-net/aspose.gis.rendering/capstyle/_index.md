@@ -17,5 +17,5 @@ Menentukan bagaimana garis dirender pada ujungnya.
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
 | BUTT | Tepi persegi tajam. |
-| ROUND | Tepi melengkung. |
+| ROUND | Tepi bulat. |
 | SQUARE | Tepi persegi yang sedikit memanjang. |

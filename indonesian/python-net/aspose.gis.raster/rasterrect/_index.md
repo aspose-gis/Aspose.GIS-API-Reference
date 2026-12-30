@@ -22,8 +22,8 @@ url: /id/python-net/aspose.gis.raster/rasterrect/
 | :- | :- | :- | :- |
 | tinggi | int | r | Mendapatkan tinggi (jumlah baris). |
 | width | int | r | Mendapatkan lebar (jumlah kolom). |
-| x | int | r | Mendapatkan kolom mulai (koordinat x). |
-| y | int | r | Mendapatkan baris mulai (koordinat y). |
+| x | int | r | Mendapatkan kolom awal (koordinat x). |
+| y | int | r | Mendapatkan baris awal (koordinat y). |
 
 
 ### Constructor: RasterRect(x, y, width, height) {#RasterRect_x_y_width_height_1}
@@ -39,8 +39,8 @@ Buat sebuah instance dari [RasterRect](/psd/python-net/aspose.gis.raster/rasterr
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| x | int | Koordinat x sudut kiri atas (kolom mulai). Penomoran dimulai dari 0. |
-| y | int | Koordinat y sudut kiri atas (baris mulai). Penomoran dimulai dari 0. |
+| x | int | Koordinat x sudut kiri atas (kolom awal). Penomoran dimulai dari 0. |
+| y | int | Koordinat y sudut kiri atas (baris awal). Penomoran dimulai dari 0. |
 | width | int | Nilai untuk lebar (jumlah kolom). |
 | tinggi | int | Nilai untuk tinggi (jumlah baris). |
 

@@ -18,17 +18,17 @@ url: /id/python-net/aspose.gis.formats.kml/kmldriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat datasets. |
+| can_create_datasets | bool | r | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat dataset. |
 | can_create_layers | bool | r | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor. |
-| can_open_datasets | bool | r | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka datasets. |
+| can_open_datasets | bool | r | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka dataset. |
 | can_open_layers | bool | r | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka lapisan vektor. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [create_dataset(path)](#create_dataset_path_1) | Membuat sebuah dataset. |
-| [create_dataset(path)](#create_dataset_path_2) | Membuat sebuah dataset. |
-| [create_dataset(path, options)](#create_dataset_path_options_3) | Membuat sebuah dataset. |
-| [create_dataset(path, options)](#create_dataset_path_options_4) | Membuat sebuah dataset. |
+| [create_dataset(path)](#create_dataset_path_1) | Membuat dataset. |
+| [create_dataset(path)](#create_dataset_path_2) | Membuat dataset. |
+| [create_dataset(path, options)](#create_dataset_path_options_3) | Membuat dataset. |
+| [create_dataset(path, options)](#create_dataset_path_options_4) | Membuat dataset. |
 | [create_layer(path)](#create_layer_path_5) | Membuat lapisan dan membukanya untuk menambahkan. |
 | [create_layer(path)](#create_layer_path_6) | Membuat lapisan dan membukanya untuk menambahkan. |
 | [create_layer(path, options)](#create_layer_path_options_7) | Membuat lapisan dan membukanya untuk menambahkan fitur baru. |
@@ -47,13 +47,13 @@ url: /id/python-net/aspose.gis.formats.kml/kmldriver/
 | [open_dataset(path)](#open_dataset_path_20) | Membuka dataset. |
 | [open_dataset(path, options)](#open_dataset_path_options_21) | Membuka dataset. |
 | [open_dataset(path, options)](#open_dataset_path_options_22) | Membuka dataset. |
-| [open_layer(path)](#open_layer_path_23) | Membuka lapisan untuk dibaca. |
-| [open_layer(path)](#open_layer_path_24) | Membuka lapisan untuk dibaca. |
-| [open_layer(path, options)](#open_layer_path_options_25) | Membuka lapisan untuk dibaca. |
-| [open_layer(path, options)](#open_layer_path_options_26) | Membuka lapisan untuk dibaca. |
-| [open_layer(path, options)](#open_layer_path_options_27) | Membuka lapisan untuk dibaca. |
-| [open_layer(path, options)](#open_layer_path_options_28) | Membuka lapisan untuk dibaca. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_29) | Menentukan, apakah sistem referensi spasial yang ditentukan didukung oleh driver. |
+| [open_layer(path)](#open_layer_path_23) | Membuka lapisan tersebut untuk membaca. |
+| [open_layer(path)](#open_layer_path_24) | Membuka lapisan tersebut untuk membaca. |
+| [open_layer(path, options)](#open_layer_path_options_25) | Membuka lapisan untuk membaca. |
+| [open_layer(path, options)](#open_layer_path_options_26) | Membuka lapisan untuk membaca. |
+| [open_layer(path, options)](#open_layer_path_options_27) | Membuka lapisan untuk membaca. |
+| [open_layer(path, options)](#open_layer_path_options_28) | Membuka lapisan untuk membaca. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_29) | Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -63,13 +63,13 @@ url: /id/python-net/aspose.gis.formats.kml/kmldriver/
  create_dataset(path) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 
 **Returns**
 
@@ -85,7 +85,7 @@ Membuat sebuah dataset.
  create_dataset(path) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
@@ -107,13 +107,13 @@ Membuat sebuah dataset.
  create_dataset(path, options) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
 **Returns**
@@ -130,7 +130,7 @@ Membuat sebuah dataset.
  create_dataset(path, options) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
@@ -159,7 +159,7 @@ Membuat lapisan dan membukanya untuk menambahkan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 
 **Returns**
 
@@ -203,7 +203,7 @@ Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions) | Opsi khusus driver. |
 
 **Returns**
@@ -249,7 +249,7 @@ Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
 **Returns**
@@ -343,7 +343,7 @@ Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistem referensi spasial. |
 
@@ -367,7 +367,7 @@ Membuat lapisan dan membukanya untuk menambahkan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistem referensi spasial. |
 
 **Returns**
@@ -413,7 +413,7 @@ Membuka lapisan untuk penyuntingan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
 **Returns**
@@ -466,7 +466,7 @@ Membuka lapisan Kml untuk dibaca.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer) | KmlLayer dengan bidang tertentu |
+| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer) | KmlLayer dengan bidang khusus |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_19}
@@ -482,7 +482,7 @@ Membuka dataset.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 
 **Returns**
 
@@ -526,7 +526,7 @@ Membuka dataset.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
 **Returns**
@@ -566,13 +566,13 @@ Membuka dataset.
  open_layer(path) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan tersebut untuk membaca.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 
 **Returns**
 
@@ -588,7 +588,7 @@ Membuka lapisan untuk dibaca.
  open_layer(path) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan tersebut untuk membaca.
 
 **Parameters:**
 
@@ -610,13 +610,13 @@ Membuka lapisan untuk dibaca.
  open_layer(path, options) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions) | Opsi khusus driver. |
 
 **Returns**
@@ -633,7 +633,7 @@ Membuka lapisan untuk dibaca.
  open_layer(path, options) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 **Parameters:**
 
@@ -656,7 +656,7 @@ Membuka lapisan untuk dibaca.
  open_layer(path, options) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 **Parameters:**
 
@@ -679,13 +679,13 @@ Membuka lapisan untuk dibaca.
  open_layer(path, options) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
 **Returns**
@@ -702,7 +702,7 @@ Membuka lapisan untuk dibaca.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Menentukan, apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
 
 **Parameters:**
 

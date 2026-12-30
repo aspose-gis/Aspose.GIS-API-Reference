@@ -21,7 +21,7 @@ Tipe data dari atribut fitur.
 | DATE_TIME | Nilai tanggal dan waktu. |
 | DOUBLE | Bilangan real dengan presisi ganda. |
 | GUID | Pengidentifikasi unik global (GUID). |
-| INTEGER | integer 32-bit. |
-| LONG | integer 64-bit. |
+| INTEGER | Bilangan bulat 32-bit. |
+| LONG | Bilangan bulat 64-bit. |
 | STRING | Nilai string. |
-| TIME | Nilai waktu. |
+| WAKTU | Nilai waktu. |

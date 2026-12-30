@@ -1,5 +1,5 @@
 ---
-title: "Kelas Symbol"
+title: "Kelas Simbol"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Symbol()](#Symbol__1) | Menginisialisasi instance baru dari kelas Symbol |
-| [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Menginisialisasi instance baru dari kelas Symbol |
+| [Symbol()](#Symbol__1) | Menginisialisasi sebuah instance baru dari kelas Symbol |
+| [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Menginisialisasi sebuah instance baru dari kelas Symbol |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
  Symbol() 
 ```
 
-Menginisialisasi instance baru dari kelas Symbol
+Menginisialisasi sebuah instance baru dari kelas Symbol
 
 ### Constructor: Symbol(shape, color, size) {#Symbol_shape_color_size_2}
 
@@ -42,7 +42,7 @@ Menginisialisasi instance baru dari kelas Symbol
  Symbol(shape, color, size) 
 ```
 
-Menginisialisasi instance baru dari kelas Symbol
+Menginisialisasi sebuah instance baru dari kelas Symbol
 
 **Parameters:**
 

@@ -22,10 +22,10 @@ url: /id/python-net/aspose.gis.formats.pngw/pngwdriver/
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [open_layer(path)](#open_layer_path_1) | Membuka lapisan untuk dibaca. |
-| [open_layer(path)](#open_layer_path_2) | Membuka lapisan untuk dibaca. |
-| [open_layer(path, options)](#open_layer_path_options_3) | Membuka lapisan untuk dibaca. |
-| [open_layer(path, options)](#open_layer_path_options_4) | Membuka lapisan untuk dibaca. |
+| [open_layer(path)](#open_layer_path_1) | Membuka lapisan untuk membaca. |
+| [open_layer(path)](#open_layer_path_2) | Membuka lapisan untuk membaca. |
+| [open_layer(path, options)](#open_layer_path_options_3) | Membuka lapisan tersebut untuk membaca. |
+| [open_layer(path, options)](#open_layer_path_options_4) | Membuka lapisan tersebut untuk membaca. |
 
 
 ### Method: open_layer(path) {#open_layer_path_1}
@@ -35,7 +35,7 @@ url: /id/python-net/aspose.gis.formats.pngw/pngwdriver/
  open_layer(path) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 **Parameters:**
 
@@ -57,13 +57,13 @@ Membuka lapisan untuk dibaca.
  open_layer(path) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 
 **Returns**
 
@@ -79,7 +79,7 @@ Membuka lapisan untuk dibaca.
  open_layer(path, options) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan tersebut untuk membaca.
 
 **Parameters:**
 
@@ -102,13 +102,13 @@ Membuka lapisan untuk dibaca.
  open_layer(path, options) 
 ```
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan tersebut untuk membaca.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Opsi khusus driver. |
 
 **Returns**

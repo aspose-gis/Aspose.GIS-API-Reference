@@ -1,5 +1,5 @@
 ---
-title: "AttributesConverterActions Kelas"
+title: "Kelas AttributesConverterActions"
 type: docs
 weight: 50
 url: /id/python-net/aspose.gis/attributesconverteractions/
@@ -16,11 +16,11 @@ url: /id/python-net/aspose.gis/attributesconverteractions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [AttributesConverterActions()](#AttributesConverterActions__1) | Menginisialisasi instance baru dari kelas AttributesConverterActions |
+| [AttributesConverterActions()](#AttributesConverterActions__1) | Menginisialisasi sebuah instance baru dari kelas AttributesConverterActions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| kecualikan | bool | r/w | Mengatur <see langword="true" /> untuk mengecualikan atribut dari lapisan tujuan. Nilai awal adalah <see langword="false" />. |
+| kecualikan | bool | r/w | Mengatur <see langword="true" /> untuk mengecualikan atribut dari lapisan tujuan. Nilai awalnya adalah <see langword="false" />. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}
@@ -30,5 +30,5 @@ url: /id/python-net/aspose.gis/attributesconverteractions/
  AttributesConverterActions() 
 ```
 
-Menginisialisasi instance baru dari kelas AttributesConverterActions
+Menginisialisasi sebuah instance baru dari kelas AttributesConverterActions
 

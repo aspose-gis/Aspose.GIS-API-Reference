@@ -16,6 +16,6 @@ url: /id/python-net/aspose.gis.rendering.colorizers/rastercolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan proses rendering sel yang diterapkannya. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan sel yang diterapkannya. |
 
 

@@ -25,7 +25,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/primemeridian/
 | epsg_code | int | r | Jika pengenal objek ini adalah pengenal EPSG - kembalikan kodenya. Jika tidak - kembalikan -1. |
 | greenwich [static] | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Meridian Greenwich. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Pengenal objek yang dapat diidentifikasi ini. |
-| longitude | double | r | Jarak dari meridian Greenwich ke meridian utama dalam derajat. |
+| garis bujur | double | r | Jarak dari meridian Greenwich ke meridian utama dalam derajat. |
 | nama | string | r | Nama objek ini. |
 
 
@@ -43,6 +43,6 @@ Membuat instance baru.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | nama | string | Nama meridian utama ini. |
-| longitude | double | Bujur meridian utama relatif terhadap Greenwich dalam derajat. |
+| garis bujur | double | Bujur meridian utama relatif terhadap Greenwich dalam derajat. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Pengenal meridian utama. |
 

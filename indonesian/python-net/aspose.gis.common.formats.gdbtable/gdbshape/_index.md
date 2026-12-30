@@ -1,5 +1,5 @@
 ---
-title: "GdbShape Kelas"
+title: "Kelas GdbShape"
 type: docs
 weight: 110
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbshape/

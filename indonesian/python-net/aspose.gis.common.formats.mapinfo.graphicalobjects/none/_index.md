@@ -1,5 +1,5 @@
 ---
-title: "Kelas None"
+title: "None Kelas"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/none/

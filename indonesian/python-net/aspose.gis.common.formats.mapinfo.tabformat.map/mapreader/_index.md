@@ -1,5 +1,5 @@
 ---
-title: "MapReader Kelas"
+title: "Kelas MapReader"
 type: docs
 weight: 60
 url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
@@ -18,8 +18,8 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MapReader(path, encoding)](#MapReader_path_encoding_1) | Menginisialisasi sebuah instance baru dari kelas MapReader |
-| [MapReader(path, encoding)](#MapReader_path_encoding_2) | Menginisialisasi sebuah instance baru dari kelas MapReader |
+| [MapReader(path, encoding)](#MapReader_path_encoding_1) | Menginisialisasi sebuah instansi baru dari kelas MapReader |
+| [MapReader(path, encoding)](#MapReader_path_encoding_2) | Menginisialisasi sebuah instansi baru dari kelas MapReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -34,13 +34,13 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
  MapReader(path, encoding) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas MapReader
+Menginisialisasi sebuah instansi baru dari kelas MapReader
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 | pengkodean | System.Text.Encoding |  |
 
 ### Constructor: MapReader(path, encoding) {#MapReader_path_encoding_2}
@@ -50,7 +50,7 @@ Menginisialisasi sebuah instance baru dari kelas MapReader
  MapReader(path, encoding) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas MapReader
+Menginisialisasi sebuah instansi baru dari kelas MapReader
 
 **Parameters:**
 

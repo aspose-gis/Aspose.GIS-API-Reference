@@ -1,5 +1,5 @@
 ---
-title: "Kelas WktDateTime"
+title: "WktDateTime Kelas"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.common.formats.wkt/wktdatetime/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [WktDateTime(value)](#WktDateTime_value_1) | Menginisialisasi sebuah instance baru dari kelas WktDateTime |
+| [WktDateTime(value)](#WktDateTime_value_1) | Menginisialisasi instance baru dari kelas WktDateTime |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /id/python-net/aspose.gis.common.formats.wkt/wktdatetime/
  WktDateTime(value) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas WktDateTime
+Menginisialisasi instance baru dari kelas WktDateTime
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "Kelas KmlLayer"
+title: "KmlLayer Kelas"
 type: docs
 weight: 140
 url: /id/python-net/aspose.gis.formats.kml/kmllayer/
@@ -18,8 +18,8 @@ url: /id/python-net/aspose.gis.formats.kml/kmllayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Mengambil koleksi atribut khusus untuk fitur dalam [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
-| jumlah | int | r | Mengambil jumlah fitur dalam lapisan ini. |
+| attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Mendapatkan koleksi atribut khusus untuk fitur dalam [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| jumlah | int | r | Mendapatkan jumlah fitur dalam lapisan ini. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Mendapatkan [KmlLayer.driver](/psd/python-net/aspose.gis.formats.kml/kmllayer/) yang menginstansiasi lapisan ini. |
 | features | [Feature[]](/psd/python-net/aspose.gis/feature) | r | Mendapatkan daftar fitur. |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | Mendapatkan tipe geometri untuk lapisan. |
@@ -33,11 +33,11 @@ url: /id/python-net/aspose.gis.formats.kml/kmllayer/
 | [add(feature)](#add_feature_1) | Menambahkan fitur baru ke lapisan, jika didukung oleh [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
 | [add(feature, style)](#add_feature_style_2) | Menambahkan fitur baru dengan gaya yang ditentukan ke lapisan, jika didukung oleh [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
 | [as_in_memory()](#as_in_memory__3) | Buat klon lapisan dalam format InMemory. |
-| [construct_feature()](#construct_feature__4) | Membuat (tetapi tidak menambahkan ke lapisan) fitur baru dengan atribut yang cocok dengan kumpulan atribut lapisan ini.<br/>            Setelah selesai mengatur data untuk fitur, gunakan [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) untuk menambahkan fitur ke lapisan. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Mengonversi lapisan ke format lain. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Mengonversi lapisan ke format lain. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Mengonversi lapisan ke format lain. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Mengonversi lapisan ke format lain. |
+| [construct_feature()](#construct_feature__4) | Membuat (tetapi tidak menambahkan ke lapisan) fitur baru dengan atribut yang cocok dengan koleksi atribut lapisan ini.<br/>            Setelah selesai mengatur data untuk fitur, gunakan [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) untuk menambahkan fitur ke lapisan. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Konversi lapisan ke format yang berbeda. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Konversi lapisan ke format yang berbeda. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Konversi lapisan ke format yang berbeda. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Konversi lapisan ke format yang berbeda. |
 | [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | Menyalin atribut dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) lain ke yang ini. |
 | [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | Menyalin atribut dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) lain ke yang ini. |
 | [create(path, driver)](#create_path_driver_11) | Membuat lapisan dan membukanya untuk menambahkan fitur baru. |
@@ -48,10 +48,10 @@ url: /id/python-net/aspose.gis.formats.kml/kmllayer/
 | [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_16) | Membuat lapisan dan membukanya untuk menambahkan. |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | Membuat lapisan dan membukanya untuk menambahkan. |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_18) | Membuat lapisan dan membukanya untuk menambahkan. |
-| [get_extent()](#get_extent__19) | Mendapatkan batas spasial lapisan ini. |
-| [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | Melakukan intersect lapisan dengan lapisan saat ini berdasarkan geometri. |
+| [get_extent()](#get_extent__19) | Mendapatkan ekstensi spasial lapisan ini. |
+| [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | Menginterseksikan lapisan dengan lapisan saat ini menggunakan geometri. |
 | [join(layer, options)](#join_layer_options_21) | Menggabungkan lapisan ke lapisan saat ini. |
-| [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | Menggabungkan lapisan ke lapisan saat ini berdasarkan geometri. |
+| [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | Menggabungkan lapisan ke lapisan saat ini menggunakan geometri. |
 | [nearest_to(point)](#nearest_to_point_23) | Mendapatkan fitur terdekat ke titik yang diberikan. |
 | [nearest_to(x, y)](#nearest_to_x_y_24) | Mendapatkan fitur terdekat ke koordinat yang diberikan. |
 | [open(path, driver)](#open_path_driver_25) | Buka lapisan untuk membaca. |
@@ -72,14 +72,14 @@ url: /id/python-net/aspose.gis.formats.kml/kmllayer/
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | Memilih fitur dengan nilai atribut yang sama dengan nilai yang diberikan. |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | Memilih fitur dengan nilai atribut lebih besar dari nilai yang diberikan. |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diberikan. |
-| [where_intersects(extent)](#where_intersects_extent_43) | Menyaring fitur berdasarkan cakupan. |
+| [where_intersects(extent)](#where_intersects_extent_43) | Menyaring fitur berdasarkan ekstensi. |
 | [where_intersects(geometry)](#where_intersects_geometry_44) | Menyaring fitur berdasarkan geometri yang diberikan. |
-| [where_intersects(sequence)](#where_intersects_sequence_45) | Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lainnya. |
+| [where_intersects(sequence)](#where_intersects_sequence_45) | Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lain. |
 | [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_46) | Memilih fitur dengan nilai atribut tidak sama dengan nilai yang diberikan. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_47) | Memilih fitur dengan atribut tidak sama dengan null. |
 | [where_null(attribute_name)](#where_null_attribute_name_48) | Memilih fitur dengan atribut sama dengan null. |
 | [where_set(attribute_name)](#where_set_attribute_name_49) | Memilih fitur dengan atribut yang diatur. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Memilih fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Memilih fitur dengan nilai atribut lebih kecil dari nilai yang diberikan. |
 | [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Memilih fitur dengan nilai atribut lebih kecil atau sama dengan nilai yang diberikan. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_52) | Memilih fitur dimana atribut yang ditentukan tidak diatur. |
 
@@ -138,7 +138,7 @@ Buat klon lapisan dalam format InMemory.
  construct_feature() 
 ```
 
-Membuat (tetapi tidak menambahkan ke lapisan) fitur baru dengan atribut yang cocok dengan kumpulan atribut lapisan ini.<br/>            Setelah selesai mengatur data untuk fitur, gunakan [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) untuk menambahkan fitur ke lapisan.
+Membuat (tetapi tidak menambahkan ke lapisan) fitur baru dengan atribut yang cocok dengan koleksi atribut lapisan ini.<br/>            Setelah selesai mengatur data untuk fitur, gunakan [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) untuk menambahkan fitur ke lapisan.
 
 **Returns**
 
@@ -154,16 +154,16 @@ Membuat (tetapi tidak menambahkan ke lapisan) fitur baru dengan atribut yang coc
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Mengonversi lapisan ke format lain.
+Konversi lapisan ke format yang berbeda.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | source_path | string | Jalur ke lapisan yang akan dikonversi. |
-| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan sumber. |
+| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan sumber. |
 | destination_path | string | Jalur ke lapisan yang akan dibuat sebagai hasil konversi. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan tujuan. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan tujuan. |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_6}
 
@@ -172,16 +172,16 @@ Mengonversi lapisan ke format lain.
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Mengonversi lapisan ke format lain.
+Konversi lapisan ke format yang berbeda.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke lapisan yang akan dikonversi. |
-| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan sumber. |
+| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan sumber. |
 | destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke lapisan yang akan dibuat sebagai hasil konversi. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan tujuan. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan tujuan. |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver, options)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_options_7}
 
@@ -190,16 +190,16 @@ Mengonversi lapisan ke format lain.
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Mengonversi lapisan ke format lain.
+Konversi lapisan ke format yang berbeda.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | source_path | string | Jalur ke lapisan yang akan dikonversi. |
-| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan sumber. |
+| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan sumber. |
 | destination_path | string | Jalur ke lapisan yang akan dibuat sebagai hasil konversi. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan tujuan. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan tujuan. |
 | options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | Opsi untuk prosedur konversi. |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver, options)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_options_8}
@@ -209,16 +209,16 @@ Mengonversi lapisan ke format lain.
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Mengonversi lapisan ke format lain.
+Konversi lapisan ke format yang berbeda.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke lapisan yang akan dikonversi. |
-| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan sumber. |
+| source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan sumber. |
 | destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke lapisan yang akan dibuat sebagai hasil konversi. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pengandar format untuk lapisan tujuan. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver format untuk lapisan tujuan. |
 | options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | Opsi untuk prosedur konversi. |
 
 ### Method: copy_attributes(features_sequence) {#copy_attributes_features_sequence_9}
@@ -234,7 +234,7 @@ Menyalin atribut dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) lai
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur untuk menyalin atribut darinya. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur untuk menyalin atribut dari. |
 
 ### Method: copy_attributes(features_sequence, converter) {#copy_attributes_features_sequence_converter_10}
 
@@ -249,8 +249,8 @@ Menyalin atribut dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) lai
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur untuk menyalin atribut darinya. |
-| converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | Sebuah instance dari [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter/) khusus yang akan memproses atribut satu per satu. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur untuk menyalin atribut dari. |
+| converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | Sebuah instance dari kustom [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter/) yang akan memproses atribut satu per satu. |
 
 ### Method: create(path, driver)  [static] {#create_path_driver_11}
 
@@ -265,7 +265,7 @@ Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 
 **Returns**
@@ -311,7 +311,7 @@ Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
@@ -359,7 +359,7 @@ Membuat lapisan dan membukanya untuk menambahkan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistem referensi spasial. |
@@ -409,7 +409,7 @@ Membuat lapisan dan membukanya untuk menambahkan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistem referensi spasial. |
 
@@ -451,13 +451,13 @@ Membuat lapisan dan membukanya untuk menambahkan.
  get_extent() 
 ```
 
-Mendapatkan batas spasial lapisan ini.
+Mendapatkan ekstensi spasial lapisan ini.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Batas spasial lapisan ini. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ekstensi spasial lapisan ini. |
 
 
 ### Method: intersection_by_geometry(layer) {#intersection_by_geometry_layer_20}
@@ -467,19 +467,19 @@ Mendapatkan batas spasial lapisan ini.
  intersection_by_geometry(layer) 
 ```
 
-Melakukan intersect lapisan dengan lapisan saat ini berdasarkan geometri.
+Menginterseksikan lapisan dengan lapisan saat ini menggunakan geometri.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan untuk dipotong. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan untuk diintersect. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan baru sebagai hasil perpotongan dua lapisan. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan baru sebagai hasil interseksi dua lapisan. |
 
 
 ### Method: join(layer, options) {#join_layer_options_21}
@@ -495,14 +495,14 @@ Menggabungkan lapisan ke lapisan saat ini.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan untuk digabungkan. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan untuk digabung. |
 | options | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Parameter penggabungan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan baru sebagai hasil penggabungan dua lapisan. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan baru sebagai hasil penggabungan dua lapisan. |
 
 
 ### Method: join_by_geometry(layer, options) {#join_by_geometry_layer_options_22}
@@ -512,20 +512,20 @@ Menggabungkan lapisan ke lapisan saat ini.
  join_by_geometry(layer, options) 
 ```
 
-Menggabungkan lapisan ke lapisan saat ini berdasarkan geometri.
+Menggabungkan lapisan ke lapisan saat ini menggunakan geometri.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan untuk digabungkan. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan untuk digabung. |
 | options | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Parameter penggabungan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan baru sebagai hasil penggabungan dua lapisan. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan baru sebagai hasil penggabungan dua lapisan. |
 
 
 ### Method: nearest_to(point) {#nearest_to_point_23}
@@ -586,14 +586,14 @@ Buka lapisan untuk membaca.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan hanya-baca. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan hanya-baca. |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_26}
@@ -616,7 +616,7 @@ Buka lapisan untuk membaca.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan hanya-baca. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan hanya-baca. |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_27}
@@ -632,7 +632,7 @@ Buka lapisan untuk membaca.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke file. |
+| path | string | Jalur ke file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
@@ -640,7 +640,7 @@ Buka lapisan untuk membaca.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan hanya-baca. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan hanya-baca. |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_28}
@@ -664,7 +664,7 @@ Buka lapisan untuk membaca.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Sebuah lapisan hanya-baca. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan hanya-baca. |
 
 
 ### Method: remove_at(index) {#remove_at_index_29}
@@ -680,7 +680,7 @@ Hapus [Feature](/psd/python-net/aspose.gis/feature/) pada indeks yang ditentukan
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| index | int | Indeks fitur. |
+| index | int | Indeks dari fitur. |
 
 ### Method: replace_at(index, feature) {#replace_at_index_feature_30}
 
@@ -695,7 +695,7 @@ Ganti [Feature](/psd/python-net/aspose.gis/feature/) pada indeks yang ditentukan
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| index | int | Indeks fitur. |
+| index | int | Indeks dari fitur. |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | Fitur yang akan diatur. |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_31}
@@ -794,7 +794,7 @@ Memuat indeks atribut untuk mempercepat penyaringan berdasarkan nilai atribut da
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | index_path | string | Jalur ke berkas indeks. |
-| attribute_name | string | Nama atribut untuk membangun indeks. |
+| attribute_name | string | Nama atribut untuk membangun indeks pada. |
 | force_rebuild | bool | Apakah akan membuat ulang indeks meskipun sudah ada. |
 
 ### Method: use_attributes_index(index_path, attribute_name, force_rebuild) {#use_attributes_index_index_path_attribute_name_force_rebuild_37}
@@ -811,7 +811,7 @@ Memuat indeks atribut untuk mempercepat penyaringan berdasarkan nilai atribut da
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | index_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke berkas indeks. |
-| attribute_name | string | Nama atribut untuk membangun indeks. |
+| attribute_name | string | Nama atribut untuk membangun indeks pada. |
 | force_rebuild | bool | Apakah akan membuat ulang indeks meskipun sudah ada. |
 
 ### Method: use_spatial_index(index_path, force_rebuild) {#use_spatial_index_index_path_force_rebuild_38}
@@ -860,13 +860,13 @@ Memilih fitur dengan nilai atribut yang sama dengan nilai yang diberikan.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut sama dengan nilai yang diberikan. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut yang sama dengan nilai yang diberikan. |
 
 
 ### Method: where_greater(attribute_name, value) {#where_greater_attribute_name_value_41}
@@ -883,7 +883,7 @@ Memilih fitur dengan nilai atribut lebih besar dari nilai yang diberikan.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
@@ -906,7 +906,7 @@ Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diber
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
@@ -922,13 +922,13 @@ Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diber
  where_intersects(extent) 
 ```
 
-Menyaring fitur berdasarkan cakupan.
+Menyaring fitur berdasarkan ekstensi.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filter rentang. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Rentang filter. |
 
 **Returns**
 
@@ -950,7 +950,7 @@ Menyaring fitur berdasarkan geometri yang diberikan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filter geometri. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometri filter. |
 
 **Returns**
 
@@ -966,19 +966,19 @@ Menyaring fitur berdasarkan geometri yang diberikan.
  where_intersects(sequence) 
 ```
 
-Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lainnya.
+Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lain.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur lainnya. |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur lain. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur yang berpotongan dengan gabungan semua geometri dalam urutan fitur lainnya. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur yang berpotongan dengan gabungan semua geometri dalam urutan fitur lain. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_46}
@@ -995,7 +995,7 @@ Memilih fitur dengan nilai atribut tidak sama dengan nilai yang diberikan.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
@@ -1077,20 +1077,20 @@ Memilih fitur dengan atribut yang diatur.
  where_smaller(attribute_name, value) 
 ```
 
-Memilih fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan.
+Memilih fitur dengan nilai atribut lebih kecil dari nilai yang diberikan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut lebih kecil dari nilai yang diberikan. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_51}
@@ -1107,7 +1107,7 @@ Memilih fitur dengan nilai atribut lebih kecil atau sama dengan nilai yang diber
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 

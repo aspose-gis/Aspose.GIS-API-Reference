@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLineSegment Kelas"
+title: "Kelas MeasuredLineSegment"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.labeling.line/measuredlinesegment/
@@ -16,14 +16,14 @@ url: /id/python-net/aspose.gis.labeling.line/measuredlinesegment/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Menginisialisasi sebuah instance baru dari kelas MeasuredLineSegment |
+| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Menginisialisasi instance baru dari kelas MeasuredLineSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | along_line_center | double | r |  |
 | along_line_end | double | r |  |
 | along_line_start | double | r |  |
-| sudut | double | r |  |
+| angle | double | r |  |
 | panjang | double | r |  |
 
 
@@ -34,7 +34,7 @@ url: /id/python-net/aspose.gis.labeling.line/measuredlinesegment/
  MeasuredLineSegment(measured_line, start_index, end_index) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas MeasuredLineSegment
+Menginisialisasi instance baru dari kelas MeasuredLineSegment
 
 **Parameters:**
 

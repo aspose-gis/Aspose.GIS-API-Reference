@@ -56,7 +56,7 @@ Membuat instance baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| other | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement) | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/) lain untuk menyalin data darinya. |
+| other | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement) | Yang lain [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/) untuk menyalin data darinya. |
 
 ### Method: clone() {#clone__1}
 
@@ -71,6 +71,6 @@ Menggandakan instance ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Klon dari instance ini. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Sebuah klon dari instance ini. |
 
 

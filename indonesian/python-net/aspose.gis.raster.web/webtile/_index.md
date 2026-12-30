@@ -22,9 +22,9 @@ url: /id/python-net/aspose.gis.raster.web/webtile/
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Mengembalikan urutan byte gambar |
-| [as_path()](#as_path__2) | Menampilkan konten ubin sebagai Url atau Jalur ke sebuah file. |
-| [as_raster()](#as_raster__3) | Menampilkan konten ubin sebagai lapisan Raster. |
-| [get_extent()](#get_extent__4) | Menampilkan batas spasial lapisan ini. |
+| [as_path()](#as_path__2) | Menyajikan konten ubin sebagai Url atau Path ke file. |
+| [as_raster()](#as_raster__3) | Menyajikan konten ubin sebagai lapisan Raster. |
+| [get_extent()](#get_extent__4) | Menyajikan batas spasial lapisan ini. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -50,13 +50,13 @@ Mengembalikan urutan byte gambar
  as_path() 
 ```
 
-Menampilkan konten ubin sebagai Url atau Jalur ke sebuah file.
+Menyajikan konten ubin sebagai Url atau Path ke file.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| string | Url atau Path ke sebuah file |
+| string | Url atau Path ke file |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Menampilkan konten ubin sebagai Url atau Jalur ke sebuah file.
  as_raster() 
 ```
 
-Menampilkan konten ubin sebagai lapisan Raster.
+Menyajikan konten ubin sebagai lapisan Raster.
 
 **Returns**
 
@@ -82,12 +82,12 @@ Menampilkan konten ubin sebagai lapisan Raster.
  get_extent() 
 ```
 
-Menampilkan batas spasial lapisan ini.
+Menyajikan batas spasial lapisan ini.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Batas spasial lapisan ini. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ekstensi spasial lapisan ini. |
 
 

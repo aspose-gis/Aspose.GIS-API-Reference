@@ -1,5 +1,5 @@
 ---
-title: "Kelas Column"
+title: "Column Kelas"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common.formats.mapinfo/column/
@@ -16,13 +16,13 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/column/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Column()](#Column__1) | Menginisialisasi instance baru dari kelas Column |
+| [Column()](#Column__1) | Menginisialisasi sebuah instance baru dari kelas Column |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
 | nama | string | r/w |  |
-| precision | int | r/w |  |
+| presisi | int | r/w |  |
 | width | int | r/w |  |
 ## **Methods**
 | **Name** | **Deskripsi** |
@@ -37,7 +37,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/column/
  Column() 
 ```
 
-Menginisialisasi instance baru dari kelas Column
+Menginisialisasi sebuah instance baru dari kelas Column
 
 ### Method: get_type(type_name)  [static] {#get_type_type_name_1}
 

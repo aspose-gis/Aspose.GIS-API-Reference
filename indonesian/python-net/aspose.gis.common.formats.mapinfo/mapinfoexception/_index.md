@@ -1,5 +1,5 @@
 ---
-title: "Kelas MapInfoException"
+title: "MapInfoException Kelas"
 type: docs
 weight: 190
 url: /id/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MapInfoException()](#MapInfoException__1) | Menginisialisasi instance baru dari kelas MapInfoException |
-| [MapInfoException(message)](#MapInfoException_message_2) | Menginisialisasi instance baru dari kelas MapInfoException |
+| [MapInfoException()](#MapInfoException__1) | Menginisialisasi sebuah instance baru dari kelas MapInfoException |
+| [MapInfoException(message)](#MapInfoException_message_2) | Menginisialisasi sebuah instance baru dari kelas MapInfoException |
 
 
 ### Constructor: MapInfoException() {#MapInfoException__1}
@@ -27,7 +27,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
  MapInfoException() 
 ```
 
-Menginisialisasi instance baru dari kelas MapInfoException
+Menginisialisasi sebuah instance baru dari kelas MapInfoException
 
 ### Constructor: MapInfoException(message) {#MapInfoException_message_2}
 
@@ -36,7 +36,7 @@ Menginisialisasi instance baru dari kelas MapInfoException
  MapInfoException(message) 
 ```
 
-Menginisialisasi instance baru dari kelas MapInfoException
+Menginisialisasi sebuah instance baru dari kelas MapInfoException
 
 **Parameters:**
 

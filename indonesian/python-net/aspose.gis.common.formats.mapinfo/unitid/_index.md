@@ -1,5 +1,5 @@
 ---
-title: "UnitId Enumerasi"
+title: "Enumerasi UnitId"
 type: docs
 weight: 440
 url: /id/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -23,12 +23,12 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/unitid/
 | INCH |  |
 | INTERNATIONAL_FOOT |  |
 | KILOMETER |  |
-| TAUTAN |  |
+| LINK |  |
 | METER |  |
-| MIL |  |
+| MILE |  |
 | MILLIMETER |  |
-| MIL_NAUTIK |  |
-| BATANG |  |
-| TIDAK_DIKETAHUI |  |
-| KAKI_SURVEY_AS |  |
+| NAUTICAL_MILE |  |
+| ROD |  |
+| TIDAK DIKETAHUI |  |
+| US_SURVEY_FOOT |  |
 | YARD |  |

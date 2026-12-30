@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Mendapatkan instance dari <c>NullColorizer</c>. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan proses rendering sel yang diterapkannya. |
+| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Mendapatkan sebuah instance dari <c>NullColorizer</c>. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan sel yang diterapkannya. |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "LineGeometryUtils Kelas"
+title: "Kelas LineGeometryUtils"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.labeling.line/linegeometryutils/
@@ -106,7 +106,7 @@ url: /id/python-net/aspose.gis.labeling.line/linegeometryutils/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| sudut | double |  |
+| angle | double |  |
 
 **Returns**
 

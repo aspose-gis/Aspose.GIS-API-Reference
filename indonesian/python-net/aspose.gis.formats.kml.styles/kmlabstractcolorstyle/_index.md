@@ -1,5 +1,5 @@
 ---
-title: "KmlAbstractColorStyle Kelas"
+title: "KmlAbstractColorStyle Class"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| warna | System.Drawing.Color | r/w | Menentukan warna elemen grafis. Nilai default . |
+| color | System.Drawing.Color | r/w | Menentukan warna elemen grafis. Nilai default . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Menentukan mode warna elemen grafis. Nilai Default: normal. |
 
 

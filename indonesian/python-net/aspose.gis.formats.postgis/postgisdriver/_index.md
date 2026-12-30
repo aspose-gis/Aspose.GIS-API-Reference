@@ -1,5 +1,5 @@
 ---
-title: "PostGisDriver Kelas"
+title: "Kelas PostGisDriver"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.formats.postgis/postgisdriver/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.formats.postgis/postgisdriver/
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | Mengizinkan memulai proses konfigurasi sumber data [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) untuk pekerjaan lebih lanjut dengan itu. |
+| [from_definition(table_name)](#from_definition_table_name_1) | Mengizinkan memulai proses konfigurasi sumber data [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) untuk penggunaan lebih lanjut. |
 | [from_query(query)](#from_query_query_2) | Mengonfigurasi sumber data untuk kueri basis data khusus. |
 
 
@@ -29,7 +29,7 @@ url: /id/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-Mengizinkan memulai proses konfigurasi sumber data [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) untuk pekerjaan lebih lanjut dengan itu.
+Mengizinkan memulai proses konfigurasi sumber data [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) untuk penggunaan lebih lanjut.
 
 **Parameters:**
 

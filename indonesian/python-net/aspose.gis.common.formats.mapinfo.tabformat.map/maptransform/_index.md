@@ -1,5 +1,5 @@
 ---
-title: "MapTransform Kelas"
+title: "Kelas MapTransform"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/

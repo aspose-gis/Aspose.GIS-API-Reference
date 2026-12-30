@@ -5,7 +5,7 @@ weight: 330
 url: /id/python-net/aspose.gis.geometries/geometrydimension/
 ---
 
-Dimensi topologis dari sebuah [Geometry](/psd/python-net/aspose.gis.geometries/geometry/).
+Dimensi topologis dari [Geometry](/psd/python-net/aspose.gis.geometries/geometry/).
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 
@@ -16,6 +16,6 @@ Dimensi topologis dari sebuah [Geometry](/psd/python-net/aspose.gis.geometries/g
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| LINE | 1-dimensi (sebuah garis). |
-| POINT | 0-dimensi (sebuah titik). |
-| PERMUKAAN | 2-dimensi (sebuah permukaan). |
+| LINE | 1-dimensi (garis). |
+| POINT | 0-dimensi (titik). |
+| SURFACE | 2-dimensi (permukaan). |

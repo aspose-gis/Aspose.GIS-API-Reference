@@ -1,5 +1,5 @@
 ---
-title: "Kelas Arc"
+title: "Arc Kelas"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/

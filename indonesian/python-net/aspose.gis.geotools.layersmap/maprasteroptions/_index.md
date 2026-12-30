@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MapRasterOptions()](#MapRasterOptions__1) | Menginisialisasi sebuah instance baru dari kelas MapRasterOptions |
+| [MapRasterOptions()](#MapRasterOptions__1) | Menginisialisasi instance baru dari kelas MapRasterOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /id/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
  MapRasterOptions() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas MapRasterOptions
+Menginisialisasi instance baru dari kelas MapRasterOptions
 

@@ -1,5 +1,5 @@
 ---
-title: "Kelas DBaseOptions"
+title: "DBaseOptions Kelas"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common.formats.dbase/dbaseoptions/

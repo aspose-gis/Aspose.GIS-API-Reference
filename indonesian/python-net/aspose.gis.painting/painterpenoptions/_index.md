@@ -1,5 +1,5 @@
 ---
-title: "PainterPenOptions Kelas"
+title: "Kelas PainterPenOptions"
 type: docs
 weight: 90
 url: /id/python-net/aspose.gis.painting/painterpenoptions/
@@ -16,12 +16,12 @@ url: /id/python-net/aspose.gis.painting/painterpenoptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [PainterPenOptions()](#PainterPenOptions__1) | Menginisialisasi sebuah instance baru dari kelas PainterPenOptions |
+| [PainterPenOptions()](#PainterPenOptions__1) | Menginisialisasi instance baru dari kelas PainterPenOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
-| warna | System.Drawing.Color | r/w |  |
+| color | System.Drawing.Color | r/w |  |
 | dash_offset | Nullable<double> | r/w |  |
 | dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |
@@ -36,5 +36,5 @@ url: /id/python-net/aspose.gis.painting/painterpenoptions/
  PainterPenOptions() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas PainterPenOptions
+Menginisialisasi instance baru dari kelas PainterPenOptions
 

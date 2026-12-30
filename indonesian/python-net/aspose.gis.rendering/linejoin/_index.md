@@ -5,7 +5,7 @@ weight: 450
 url: /id/python-net/aspose.gis.rendering/linejoin/
 ---
 
-Menentukan bagaimana garis dirender pada pertemuan segmen garis.
+Menentukan bagaimana garis dirender pada persimpangan segmen garis.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 

@@ -16,12 +16,12 @@ url: /id/python-net/aspose.gis.labeling/label/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Menginisialisasi instance baru dari kelas Label |
+| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Menginisialisasi sebuah instance baru dari kelas Label |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| prioritas | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
 | text | string | r |  |
 
@@ -33,7 +33,7 @@ url: /id/python-net/aspose.gis.labeling/label/
  Label(text, style, positions, priority) 
 ```
 
-Menginisialisasi instance baru dari kelas Label
+Menginisialisasi sebuah instance baru dari kelas Label
 
 **Parameters:**
 
@@ -41,6 +41,6 @@ Menginisialisasi instance baru dari kelas Label
 | :- | :- | :- |
 | text | string |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
-| positions | System.Collections.Generic.List<LabelPosition> |  |
-| prioritas | int |  |
+| posisi | System.Collections.Generic.List<LabelPosition> |  |
+| priority | int |  |
 

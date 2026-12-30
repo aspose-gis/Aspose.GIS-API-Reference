@@ -5,7 +5,7 @@ weight: 170
 url: /id/python-net/aspose.gis.rendering.symbolizers/renderingorder/
 ---
 
-Menentukan urutan rendering.
+Menentukan urutan perenderan.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 
@@ -17,4 +17,4 @@ Menentukan urutan rendering.
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
 | BY_FEATURES | Render fitur dengan semua simbolizer, kemudian lanjut ke fitur berikutnya. |
-| BY_LAYERS | Render semua fitur dengan satu simbolizer, kemudian lanjutkan dengan menggambar fitur ke simbolizer berikutnya. |
+| BY_LAYERS | Render semua fitur dengan sebuah simbolizer, kemudian lanjutkan dengan menggambar fitur ke simbolizer berikutnya. |

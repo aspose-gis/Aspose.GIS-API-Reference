@@ -1,5 +1,5 @@
 ---
-title: "MapHeaderConst Kelas"
+title: "Kelas MapHeaderConst"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheaderconst/
@@ -16,9 +16,9 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheadercon
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| FILE_MAGIC_NUMBER [statis] | int | r |  |
-| HEADER_OBJECT_SIZES [statis] | byte | r |  |
-| MAP_VERSION [statis] | short | r |  |
-| TAB_VERSION [statis] | short | r |  |
+| FILE_MAGIC_NUMBER [static] | int | r |  |
+| HEADER_OBJECT_SIZES [static] | byte | r |  |
+| MAP_VERSION [static] | short | r |  |
+| TAB_VERSION [static] | short | r |  |
 
 

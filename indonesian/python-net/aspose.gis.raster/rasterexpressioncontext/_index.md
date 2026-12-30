@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.raster/rasterexpressioncontext/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [RasterExpressionContext()](#RasterExpressionContext__1) | Menginisialisasi sebuah instance baru dari kelas RasterExpressionContext |
+| [RasterExpressionContext()](#RasterExpressionContext__1) | Menginisialisasi instance baru dari kelas RasterExpressionContext |
 | [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | Buat sebuah instance dari [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
@@ -32,7 +32,7 @@ url: /id/python-net/aspose.gis.raster/rasterexpressioncontext/
  RasterExpressionContext() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas RasterExpressionContext
+Menginisialisasi instance baru dari kelas RasterExpressionContext
 
 ### Constructor: RasterExpressionContext(cell_x, cell_y) {#RasterExpressionContext_cell_x_cell_y_2}
 

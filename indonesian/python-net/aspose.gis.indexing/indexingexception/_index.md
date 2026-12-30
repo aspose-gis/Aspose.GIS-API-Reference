@@ -1,5 +1,5 @@
 ---
-title: "IndexingException Kelas"
+title: "Kelas IndexingException"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.indexing/indexingexception/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.indexing/indexingexception/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [IndexingException()](#IndexingException__1) | Menginisialisasi sebuah instance baru dari kelas IndexingException |
-| [IndexingException(message)](#IndexingException_message_2) | Menginisialisasi sebuah instance baru dari kelas IndexingException |
+| [IndexingException()](#IndexingException__1) | Menginisialisasi instance baru dari kelas IndexingException |
+| [IndexingException(message)](#IndexingException_message_2) | Menginisialisasi instance baru dari kelas IndexingException |
 
 
 ### Constructor: IndexingException() {#IndexingException__1}
@@ -27,7 +27,7 @@ url: /id/python-net/aspose.gis.indexing/indexingexception/
  IndexingException() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas IndexingException
+Menginisialisasi instance baru dari kelas IndexingException
 
 ### Constructor: IndexingException(message) {#IndexingException_message_2}
 
@@ -36,7 +36,7 @@ Menginisialisasi sebuah instance baru dari kelas IndexingException
  IndexingException(message) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas IndexingException
+Menginisialisasi instance baru dari kelas IndexingException
 
 **Parameters:**
 

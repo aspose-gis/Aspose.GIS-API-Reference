@@ -17,4 +17,4 @@ Menjelaskan tempat objek yang digunakan oleh [GeoGenerator](/psd/python-net/aspo
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
 | RANDOM | Tempat secara acak. |
-| REGULAR | Tempat di pusat |
+| REGULAR | Tempat di tengah. |

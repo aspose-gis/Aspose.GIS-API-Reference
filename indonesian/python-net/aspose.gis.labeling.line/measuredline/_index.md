@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine Kelas"
+title: "Kelas MeasuredLine"
 type: docs
 weight: 60
 url: /id/python-net/aspose.gis.labeling.line/measuredline/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.labeling.line/measuredline/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MeasuredLine(line)](#MeasuredLine_line_1) | Menginisialisasi sebuah instance baru dari kelas MeasuredLine |
+| [MeasuredLine(line)](#MeasuredLine_line_1) | Menginisialisasi instance baru dari kelas MeasuredLine |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /id/python-net/aspose.gis.labeling.line/measuredline/
  MeasuredLine(line) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas MeasuredLine
+Menginisialisasi instance baru dari kelas MeasuredLine
 
 **Parameters:**
 

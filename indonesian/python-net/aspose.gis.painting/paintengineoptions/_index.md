@@ -1,5 +1,5 @@
 ---
-title: "Kelas PaintEngineOptions"
+title: "PaintEngineOptions Kelas"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.painting/paintengineoptions/

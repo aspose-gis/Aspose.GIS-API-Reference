@@ -26,7 +26,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/identifier/
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [epsg(epsg_code)](#epsg_epsg_code_1) | Membuat Identifier baru yang merepresentasikan identifier EPSG dengan kode <paramref name="epsgCode" />. |
-| [get_epsg_code()](#get_epsg_code__2) | Jika objek ini merepresentasikan identifier EPSG yang valid (misalnya - nama otoritas adalah "EPSG" dan identifier unik otoritas adalah integer) -<br/>            kembalikan nilai tersebut. Jika tidak - kembalikan -1. |
+| [get_epsg_code()](#get_epsg_code__2) | Jika objek ini merepresentasikan identifier EPSG yang valid (misalnya - nama otoritas adalah "EPSG" dan identifier unik otoritas adalah integer) -<br/>            kembalikan itu. Jika tidak - kembalikan -1. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -64,7 +64,7 @@ Membuat Identifier baru yang merepresentasikan identifier EPSG dengan kode <para
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifier baru dengan [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) \"EPSG\" dan [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" />.<br/> Jika <paramref name=\"epsgCode\" /> kurang dari 0 - kembalikan <see langword=\"null\" />; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identifier baru dengan [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" dan [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            Jika <paramref name="epsgCode" /> kurang dari 0 - kembalikan <see langword="null" />; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,7 +74,7 @@ Membuat Identifier baru yang merepresentasikan identifier EPSG dengan kode <para
  get_epsg_code() 
 ```
 
-Jika objek ini merepresentasikan identifier EPSG yang valid (misalnya - nama otoritas adalah "EPSG" dan identifier unik otoritas adalah integer) -<br/>            kembalikan nilai tersebut. Jika tidak - kembalikan -1.
+Jika objek ini merepresentasikan identifier EPSG yang valid (misalnya - nama otoritas adalah "EPSG" dan identifier unik otoritas adalah integer) -<br/>            kembalikan itu. Jika tidak - kembalikan -1.
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "EllipsoidProperties Kelas"
+title: "Kelas EllipsoidProperties"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.projections/ellipsoidproperties/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.projections/ellipsoidproperties/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | Menginisialisasi instance baru dari kelas EllipsoidProperties |
+| [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | Menginisialisasi sebuah instance baru dari kelas EllipsoidProperties |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.projections/ellipsoidproperties/
  EllipsoidProperties(semi_major_axis, inverse_flattening) 
 ```
 
-Menginisialisasi instance baru dari kelas EllipsoidProperties
+Menginisialisasi sebuah instance baru dari kelas EllipsoidProperties
 
 **Parameters:**
 

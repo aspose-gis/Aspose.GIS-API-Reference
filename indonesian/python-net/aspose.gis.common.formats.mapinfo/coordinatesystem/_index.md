@@ -1,5 +1,5 @@
 ---
-title: "CoordinateSystem Kelas"
+title: "Kelas CoordinateSystem"
 type: docs
 weight: 50
 url: /id/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [CoordinateSystem()](#CoordinateSystem__1) | Menginisialisasi instance baru dari kelas CoordinateSystem |
+| [CoordinateSystem()](#CoordinateSystem__1) | Menginisialisasi sebuah instance baru dari kelas CoordinateSystem |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
  CoordinateSystem() 
 ```
 
-Menginisialisasi instance baru dari kelas CoordinateSystem
+Menginisialisasi sebuah instance baru dari kelas CoordinateSystem
 

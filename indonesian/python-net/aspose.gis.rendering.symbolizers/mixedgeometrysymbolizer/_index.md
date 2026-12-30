@@ -22,10 +22,10 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang digunakan untuk geometri garis dalam lapisan. |
+| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang digunakan untuk geometri garis di lapisan. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkannya. |
-| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang digunakan untuk geometri titik dalam lapisan. |
-| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang digunakan untuk geometri poligon dalam lapisan. |
+| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang digunakan untuk geometri titik di lapisan. |
+| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Menentukan simbolizer yang digunakan untuk geometri poligon di lapisan. |
 
 
 ### Constructor: MixedGeometrySymbolizer() {#MixedGeometrySymbolizer__1}

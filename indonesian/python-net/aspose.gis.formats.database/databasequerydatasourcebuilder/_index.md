@@ -17,11 +17,11 @@ url: /id/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [add_attribute(name, type)](#add_attribute_name_type_1) | Mengonfigurasi nama bidang yang akan berisi informasi untuk atribut fitur. |
-| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Konfigurasikan lapisan yang dihasilkan untuk melacak perubahan dan buat sumber data untuk menyinkronkan perubahan yang dibuat. |
+| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Konfigurasikan lapisan hasil untuk melacak perubahan dan buat sumber data untuk menyinkronkan perubahan yang dibuat. |
 | [build()](#build__3) | Metode ini mengambil implementasi dari [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 | [geometry_field(name)](#geometry_field_name_4) | Mengonfigurasi nama bidang dari mana geometri akan diekstrak. |
 | [srid_field(name)](#srid_field_name_5) | Mengonfigurasi nama bidang kueri yang akan berisi pengidentifikasi sistem referensi spasial (srid). |
-| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Memungkinkan Anda mengonfigurasi sumber data untuk menggunakan data sistem referensi spasial pihak ketiga, melewati data yang telah dipasang sebelumnya dalam pustaka Aspose.GIS. |
+| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Memungkinkan Anda mengonfigurasi sumber data untuk menggunakan data sistem referensi spasial pihak ketiga, melewati data yang sudah terpasang di pustaka Aspose.GIS. |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -54,14 +54,14 @@ Mengonfigurasi nama bidang yang akan berisi informasi untuk atribut fitur.
  as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func) 
 ```
 
-Konfigurasikan lapisan yang dihasilkan untuk melacak perubahan dan buat sumber data untuk menyinkronkan perubahan yang dibuat.
+Konfigurasikan lapisan hasil untuk melacak perubahan dan buat sumber data untuk menyinkronkan perubahan yang dibuat.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | table_name | string | Nama tabel tempat perubahan akan dilakukan. |
-| identity_attribute | string | Sebuah atribut dari fitur yang akan diperlakukan sebagai pengidentifikasi unik fitur tersebut. |
+| identity_attribute | string | Atribut sebuah fitur yang akan diperlakukan sebagai identifikasi unik fitur tersebut. |
 | overwrite_same_key | bool | Jika flag ini diatur ke true, maka fitur yang baru ditambahkan dengan pengidentifikasi unik yang sama dengan yang sudah ada di lapisan akan ditimpa, dan data akan dibaca sebagai diperbarui jika ditemukan perbedaan. |
 | db_func | string | Fungsi yang akan disediakan dalam kueri SQL untuk mengubah data biner menjadi representasi data geografis dari basis data saat ini. |
 
@@ -101,7 +101,7 @@ Mengonfigurasi nama bidang dari mana geometri akan diekstrak.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nama | string | Nama bidang gemetry. |
+| nama | string | Nama bidang geometri. |
 
 **Returns**
 
@@ -139,7 +139,7 @@ Mengonfigurasi nama bidang kueri yang akan berisi pengidentifikasi sistem refere
  use_external_srs_from_query(srs_query) 
 ```
 
-Memungkinkan Anda mengonfigurasi sumber data untuk menggunakan data sistem referensi spasial pihak ketiga, melewati data yang telah dipasang sebelumnya dalam pustaka Aspose.GIS.
+Memungkinkan Anda mengonfigurasi sumber data untuk menggunakan data sistem referensi spasial pihak ketiga, melewati data yang sudah terpasang di pustaka Aspose.GIS.
 
 **Parameters:**
 

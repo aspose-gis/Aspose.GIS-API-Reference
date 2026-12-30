@@ -1,5 +1,5 @@
 ---
-title: "SymbolTetragon Kelas"
+title: "Kelas SymbolTetragon"
 type: docs
 weight: 100
 url: /id/python-net/aspose.gis.labeling.line/symboltetragon/
@@ -16,11 +16,11 @@ url: /id/python-net/aspose.gis.labeling.line/symboltetragon/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | Menginisialisasi sebuah instance baru dari kelas SymbolTetragon |
+| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | Menginisialisasi instance baru dari kelas SymbolTetragon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| sudut | double | r |  |
+| angle | double | r |  |
 | symbol_index | int | r |  |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 ## **Methods**
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.labeling.line/symboltetragon/
  SymbolTetragon(x, y, width, height, angle, symbol_index) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas SymbolTetragon
+Menginisialisasi instance baru dari kelas SymbolTetragon
 
 **Parameters:**
 
@@ -46,6 +46,6 @@ Menginisialisasi sebuah instance baru dari kelas SymbolTetragon
 | y | double |  |
 | width | double |  |
 | tinggi | double |  |
-| sudut | double |  |
+| angle | double |  |
 | symbol_index | int |  |
 

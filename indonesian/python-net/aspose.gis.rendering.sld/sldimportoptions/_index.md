@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet.<br/>            Jika disetel ke <see langword="false" />, skema dengan URI absolut yang tidak dimulai dengan 'file://' tidak akan dimuat.<br/>            Default adalah <see langword="false" />. |
+| load_internet_resources | bool | r/w | Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet.<br/>            Jika diatur ke <see langword="false" />, skema dengan URI absolut yang tidak dimulai dengan 'file://' tidak akan dimuat.<br/>            Defaultnya adalah <see langword="false" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}

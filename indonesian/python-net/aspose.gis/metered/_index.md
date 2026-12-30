@@ -1,5 +1,5 @@
 ---
-title: "Metered Kelas"
+title: "Kelas Metered"
 type: docs
 weight: 2640
 url: /id/python-net/aspose.gis/metered/
@@ -19,7 +19,7 @@ url: /id/python-net/aspose.gis/metered/
 | [get_consumption_credit()](#get_consumption_credit__1) | Mendapatkan kredit konsumsi |
 | [get_consumption_quantity()](#get_consumption_quantity__2) | Mendapatkan ukuran file konsumsi |
 | reset_metered_key() | Menghapus lisensi yang sebelumnya disiapkan |
-| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Mengatur kunci publik dan pribadi yang diukur |
+| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Mengatur kunci publik dan privat metered |
 
 
 ### Method: get_consumption_credit()  [static] {#get_consumption_credit__1}
@@ -61,7 +61,7 @@ Mendapatkan ukuran file konsumsi
  set_metered_key(public_key, private_key) 
 ```
 
-Mengatur kunci publik dan pribadi yang diukur
+Mengatur kunci publik dan privat metered
 
 **Parameters:**
 

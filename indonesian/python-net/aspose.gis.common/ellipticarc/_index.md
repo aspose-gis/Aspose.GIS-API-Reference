@@ -1,5 +1,5 @@
 ---
-title: "Kelas EllipticArc"
+title: "EllipticArc Kelas"
 type: docs
 weight: 280
 url: /id/python-net/aspose.gis.common/ellipticarc/
