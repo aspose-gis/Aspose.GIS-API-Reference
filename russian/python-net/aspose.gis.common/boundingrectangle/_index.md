@@ -16,12 +16,12 @@ url: /ru/python-net/aspose.gis.common/boundingrectangle/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [BoundingRectangle()](#BoundingRectangle__1) | Создаёт новый экземпляр класса BoundingRectangle |
-| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | Создаёт новый экземпляр класса BoundingRectangle |
+| [BoundingRectangle()](#BoundingRectangle__1) | Инициализирует новый экземпляр класса BoundingRectangle |
+| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | Инициализирует новый экземпляр класса BoundingRectangle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| площадь | double | r |  |
+| area | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | has_values | bool | r |  |
 | высота | double | r |  |
@@ -35,7 +35,7 @@ url: /ru/python-net/aspose.gis.common/boundingrectangle/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создает новый объект, являющийся копией текущего экземпляра. |
+| [clone()](#clone__1) | Создает новый объект, который является копией текущего экземпляра. |
 | [contains(c)](#contains_c_2) |    |
 | [contains(other)](#contains_other_3) |    |
 | [contains(x, y)](#contains_x_y_4) |    |
@@ -63,7 +63,7 @@ url: /ru/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle() 
 ```
 
-Создаёт новый экземпляр класса BoundingRectangle
+Инициализирует новый экземпляр класса BoundingRectangle
 
 ### Constructor: BoundingRectangle(x_min, y_min, x_max, y_max) {#BoundingRectangle_x_min_y_min_x_max_y_max_2}
 
@@ -72,7 +72,7 @@ url: /ru/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle(x_min, y_min, x_max, y_max) 
 ```
 
-Создаёт новый экземпляр класса BoundingRectangle
+Инициализирует новый экземпляр класса BoundingRectangle
 
 **Parameters:**
 
@@ -90,7 +90,7 @@ url: /ru/python-net/aspose.gis.common/boundingrectangle/
  clone() 
 ```
 
-Создает новый объект, являющийся копией текущего экземпляра.
+Создает новый объект, который является копией текущего экземпляра.
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "MapReader Класс"
+title: "Класс MapReader"
 type: docs
 weight: 60
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/

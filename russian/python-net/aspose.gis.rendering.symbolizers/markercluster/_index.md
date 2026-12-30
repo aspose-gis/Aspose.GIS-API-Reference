@@ -25,7 +25,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/markercluster/
 | :- | :- | :- | :- |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Указывает символизатор маркера в центре кластера. |
 | nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Указывает символизатор маркера для вложенных точек кластера. По умолчанию используется [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
 
 
 ### Constructor: MarkerCluster(distance) {#MarkerCluster_distance_1}

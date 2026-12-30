@@ -16,9 +16,9 @@ url: /ru/python-net/aspose.gis.rendering/renderers/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| bmp [static] | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | r | Рендерер, который выводит в формат BMP. |
-| jpeg [static] | [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | r | Рендерер, который выводит в формат JPEG. |
-| png [static] | [PngRenderer](/psd/python-net/aspose.gis.rendering.formats.png/pngrenderer/) | r | Рендерер, который выводит в формат PNG. |
-| svg [static] | [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | r | Рендерер, который выводит в формат SVG. |
+| bmp [static] | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | r | Рендерер, который выводит в формате BMP. |
+| jpeg [static] | [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | r | Рендерер, который выводит в формате JPEG. |
+| png [static] | [PngRenderer](/psd/python-net/aspose.gis.rendering.formats.png/pngrenderer/) | r | Рендерер, который выводит в формате PNG. |
+| svg [static] | [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | r | Рендерер, который выводит в формате SVG. |
 
 

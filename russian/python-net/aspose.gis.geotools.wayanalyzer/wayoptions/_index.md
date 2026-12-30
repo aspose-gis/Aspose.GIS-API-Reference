@@ -21,7 +21,7 @@ url: /ru/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Целевая точка пути |
-| is_move_only_road | bool | r/w | Найдите путь только по дороге |
+| is_move_only_road | bool | r/w | Найти путь только по дороге |
 | is_scale_fixed | bool | r | Является ли масштаб постоянным |
 | радиус | double | r/w | Радиус поиска |
 | scale | int | r/w | Масштаб карты |
@@ -45,7 +45,7 @@ url: /ru/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| scale | int | константа масштаба |
+| scale | int | постоянный масштаб |
 
 ### Method: clone() {#clone__1}
 
@@ -60,6 +60,6 @@ url: /ru/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 
 | Тип | Описание |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Клонировать объект в другой [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Клонировать объект друг в друга [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
 
 

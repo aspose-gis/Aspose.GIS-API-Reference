@@ -23,25 +23,25 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/simplemarker/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| fill_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность для заполнения. |
+| fill_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность для заливки. |
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | Указывает, какая сторона формы маркера будет выровнена по горизонтали с расположением точки. |
 | horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает горизонтальное смещение от положения точки до точки привязки формы. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
 | вращение | double | r/w | Указывает вращение символа вокруг его центральной точки в десятичных градусах.<br/>            Положительные значения означают вращение по часовой стрелке, отрицательные — против часовой стрелки. |
 | shape_type | [MarkerShapeType](/psd/python-net/aspose.gis.rendering.symbolizers/markershapetype) | r/w | Указывает форму маркера. |
 | size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает размер маркера. |
-| stroke_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность, задаваемые линии. |
+| stroke_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность линии. |
 | stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает расстояние от начала линии до начала шаблона штриха. |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Указывает массив расстояний, определяющий длину чередующихся тире и пробелов<br/>            в пунктирных линиях. |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Определяет, как линии отображаются при пересечении отрезков. |
-| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Указывает, как должны быть нарисованы линии символа. |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Указывает массив расстояний, определяющий длину чередующихся штрихов и пробелов<br/>            в пунктирных линиях. |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Определяет, как линии отрисовываются на пересечении отрезков. |
+| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Указывает, как должны быть нарисованы символические линии. |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает ширину линии. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Указывает, какая сторона формы маркера будет выровнена по вертикали с точкой расположения. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Указывает, какая сторона формы маркера будет выровнена по вертикали относительно положения точки. |
 | vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает вертикальное смещение от положения точки до точки привязки формы. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создаёт клон этого экземпляра. |
+| [clone()](#clone__1) | Клонирует этот экземпляр. |
 
 
 ### Constructor: SimpleMarker() {#SimpleMarker__1}
@@ -66,7 +66,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/simplemarker/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| other | [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker) | Другой [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/), из которого копировать данные. |
+| other | [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker) | Другой [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) для копирования данных. |
 
 ### Method: clone() {#clone__1}
 
@@ -75,7 +75,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/simplemarker/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 

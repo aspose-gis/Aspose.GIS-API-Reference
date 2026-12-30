@@ -1,5 +1,5 @@
 ---
-title: "GeometryGenerator Класс"
+title: "Класс GeometryGenerator"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
@@ -22,8 +22,8 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Указывает символизатор, применяемый к изменённой геометрии.<br/>            По умолчанию — <see langword=\"NullVectorSymbolizer\" />. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Указывает символизатор, который будет применён к изменённой геометрии.<br/>            По умолчанию используется <see langword="NullVectorSymbolizer" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}

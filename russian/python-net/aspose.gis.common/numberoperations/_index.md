@@ -45,7 +45,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double |  |
+| значение | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -115,7 +115,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | a | double |  |
 | b | double |  |
-| эпсилон | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -139,7 +139,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | a | double |  |
 | b | double |  |
-| эпсилон | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -163,7 +163,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | a | double |  |
 | b | double |  |
-| эпсилон | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -209,7 +209,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | a | double |  |
 | b | double |  |
-| эпсилон | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | a | double |  |
 | b | double |  |
-| эпсилон | double |  |
+| epsilon | double |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /ru/python-net/aspose.gis.common/numberoperations/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
+| долгота_в_радианах | double |  |
 | допуск | double |  |
 
 **Returns**

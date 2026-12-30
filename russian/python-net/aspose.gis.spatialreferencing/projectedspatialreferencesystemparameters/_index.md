@@ -20,18 +20,18 @@ url: /ru/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Порядок осей. По умолчанию [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
-| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Базовая географическая SRS (SRS, к которой применяется проекция).<br/>            Вы ДОЛЖНЫ установить это свойство не в значение <see langword="null" />, чтобы создать корректную SRS,<br/>            у этого свойства нет значения по умолчанию. |
-| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Единицы, используемые в этой SRS. По умолчанию [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| имя | string | r/w | Имя проецируемой SRS. По умолчанию "Unnamed". |
-| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Идентификатор метода проекции. Значение по умолчанию отсутствует, вы можете установить этот параметр не в значение <see langword="null" />,<br/>            если хотите присвоить идентификатор проекции. Если вы сделаете это — вам необходимо обеспечить согласованность идентификатора с методом проекции<br/>            (имя метода проекции не изменится при установке этого свойства). |
-| projection_method_name | string | r/w | Имя метода проекции. Значение по умолчанию отсутствует, и вы ДОЛЖНЫ установить этот параметр не равным <see langword="null" />, поскольку<br/>            проецированная СРС без имени проекции бесполезна. |
+| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Порядок осей. По умолчанию — [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
+| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Базовый географический SRS (SRS, к которому применяется проекция).<br/>            Вы ДОЛЖНЫ установить это свойство в значение, отличное от <see langword="null" />, чтобы создать корректный SRS,<br/>            у этого свойства нет значения по умолчанию. |
+| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Единицы, используемые в этом SRS. По умолчанию — [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| имя | string | r/w | Имя проецируемого SRS. По умолчанию — "Unnamed". |
+| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Идентификатор метода проекции. Значение по умолчанию отсутствует, вы можете установить этот параметр в значение, отличное от <see langword="null" />,<br/>            если хотите привязать идентификатор к проекции. Если вы сделаете это, вам необходимо обеспечить согласованность идентификатора с методом проекции<br/>            (имя метода проекции не изменится при установке этого свойства). |
+| projection_method_name | string | r/w | Имя метода проекции. Значения по умолчанию нет, и вы ДОЛЖНЫ установить этот параметр в значение, отличное от <see langword="null" />, поскольку<br/>            проецируемый SRS без имени проекции бесполезен. |
 | x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Ось, описывающая измерение X (горизонтальное). По умолчанию — ось, направленная на восток. |
 | y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Ось, описывающая измерение Y (вертикальное). По умолчанию — ось, направленная на север. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [add_projection_parameter(parameter_name, value)](#add_projection_parameter_parameter_name_value_1) | Добавляет параметр проекции в эту СРС. Если параметр с таким именем уже был добавлен — обновить его. |
+| [add_projection_parameter(parameter_name, value)](#add_projection_parameter_parameter_name_value_1) | Добавляет параметр проекции в этот SRS. Если параметр с таким именем уже был добавлен — обновите его. |
 | [get_projection_parameter(parameter_name)](#get_projection_parameter_parameter_name_2) | Получает параметр проекции с указанным именем. |
 
 
@@ -51,14 +51,14 @@ url: /ru/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
  add_projection_parameter(parameter_name, value) 
 ```
 
-Добавляет параметр проекции в эту СРС. Если параметр с таким именем уже был добавлен — обновить его.
+Добавляет параметр проекции в этот SRS. Если параметр с таким именем уже был добавлен — обновите его.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | parameter_name | string | Имя параметра проекции. |
-| value | double | Значение параметра. Единица измерения должна быть в [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            или [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) свойства [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
+| value | double | Значение параметра. Единица измерения значения должна быть в [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            или [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) из [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
 
 ### Method: get_projection_parameter(parameter_name) {#get_projection_parameter_parameter_name_2}
 

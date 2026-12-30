@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis/iattributesconverter/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Корректирует [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) по необходимости для целевого слоя. |
+| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Настраивает [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) при необходимости для целевого слоя. |
 
 
 ### Method: modify_attribute(attribute, actions) {#modify_attribute_attribute_actions_1}
@@ -26,7 +26,7 @@ url: /ru/python-net/aspose.gis/iattributesconverter/
  modify_attribute(attribute, actions) 
 ```
 
-Корректирует [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) по необходимости для целевого слоя.
+Настраивает [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) при необходимости для целевого слоя.
 
 **Parameters:**
 

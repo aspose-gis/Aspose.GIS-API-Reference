@@ -16,14 +16,14 @@ url: /ru/python-net/aspose.gis/precisionmodel/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Возвращает точную модель точности.<br/>            Согласно точной модели точности все цифры в значении типа double являются значимыми. |
-| is_exact | bool | r | Получает значение, указывающее, является ли эта модель точности точной. |
-| is_rounding | bool | r | Получает значение, указывающее, использует ли эта модель точности округление. |
-| significant_digits | int | r | Получает количество значимых цифр в модели точности, если она использует округление. |
+| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Возвращает точную модель точности.<br/>            Согласно точной модели точности все цифры в значении double являются значимыми. |
+| is_exact | bool | r | Возвращает значение, указывающее, является ли эта модель точности точной. |
+| is_rounding | bool | r | Возвращает значение, указывающее, является ли эта модель точности округляющей. |
+| significant_digits | int | r | Возвращает количество значимых цифр в модели точности, если она является округляющей. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [rounding(significant_digits)](#rounding_significant_digits_1) | Возвращает модель точности с округлением.<br/>            Согласно модели точности с округлением только ограниченное количество цифр является значимым. |
+| [rounding(significant_digits)](#rounding_significant_digits_1) | Возвращает модель точности округления.<br/>            Согласно модели точности округления только ограниченное количество цифр является значимым. |
 
 
 ### Method: rounding(significant_digits)  [static] {#rounding_significant_digits_1}
@@ -33,7 +33,7 @@ url: /ru/python-net/aspose.gis/precisionmodel/
  rounding(significant_digits) 
 ```
 
-Возвращает модель точности с округлением.<br/>            Согласно модели точности с округлением только ограниченное количество цифр является значимым.
+Возвращает модель точности округления.<br/>            Согласно модели точности округления только ограниченное количество цифр является значимым.
 
 **Parameters:**
 
@@ -45,6 +45,6 @@ url: /ru/python-net/aspose.gis/precisionmodel/
 
 | Тип | Описание |
 | :- | :- |
-| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Модель точности с округлением. |
+| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Модель точности округления. |
 
 

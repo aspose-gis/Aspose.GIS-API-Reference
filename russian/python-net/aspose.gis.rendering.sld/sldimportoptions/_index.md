@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [SldImportOptions()](#SldImportOptions__1) | Инициализирует новый экземпляр класса SldImportOptions. |
+| [SldImportOptions()](#SldImportOptions__1) | Инициализирует новый экземпляр класса SldImportOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -30,5 +30,5 @@ url: /ru/python-net/aspose.gis.rendering.sld/sldimportoptions/
  SldImportOptions() 
 ```
 
-Инициализирует новый экземпляр класса SldImportOptions.
+Инициализирует новый экземпляр класса SldImportOptions
 

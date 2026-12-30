@@ -1,5 +1,5 @@
 ---
-title: "Класс Column"
+title: "Column Класс"
 type: docs
 weight: 40
 url: /ru/python-net/aspose.gis.common.formats.mapinfo/column/

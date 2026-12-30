@@ -1,5 +1,5 @@
 ---
-title: "RasterDriver Класс"
+title: "Класс RasterDriver"
 type: docs
 weight: 3410
 url: /ru/python-net/aspose.gis/rasterdriver/
@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis/rasterdriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | Получает значение, указывающее, может ли этот драйвер открывать растровые слои. |
+| can_open_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать растровые слои. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |

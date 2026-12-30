@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.rendering.labelings/labelplacement/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создаёт клон этого экземпляра. |
+| [clone()](#clone__1) | Клонирует этот экземпляр. |
 
 
 ### Method: clone() {#clone__1}
@@ -26,7 +26,7 @@ url: /ru/python-net/aspose.gis.rendering.labelings/labelplacement/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 

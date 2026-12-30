@@ -1,5 +1,5 @@
 ---
-title: "IndexableStreamReader Класс"
+title: "Класс IndexableStreamReader"
 type: docs
 weight: 60
 url: /ru/python-net/aspose.gis.common.io/indexablestreamreader/

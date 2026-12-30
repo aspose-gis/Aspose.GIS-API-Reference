@@ -1,5 +1,5 @@
 ---
-title: "MapLayersGenerator Класс"
+title: "Класс MapLayersGenerator"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/

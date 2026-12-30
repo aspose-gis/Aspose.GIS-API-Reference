@@ -1,5 +1,5 @@
 ---
-title: "RoundedRectangle Класс"
+title: "Класс RoundedRectangle"
 type: docs
 weight: 130
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedrectangle/

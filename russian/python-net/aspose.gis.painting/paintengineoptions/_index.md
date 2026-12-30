@@ -1,5 +1,5 @@
 ---
-title: "Класс PaintEngineOptions"
+title: "PaintEngineOptions Класс"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.painting/paintengineoptions/
@@ -27,7 +27,7 @@ url: /ru/python-net/aspose.gis.painting/paintengineoptions/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создает новый объект, являющийся копией текущего экземпляра. |
+| [clone()](#clone__1) | Создает новый объект, который является копией текущего экземпляра. |
 
 
 ### Constructor: PaintEngineOptions() {#PaintEngineOptions__1}
@@ -46,7 +46,7 @@ url: /ru/python-net/aspose.gis.painting/paintengineoptions/
  clone() 
 ```
 
-Создает новый объект, являющийся копией текущего экземпляра.
+Создает новый объект, который является копией текущего экземпляра.
 
 **Returns**
 

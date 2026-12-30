@@ -21,7 +21,7 @@ url: /ru/python-net/aspose.gis.painting/placedcharacter/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
-| повернуть | double | r/w |  |
+| rotate | double | r/w |  |
 | символ | char | r/w |  |
 
 

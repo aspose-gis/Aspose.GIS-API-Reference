@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.common/globoptions/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [GlobOptions()](#GlobOptions__1) | Создаёт новый экземпляр класса GlobOptions |
+| [GlobOptions()](#GlobOptions__1) | Инициализирует новый экземпляр класса GlobOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /ru/python-net/aspose.gis.common/globoptions/
  GlobOptions() 
 ```
 
-Создаёт новый экземпляр класса GlobOptions
+Инициализирует новый экземпляр класса GlobOptions
 

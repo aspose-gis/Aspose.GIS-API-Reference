@@ -16,11 +16,11 @@ url: /ru/python-net/aspose.gis/attributesconverteractions/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [AttributesConverterActions()](#AttributesConverterActions__1) | Инициализирует новый экземпляр класса AttributesConverterActions. |
+| [AttributesConverterActions()](#AttributesConverterActions__1) | Инициализирует новый экземпляр класса AttributesConverterActions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| исключить | bool | r/w | Устанавливает <see langword=\"true\" /> для исключения атрибута из целевого слоя. Исходное значение — <see langword=\"false\" />. |
+| исключить | bool | r/w | Устанавливает <see langword=\"true\" /> для исключения атрибута из целевого слоя. Начальное значение — <see langword=\"false\" />. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}
@@ -30,5 +30,5 @@ url: /ru/python-net/aspose.gis/attributesconverteractions/
  AttributesConverterActions() 
 ```
 
-Инициализирует новый экземпляр класса AttributesConverterActions.
+Инициализирует новый экземпляр класса AttributesConverterActions
 

@@ -1,5 +1,5 @@
 ---
-title: "TiffWDriver Класс"
+title: "Класс TiffWDriver"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.formats.tiffw/tiffwdriver/
@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.formats.tiffw/tiffwdriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | Получает значение, указывающее, может ли этот драйвер открывать растровые слои. |
+| can_open_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать растровые слои. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |

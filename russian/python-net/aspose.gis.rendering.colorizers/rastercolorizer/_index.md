@@ -16,6 +16,6 @@ url: /ru/python-net/aspose.gis.rendering.colorizers/rastercolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Класс [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым он применяется. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Эта [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым она применяется. |
 
 

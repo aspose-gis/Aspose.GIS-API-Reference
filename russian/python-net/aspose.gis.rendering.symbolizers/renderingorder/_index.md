@@ -1,5 +1,5 @@
 ---
-title: "RenderingOrder Перечисление"
+title: "Перечисление RenderingOrder"
 type: docs
 weight: 170
 url: /ru/python-net/aspose.gis.rendering.symbolizers/renderingorder/
@@ -17,4 +17,4 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/renderingorder/
 | **Имя члена** | **Описание** |
 | :- | :- |
 | BY_FEATURES | Отрисовать объект с всеми символизаторами, затем перейти к следующему объекту. |
-| BY_LAYERS | Отрисовать все объекты с одним символизатором, затем перейти к отрисовке объектов со следующим символизатором. |
+| BY_LAYERS | Отрисовать все объекты с символизатором, затем продолжить отрисовку объектов с следующим символизатором. |

@@ -1,5 +1,5 @@
 ---
-title: "KmlUnits Перечисление"
+title: "Перечисление KmlUnits"
 type: docs
 weight: 160
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmlunits/
@@ -16,6 +16,6 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlunits/
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| FRACTION | Указывает, что значение x является дробью от значка. |
+| FRACTION | Указывает, что значение x является долей иконки. |
 | INSET_PIXELS | Указывает отступ от правого края значка. |
-| ПИКСЕЛЕЙ | Указывает значение x в пикселях. |
+| ПИКСЕЛЫ | Указывает значение x в пикселях. |

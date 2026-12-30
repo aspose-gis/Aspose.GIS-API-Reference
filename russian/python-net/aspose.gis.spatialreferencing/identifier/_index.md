@@ -1,5 +1,5 @@
 ---
-title: "Identifier Класс"
+title: "Класс Identifier"
 type: docs
 weight: 110
 url: /ru/python-net/aspose.gis.spatialreferencing/identifier/
@@ -20,7 +20,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/identifier/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| authority_name | string | r | Имя органа, который дал [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
+| authority_name | string | r | Имя органа, который предоставил [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 | authority_unique_identifier | string | r | Уникальный способ представления объекта в рамках [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 ## **Methods**
 | **Name** | **Описание** |
@@ -64,7 +64,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/identifier/
 
 | Тип | Описание |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Новый идентификатор с [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" и [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" />.<br/>            Если <paramref name=\"epsgCode\" /> меньше 0 — возвращает <see langword=\"null\" />; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Новый идентификатор с [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" и [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            Если <paramref name="epsgCode" /> меньше 0 - вернуть <see langword="null" />; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -80,6 +80,6 @@ url: /ru/python-net/aspose.gis.spatialreferencing/identifier/
 
 | Тип | Описание |
 | :- | :- |
-| int | Идентификатор EPSG, представленный этим объектом. Если этот объект не представляет идентификатор EPSG, возвращает -1. |
+| int | EPSG‑идентификатор, представленный этим объектом. Если этот объект не представляет EPSG‑идентификатор, вернуть -1. |
 
 

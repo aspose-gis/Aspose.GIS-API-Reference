@@ -1,5 +1,5 @@
 ---
-title: "Перечисление MapObjectTypeCodes"
+title: "MapObjectTypeCodes Перечисление"
 type: docs
 weight: 80
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttypecodes/
@@ -17,7 +17,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 | **Имя члена** | **Описание** |
 | :- | :- |
 | ARC |  |
-| КОЛЛЕКЦИЯ |  |
+| COLLECTION |  |
 | CUSTOM_POINT |  |
 | ELLIPSE |  |
 | FONT_POINT |  |

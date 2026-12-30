@@ -17,11 +17,11 @@ url: /ru/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 | **Name** | **Описание** |
 | :- | :- |
 | [add_attribute(name, type)](#add_attribute_name_type_1) | Настраивает имя поля, которое будет содержать информацию для атрибута объекта. |
-| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Настройте полученный слой для отслеживания изменений и создайте источник данных для синхронизации внесённых изменений. |
+| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Настройте результирующий слой для отслеживания изменений и создайте источник данных для синхронизации внесённых изменений. |
 | [build()](#build__3) | Метод получает реализацию [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 | [geometry_field(name)](#geometry_field_name_4) | Настраивает имя поля, из которого будет извлекаться геометрия. |
-| [srid_field(name)](#srid_field_name_5) | Настройка имени поля запроса, которое будет содержать идентификатор системы пространственной ссылки (srid). |
-| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Позволяет настроить источник данных для использования сторонних данных системы пространственных ссылок, обходя предустановленные данные в библиотеке Aspose.GIS. |
+| [srid_field(name)](#srid_field_name_5) | Настройка имени поля запроса, которое будет содержать идентификатор системы координат (srid). |
+| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Позволяет настроить источник данных для использования сторонних данных системы координат, обходя предустановленные данные в библиотеке Aspose.GIS. |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -54,16 +54,16 @@ url: /ru/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func) 
 ```
 
-Настройте полученный слой для отслеживания изменений и создайте источник данных для синхронизации внесённых изменений.
+Настройте результирующий слой для отслеживания изменений и создайте источник данных для синхронизации внесённых изменений.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | table_name | string | Имя таблицы, в которой будут внесены изменения. |
-| identity_attribute | string | Атрибут объекта, который будет рассматриваться как уникально идентифицирующий объект. |
+| identity_attribute | string | Атрибут объекта, который будет рассматриваться как уникальный идентификатор объекта. |
 | overwrite_same_key | bool | Если этот флаг установлен в true, то вновь добавленные объекты с уникальным идентификатором, совпадающим с уже существующим в слое, будут перезаписаны, и данные будут считаться обновлёнными, если обнаружены различия. |
-| db_func | string | Функция, которая будет использована в SQL‑запросе для преобразования бинарных данных в географическое представление текущей базы данных. |
+| db_func | string | Функция, которая будет передана в SQL‑запрос для преобразования бинарных данных в географическое представление текущей базы данных. |
 
 **Returns**
 
@@ -117,13 +117,13 @@ url: /ru/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  srid_field(name) 
 ```
 
-Настройка имени поля запроса, которое будет содержать идентификатор системы пространственной ссылки (srid).
+Настройка имени поля запроса, которое будет содержать идентификатор системы координат (srid).
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| имя | string | Имя поля запроса, содержащего идентификатор системы пространственной ссылки. |
+| имя | string | Имя поля запроса, содержащего идентификатор системы координат. |
 
 **Returns**
 
@@ -139,13 +139,13 @@ url: /ru/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  use_external_srs_from_query(srs_query) 
 ```
 
-Позволяет настроить источник данных для использования сторонних данных системы пространственных ссылок, обходя предустановленные данные в библиотеке Aspose.GIS.
+Позволяет настроить источник данных для использования сторонних данных системы координат, обходя предустановленные данные в библиотеке Aspose.GIS.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| srs_query | string | Запрос для получения информации о дополнительных системах пространственных координат, используемых в основном запросе для получения объектов. |
+| srs_query | string | Запрос для получения информации о дополнительных системах координат, используемых в основном запросе для получения объектов. |
 
 **Returns**
 

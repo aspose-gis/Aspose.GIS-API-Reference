@@ -1,5 +1,5 @@
 ---
-title: "LocalDatum Класс"
+title: "Класс LocalDatum"
 type: docs
 weight: 120
 url: /ru/python-net/aspose.gis.spatialreferencing/localdatum/
@@ -22,8 +22,8 @@ url: /ru/python-net/aspose.gis.spatialreferencing/localdatum/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| datum_type | int | r | Целое число, указывающее метод измерения, который был использован. |
-| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором — вернуть его код. В противном случае — вернуть -1. |
+| тип_датума | int | r | Целое число, указывающее метод измерения, который был использован. |
+| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором, вернуть его код. В противном случае вернуть -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Идентификатор этого идентифицируемого объекта. |
 | имя | string | r | Имя этого объекта. |
 
@@ -41,7 +41,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/localdatum/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| имя | string | имя datum. |
-| datum_type | int | целое число, представляющее тип datum. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | идентификатор datum. |
+| имя | string | название датума. |
+| тип_датума | int | целое число, представляющее тип датумa. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | идентификатор датумa. |
 

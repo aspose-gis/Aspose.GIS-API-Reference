@@ -1,5 +1,5 @@
 ---
-title: "Класс MapRasterOptions"
+title: "MapRasterOptions Класс"
 type: docs
 weight: 40
 url: /ru/python-net/aspose.gis.geotools.layersmap/maprasteroptions/

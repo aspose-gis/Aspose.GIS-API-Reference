@@ -1,11 +1,11 @@
 ---
-title: "KmlDisplayModes Enumeration"
+title: "KmlDisplayModes Перечисление"
 type: docs
 weight: 130
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 
-Контролирует, отображается элемент или скрыт.
+Управляет тем, отображается элемент или скрыт.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -17,4 +17,4 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 | **Имя члена** | **Описание** |
 | :- | :- |
 | HIDE | Указывает скрыть элемент. |
-| SHOW | Указывает показать элемент (известно как 'default' в спецификации kml). |
+| SHOW | Указывает показать элемент (известный как 'default' в спецификации kml). |

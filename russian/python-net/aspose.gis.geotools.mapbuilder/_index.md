@@ -12,4 +12,4 @@ url: /ru/python-net/aspose.gis.geotools.mapbuilder/
 | **Класс** | **Описание** |
 | :- | :- |
 | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/) | Опции для создания геометрий на поверхности или в области. |
-| [MapLayersGenerator](/psd/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/) | Генератор слоёв карты |
+| [MapLayersGenerator](/psd/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/) | Генератор слоёв карты. |

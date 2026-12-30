@@ -1,5 +1,5 @@
 ---
-title: "KmlItemIconStates Enumeration"
+title: "KmlItemIconStates Перечисление"
 type: docs
 weight: 140
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/

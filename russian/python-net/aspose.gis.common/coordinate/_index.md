@@ -1,5 +1,5 @@
 ---
-title: "Coordinate Класс"
+title: "Класс Coordinate"
 type: docs
 weight: 170
 url: /ru/python-net/aspose.gis.common/coordinate/

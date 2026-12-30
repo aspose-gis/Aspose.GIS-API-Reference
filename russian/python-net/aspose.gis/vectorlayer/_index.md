@@ -22,20 +22,20 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 | количество | int | r | Получает количество объектов в этом слое. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Получает [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/), который создал этот слой. |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | Получает тип геометрии для слоя. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Получает систему пространственной привязки этой последовательности объектов. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Получает систему пространственных координат этой последовательности объектов. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [add(feature)](#add_feature_1) | Добавляет новый объект в слой, если это поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
-| [add(feature, style)](#add_feature_style_2) | Добавляет новый объект с указанным стилем в слой, если это поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
-| [as_in_memory()](#as_in_memory__3) | Создаёт слой‑клон в формате InMemory. |
-| [construct_feature()](#construct_feature__4) | Создаёт (но не добавляет в слой) новый объект с атрибутами, соответствующими набору атрибутов этого слоя.<br/>            После завершения задания данных для объекта используйте [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) для добавления объекта в слой. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Преобразует слой в другой формат. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Преобразует слой в другой формат. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Преобразует слой в другой формат. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Преобразует слой в другой формат. |
-| [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в текущий. |
-| [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в текущий. |
+| [add(feature)](#add_feature_1) | Добавляет новый объект в слой, если поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
+| [add(feature, style)](#add_feature_style_2) | Добавляет новый объект с указанным стилем в слой, если поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
+| [as_in_memory()](#as_in_memory__3) | Создайте клон слоя в формате InMemory. |
+| [construct_feature()](#construct_feature__4) | Создаёт (но не добавляет в слой) новый объект с атрибутами, соответствующими коллекции атрибутов этого слоя.<br/>            После завершения задания данных для объекта используйте [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) для добавления объекта в слой. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Преобразовать слой в другой формат. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Преобразовать слой в другой формат. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Преобразовать слой в другой формат. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Преобразовать слой в другой формат. |
+| [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в этот. |
+| [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в этот. |
 | [create(path, driver)](#create_path_driver_11) | Создаёт слой и открывает его для добавления новых объектов. |
 | [create(path, driver)](#create_path_driver_12) | Создаёт слой и открывает его для добавления новых объектов. |
 | [create(path, driver, options)](#create_path_driver_options_13) | Создаёт слой и открывает его для добавления новых объектов. |
@@ -44,39 +44,39 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 | [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_16) | Создаёт слой и открывает его для добавления. |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | Создаёт слой и открывает его для добавления. |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_18) | Создаёт слой и открывает его для добавления. |
-| [get_extent()](#get_extent__19) | Получает пространственное ограничение этого слоя. |
+| [get_extent()](#get_extent__19) | Получает пространственный охват этого слоя. |
 | [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | Пересекает слой с текущим слоем по геометрии. |
 | [join(layer, options)](#join_layer_options_21) | Объединяет слой с текущим слоем. |
 | [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | Объединяет слой с текущим слоем по геометрии. |
-| [nearest_to(point)](#nearest_to_point_23) | Получает ближайший объект к указанной точке. |
-| [nearest_to(x, y)](#nearest_to_x_y_24) | Получает ближайший объект к указанной координате. |
-| [open(path, driver)](#open_path_driver_25) | Открывает слой для чтения. |
-| [open(path, driver)](#open_path_driver_26) | Открывает слой для чтения. |
-| [open(path, driver, options)](#open_path_driver_options_27) | Открывает слой для чтения. |
-| [open(path, driver, options)](#open_path_driver_options_28) | Открывает слой для чтения. |
-| [remove_at(index)](#remove_at_index_29) | Удаляет [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу. |
-| [replace_at(index, feature)](#replace_at_index_feature_30) | Заменяет [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу. |
+| [nearest_to(point)](#nearest_to_point_23) | Получает ближайший объект к заданной точке. |
+| [nearest_to(x, y)](#nearest_to_x_y_24) | Получает ближайший объект к заданной координате. |
+| [open(path, driver)](#open_path_driver_25) | Открыть слой для чтения. |
+| [open(path, driver)](#open_path_driver_26) | Открыть слой для чтения. |
+| [open(path, driver, options)](#open_path_driver_options_27) | Открыть слой для чтения. |
+| [open(path, driver, options)](#open_path_driver_options_28) | Открыть слой для чтения. |
+| [remove_at(index)](#remove_at_index_29) | Удалить [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу. |
+| [replace_at(index, feature)](#replace_at_index_feature_30) | Заменить [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_31) | Сохраняет последовательность объектов в слой. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_32) | Сохраняет последовательность объектов в слой. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_33) | Сохраняет последовательность объектов в слой. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_34) | Сохраняет последовательность объектов в слой. |
-| [split_to()](#split_to__35) | Разделяет объекты по типу геометрии. |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
-| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | Выбирает объекты, у которых значение атрибута равно указанному значению. |
-| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | Выбирает объекты, у которых значение атрибута больше указанного значения. |
-| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | Выбирает объекты, у которых значение атрибута больше или равно указанному значению. |
-| [where_intersects(extent)](#where_intersects_extent_43) | Фильтрует объекты на основе экстента. |
-| [where_intersects(geometry)](#where_intersects_geometry_44) | Фильтрует объекты на основе предоставленной геометрии. |
-| [where_intersects(sequence)](#where_intersects_sequence_45) | Фильтрует объекты на основе объединения всех геометрий в последовательности других объектов. |
-| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_46) | Выбирает объекты, у которых значение атрибута не равно предоставленному значению. |
+| [split_to()](#split_to__35) | Разделить объекты по типу геометрии. |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса. |
+| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | Выбирает объекты, у которых значение атрибута равно заданному значению. |
+| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | Выбирает объекты, у которых значение атрибута больше заданного значения. |
+| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | Выбирает объекты, у которых значение атрибута больше или равно заданному значению. |
+| [where_intersects(extent)](#where_intersects_extent_43) | Фильтрует объекты на основе охвата. |
+| [where_intersects(geometry)](#where_intersects_geometry_44) | Фильтрует объекты на основе заданной геометрии. |
+| [where_intersects(sequence)](#where_intersects_sequence_45) | Фильтрует объекты на основе объединения всех геометрий в другой последовательности объектов. |
+| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_46) | Выбирает объекты, у которых значение атрибута не равно заданному значению. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_47) | Выбирает объекты, у которых атрибут не равен null. |
 | [where_null(attribute_name)](#where_null_attribute_name_48) | Выбирает объекты, у которых атрибут равен null. |
-| [where_set(attribute_name)](#where_set_attribute_name_49) | Выбирает объекты, у которых атрибут установлен. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Выбирает объекты, у которых значение атрибута меньше предоставленного значения. |
-| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Выбирает объекты, у которых значение атрибута меньше или равно предоставленному значению. |
+| [where_set(attribute_name)](#where_set_attribute_name_49) | Выбирает объекты с установленным атрибутом. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Выбирает объекты, у которых значение атрибута меньше указанного значения. |
+| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Выбирает объекты, у которых значение атрибута меньше или равно указанному значению. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_52) | Выбирает объекты, у которых указанный атрибут не установлен. |
 
 
@@ -87,7 +87,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  add(feature) 
 ```
 
-Добавляет новый объект в слой, если это поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
+Добавляет новый объект в слой, если поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
 
 **Parameters:**
 
@@ -102,14 +102,14 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  add(feature, style) 
 ```
 
-Добавляет новый объект с указанным стилем в слой, если это поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
+Добавляет новый объект с указанным стилем в слой, если поддерживается [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | Объект для добавления. |
-| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | Стиль объекта. Используйте <see langword="null" /> для указания отсутствующего стиля. |
+| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | Стиль объекта. Используйте <see langword=\"null\" /> для указания отсутствующего стиля. |
 
 ### Method: as_in_memory() {#as_in_memory__3}
 
@@ -118,7 +118,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  as_in_memory() 
 ```
 
-Создаёт слой‑клон в формате InMemory.
+Создайте клон слоя в формате InMemory.
 
 **Returns**
 
@@ -134,7 +134,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  construct_feature() 
 ```
 
-Создаёт (но не добавляет в слой) новый объект с атрибутами, соответствующими набору атрибутов этого слоя.<br/>            После завершения задания данных для объекта используйте [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) для добавления объекта в слой.
+Создаёт (но не добавляет в слой) новый объект с атрибутами, соответствующими коллекции атрибутов этого слоя.<br/>            После завершения задания данных для объекта используйте [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) для добавления объекта в слой.
 
 **Returns**
 
@@ -150,15 +150,15 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Преобразует слой в другой формат.
+Преобразовать слой в другой формат.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| source_path | string | Путь к слою, который будет конвертирован. |
+| source_path | string | Путь к слою, который будет преобразован. |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для исходного слоя. |
-| destination_path | string | Путь к слою, который будет создан в результате конвертации. |
+| destination_path | string | Путь к слою, который будет создан в результате преобразования. |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для целевого слоя. |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_6}
@@ -168,15 +168,15 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Преобразует слой в другой формат.
+Преобразовать слой в другой формат.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет конвертирован. |
+| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет преобразован. |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для исходного слоя. |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет создан в результате конвертации. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет создан в результате преобразования. |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для целевого слоя. |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver, options)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_options_7}
@@ -186,17 +186,17 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Преобразует слой в другой формат.
+Преобразовать слой в другой формат.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| source_path | string | Путь к слою, который будет конвертирован. |
+| source_path | string | Путь к слою, который будет преобразован. |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для исходного слоя. |
-| destination_path | string | Путь к слою, который будет создан в результате конвертации. |
+| destination_path | string | Путь к слою, который будет создан в результате преобразования. |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для целевого слоя. |
-| options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | Параметры процедуры конвертации. |
+| options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | Параметры процедуры преобразования. |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver, options)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_options_8}
 
@@ -205,17 +205,17 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Преобразует слой в другой формат.
+Преобразовать слой в другой формат.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет конвертирован. |
+| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет преобразован. |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для исходного слоя. |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет создан в результате конвертации. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к слою, который будет создан в результате преобразования. |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Драйвер формата для целевого слоя. |
-| options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | Параметры процедуры конвертации. |
+| options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | Параметры процедуры преобразования. |
 
 ### Method: copy_attributes(features_sequence) {#copy_attributes_features_sequence_9}
 
@@ -224,7 +224,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  copy_attributes(features_sequence) 
 ```
 
-Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в текущий.
+Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в этот.
 
 **Parameters:**
 
@@ -239,7 +239,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  copy_attributes(features_sequence, converter) 
 ```
 
-Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в текущий.
+Копирует атрибуты другого [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) в этот.
 
 **Parameters:**
 
@@ -447,13 +447,13 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  get_extent() 
 ```
 
-Получает пространственное ограничение этого слоя.
+Получает пространственный охват этого слоя.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Пространственный экстент этого слоя. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Пространственное покрытие этого слоя. |
 
 
 ### Method: intersection_by_geometry(layer) {#intersection_by_geometry_layer_20}
@@ -475,7 +475,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Новый слой в результате пересечения двух слоёв. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Новый слой в результате пересечения двух слоев. |
 
 
 ### Method: join(layer, options) {#join_layer_options_21}
@@ -498,7 +498,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Новый слой в результате объединения двух слоёв. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Новый слой в результате объединения двух слоев. |
 
 
 ### Method: join_by_geometry(layer, options) {#join_by_geometry_layer_options_22}
@@ -521,7 +521,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Новый слой в результате объединения двух слоёв. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Новый слой в результате объединения двух слоев. |
 
 
 ### Method: nearest_to(point) {#nearest_to_point_23}
@@ -531,7 +531,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  nearest_to(point) 
 ```
 
-Получает ближайший объект к указанной точке.
+Получает ближайший объект к заданной точке.
 
 **Parameters:**
 
@@ -553,7 +553,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  nearest_to(x, y) 
 ```
 
-Получает ближайший объект к указанной координате.
+Получает ближайший объект к заданной координате.
 
 **Parameters:**
 
@@ -576,7 +576,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  open(path, driver) 
 ```
 
-Открывает слой для чтения.
+Открыть слой для чтения.
 
 **Parameters:**
 
@@ -599,7 +599,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  open(path, driver) 
 ```
 
-Открывает слой для чтения.
+Открыть слой для чтения.
 
 **Parameters:**
 
@@ -622,7 +622,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  open(path, driver, options) 
 ```
 
-Открывает слой для чтения.
+Открыть слой для чтения.
 
 **Parameters:**
 
@@ -646,7 +646,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  open(path, driver, options) 
 ```
 
-Открывает слой для чтения.
+Открыть слой для чтения.
 
 **Parameters:**
 
@@ -670,13 +670,13 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  remove_at(index) 
 ```
 
-Удаляет [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу.
+Удалить [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс объекта. |
+| index | int | Индекс объекта. |
 
 ### Method: replace_at(index, feature) {#replace_at_index_feature_30}
 
@@ -685,13 +685,13 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  replace_at(index, feature) 
 ```
 
-Заменяет [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу.
+Заменить [Feature](/psd/python-net/aspose.gis/feature/) по указанному индексу.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс объекта. |
+| index | int | Индекс объекта. |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | Объект для установки. |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_31}
@@ -767,13 +767,13 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  split_to() 
 ```
 
-Разделяет объекты по типу геометрии.
+Разделить объекты по типу геометрии.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Слои с одинаковым типом геометрии. |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Слои с тем же типом геометрии. |
 
 
 ### Method: use_attributes_index(index_path, attribute_name, force_rebuild) {#use_attributes_index_index_path_attribute_name_force_rebuild_36}
@@ -783,7 +783,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
+Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
 
 **Parameters:**
 
@@ -800,7 +800,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
+Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
 
 **Parameters:**
 
@@ -817,7 +817,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
+Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
 
 **Parameters:**
 
@@ -833,7 +833,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, сначала создаёт его. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
+Загружает пространственный индекс для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            и Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Если индекс не существует, создаёт его сначала. Используйте <paramref name="forceRebuild" /> для принудительного воссоздания индекса.
 
 **Parameters:**
 
@@ -849,14 +849,14 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута равно указанному значению.
+Выбирает объекты, у которых значение атрибута равно заданному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
@@ -872,14 +872,14 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_greater(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута больше указанного значения.
+Выбирает объекты, у которых значение атрибута больше заданного значения.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
@@ -895,14 +895,14 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_greater_or_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута больше или равно указанному значению.
+Выбирает объекты, у которых значение атрибута больше или равно заданному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
@@ -918,19 +918,19 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_intersects(extent) 
 ```
 
-Фильтрует объекты на основе экстента.
+Фильтрует объекты на основе охвата.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Фильтровать охват. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Границы фильтра. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие предоставленную геометрию. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие указанную геометрию. |
 
 
 ### Method: where_intersects(geometry) {#where_intersects_geometry_44}
@@ -940,19 +940,19 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_intersects(geometry) 
 ```
 
-Фильтрует объекты на основе предоставленной геометрии.
+Фильтрует объекты на основе заданной геометрии.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Фильтровать геометрию. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Геометрия фильтра. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие предоставленную геометрию. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие указанную геометрию. |
 
 
 ### Method: where_intersects(sequence) {#where_intersects_sequence_45}
@@ -962,7 +962,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_intersects(sequence) 
 ```
 
-Фильтрует объекты на основе объединения всех геометрий в последовательности других объектов.
+Фильтрует объекты на основе объединения всех геометрий в другой последовательности объектов.
 
 **Parameters:**
 
@@ -984,20 +984,20 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_not_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута не равно предоставленному значению.
+Выбирает объекты, у которых значение атрибута не равно заданному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, не равным предоставленному значению. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, у которых значение атрибута не равно указанному значению. |
 
 
 ### Method: where_not_null(attribute_name) {#where_not_null_attribute_name_47}
@@ -1019,7 +1019,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, не равным null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы с значением атрибута, не равным null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_48}
@@ -1041,7 +1041,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, равным null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы со значением атрибута, равным null. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_49}
@@ -1051,7 +1051,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_set(attribute_name) 
 ```
 
-Выбирает объекты, у которых атрибут установлен.
+Выбирает объекты с установленным атрибутом.
 
 **Parameters:**
 
@@ -1063,7 +1063,7 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты с установленным значением атрибута. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы с установленным значением атрибута. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_50}
@@ -1073,20 +1073,20 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_smaller(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута меньше предоставленного значения.
+Выбирает объекты, у которых значение атрибута меньше указанного значения.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, меньшим предоставленного значения. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы, у которых значение атрибута меньше указанного значения. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_51}
@@ -1096,20 +1096,20 @@ url: /ru/python-net/aspose.gis/vectorlayer/
  where_smaller_or_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута меньше или равно предоставленному значению.
+Выбирает объекты, у которых значение атрибута меньше или равно указанному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, меньшим или равным предоставленному значению. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы, у которых значение атрибута меньше или равно указанному значению. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_52}
@@ -1131,6 +1131,6 @@ url: /ru/python-net/aspose.gis/vectorlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты с неустановленным значением атрибута. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы с неустановленным значением атрибута. |
 
 

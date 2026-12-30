@@ -21,8 +21,8 @@ url: /ru/python-net/aspose.gis.spatialreferencing/axis/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Направление этой оси. |
-| is_east_west_axis | bool | r | Определяет, является ли направление оси Восток или Запад. |
-| is_north_south_axis | bool | r | Определяет, является ли направление оси Севером или Югом. |
+| is_east_west_axis | bool | r | Определяет, является ли направление оси Восточным или Западным. |
+| is_north_south_axis | bool | r | Определяет, является ли направление оси Северным или Южным. |
 | is_other_axis | bool | r | Определяет, является ли направление этой оси Другим. |
 | is_up_down_axis | bool | r | Определяет, является ли направление оси Вверх или Вниз. |
 | имя | string | r | Имя этой оси. |

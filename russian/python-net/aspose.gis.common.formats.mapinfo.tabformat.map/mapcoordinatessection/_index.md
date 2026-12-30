@@ -1,5 +1,5 @@
 ---
-title: "MapCoordinatesSection Класс"
+title: "Класс MapCoordinatesSection"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinatessection/

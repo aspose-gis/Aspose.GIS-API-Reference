@@ -17,28 +17,28 @@ url: /ru/python-net/aspose.gis/featuressequence/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Получает коллекцию пользовательских атрибутов для объектов в этом [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Получает систему пространственной привязки этой последовательности объектов. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Получает систему пространственных координат этой последовательности объектов. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [get_extent()](#get_extent__1) | Получает пространственное ограничение этого слоя. |
+| [get_extent()](#get_extent__1) | Получает пространственный охват этого слоя. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Сохраняет последовательность объектов в слой. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Сохраняет последовательность объектов в слой. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Сохраняет последовательность объектов в слой. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Сохраняет последовательность объектов в слой. |
-| [split_to()](#split_to__6) | Разделяет объекты по типу геометрии. |
-| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Выбирает объекты, у которых значение атрибута равно указанному значению. |
-| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Выбирает объекты, у которых значение атрибута больше указанного значения. |
-| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Выбирает объекты, у которых значение атрибута больше или равно указанному значению. |
-| [where_intersects(extent)](#where_intersects_extent_10) | Фильтрует объекты на основе экстента. |
-| [where_intersects(geometry)](#where_intersects_geometry_11) | Фильтрует объекты на основе предоставленной геометрии. |
-| [where_intersects(sequence)](#where_intersects_sequence_12) | Фильтрует объекты на основе объединения всех геометрий в последовательности других объектов. |
-| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Выбирает объекты, у которых значение атрибута не равно предоставленному значению. |
+| [split_to()](#split_to__6) | Разделить объекты по типу геометрии. |
+| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Выбирает объекты, у которых значение атрибута равно заданному значению. |
+| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Выбирает объекты, у которых значение атрибута больше заданного значения. |
+| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Выбирает объекты, у которых значение атрибута больше или равно заданному значению. |
+| [where_intersects(extent)](#where_intersects_extent_10) | Фильтрует объекты на основе охвата. |
+| [where_intersects(geometry)](#where_intersects_geometry_11) | Фильтрует объекты на основе заданной геометрии. |
+| [where_intersects(sequence)](#where_intersects_sequence_12) | Фильтрует объекты на основе объединения всех геометрий в другой последовательности объектов. |
+| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Выбирает объекты, у которых значение атрибута не равно заданному значению. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Выбирает объекты, у которых атрибут не равен null. |
 | [where_null(attribute_name)](#where_null_attribute_name_15) | Выбирает объекты, у которых атрибут равен null. |
-| [where_set(attribute_name)](#where_set_attribute_name_16) | Выбирает объекты, у которых атрибут установлен. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Выбирает объекты, у которых значение атрибута меньше предоставленного значения. |
-| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Выбирает объекты, у которых значение атрибута меньше или равно предоставленному значению. |
+| [where_set(attribute_name)](#where_set_attribute_name_16) | Выбирает объекты с установленным атрибутом. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Выбирает объекты, у которых значение атрибута меньше указанного значения. |
+| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Выбирает объекты, у которых значение атрибута меньше или равно указанному значению. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_19) | Выбирает объекты, у которых указанный атрибут не установлен. |
 
 
@@ -49,13 +49,13 @@ url: /ru/python-net/aspose.gis/featuressequence/
  get_extent() 
 ```
 
-Получает пространственное ограничение этого слоя.
+Получает пространственный охват этого слоя.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Пространственный экстент этого слоя. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Пространственное покрытие этого слоя. |
 
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_2}
@@ -131,13 +131,13 @@ url: /ru/python-net/aspose.gis/featuressequence/
  split_to() 
 ```
 
-Разделяет объекты по типу геометрии.
+Разделить объекты по типу геометрии.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Слои с одинаковым типом геометрии. |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Слои с тем же типом геометрии. |
 
 
 ### Method: where_equal(attribute_name, value) {#where_equal_attribute_name_value_7}
@@ -147,14 +147,14 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута равно указанному значению.
+Выбирает объекты, у которых значение атрибута равно заданному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
@@ -170,14 +170,14 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_greater(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута больше указанного значения.
+Выбирает объекты, у которых значение атрибута больше заданного значения.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
@@ -193,14 +193,14 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_greater_or_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута больше или равно указанному значению.
+Выбирает объекты, у которых значение атрибута больше или равно заданному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
@@ -216,19 +216,19 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_intersects(extent) 
 ```
 
-Фильтрует объекты на основе экстента.
+Фильтрует объекты на основе охвата.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Фильтровать охват. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Границы фильтра. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие предоставленную геометрию. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие указанную геометрию. |
 
 
 ### Method: where_intersects(geometry) {#where_intersects_geometry_11}
@@ -238,19 +238,19 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_intersects(geometry) 
 ```
 
-Фильтрует объекты на основе предоставленной геометрии.
+Фильтрует объекты на основе заданной геометрии.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Фильтровать геометрию. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Геометрия фильтра. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие предоставленную геометрию. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, пересекающие указанную геометрию. |
 
 
 ### Method: where_intersects(sequence) {#where_intersects_sequence_12}
@@ -260,7 +260,7 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_intersects(sequence) 
 ```
 
-Фильтрует объекты на основе объединения всех геометрий в последовательности других объектов.
+Фильтрует объекты на основе объединения всех геометрий в другой последовательности объектов.
 
 **Parameters:**
 
@@ -282,20 +282,20 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_not_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута не равно предоставленному значению.
+Выбирает объекты, у которых значение атрибута не равно заданному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, не равным предоставленному значению. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты, у которых значение атрибута не равно указанному значению. |
 
 
 ### Method: where_not_null(attribute_name) {#where_not_null_attribute_name_14}
@@ -317,7 +317,7 @@ url: /ru/python-net/aspose.gis/featuressequence/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, не равным null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы с значением атрибута, не равным null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_15}
@@ -339,7 +339,7 @@ url: /ru/python-net/aspose.gis/featuressequence/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, равным null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы со значением атрибута, равным null. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_16}
@@ -349,7 +349,7 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_set(attribute_name) 
 ```
 
-Выбирает объекты, у которых атрибут установлен.
+Выбирает объекты с установленным атрибутом.
 
 **Parameters:**
 
@@ -361,7 +361,7 @@ url: /ru/python-net/aspose.gis/featuressequence/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты с установленным значением атрибута. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы с установленным значением атрибута. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_17}
@@ -371,20 +371,20 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_smaller(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута меньше предоставленного значения.
+Выбирает объекты, у которых значение атрибута меньше указанного значения.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, меньшим предоставленного значения. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы, у которых значение атрибута меньше указанного значения. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_18}
@@ -394,20 +394,20 @@ url: /ru/python-net/aspose.gis/featuressequence/
  where_smaller_or_equal(attribute_name, value) 
 ```
 
-Выбирает объекты, у которых значение атрибута меньше или равно предоставленному значению.
+Выбирает объекты, у которых значение атрибута меньше или равно указанному значению.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | attribute_name | string | Атрибут для фильтрации. |
-| value | object | Значение для сравнения. |
+| значение | объект | Значение для сравнения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты со значением атрибута, меньшим или равным предоставленному значению. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы, у которых значение атрибута меньше или равно указанному значению. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_19}
@@ -429,6 +429,6 @@ url: /ru/python-net/aspose.gis/featuressequence/
 
 | Тип | Описание |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Объекты с неустановленным значением атрибута. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Элементы с неустановленным значением атрибута. |
 
 

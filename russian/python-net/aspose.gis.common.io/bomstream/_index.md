@@ -1,5 +1,5 @@
 ---
-title: "BomStream Класс"
+title: "Класс BomStream"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.common.io/bomstream/
@@ -36,5 +36,5 @@ url: /ru/python-net/aspose.gis.common.io/bomstream/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 

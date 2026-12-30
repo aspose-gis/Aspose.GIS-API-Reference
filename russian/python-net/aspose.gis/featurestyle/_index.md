@@ -18,6 +18,6 @@ url: /ru/python-net/aspose.gis/featurestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Возвращает экземпляр нулевого стиля. |
+| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Получает экземпляр нулевого стиля. |
 
 

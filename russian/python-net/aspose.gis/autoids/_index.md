@@ -1,5 +1,5 @@
 ---
-title: "AutoIds Перечисление"
+title: "Перечисление AutoIds"
 type: docs
 weight: 4430
 url: /ru/python-net/aspose.gis/autoids/
@@ -16,6 +16,6 @@ url: /ru/python-net/aspose.gis/autoids/
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| GUID | Генерировать GUID‑идентификаторы. |
-| NONE | Скрыть автоидентификаторы. |
+| GUID | Генерировать Guid‑идентификаторы. |
+| NONE | Скрыть авто‑идентификаторы. |
 | NUMBER | Увеличить числовые идентификаторы. |

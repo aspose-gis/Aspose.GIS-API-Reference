@@ -162,7 +162,7 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | имя | string |  |
-| ошибка | Строка |  |
+| error | Строка |  |
 
 **Returns**
 
@@ -185,7 +185,7 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | имя | string |  |
-| ошибка | Строка |  |
+| error | Строка |  |
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "Класс CompoundLabelPosition"
+title: "CompoundLabelPosition Класс"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.labeling.line/compoundlabelposition/

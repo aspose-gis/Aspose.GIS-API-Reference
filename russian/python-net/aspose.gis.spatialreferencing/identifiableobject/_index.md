@@ -1,5 +1,5 @@
 ---
-title: "IdentifiableObject Класс"
+title: "Класс IdentifiableObject"
 type: docs
 weight: 100
 url: /ru/python-net/aspose.gis.spatialreferencing/identifiableobject/
@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/identifiableobject/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором — вернуть его код. В противном случае — вернуть -1. |
+| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором, вернуть его код. В противном случае вернуть -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Идентификатор этого идентифицируемого объекта. |
 | имя | string | r | Имя этого объекта. |
 

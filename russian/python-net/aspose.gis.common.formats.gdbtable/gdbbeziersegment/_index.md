@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [GdbBezierSegment()](#GdbBezierSegment__1) | Создаёт новый экземпляр класса GdbBezierSegment |
+| [GdbBezierSegment()](#GdbBezierSegment__1) | Инициализирует новый экземпляр класса GdbBezierSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
  GdbBezierSegment() 
 ```
 
-Создаёт новый экземпляр класса GdbBezierSegment
+Инициализирует новый экземпляр класса GdbBezierSegment
 

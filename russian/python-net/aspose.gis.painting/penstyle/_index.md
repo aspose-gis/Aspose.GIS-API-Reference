@@ -1,5 +1,5 @@
 ---
-title: "Перечисление PenStyle"
+title: "PenStyle Перечисление"
 type: docs
 weight: 240
 url: /ru/python-net/aspose.gis.painting/penstyle/

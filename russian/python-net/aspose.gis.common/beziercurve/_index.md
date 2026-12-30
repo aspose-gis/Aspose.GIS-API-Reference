@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.common/beziercurve/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | Создаёт новый экземпляр класса BezierCurve |
+| [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | Инициализирует новый экземпляр класса BezierCurve |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -38,7 +38,7 @@ url: /ru/python-net/aspose.gis.common/beziercurve/
  BezierCurve(c0, c1, c2, c3) 
 ```
 
-Создаёт новый экземпляр класса BezierCurve
+Инициализирует новый экземпляр класса BezierCurve
 
 **Parameters:**
 

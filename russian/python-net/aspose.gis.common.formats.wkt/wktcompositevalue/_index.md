@@ -78,7 +78,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -100,7 +100,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 | expected_name | string |  |
 
 **Returns**
@@ -190,7 +190,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -228,7 +228,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -250,7 +250,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -272,7 +272,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 | default_value | int |  |
 
 **Returns**
@@ -295,7 +295,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -333,7 +333,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 | expected_name | string |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -357,7 +357,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
+| index | int |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -403,8 +403,8 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int |  |
-| output | float[] |  |
+| index | int |  |
+| вывод | float[] |  |
 
 **Returns**
 

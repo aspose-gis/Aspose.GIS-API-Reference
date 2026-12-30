@@ -1,5 +1,5 @@
 ---
-title: "BufferingReadStream Класс"
+title: "Класс BufferingReadStream"
 type: docs
 weight: 40
 url: /ru/python-net/aspose.gis.common.io/bufferingreadstream/
@@ -32,5 +32,5 @@ url: /ru/python-net/aspose.gis.common.io/bufferingreadstream/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 

@@ -18,10 +18,10 @@ url: /ru/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | Возвращает значение, указывающее, может ли данный драйвер создавать наборы данных. |
-| can_create_layers | bool | r | Возвращает значение, указывающее, может ли данный драйвер создавать векторные слои. |
-| can_open_datasets | bool | r | Возвращает значение, указывающее, может ли данный драйвер открывать наборы данных. |
-| can_open_layers | bool | r | Возвращает значение, указывающее, может ли данный драйвер открывать векторные слои. |
+| can_create_datasets | bool | r | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| can_create_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| can_open_datasets | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| can_open_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -29,17 +29,17 @@ url: /ru/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [create_dataset(path)](#create_dataset_path_2) | Создаёт набор данных. |
 | [create_dataset(path, options)](#create_dataset_path_options_3) | Создаёт набор данных. |
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Создаёт набор данных. |
-| [create_layer()](#create_layer__5) | Создаёт слой и открывает его для добавления новых объектов. |
+| [create_layer()](#create_layer__5) | Создает слой и открывает его для добавления новых объектов. |
 | [create_layer(features_sequence)](#create_layer_features_sequence_6) | Создаёт слой из последовательности объектов и открывает его для добавления новых объектов. |
 | [create_layer(path)](#create_layer_path_7) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path)](#create_layer_path_8) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path, options)](#create_layer_path_options_9) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path, options)](#create_layer_path_options_10) | Создаёт слой и открывает его для добавления. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Создаёт слой и открывает его для добавления новых объектов. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Создаёт слой и открывает его для добавления новых объектов. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Создает слой и открывает его для добавления новых объектов. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Создает слой и открывает его для добавления новых объектов. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_13) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | Создаёт слой и открывает его для добавления. |
-| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_15) | Создаёт слой и открывает его для добавления новых объектов. |
+| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_15) | Создает слой и открывает его для добавления новых объектов. |
 | [edit_layer(path, options)](#edit_layer_path_options_16) | Открывает слой для редактирования. |
 | [edit_layer(path, options)](#edit_layer_path_options_17) | Открывает слой для редактирования. |
 | [open_dataset(path)](#open_dataset_path_18) | Открывает набор данных. |
@@ -150,7 +150,7 @@ url: /ru/python-net/aspose.gis.formats.inmemory/inmemorydriver/
  create_layer() 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Returns**
 
@@ -278,7 +278,7 @@ url: /ru/python-net/aspose.gis.formats.inmemory/inmemorydriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Parameters:**
 
@@ -302,7 +302,7 @@ url: /ru/python-net/aspose.gis.formats.inmemory/inmemorydriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Parameters:**
 
@@ -372,7 +372,7 @@ url: /ru/python-net/aspose.gis.formats.inmemory/inmemorydriver/
  create_layer(spatial_reference_system) 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Parameters:**
 

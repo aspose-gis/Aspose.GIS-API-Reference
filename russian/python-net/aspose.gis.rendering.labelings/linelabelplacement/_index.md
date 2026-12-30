@@ -23,13 +23,13 @@ url: /ru/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Указывает, как метка выравнивается по линейному пути. По умолчанию используется [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
-| max_angle_delta | double | r/w | При использовании с [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) задаёт максимальный угол в градусах между двумя<br/>            последовательными символами в изогнутой метке. По умолчанию 25. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Смещение от линейного пути.<br/>            Положительные значения смещают влево от линии, отрицательные — вправо. По умолчанию 0. |
+| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Указывает, как метка выравнивается по линейному пути. По умолчанию — [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
+| max_angle_delta | double | r/w | При использовании с [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) задаёт максимальный угол в градусах между двумя<br/>            последовательными символами в изогнутой метке. По умолчанию — 25. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Смещение от линейного пути.<br/>            Положительные значения смещают влево от линии, отрицательные — вправо. По умолчанию — 0. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создаёт клон этого экземпляра. |
+| [clone()](#clone__1) | Клонирует этот экземпляр. |
 
 
 ### Constructor: LineLabelPlacement() {#LineLabelPlacement__1}
@@ -63,7 +63,7 @@ url: /ru/python-net/aspose.gis.rendering.labelings/linelabelplacement/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 

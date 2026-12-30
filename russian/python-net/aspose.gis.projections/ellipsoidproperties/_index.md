@@ -1,5 +1,5 @@
 ---
-title: "Класс EllipsoidProperties"
+title: "EllipsoidProperties Класс"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.projections/ellipsoidproperties/
@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.projections/ellipsoidproperties/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | Инициализирует новый экземпляр класса EllipsoidProperties |
+| [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | Инициализирует новый экземпляр EllipsoidProperties класса |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ru/python-net/aspose.gis.projections/ellipsoidproperties/
  EllipsoidProperties(semi_major_axis, inverse_flattening) 
 ```
 
-Инициализирует новый экземпляр класса EllipsoidProperties
+Инициализирует новый экземпляр EllipsoidProperties класса
 
 **Parameters:**
 

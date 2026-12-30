@@ -23,21 +23,21 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/simplefill/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| fill_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность для заполнения. |
-| fill_style | [FillStyle](/psd/python-net/aspose.gis.rendering/fillstyle) | r/w | Указывает стиль заполнения. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает горизонтальное смещение от расположения точки до отрисованной формы. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
-| stroke_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность, задаваемые линии. |
+| fill_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность для заливки. |
+| fill_style | [FillStyle](/psd/python-net/aspose.gis.rendering/fillstyle) | r/w | Указывает стиль заливки. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает горизонтальное смещение от положения точки до отрисованной формы. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
+| stroke_color | System.Drawing.Color | r/w | Указывает цвет и прозрачность линии. |
 | stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает расстояние от начала линии до начала шаблона штриха. |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Указывает массив расстояний, определяющий длину чередующихся тире и пробелов<br/>            в пунктирных линиях. |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Определяет, как линии отображаются при пересечении отрезков. |
-| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Указывает, как должны быть нарисованы линии символа. |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Указывает массив расстояний, определяющий длину чередующихся штрихов и пробелов<br/>            в пунктирных линиях. |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Определяет, как линии отрисовываются на пересечении отрезков. |
+| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Указывает, как должны быть нарисованы символические линии. |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает ширину линии. |
 | vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает вертикальное смещение от положения полигона до отрисованной формы. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создаёт клон этого экземпляра. |
+| [clone()](#clone__1) | Клонирует этот экземпляр. |
 
 
 ### Constructor: SimpleFill() {#SimpleFill__1}
@@ -62,7 +62,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/simplefill/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| other | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill) | Другой [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) для копирования данных. |
+| other | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill) | Другой [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) для копирования данных из него. |
 
 ### Method: clone() {#clone__1}
 
@@ -71,7 +71,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/simplefill/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 

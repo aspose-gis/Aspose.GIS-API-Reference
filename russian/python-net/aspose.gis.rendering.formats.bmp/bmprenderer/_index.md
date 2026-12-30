@@ -1,5 +1,5 @@
 ---
-title: "BmpRenderer Класс"
+title: "Класс BmpRenderer"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/

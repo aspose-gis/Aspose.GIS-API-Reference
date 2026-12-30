@@ -1,5 +1,5 @@
 ---
-title: "Класс MapLayerOptions"
+title: "MapLayerOptions Класс"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
@@ -20,7 +20,7 @@ url: /ru/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Подписи элементов. По умолчанию null. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Подпись объектов. По умолчанию null. |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Векторный слой. |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Указывает значение пространственной привязки слоя. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Векторный символизатор. |

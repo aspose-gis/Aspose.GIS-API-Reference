@@ -23,15 +23,15 @@ url: /ru/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Указывает, какая сторона метки будет выровнена по горизонтали относительно местоположения точки. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает горизонтальное смещение от местоположения точки до опорной точки метки. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Указывает, какая сторона метки будет выровнена по горизонтали относительно положения точки. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает горизонтальное смещение от положения точки до точки привязки метки. |
 | вращение | double | r/w | Указывает вращение метки в градусах. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Указывает, какая сторона метки будет выровнена по вертикали относительно местоположения точки. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает вертикальное смещение от местоположения точки до опорной точки метки. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Указывает, какая сторона метки будет выровнена по вертикали относительно положения точки. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает вертикальное смещение от положения точки до точки привязки метки. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создаёт клон этого экземпляра. |
+| [clone()](#clone__1) | Клонирует этот экземпляр. |
 
 
 ### Constructor: PointLabelPlacement() {#PointLabelPlacement__1}
@@ -65,7 +65,7 @@ url: /ru/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 

@@ -12,4 +12,4 @@ url: /ru/python-net/aspose.gis.formats.mapinfotab/
 | **Класс** | **Описание** |
 | :- | :- |
 | [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | Драйвер для формата MapInfo Tab. |
-| [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | Опции, специфичные для драйвера, для формата MapInfo Tab. |
+| [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | Опции, специфичные для драйвера формата MapInfo Tab. |

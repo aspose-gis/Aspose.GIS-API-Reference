@@ -20,7 +20,7 @@ url: /ru/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| level | int | r/w | Уровень масштабирования для загрузки тайлов. По умолчанию 3. |
+| level | int | r/w | Уровень масштабирования для загрузки плиток. По умолчанию 3. |
 | url | string | r/w | URL или путь к файлу. |
 
 

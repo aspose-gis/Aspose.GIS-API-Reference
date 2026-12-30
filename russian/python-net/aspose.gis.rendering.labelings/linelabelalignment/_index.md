@@ -5,7 +5,7 @@ weight: 100
 url: /ru/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 
-Указывает, как метка выравнивается по линии.
+Указывает, как метка выравнивается относительно линии.
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 

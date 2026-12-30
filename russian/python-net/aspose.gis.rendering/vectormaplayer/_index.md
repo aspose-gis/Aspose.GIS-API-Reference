@@ -31,7 +31,7 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | Последовательность объектов, представляемая этим <c>VectorMapLayer</c>. |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Указывает параметры искажения (warp) слоя карты. |
 | opacity | double | r/w | Непрозрачность слоя. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Символизатор, используемый для отрисовки объектов слоя. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Символизатор, используемый для рендеринга объектов слоя. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -69,7 +69,7 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Последовательность объектов. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для рендеринга слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) {#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3}
 
@@ -85,9 +85,9 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Последовательность объектов. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Подпись, используемая для маркировки объектов в слое. Если <see langword=\"null\" />, будет использовано [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) по умолчанию. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Указывает значение для исходной пространственной привязки (слой\\последовательность), если оно отсутствует. По умолчанию будет использовано null. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для рендеринга слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Разметка, используемая для маркировки объектов в слое. Если <see langword=\"null\" />, будет использована [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) по умолчанию. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Указывает значение для исходной пространственной ссылки (layer\\sequence), если оно отсутствует. По умолчанию будет использовано null. |
 
 ### Constructor: VectorMapLayer(layer, keep_open) {#VectorMapLayer_layer_keep_open_4}
 
@@ -103,7 +103,7 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Векторный слой. |
-| keep_open | bool | <see langword="true" /> чтобы оставить слой открытым после освобождения объекта [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); в противном случае <see langword="false" />. |
+| keep_open | bool | <see langword=\"true\" /> — оставить слой открытым после того, как объект [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) будет освобожден; в противном случае, <see langword=\"false\" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, keep_open) {#VectorMapLayer_layer_symbolizer_keep_open_5}
 
@@ -119,8 +119,8 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Векторный слой. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
-| keep_open | bool | <see langword="true" /> чтобы оставить слой открытым после освобождения объекта [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); в противном случае <see langword="false" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для рендеринга слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
+| keep_open | bool | <see langword=\"true\" /> — оставить слой открытым после того, как объект [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) будет освобожден; в противном случае, <see langword=\"false\" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6}
 
@@ -136,10 +136,10 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Векторный слой. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Подпись, используемая для маркировки объектов в слое. Если <see langword=\"null\" />, будет использовано [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) по умолчанию. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Указывает значение для исходной пространственной привязки (слой\\последовательность), если оно отсутствует. По умолчанию будет использовано null. |
-| keep_open | bool | <see langword="true" /> чтобы оставить слой открытым после освобождения объекта [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); в противном случае <see langword="false" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для рендеринга слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Разметка, используемая для маркировки объектов в слое. Если <see langword=\"null\" />, будет использована [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) по умолчанию. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Указывает значение для исходной пространственной ссылки (layer\\sequence), если оно отсутствует. По умолчанию будет использовано null. |
+| keep_open | bool | <see langword=\"true\" /> — оставить слой открытым после того, как объект [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) будет освобожден; в противном случае, <see langword=\"false\" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_keep_open_7}
 
@@ -155,9 +155,9 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Векторный слой. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Подпись, используемая для маркировки объектов в слое. Если <see langword=\"null\" />, будет использовано [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) по умолчанию. |
-| keep_open | bool | <see langword="true" /> чтобы оставить слой открытым после освобождения объекта [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); в противном случае <see langword="false" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор, используемый для рендеринга слоя. Если <see langword=\"null\" />, будет использован символизатор по умолчанию. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Разметка, используемая для маркировки объектов в слое. Если <see langword=\"null\" />, будет использована [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) по умолчанию. |
+| keep_open | bool | <see langword=\"true\" /> — оставить слой открытым после того, как объект [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) будет освобожден; в противном случае, <see langword=\"false\" />. |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_1}
 
@@ -204,6 +204,6 @@ url: /ru/python-net/aspose.gis.rendering/vectormaplayer/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| sld | string | Описание стилизованного слоя. |
+| sld | string | Styled Layer Descriptor. |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Параметры импорта. |
 

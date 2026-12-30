@@ -25,4 +25,4 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo/columntype/
 | LARGE_INTEGER |  |
 | LOGICAL |  |
 | SMALL_INTEGER |  |
-| TIME |  |
+| ВРЕМЯ |  |

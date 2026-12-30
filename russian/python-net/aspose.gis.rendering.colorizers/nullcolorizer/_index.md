@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Возвращает экземпляр <c>NullColorizer</c>. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Класс [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым он применяется. |
+| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Получает экземпляр <c>NullColorizer</c>. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Эта [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым она применяется. |
 
 

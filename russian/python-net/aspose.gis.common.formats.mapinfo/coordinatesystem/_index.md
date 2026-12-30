@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [CoordinateSystem()](#CoordinateSystem__1) | Создаёт новый экземпляр класса CoordinateSystem |
+| [CoordinateSystem()](#CoordinateSystem__1) | Инициализирует новый экземпляр класса CoordinateSystem |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
  CoordinateSystem() 
 ```
 
-Создаёт новый экземпляр класса CoordinateSystem
+Инициализирует новый экземпляр класса CoordinateSystem
 

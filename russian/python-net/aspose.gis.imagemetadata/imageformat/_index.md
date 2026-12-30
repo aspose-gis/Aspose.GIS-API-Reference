@@ -16,12 +16,12 @@ url: /ru/python-net/aspose.gis.imagemetadata/imageformat/
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| BMP | Формат изображения Bmp |
-| EMF | Формат изображения Emf |
-| EXIF | Формат изображения Exif |
-| GIF | Формат изображения Gif |
-| ICON | Формат изображения Icon |
-| JPEG | Формат изображения Jpeg |
+| BMP | Bmp формат изображения |
+| EMF | Emf формат изображения |
+| EXIF | Exif формат изображения |
+| GIF | Gif формат изображения |
+| ICON | Icon формат изображения |
+| JPEG | Jpeg формат изображения |
 | MEMORY_BMP | Формат изображения MemoryBmp |
 | PNG | Формат изображения Png |
 | TIFF | Формат изображения Tiff |

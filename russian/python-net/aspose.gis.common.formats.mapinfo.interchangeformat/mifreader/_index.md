@@ -1,5 +1,5 @@
 ---
-title: "MifReader Класс"
+title: "Класс MifReader"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreader/

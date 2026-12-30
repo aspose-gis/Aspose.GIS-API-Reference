@@ -22,7 +22,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Единица измерения. |
-| value | double | r | Число, указывающее длину измерения. |
+| значение | double | r | Число, указывающее длину измерения. |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Измерение нулевой длины. |
 ## **Methods**
 | **Name** | **Описание** |
@@ -57,7 +57,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Число, указывающее длину измерения. |
+| значение | double | Число, указывающее длину измерения. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Единица измерения. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -73,7 +73,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Количество дюймов. |
+| значение | double | Количество дюймов. |
 
 **Returns**
 
@@ -95,7 +95,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Количество единиц. |
+| значение | double | Количество единиц. |
 
 **Returns**
 
@@ -117,7 +117,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Количество метров. |
+| значение | double | Количество метров. |
 
 **Returns**
 
@@ -139,7 +139,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Количество миллиметров. |
+| значение | double | Количество миллиметров. |
 
 **Returns**
 
@@ -161,7 +161,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Количество пикселей. |
+| значение | double | Количество пикселей. |
 
 **Returns**
 
@@ -183,7 +183,7 @@ url: /ru/python-net/aspose.gis.rendering/measurement/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Количество точек. |
+| значение | double | Количество пунктов. |
 
 **Returns**
 

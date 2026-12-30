@@ -17,15 +17,15 @@ url: /ru/python-net/aspose.gis.geotools/geometryoperations/
 | **Name** | **Описание** |
 | :- | :- |
 | [build_centerline(polygon)](#build_centerline_polygon_1) | Построить диаграмму центральной линии для полигона |
-| [build_centerline(sites)](#build_centerline_sites_2) | Построить диаграмму центральной линии для набора точек (узлов) |
-| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Замыкает геометрические сегменты в кольцах при необходимости. |
+| [build_centerline(sites)](#build_centerline_sites_2) | Построить диаграмму центральной линии для коллекции точек (узлов) |
+| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Замыкает геометрические сегменты в кольцах, если это необходимо. |
 | [create_midpoints(geometry)](#create_midpoints_geometry_4) | Создать средние точки, добавив новую точку посередине к каждому сегменту. |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Удалить точки, которые находятся слишком близко друг к другу. |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Извлечь коллекцию геометрий из слоя |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Извлечь коллекцию геометрии из слоя |
 | [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Получить длину центральной линии |
 | [get_centerline_length(sites)](#get_centerline_length_sites_8) | Получить длину центральной линии |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Построить диаграмму "Вороного" для набора точек (узлов) |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Упорядочить коллекцию геометрий по типу в четыре коллекции (точка, линия, полигон и другие типы) |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Построить диаграмму "Voronoi" для коллекции точек (узлов) |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Упорядочить коллекцию геометрии по типу в четыре коллекции (точка, линия, полигон и другой тип) |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Удалить точки, лежащие на одном сегменте. |
 
 
@@ -58,7 +58,7 @@ url: /ru/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(sites) 
 ```
 
-Построить диаграмму центральной линии для набора точек (узлов)
+Построить диаграмму центральной линии для коллекции точек (узлов)
 
 **Parameters:**
 
@@ -80,7 +80,7 @@ url: /ru/python-net/aspose.gis.geotools/geometryoperations/
  close_linear_ring(geometry) 
 ```
 
-Замыкает геометрические сегменты в кольцах при необходимости.
+Замыкает геометрические сегменты в кольцах, если это необходимо.
 
 **Parameters:**
 
@@ -147,7 +147,7 @@ url: /ru/python-net/aspose.gis.geotools/geometryoperations/
  extract_geometry_collection(layer) 
 ```
 
-Извлечь коллекцию геометрий из слоя
+Извлечь коллекцию геометрии из слоя
 
 **Parameters:**
 
@@ -213,7 +213,7 @@ url: /ru/python-net/aspose.gis.geotools/geometryoperations/
  make_voronoi_graph(sites) 
 ```
 
-Построить диаграмму "Вороного" для набора точек (узлов)
+Построить диаграмму "Voronoi" для коллекции точек (узлов)
 
 **Parameters:**
 
@@ -235,7 +235,7 @@ url: /ru/python-net/aspose.gis.geotools/geometryoperations/
  order_geometry_collection(geometry) 
 ```
 
-Упорядочить коллекцию геометрий по типу в четыре коллекции (точка, линия, полигон и другие типы)
+Упорядочить коллекцию геометрии по типу в четыре коллекции (точка, линия, полигон и другой тип)
 
 **Parameters:**
 

@@ -12,4 +12,4 @@ url: /ru/python-net/aspose.gis.formats.esrijson/
 | **Класс** | **Описание** |
 | :- | :- |
 | [EsriJsonDriver](/psd/python-net/aspose.gis.formats.esrijson/esrijsondriver/) | Драйвер для формата EsriJson. |
-| [EsriJsonOptions](/psd/python-net/aspose.gis.formats.esrijson/esrijsonoptions/) | Опции драйвера для формата EsriJson. |
+| [EsriJsonOptions](/psd/python-net/aspose.gis.formats.esrijson/esrijsonoptions/) | Опции, специфичные для драйвера формата EsriJson. |

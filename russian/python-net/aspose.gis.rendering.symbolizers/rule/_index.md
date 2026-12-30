@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/rule/
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | Возвращает значение, указывающее, является ли это правило "else-rule". |
 | is_filter_rule | bool | r | Возвращает значение, указывающее, является ли это правило "filter-rule". |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Символизатор, применяемый к объекту. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Symbolizer, применяемый к объекту. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -38,7 +38,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/rule/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Символизатор для применения. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Symbolizer для применения. |
 
 **Returns**
 

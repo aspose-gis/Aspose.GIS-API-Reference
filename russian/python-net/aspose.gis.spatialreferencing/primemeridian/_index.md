@@ -22,7 +22,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/primemeridian/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором — вернуть его код. В противном случае — вернуть -1. |
+| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором, вернуть его код. В противном случае вернуть -1. |
 | greenwich [static] | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Гринвичский меридиан. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Идентификатор этого идентифицируемого объекта. |
 | долгота | double | r | Расстояние от гринвичского меридиана до главного меридиана в градусах. |

@@ -23,7 +23,7 @@ url: /ru/python-net/aspose.gis.epsg/geographiccrsentry/
 | datum_code | int | r |  |
 | устаревший | bool | r |  |
 | имя | string | r |  |
-| трехмерный | bool | r |  |
+| three_dimensional | bool | r |  |
 | to_wgs_84_entry_index | int | r |  |
 | unit_code | int | r |  |
 ## **Methods**
@@ -58,7 +58,7 @@ url: /ru/python-net/aspose.gis.epsg/geographiccrsentry/
 | to_wgs_84_entry_index | int |  |
 | datum_code | int |  |
 | unit_code | int |  |
-| трехмерный | bool |  |
+| three_dimensional | bool |  |
 | устаревший | bool |  |
 
 **Returns**

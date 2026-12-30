@@ -16,11 +16,11 @@ url: /ru/python-net/aspose.gis.common/ellipticarc/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [EllipticArc()](#EllipticArc__1) | Создаёт новый экземпляр класса EllipticArc |
+| [EllipticArc()](#EllipticArc__1) | Инициализирует новый экземпляр класса EllipticArc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| по часовой стрелке | bool | r |  |
+| clockwise | bool | r |  |
 | ellipse | [Ellipse](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse) | r |    |
 | end_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | start_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -37,5 +37,5 @@ url: /ru/python-net/aspose.gis.common/ellipticarc/
  EllipticArc() 
 ```
 
-Создаёт новый экземпляр класса EllipticArc
+Инициализирует новый экземпляр класса EllipticArc
 

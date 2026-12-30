@@ -1,5 +1,5 @@
 ---
-title: "Класс WktTokenizer"
+title: "WktTokenizer Класс"
 type: docs
 weight: 70
 url: /ru/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [WktTokenizer(text)](#WktTokenizer_text_1) | Инициализирует новый экземпляр класса WktTokenizer |
+| [WktTokenizer(text)](#WktTokenizer_text_1) | Создаёт новый экземпляр класса WktTokenizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
  WktTokenizer(text) 
 ```
 
-Инициализирует новый экземпляр класса WktTokenizer
+Создаёт новый экземпляр класса WktTokenizer
 
 **Parameters:**
 

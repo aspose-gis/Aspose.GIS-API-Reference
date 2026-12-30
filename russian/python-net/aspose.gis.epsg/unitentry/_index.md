@@ -21,7 +21,7 @@ url: /ru/python-net/aspose.gis.epsg/unitentry/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| коэффициент | double | r |  |
+| factor | double | r |  |
 | имя | string | r |  |
 ## **Methods**
 | **Name** | **Описание** |
@@ -52,7 +52,7 @@ url: /ru/python-net/aspose.gis.epsg/unitentry/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | имя | string |  |
-| коэффициент | double |  |
+| factor | double |  |
 
 ### Method: create(name, factor)  [static] {#create_name_factor_1}
 
@@ -68,7 +68,7 @@ url: /ru/python-net/aspose.gis.epsg/unitentry/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | имя | string |  |
-| коэффициент | double |  |
+| factor | double |  |
 
 **Returns**
 

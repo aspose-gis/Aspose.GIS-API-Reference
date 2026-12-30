@@ -35,7 +35,7 @@ url: /ru/python-net/aspose.gis/metered/
 
 | Тип | Описание |
 | :- | :- |
-| десятичный | количество потребления |
+| decimal | количество потребления |
 
 
 ### Method: get_consumption_quantity()  [static] {#get_consumption_quantity__2}
@@ -51,7 +51,7 @@ url: /ru/python-net/aspose.gis/metered/
 
 | Тип | Описание |
 | :- | :- |
-| десятичный | количество потребления |
+| decimal | количество потребления |
 
 
 ### Method: set_metered_key(public_key, private_key)  [static] {#set_metered_key_public_key_private_key_3}

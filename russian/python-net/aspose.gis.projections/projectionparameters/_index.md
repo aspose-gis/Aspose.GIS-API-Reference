@@ -1,5 +1,5 @@
 ---
-title: "Класс ProjectionParameters"
+title: "ProjectionParameters Класс"
 type: docs
 weight: 40
 url: /ru/python-net/aspose.gis.projections/projectionparameters/
@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.projections/projectionparameters/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [ProjectionParameters()](#ProjectionParameters__1) | Инициализирует новый экземпляр класса ProjectionParameters |
+| [ProjectionParameters()](#ProjectionParameters__1) | Инициализирует новый экземпляр ProjectionParameters класса |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -41,5 +41,5 @@ url: /ru/python-net/aspose.gis.projections/projectionparameters/
  ProjectionParameters() 
 ```
 
-Инициализирует новый экземпляр класса ProjectionParameters
+Инициализирует новый экземпляр ProjectionParameters класса
 

@@ -18,10 +18,10 @@ url: /ru/python-net/aspose.gis.formats.filegdb/filegdbdriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | Возвращает значение, указывающее, может ли данный драйвер создавать наборы данных. |
-| can_create_layers | bool | r | Возвращает значение, указывающее, может ли данный драйвер создавать векторные слои. |
-| can_open_datasets | bool | r | Возвращает значение, указывающее, может ли данный драйвер открывать наборы данных. |
-| can_open_layers | bool | r | Возвращает значение, указывающее, может ли данный драйвер открывать векторные слои. |
+| can_create_datasets | bool | r | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| can_create_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| can_open_datasets | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| can_open_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -33,9 +33,9 @@ url: /ru/python-net/aspose.gis.formats.filegdb/filegdbdriver/
 | [create_dataset(path, options)](#create_dataset_path_options_6) | Создаёт набор данных. |
 | [create_layer(path)](#create_layer_path_7) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path)](#create_layer_path_8) | Создаёт слой и открывает его для добавления. |
-| [create_layer(path, options)](#create_layer_path_options_9) | Создаёт слой и открывает его для добавления новых объектов. |
-| [create_layer(path, options)](#create_layer_path_options_10) | Создаёт слой и открывает его для добавления новых объектов. |
-| [create_layer(path, options)](#create_layer_path_options_11) | Создаёт слой и открывает его для добавления новых объектов. |
+| [create_layer(path, options)](#create_layer_path_options_9) | Создает слой и открывает его для добавления новых объектов. |
+| [create_layer(path, options)](#create_layer_path_options_10) | Создает слой и открывает его для добавления новых объектов. |
+| [create_layer(path, options)](#create_layer_path_options_11) | Создает слой и открывает его для добавления новых объектов. |
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | Создаёт слой и открывает его для добавления. |
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_14) | Создаёт слой и открывает его для добавления. |
@@ -246,7 +246,7 @@ url: /ru/python-net/aspose.gis.formats.filegdb/filegdbdriver/
  create_layer(path, options) 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Parameters:**
 
@@ -269,7 +269,7 @@ url: /ru/python-net/aspose.gis.formats.filegdb/filegdbdriver/
  create_layer(path, options) 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Parameters:**
 
@@ -292,7 +292,7 @@ url: /ru/python-net/aspose.gis.formats.filegdb/filegdbdriver/
  create_layer(path, options) 
 ```
 
-Создаёт слой и открывает его для добавления новых объектов.
+Создает слой и открывает его для добавления новых объектов.
 
 **Parameters:**
 

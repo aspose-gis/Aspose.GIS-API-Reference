@@ -17,7 +17,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagedata/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | artist | string | r | Тег EXIF Artist |
-| описание | string | r | Тег EXIF ImageDescription |
+| description | string | r | Тег EXIF ImageDescription |
 | geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | Теги EXIF GPSLatitude, GPSLongitude |
 | image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | Теги EXIF ImageWidth и ImageHeight |
 | modify_date | datetime | r | Тег EXIF ModifyDate (DataTime) |

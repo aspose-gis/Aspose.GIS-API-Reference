@@ -42,5 +42,5 @@ url: /ru/python-net/aspose.gis.common.formats.xml/xmlindex2/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 

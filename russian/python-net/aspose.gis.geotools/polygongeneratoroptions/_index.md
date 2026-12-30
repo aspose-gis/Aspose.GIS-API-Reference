@@ -53,6 +53,6 @@ url: /ru/python-net/aspose.gis.geotools/polygongeneratoroptions/
 
 | Тип | Описание |
 | :- | :- |
-| [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Клонировать объект друг в друга [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
+| [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Клонировать объект в другой [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 
 

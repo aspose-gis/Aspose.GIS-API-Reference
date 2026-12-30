@@ -1,5 +1,5 @@
 ---
-title: "SqlServerDriver Класс"
+title: "Класс SqlServerDriver"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/

@@ -1,5 +1,5 @@
 ---
-title: "KmlBalloonStyle Класс"
+title: "Класс KmlBalloonStyle"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
@@ -22,7 +22,7 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Указывает цвет фона графического элемента. Значение по умолчанию — . |
 | display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Управляет тем, отображается ли баллон или скрыт. Значение по умолчанию — [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | r/w | Указывает текст, отображаемый в баллоне. Значение по умолчанию — <see langword=\"null\" />. |
+| text | string | r/w | Указывает текст, отображаемый в баллоне. Значение по умолчанию — <see langword="null" />. |
 | text_color | System.Drawing.Color | r/w | Указывает цвет переднего плана текста. Значение по умолчанию — . |
 
 

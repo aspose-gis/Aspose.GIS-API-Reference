@@ -1,5 +1,5 @@
 ---
-title: "Класс KmlLodSettings"
+title: "KmlLodSettings Класс"
 type: docs
 weight: 50
 url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
@@ -23,10 +23,10 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 | max_lod_pixels | int | r/w | MaxLodPixels узла 'Lod'. |
 | min_fade_extent | int | r/w | MinFadeExtent узла 'Lod'. |
 | min_lod_pixels | int | r/w | MinLodPixels узла 'Lod'. |
-| name_without_prefix | string | r | Получает имя без префикса. |
+| name_without_prefix | string | r | Возвращает имя без префикса. |
 | node_name | string | r/w | Получает или задает имя. |
 | node_value | string | r/w | Получает или задает значение. |
-| префикс | string | r | Получает префикс. |
+| префикс | string | r | Возвращает префикс. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -34,10 +34,10 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 | [as_bool()](#as_bool__2) | Возвращает значение, приведённое к типу bool |
 | [as_double()](#as_double__3) | Возвращает значение, приведённое к типу double. |
 | [as_int()](#as_int__4) | Возвращает значение, приведённое к типу int. |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Находит XML-узлы по имени |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Получает узел по имени. Обратите внимание, этот метод вернёт первый найденный Node.<br/>            Не имеет значения, на каком уровне он будет найден |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Находит XML‑узлы по имени |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Получает узел по имени. Обратите внимание, этот метод вернёт первый найденный Node.<br/>            Не имеет значения, на каком уровне он будет найден. |
 | [get_node_content()](#get_node_content__7) | Получает содержимое узла. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Получает все узлы с указанным именем. <br/>            Не имеет значения, на каком уровне они будут найдены |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Получает все узлы с указанным именем. <br/>            Не имеет значения, на каком уровне они будут найдены. |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -68,7 +68,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 
 | Тип | Описание |
 | :- | :- |
-| bool | Логическое значение узла |
+| bool | Логическое значение bool узла |
 
 
 ### Method: as_double() {#as_double__3}
@@ -84,7 +84,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 
 | Тип | Описание |
 | :- | :- |
-| double | Дробное значение узла |
+| double | Значение double узла |
 
 
 ### Method: as_int() {#as_int__4}
@@ -100,7 +100,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 
 | Тип | Описание |
 | :- | :- |
-| int | Целочисленное значение узла |
+| int | Значение int узла |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -110,7 +110,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
  find_nodes_by_name(name) 
 ```
 
-Находит XML-узлы по имени
+Находит XML‑узлы по имени
 
 **Parameters:**
 
@@ -122,7 +122,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 
 | Тип | Описание |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Массив XML-узлов по имени |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Массив XML‑узлов по имени |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -132,7 +132,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
  get_node_by_name(name) 
 ```
 
-Получает узел по имени. Обратите внимание, этот метод вернёт первый найденный Node.<br/>            Не имеет значения, на каком уровне он будет найден
+Получает узел по имени. Обратите внимание, этот метод вернёт первый найденный Node.<br/>            Не имеет значения, на каком уровне он будет найден.
 
 **Parameters:**
 
@@ -144,7 +144,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
 
 | Тип | Описание |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Найденный узел с помощью NodeLink API |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Найденный узел с NodeLink API |
 
 
 ### Method: get_node_content() {#get_node_content__7}
@@ -170,7 +170,7 @@ url: /ru/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/
  get_nodes_by_name(names) 
 ```
 
-Получает все узлы с указанным именем. <br/>            Не имеет значения, на каком уровне они будут найдены
+Получает все узлы с указанным именем. <br/>            Не имеет значения, на каком уровне они будут найдены.
 
 **Parameters:**
 

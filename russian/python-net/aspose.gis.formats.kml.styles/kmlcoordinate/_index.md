@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [KmlCoordinate()](#KmlCoordinate__1) | Инициализирует новый экземпляр класса KmlCoordinate. |
+| [KmlCoordinate()](#KmlCoordinate__1) | Инициализирует новый экземпляр класса KmlCoordinate |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
  KmlCoordinate() 
 ```
 
-Инициализирует новый экземпляр класса KmlCoordinate.
+Инициализирует новый экземпляр класса KmlCoordinate
 

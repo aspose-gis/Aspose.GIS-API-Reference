@@ -23,7 +23,7 @@ url: /ru/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Указывает серый компонент для нашего растра. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Класс [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым он применяется. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Эта [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым она применяется. |
 
 
 ### Constructor: SingleBandColor() {#SingleBandColor__1}

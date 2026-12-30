@@ -16,16 +16,16 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | Преобразует указанные данные диапазона в значение <see langword="bool" />. |
-| [as_byte(band_index)](#as_byte_band_index_2) | Преобразует указанные данные диапазона в значение <see langword="byte" />. |
-| [as_double(band_index)](#as_double_band_index_3) | Преобразует указанные данные диапазона в значение <see langword="double" />. |
-| [as_float(band_index)](#as_float_band_index_4) | Преобразует указанные данные диапазона в значение <see langword="float" />. |
-| [as_integer(band_index)](#as_integer_band_index_5) | Преобразует указанные данные диапазона в значение <see langword="int" />. |
-| [as_long(band_index)](#as_long_band_index_6) | Преобразует указанные данные диапазона в значение <see langword="long" />. |
-| [as_short(band_index)](#as_short_band_index_7) | Преобразует указанные данные диапазона в значение <see langword="short" />. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Проверяет, представляет ли значение фон или 'no data' в указанном диапазоне. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | Преобразует указанные данные полосы в значение <see langword="bool" />. |
+| [as_byte(band_index)](#as_byte_band_index_2) | Преобразует указанные данные полосы в значение <see langword="byte" />. |
+| [as_double(band_index)](#as_double_band_index_3) | Преобразует указанные данные полосы в значение <see langword="double" />. |
+| [as_float(band_index)](#as_float_band_index_4) | Преобразует указанные данные полосы в значение <see langword="float" />. |
+| [as_integer(band_index)](#as_integer_band_index_5) | Преобразует указанные данные полосы в значение <see langword="int" />. |
+| [as_long(band_index)](#as_long_band_index_6) | Преобразует указанные данные полосы в значение <see langword="long" />. |
+| [as_short(band_index)](#as_short_band_index_7) | Преобразует указанные данные полосы в значение <see langword="short" />. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Проверяет, представляет ли значение фон или 'нет данных' в указанной полосе. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Получает тип значений. |
-| [is_null(band_index)](#is_null_band_index_10) | Проверяет, установлено ли растровое значение в указанном диапазоне. |
+| [is_null(band_index)](#is_null_band_index_10) | Проверяет, установлено ли растровое значение в указанной полосе. |
 
 
 ### Method: as_boolean(band_index) {#as_boolean_band_index_1}
@@ -35,13 +35,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="bool" />.
+Преобразует указанные данные полосы в значение <see langword="bool" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -57,13 +57,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_byte(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="byte" />.
+Преобразует указанные данные полосы в значение <see langword="byte" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -79,13 +79,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_double(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="double" />.
+Преобразует указанные данные полосы в значение <see langword="double" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -101,13 +101,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_float(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="float" />.
+Преобразует указанные данные полосы в значение <see langword="float" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -123,13 +123,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_integer(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="int" />.
+Преобразует указанные данные полосы в значение <see langword="int" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -145,13 +145,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_long(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="long" />.
+Преобразует указанные данные полосы в значение <see langword="long" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -167,13 +167,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  as_short(band_index) 
 ```
 
-Преобразует указанные данные диапазона в значение <see langword="short" />.
+Преобразует указанные данные полосы в значение <see langword="short" />.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -189,13 +189,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  equals_no_data(band_index) 
 ```
 
-Проверяет, представляет ли значение фон или 'no data' в указанном диапазоне.
+Проверяет, представляет ли значение фон или 'нет данных' в указанной полосе.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -217,7 +217,7 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 
@@ -233,13 +233,13 @@ url: /ru/python-net/aspose.gis.raster/irastervalues/
  is_null(band_index) 
 ```
 
-Проверяет, установлено ли растровое значение в указанном диапазоне.
+Проверяет, установлено ли растровое значение в указанной полосе.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 
 **Returns**
 

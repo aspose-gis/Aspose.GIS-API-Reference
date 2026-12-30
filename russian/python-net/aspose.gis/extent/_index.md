@@ -22,11 +22,11 @@ url: /ru/python-net/aspose.gis/extent/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Центр экстента. |
-| высота | double | r | Высота экстента. |
+| center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Центр Extent. |
+| высота | double | r | Высота Extent. |
 | is_valid | bool | r | Определяет, является ли этот [Extent](/psd/python-net/aspose.gis/extent/) действительным. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) связан с этим экстентом.<br/>            Может быть <see langword=\"null\" />, если [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) неизвестен.<br/>            Используйте Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            для преобразования экстента между различными системами пространственных ссылок. |
-| width | double | r | Ширина экстента. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) связан с этим экстентом.<br/>            Может быть <see langword="null" /> если [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) неизвестен.<br/>            Используйте Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            чтобы преобразовать экстент между различными системами пространственной ссылки. |
+| width | double | r | Ширина Extent. |
 | x_max | double | r/w | Максимальное значение координаты X. |
 | x_min | double | r/w | Минимальное значение координаты X. |
 | y_max | double | r/w | Максимальное значение координаты Y. |
@@ -34,19 +34,19 @@ url: /ru/python-net/aspose.gis/extent/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создаёт клон этого экземпляра. |
-| [contains(extent)](#contains_extent_2) | Определяет, содержит ли этот диапазон аргумент. |
-| [contains(geometry)](#contains_geometry_3) | Определяет, содержит ли этот диапазон аргумент. |
-| [contains(x, y)](#contains_x_y_4) | Определяет, содержит ли этот диапазон координату, определённую аргументами. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Возвращает новый диапазон в указанной [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/), содержащий этот диапазон. |
-| [grow(extent)](#grow_extent_6) | Увеличивает этот диапазон так, чтобы он включал аргумент. |
-| [grow(x, y)](#grow_x_y_7) | Увеличивает этот диапазон так, чтобы он включал указанную точку. |
-| [grow_x(value)](#grow_x_value_8) | Увеличивает этот диапазон вдоль оси X так, чтобы он включал указанное значение. |
-| [grow_y(value)](#grow_y_value_9) | Увеличивает этот диапазон вдоль оси Y так, чтобы он включал указанное значение. |
-| [intersects(extent)](#intersects_extent_10) | Определяет, пересекается ли этот диапазон с аргументом. |
-| [intersects(geometry)](#intersects_geometry_11) | Определяет, пересекается ли этот диапазон с аргументом. |
-| normalize() | Обменивает [Extent.x_min](/psd/python-net/aspose.gis/extent/) с [Extent.x_max](/psd/python-net/aspose.gis/extent/) если [Extent.width](/psd/python-net/aspose.gis/extent/) отрицательно и<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) с [Extent.y_max](/psd/python-net/aspose.gis/extent/) если [Extent.height](/psd/python-net/aspose.gis/extent/) отрицательно. |
-| [to_polygon()](#to_polygon__12) | Преобразует этот диапазон в прямоугольный полигон, представляющий его. |
+| [clone()](#clone__1) | Клонирует этот экземпляр. |
+| [contains(extent)](#contains_extent_2) | Определяет, содержит ли этот экстент аргумент. |
+| [contains(geometry)](#contains_geometry_3) | Определяет, содержит ли этот экстент аргумент. |
+| [contains(x, y)](#contains_x_y_4) | Определяет, содержит ли этот экстент координату, определённую аргументами. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Возвращает новый экстент в указанной [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) который содержит этот экстент. |
+| [grow(extent)](#grow_extent_6) | Увеличивает этот экстент так, чтобы он включал аргумент. |
+| [grow(x, y)](#grow_x_y_7) | Увеличивает эту область так, чтобы она включала указанную точку. |
+| [grow_x(value)](#grow_x_value_8) | Увеличивает эту область вдоль оси X так, чтобы она включала указанное значение. |
+| [grow_y(value)](#grow_y_value_9) | Увеличивает эту область вдоль оси Y так, чтобы она включала указанное значение. |
+| [intersects(extent)](#intersects_extent_10) | Определяет, пересекается ли эта область с аргументом. |
+| [intersects(geometry)](#intersects_geometry_11) | Определяет, пересекается ли эта область с аргументом. |
+| normalize() | Меняет местами [Extent.x_min](/psd/python-net/aspose.gis/extent/) и [Extent.x_max](/psd/python-net/aspose.gis/extent/) если [Extent.width](/psd/python-net/aspose.gis/extent/) отрицательна и<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) и [Extent.y_max](/psd/python-net/aspose.gis/extent/) если [Extent.height](/psd/python-net/aspose.gis/extent/) отрицательна. |
+| [to_polygon()](#to_polygon__12) | Преобразует эту область в прямоугольный полигон, представляющий её. |
 
 
 ### Constructor: Extent() {#Extent__1}
@@ -71,7 +71,7 @@ url: /ru/python-net/aspose.gis/extent/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) связанная с этим диапазоном.<br/>            Может быть <see langword=\"null\" /> чтобы указать, что SRS неизвестна. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/), связанная с этой областью.<br/>            Может быть <see langword=\"null\" /> чтобы указать, что СРС неизвестна. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -90,7 +90,7 @@ url: /ru/python-net/aspose.gis/extent/
 | y_min | double | Минимальное значение Y. |
 | x_max | double | Максимальное значение X. |
 | y_max | double | Максимальное значение Y. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) связанная с этим диапазоном.<br/>            Может быть <see langword=\"null\" /> чтобы указать, что SRS неизвестна. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/), связанная с этой областью.<br/>            Может быть <see langword=\"null\" /> чтобы указать, что СРС неизвестна. |
 
 ### Method: clone() {#clone__1}
 
@@ -99,7 +99,7 @@ url: /ru/python-net/aspose.gis/extent/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 
@@ -115,19 +115,19 @@ url: /ru/python-net/aspose.gis/extent/
  contains(extent) 
 ```
 
-Определяет, содержит ли этот диапазон аргумент.
+Определяет, содержит ли этот экстент аргумент.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Другой диапазон. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Другая область. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | Значение, указывающее, содержит ли этот диапазон аргумент. |
+| bool | Значение, указывающее, содержит ли эта область аргумент. |
 
 
 ### Method: contains(geometry) {#contains_geometry_3}
@@ -137,19 +137,19 @@ url: /ru/python-net/aspose.gis/extent/
  contains(geometry) 
 ```
 
-Определяет, содержит ли этот диапазон аргумент.
+Определяет, содержит ли этот экстент аргумент.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Геометрия для проверки включения. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Геометрия для проверки вхождения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | Значение, указывающее, содержит ли этот диапазон аргумент. |
+| bool | Значение, указывающее, содержит ли эта область аргумент. |
 
 
 ### Method: contains(x, y) {#contains_x_y_4}
@@ -159,7 +159,7 @@ url: /ru/python-net/aspose.gis/extent/
  contains(x, y) 
 ```
 
-Определяет, содержит ли этот диапазон координату, определённую аргументами.
+Определяет, содержит ли этот экстент координату, определённую аргументами.
 
 **Parameters:**
 
@@ -182,7 +182,7 @@ url: /ru/python-net/aspose.gis/extent/
  get_transformed(target_srs) 
 ```
 
-Возвращает новый диапазон в указанной [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/), содержащий этот диапазон.
+Возвращает новый экстент в указанной [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) который содержит этот экстент.
 
 **Parameters:**
 
@@ -194,7 +194,7 @@ url: /ru/python-net/aspose.gis/extent/
 
 | Тип | Описание |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Результат преобразования этой области к указанной SRS. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Результат преобразования этой области в указанную СРС. |
 
 
 ### Method: grow(extent) {#grow_extent_6}
@@ -204,7 +204,7 @@ url: /ru/python-net/aspose.gis/extent/
  grow(extent) 
 ```
 
-Увеличивает этот диапазон так, чтобы он включал аргумент.
+Увеличивает этот экстент так, чтобы он включал аргумент.
 
 **Parameters:**
 
@@ -219,7 +219,7 @@ url: /ru/python-net/aspose.gis/extent/
  grow(x, y) 
 ```
 
-Увеличивает этот диапазон так, чтобы он включал указанную точку.
+Увеличивает эту область так, чтобы она включала указанную точку.
 
 **Parameters:**
 
@@ -235,13 +235,13 @@ url: /ru/python-net/aspose.gis/extent/
  grow_x(value) 
 ```
 
-Увеличивает этот диапазон вдоль оси X так, чтобы он включал указанное значение.
+Увеличивает эту область вдоль оси X так, чтобы она включала указанное значение.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Значение для включения. |
+| значение | double | Значение для включения. |
 
 ### Method: grow_y(value) {#grow_y_value_9}
 
@@ -250,13 +250,13 @@ url: /ru/python-net/aspose.gis/extent/
  grow_y(value) 
 ```
 
-Увеличивает этот диапазон вдоль оси Y так, чтобы он включал указанное значение.
+Увеличивает эту область вдоль оси Y так, чтобы она включала указанное значение.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double | Значение для включения. |
+| значение | double | Значение для включения. |
 
 ### Method: intersects(extent) {#intersects_extent_10}
 
@@ -265,13 +265,13 @@ url: /ru/python-net/aspose.gis/extent/
  intersects(extent) 
 ```
 
-Определяет, пересекается ли этот диапазон с аргументом.
+Определяет, пересекается ли эта область с аргументом.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Другой диапазон. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Другая область. |
 
 **Returns**
 
@@ -287,7 +287,7 @@ url: /ru/python-net/aspose.gis/extent/
  intersects(geometry) 
 ```
 
-Определяет, пересекается ли этот диапазон с аргументом.
+Определяет, пересекается ли эта область с аргументом.
 
 **Parameters:**
 
@@ -309,7 +309,7 @@ url: /ru/python-net/aspose.gis/extent/
  to_polygon() 
 ```
 
-Преобразует этот диапазон в прямоугольный полигон, представляющий его.
+Преобразует эту область в прямоугольный полигон, представляющий её.
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "Класс SymbolTetragon"
+title: "SymbolTetragon Класс"
 type: docs
 weight: 100
 url: /ru/python-net/aspose.gis.labeling.line/symboltetragon/

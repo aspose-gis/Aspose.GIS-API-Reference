@@ -16,12 +16,12 @@ url: /ru/python-net/aspose.gis/numericformat/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Преобразует и пытается обеспечить, чтобы числовое значение, преобразованное в<br/>            строку, было разобрано обратно в то же числовое значение. |
+| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Преобразует и пытается гарантировать, что числовое значение, преобразованное в<br/>            строку, будет разобрано обратно в то же числовое значение. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [flat(significant_digits)](#flat_significant_digits_1) | Преобразует число в текст фиксированной запятой без научной нотации. |
-| [general(precision)](#general_precision_2) | Преобразует число в более компактный вариант либо фиксированной запятой, либо научной нотации,<br/>            в зависимости от типа числа и наличия спецификатора точности. Рекомендуется использовать. |
+| [flat(significant_digits)](#flat_significant_digits_1) | Преобразует число в фиксированное представление без экспоненциальной нотации. |
+| [general(precision)](#general_precision_2) | Преобразует число в более компактный формат — фиксированный или экспоненциальный,<br/>            в зависимости от типа числа и наличия спецификатора точности. Рекомендуется использовать. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -31,7 +31,7 @@ url: /ru/python-net/aspose.gis/numericformat/
  flat(significant_digits) 
 ```
 
-Преобразует число в текст фиксированной запятой без научной нотации.
+Преобразует число в фиксированное представление без экспоненциальной нотации.
 
 **Parameters:**
 
@@ -53,7 +53,7 @@ url: /ru/python-net/aspose.gis/numericformat/
  general(precision) 
 ```
 
-Преобразует число в более компактный вариант либо фиксированной запятой, либо научной нотации,<br/>            в зависимости от типа числа и наличия спецификатора точности. Рекомендуется использовать.
+Преобразует число в более компактный формат — фиксированный или экспоненциальный,<br/>            в зависимости от типа числа и наличия спецификатора точности. Рекомендуется использовать.
 
 **Parameters:**
 
@@ -65,6 +65,6 @@ url: /ru/python-net/aspose.gis/numericformat/
 
 | Тип | Описание |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Общий спецификатор формата. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Спецификатор общего формата. |
 
 

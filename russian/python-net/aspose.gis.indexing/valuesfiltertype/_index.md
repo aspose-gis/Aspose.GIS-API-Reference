@@ -1,5 +1,5 @@
 ---
-title: "Перечисление ValuesFilterType"
+title: "ValuesFilterType Перечисление"
 type: docs
 weight: 70
 url: /ru/python-net/aspose.gis.indexing/valuesfiltertype/

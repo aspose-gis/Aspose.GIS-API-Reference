@@ -1,5 +1,5 @@
 ---
-title: "Класс ProjectionParameterValueEntry"
+title: "ProjectionParameterValueEntry Класс"
 type: docs
 weight: 100
 url: /ru/python-net/aspose.gis.epsg/projectionparametervalueentry/
@@ -22,7 +22,7 @@ url: /ru/python-net/aspose.gis.epsg/projectionparametervalueentry/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| value | double | r |  |
+| значение | double | r |  |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -52,7 +52,7 @@ url: /ru/python-net/aspose.gis.epsg/projectionparametervalueentry/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| значение | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ url: /ru/python-net/aspose.gis.epsg/projectionparametervalueentry/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| значение | double |  |
 
 **Returns**
 
