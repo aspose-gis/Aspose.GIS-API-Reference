@@ -14,8 +14,8 @@ Modos de tamaño de mapa para [LayersMapBuilder](/psd/python-net/aspose.gis.geot
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | AUTO | Tamaños de mapa automáticos. |
-| CUSTOM | Utilice los tamaños de las opciones [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) y [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |
+| CUSTOM | Utiliza los tamaños de las opciones [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) y [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |
 | NINGUNO | Modo de tamaño desconocido. |

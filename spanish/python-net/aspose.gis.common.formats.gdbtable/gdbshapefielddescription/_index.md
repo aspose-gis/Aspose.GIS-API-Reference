@@ -1,5 +1,5 @@
 ---
-title: "GdbShapeFieldDescription Clase"
+title: "Clase GdbShapeFieldDescription"
 type: docs
 weight: 120
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
@@ -16,15 +16,15 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | Inicializa una nueva instancia de la clase GdbShapeFieldDescription |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | alias | string | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| default_value | object | r/w |  |
+| default_value | objeto | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | has_m | bool | r/w |  |
 | has_z | bool | r/w |  |

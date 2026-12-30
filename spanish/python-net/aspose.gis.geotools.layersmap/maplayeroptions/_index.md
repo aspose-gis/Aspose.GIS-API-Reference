@@ -14,15 +14,15 @@ url: /es/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapLayerOptions()](#MapLayerOptions__1) | Inicializa una nueva instancia de la clase MapLayerOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Etiquetado de las características. Por defecto es null. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Etiquetado de las características. Predeterminado a null. |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Capa vectorial. |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Especifica un valor para la referencia espacial de una capa. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Especifica un valor para una referencia espacial de capa. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Simbolizador vectorial. |
 
 

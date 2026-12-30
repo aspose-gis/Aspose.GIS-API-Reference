@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.csv/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [CsvDriver](/psd/python-net/aspose.gis.formats.csv/csvdriver/) | Un controlador para el formato CSV. |
 | [CsvOptions](/psd/python-net/aspose.gis.formats.csv/csvoptions/) | Opciones específicas del controlador para el formato CSV. |

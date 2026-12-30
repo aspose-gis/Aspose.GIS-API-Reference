@@ -14,8 +14,8 @@ Especifica el lado que se alineará horizontalmente.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| CENTER | Especifica que los centros se alinearán. |
-| LEFT | Especifica que los lados izquierdos se alinearán. |
-| RIGHT | Especifica que los lados derechos se alinearán. |
+| CENTER | Especifica que los centros estarán alineados. |
+| LEFT | Especifica que los lados izquierdos estarán alineados. |
+| RIGHT | Especifica que los lados derechos estarán alineados. |

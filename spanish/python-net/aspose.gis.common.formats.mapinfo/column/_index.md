@@ -1,5 +1,5 @@
 ---
-title: "Clase Column"
+title: "Column Clase"
 type: docs
 weight: 40
 url: /es/python-net/aspose.gis.common.formats.mapinfo/column/
@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo/column/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Column()](#Column__1) | Inicializa una nueva instancia de la clase Column |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
 | nombre | string | r/w |  |
-| precision | int | r/w |  |
+| precisión | int | r/w |  |
 | width | int | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_type(type_name)](#get_type_type_name_1) |    |
 

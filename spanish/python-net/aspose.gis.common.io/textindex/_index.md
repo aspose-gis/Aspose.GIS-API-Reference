@@ -1,5 +1,5 @@
 ---
-title: "TextIndex Clase"
+title: "Clase TextIndex"
 type: docs
 weight: 80
 url: /es/python-net/aspose.gis.common.io/textindex/
@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.common.io/textindex/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | Inicializa una nueva instancia de la clase TextIndex |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | end_of_stream | bool | r |  |
 | posición | long | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [read_line()](#read_line__1) |    |
 

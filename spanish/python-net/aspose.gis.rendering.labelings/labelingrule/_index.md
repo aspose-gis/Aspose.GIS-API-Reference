@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.rendering.labelings/labelingrule/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | Obtiene un valor que indica si esta regla es "else-rule". |
 | is_filter_rule | bool | r | Obtiene un valor que indica si esta regla es "filter-rule". |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | Etiquetado a aplicar a la entidad. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_else_rule(labeling)](#create_else_rule_labeling_1) | Crea una nueva regla que aplica un etiquetado a la entidad siempre que no coincida con ninguna regla de filtro. |
 

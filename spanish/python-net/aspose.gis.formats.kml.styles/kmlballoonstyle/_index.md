@@ -1,5 +1,5 @@
 ---
-title: "KmlBalloonStyle Clase"
+title: "Clase KmlBalloonStyle"
 type: docs
 weight: 20
 url: /es/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlBalloonStyle()](#KmlBalloonStyle__1) | Inicializa una nueva instancia de la clase KmlBalloonStyle |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Especifica el color de fondo del elemento gráfico. El valor predeterminado es . |
 | display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Controla si el globo se muestra u oculta. El valor predeterminado es [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |

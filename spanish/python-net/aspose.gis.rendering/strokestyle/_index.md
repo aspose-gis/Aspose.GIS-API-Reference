@@ -14,12 +14,12 @@ Especifica un estilo de trazo.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| CUSTOM | Línea de patrón de guiones personalizado. |
-| DASH | Especifica una línea de guiones. |
+| CUSTOM | Línea de patrón de guión personalizado. |
+| DASH | Especifica una línea de guión. |
 | DASH_DOT | Especifica puntos y guiones alternados. |
 | DASH_DOT_DOT | Especifica una línea de guión-punto-punto. |
-| DOT | Especifica una línea punteada. |
+| PUNTO | Especifica una línea punteada. |
 | NINGUNO | Especifica que no se debe dibujar ninguna línea. |
-| SOLID | Especifica una línea simple. |
+| SÓLIDO | Especifica una línea simple. |

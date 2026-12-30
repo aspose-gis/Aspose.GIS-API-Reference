@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis/pointformats/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| DECIMAL_DEGREES | Formato Grados Decimales (DD). |
-| DEGREE_DECIMAL_MINUTES | Formato Grados Minutos Decimales (DDM). |
+| DECIMAL_DEGREES | Formato de grados decimales (DD). |
+| DEGREE_DECIMAL_MINUTES | Formato de grados decimales minutos (DDM). |
 | DEGREE_MINUTES_SECONDS | Formato de grados, minutos y segundos (DMS). |
-| GARS | Sistema de Referencia de Área Global |
-| GEO_REF | Sistema de Referencia Geográfica Mundial. |
-| MAIDENHEAD | El Sistema de Localizador Maidenhead (también conocido como Localizador QTH y Localizador IARU) |
-| MGRS | Sistema de Referencia de Cuadrícula Militar con datum WGS 84. |
-| PLUS_CODE | El Código de Ubicación Abierta (OLC) o Plus Code |
+| GARS | Sistema de referencia de área global |
+| GEO_REF | Sistema de referencia geográfica mundial. |
+| MAIDENHEAD | El sistema de localización Maidenhead (también conocido como localizador QTH y localizador IARU) |
+| MGRS | Sistema de referencia de cuadrícula militar con datum WGS 84. |
+| PLUS_CODE | El código de ubicación abierto (OLC) o Plus Code |
 | UPS | Sistema de coordenadas estereográfico polar universal |
-| USNG | Cuadrícula Nacional de los Estados Unidos con datum WGS 84. |
-| UTM | Mercator Transversal Universal |
+| USNG | Cuadrícula nacional de los Estados Unidos con datum WGS 84. |
+| UTM | Mercador transversal universal |

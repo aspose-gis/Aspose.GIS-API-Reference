@@ -1,5 +1,5 @@
 ---
-title: "Clase PaintEngines"
+title: "PaintEngines Clase"
 type: docs
 weight: 40
 url: /es/python-net/aspose.gis.painting/paintengines/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.painting/paintengines/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [bmp(path, options)](#bmp_path_options_1) |    |
 | [g_svg(path, options)](#g_svg_path_options_2) |    |

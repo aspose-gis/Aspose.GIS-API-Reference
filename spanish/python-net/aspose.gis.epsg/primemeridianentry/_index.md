@@ -1,5 +1,5 @@
 ---
-title: "PrimeMeridianEntry Clase"
+title: "Clase PrimeMeridianEntry"
 type: docs
 weight: 70
 url: /es/python-net/aspose.gis.epsg/primemeridianentry/
@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.epsg/primemeridianentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | Inicializa una nueva instancia de la clase PrimeMeridianEntry |
 | [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | Inicializa una nueva instancia de la clase PrimeMeridianEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| longitude_in_degrees | double | r |  |
+| longitud_en_grados | double | r |  |
 | nombre | string | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, longitude_in_degrees)](#create_name_longitude_in_degrees_1) |    |
 
@@ -52,7 +52,7 @@ Inicializa una nueva instancia de la clase PrimeMeridianEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| longitude_in_degrees | double |  |
+| longitud_en_grados | double |  |
 
 ### Method: create(name, longitude_in_degrees)  [static] {#create_name_longitude_in_degrees_1}
 
@@ -68,7 +68,7 @@ Inicializa una nueva instancia de la clase PrimeMeridianEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| longitude_in_degrees | double |  |
+| longitud_en_grados | double |  |
 
 **Returns**
 

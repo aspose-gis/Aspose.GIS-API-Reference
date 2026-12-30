@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.gml/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [GmlDriver](/psd/python-net/aspose.gis.formats.gml/gmldriver/) | Un controlador para el formato GML. |
 | [GmlOptions](/psd/python-net/aspose.gis.formats.gml/gmloptions/) | Opciones específicas del controlador para el formato GML. |

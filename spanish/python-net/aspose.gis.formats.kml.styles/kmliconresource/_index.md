@@ -1,5 +1,5 @@
 ---
-title: "KmlIconResource Clase"
+title: "Clase KmlIconResource"
 type: docs
 weight: 50
 url: /es/python-net/aspose.gis.formats.kml.styles/kmliconresource/
@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlIconResource()](#KmlIconResource__1) | Inicializa una nueva instancia de la clase KmlIconResource |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | r/w | Especifica la ubicación del recurso como una URL.<br/>            El valor predeterminado es <see langword="null" /> significa que href es ninguno. |
+| href | string | r/w | Especifica la ubicación del recurso como una URL.<br/>            El valor predeterminado es <see langword="null" /> que significa que href es ninguno. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

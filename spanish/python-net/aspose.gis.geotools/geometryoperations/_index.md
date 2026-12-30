@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.geotools/geometryoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [build_centerline(polygon)](#build_centerline_polygon_1) | Construir diagrama de línea central para polígono |
 | [build_centerline(sites)](#build_centerline_sites_2) | Construir diagrama de línea central para colección de puntos (sitios) |
 | [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Cierra segmentos geométricos en anillos si es necesario. |
 | [create_midpoints(geometry)](#create_midpoints_geometry_4) | Crear puntos medios añadiendo un nuevo punto en el medio a cada segmento. |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Eliminar puntos que están demasiado cerca unos de otros. |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Extraer colección de geometrías de la capa |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Extraer colección de geometría de la capa |
 | [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Obtener longitud de la línea central |
 | [get_centerline_length(sites)](#get_centerline_length_sites_8) | Obtener longitud de la línea central |
 | [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Construir diagrama "Voronoi" para colección de puntos (sitios) |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ordenar la colección de geometría por tipo en cuatro colecciones (punto, línea, polígono y otro tipo) |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ordenar colección de geometría por tipo en cuatro colecciones (punto, línea, polígono y otro tipo) |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Eliminar puntos que se encuentran en el mismo segmento. |
 
 
@@ -92,7 +92,7 @@ Cierra segmentos geométricos en anillos si es necesario.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría después del cierre. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría después de cerrar. |
 
 
 ### Method: create_midpoints(geometry)  [static] {#create_midpoints_geometry_4}
@@ -114,7 +114,7 @@ Crear puntos medios añadiendo un nuevo punto en el medio a cada segmento.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría después del procesamiento. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría después de procesar. |
 
 
 ### Method: delete_near_points(geometry, options)  [static] {#delete_near_points_geometry_options_5}
@@ -147,7 +147,7 @@ Eliminar puntos que están demasiado cerca unos de otros.
  extract_geometry_collection(layer) 
 ```
 
-Extraer colección de geometrías de la capa
+Extraer colección de geometría de la capa
 
 **Parameters:**
 
@@ -235,7 +235,7 @@ Construir diagrama "Voronoi" para colección de puntos (sitios)
  order_geometry_collection(geometry) 
 ```
 
-Ordenar la colección de geometría por tipo en cuatro colecciones (punto, línea, polígono y otro tipo)
+Ordenar colección de geometría por tipo en cuatro colecciones (punto, línea, polígono y otro tipo)
 
 **Parameters:**
 
@@ -270,6 +270,6 @@ Eliminar puntos que se encuentran en el mismo segmento.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría después de eliminar punto extra |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría después de eliminar el punto extra |
 
 

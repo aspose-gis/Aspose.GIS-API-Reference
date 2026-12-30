@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_reader(file_name)](#get_reader_file_name_1) | Crea una instancia de lector para etiquetas EXIF |
 | [get_reader(stream)](#get_reader_stream_2) | Crea una instancia de lector para etiquetas EXIF |
 | [read_data()](#read_data__3) | Extrae todas las etiquetas EXIF compatibles |
-| [save(file_name)](#save_file_name_4) | Guardar en un archivo nuevo ya que el original está bloqueado para cambios |
-| [save(file_name, format)](#save_file_name_format_5) | Guardar en un archivo nuevo ya que el original está bloqueado para cambios |
+| [save(file_name)](#save_file_name_4) | Guarda en un archivo nuevo ya que el original está bloqueado para cambios |
+| [save(file_name, format)](#save_file_name_format_5) | Guarda en un archivo nuevo ya que el original está bloqueado para cambios |
 | [save(stream)](#save_stream_6) | Guardando cambios en un flujo separado |
 | [save(stream, format)](#save_stream_format_7) | Guardando cambios en un flujo separado |
 | [set_artist(artist)](#set_artist_artist_8) | Guardando la etiqueta EXIF Artist, añadiendo o sobrescribiendo los datos. |
@@ -102,7 +102,7 @@ Extrae todas las etiquetas EXIF compatibles
  save(file_name) 
 ```
 
-Guardar en un archivo nuevo ya que el original está bloqueado para cambios
+Guarda en un archivo nuevo ya que el original está bloqueado para cambios
 
 **Parameters:**
 
@@ -117,7 +117,7 @@ Guardar en un archivo nuevo ya que el original está bloqueado para cambios
  save(file_name, format) 
 ```
 
-Guardar en un archivo nuevo ya que el original está bloqueado para cambios
+Guarda en un archivo nuevo ya que el original está bloqueado para cambios
 
 **Parameters:**
 

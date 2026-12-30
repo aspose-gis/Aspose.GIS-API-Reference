@@ -1,5 +1,5 @@
 ---
-title: "CharsetResolver Clase"
+title: "Clase CharsetResolver"
 type: docs
 weight: 130
 url: /es/python-net/aspose.gis.common/charsetresolver/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common/charsetresolver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_encoding(charset_name)](#get_encoding_charset_name_1) |    |
 

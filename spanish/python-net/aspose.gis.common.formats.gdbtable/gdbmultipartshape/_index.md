@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbMultiPartShape()](#GdbMultiPartShape__1) | Inicializa una nueva instancia de la clase GdbMultiPartShape |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | curves | [GdbCurveSegment[]](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegment) | r/w |    |

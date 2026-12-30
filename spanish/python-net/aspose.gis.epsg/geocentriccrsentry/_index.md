@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.epsg/geocentriccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | Inicializa una nueva instancia de la clase GeocentricCrsEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| datum_code | int | r |  |
+| código_datum | int | r |  |
 | nombre | string | r |  |
-| unit_code | int | r |  |
+| código_unidad | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, unit_code, datum_code)](#create_name_unit_code_datum_code_1) |    |
 
@@ -52,8 +52,8 @@ Inicializa una nueva instancia de la clase GeocentricCrsEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| unit_code | int |  |
-| datum_code | int |  |
+| código_unidad | int |  |
+| código_datum | int |  |
 
 **Returns**
 

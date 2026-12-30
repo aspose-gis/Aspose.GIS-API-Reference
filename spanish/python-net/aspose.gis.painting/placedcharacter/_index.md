@@ -1,5 +1,5 @@
 ---
-title: "PlacedCharacter Clase"
+title: "Clase PlacedCharacter"
 type: docs
 weight: 110
 url: /es/python-net/aspose.gis.painting/placedcharacter/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.painting/placedcharacter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PlacedCharacter()](#PlacedCharacter__1) | Inicializa una nueva instancia de la clase PlacedCharacter |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
 | rotar | double | r/w |  |

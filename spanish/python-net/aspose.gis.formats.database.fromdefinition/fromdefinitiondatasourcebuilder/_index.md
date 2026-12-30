@@ -1,5 +1,5 @@
 ---
-title: "FromDefinitionDataSourceBuilder Class"
+title: "Clase FromDefinitionDataSourceBuilder"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder/
@@ -14,9 +14,9 @@ url: /es/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [add_attribute(name, type)](#add_attribute_name_type_1) | Configura el nombre del campo que contendrá la información del atributo de la entidad. |
+| [add_attribute(name, type)](#add_attribute_name_type_1) | Configura el nombre del campo que contendrá información para el atributo de la entidad. |
 | [build()](#build__2) | El método recupera una implementación de [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 | [geometry_field(name)](#geometry_field_name_3) | Configura el nombre del campo del cual se extraerá la geometría. |
 | [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Configuración obligatoria que permite rastrear cambios. |
@@ -29,7 +29,7 @@ url: /es/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
  add_attribute(name, type) 
 ```
 
-Configura el nombre del campo que contendrá la información del atributo de la entidad.
+Configura el nombre del campo que contendrá información para el atributo de la entidad.
 
 **Parameters:**
 
@@ -58,7 +58,7 @@ El método recupera una implementación de [IFromDefinitionDataSource](/psd/pyth
 
 | Tipo | Descripción |
 | :- | :- |
-| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Implementación de la [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
+| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Implementación de [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_3}
@@ -97,7 +97,7 @@ Configuración obligatoria que permite rastrear cambios.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string | Un atributo de una entidad que se tratará como identificador único de la entidad. |
-| overwrite_same_key | bool | Si esta bandera se establece en true, entonces las características recién añadidas con un identificador único que ya está presente en la capa, <br/>            la actual será sobrescrita, y los datos se leerán como actualizados si se encuentran diferencias.<br/>            De lo contrario, se lanzará una excepción. |
+| overwrite_same_key | bool | Si este indicador se establece en true, entonces las entidades recién añadidas con un identificador único que ya está presente en la capa, <br/>            la actual será sobrescrita, y los datos se leerán como actualizados si se encuentran diferencias.<br/>            De lo contrario, se lanzará una excepción. |
 
 **Returns**
 

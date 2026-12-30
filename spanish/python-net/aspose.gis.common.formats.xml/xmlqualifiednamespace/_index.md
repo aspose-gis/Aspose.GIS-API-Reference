@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Inicializa una nueva instancia de la clase XmlQualifiedNamespace |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | prefijo | string | r/w |  |
 | uri | string | r/w |  |

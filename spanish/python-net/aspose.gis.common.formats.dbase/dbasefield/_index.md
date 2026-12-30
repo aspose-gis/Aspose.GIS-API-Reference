@@ -1,5 +1,5 @@
 ---
-title: "DBaseField Clase"
+title: "Clase DBaseField"
 type: docs
 weight: 30
 url: /es/python-net/aspose.gis.common.formats.dbase/dbasefield/
@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.formats.dbase/dbasefield/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [DBaseField()](#DBaseField__1) | Inicializa una nueva instancia de la clase DBaseField |
 | [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | Inicializa una nueva instancia de la clase DBaseField |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | decimales | int | r |  |
 | longitud | int | r |  |

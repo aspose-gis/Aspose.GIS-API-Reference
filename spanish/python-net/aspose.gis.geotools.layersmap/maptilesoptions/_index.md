@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapTilesOptions()](#MapTilesOptions__1) | Inicializa una nueva instancia de la clase MapTilesOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| level | int | r/w | El nivel de zoom para cargar los mosaicos. Predeterminado a 3. |
-| url | string | r/w | URL o ruta a un archivo. |
+| nivel | int | r/w | El nivel de zoom para cargar mosaicos. Predeterminado en 3. |
+| url | string | r/w | Url o ruta a un archivo. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}

@@ -1,5 +1,5 @@
 ---
-title: "SystemDrawingPaintEngine Clase"
+title: "Clase SystemDrawingPaintEngine"
 type: docs
 weight: 190
 url: /es/python-net/aspose.gis.painting/systemdrawingpaintengine/
@@ -16,12 +16,12 @@ url: /es/python-net/aspose.gis.painting/systemdrawingpaintengine/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | close() |  |
 | draw_characters(text_path) |  |

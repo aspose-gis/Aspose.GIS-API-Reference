@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Crear una instancia usando opciones predeterminadas |
+| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Crear una instancia usando opciones predeterminadas. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | altura | int | r/w | Altura del mapa (recuento de filas). |
 | width | int | r/w | Ancho del mapa (recuento de columnas). |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clonar objeto a otro. |
 
@@ -35,7 +35,7 @@ url: /es/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
  MapGeneratorOptions() 
 ```
 
-Crear una instancia usando opciones predeterminadas
+Crear una instancia usando opciones predeterminadas.
 
 ### Method: clone() {#clone__1}
 

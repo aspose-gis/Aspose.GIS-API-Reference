@@ -14,32 +14,32 @@ url: /es/python-net/aspose.gis/extent/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Extent()](#Extent__1) | Crea una nueva instancia. |
 | [Extent(srs)](#Extent_srs_2) | Crea una nueva instancia. |
 | [Extent(x_min, y_min, x_max, y_max, srs)](#Extent_x_min_y_min_x_max_y_max_srs_3) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Centro de la extensión. |
-| altura | double | r | Altura de la extensión. |
+| center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Centro del extent. |
+| altura | double | r | Altura del extent. |
 | is_valid | bool | r | Determina si este [Extent](/psd/python-net/aspose.gis/extent/) es válido. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) asociado con esta extensión.<br/>            Puede ser <see langword="null" /> si [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) es desconocido.<br/>            Utilice Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            para transformar la extensión entre diferentes sistemas de referencia espacial. |
-| width | double | r | Ancho de la extensión. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) asociado con este extent.<br/>            Puede ser <see langword="null" /> si [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) es desconocido.<br/>            Use Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            para transformar el extent entre diferentes sistemas de referencia espacial. |
+| width | double | r | Ancho del extent. |
 | x_max | double | r/w | Valor máximo de la coordenada X. |
 | x_min | double | r/w | Valor mínimo de la coordenada X. |
 | y_max | double | r/w | Valor máximo de la coordenada Y. |
 | y_min | double | r/w | Valor mínimo de la coordenada Y. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clona esta instancia. |
-| [contains(extent)](#contains_extent_2) | Determina si esta extensión contiene el argumento. |
-| [contains(geometry)](#contains_geometry_3) | Determina si esta extensión contiene el argumento. |
-| [contains(x, y)](#contains_x_y_4) | Determina si esta extensión contiene una coordenada definida por los argumentos. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Devuelve una nueva extensión en el [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) especificado que contiene esta extensión. |
-| [grow(extent)](#grow_extent_6) | Amplía esta extensión para que incluya el argumento. |
+| [contains(extent)](#contains_extent_2) | Determina si este extent contiene el argumento. |
+| [contains(geometry)](#contains_geometry_3) | Determina si este extent contiene el argumento. |
+| [contains(x, y)](#contains_x_y_4) | Determina si este extent contiene una coordenada definida por los argumentos. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Devuelve un nuevo extent en el [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) especificado que contiene este extent. |
+| [grow(extent)](#grow_extent_6) | Amplía este extent para que incluya el argumento. |
 | [grow(x, y)](#grow_x_y_7) | Amplía esta extensión para que incluya el punto especificado. |
 | [grow_x(value)](#grow_x_value_8) | Amplía esta extensión a lo largo del eje X para que incluya el valor especificado. |
 | [grow_y(value)](#grow_y_value_9) | Amplía esta extensión a lo largo del eje Y para que incluya el valor especificado. |
@@ -71,7 +71,7 @@ Crea una nueva instancia.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) asociado con esta extensión.<br/>            Puede ser <see langword="null" /> para indicar que el SRS es desconocido. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) asociado con esta extensión.<br/>            Puede ser <see langword=\"null\" /> para indicar que el SRS es desconocido. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -90,7 +90,7 @@ Crea una nueva instancia.
 | y_min | double | Valor mínimo de Y. |
 | x_max | double | Valor máximo de X. |
 | y_max | double | Valor máximo de Y. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) asociado con esta extensión.<br/>            Puede ser <see langword="null" /> para indicar que el SRS es desconocido. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) asociado con esta extensión.<br/>            Puede ser <see langword=\"null\" /> para indicar que el SRS es desconocido. |
 
 ### Method: clone() {#clone__1}
 
@@ -115,7 +115,7 @@ Clona esta instancia.
  contains(extent) 
 ```
 
-Determina si esta extensión contiene el argumento.
+Determina si este extent contiene el argumento.
 
 **Parameters:**
 
@@ -137,7 +137,7 @@ Determina si esta extensión contiene el argumento.
  contains(geometry) 
 ```
 
-Determina si esta extensión contiene el argumento.
+Determina si este extent contiene el argumento.
 
 **Parameters:**
 
@@ -159,7 +159,7 @@ Determina si esta extensión contiene el argumento.
  contains(x, y) 
 ```
 
-Determina si esta extensión contiene una coordenada definida por los argumentos.
+Determina si este extent contiene una coordenada definida por los argumentos.
 
 **Parameters:**
 
@@ -182,7 +182,7 @@ Determina si esta extensión contiene una coordenada definida por los argumentos
  get_transformed(target_srs) 
 ```
 
-Devuelve una nueva extensión en el [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) especificado que contiene esta extensión.
+Devuelve un nuevo extent en el [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) especificado que contiene este extent.
 
 **Parameters:**
 
@@ -204,7 +204,7 @@ Devuelve una nueva extensión en el [SpatialReferenceSystem](/psd/python-net/asp
  grow(extent) 
 ```
 
-Amplía esta extensión para que incluya el argumento.
+Amplía este extent para que incluya el argumento.
 
 **Parameters:**
 
@@ -241,7 +241,7 @@ Amplía esta extensión a lo largo del eje X para que incluya el valor especific
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Valor a incluir. |
+| valor | double | Valor a incluir. |
 
 ### Method: grow_y(value) {#grow_y_value_9}
 
@@ -256,7 +256,7 @@ Amplía esta extensión a lo largo del eje Y para que incluya el valor especific
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Valor a incluir. |
+| valor | double | Valor a incluir. |
 
 ### Method: intersects(extent) {#intersects_extent_10}
 
@@ -277,7 +277,7 @@ Determina si esta extensión intersecta con el argumento.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | Valor, que indica si esta extensión intersecta con el argumento. |
+| bool | Valor que indica si esta extensión intersecta con el argumento. |
 
 
 ### Method: intersects(geometry) {#intersects_geometry_11}
@@ -299,7 +299,7 @@ Determina si esta extensión intersecta con el argumento.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | Valor, que indica si esta extensión intersecta con el argumento. |
+| bool | Valor que indica si esta extensión intersecta con el argumento. |
 
 
 ### Method: to_polygon() {#to_polygon__12}

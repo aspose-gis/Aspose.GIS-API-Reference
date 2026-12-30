@@ -16,12 +16,12 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MifReader(path)](#MifReader_path_1) | Inicializa una nueva instancia de la clase MifReader |
 | [MifReader(path)](#MifReader_path_2) | Inicializa una nueva instancia de la clase MifReader |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | charset_encoding | System.Text.Encoding | r |  |
 | columnas | System.Collections.Generic.IReadOnlyList<Column> | r |  |

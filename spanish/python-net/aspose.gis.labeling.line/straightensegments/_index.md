@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.labeling.line/straightensegments/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | Inicializa una nueva instancia de la clase StraightenSegments |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | longest_length | double | r |  |
 | segments | System.Collections.Generic.IReadOnlyList<MeasuredLineSegment> | r |  |

@@ -9,10 +9,10 @@ url: /es/python-net/aspose.gis/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) | Un <c>AbstractPath</c> es una clase base para clases que especifican una ubicación única en un entorno similar a un sistema de archivos,<br/>            como un sistema de archivos local, un almacenamiento de archivos remoto o un archivo ZIP, entre otros. |
-| [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions/) | Acciones opcionales con los atributos de la capa de destino. |
+| [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions/) | Acciones opcionales con atributos de la capa de destino. |
 | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection/) | Una [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) define qué atributos están disponibles para una [Feature](/psd/python-net/aspose.gis/feature/). |
 | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions/) | Opciones para convertir datos entre formatos. |
 | [DatabaseDriver](/psd/python-net/aspose.gis/databasedriver/) | Un controlador para un formato basado en una base de datos específica. |
@@ -21,9 +21,9 @@ url: /es/python-net/aspose.gis/
 | [Driver](/psd/python-net/aspose.gis/driver/) | Una clase base para controladores de datos GIS. |
 | [DriverOptions](/psd/python-net/aspose.gis/driveroptions/) | Opciones para un [Driver](/psd/python-net/aspose.gis/driver/). |
 | [Drivers](/psd/python-net/aspose.gis/drivers/) | Controladores para todos los formatos compatibles. |
-| [DynamicFeature](/psd/python-net/aspose.gis/dynamicfeature/) | Una entidad geográfica compuesta por una geometría y atributos definidos por el usuario. |
+| [DynamicFeature](/psd/python-net/aspose.gis/dynamicfeature/) | Una característica geográfica compuesta por una geometría y atributos definidos por el usuario. |
 | [Extent](/psd/python-net/aspose.gis/extent/) | Una caja delimitadora espacial bidimensional. |
-| [Feature](/psd/python-net/aspose.gis/feature/) | Una entidad geográfica compuesta por una geometría y atributos definidos por el usuario. |
+| [Feature](/psd/python-net/aspose.gis/feature/) | Una característica geográfica compuesta por una geometría y atributos definidos por el usuario. |
 | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) | Un atributo de un [Feature](/psd/python-net/aspose.gis/feature/). |
 | [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) | Una [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) define qué atributos están disponibles para una [Feature](/psd/python-net/aspose.gis/feature/). |
 | [FeatureStyle](/psd/python-net/aspose.gis/featurestyle/) | La clase raíz abstracta de la jerarquía de estilos de características. |
@@ -42,10 +42,10 @@ url: /es/python-net/aspose.gis/
 | [RasterDriver](/psd/python-net/aspose.gis/rasterdriver/) | Un controlador para un formato rasterizado específico. |
 | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions/) | Opciones para un [RasterDriver](/psd/python-net/aspose.gis/rasterdriver/). |
 | [SavingOptions](/psd/python-net/aspose.gis/savingoptions/) | Opciones para guardar [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence/) en un archivo. |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) | Representa una capa vectorial.<br/>            Una capa vectorial es una colección de características geográficas, almacenadas en un archivo. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) | Representa una capa vectorial.<br/>            Una capa vectorial es una colección de características geográficas, almacenada en un archivo. |
 | [XmlNodeLink](/psd/python-net/aspose.gis/xmlnodelink/) | Enlaces basados en nodos XML a partes de fuentes |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype/) | El tipo de datos de un atributo de característica. |
 | [AutoIds](/psd/python-net/aspose.gis/autoids/) | Generar IDs automáticamente. |

@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLineSegment Clase"
+title: "Clase MeasuredLineSegment"
 type: docs
 weight: 70
 url: /es/python-net/aspose.gis.labeling.line/measuredlinesegment/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.labeling.line/measuredlinesegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Inicializa una nueva instancia de la clase MeasuredLineSegment |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | along_line_center | double | r |  |
 | along_line_end | double | r |  |

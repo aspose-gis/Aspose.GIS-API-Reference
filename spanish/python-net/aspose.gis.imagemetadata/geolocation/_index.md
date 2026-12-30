@@ -1,5 +1,5 @@
 ---
-title: "Clase GeoLocation"
+title: "GeoLocation Clase"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.imagemetadata/geolocation/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.imagemetadata/geolocation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | latitud | double | r | Latitud de GeoLocation |
 | longitud | double | r | Longitud de GeoLocation |

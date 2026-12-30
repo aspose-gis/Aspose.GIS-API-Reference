@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.painting/penstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | CUSTOM |  |
 | DASH |  |
 | DASH_DOT |  |
 | DASH_DOT_DOT |  |
-| DOT |  |
+| PUNTO |  |
 | NINGUNO |  |
-| SOLID |  |
+| SÓLIDO |  |

@@ -16,7 +16,7 @@ url: /es/python-net/aspose.gis/featurestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Obtiene una instancia de estilo nulo. |
 

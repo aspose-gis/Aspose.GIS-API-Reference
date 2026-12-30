@@ -9,6 +9,6 @@ url: /es/python-net/aspose.gis.formats.inmemory/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [InMemoryDriver](/psd/python-net/aspose.gis.formats.inmemory/inmemorydriver/) | Un controlador para trabajar con datos en memoria. |

@@ -16,19 +16,19 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Region()](#Region__1) | Inicializa una nueva instancia de la clase Region |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | pincel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
-| center | Nullable<Coordinate> | r/w |  |
+| centro | Nullable<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | pluma | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | polígonos | System.Collections.Generic.List<Polygon> | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

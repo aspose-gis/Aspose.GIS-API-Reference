@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.rendering.colorizers/bandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [BandColor()](#BandColor__1) | Inicializa una nueva instancia de la clase [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | band_index | int | r/w | Especifica el índice de la banda. La numeración comienza en 0. |
 | max | double | r/w | Especifica el valor máximo. |

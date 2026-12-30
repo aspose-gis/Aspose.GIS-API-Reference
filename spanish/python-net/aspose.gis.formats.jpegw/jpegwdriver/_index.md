@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.formats.jpegw/jpegwdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_open_layers | bool | r | Obtiene un valor que indica si este controlador puede abrir capas raster. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [open_layer(path)](#open_layer_path_1) | Abre una capa para lectura. |
 | [open_layer(path)](#open_layer_path_2) | Abre una capa para lectura. |

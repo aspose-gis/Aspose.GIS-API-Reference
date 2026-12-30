@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis/geoconvert/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | Devuelve la posición calculada como una cadena en el formato especificado. |
 | [as_point_text(point, format)](#as_point_text_point_format_2) | Devuelve la posición calculada como una cadena en el formato especificado. |
@@ -82,7 +82,7 @@ Convierte la cadena que contiene coordenadas a un objeto IPoint.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| text | string | Una cadena que contiene coordenadas para convertir.<br/>            La cadena debe contener tanto la latitud como la longitud de la coordenada.<br/>            Las coordenadas deben estar separadas por espacios, por coma o por punto y coma. |
+| text | string | Una cadena que contiene coordenadas para convertir.<br/>            La cadena debe contener tanto la latitud como la longitud.<br/>            Las coordenadas deben estar separadas por espacios, por coma o por punto y coma. |
 
 **Returns**
 
@@ -104,8 +104,8 @@ Convierte la cadena que contiene coordenadas a un objeto IPoint. Un valor de ret
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| text | string | Una cadena que contiene coordenadas para convertir.<br/>            La cadena debe contener tanto la latitud como la longitud de la coordenada.<br/>            Las coordenadas deben estar separadas por espacios, por coma o por punto y coma. |
-| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Al regresar este método, contiene el objeto IPoint con las coordenadas analizadas, si la conversión tuvo éxito, o null si la conversión falló. |
+| text | string | Una cadena que contiene coordenadas para convertir.<br/>            La cadena debe contener tanto la latitud como la longitud.<br/>            Las coordenadas deben estar separadas por espacios, por coma o por punto y coma. |
+| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Cuando este método devuelve, contiene el objeto IPoint con las coordenadas analizadas, si la conversión tuvo éxito, o null si la conversión falló. |
 
 **Returns**
 

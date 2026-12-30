@@ -1,5 +1,5 @@
 ---
-title: "PainterPenOptions Clase"
+title: "Clase PainterPenOptions"
 type: docs
 weight: 90
 url: /es/python-net/aspose.gis.painting/painterpenoptions/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.painting/painterpenoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PainterPenOptions()](#PainterPenOptions__1) | Inicializa una nueva instancia de la clase PainterPenOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
 | color | System.Drawing.Color | r/w |  |

@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.raster/rasterrect/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterRect(x, y, width, height)](#RasterRect_x_y_width_height_1) | Crea una instancia de [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | altura | int | r | Obtiene la altura (recuento de filas). |
 | width | int | r | Obtiene el ancho (recuento de columnas). |

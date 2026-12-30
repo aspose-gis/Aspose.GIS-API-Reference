@@ -1,5 +1,5 @@
 ---
-title: "IFromDefinitionDataSource Class"
+title: "Clase IFromDefinitionDataSource"
 type: docs
 weight: 20
 url: /es/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_empty_layer()](#get_empty_layer__1) | Permite crear una capa vacía. Esto puede ser útil al agregar un nuevo registro a la base de datos.<br/>            Pero luego la capa puede usarse para editar los registros recién añadidos. |
 

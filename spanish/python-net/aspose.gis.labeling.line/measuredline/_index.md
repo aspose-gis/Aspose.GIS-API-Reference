@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine Clase"
+title: "Clase MeasuredLine"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.labeling.line/measuredline/
@@ -14,20 +14,20 @@ url: /es/python-net/aspose.gis.labeling.line/measuredline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MeasuredLine(line)](#MeasuredLine_line_1) | Inicializa una nueva instancia de la clase MeasuredLine |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | distance_to_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
-| está_cerrado | bool | r |  |
+| is_closed | bool | r |  |
 | línea | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
 | middle_of_line | double | r |  |
 | segment_lengths | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | total_line_length | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_point_by_distance(distance_along_line)](#get_point_by_distance_distance_along_line_1) |    |
 | [get_segment_index(distance_along_line)](#get_segment_index_distance_along_line_2) |    |

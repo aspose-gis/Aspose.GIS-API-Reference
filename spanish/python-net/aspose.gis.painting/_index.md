@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.painting/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine/) |  |
 | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions/) |  |
@@ -32,7 +32,7 @@ url: /es/python-net/aspose.gis.painting/
 | [SystemDrawingPaintEngine](/psd/python-net/aspose.gis.painting/systemdrawingpaintengine/) |  |
 | [SystemDrawingTextureBrush](/psd/python-net/aspose.gis.painting/systemdrawingtexturebrush/) |  |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle/) |  |
 | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle/) |  |

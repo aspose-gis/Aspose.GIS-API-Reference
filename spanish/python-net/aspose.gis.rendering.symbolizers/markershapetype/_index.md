@@ -14,11 +14,11 @@ Un tipo de forma del marcador.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | CIRCLE | Forma de círculo. |
 | CROSS | Forma de cruz. |
-| SQUARE | Forma cuadrada. |
+| SQUARE | Forma de cuadrado. |
 | STAR | Forma de estrella. |
 | TRIANGLE | Forma de triángulo. |
-| X | Forma de letra 'X'. |
+| X | Forma de la letra 'X'. |

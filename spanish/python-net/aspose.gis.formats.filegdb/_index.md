@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.filegdb/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | Una cuadrícula de precisión de coordenadas dentro de una capa FileGDB. |
 | [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | Un controlador para el formato ESRI File Geodatabase. |

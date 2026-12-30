@@ -1,5 +1,5 @@
 ---
-title: "ProjectionParameters Clase"
+title: "Clase ProjectionParameters"
 type: docs
 weight: 40
 url: /es/python-net/aspose.gis.projections/projectionparameters/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.projections/projectionparameters/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectionParameters()](#ProjectionParameters__1) | Inicializa una nueva instancia de la clase ProjectionParameters |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | azimut | Nullable<double> | r/w |  |
 | ellipsoid_properties | [EllipsoidProperties](/psd/python-net/aspose.gis.projections/ellipsoidproperties) | r/w |    |

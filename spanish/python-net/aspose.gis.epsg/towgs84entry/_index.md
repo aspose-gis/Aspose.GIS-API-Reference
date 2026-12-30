@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.epsg/towgs84entry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [ToWgs84Entry()](#ToWgs84Entry__1) | Inicializa una nueva instancia de la clase ToWgs84Entry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dx | float | r |  |
 | dy | float | r |  |
@@ -28,7 +28,7 @@ url: /es/python-net/aspose.gis.epsg/towgs84entry/
 | rz | float | r |  |
 | scale | float | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(dx, dy, dz, rx, ry, rz, scale)](#create_dx_dy_dz_rx_ry_rz_scale_1) |    |
 

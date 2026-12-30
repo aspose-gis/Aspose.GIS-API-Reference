@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.spatialreferencing/axis/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Axis(name, direction)](#Axis_name_direction_1) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Dirección de este eje. |
 | is_east_west_axis | bool | r | Detecta si la dirección del eje es Este u Oeste. |

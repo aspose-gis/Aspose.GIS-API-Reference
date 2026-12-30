@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | Inicializa una nueva instancia de la clase DatabaseDataSourceBuilder |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [from_query(query)](#from_query_query_1) | Configurando la fuente de datos para consultas de base de datos personalizadas. |
 

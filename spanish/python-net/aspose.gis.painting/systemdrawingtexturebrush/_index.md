@@ -1,5 +1,5 @@
 ---
-title: "Clase SystemDrawingTextureBrush"
+title: "SystemDrawingTextureBrush Clase"
 type: docs
 weight: 200
 url: /es/python-net/aspose.gis.painting/systemdrawingtexturebrush/
@@ -16,15 +16,15 @@ url: /es/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | Inicializa una nueva instancia de la clase SystemDrawingTextureBrush |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | pincel | System.Drawing.TextureBrush | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

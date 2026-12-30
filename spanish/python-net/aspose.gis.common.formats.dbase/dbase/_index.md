@@ -1,5 +1,5 @@
 ---
-title: "DBase Clase"
+title: "Clase DBase"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.common.formats.dbase/dbase/
@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.common.formats.dbase/dbase/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | codificación | System.Text.Encoding | r |  |
 | campos | System.Collections.Generic.IList<DBaseField> | r |  |
 | records_count | long | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | add_field(name, type, width, precision) |  |
 | [add_record()](#add_record__1) |    |

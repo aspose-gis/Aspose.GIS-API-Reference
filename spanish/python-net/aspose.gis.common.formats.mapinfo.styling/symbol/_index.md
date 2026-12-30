@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Symbol()](#Symbol__1) | Inicializa una nueva instancia de la clase Symbol |
 | [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Inicializa una nueva instancia de la clase Symbol |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | forma | int | r |  |

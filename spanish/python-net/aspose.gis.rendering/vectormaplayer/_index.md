@@ -16,7 +16,7 @@ url: /es/python-net/aspose.gis.rendering/vectormaplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [VectorMapLayer(features_sequence)](#VectorMapLayer_features_sequence_1) | Crea una nueva instancia con el simbolizador predeterminado. |
 | [VectorMapLayer(features_sequence, symbolizer)](#VectorMapLayer_features_sequence_symbolizer_2) | Crea una nueva instancia con el simbolizador predeterminado. |
@@ -26,14 +26,14 @@ url: /es/python-net/aspose.gis.rendering/vectormaplayer/
 | [VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open)](#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6) | Crea una nueva instancia. |
 | [VectorMapLayer(layer, symbolizer, labeling, keep_open)](#VectorMapLayer_layer_symbolizer_labeling_keep_open_7) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | La secuencia de características representada por este <c>VectorMapLayer</c>. |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Especifica opciones de deformación de la capa del mapa. |
 | opacity | double | r/w | Opacidad de la capa. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Simbolizador a usar para renderizar las características de la capa. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Simbolizador a usar para renderizar características de la capa. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [import_sld(path, options)](#import_sld_path_options_1) | Importa estilo desde el archivo Styled Layer Descriptor ubicado en la ruta especificada. |
 | [import_sld(path, options)](#import_sld_path_options_2) | Importa estilo desde el archivo Styled Layer Descriptor ubicado en la ruta especificada. |
@@ -53,7 +53,7 @@ Crea una nueva instancia con el simbolizador predeterminado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de entidades. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de características. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer) {#VectorMapLayer_features_sequence_symbolizer_2}
 
@@ -68,8 +68,8 @@ Crea una nueva instancia con el simbolizador predeterminado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de entidades. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el simbolizador predeterminado. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de características. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword="null" />, se usará el simbolizador predeterminado. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) {#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3}
 
@@ -84,10 +84,10 @@ Crea una nueva instancia con el simbolizador predeterminado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de entidades. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el simbolizador predeterminado. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etiquetado a usar para etiquetar características en la capa. Si <see langword=\"null\" />, se utilizará el [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predeterminado. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Especifica un valor para una referencia espacial de origen (capa\\secuencia) si falta. Se usará null por defecto. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de características. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword="null" />, se usará el simbolizador predeterminado. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etiquetado a usar para etiquetar características en la capa. Si <see langword="null" />, se usará el [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predeterminado. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Especifica un valor para una referencia espacial de origen (capa\secuencia) si falta. Se usará null por defecto. |
 
 ### Constructor: VectorMapLayer(layer, keep_open) {#VectorMapLayer_layer_keep_open_4}
 
@@ -119,7 +119,7 @@ Crea una nueva instancia.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Capa vectorial. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el simbolizador predeterminado. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword="null" />, se usará el simbolizador predeterminado. |
 | keep_open | bool | <see langword=\"true\" /> para dejar la capa abierta después de que el objeto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) sea eliminado; de lo contrario, <see langword=\"false\" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6}
@@ -136,9 +136,9 @@ Crea una nueva instancia.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Capa vectorial. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el simbolizador predeterminado. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etiquetado a usar para etiquetar características en la capa. Si <see langword=\"null\" />, se utilizará el [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predeterminado. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Especifica un valor para una referencia espacial de origen (capa\\secuencia) si falta. Se usará null por defecto. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword="null" />, se usará el simbolizador predeterminado. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etiquetado a usar para etiquetar características en la capa. Si <see langword="null" />, se usará el [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predeterminado. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Especifica un valor para una referencia espacial de origen (capa\secuencia) si falta. Se usará null por defecto. |
 | keep_open | bool | <see langword=\"true\" /> para dejar la capa abierta después de que el objeto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) sea eliminado; de lo contrario, <see langword=\"false\" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_keep_open_7}
@@ -155,8 +155,8 @@ Crea una nueva instancia.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Capa vectorial. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el simbolizador predeterminado. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etiquetado a usar para etiquetar características en la capa. Si <see langword=\"null\" />, se utilizará el [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predeterminado. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizador a usar para renderizar la capa. Si <see langword="null" />, se usará el simbolizador predeterminado. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etiquetado a usar para etiquetar características en la capa. Si <see langword="null" />, se usará el [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predeterminado. |
 | keep_open | bool | <see langword=\"true\" /> para dejar la capa abierta después de que el objeto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) sea eliminado; de lo contrario, <see langword=\"false\" />. |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_1}
@@ -204,6 +204,6 @@ Importa estilo desde la cadena Styled Layer Descriptor especificada.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| sld | string | Descriptor de capa con estilo. |
+| sld | string | Descriptor de capa estilizada. |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Opciones de importación. |
 

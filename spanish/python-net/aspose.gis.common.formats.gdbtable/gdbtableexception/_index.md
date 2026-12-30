@@ -1,5 +1,5 @@
 ---
-title: "Clase GdbTableException"
+title: "GdbTableException Clase"
 type: docs
 weight: 130
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbTableException()](#GdbTableException__1) | Inicializa una nueva instancia de la clase GdbTableException |
 | [GdbTableException(message)](#GdbTableException_message_2) | Inicializa una nueva instancia de la clase GdbTableException |

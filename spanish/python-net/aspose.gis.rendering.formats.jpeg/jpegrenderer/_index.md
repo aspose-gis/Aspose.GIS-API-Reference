@@ -16,7 +16,7 @@ url: /es/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [render(map, output_path)](#render_map_output_path_1) | Renderiza el mapa. |
 | [render(map, output_path)](#render_map_output_path_2) | Renderiza el mapa. |

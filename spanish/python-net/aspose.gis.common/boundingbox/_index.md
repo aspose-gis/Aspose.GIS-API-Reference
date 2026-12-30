@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common/boundingbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [BoundingBox()](#BoundingBox__1) | Inicializa una nueva instancia de la clase BoundingBox |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) | r |    |
 | has_m | bool | r |  |
@@ -41,7 +41,7 @@ url: /es/python-net/aspose.gis.common/boundingbox/
 | z_max | double | r/w |  |
 | z_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | clear() |  |
 | [clone()](#clone__1) | Crea un nuevo objeto que es una copia de la instancia actual. |

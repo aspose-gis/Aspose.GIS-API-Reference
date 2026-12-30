@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common/boundingrectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [BoundingRectangle()](#BoundingRectangle__1) | Inicializa una nueva instancia de la clase BoundingRectangle |
 | [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | Inicializa una nueva instancia de la clase BoundingRectangle |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | área | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -33,7 +33,7 @@ url: /es/python-net/aspose.gis.common/boundingrectangle/
 | y_max | double | r/w |  |
 | y_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Crea un nuevo objeto que es una copia de la instancia actual. |
 | [contains(c)](#contains_c_2) |    |

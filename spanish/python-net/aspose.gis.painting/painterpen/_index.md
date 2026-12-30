@@ -1,5 +1,5 @@
 ---
-title: "Clase PainterPen"
+title: "PainterPen Clase"
 type: docs
 weight: 80
 url: /es/python-net/aspose.gis.painting/painterpen/
@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.painting/painterpen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PainterPen()](#PainterPen__1) | Inicializa una nueva instancia de la clase PainterPen |
 | [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | Inicializa una nueva instancia de la clase PainterPen |
 | [PainterPen(options)](#PainterPen_options_3) | Inicializa una nueva instancia de la clase PainterPen |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
 | color | System.Drawing.Color | r |  |

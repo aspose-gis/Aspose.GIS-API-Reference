@@ -1,5 +1,5 @@
 ---
-title: "Clase PaintEngineOptions"
+title: "PaintEngineOptions Clase"
 type: docs
 weight: 20
 url: /es/python-net/aspose.gis.painting/paintengineoptions/
@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.painting/paintengineoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PaintEngineOptions()](#PaintEngineOptions__1) | Inicializa una nueva instancia de la clase PaintEngineOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 | altura | int | r/w |  |
 | resolución | int | r/w |  |
 | width | int | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Crea un nuevo objeto que es una copia de la instancia actual. |
 

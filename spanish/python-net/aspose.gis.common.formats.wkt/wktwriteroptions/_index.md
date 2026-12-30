@@ -1,5 +1,5 @@
 ---
-title: "WktWriterOptions Clase"
+title: "Clase WktWriterOptions"
 type: docs
 weight: 100
 url: /es/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [WktWriterOptions()](#WktWriterOptions__1) | Inicializa una nueva instancia de la clase WktWriterOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dispose_writer | bool | r/w |  |
 | force_uppercase_keywords | bool | r/w |  |

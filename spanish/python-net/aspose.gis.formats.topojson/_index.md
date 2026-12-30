@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.topojson/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [TopoJsonDriver](/psd/python-net/aspose.gis.formats.topojson/topojsondriver/) | Un controlador para el formato TopoJSON. |
 | [TopoJsonOptions](/psd/python-net/aspose.gis.formats.topojson/topojsonoptions/) | Opciones específicas del controlador para el formato TopoJSON. |

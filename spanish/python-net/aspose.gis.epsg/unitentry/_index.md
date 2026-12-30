@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.epsg/unitentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [UnitEntry()](#UnitEntry__1) | Inicializa una nueva instancia de la clase UnitEntry |
 | [UnitEntry(name, factor)](#UnitEntry_name_factor_2) | Inicializa una nueva instancia de la clase UnitEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | factor | double | r |  |
 | nombre | string | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, factor)](#create_name_factor_1) |    |
 

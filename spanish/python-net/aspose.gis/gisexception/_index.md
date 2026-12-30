@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis/gisexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GisException()](#GisException__1) | Inicializa una nueva instancia de la clase [GisException](/psd/python-net/aspose.gis/gisexception/). |
 | [GisException(message)](#GisException_message_2) | Inicializa una nueva instancia de la clase [GisException](/psd/python-net/aspose.gis/gisexception/). |

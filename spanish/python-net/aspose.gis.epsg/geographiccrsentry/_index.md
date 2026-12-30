@@ -1,5 +1,5 @@
 ---
-title: "GeographicCrsEntry Clase"
+title: "Clase GeographicCrsEntry"
 type: docs
 weight: 50
 url: /es/python-net/aspose.gis.epsg/geographiccrsentry/
@@ -14,20 +14,20 @@ url: /es/python-net/aspose.gis.epsg/geographiccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeographicCrsEntry()](#GeographicCrsEntry__1) | Inicializa una nueva instancia de la clase GeographicCrsEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| datum_code | int | r |  |
+| código_datum | int | r |  |
 | obsoleto | bool | r |  |
 | nombre | string | r |  |
 | tridimensional | bool | r |  |
-| to_wgs_84_entry_index | int | r |  |
-| unit_code | int | r |  |
+| índice_entrada_a_wgs_84 | int | r |  |
+| código_unidad | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)](#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1) |    |
 
@@ -55,9 +55,9 @@ Inicializa una nueva instancia de la clase GeographicCrsEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| to_wgs_84_entry_index | int |  |
-| datum_code | int |  |
-| unit_code | int |  |
+| índice_entrada_a_wgs_84 | int |  |
+| código_datum | int |  |
+| código_unidad | int |  |
 | tridimensional | bool |  |
 | obsoleto | bool |  |
 

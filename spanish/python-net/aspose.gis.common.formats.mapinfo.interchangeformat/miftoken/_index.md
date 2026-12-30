@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MifToken()](#MifToken__1) | Inicializa una nueva instancia de la clase MifToken |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | close [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
 | comma [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
@@ -28,7 +28,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | text | string | r |  |
 | token_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) | r |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_keyword(keyword)](#is_keyword_keyword_1) |    |
 | [keyword(text)](#keyword_text_2) |    |

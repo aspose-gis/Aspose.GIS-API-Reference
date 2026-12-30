@@ -14,21 +14,21 @@ url: /es/python-net/aspose.gis.rendering/measurement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Measurement()](#Measurement__1) | Inicializa una nueva instancia de la clase Measurement |
 | [Measurement(value, unit)](#Measurement_value_unit_2) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Una unidad de medida. |
-| value | double | r | Un número que indica la longitud de la medida. |
+| valor | double | r | Un número que indica la longitud de la medida. |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Una medida de longitud cero. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [inches(value)](#inches_value_1) | Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en pulgadas. |
-| [map_units(value)](#map_units_value_2) | Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en unidades de referencia espacial de los mapas. |
+| [map_units(value)](#map_units_value_2) | Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en unidades de Referencia Espacial de los mapas. |
 | [meters_on_earth(value)](#meters_on_earth_value_3) | Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en metros en la Tierra. |
 | [millimeters(value)](#millimeters_value_4) | Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en milímetros. |
 | [pixels(value)](#pixels_value_5) | Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en píxeles. |
@@ -57,7 +57,7 @@ Crea una nueva instancia.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Un número que indica la longitud de la medida. |
+| valor | double | Un número que indica la longitud de la medida. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Una unidad de medida. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -73,7 +73,7 @@ Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Número de pulgadas. |
+| valor | double | Número de pulgadas. |
 
 **Returns**
 
@@ -89,13 +89,13 @@ Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en
  map_units(value) 
 ```
 
-Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en unidades de referencia espacial de los mapas.
+Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en unidades de Referencia Espacial de los mapas.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Número de unidades. |
+| valor | double | Número de unidades. |
 
 **Returns**
 
@@ -117,7 +117,7 @@ Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Número de metros. |
+| valor | double | Número de metros. |
 
 **Returns**
 
@@ -139,7 +139,7 @@ Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Número de milímetros. |
+| valor | double | Número de milímetros. |
 
 **Returns**
 
@@ -161,7 +161,7 @@ Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Número de píxeles. |
+| valor | double | Número de píxeles. |
 
 **Returns**
 
@@ -183,7 +183,7 @@ Devuelve una nueva instancia de <c>Measurement</c> que representa la longitud en
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double | Número de puntos. |
+| valor | double | Número de puntos. |
 
 **Returns**
 

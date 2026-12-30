@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.common/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | [AbstractPathInternalExtensions](/psd/python-net/aspose.gis.common/abstractpathinternalextensions/) |  |
@@ -33,6 +33,6 @@ url: /es/python-net/aspose.gis.common/
 | [Size](/psd/python-net/aspose.gis.common/size/) |  |
 | [StringOperations](/psd/python-net/aspose.gis.common/stringoperations/) |  |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [Quadrant](/psd/python-net/aspose.gis.common/quadrant/) |  |

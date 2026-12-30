@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | CERRAR |  |
 | COMA |  |
@@ -23,4 +23,4 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | NUEVA_LÍNEA |  |
 | NÚMERO |  |
 | ABRIR |  |
-| CADENA |  |
+| STRING |  |

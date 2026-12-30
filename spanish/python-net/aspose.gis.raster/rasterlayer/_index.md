@@ -14,30 +14,30 @@ url: /es/python-net/aspose.gis.raster/rasterlayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | band_count | int | r | Obtiene el número de bandas en la capa raster. |
 | bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Obtiene los límites del raster. |
 | cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Obtiene el tamaño de celda o píxel del raster. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Obtiene el [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) que instanció esta capa. |
-| altura | int | r | Obtiene la altura del raster en píxeles. También se conoce como recuento de filas. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Obtiene los valores que representan el fondo o 'sin datos' del raster. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtiene un sistema de referencia espacial del raster.<br/>            Puede ser <see langword=\"null\" /> si es desconocido. |
-| upper_left_x | double | r | Obtiene la coordenada x de la esquina superior izquierda del raster. |
-| upper_left_y | double | r | Obtiene la coordenada y de la esquina superior izquierda del raster. |
-| width | int | r | Obtiene el ancho del raster en píxeles. También se conoce como recuento de columnas. |
+| altura | int | r | Obtiene la altura del ráster en píxeles. También se conoce como recuento de filas. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Obtiene los valores que representan el fondo o 'sin datos' del ráster. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtiene un sistema de referencia espacial del ráster.<br/>            Puede ser <see langword="null" /> si es desconocido. |
+| upper_left_x | double | r | Obtiene la coordenada x de la esquina superior izquierda del ráster. |
+| upper_left_y | double | r | Obtiene la coordenada y de la esquina superior izquierda del ráster. |
+| width | int | r | Obtiene el ancho del ráster en píxeles. También se conoce como recuento de columnas. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | Recorta la capa raster usando una forma (y máscara de banda). |
-| [crop(masks)](#crop_masks_2) | Recorta la capa raster usando una máscara de banda). |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | Recorta la capa ráster usando una forma geométrica (y una máscara de banda). |
+| [crop(masks)](#crop_masks_2) | Recorta la capa ráster usando una máscara de banda). |
 | [get_band(index)](#get_band_index_3) | Obtiene una banda por el índice especificado. |
 | [get_extent()](#get_extent__4) | Calcula la extensión espacial de esta capa. |
 | [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Convierte la columna y fila especificadas a la coordenada espacial. |
-| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Calcula estadísticas resumidas que consisten en recuento, suma, media, mínimo, máximo. |
+| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Calcula estadísticas resumidas que consisten en recuento, suma, media, mínimo y máximo. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Lee los valores en la celda especificada. |
 | [get_values_dump(rect)](#get_values_dump_rect_8) | Lee los valores en el bloque especificado como una matriz unidimensional. |
-| [warp(options)](#warp_options_9) | Deforma la capa raster a otra. |
+| [warp(options)](#warp_options_9) | Deforma la capa ráster a otra. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -47,20 +47,20 @@ url: /es/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-Recorta la capa raster usando una forma (y máscara de banda).
+Recorta la capa ráster usando una forma geométrica (y una máscara de banda).
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometría representa la forma. |
-| máscaras | double | Máscara para capa de recorte |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometría que representa la forma geométrica. |
+| máscaras | double | Máscara para la capa recortada |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La capa raster recortada. Si no se encuentran intersecciones devuelve <see langword=\"null\" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La capa ráster recortada. Si no se encuentran intersecciones devuelve <see langword="null" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -70,19 +70,19 @@ Recorta la capa raster usando una forma (y máscara de banda).
  crop(masks) 
 ```
 
-Recorta la capa raster usando una máscara de banda).
+Recorta la capa ráster usando una máscara de banda).
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| máscaras | double | Máscara para capa de recorte |
+| máscaras | double | Máscara para la capa recortada |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La capa raster recortada. Si no se encuentran intersecciones devuelve <see langword=\"null\" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La capa ráster recortada. Si no se encuentran intersecciones devuelve <see langword="null" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -98,13 +98,13 @@ Obtiene una banda por el índice especificado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Los números de banda comienzan en 0 y se asume que la banda es 0 si no se especifica. |
+| index | int | Los números de banda comienzan en 0 y se asume que la banda es 0 si no se especifica. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Devuelve metadatos básicos sobre una banda raster. |
+| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Devuelve metadatos básicos sobre una banda de ráster. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -143,7 +143,7 @@ Convierte la columna y fila especificadas a la coordenada espacial.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Devuelve la coordenada x de la esquina superior izquierda dada una columna y fila. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Devuelve la coordenada x de la esquina superior izquierda dada una columna y una fila. |
 
 
 ### Method: get_statistics(band_index, exclude_nodata_value) {#get_statistics_band_index_exclude_nodata_value_6}
@@ -153,7 +153,7 @@ Convierte la columna y fila especificadas a la coordenada espacial.
  get_statistics(band_index, exclude_nodata_value) 
 ```
 
-Calcula estadísticas resumidas que consisten en recuento, suma, media, mínimo, máximo.
+Calcula estadísticas resumidas que consisten en recuento, suma, media, mínimo y máximo.
 
 **Parameters:**
 
@@ -221,7 +221,7 @@ Lee los valores en el bloque especificado como una matriz unidimensional.
  warp(options) 
 ```
 
-Deforma la capa raster a otra.
+Deforma la capa ráster a otra.
 
 **Parameters:**
 
@@ -233,6 +233,6 @@ Deforma la capa raster a otra.
 
 | Tipo | Descripción |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La capa raster deformada. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La capa raster de deformación. |
 
 

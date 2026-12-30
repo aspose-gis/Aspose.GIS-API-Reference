@@ -16,13 +16,13 @@ url: /es/python-net/aspose.gis.rendering/rastermaplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizador a usar para renderizar celdas del ráster. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizador a usar para renderizar celdas del raster. |
 | opacity | double | r/w | Opacidad de la capa. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Especifica opciones de deformación de la capa en un mapa. |
 
@@ -40,7 +40,7 @@ Crea una nueva instancia.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Capa ráster. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Simbolizador a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el colorizador predeterminado. |
+| layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Capa raster. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer a usar para renderizar la capa. Si <see langword=\"null\" />, se usará el colorizador predeterminado. |
 | keep_open | bool | <see langword=\"true\" /> para dejar la capa abierta después de que el objeto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) sea eliminado; de lo contrario, <see langword=\"false\" />. |
 

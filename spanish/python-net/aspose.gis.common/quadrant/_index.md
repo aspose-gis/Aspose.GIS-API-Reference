@@ -1,5 +1,5 @@
 ---
-title: "Quadrant Enumeración"
+title: "Enumeración Quadrant"
 type: docs
 weight: 1200
 url: /es/python-net/aspose.gis.common/quadrant/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common/quadrant/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | NORTH_EAST |  |
 | NORTH_WEST |  |

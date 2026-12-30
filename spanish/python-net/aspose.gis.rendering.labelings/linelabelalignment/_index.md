@@ -14,7 +14,7 @@ Especifica cómo se alinea la etiqueta con la línea.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | CURVED | La etiqueta sigue la forma de la línea. |
 | HORIZONTAL | Sin alineación. La etiqueta es horizontal. |

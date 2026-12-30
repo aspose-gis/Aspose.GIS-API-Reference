@@ -1,5 +1,5 @@
 ---
-title: "LocalFilePath Clase"
+title: "Clase LocalFilePath"
 type: docs
 weight: 570
 url: /es/python-net/aspose.gis.common/localfilepath/
@@ -16,16 +16,16 @@ url: /es/python-net/aspose.gis.common/localfilepath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [LocalFilePath(path)](#LocalFilePath_path_1) | Inicializa una nueva instancia de la clase LocalFilePath |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ubicación | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [combine(filename)](#combine_filename_1) |    |
 | delete() |  |
@@ -102,7 +102,7 @@ Inicializa una nueva instancia de la clase LocalFilePath
 
 | Tipo | Descripción |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

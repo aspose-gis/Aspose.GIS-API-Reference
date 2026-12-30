@@ -1,5 +1,5 @@
 ---
-title: "SvgTextureBrush Clase"
+title: "Clase SvgTextureBrush"
 type: docs
 weight: 170
 url: /es/python-net/aspose.gis.painting/svgtexturebrush/
@@ -16,15 +16,15 @@ url: /es/python-net/aspose.gis.painting/svgtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Inicializa una nueva instancia de la clase SvgTextureBrush |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | url_pattern_id | string | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

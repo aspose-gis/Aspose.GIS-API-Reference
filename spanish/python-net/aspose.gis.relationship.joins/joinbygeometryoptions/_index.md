@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | joined_attributes_prefix | string | r/w | Especifica una cadena de prefijo para los nombres de los atributos unidos. El valor predeterminado es \"joined_\". |
 | radio | double | r/w | Especifica un radio para buscar la geometría unida. |

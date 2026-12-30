@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.wkb/ewkbflags/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | M |  |
 | SRID |  |

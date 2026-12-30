@@ -1,5 +1,5 @@
 ---
-title: "IGraphcialObjectsFile Clase"
+title: "Clase IGraphcialObjectsFile"
 type: docs
 weight: 130
 url: /es/python-net/aspose.gis.common.formats.mapinfo/igraphcialobjectsfile/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo/igraphcialobjectsfile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 

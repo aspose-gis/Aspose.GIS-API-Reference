@@ -1,5 +1,5 @@
 ---
-title: "NumberOperations Clase"
+title: "Clase NumberOperations"
 type: docs
 weight: 740
 url: /es/python-net/aspose.gis.common/numberoperations/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common/numberoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| EPSILON [estático] | double | r |  |
+| EPSILON [static] | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clamp(value, min, max)](#clamp_value_min_max_1) |    |
 | [degrees_to_radians(degrees)](#degrees_to_radians_degrees_2) |    |
@@ -45,7 +45,7 @@ url: /es/python-net/aspose.gis.common/numberoperations/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | double |  |
+| valor | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -69,7 +69,7 @@ url: /es/python-net/aspose.gis.common/numberoperations/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| degrees | double |  |
+| grados | double |  |
 
 **Returns**
 
@@ -91,7 +91,7 @@ url: /es/python-net/aspose.gis.common/numberoperations/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| degrees | int |  |
+| grados | int |  |
 
 **Returns**
 
@@ -185,7 +185,7 @@ url: /es/python-net/aspose.gis.common/numberoperations/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| radians | double |  |
+| radianes | double |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /es/python-net/aspose.gis.common/numberoperations/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
+| longitud_en_radianes | double |  |
 | tolerancia | double |  |
 
 **Returns**

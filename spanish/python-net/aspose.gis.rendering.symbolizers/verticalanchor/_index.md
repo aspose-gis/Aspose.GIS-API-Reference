@@ -14,8 +14,8 @@ Especifica el lado que se alineará verticalmente.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| BOTTOM | Especifica que los lados inferiores estarán alineados |
-| CENTER | Especifica que los centros se alinearán. |
-| TOP | Especifica que los lados superiores estarán alineados. |
+| BOTTOM | Especifica que los lados inferiores se alinearán |
+| CENTER | Especifica que los centros estarán alineados. |
+| TOP | Especifica que los lados superiores se alinearán. |

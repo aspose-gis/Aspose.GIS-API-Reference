@@ -14,7 +14,7 @@ Especifica un patrón de relleno.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | BACKWARD_DIAGONAL_HATCH | Un patrón de líneas en diagonal desde la esquina superior derecha a la inferior izquierda. |
 | CROSS_HATCH | Un patrón de líneas horizontales y verticales que se cruzan. |
@@ -22,5 +22,5 @@ Especifica un patrón de relleno.
 | FORWARD_DIAGONAL_HATCH | Un patrón de líneas en diagonal desde la esquina superior izquierda a la inferior derecha. |
 | HORIZONTAL_HATCH | Un patrón de líneas horizontales. |
 | NINGUNO | No rellenar. |
-| SOLID | Relleno sólido. |
+| SÓLIDO | Relleno sólido. |
 | VERTICAL_HATCH | Un patrón de líneas verticales. |

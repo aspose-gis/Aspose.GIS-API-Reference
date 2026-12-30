@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.geopackage/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) | Representa una colección de capas de características y capas de mosaicos en formato GeoPackage. |
 | [GeoPackageDriver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedriver/) | Un controlador para el formato de archivo GPKG. |

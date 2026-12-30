@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.imagemetadata/imagedata/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | artista | string | r | Etiqueta EXIF Artist |
 | descripción | string | r | Etiqueta EXIF ImageDescription |

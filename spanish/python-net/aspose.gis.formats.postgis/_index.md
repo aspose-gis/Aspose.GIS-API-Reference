@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.postgis/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [PostGisDriver](/psd/python-net/aspose.gis.formats.postgis/postgisdriver/) | Un controlador para la base de datos PostGIS. |
-| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | Opciones específicas del controlador para el formato PostGis.<br/>            Por el momento, el controlador no ofrece opciones personalizables. |
+| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | Opciones específicas del controlador para el formato PostGis.<br/>            En este momento, el controlador no ofrece opciones personalizables. |

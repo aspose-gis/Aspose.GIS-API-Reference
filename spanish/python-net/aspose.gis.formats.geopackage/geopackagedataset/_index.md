@@ -16,19 +16,19 @@ url: /es/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeoPackageDataset(path, options)](#GeoPackageDataset_path_options_1) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_layers | bool | r | Obtiene un valor que indica si este conjunto de datos puede crear capas vectoriales. |
 | can_remove_layers | bool | r | Obtiene un valor que indica si este conjunto de datos puede eliminar capas vectoriales. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Obtiene el [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) que instanció este conjunto de datos. |
 | layers_count | int | r | Obtiene el número de capas en este conjunto de datos. |
-| tile_layers_count | int | r | Obtiene el número de capas de mosaico en este conjunto de datos. |
+| tile_layers_count | int | r | Obtiene el número de capas de mosaicos en este conjunto de datos. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(path, driver)](#create_path_driver_1) | Crea un conjunto de datos. |
 | [create(path, driver)](#create_path_driver_2) | Crea un conjunto de datos. |
@@ -42,8 +42,8 @@ url: /es/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Este método aún está en desarrollo. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Este método aún está en desarrollo. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Obtiene el nombre de la capa en el índice especificado. |
-| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Obtiene el nombre de la capa de mosaico en el índice especificado. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Comprueba si el conjunto de datos actual tiene una capa con un nombre específico |
+| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Obtiene el nombre de la capa de mosaicos en el índice especificado. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Verifica si el conjunto de datos actual tiene una capa con un nombre específico |
 | [open(path, driver)](#open_path_driver_15) | Abre el conjunto de datos. |
 | [open(path, driver)](#open_path_driver_16) | Abre el conjunto de datos. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Abre el conjunto de datos. |
@@ -52,8 +52,8 @@ url: /es/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [open_layer(name, options)](#open_layer_name_options_20) | Abre la capa con el nombre especificado para lectura. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_21) | Abre la capa en el índice especificado para lectura. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_22) | Abre la capa en el índice especificado para lectura. |
-| [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Abre la capa de mosaico con el nombre especificado para lectura. |
-| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Abre la capa de mosaico en el índice especificado para lectura. |
+| [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Abre la capa de mosaicos con el nombre especificado para lectura. |
+| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Abre la capa de mosaicos en el índice especificado para lectura. |
 | [remove_layer(name)](#remove_layer_name_25) | Elimina la capa vectorial con el nombre especificado. |
 | [remove_layer_at(index)](#remove_layer_at_index_26) | Elimina la capa vectorial en el índice especificado. |
 | [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | Renombrar capa en el conjunto de datos |
@@ -314,7 +314,7 @@ Este método aún está en desarrollo.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa a editar. |
+| index | int | Índice de la capa a editar. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opciones de apertura. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema de referencia espacial para nuevas geometrías. |
 
@@ -338,7 +338,7 @@ Obtiene el nombre de la capa en el índice especificado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa. |
+| index | int | Índice de la capa. |
 
 **Returns**
 
@@ -354,13 +354,13 @@ Obtiene el nombre de la capa en el índice especificado.
  get_tile_layer_name(index) 
 ```
 
-Obtiene el nombre de la capa de mosaico en el índice especificado.
+Obtiene el nombre de la capa de mosaicos en el índice especificado.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa. |
+| index | int | Índice de la capa. |
 
 **Returns**
 
@@ -376,7 +376,7 @@ Obtiene el nombre de la capa de mosaico en el índice especificado.
  has_layer_with_name(name) 
 ```
 
-Comprueba si el conjunto de datos actual tiene una capa con un nombre específico
+Verifica si el conjunto de datos actual tiene una capa con un nombre específico
 
 **Parameters:**
 
@@ -388,7 +388,7 @@ Comprueba si el conjunto de datos actual tiene una capa con un nombre específic
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword=\"true\" />, si el conjunto de datos tiene una capa con este nombre; de lo contrario, <see langword=\"false\" /> |
+| bool | <see langword="true" />, si el conjunto de datos tiene una capa con este nombre; de lo contrario, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_15}
@@ -544,7 +544,7 @@ Abre la capa en el índice especificado para lectura.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa a abrir. |
+| index | int | Índice de la capa a abrir. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opciones de apertura. |
 
 **Returns**
@@ -567,7 +567,7 @@ Abre la capa en el índice especificado para lectura.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa a abrir. |
+| index | int | Índice de la capa a abrir. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Opciones de apertura. |
 
 **Returns**
@@ -584,7 +584,7 @@ Abre la capa en el índice especificado para lectura.
  open_tile_layer(name, options) 
 ```
 
-Abre la capa de mosaico con el nombre especificado para lectura.
+Abre la capa de mosaicos con el nombre especificado para lectura.
 
 **Parameters:**
 
@@ -597,7 +597,7 @@ Abre la capa de mosaico con el nombre especificado para lectura.
 
 | Tipo | Descripción |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | La capa de mosaico se abrió para lectura. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | La capa de mosaicos abierta para lectura. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}
@@ -607,13 +607,13 @@ Abre la capa de mosaico con el nombre especificado para lectura.
  open_tile_layer_at(index, options) 
 ```
 
-Abre la capa de mosaico en el índice especificado para lectura.
+Abre la capa de mosaicos en el índice especificado para lectura.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa a abrir. |
+| index | int | Índice de la capa a abrir. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Opciones de apertura. |
 
 **Returns**
@@ -651,7 +651,7 @@ Elimina la capa vectorial en el índice especificado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa |
+| index | int | Índice de la capa |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_27}
 

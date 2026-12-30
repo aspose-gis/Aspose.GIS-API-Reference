@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbMultiPointShape()](#GdbMultiPointShape__1) | Inicializa una nueva instancia de la clase GdbMultiPointShape |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |

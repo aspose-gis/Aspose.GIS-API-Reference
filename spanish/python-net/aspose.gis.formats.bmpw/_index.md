@@ -9,6 +9,6 @@ url: /es/python-net/aspose.gis.formats.bmpw/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
-| [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | Un controlador para el ráster BmpW. |
+| [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | Un controlador para el raster BmpW. |

@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.rendering/rastermapresampling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterMapResampling()](#RasterMapResampling__1) | Inicializa una nueva instancia de la clase RasterMapResampling |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | altura | int | r/w | Especifica la altura del ráster en un mapa en píxeles y columnas.<br/>            Si el valor se establece en 0, la altura se calcula automáticamente. El valor predeterminado es "0". |
 | width | int | r/w | Especifica el ancho del ráster en un mapa en píxeles y columnas.<br/>            Si el valor se establece en 0, el ancho se calcula automáticamente. El valor predeterminado es "0". |

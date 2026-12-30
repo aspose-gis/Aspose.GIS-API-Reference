@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Crear una instancia de [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_block(x, y, size_x, size_y, velocity)](#add_block_x_y_size_x_size_y_velocity_1) | Agregar bloque a la celda |
 | [add_road(start_point, end_point, velocity)](#add_road_start_point_end_point_velocity_2) | Agregar carretera a la celda |
@@ -90,7 +90,7 @@ Encontrar el camino desde el punto de inicio hasta el objetivo
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | el Punto de inicio |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | el Punto de objetivo |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | el goa lPoint |
 | radio | double | el radio a buscar |
 
 **Returns**

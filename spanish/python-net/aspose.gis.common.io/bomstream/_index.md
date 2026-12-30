@@ -1,5 +1,5 @@
 ---
-title: "BomStream Clase"
+title: "Clase BomStream"
 type: docs
 weight: 30
 url: /es/python-net/aspose.gis.common.io/bomstream/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common.io/bomstream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [BomStream(stream)](#BomStream_stream_1) | Inicializa una nueva instancia de la clase BomStream |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bom_offset | int | r |  |
 

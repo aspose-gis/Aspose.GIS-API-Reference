@@ -16,17 +16,17 @@ url: /es/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MultiBandColor()](#MultiBandColor__1) | Inicializa una nueva instancia de la clase [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente alfa para nuestro ráster. |
-| blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente azul para nuestro ráster. |
-| green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente verde para nuestro ráster. |
+| alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente alfa de nuestro raster. |
+| blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente azul de nuestro raster. |
+| green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente verde de nuestro raster. |
 | null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | El [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) no dibuja nada y omite efectivamente el renderizado de las celdas a las que se aplica. |
-| red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente rojo para nuestro ráster. |
+| red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Especifica el componente rojo de nuestro raster. |
 
 
 ### Constructor: MultiBandColor() {#MultiBandColor__1}

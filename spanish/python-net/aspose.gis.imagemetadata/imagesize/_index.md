@@ -14,9 +14,9 @@ url: /es/python-net/aspose.gis.imagemetadata/imagesize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| altura | int | r | Altura de la Imagen |
-| width | int | r | Ancho de la Imagen |
+| altura | int | r | Altura de la imagen |
+| width | int | r | Ancho de la imagen |
 
 

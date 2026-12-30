@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis/savingoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SavingOptions()](#SavingOptions__1) | Inicializa una nueva instancia de la clase SavingOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Un convertidor personalizado para atributos.<br/>            Si no es <see langword="null" />, se llama para cada atributo de la capa fuente y se espera que lo modifique si es necesario. |
+| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Un convertidor personalizado para atributos.<br/>            Si no es <see langword=\"null\" />, se llama para cada atributo de la capa origen y se espera que lo modifique si es necesario. |
 | driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Opciones específicas del controlador para la capa de salida. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Opciones específicas del controlador para la capa de salida. |
 

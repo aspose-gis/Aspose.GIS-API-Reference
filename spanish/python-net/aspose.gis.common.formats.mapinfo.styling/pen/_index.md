@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Pen()](#Pen__1) | Inicializa una nueva instancia de la clase Pen |
 | [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Inicializa una nueva instancia de la clase Pen |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | patrón | int | r |  |

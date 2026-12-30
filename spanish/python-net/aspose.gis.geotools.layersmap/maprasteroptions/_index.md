@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapRasterOptions()](#MapRasterOptions__1) | Inicializa una nueva instancia de la clase MapRasterOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Especifica un valor para la referencia espacial de una capa. |
-| pixel_per_column | int | r/w | Ancho del raster en píxeles. |
-| pixel_per_row | int | r/w | Altura del raster en píxeles. |
-| raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | Capa ráster. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Especifica un valor para una referencia espacial de capa. |
+| pixel_per_column | int | r/w | Ancho del ráster en píxeles. |
+| pixel_per_row | int | r/w | Altura del ráster en píxeles. |
+| raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | Capa raster. |
 
 
 ### Constructor: MapRasterOptions() {#MapRasterOptions__1}

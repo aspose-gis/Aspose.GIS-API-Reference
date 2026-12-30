@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis/basefeatureattributecollection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | count | int | r | Obtiene el número de atributos en un [Feature](/psd/python-net/aspose.gis/feature/). |
 | is_locked | bool | r | Obtiene un valor que indica si esta colección de atributos está bloqueada. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | Agrega un atributo a la colección. |
 | [contains(name)](#contains_name_2) | Determina si la colección de atributos contiene un atributo con el nombre especificado. |
@@ -101,7 +101,7 @@ Elimina el atributo de la colección.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice del atributo. |
+| index | int | Índice del atributo. |
 
 ### Method: remove(name) {#remove_name_5}
 

@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.raster/irastervalues/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | Convierte los datos de banda especificados a un valor <see langword="bool" />. |
-| [as_byte(band_index)](#as_byte_band_index_2) | Convierte los datos de banda especificados a un valor <see langword="byte" />. |
-| [as_double(band_index)](#as_double_band_index_3) | Convierte los datos de banda especificados a un valor <see langword="double" />. |
-| [as_float(band_index)](#as_float_band_index_4) | Convierte los datos de banda especificados a un valor <see langword="float" />. |
-| [as_integer(band_index)](#as_integer_band_index_5) | Convierte los datos de banda especificados a un valor <see langword="int" />. |
-| [as_long(band_index)](#as_long_band_index_6) | Convierte los datos de banda especificados a un valor <see langword="long" />. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | Convierte los datos de banda especificados a un valor <see langword=\"bool\" />. |
+| [as_byte(band_index)](#as_byte_band_index_2) | Convierte los datos de banda especificados a un valor <see langword=\"byte\" />. |
+| [as_double(band_index)](#as_double_band_index_3) | Convierte los datos de banda especificados a un valor <see langword=\"double\" />. |
+| [as_float(band_index)](#as_float_band_index_4) | Convierte los datos de banda especificados a un valor <see langword=\"float\" />. |
+| [as_integer(band_index)](#as_integer_band_index_5) | Convierte los datos de banda especificados a un valor <see langword=\"int\" />. |
+| [as_long(band_index)](#as_long_band_index_6) | Convierte los datos de banda especificados a un valor <see langword=\"long\" />. |
 | [as_short(band_index)](#as_short_band_index_7) | Convierte los datos de banda especificados a un valor <see langword="short" />. |
 | [equals_no_data(band_index)](#equals_no_data_band_index_8) | Comprueba si el valor representa fondo o 'no data' en la banda especificada. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Obtiene el tipo de valores. |
@@ -35,7 +35,7 @@ url: /es/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-Convierte los datos de banda especificados a un valor <see langword="bool" />.
+Convierte los datos de banda especificados a un valor <see langword=\"bool\" />.
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Convierte los datos de banda especificados a un valor <see langword="bool" />.
  as_byte(band_index) 
 ```
 
-Convierte los datos de banda especificados a un valor <see langword="byte" />.
+Convierte los datos de banda especificados a un valor <see langword=\"byte\" />.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Convierte los datos de banda especificados a un valor <see langword="byte" />.
  as_double(band_index) 
 ```
 
-Convierte los datos de banda especificados a un valor <see langword="double" />.
+Convierte los datos de banda especificados a un valor <see langword=\"double\" />.
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ Convierte los datos de banda especificados a un valor <see langword="double" />.
  as_float(band_index) 
 ```
 
-Convierte los datos de banda especificados a un valor <see langword="float" />.
+Convierte los datos de banda especificados a un valor <see langword=\"float\" />.
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ Convierte los datos de banda especificados a un valor <see langword="float" />.
  as_integer(band_index) 
 ```
 
-Convierte los datos de banda especificados a un valor <see langword="int" />.
+Convierte los datos de banda especificados a un valor <see langword=\"int\" />.
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ Convierte los datos de banda especificados a un valor <see langword="int" />.
  as_long(band_index) 
 ```
 
-Convierte los datos de banda especificados a un valor <see langword="long" />.
+Convierte los datos de banda especificados a un valor <see langword=\"long\" />.
 
 **Parameters:**
 

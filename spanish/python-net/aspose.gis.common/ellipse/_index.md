@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.common/ellipse/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | Inicializa una nueva instancia de la clase Ellipse |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | rotación | double | r |  |
 | x_radio | double | r |  |
 | y_radio | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_angle(coordinate)](#get_angle_coordinate_1) |    |
 | [get_arc(start, end, clockwise)](#get_arc_start_end_clockwise_2) |    |

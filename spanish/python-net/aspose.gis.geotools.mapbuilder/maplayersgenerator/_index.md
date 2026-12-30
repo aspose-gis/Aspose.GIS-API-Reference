@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapLayersGenerator()](#MapLayersGenerator__1) | Inicializa una nueva instancia de la clase MapLayersGenerator |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_list_of_layers(options)](#get_list_of_layers_options_1) | Obtener lista de capas: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
 | [produce_map(options)](#produce_map_options_2) | Generar mapa. |

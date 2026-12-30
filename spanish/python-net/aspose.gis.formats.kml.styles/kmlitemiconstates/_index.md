@@ -1,5 +1,5 @@
 ---
-title: "Enumeración KmlItemIconStates"
+title: "KmlItemIconStates Enumeración"
 type: docs
 weight: 140
 url: /es/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -14,7 +14,7 @@ Especifica el estado actual de un kml:NetworkLink o kml:Folder.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | CLOSED | Carpeta cerrada. |
 | ERROR | Error al obtener. |

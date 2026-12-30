@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.labeling/label/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Inicializa una nueva instancia de la clase Label |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| prioridad | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
 | text | string | r |  |
 
@@ -42,5 +42,5 @@ Inicializa una nueva instancia de la clase Label
 | text | string |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
 | positions | System.Collections.Generic.List<LabelPosition> |  |
-| prioridad | int |  |
+| priority | int |  |
 

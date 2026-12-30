@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Brush()](#Brush__1) | Inicializa una nueva instancia de la clase Brush |
 | [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Inicializa una nueva instancia de la clase Brush |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| color_fondo | Nullable<Color> | r |  |
+| back_color | Nullable<Color> | r |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | patrón | int | r |  |
 
@@ -50,5 +50,5 @@ Inicializa una nueva instancia de la clase Brush
 | :- | :- | :- |
 | patrón | int |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| color_fondo | Nullable<Color> |  |
+| back_color | Nullable<Color> |  |
 

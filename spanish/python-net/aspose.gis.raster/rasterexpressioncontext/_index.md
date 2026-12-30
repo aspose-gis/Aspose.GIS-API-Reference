@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.raster/rasterexpressioncontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterExpressionContext()](#RasterExpressionContext__1) | Inicializa una nueva instancia de la clase RasterExpressionContext |
 | [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | Crea una instancia de [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cell_x | int | r | Obtiene o establece el valor de la columna (coordenada x). La numeración comienza en 0. |
 | cell_y | int | r | Obtiene o establece el valor de la fila (coordenada y). La numeración comienza en 0. |

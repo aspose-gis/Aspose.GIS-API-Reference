@@ -1,5 +1,5 @@
 ---
-title: "GeographicDatumEntry Clase"
+title: "Clase GeographicDatumEntry"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.epsg/geographicdatumentry/
@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.epsg/geographicdatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeographicDatumEntry()](#GeographicDatumEntry__1) | Inicializa una nueva instancia de la clase GeographicDatumEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ellipsoid_code | int | r |  |
+| código_elipsoide | int | r |  |
 | nombre | string | r |  |
-| prime_meridian_code | int | r |  |
+| código_meridiano_principal | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, ellipsoid_code, prime_meridian_code)](#create_name_ellipsoid_code_prime_meridian_code_1) |    |
 
@@ -52,8 +52,8 @@ Inicializa una nueva instancia de la clase GeographicDatumEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| ellipsoid_code | int |  |
-| prime_meridian_code | int |  |
+| código_elipsoide | int |  |
+| código_meridiano_principal | int |  |
 
 **Returns**
 

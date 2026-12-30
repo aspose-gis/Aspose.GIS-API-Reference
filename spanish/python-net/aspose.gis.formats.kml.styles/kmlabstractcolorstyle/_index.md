@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Inicializa una nueva instancia de la clase KmlAbstractColorStyle |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | color | System.Drawing.Color | r/w | Especifica el color del elemento gráfico. Valor predeterminado . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Especifica el modo de color del elemento gráfico. Valor predeterminado: normal. |

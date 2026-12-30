@@ -1,5 +1,5 @@
 ---
-title: "XmlReplacedStreamReader Clase"
+title: "Clase XmlReplacedStreamReader"
 type: docs
 weight: 90
 url: /es/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Inicializa una nueva instancia de la clase XmlReplacedStreamReader |
 | [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Inicializa una nueva instancia de la clase XmlReplacedStreamReader |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | set_symbol_to_replace_illegal(symbol_to_replace_illegal) |  |
 

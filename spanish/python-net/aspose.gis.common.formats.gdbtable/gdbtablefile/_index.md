@@ -1,5 +1,5 @@
 ---
-title: "GdbTableFile Clase"
+title: "Clase GdbTableFile"
 type: docs
 weight: 140
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | conteo | int | r |  |
 | campos | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
@@ -25,7 +25,7 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | shape_field | [GdbShapeFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription) | r |    |
 | shape_type | [GdbTableShapeType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype) | r/w |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | add_field(field) |  |
 | [add_row(row)](#add_row_row_1) |    |

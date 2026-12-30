@@ -1,5 +1,5 @@
 ---
-title: "MatrixTransformation Clase"
+title: "Clase MatrixTransformation"
 type: docs
 weight: 670
 url: /es/python-net/aspose.gis.common/matrixtransformation/
@@ -14,23 +14,23 @@ url: /es/python-net/aspose.gis.common/matrixtransformation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MatrixTransformation()](#MatrixTransformation__1) | Inicializa una nueva instancia de la clase MatrixTransformation |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dx | double | r/w |  |
 | dy | double | r/w |  |
-| is_editable | bool | r |  |
-| is_null | bool | r |  |
+| es_editable | bool | r |  |
+| es_nulo | bool | r |  |
 | m11 | double | r/w |  |
 | m12 | double | r/w |  |
 | m21 | double | r/w |  |
 | m22 | double | r/w |  |
 | rotación | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Crea un nuevo objeto que es una copia de la instancia actual. |
 | lock_from_editing() |  |

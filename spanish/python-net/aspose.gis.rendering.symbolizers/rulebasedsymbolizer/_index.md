@@ -16,18 +16,18 @@ url: /es/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Inicializa una nueva instancia de la clase RuleBasedSymbolizer |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | El [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) no dibuja nada y omite efectivamente el renderizado de una geometría a la que se aplica. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [add(rule)](#add_rule_1) | Agrega una regla. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Agrega un simbolizador que se aplicará a los elementos que no coincidan con ninguna regla de filtrado. |
+| [add(rule)](#add_rule_1) | Añade una regla. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Añade un simbolizador que se aplicará a las características que no coincidan con ninguna regla de filtrado. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -46,13 +46,13 @@ Inicializa una nueva instancia de la clase RuleBasedSymbolizer
  add(rule) 
 ```
 
-Agrega una regla.
+Añade una regla.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Regla a agregar. |
+| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Regla para agregar. |
 
 ### Method: add_else_rule(symbolizer) {#add_else_rule_symbolizer_2}
 
@@ -61,7 +61,7 @@ Agrega una regla.
  add_else_rule(symbolizer) 
 ```
 
-Agrega un simbolizador que se aplicará a los elementos que no coincidan con ninguna regla de filtrado.
+Añade un simbolizador que se aplicará a las características que no coincidan con ninguna regla de filtrado.
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "ProjectionMethodEntry Clase"
+title: "Clase ProjectionMethodEntry"
 type: docs
 weight: 90
 url: /es/python-net/aspose.gis.epsg/projectionmethodentry/
@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.epsg/projectionmethodentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | Inicializa una nueva instancia de la clase ProjectionMethodEntry |
 | [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | Inicializa una nueva instancia de la clase ProjectionMethodEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | nombre | string | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 

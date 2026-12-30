@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlItemIcon()](#KmlItemIcon__1) | Inicializa una nueva instancia de la clase KmlItemIcon |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | r/w | Especifica la ubicación del recurso como una URL.<br/>            El valor predeterminado es <see langword=\"null\" /> lo que significa que el href es nulo. |
+| href | string | r/w | Especifica la ubicación del recurso como una URL.<br/>            El valor predeterminado es <see langword=\"null\" /> lo que indica que el href es ninguno. |
 | state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Especifica el estado actual del NetworkLink o Folder.<br/>            El valor predeterminado es [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 | sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Especifica el estado adicional del NetworkLink o Folder.<br/>            El valor predeterminado es [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 

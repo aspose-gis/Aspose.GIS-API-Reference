@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.raster/rasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [RasterBand(data_type)](#RasterBand_data_type_1) | Cree una instancia de [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/). |
+| [RasterBand(data_type)](#RasterBand_data_type_1) | Crea una instancia de [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Obtiene el tipo de valores almacenados en cada celda. |
 
@@ -32,7 +32,7 @@ url: /es/python-net/aspose.gis.raster/rasterband/
  RasterBand(data_type) 
 ```
 
-Cree una instancia de [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/).
+Crea una instancia de [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/).
 
 **Parameters:**
 

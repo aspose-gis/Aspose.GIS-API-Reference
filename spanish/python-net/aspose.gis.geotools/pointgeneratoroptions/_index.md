@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.geotools/pointgeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [PointGeneratorOptions()](#PointGeneratorOptions__1) | Crear una instancia usando opciones predeterminadas |
+| [PointGeneratorOptions()](#PointGeneratorOptions__1) | Crear una instancia usando opciones predeterminadas. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | conteo | int | r/w | Número de puntos a crear. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Modo de colocación en celdas generadas. |
-| seed | int | r/w | Un número usado para calcular el valor semilla para una secuencia de números pseudoaleatorios. |
+| semilla | int | r/w | Un número usado para calcular el valor de la semilla para una secuencia de números pseudoaleatorios. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clonar objeto a otro. |
 
@@ -36,7 +36,7 @@ url: /es/python-net/aspose.gis.geotools/pointgeneratoroptions/
  PointGeneratorOptions() 
 ```
 
-Crear una instancia usando opciones predeterminadas
+Crear una instancia usando opciones predeterminadas.
 
 ### Method: clone() {#clone__1}
 

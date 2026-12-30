@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.formats.xyztile/xyzconnection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [XyzConnection(url_template)](#XyzConnection_url_template_1) | Crea una nueva instancia de [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | url | string | r | Plantilla de URL. |
 
