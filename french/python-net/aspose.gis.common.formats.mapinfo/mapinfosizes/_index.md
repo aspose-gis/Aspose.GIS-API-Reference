@@ -1,5 +1,5 @@
 ---
-title: "Classe MapInfoSizes"
+title: "MapInfoSizes Classe"
 type: docs
 weight: 200
 url: /fr/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
@@ -20,13 +20,13 @@ url: /fr/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| COMPRESSED_COORDINATE [statique] | short | r |  |
-| COORDINATE_HEADER [statique] | short | r |  |
-| HEADER_SIZE [statique] | short | r |  |
-| OBJECTS_HEADER [statique] | short | r |  |
-| SEGMENT_HEADER [statique] | short | r |  |
-| SEGMENT_HEADER450 [statique] | short | r |  |
-| UNCOMPRESSED_COORDINATE [statique] | short | r |  |
+| COMPRESSED_COORDINATE [static] | short | r |  |
+| COORDINATE_HEADER [static] | short | r |  |
+| HEADER_SIZE [static] | short | r |  |
+| OBJECTS_HEADER [static] | short | r |  |
+| SEGMENT_HEADER [static] | short | r |  |
+| SEGMENT_HEADER450 [static] | short | r |  |
+| UNCOMPRESSED_COORDINATE [static] | short | r |  |
 
 
 ### Constructor: MapInfoSizes() {#MapInfoSizes__1}

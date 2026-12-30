@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.rendering/rastermapresampling/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RasterMapResampling()](#RasterMapResampling__1) | Initialise une nouvelle instance de la classe RasterMapResampling. |
+| [RasterMapResampling()](#RasterMapResampling__1) | Initialise une nouvelle instance de la classe RasterMapResampling |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /fr/python-net/aspose.gis.rendering/rastermapresampling/
  RasterMapResampling() 
 ```
 
-Initialise une nouvelle instance de la classe RasterMapResampling.
+Initialise une nouvelle instance de la classe RasterMapResampling
 

@@ -1,5 +1,5 @@
 ---
-title: "KmlCoordinate Classe"
+title: "Classe KmlCoordinate"
 type: docs
 weight: 30
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/

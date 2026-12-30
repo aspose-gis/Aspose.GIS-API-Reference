@@ -1,5 +1,5 @@
 ---
-title: "NumberOperations Classe"
+title: "Classe NumberOperations"
 type: docs
 weight: 740
 url: /fr/python-net/aspose.gis.common/numberoperations/
@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| EPSILON [statique] | double | r |  |
+| EPSILON [static] | double | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -113,7 +113,7 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -137,7 +137,7 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -161,7 +161,7 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -207,7 +207,7 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -231,7 +231,7 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -255,8 +255,8 @@ url: /fr/python-net/aspose.gis.common/numberoperations/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
-| tolerance | double |  |
+| longitude_en_radians | double |  |
+| tolérance | double |  |
 
 **Returns**
 

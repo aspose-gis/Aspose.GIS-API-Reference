@@ -20,9 +20,9 @@ url: /fr/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r/w | Nombre de points à créer. |
+| compte | int | r/w | Nombre de points à créer. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Mode de placement dans les cellules générées. |
-| seed | int | r/w | Un nombre utilisé pour calculer la valeur de graine pour une séquence de nombres pseudo‑aléatoires. |
+| graine | int | r/w | Un nombre utilisé pour calculer la valeur de la graine pour une séquence de nombres pseudo-aléatoires. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -51,6 +51,6 @@ Cloner l'objet l'un à l'autre.
 
 | Type | Description |
 | :- | :- |
-| [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Cloner l'objet vers un autre [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
+| [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Cloner l'objet l'un vers l'autre [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
 
 

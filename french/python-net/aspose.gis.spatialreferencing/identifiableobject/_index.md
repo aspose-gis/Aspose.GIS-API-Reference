@@ -1,5 +1,5 @@
 ---
-title: "IdentifiableObject Classe"
+title: "Classe IdentifiableObject"
 type: docs
 weight: 100
 url: /fr/python-net/aspose.gis.spatialreferencing/identifiableobject/
@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.spatialreferencing/identifiableobject/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | Si l’identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
+| epsg_code | int | r | Si l'identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifiant de cet objet identifiable. |
 | nom | string | r | Nom de cet objet. |
 

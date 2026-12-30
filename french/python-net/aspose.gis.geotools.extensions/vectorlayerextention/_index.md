@@ -1,5 +1,5 @@
 ---
-title: "Classe VectorLayerExtention"
+title: "VectorLayerExtention Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.geotools.extensions/vectorlayerextention/

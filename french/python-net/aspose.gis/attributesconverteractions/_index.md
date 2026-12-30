@@ -1,5 +1,5 @@
 ---
-title: "AttributesConverterActions Classe"
+title: "Classe AttributesConverterActions"
 type: docs
 weight: 50
 url: /fr/python-net/aspose.gis/attributesconverteractions/

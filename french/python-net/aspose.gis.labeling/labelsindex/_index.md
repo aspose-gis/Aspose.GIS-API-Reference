@@ -1,5 +1,5 @@
 ---
-title: "LabelsIndex Classe"
+title: "Classe LabelsIndex"
 type: docs
 weight: 80
 url: /fr/python-net/aspose.gis.labeling/labelsindex/
@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis.labeling/labelsindex/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r |  |
+| compte | int | r |  |
 | étiquettes | System.Collections.Generic.IEnumerable<PlacedLabel> | r |  |
 ## **Methods**
 | **Name** | **Description** |

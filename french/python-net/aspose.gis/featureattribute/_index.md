@@ -30,7 +30,7 @@ url: /fr/python-net/aspose.gis/featureattribute/
 | nom | string | r/w | Obtient le nom de l'attribut. |
 | precision | Nullable<int> | r/w | Obtient ou définit le nombre maximal de chiffres décimaux à stocker. |
 | type_name | string | r/w | Le nom du type de l'attribut. |
-| width | Nullable<int> | r/w | Obtient ou définit la largeur maximale autorisée de la représentation en caractères de l'attribut. |
+| width | Nullable<int> | r/w | Obtient ou définit la largeur maximale autorisée de la représentation des caractères de l'attribut. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -68,5 +68,5 @@ Initialise une nouvelle instance de la classe [FeatureAttribute](/psd/python-net
 | :- | :- | :- |
 | nom | string | Le nom de l'attribut. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Le type de données de l'attribut. |
-| can_be_null | bool | <see langword=\"true\" /> si cette instance peut être nulle ; sinon, <see langword=\"false\" />. |
+| can_be_null | bool | <see langword=\"true\" /> si cette instance peut être nulle ; sinon, <see langword=\"false\" />. |
 

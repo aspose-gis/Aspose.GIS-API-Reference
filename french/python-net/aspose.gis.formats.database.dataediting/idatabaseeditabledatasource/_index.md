@@ -1,5 +1,5 @@
 ---
-title: "IDatabaseEditableDataSource Classe"
+title: "Classe IDatabaseEditableDataSource"
 type: docs
 weight: 20
 url: /fr/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/

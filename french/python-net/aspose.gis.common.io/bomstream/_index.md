@@ -1,5 +1,5 @@
 ---
-title: "BomStream Classe"
+title: "Classe BomStream"
 type: docs
 weight: 30
 url: /fr/python-net/aspose.gis.common.io/bomstream/

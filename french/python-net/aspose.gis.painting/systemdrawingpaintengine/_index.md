@@ -1,5 +1,5 @@
 ---
-title: "SystemDrawingPaintEngine Classe"
+title: "Classe SystemDrawingPaintEngine"
 type: docs
 weight: 190
 url: /fr/python-net/aspose.gis.painting/systemdrawingpaintengine/

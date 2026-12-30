@@ -16,10 +16,10 @@ url: /fr/python-net/aspose.gis.raster/rasterstatistics/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | Nullable<double> | r | Nombre de cellules ou de pixels comptés pour les statistiques récapitulatives. |
-| max | Nullable<double> | r | Valeur maximale des cellules comptées ou des valeurs de pixels. |
-| moyenne | Nullable<double> | r | Moyenne arithmétique de toutes les cellules comptées ou des valeurs de pixels. |
-| min | Nullable<double> | r | Valeur minimale des cellules comptées ou des valeurs de pixels. |
+| compte | Nullable<double> | r | Nombre de cellules ou de pixels comptés pour les statistiques récapitulatives. |
+| max | Nullable<double> | r | Valeur maximale des cellules ou des valeurs de pixels comptés. |
+| moyenne | Nullable<double> | r | Moyenne arithmétique de toutes les cellules ou valeurs de pixels comptés. |
+| min | Nullable<double> | r | Valeur minimale des cellules ou des valeurs de pixels comptés. |
 | somme | Nullable<double> | r | Somme de toutes les cellules comptées ou des valeurs de pixels. |
 
 

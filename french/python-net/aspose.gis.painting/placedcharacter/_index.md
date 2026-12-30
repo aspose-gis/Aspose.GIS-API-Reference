@@ -1,5 +1,5 @@
 ---
-title: "PlacedCharacter Classe"
+title: "Classe PlacedCharacter"
 type: docs
 weight: 110
 url: /fr/python-net/aspose.gis.painting/placedcharacter/

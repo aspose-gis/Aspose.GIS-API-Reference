@@ -1,5 +1,5 @@
 ---
-title: "AbstractPathInternal Classe"
+title: "Classe AbstractPathInternal"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.common/abstractpathinternal/
@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.common/abstractpathinternal/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| emplacement | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Description** |

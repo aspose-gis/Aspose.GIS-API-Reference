@@ -28,7 +28,7 @@ url: /fr/python-net/aspose.gis.rendering/measurement/
 | **Name** | **Description** |
 | :- | :- |
 | [inches(value)](#inches_value_1) | Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur en pouces. |
-| [map_units(value)](#map_units_value_2) | Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur dans les unités de référence spatiale des cartes. |
+| [map_units(value)](#map_units_value_2) | Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur en unités de référence spatiale des cartes. |
 | [meters_on_earth(value)](#meters_on_earth_value_3) | Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur en mètres sur la Terre. |
 | [millimeters(value)](#millimeters_value_4) | Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur en millimètres. |
 | [pixels(value)](#pixels_value_5) | Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur en pixels. |
@@ -89,7 +89,7 @@ Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur 
  map_units(value) 
 ```
 
-Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur dans les unités de référence spatiale des cartes.
+Renvoie une nouvelle instance de <c>Measurement</c> qui représente la longueur en unités de référence spatiale des cartes.
 
 **Parameters:**
 

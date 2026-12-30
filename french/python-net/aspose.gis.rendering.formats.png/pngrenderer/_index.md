@@ -1,5 +1,5 @@
 ---
-title: "Classe PngRenderer"
+title: "PngRenderer Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.rendering.formats.png/pngrenderer/

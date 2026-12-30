@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.rendering/
 | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Un nombre qui indique une mesure de rendu. |
 | [RasterMapLayer](/psd/python-net/aspose.gis.rendering/rastermaplayer/) | Un calque à l'intérieur du [Map](/psd/python-net/aspose.gis.rendering/map/) qui représente des données de calque raster. |
 | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling/) | Cette classe décrit comment rééchantillonner un calque raster lors du rendu d'une carte. |
-| [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Une classe de base pour les rendus. |
+| [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Une classe de base pour les moteurs de rendu. |
 | [Renderers](/psd/python-net/aspose.gis.rendering/renderers/) | Moteurs de rendu pour tous les formats pris en charge. |
 | [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) | Un calque à l'intérieur du [Map](/psd/python-net/aspose.gis.rendering/map/) qui représente des données de calque vectoriel. |
 ## **Enumerations**

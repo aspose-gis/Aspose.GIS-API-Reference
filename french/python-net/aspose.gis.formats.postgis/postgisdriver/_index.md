@@ -18,7 +18,7 @@ url: /fr/python-net/aspose.gis.formats.postgis/postgisdriver/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | Permet de démarrer le processus de configuration de la source de données [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) pour un travail ultérieur avec celle-ci. |
+| [from_definition(table_name)](#from_definition_table_name_1) | Autorise le démarrage du processus de configuration de la source de données [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) pour un travail ultérieur avec celle-ci. |
 | [from_query(query)](#from_query_query_2) | Configuration de la source de données pour des requêtes de base de données personnalisées. |
 
 
@@ -29,7 +29,7 @@ url: /fr/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-Permet de démarrer le processus de configuration de la source de données [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) pour un travail ultérieur avec celle-ci.
+Autorise le démarrage du processus de configuration de la source de données [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) pour un travail ultérieur avec celle-ci.
 
 **Parameters:**
 

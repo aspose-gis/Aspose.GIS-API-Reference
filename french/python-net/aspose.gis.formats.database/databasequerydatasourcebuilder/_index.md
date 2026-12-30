@@ -17,7 +17,7 @@ url: /fr/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 | **Name** | **Description** |
 | :- | :- |
 | [add_attribute(name, type)](#add_attribute_name_type_1) | Configure le nom du champ qui contiendra les informations pour l'attribut de l'entité. |
-| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Configurez la couche résultante pour suivre les modifications et créez une source de données afin de synchroniser les changements effectués. |
+| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Configure la couche résultante pour suivre les modifications et créez une source de données afin de synchroniser les modifications effectuées. |
 | [build()](#build__3) | La méthode récupère une implémentation de l'[IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 | [geometry_field(name)](#geometry_field_name_4) | Configure le nom du champ à partir duquel la géométrie sera extraite. |
 | [srid_field(name)](#srid_field_name_5) | Configuration du nom du champ de requête qui contiendra l'identifiant du système de référence spatiale (srid). |
@@ -54,14 +54,14 @@ Configure le nom du champ qui contiendra les informations pour l'attribut de l'e
  as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func) 
 ```
 
-Configurez la couche résultante pour suivre les modifications et créez une source de données afin de synchroniser les changements effectués.
+Configure la couche résultante pour suivre les modifications et créez une source de données afin de synchroniser les modifications effectuées.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | table_name | string | Le nom de la table où les modifications seront effectuées. |
-| identity_attribute | string | Un attribut d'une entité qui sera traité comme identifiant unique de l'entité. |
+| identity_attribute | string | Un attribut d'une entité qui sera considéré comme identifiant unique de l'entité. |
 | overwrite_same_key | bool | Si ce drapeau est défini sur true, alors les nouvelles entités ajoutées avec un identifiant unique déjà présent dans la couche seront écrasées, et les données seront lues comme mises à jour si des différences sont détectées. |
 | db_func | string | Fonction qui sera fournie dans la requête SQL pour transformer les données binaires en représentation de données géographiques de la base de données actuelle. |
 

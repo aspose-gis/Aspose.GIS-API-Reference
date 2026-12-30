@@ -17,5 +17,5 @@ Détermine comment les lignes sont rendues aux intersections des segments de lig
 | **Nom du membre** | **Description** |
 | :- | :- |
 | BEVEL | Coin diagonal. |
-| MITER | Coin pointu. |
+| MITER | Coin aigu. |
 | ROUND | Coin arrondi. |

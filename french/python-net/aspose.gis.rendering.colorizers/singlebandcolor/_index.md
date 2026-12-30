@@ -22,7 +22,7 @@ url: /fr/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Spécifie le composant gris de notre raster. |
+| gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Spécifie le composant gris pour notre raster. |
 | null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Le [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ne dessine rien et saute effectivement le rendu des cellules auxquelles il est appliqué. |
 
 

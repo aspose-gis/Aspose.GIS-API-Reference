@@ -13,7 +13,7 @@ url: /fr/python-net/aspose.gis.formats.kml.specificfields/
 | :- | :- |
 | [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo/) | Nœud IconInfo du format KML |
 | [KmlGroundOverlayInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlgroundoverlayinfo/) | Spécifie l'objet du nœud Kml 'GroundOverlay' |
-| [KmlLatLonAltBox](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/) | Wrapper du nœud KmlLatLonAltBox |
+| [KmlLatLonAltBox](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/) | Enveloppe du nœud KmlLatLonAltBox |
 | [KmlLatLonBox](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/) | Spécifie l'objet du nœud Kml 'LatLonBox' |
 | [KmlLodSettings](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings/) | Spécifie l'objet du nœud Kml 'Lod' |
 | [KmlNetworkLinkInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/) | Spécifie l'objet du nœud Kml 'NetworkLink' |

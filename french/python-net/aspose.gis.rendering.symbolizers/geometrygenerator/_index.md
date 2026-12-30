@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Le [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ne dessine rien et saute effectivement le rendu d'une géométrie à laquelle il est appliqué. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie un symboliseur à appliquer à la géométrie modifiée.<br/>            Par défaut, c’est <see langword="NullVectorSymbolizer" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie un symboliseur à appliquer à la géométrie modifiée.<br/>            La valeur par défaut est <see langword="NullVectorSymbolizer" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}

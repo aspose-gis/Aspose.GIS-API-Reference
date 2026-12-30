@@ -1,5 +1,5 @@
 ---
-title: "KmlLineStyle Classe"
+title: "Classe KmlLineStyle"
 type: docs
 weight: 90
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | couleur | System.Drawing.Color | r/w | Spécifie la couleur de l'élément graphique. Valeur par défaut . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normal. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Spécifie le mode couleur de l'élément graphique. Valeur par défaut: normal. |
 | width | double | r/w | Largeur de la ligne, en pixels. La valeur par défaut est '1'. |
 
 

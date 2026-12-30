@@ -1,5 +1,5 @@
 ---
-title: "WkbVariant Énumération"
+title: "Énumération WkbVariant"
 type: docs
 weight: 350
 url: /fr/python-net/aspose.gis.geometries/wkbvariant/
@@ -16,6 +16,6 @@ La variante du Well-Known Binary
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| EXTENDED_POST_GIS | Variante Extended Well-Known Binary conçue par PostGIS qui exporte l'identifiant du système de référence spatiale (code EPSG). |
+| EXTENDED_POST_GIS | Variante Extended Well-Known Binary conçue par PostGIS qui exporte l'identifiant du système de référence spatial (code EPSG). |
 | ISO | Well-Known Binary conforme à la norme ISO "SQL Multimedia and application packages - Part 3: Spatial" et<br/>            spécification Simple Feature Access, version 1.2. |
 | SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Binary conforme à la spécification Simple Feature Access, version 1.1. |

@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis.raster/irastervalues/
 | [as_integer(band_index)](#as_integer_band_index_5) | Convertit les données de bande spécifiées en une valeur <see langword="int" />. |
 | [as_long(band_index)](#as_long_band_index_6) | Convertit les données de bande spécifiées en une valeur <see langword="long" />. |
 | [as_short(band_index)](#as_short_band_index_7) | Convertit les données de bande spécifiées en une valeur <see langword="short" />. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Vérifie si la valeur représente le fond ou 'no data' dans la bande spécifiée. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Vérifie si la valeur représente le fond ou « no data » dans la bande spécifiée. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Obtient le type des valeurs. |
 | [is_null(band_index)](#is_null_band_index_10) | Vérifie si la valeur raster est définie dans la bande spécifiée. |
 
@@ -189,7 +189,7 @@ Convertit les données de bande spécifiées en une valeur <see langword="short"
  equals_no_data(band_index) 
 ```
 
-Vérifie si la valeur représente le fond ou 'no data' dans la bande spécifiée.
+Vérifie si la valeur représente le fond ou « no data » dans la bande spécifiée.
 
 **Parameters:**
 

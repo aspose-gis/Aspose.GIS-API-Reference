@@ -16,15 +16,15 @@ url: /fr/python-net/aspose.gis.geotools/polygongeneratoroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | Créer une instance avec les champs init par défaut. |
+| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | Créer une instance avec les champs d'initialisation par défaut. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r/w | Nombre de polygones à créer. |
+| compte | int | r/w | Nombre de polygones à créer. |
 | maximum_polygon_points | int | r/w | La longueur maximale du polygone généré. |
 | minimum_polygon_points | int | r/w | La longueur minimale du polygone généré. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Mode de placement dans les cellules générées. |
-| seed | int | r/w | Un nombre utilisé pour calculer la valeur de graine pour une séquence de nombres pseudo‑aléatoires. |
+| graine | int | r/w | Un nombre utilisé pour calculer la valeur de la graine pour une séquence de nombres pseudo-aléatoires. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -38,7 +38,7 @@ url: /fr/python-net/aspose.gis.geotools/polygongeneratoroptions/
  PolygonGeneratorOptions() 
 ```
 
-Créer une instance avec les champs init par défaut.
+Créer une instance avec les champs d'initialisation par défaut.
 
 ### Method: clone() {#clone__1}
 
@@ -53,6 +53,6 @@ Cloner l'objet l'un à l'autre.
 
 | Type | Description |
 | :- | :- |
-| [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Cloner l'objet vers un autre [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
+| [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Cloner l'objet l'un vers l'autre [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 
 

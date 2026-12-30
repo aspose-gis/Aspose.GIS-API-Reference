@@ -18,7 +18,7 @@ url: /fr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r |  |
+| compte | int | r |  |
 | nom | string | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
@@ -404,7 +404,7 @@ url: /fr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | index | int |  |
-| output | float[] |  |
+| sortie | float[] |  |
 
 **Returns**
 

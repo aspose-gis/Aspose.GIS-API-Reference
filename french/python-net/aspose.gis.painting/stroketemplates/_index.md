@@ -1,5 +1,5 @@
 ---
-title: "Classe StrokeTemplates"
+title: "StrokeTemplates Classe"
 type: docs
 weight: 140
 url: /fr/python-net/aspose.gis.painting/stroketemplates/

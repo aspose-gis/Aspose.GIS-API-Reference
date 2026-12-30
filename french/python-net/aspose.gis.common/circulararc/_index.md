@@ -1,5 +1,5 @@
 ---
-title: "CircularArc Classe"
+title: "Classe CircularArc"
 type: docs
 weight: 140
 url: /fr/python-net/aspose.gis.common/circulararc/
@@ -24,11 +24,11 @@ url: /fr/python-net/aspose.gis.common/circulararc/
 | :- | :- | :- | :- |
 | circle_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| is_circle | bool | r |  |
-| is_clockwise | bool | r |  |
-| is_line | bool | r |  |
-| is_minor | bool | r |  |
-| is_point | bool | r |  |
+| est_cercle | bool | r |  |
+| est_horaire | bool | r |  |
+| est_ligne | bool | r |  |
+| est_mineur | bool | r |  |
+| est_point | bool | r |  |
 | longueur | double | r |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | rayon | double | r |  |
@@ -131,7 +131,7 @@ Initialise une nouvelle instance de la classe CircularArc
 | rayon | double |  |
 | start_angle_rad | double |  |
 | end_angle_rad | double |  |
-| dans le sens horaire | bool |  |
+| horaire | bool |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ Initialise une nouvelle instance de la classe CircularArc
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| dans le sens horaire | bool |  |
+| horaire | bool |  |
 
 **Returns**
 

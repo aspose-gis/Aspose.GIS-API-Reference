@@ -1,5 +1,5 @@
 ---
-title: "ByteOrder énumération"
+title: "ByteOrder Énumération"
 type: docs
 weight: 100
 url: /fr/python-net/aspose.gis.common.io/byteorder/

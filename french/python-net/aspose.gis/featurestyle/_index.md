@@ -1,5 +1,5 @@
 ---
-title: "Classe FeatureStyle"
+title: "FeatureStyle Classe"
 type: docs
 weight: 860
 url: /fr/python-net/aspose.gis/featurestyle/

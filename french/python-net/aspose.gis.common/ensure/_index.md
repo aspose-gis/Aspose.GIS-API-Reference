@@ -1,5 +1,5 @@
 ---
-title: "Ensure Classe"
+title: "Classe Ensure"
 type: docs
 weight: 290
 url: /fr/python-net/aspose.gis.common/ensure/

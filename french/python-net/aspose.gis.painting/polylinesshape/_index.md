@@ -1,5 +1,5 @@
 ---
-title: "PolylinesShape Classe"
+title: "Classe PolylinesShape"
 type: docs
 weight: 120
 url: /fr/python-net/aspose.gis.painting/polylinesshape/

@@ -1,5 +1,5 @@
 ---
-title: "Painter Classe"
+title: "Classe Painter"
 type: docs
 weight: 60
 url: /fr/python-net/aspose.gis.painting/painter/

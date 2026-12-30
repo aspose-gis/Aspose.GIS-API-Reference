@@ -18,11 +18,11 @@ url: /fr/python-net/aspose.gis/dynamicfeature/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Obtient ou définit la géométrie de l'entité.<br/>            Ne peut pas être <see langword=\"null\" />, utilisez [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) pour indiquer une géométrie manquante. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Obtient ou définit la géométrie de l'élément.<br/>            Ne peut pas être <see langword="null" />, utilisez [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) pour indiquer une géométrie manquante. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [copy_values(input_feature)](#copy_values_input_feature_1) | Copie les valeurs des attributs d'une autre entité. |
+| [copy_values(input_feature)](#copy_values_input_feature_1) | Copie les valeurs des attributs d'un autre élément. |
 | [get_as_node()](#get_as_node__2) | Obtient la fonctionnalité en tant que nœud. Cela peut être utile pour les données personnalisées |
 | [get_value(attribute_name)](#get_value_attribute_name_3) | Obtient la valeur d'un attribut. |
 | [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_4) | Obtient la valeur d'un attribut, ou [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) si la valeur n'est pas définie ou <c>null</c>. |
@@ -31,11 +31,11 @@ url: /fr/python-net/aspose.gis/dynamicfeature/
 | [get_values_dump(default_value)](#get_values_dump_default_value_7) | Renvoie les valeurs de tous les attributs dans un tableau.<br/>            Envisagez d'utiliser la méthode Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) pour éviter une allocation mémoire supplémentaire. |
 | [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_8) | Obtient les valeurs d'une séquence d'attributs sous forme de liste. |
 | [is_value_null(attribute_name)](#is_value_null_attribute_name_9) | Détermine si l'attribut spécifié a été explicitement défini sur la valeur <c>null</c>. |
-| [is_value_set(attribute_name)](#is_value_set_attribute_name_10) | Vérifie si la valeur de l'attribut est définie dans cette fonctionnalité. |
+| [is_value_set(attribute_name)](#is_value_set_attribute_name_10) | Vérifie si la valeur de l'attribut est définie dans cet élément. |
 | [set_value(attribute_name, value)](#set_value_attribute_name_value_11) | Définit une nouvelle valeur pour un attribut. |
-| [set_value_null(attribute_name)](#set_value_null_attribute_name_12) | Définit la valeur de l'attribut sur <c>null</c>. |
-| [set_values(values)](#set_values_values_13) | Définit de nouvelles valeurs pour tous les attributs.<br/>            Envisagez également d'utiliser la méthode [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) pour simplifier la définition des valeurs en un seul appel. |
-| [unset_value(attribute_name)](#unset_value_attribute_name_14) | Supprime la valeur de l'attribut de cette fonctionnalité. |
+| [set_value_null(attribute_name)](#set_value_null_attribute_name_12) | Définit la valeur de l'attribut à <c>null</c>. |
+| [set_values(values)](#set_values_values_13) | Définit de nouvelles valeurs pour tous les attributs.<br/>            Envisagez également d'utiliser la méthode [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) pour rationaliser la définition des valeurs en un seul appel. |
+| [unset_value(attribute_name)](#unset_value_attribute_name_14) | Supprime la valeur de l'attribut de cet élément. |
 
 
 ### Method: copy_values(input_feature) {#copy_values_input_feature_1}
@@ -45,13 +45,13 @@ url: /fr/python-net/aspose.gis/dynamicfeature/
  copy_values(input_feature) 
 ```
 
-Copie les valeurs des attributs d'une autre entité.
+Copie les valeurs des attributs d'un autre élément.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | La fonctionnalité dont il faut copier les valeurs. |
+| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | L'élément à partir duquel copier les valeurs. |
 
 ### Method: get_as_node() {#get_as_node__2}
 
@@ -66,7 +66,7 @@ Obtient la fonctionnalité en tant que nœud. Cela peut être utile pour les don
 
 | Type | Description |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Le NodeLink vers la fonctionnalité |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Le NodeLink vers la feature |
 
 
 ### Method: get_value(attribute_name) {#get_value_attribute_name_3}
@@ -105,7 +105,7 @@ Obtient la valeur d'un attribut, ou [FeatureAttribute.default_value](/psd/python
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | attribute_name | string | Nom de l'attribut. |
-| default_value | object | La valeur à retourner si la valeur de l'attribut est manquante. La valeur par défaut est <see langword="null" />. |
+| default_value | object | La valeur à renvoyer si la valeur de l'attribut est manquante. La valeur par défaut est <see langword=\"null\" />. |
 
 **Returns**
 
@@ -128,7 +128,7 @@ Renvoie les valeurs de tous les attributs dans un tableau.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | valeurs | object | Le tableau dans lequel copier les valeurs des attributs. |
-| default_value | object | La valeur à retourner si la valeur de l'attribut est manquante (non définie). La valeur par défaut est <see langword="null" />.<br/>            Envisagez d'utiliser '.Value' pour différencier les valeurs 'non définies' et '<see langword="null" />'. |
+| default_value | object | La valeur à renvoyer si la valeur de l'attribut est manquante (non définie). La valeur par défaut est <see langword=\"null\" />.<br/>            Envisagez d'utiliser '.Value' pour séparer les valeurs 'non définie' et '<see langword=\"null\" />'. |
 
 **Returns**
 
@@ -151,7 +151,7 @@ Renvoie les valeurs de tous les attributs dans un tableau.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | values_count | int | Le nombre de valeurs. |
-| default_value | object | La valeur à retourner si la valeur de l'attribut est manquante (non définie). La valeur par défaut est <see langword="null" />.<br/>            Envisagez d'utiliser '.Value' pour différencier les valeurs 'non définies' et '<see langword="null" />'. |
+| default_value | object | La valeur à renvoyer si la valeur de l'attribut est manquante (non définie). La valeur par défaut est <see langword=\"null\" />.<br/>            Envisagez d'utiliser '.Value' pour séparer les valeurs 'non définie' et '<see langword=\"null\" />'. |
 
 **Returns**
 
@@ -173,7 +173,7 @@ Renvoie les valeurs de tous les attributs dans un tableau.<br/>            Envis
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| default_value | object | La valeur à retourner si la valeur de l'attribut est manquante (non définie). La valeur par défaut est <see langword="null" />.<br/>            Envisagez d'utiliser '.Value' pour différencier les valeurs 'non définies' et '<see langword="null" />'. |
+| default_value | object | La valeur à renvoyer si la valeur de l'attribut est manquante (non définie). La valeur par défaut est <see langword=\"null\" />.<br/>            Envisagez d'utiliser '.Value' pour séparer les valeurs 'non définie' et '<see langword=\"null\" />'. |
 
 **Returns**
 
@@ -197,13 +197,13 @@ Obtient les valeurs d'une séquence d'attributs sous forme de liste.
 | :- | :- | :- |
 | attribute_name | string | Nom de l'attribut. |
 | separator | string | Une chaîne utilisée pour séparer le nom de l'attribut et la valeur d'index de la séquence. |
-| nombre | int | Nombre de valeurs à retourner (les valeurs manquantes sont remplissées avec null) |
+| compte | int | Nombre de valeurs à renvoyer (les valeurs manquantes sont remplissées avec null) |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| object | Liste des valeurs des attributs dont les noms diffèrent selon la valeur d'index de la séquence. |
+| object | Liste des valeurs des attributs dont les noms diffèrent selon la valeur d'index de séquence. |
 
 
 ### Method: is_value_null(attribute_name) {#is_value_null_attribute_name_9}
@@ -225,7 +225,7 @@ Détermine si l'attribut spécifié a été explicitement défini sur la valeur 
 
 | Type | Description |
 | :- | :- |
-| bool | <see langword="true" /> si la valeur de l'attribut est <c>null</c> ; sinon, <see langword="false" />. |
+| bool | <see langword=\"true\" /> si la valeur de l'attribut est <c>null</c> ; sinon, <see langword=\"false\" />. |
 
 
 ### Method: is_value_set(attribute_name) {#is_value_set_attribute_name_10}
@@ -235,7 +235,7 @@ Détermine si l'attribut spécifié a été explicitement défini sur la valeur 
  is_value_set(attribute_name) 
 ```
 
-Vérifie si la valeur de l'attribut est définie dans cette fonctionnalité.
+Vérifie si la valeur de l'attribut est définie dans cet élément.
 
 **Parameters:**
 
@@ -247,7 +247,7 @@ Vérifie si la valeur de l'attribut est définie dans cette fonctionnalité.
 
 | Type | Description |
 | :- | :- |
-| bool | <see langword="true" /> si la valeur de l'attribut spécifié est définie ; sinon, <see langword="false" />. |
+| bool | <see langword=\"true\" /> si la valeur de l'attribut spécifié est définie ; sinon, <see langword=\"false\" />. |
 
 
 ### Method: set_value(attribute_name, value) {#set_value_attribute_name_value_11}
@@ -273,7 +273,7 @@ Définit une nouvelle valeur pour un attribut.
  set_value_null(attribute_name) 
 ```
 
-Définit la valeur de l'attribut sur <c>null</c>.
+Définit la valeur de l'attribut à <c>null</c>.
 
 **Parameters:**
 
@@ -288,7 +288,7 @@ Définit la valeur de l'attribut sur <c>null</c>.
  set_values(values) 
 ```
 
-Définit de nouvelles valeurs pour tous les attributs.<br/>            Envisagez également d'utiliser la méthode [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) pour simplifier la définition des valeurs en un seul appel.
+Définit de nouvelles valeurs pour tous les attributs.<br/>            Envisagez également d'utiliser la méthode [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) pour rationaliser la définition des valeurs en un seul appel.
 
 **Parameters:**
 
@@ -310,7 +310,7 @@ Définit de nouvelles valeurs pour tous les attributs.<br/>            Envisagez
  unset_value(attribute_name) 
 ```
 
-Supprime la valeur de l'attribut de cette fonctionnalité.
+Supprime la valeur de l'attribut de cet élément.
 
 **Parameters:**
 

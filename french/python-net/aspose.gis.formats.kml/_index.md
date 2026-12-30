@@ -12,7 +12,7 @@ url: /fr/python-net/aspose.gis.formats.kml/
 | **Classe** | **Description** |
 | :- | :- |
 | [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | Un pilote pour le format KML |
-| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Représente une couche Kml avec un comportement non destructif qui prend en charge la lecture et l'écriture des entités et des attributs en une seule fois.<br/>            Une couche Kml est une collection d'entités géographiques, stockées dans un fichier. |
+| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Représente une couche Kml avec un comportement non destructif qui prend en charge la lecture et l'écriture des entités et attributs en même temps.<br/>            Une couche Kml est une collection d'entités géographiques, stockées dans un fichier. |
 | [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | Options spécifiques au pilote pour le format KML. |
 ## **Enumerations**
 | **Énumération** | **Description** |

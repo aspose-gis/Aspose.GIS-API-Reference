@@ -16,13 +16,13 @@ url: /fr/python-net/aspose.gis.geotools/linegeneratoroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LineGeneratorOptions()](#LineGeneratorOptions__1) | Créer une instance avec les champs init par défaut. |
+| [LineGeneratorOptions()](#LineGeneratorOptions__1) | Créer une instance avec les champs d'initialisation par défaut. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r/w | Nombre de lignes à créer. |
+| compte | int | r/w | Nombre de lignes à créer. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Mode de placement dans les cellules générées. |
-| seed | int | r/w | Un nombre utilisé pour calculer la valeur de graine pour une séquence de nombres pseudo‑aléatoires. |
+| graine | int | r/w | Un nombre utilisé pour calculer la valeur de la graine pour une séquence de nombres pseudo-aléatoires. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /fr/python-net/aspose.gis.geotools/linegeneratoroptions/
  LineGeneratorOptions() 
 ```
 
-Créer une instance avec les champs init par défaut.
+Créer une instance avec les champs d'initialisation par défaut.
 
 ### Method: clone() {#clone__1}
 
@@ -51,6 +51,6 @@ Cloner l'objet l'un à l'autre.
 
 | Type | Description |
 | :- | :- |
-| [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Cloner l'objet en un autre [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
+| [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Cloner l'objet l'un vers l'autre [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
 
 

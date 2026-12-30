@@ -23,11 +23,11 @@ url: /fr/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage horizontal des marqueurs sur les lignes horizontales paires. |
+| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage horizontal des marqueurs sur une ligne horizontale paire. |
 | horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie l'intervalle horizontal entre les marqueurs. |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie le symboliseur de marqueur pour le remplissage. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Le [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ne dessine rien et saute effectivement le rendu d'une géométrie à laquelle il est appliqué. |
-| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage vertical des marqueurs sur les lignes verticales paires. |
+| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage vertical des marqueurs sur une ligne verticale paire. |
 | vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie l'intervalle vertical entre les marqueurs. |
 
 
@@ -53,5 +53,5 @@ Initialise une nouvelle instance de la classe [MarkerPatternFill](/psd/python-ne
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| other | [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill) | L'autre [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) dont les données sont copiées. |
+| other | [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill) | L'autre [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) dont les données seront copiées. |
 

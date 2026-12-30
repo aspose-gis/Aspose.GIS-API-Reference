@@ -1,5 +1,5 @@
 ---
-title: "Classe ProjectionParameterValueEntry"
+title: "ProjectionParameterValueEntry Classe"
 type: docs
 weight: 100
 url: /fr/python-net/aspose.gis.epsg/projectionparametervalueentry/

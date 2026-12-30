@@ -1,5 +1,5 @@
 ---
-title: "PrecisionModel Classe"
+title: "Classe PrecisionModel"
 type: docs
 weight: 3200
 url: /fr/python-net/aspose.gis/precisionmodel/
@@ -17,13 +17,13 @@ url: /fr/python-net/aspose.gis/precisionmodel/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Renvoie un modèle de précision exact.<br/>            Selon le modèle de précision exact, tous les chiffres d'une valeur double sont significatifs. |
-| is_exact | bool | r | Obtient une valeur indiquant si ce modèle de précision est exact. |
-| is_rounding | bool | r | Obtient une valeur indiquant si ce modèle de précision effectue un arrondi. |
+| est_exact | bool | r | Obtient une valeur indiquant si ce modèle de précision est exact. |
+| est_arrondi | bool | r | Obtient une valeur indiquant si ce modèle de précision effectue un arrondi. |
 | significant_digits | int | r | Obtient le nombre de chiffres significatifs dans un modèle de précision s'il effectue un arrondi. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [rounding(significant_digits)](#rounding_significant_digits_1) | Renvoie un modèle de précision avec arrondi.<br/>            Selon le modèle de précision avec arrondi, seul un nombre limité de chiffres est significatif. |
+| [rounding(significant_digits)](#rounding_significant_digits_1) | Renvoie un modèle de précision d'arrondi.<br/>            Selon le modèle de précision d'arrondi, seul un nombre limité de chiffres est significatif. |
 
 
 ### Method: rounding(significant_digits)  [static] {#rounding_significant_digits_1}
@@ -33,7 +33,7 @@ url: /fr/python-net/aspose.gis/precisionmodel/
  rounding(significant_digits) 
 ```
 
-Renvoie un modèle de précision avec arrondi.<br/>            Selon le modèle de précision avec arrondi, seul un nombre limité de chiffres est significatif.
+Renvoie un modèle de précision d'arrondi.<br/>            Selon le modèle de précision d'arrondi, seul un nombre limité de chiffres est significatif.
 
 **Parameters:**
 
@@ -45,6 +45,6 @@ Renvoie un modèle de précision avec arrondi.<br/>            Selon le modèle 
 
 | Type | Description |
 | :- | :- |
-| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Modèle de précision avec arrondi. |
+| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Modèle de précision d'arrondi. |
 
 

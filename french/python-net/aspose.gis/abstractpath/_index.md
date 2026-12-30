@@ -16,19 +16,19 @@ url: /fr/python-net/aspose.gis/abstractpath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| emplacement | string | r | Obtient une représentation sous forme de chaîne de l'emplacement de ce <c>AbstractPath</c>. |
-| separator | char | r | Obtient un caractère séparateur utilisé pour séparer les niveaux de répertoire de la chaîne [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
+| location | string | r | Obtient une représentation sous forme de chaîne de l'emplacement de cet <c>AbstractPath</c>. |
+| separator | char | r | Obtient le caractère séparateur utilisé pour séparer les niveaux de répertoire de la chaîne [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
 | [combine(location)](#combine_location_1) | Combine ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) avec les composants de chemin spécifiés. |
-| delete() | Supprime un fichier pointé par ce chemin. |
+| delete() | Supprime le fichier pointé par ce chemin. |
 | [from_local_path(path)](#from_local_path_path_2) | Crée un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) qui représente un emplacement sur le système de fichiers local. |
 | [from_stream(stream)](#from_stream_stream_3) | Crée un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) à partir d'un flux. |
 | [get_extension()](#get_extension__4) | Renvoie l'extension de ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 | [get_file_name()](#get_file_name__5) | Renvoie le nom de fichier et l'extension de ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 | [get_file_name_without_extension()](#get_file_name_without_extension__6) | Renvoie le nom de fichier de ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) sans l'extension. |
-| [is_file()](#is_file__7) | Obtient une valeur indiquant si ce chemin pointe vers un fichier existant qui peut être ouvert en lecture. |
+| [is_file()](#is_file__7) | Obtient une valeur indiquant si ce chemin pointe vers un fichier existant pouvant être ouvert en lecture. |
 | [list_directory()](#list_directory__8) | Renvoie les chemins situés à l'intérieur de ce <c>AbstractPath</c>, s'il s'agit d'un répertoire. |
 | [open(access)](#open_access_9) | Ouvre ce <c>AbstractPath</c> en tant que fichier. |
 | [with_extension(new_extension)](#with_extension_new_extension_10) | Renvoie un nouveau [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) avec l'extension de fichier modifiée à la valeur spécifiée. |
@@ -47,13 +47,13 @@ Combine ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) avec les com
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| location | string | Un composant de chemin à ajouter à cet [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
+| location | string | Un composant de chemin à ajouter à ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Un nouveau [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) pointant vers un [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) qui est une combinaison des emplacements de cet [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) et<br/>            l'argument. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Un nouveau [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) pointant vers un [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) qui est une combinaison des emplacements de ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) et<br/>            l'argument. |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -69,7 +69,7 @@ Crée un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) qui représent
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Un chemin sur le système de fichiers local, comme <c>\"C:\\file.shp\"</c> ou <c>\"D:\\directory\\\"</c>. |
+| path | string | Un chemin sur le système de fichiers local, comme <c>"C:\\\\file.shp"</c> ou <c>"D:\\\\directory\\\\"</c>. |
 
 **Returns**
 
@@ -97,7 +97,7 @@ Crée un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) à partir d'un
 
 | Type | Description |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Une instance de [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) avec le flux spécifié comme son contenu. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Une instance de [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) avec le flux spécifié comme contenu. |
 
 
 ### Method: get_extension() {#get_extension__4}
@@ -113,7 +113,7 @@ Renvoie l'extension de ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath
 
 | Type | Description |
 | :- | :- |
-| string | L'extension de cet [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (incluant le point \".\") ou<br/>            une chaîne vide si le [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) n'a pas d'extension. |
+| string | L'extension de ce [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (y compris le point ".") ou<br/>            une chaîne vide si le [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) n'a pas d'extension. |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -155,13 +155,13 @@ Renvoie le nom de fichier de ce [AbstractPath](/psd/python-net/aspose.gis/abstra
  is_file() 
 ```
 
-Obtient une valeur indiquant si ce chemin pointe vers un fichier existant qui peut être ouvert en lecture.
+Obtient une valeur indiquant si ce chemin pointe vers un fichier existant pouvant être ouvert en lecture.
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| bool | <see langword=\"true\" /> si l'emplacement pointe vers un fichier; <see langword=\"false\" /> sinon. |
+| bool | <see langword=\"true\" /> si l'emplacement pointe vers un fichier ; <see langword=\"false\" /> sinon. |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -177,7 +177,7 @@ Renvoie les chemins situés à l'intérieur de ce <c>AbstractPath</c>, s'il s'ag
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPath> | Chemins situés à l'intérieur de cet <c>AbstractPath</c>. |
+| System.Collections.Generic.IEnumerable<AbstractPath> | Chemins situés à l'intérieur de ce <c>AbstractPath</c>. |
 
 
 ### Method: open(access) {#open_access_9}
@@ -193,7 +193,7 @@ Ouvre ce <c>AbstractPath</c> en tant que fichier.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| accès | System.IO.FileAccess | Spécifie un sous‑ensemble d'opérations pouvant être effectuées sur un flux. |
+| accès | System.IO.FileAccess | Spécifie un sous‑ensemble d'opérations qui peuvent être effectuées sur un flux. |
 
 **Returns**
 

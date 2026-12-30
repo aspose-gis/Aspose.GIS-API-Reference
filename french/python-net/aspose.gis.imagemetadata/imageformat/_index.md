@@ -16,13 +16,13 @@ Spécifie le format de fichier de l'image.
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| BMP | Format d'image BMP |
-| EMF | Format d'image EMF |
-| EXIF | Format d'image EXIF |
-| GIF | Format d'image GIF |
-| ICON | Format d'image ICON |
-| JPEG | Format d'image JPEG |
-| MEMORY_BMP | Format d'image MemoryBmp |
-| PNG | Format d'image PNG |
-| TIFF | Format d'image TIFF |
-| WMF | Format d'image WMF |
+| BMP | Format d'image Bmp |
+| EMF | Format d'image Emf |
+| EXIF | Format d'image Exif |
+| GIF | Format d'image Gif |
+| ICON | Format d'image Icon |
+| JPEG | Format d'image Jpeg |
+| MEMORY_BMP | format d'image MemoryBmp |
+| PNG | format d'image Png |
+| TIFF | format d'image Tiff |
+| WMF | format d'image Wmf |

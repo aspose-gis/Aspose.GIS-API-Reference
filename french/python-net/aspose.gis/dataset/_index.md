@@ -32,16 +32,16 @@ url: /fr/python-net/aspose.gis/dataset/
 | [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Crée une nouvelle couche vectorielle avec le nom spécifié et l'ouvre en mode ajout. |
 | [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Crée une nouvelle couche vectorielle et l'ouvre en mode ajout. |
 | [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Crée une nouvelle couche vectorielle et l'ouvre en mode ajout. |
-| [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Ouvre la couche avec le nom spécifié pour la modification. |
-| [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Ouvre la couche avec le nom spécifié pour la modification. |
+| [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Ouvre la couche avec le nom spécifié pour la modifier. |
+| [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Ouvre la couche avec le nom spécifié pour la modifier. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Obtient le nom de la couche à l'index spécifié. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Vérifie si le jeu de données actuel possède une couche avec un nom spécifique |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Vérifie si l'ensemble de données actuel possède une couche avec le nom spécifié |
 | [open(path, driver)](#open_path_driver_14) | Ouvre le jeu de données. |
 | [open(path, driver)](#open_path_driver_15) | Ouvre le jeu de données. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Ouvre le jeu de données. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Ouvre le jeu de données. |
-| [open_layer(name, options)](#open_layer_name_options_18) | Ouvre la couche avec le nom spécifié pour la lecture. |
-| [open_layer_at(index, options)](#open_layer_at_index_options_19) | Ouvre la couche à l'index spécifié pour la lecture. |
+| [open_layer(name, options)](#open_layer_name_options_18) | Ouvre la couche avec le nom spécifié en lecture. |
+| [open_layer_at(index, options)](#open_layer_at_index_options_19) | Ouvre la couche à l'index spécifié en lecture. |
 | [remove_layer(name)](#remove_layer_name_20) | Supprime la couche vectorielle avec le nom spécifié. |
 | [remove_layer_at(index)](#remove_layer_at_index_21) | Supprime la couche vectorielle à l'index spécifié. |
 | [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Renommer la couche dans le jeu de données |
@@ -256,7 +256,7 @@ Crée une nouvelle couche vectorielle et l'ouvre en mode ajout.
  edit_layer(name, options, spatial_reference_system) 
 ```
 
-Ouvre la couche avec le nom spécifié pour la modification.
+Ouvre la couche avec le nom spécifié pour la modifier.
 
 **Parameters:**
 
@@ -280,7 +280,7 @@ Ouvre la couche avec le nom spécifié pour la modification.
  edit_layer_at(index, options, spatial_reference_system) 
 ```
 
-Ouvre la couche avec le nom spécifié pour la modification.
+Ouvre la couche avec le nom spécifié pour la modifier.
 
 **Parameters:**
 
@@ -326,7 +326,7 @@ Obtient le nom de la couche à l'index spécifié.
  has_layer_with_name(name) 
 ```
 
-Vérifie si le jeu de données actuel possède une couche avec un nom spécifique
+Vérifie si l'ensemble de données actuel possède une couche avec le nom spécifié
 
 **Parameters:**
 
@@ -338,7 +338,7 @@ Vérifie si le jeu de données actuel possède une couche avec un nom spécifiqu
 
 | Type | Description |
 | :- | :- |
-| bool | <see langword="true" />, si le jeu de données possède une couche avec ce nom ; sinon, <see langword="false" /> |
+| bool | <see langword="true" />, si le jeu de données possède une couche avec ce nom ; sinon, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -442,7 +442,7 @@ Ouvre le jeu de données.
  open_layer(name, options) 
 ```
 
-Ouvre la couche avec le nom spécifié pour la lecture.
+Ouvre la couche avec le nom spécifié en lecture.
 
 **Parameters:**
 
@@ -455,7 +455,7 @@ Ouvre la couche avec le nom spécifié pour la lecture.
 
 | Type | Description |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte pour la lecture. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte en lecture. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_19}
@@ -465,7 +465,7 @@ Ouvre la couche avec le nom spécifié pour la lecture.
  open_layer_at(index, options) 
 ```
 
-Ouvre la couche à l'index spécifié pour la lecture.
+Ouvre la couche à l'index spécifié en lecture.
 
 **Parameters:**
 
@@ -478,7 +478,7 @@ Ouvre la couche à l'index spécifié pour la lecture.
 
 | Type | Description |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte pour la lecture. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte en lecture. |
 
 
 ### Method: remove_layer(name) {#remove_layer_name_20}

@@ -1,5 +1,5 @@
 ---
-title: "DatabaseExternalSrsSettingsBuilder Classe"
+title: "Classe DatabaseExternalSrsSettingsBuilder"
 type: docs
 weight: 30
 url: /fr/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuilder/
@@ -49,8 +49,8 @@ Spécifie les noms de champs spéciaux à partir desquels lire les informations 
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| auth_srid_field | string | Champ pour lire l'identifiant de référence spatiale, par défaut : auth_srid. |
-| sr_text_field | string | Champ pour lire le système de coordonnées spatiales représenté par WKT, par défaut : srtext. |
+| auth_srid_field | string | Champ pour lire l'identifiant de référence spatiale, par défaut : auth_srid. |
+| sr_text_field | string | Champ pour lire le système de coordonnées spatiales représenté par WKT, valeur par défaut : srtext. |
 
 **Returns**
 

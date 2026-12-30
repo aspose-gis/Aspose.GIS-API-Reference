@@ -26,9 +26,9 @@ url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 | coordinate_is_interior | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| est_ligne | bool | r/w |  |
+| est_mineur | bool | r/w |  |
+| est_point | bool | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
 | start_point_index | int | r/w |  |
 

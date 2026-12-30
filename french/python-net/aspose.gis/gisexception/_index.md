@@ -1,5 +1,5 @@
 ---
-title: "GisException Classe"
+title: "Classe GisException"
 type: docs
 weight: 1380
 url: /fr/python-net/aspose.gis/gisexception/

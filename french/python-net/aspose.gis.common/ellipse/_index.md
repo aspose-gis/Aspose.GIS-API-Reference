@@ -22,8 +22,8 @@ url: /fr/python-net/aspose.gis.common/ellipse/
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | rotation | double | r |  |
-| x_radius | double | r |  |
-| y_radius | double | r |  |
+| rayon_x | double | r |  |
+| rayon_y | double | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -47,8 +47,8 @@ Initialise une nouvelle instance de la classe Ellipse
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| x_radius | double |  |
-| y_radius | double |  |
+| rayon_x | double |  |
+| rayon_y | double |  |
 | rotation | double |  |
 
 ### Method: get_angle(coordinate) {#get_angle_coordinate_1}
@@ -88,7 +88,7 @@ Initialise une nouvelle instance de la classe Ellipse
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| dans le sens horaire | bool |  |
+| horaire | bool |  |
 
 **Returns**
 

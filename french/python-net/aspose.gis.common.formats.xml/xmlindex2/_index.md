@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis.common.formats.xml/xmlindex2/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r |  |
+| compte | int | r |  |
 | offsets_pos | System.Collections.Generic.IReadOnlyList<long> | r |  |
 ## **Methods**
 | **Name** | **Description** |

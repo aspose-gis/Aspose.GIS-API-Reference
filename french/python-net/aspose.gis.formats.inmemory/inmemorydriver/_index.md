@@ -1,5 +1,5 @@
 ---
-title: "Classe InMemoryDriver"
+title: "InMemoryDriver Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.formats.inmemory/inmemorydriver/
@@ -19,9 +19,9 @@ url: /fr/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | Obtient une valeur indiquant si ce pilote peut créer des ensembles de données. |
-| can_create_layers | bool | r | Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles. |
+| can_create_layers | bool | r | Obtient une valeur indiquant si ce pilote peut créer des calques vectoriels. |
 | can_open_datasets | bool | r | Obtient une valeur indiquant si ce pilote peut ouvrir des ensembles de données. |
-| can_open_layers | bool | r | Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles. |
+| can_open_layers | bool | r | Obtient une valeur indiquant si ce pilote peut ouvrir des calques vectoriels. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -30,15 +30,15 @@ url: /fr/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [create_dataset(path, options)](#create_dataset_path_options_3) | Crée un ensemble de données. |
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Crée un ensemble de données. |
 | [create_layer()](#create_layer__5) | Crée une couche et l'ouvre pour ajouter de nouvelles entités. |
-| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Crée une couche à partir d'une séquence d'entités et l'ouvre pour ajouter de nouvelles entités. |
-| [create_layer(path)](#create_layer_path_7) | Crée la couche et l'ouvre en mode ajout. |
-| [create_layer(path)](#create_layer_path_8) | Crée la couche et l'ouvre en mode ajout. |
-| [create_layer(path, options)](#create_layer_path_options_9) | Crée la couche et l'ouvre en mode ajout. |
-| [create_layer(path, options)](#create_layer_path_options_10) | Crée la couche et l'ouvre en mode ajout. |
+| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Crée une couche à partir de la séquence de caractéristiques et l'ouvre pour ajouter de nouvelles caractéristiques. |
+| [create_layer(path)](#create_layer_path_7) | Crée le calque et l'ouvre en mode ajout. |
+| [create_layer(path)](#create_layer_path_8) | Crée le calque et l'ouvre en mode ajout. |
+| [create_layer(path, options)](#create_layer_path_options_9) | Crée le calque et l'ouvre en mode ajout. |
+| [create_layer(path, options)](#create_layer_path_options_10) | Crée le calque et l'ouvre en mode ajout. |
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Crée une couche et l'ouvre pour ajouter de nouvelles entités. |
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Crée une couche et l'ouvre pour ajouter de nouvelles entités. |
-| [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_13) | Crée la couche et l'ouvre en mode ajout. |
-| [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | Crée la couche et l'ouvre en mode ajout. |
+| [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_13) | Crée le calque et l'ouvre en mode ajout. |
+| [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | Crée le calque et l'ouvre en mode ajout. |
 | [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_15) | Crée une couche et l'ouvre pour ajouter de nouvelles entités. |
 | [edit_layer(path, options)](#edit_layer_path_options_16) | Ouvre une couche pour la modification. |
 | [edit_layer(path, options)](#edit_layer_path_options_17) | Ouvre une couche pour la modification. |
@@ -166,13 +166,13 @@ Crée une couche et l'ouvre pour ajouter de nouvelles entités.
  create_layer(features_sequence) 
 ```
 
-Crée une couche à partir d'une séquence d'entités et l'ouvre pour ajouter de nouvelles entités.
+Crée une couche à partir de la séquence de caractéristiques et l'ouvre pour ajouter de nouvelles caractéristiques.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence d'entités. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence de caractéristiques. |
 
 **Returns**
 
@@ -188,13 +188,13 @@ Crée une couche à partir d'une séquence d'entités et l'ouvre pour ajouter de
  create_layer(path) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 
 **Returns**
 
@@ -210,13 +210,13 @@ Crée la couche et l'ouvre en mode ajout.
  create_layer(path) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 
 **Returns**
 
@@ -232,13 +232,13 @@ Crée la couche et l'ouvre en mode ajout.
  create_layer(path, options) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
 **Returns**
@@ -255,13 +255,13 @@ Crée la couche et l'ouvre en mode ajout.
  create_layer(path, options) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
 **Returns**
@@ -284,7 +284,7 @@ Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
 
@@ -308,7 +308,7 @@ Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
 
@@ -326,13 +326,13 @@ Crée une couche et l'ouvre pour ajouter de nouvelles entités.
  create_layer(path, spatial_reference_system) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
 
 **Returns**
@@ -349,13 +349,13 @@ Crée la couche et l'ouvre en mode ajout.
  create_layer(path, spatial_reference_system) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
 
 **Returns**
@@ -400,7 +400,7 @@ Ouvre une couche pour la modification.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
 **Returns**
@@ -423,7 +423,7 @@ Ouvre une couche pour la modification.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
 **Returns**
@@ -536,7 +536,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 
 **Returns**
 
@@ -558,7 +558,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 
 **Returns**
 
@@ -580,7 +580,7 @@ Ouvre une couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
 **Returns**
@@ -603,7 +603,7 @@ Ouvre une couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
 **Returns**

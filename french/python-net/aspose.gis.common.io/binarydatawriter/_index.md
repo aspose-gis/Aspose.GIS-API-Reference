@@ -1,5 +1,5 @@
 ---
-title: "BinaryDataWriter classe"
+title: "BinaryDataWriter Classe"
 type: docs
 weight: 20
 url: /fr/python-net/aspose.gis.common.io/binarydatawriter/
@@ -49,7 +49,7 @@ url: /fr/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| sortie | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -72,7 +72,7 @@ url: /fr/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| sortie | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

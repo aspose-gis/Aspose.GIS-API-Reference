@@ -1,5 +1,5 @@
 ---
-title: "Classe Ligne"
+title: "Classe Line"
 type: docs
 weight: 50
 url: /fr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/

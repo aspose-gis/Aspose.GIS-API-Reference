@@ -1,5 +1,5 @@
 ---
-title: "GdbShapeFieldDescription Classe"
+title: "Classe GdbShapeFieldDescription"
 type: docs
 weight: 120
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/

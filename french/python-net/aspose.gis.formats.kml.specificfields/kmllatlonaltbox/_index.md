@@ -22,25 +22,25 @@ url: /fr/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
 | est | double | r/w | Est du nœud 'LatLonBox'. |
 | max_altitude | Nullable<double> | r/w | MaxAltitude du nœud 'LatLonBox'. |
 | min_altitude | Nullable<double> | r/w | MinAltitude du nœud 'LatLonBox'. |
-| name_without_prefix | string | r | Obtient le nom sans préfixe. |
+| nom_sans_prefixe | string | r | Obtient le nom sans préfixe. |
 | node_name | string | r/w | Obtient ou définit le nom. |
 | node_value | string | r/w | Obtient ou définit la valeur. |
-| nord | double | r/w | Nord du nœud 'LatLonBox'. |
+| north | double | r/w | Nord du nœud 'LatLonBox'. |
 | préfixe | string | r | Obtient le préfixe. |
 | rotation | Nullable<double> | r/w | Rotation du nœud 'LatLonBox'. |
-| sud | double | r/w | Sud du nœud 'LatLonBox'. |
-| ouest | double | r/w | Ouest du nœud 'LatLonBox'. |
+| south | double | r/w | Sud du nœud 'LatLonBox'. |
+| west | double | r/w | Ouest du nœud 'LatLonBox'. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Ajoute l'enfant. |
 | [as_bool()](#as_bool__2) | Renvoie la valeur convertie en booléen |
 | [as_double()](#as_double__3) | Renvoie la valeur convertie en double. |
-| [as_int()](#as_int__4) | Renvoie la valeur convertie en int. |
+| [as_int()](#as_int__4) | Renvoie la valeur convertie en entier. |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Trouve les nœuds XML par le nom |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Obtient le nœud par son nom. Veuillez noter que cette méthode renverra le premier nœud trouvé.<br/>            Peu importe le niveau auquel il sera trouvé |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Obtient le nœud par son nom. Veuillez noter que cette méthode renverra le premier nœud trouvé.<br/>            Peu importe le niveau où il sera trouvé. |
 | [get_node_content()](#get_node_content__7) | Obtient le contenu du nœud. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Obtient tous les nœuds avec le nom spécifié. <br/>            Peu importe le niveau auquel ils seront trouvés |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Obtient tous les nœuds avec le nom spécifié. <br/>            Peu importe le niveau où ils seront trouvés |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -71,7 +71,7 @@ Renvoie la valeur convertie en booléen
 
 | Type | Description |
 | :- | :- |
-| bool | La valeur booléenne du nœud |
+| bool | La valeur bool du nœud |
 
 
 ### Method: as_double() {#as_double__3}
@@ -97,7 +97,7 @@ Renvoie la valeur convertie en double.
  as_int() 
 ```
 
-Renvoie la valeur convertie en int.
+Renvoie la valeur convertie en entier.
 
 **Returns**
 
@@ -135,7 +135,7 @@ Trouve les nœuds XML par le nom
  get_node_by_name(name) 
 ```
 
-Obtient le nœud par son nom. Veuillez noter que cette méthode renverra le premier nœud trouvé.<br/>            Peu importe le niveau auquel il sera trouvé
+Obtient le nœud par son nom. Veuillez noter que cette méthode renverra le premier nœud trouvé.<br/>            Peu importe le niveau où il sera trouvé.
 
 **Parameters:**
 
@@ -173,7 +173,7 @@ Obtient le contenu du nœud.
  get_nodes_by_name(names) 
 ```
 
-Obtient tous les nœuds avec le nom spécifié. <br/>            Peu importe le niveau auquel ils seront trouvés
+Obtient tous les nœuds avec le nom spécifié. <br/>            Peu importe le niveau où ils seront trouvés
 
 **Parameters:**
 

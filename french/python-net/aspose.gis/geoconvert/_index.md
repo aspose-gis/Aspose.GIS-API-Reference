@@ -1,5 +1,5 @@
 ---
-title: "GeoConvert Classe"
+title: "Classe GeoConvert"
 type: docs
 weight: 1140
 url: /fr/python-net/aspose.gis/geoconvert/
@@ -105,7 +105,7 @@ Convertit la chaîne contenant des coordonnées en objet IPoint. Une valeur de r
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | text | string | Une chaîne contenant des coordonnées à convertir.<br/>            La chaîne doit contenir à la fois la latitude et la longitude.<br/>            Les coordonnées doivent être séparées par un espace, une virgule ou un point-virgule. |
-| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Lorsque cette méthode retourne, elle contient l'objet IPoint avec les coordonnées analysées si la conversion a réussi, ou null si la conversion a échoué. |
+| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Lorsque cette méthode retourne, contient l'objet IPoint avec les coordonnées analysées, si la conversion a réussi, ou null si la conversion a échoué. |
 
 **Returns**
 

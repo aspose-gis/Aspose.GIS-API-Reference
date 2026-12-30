@@ -24,13 +24,13 @@ url: /fr/python-net/aspose.gis.rendering.symbolizers/simpleline/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | Spécifie comment les lignes sont rendues à leurs extrémités. |
-| couleur | System.Drawing.Color | r/w | Spécifie la couleur et la transparence appliquées à la ligne. |
-| dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie la distance du début d'une ligne au commencement d'un motif de tirets. |
-| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Spécifie un tableau de distances qui indique les longueurs des tirets et espaces alternés<br/>            dans les lignes pointillées. |
+| couleur | System.Drawing.Color | r/w | Spécifie la couleur et la transparence attribuées à la ligne. |
+| dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie la distance du début d'une ligne jusqu'au commencement d'un motif de tirets. |
+| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Spécifie un tableau de distances qui indique les longueurs des tirets et espaces alternés<br/>            dans les lignes en pointillés. |
 | line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Détermine comment les lignes sont rendues à l'intersection des segments de ligne. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Le [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ne dessine rien et saute effectivement le rendu d'une géométrie à laquelle il est appliqué. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage par rapport à la ligne originale.<br/>            Pour une distance positive, le décalage sera du côté gauche de la ligne d'entrée (par rapport à la direction de la ligne).<br/>            Pour une distance négative, il sera du côté droit. |
-| style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Spécifie comment les lignes du symbole doivent être dessinées. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage par rapport à la ligne originale.<br/>            Pour une distance positive, le décalage se situera du côté gauche de la ligne d'entrée (par rapport à la direction de la ligne).<br/>            Pour une distance négative, il se situera du côté droit. |
+| style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Spécifie comment les lignes de symbole doivent être dessinées. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie la largeur de la ligne. |
 ## **Methods**
 | **Name** | **Description** |
@@ -60,7 +60,7 @@ Initialise une nouvelle instance de la classe [SimpleLine](/psd/python-net/aspos
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| other | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | L'autre [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) pour copier les données depuis. |
+| other | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | L'autre [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) à partir duquel copier des données. |
 
 ### Method: clone() {#clone__1}
 

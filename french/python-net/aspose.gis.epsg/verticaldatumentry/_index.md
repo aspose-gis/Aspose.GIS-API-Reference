@@ -1,5 +1,5 @@
 ---
-title: "Classe VerticalDatumEntry"
+title: "VerticalDatumEntry Classe"
 type: docs
 weight: 140
 url: /fr/python-net/aspose.gis.epsg/verticaldatumentry/

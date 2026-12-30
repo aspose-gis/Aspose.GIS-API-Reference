@@ -28,7 +28,7 @@ url: /fr/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | spécifie quel côté d'une forme de marqueur sera aligné horizontalement avec l'emplacement du point. |
 | horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage horizontal d'un emplacement de point vers le point d'ancrage de la forme. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Le [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ne dessine rien et saute effectivement le rendu d'une géométrie à laquelle il est appliqué. |
-| opacité | double | r/w | Opacité du calque. La valeur par défaut est 1,0. |
+| opacity | double | r/w | Opacité du calque. La valeur par défaut est 1,0. |
 | rotation | double | r/w | Spécifie la rotation du symbole autour de son point central, en degrés décimaux.<br/>            Les valeurs positives indiquent une rotation dans le sens horaire, les valeurs négatives indiquent une rotation dans le sens antihoraire. |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Spécifie quel côté d'une forme de marqueur sera aligné verticalement avec l'emplacement du point. |
 | vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Spécifie le décalage vertical d'un emplacement de point vers le point d'ancrage de la forme. |
@@ -52,7 +52,7 @@ Initialise une nouvelle instance de la classe [RasterImageMarker](/psd/python-ne
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| image_path | string | Chemin vers le fichier. |
+| image_path | string | Chemin du fichier. |
 
 ### Constructor: RasterImageMarker(image_path) {#RasterImageMarker_image_path_2}
 
@@ -67,7 +67,7 @@ Initialise une nouvelle instance de la classe [RasterImageMarker](/psd/python-ne
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| image_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| image_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 
 ### Constructor: RasterImageMarker(other) {#RasterImageMarker_other_3}
 
@@ -82,7 +82,7 @@ Initialise une nouvelle instance de la classe [RasterImageMarker](/psd/python-ne
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| other | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | L'autre [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) pour copier les données depuis. |
+| other | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | L'autre [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) pour copier les données. |
 
 ### Method: clone() {#clone__1}
 

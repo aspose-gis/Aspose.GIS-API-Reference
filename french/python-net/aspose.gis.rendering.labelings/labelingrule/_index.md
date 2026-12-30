@@ -1,5 +1,5 @@
 ---
-title: "Classe LabelingRule"
+title: "LabelingRule Classe"
 type: docs
 weight: 30
 url: /fr/python-net/aspose.gis.rendering.labelings/labelingrule/
@@ -16,8 +16,8 @@ url: /fr/python-net/aspose.gis.rendering.labelings/labelingrule/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| is_else_rule | bool | r | Obtient une valeur indiquant si cette règle est "else-rule". |
-| is_filter_rule | bool | r | Obtient une valeur indiquant si cette règle est "filter-rule". |
+| is_else_rule | bool | r | Renvoie une valeur indiquant si cette règle est "else-rule". |
+| is_filter_rule | bool | r | Renvoie une valeur indiquant si cette règle est "filter-rule". |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | Étiquetage à appliquer à l'entité. |
 ## **Methods**
 | **Name** | **Description** |

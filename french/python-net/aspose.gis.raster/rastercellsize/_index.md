@@ -23,10 +23,10 @@ url: /fr/python-net/aspose.gis.raster/rastercellsize/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | hauteur | double | r | Calculez la hauteur du pixel. |
-| scale_x | double | r/w | Obtient ou définit le composant x de la largeur du pixel (échelle x). |
-| scale_y | double | r/w | Obtient ou définit le composant y de la hauteur du pixel (échelle y), généralement négatif. |
-| skew_x | double | r/w | Obtient ou définit le composant x de la hauteur du pixel (décalage x). |
-| skew_y | double | r/w | Obtient ou définit le composant y de la largeur du pixel (décalage y). |
+| scale_x | double | r/w | Obtient ou définit la composante x de la largeur du pixel (échelle x). |
+| scale_y | double | r/w | Obtient ou définit la composante y de la hauteur du pixel (échelle y), généralement négative. |
+| skew_x | double | r/w | Obtient ou définit la composante x de la hauteur du pixel (décalage x). |
+| skew_y | double | r/w | Obtient ou définit la composante y de la largeur du pixel (décalage y). |
 | width | double | r | Calculez la largeur du pixel. |
 
 

@@ -16,6 +16,6 @@ url: /fr/python-net/aspose.gis.common.formats.xml/xmlindex/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r |  |
+| compte | int | r |  |
 
 

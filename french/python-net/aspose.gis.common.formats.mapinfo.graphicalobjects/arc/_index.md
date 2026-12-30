@@ -24,10 +24,10 @@ url: /fr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
 | :- | :- | :- | :- |
 | ellipse_coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | ellipse_coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| angle_fin | double | r/w |  |
+| end_angle | double | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | stylo | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| angle_début | double | r/w |  |
+| start_angle | double | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

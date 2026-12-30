@@ -1,5 +1,5 @@
 ---
-title: "Classe Driver"
+title: "Classe de pilote"
 type: docs
 weight: 620
 url: /fr/python-net/aspose.gis/driver/

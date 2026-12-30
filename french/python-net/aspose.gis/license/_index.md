@@ -1,5 +1,5 @@
 ---
-title: "Classe License"
+title: "Classe de licence"
 type: docs
 weight: 2240
 url: /fr/python-net/aspose.gis/license/
@@ -46,5 +46,5 @@ Licence le composant.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| flux | _io.BufferedRandom | Un flux contenant la licence. |
+| flux | _io.BufferedRandom | Un flux qui contient la licence. |
 

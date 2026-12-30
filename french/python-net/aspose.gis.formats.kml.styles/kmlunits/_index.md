@@ -1,5 +1,5 @@
 ---
-title: "KmlUnits Énumération"
+title: "Énumération KmlUnits"
 type: docs
 weight: 160
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlunits/

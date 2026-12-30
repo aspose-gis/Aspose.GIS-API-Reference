@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbFieldDescription"
+title: "GdbFieldDescription Classe"
 type: docs
 weight: 70
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/

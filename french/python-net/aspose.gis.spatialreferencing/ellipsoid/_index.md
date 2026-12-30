@@ -18,12 +18,12 @@ url: /fr/python-net/aspose.gis.spatialreferencing/ellipsoid/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Ellipsoid(name, semi_major_axis, inverse_flattening, identifier)](#Ellipsoid_name_semi_major_axis_inverse_flattening_identifier_1) | Crée un nouvel Ellipsoid. |
+| [Ellipsoid(name, semi_major_axis, inverse_flattening, identifier)](#Ellipsoid_name_semi_major_axis_inverse_flattening_identifier_1) | Crée un nouvel ellipsoïde. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| airy [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoïde d'Airy. |
-| epsg_code | int | r | Si l’identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
+| airy [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoïde Airy. |
+| epsg_code | int | r | Si l'identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
 | grs80 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoïde GRS 1980. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifiant de cet objet identifiable. |
 | inverse_flattening | double | r | Aplatissement inverse de l'ellipsoïde. 0 si c'est une sphère. |
@@ -48,7 +48,7 @@ url: /fr/python-net/aspose.gis.spatialreferencing/ellipsoid/
  Ellipsoid(name, semi_major_axis, inverse_flattening, identifier) 
 ```
 
-Crée un nouvel Ellipsoid.
+Crée un nouvel ellipsoïde.
 
 **Parameters:**
 

@@ -22,7 +22,7 @@ url: /fr/python-net/aspose.gis.common/localfilepath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| emplacement | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Description** |

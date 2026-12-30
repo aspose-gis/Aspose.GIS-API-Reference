@@ -22,8 +22,8 @@ url: /fr/python-net/aspose.gis.rendering/rastermaplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Coloriseur à utiliser pour rendre les cellules du raster. |
-| opacité | double | r/w | Opacité de la couche. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer à utiliser pour rendre les cellules du raster. |
+| opacity | double | r/w | Opacité de la couche. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Spécifie les options de déformation de la couche sur une carte. |
 
 
@@ -41,6 +41,6 @@ Crée une nouvelle instance.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Couche raster. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword=\"null\" />, le coloriseur par défaut sera utilisé. |
-| keep_open | bool | <see langword=\"true\" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword=\"false\" />. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword="null" />, le colorizer par défaut sera utilisé. |
+| keep_open | bool | <see langword="true" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword="false" />. |
 

@@ -17,5 +17,5 @@ Générer automatiquement des identifiants.
 | **Nom du membre** | **Description** |
 | :- | :- |
 | GUID | Générer des identifiants Guid. |
-| AUCUN | Masquer les identifiants automatiques. |
-| NOMBRE | Incrémenter les identifiants numériques. |
+| AUCUN | Masquer les identifiants Auto. |
+| NUMBER | Incrémenter les identifiants Number. |

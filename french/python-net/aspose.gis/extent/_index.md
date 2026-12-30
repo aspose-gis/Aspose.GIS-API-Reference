@@ -24,7 +24,7 @@ url: /fr/python-net/aspose.gis/extent/
 | :- | :- | :- | :- |
 | center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Centre de l'étendue. |
 | hauteur | double | r | Hauteur de l'étendue. |
-| is_valid | bool | r | Détermine si cet [Extent](/psd/python-net/aspose.gis/extent/) est valide. |
+| is_valid | bool | r | Détermine si cette [Extent](/psd/python-net/aspose.gis/extent/) est valide. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) associé à cette étendue.<br/>            Peut être <see langword="null" /> si [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) est inconnu.<br/>            Utilisez Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            afin de transformer l'étendue entre différents systèmes de référence spatiale. |
 | width | double | r | Largeur de l'étendue. |
 | x_max | double | r/w | Valeur maximale de la coordonnée X. |
@@ -45,7 +45,7 @@ url: /fr/python-net/aspose.gis/extent/
 | [grow_y(value)](#grow_y_value_9) | Agrandit cette étendue le long de l'axe Y afin qu'elle inclue la valeur spécifiée. |
 | [intersects(extent)](#intersects_extent_10) | Détermine si cette étendue intersecte l'argument. |
 | [intersects(geometry)](#intersects_geometry_11) | Détermine si cette étendue intersecte l'argument. |
-| normalize() | Échange [Extent.x_min](/psd/python-net/aspose.gis/extent/) avec [Extent.x_max](/psd/python-net/aspose.gis/extent/) si [Extent.width](/psd/python-net/aspose.gis/extent/) est négatif et<br/> [Extent.y_min](/psd/python-net/aspose.gis/extent/) avec [Extent.y_max](/psd/python-net/aspose.gis/extent/) si [Extent.height](/psd/python-net/aspose.gis/extent/) est négatif. |
+| normalize() | Échange [Extent.x_min](/psd/python-net/aspose.gis/extent/) avec [Extent.x_max](/psd/python-net/aspose.gis/extent/) si [Extent.width](/psd/python-net/aspose.gis/extent/) est négatif et<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) avec [Extent.y_max](/psd/python-net/aspose.gis/extent/) si [Extent.height](/psd/python-net/aspose.gis/extent/) est négatif. |
 | [to_polygon()](#to_polygon__12) | Convertit cette étendue en un polygone rectangulaire qui la représente. |
 
 
@@ -71,7 +71,7 @@ Crée une nouvelle instance.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) associé à cette étendue.<br/> Peut être <see langword=\"null\" /> pour indiquer que le SRS est inconnu. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) associé à cette étendue.<br/>            Peut être <see langword="null" /> pour indiquer que le SRS est inconnu. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -86,11 +86,11 @@ Crée une nouvelle instance.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| x_min | double | Valeur minimale de X. |
-| y_min | double | Valeur minimale de Y. |
-| x_max | double | Valeur maximale de X. |
-| y_max | double | Valeur maximale de Y. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) associé à cette étendue.<br/> Peut être <see langword=\"null\" /> pour indiquer que le SRS est inconnu. |
+| x_min | double | Valeur minimale X. |
+| y_min | double | Valeur minimale Y. |
+| x_max | double | Valeur maximale X. |
+| y_max | double | Valeur maximale Y. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) associé à cette étendue.<br/>            Peut être <see langword="null" /> pour indiquer que le SRS est inconnu. |
 
 ### Method: clone() {#clone__1}
 
@@ -277,7 +277,7 @@ Détermine si cette étendue intersecte l'argument.
 
 | Type | Description |
 | :- | :- |
-| bool | Valeur, indiquant si cette étendue intersecte l'argument. |
+| bool | Valeur indiquant si cette étendue intersecte l'argument. |
 
 
 ### Method: intersects(geometry) {#intersects_geometry_11}
@@ -299,7 +299,7 @@ Détermine si cette étendue intersecte l'argument.
 
 | Type | Description |
 | :- | :- |
-| bool | Valeur, indiquant si cette étendue intersecte l'argument. |
+| bool | Valeur indiquant si cette étendue intersecte l'argument. |
 
 
 ### Method: to_polygon() {#to_polygon__12}

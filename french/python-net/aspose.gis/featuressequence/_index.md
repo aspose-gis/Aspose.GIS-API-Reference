@@ -1,5 +1,5 @@
 ---
-title: "FeaturesSequence Classe"
+title: "Classe FeaturesSequence"
 type: docs
 weight: 870
 url: /fr/python-net/aspose.gis/featuressequence/
@@ -17,7 +17,7 @@ url: /fr/python-net/aspose.gis/featuressequence/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Obtient la collection d'attributs personnalisés pour les entités de ce [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtient le système de référence spatiale de cette séquence de caractéristiques. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtient le système de référence spatiale de cette séquence d'entités. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -32,13 +32,13 @@ url: /fr/python-net/aspose.gis/featuressequence/
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Sélectionne les entités dont la valeur d'attribut est supérieure ou égale à la valeur fournie. |
 | [where_intersects(extent)](#where_intersects_extent_10) | Filtre les entités en fonction de l'étendue. |
 | [where_intersects(geometry)](#where_intersects_geometry_11) | Filtre les entités en fonction de la géométrie fournie. |
-| [where_intersects(sequence)](#where_intersects_sequence_12) | Filtre les entités en fonction de l'union de toutes les géométries dans la séquence d'autres entités. |
+| [where_intersects(sequence)](#where_intersects_sequence_12) | Filtre les entités en fonction de l'union de toutes les géométries d'une autre séquence d'entités. |
 | [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Sélectionne les entités dont la valeur d'attribut n'est pas égale à la valeur fournie. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Sélectionne les entités dont l'attribut n'est pas nul. |
 | [where_null(attribute_name)](#where_null_attribute_name_15) | Sélectionne les entités dont l'attribut est nul. |
 | [where_set(attribute_name)](#where_set_attribute_name_16) | Sélectionne les entités dont l'attribut est défini. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur fournie. |
-| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Sélectionne les entités dont la valeur d'attribut est inférieure ou égale à la valeur fournie. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Sélectionne les entités dont la valeur de l'attribut est inférieure à la valeur fournie. |
+| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Sélectionne les entités dont la valeur de l'attribut est inférieure ou égale à la valeur fournie. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_19) | Sélectionne les entités où l'attribut spécifié n'est pas défini. |
 
 
@@ -222,7 +222,7 @@ Filtre les entités en fonction de l'étendue.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filtrer l'étendue. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Étendue du filtre. |
 
 **Returns**
 
@@ -244,7 +244,7 @@ Filtre les entités en fonction de la géométrie fournie.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filtrer la géométrie. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Géométrie du filtre. |
 
 **Returns**
 
@@ -260,19 +260,19 @@ Filtre les entités en fonction de la géométrie fournie.
  where_intersects(sequence) 
 ```
 
-Filtre les entités en fonction de l'union de toutes les géométries dans la séquence d'autres entités.
+Filtre les entités en fonction de l'union de toutes les géométries d'une autre séquence d'entités.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Autre séquence d'entités. |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence d'autres entités. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités qui intersectent l'union de toutes les géométries de l'autre séquence d'entités. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités qui intersectent l'union de toutes les géométries dans la séquence d'autres entités. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -317,7 +317,7 @@ Sélectionne les entités dont l'attribut n'est pas nul.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut n'est pas égale à null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut différente de null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_15}
@@ -339,7 +339,7 @@ Sélectionne les entités dont l'attribut est nul.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut est égale à null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut égale à null. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_16}
@@ -361,7 +361,7 @@ Sélectionne les entités dont l'attribut est défini.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités avec une valeur d'attribut définie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut définie. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_17}
@@ -371,7 +371,7 @@ Sélectionne les entités dont l'attribut est défini.
  where_smaller(attribute_name, value) 
 ```
 
-Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur fournie.
+Sélectionne les entités dont la valeur de l'attribut est inférieure à la valeur fournie.
 
 **Parameters:**
 
@@ -384,7 +384,7 @@ Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut est inférieure à la valeur fournie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut inférieure à la valeur fournie. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_18}
@@ -394,7 +394,7 @@ Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur
  where_smaller_or_equal(attribute_name, value) 
 ```
 
-Sélectionne les entités dont la valeur d'attribut est inférieure ou égale à la valeur fournie.
+Sélectionne les entités dont la valeur de l'attribut est inférieure ou égale à la valeur fournie.
 
 **Parameters:**
 
@@ -407,7 +407,7 @@ Sélectionne les entités dont la valeur d'attribut est inférieure ou égale à
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut est inférieure ou égale à la valeur fournie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut inférieure ou égale à la valeur fournie. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_19}
@@ -429,6 +429,6 @@ Sélectionne les entités où l'attribut spécifié n'est pas défini.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut n'est pas définie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut non définie. |
 
 

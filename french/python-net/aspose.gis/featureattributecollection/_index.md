@@ -24,7 +24,7 @@ url: /fr/python-net/aspose.gis/featureattributecollection/
 | **Name** | **Description** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | Ajoute un attribut à la collection. |
-| [contains(name)](#contains_name_2) | Détermine si la collection d'attributs contient un attribut portant le nom spécifié. |
+| [contains(name)](#contains_name_2) | Détermine si la collection d'attributs contient un attribut avec le nom spécifié. |
 | [index_of(name)](#index_of_name_3) | Recherche l'attribut et renvoie son indice basé sur zéro. |
 | lock() | Verrouille cette collection d'attributs pour empêcher d'autres modifications. |
 | [remove(index)](#remove_index_4) | Supprime l'attribut de la collection. |
@@ -53,7 +53,7 @@ Ajoute un attribut à la collection.
  contains(name) 
 ```
 
-Détermine si la collection d'attributs contient un attribut portant le nom spécifié.
+Détermine si la collection d'attributs contient un attribut avec le nom spécifié.
 
 **Parameters:**
 

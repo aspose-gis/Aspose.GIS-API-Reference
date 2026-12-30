@@ -20,8 +20,8 @@ url: /fr/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add_block(x, y, size_x, size_y, velocity)](#add_block_x_y_size_x_size_y_velocity_1) | Ajouter le bloc à la cellule |
-| [add_road(start_point, end_point, velocity)](#add_road_start_point_end_point_velocity_2) | Ajouter la route à la cellule |
+| [add_block(x, y, size_x, size_y, velocity)](#add_block_x_y_size_x_size_y_velocity_1) | Ajouter un bloc à la cellule |
+| [add_road(start_point, end_point, velocity)](#add_road_start_point_end_point_velocity_2) | Ajouter une route à la cellule |
 | [find_the_way(start_point, goal_point, radius)](#find_the_way_start_point_goal_point_radius_3) | Trouver le chemin du point de départ à l'objectif |
 
 
@@ -47,7 +47,7 @@ Créer une instance de [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.w
  add_block(x, y, size_x, size_y, velocity) 
 ```
 
-Ajouter le bloc à la cellule
+Ajouter un bloc à la cellule
 
 **Parameters:**
 
@@ -56,7 +56,7 @@ Ajouter le bloc à la cellule
 | x | int | le x du bloc |
 | y | int | le y du bloc |
 | size_x | int | la sizeX du bloc |
-| size_y | int | la sizeY du bloc |
+| size_y | int | la tailleY du bloc |
 | vitesse | double | la vitesse du bloc |
 
 ### Method: add_road(start_point, end_point, velocity) {#add_road_start_point_end_point_velocity_2}
@@ -66,7 +66,7 @@ Ajouter le bloc à la cellule
  add_road(start_point, end_point, velocity) 
 ```
 
-Ajouter la route à la cellule
+Ajouter une route à la cellule
 
 **Parameters:**
 
@@ -89,14 +89,14 @@ Trouver le chemin du point de départ à l'objectif
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | le Point de départ |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | le Point d'objectif |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | le point de départ |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | le point d'objectif |
 | rayon | double | le rayon à rechercher |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [LineString](/psd/python-net/aspose.gis.geometries/linestring/) | Le Chemin Trouvé. |
+| [LineString](/psd/python-net/aspose.gis.geometries/linestring/) | Le chemin trouvé. |
 
 

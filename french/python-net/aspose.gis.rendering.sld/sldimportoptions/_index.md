@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | Détermine si Aspose.GIS est autorisé à charger des sources depuis Internet.<br/>            Si elle est définie sur <see langword="false" />, les schémas avec des URI absolus qui ne commencent pas par 'file://' ne seront pas chargés.<br/>            La valeur par défaut est <see langword="false" />. |
+| load_internet_resources | bool | r/w | Détermine si Aspose.GIS est autorisé à charger des sources depuis Internet.<br/>            Si réglé sur <see langword="false" />, les schémas avec des URI absolus qui ne commencent pas par 'file://' ne seront pas chargés.<br/>            La valeur par défaut est <see langword="false" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}

@@ -16,10 +16,10 @@ Spécifie un style de trait.
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| CUSTOM | Ligne de motif de tiret personnalisé. |
-| DASH | Spécifie une ligne en tiret. |
+| CUSTOM | Ligne à motif tiret personnalisé. |
+| DASH | Spécifie une ligne en tirets. |
 | DASH_DOT | Spécifie des points et des tirets alternés. |
 | DASH_DOT_DOT | Spécifie une ligne tiret-point-point. |
 | DOT | Spécifie une ligne pointillée. |
 | AUCUN | Spécifie qu'aucune ligne ne doit être dessinée. |
-| SOLID | Spécifie une ligne pleine. |
+| SOLID | Spécifie une ligne simple. |

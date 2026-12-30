@@ -1,5 +1,5 @@
 ---
-title: "LabelPosition Classe"
+title: "Classe LabelPosition"
 type: docs
 weight: 60
 url: /fr/python-net/aspose.gis.labeling/labelposition/

@@ -16,15 +16,15 @@ url: /fr/python-net/aspose.gis.geotools/geometryoperations/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [build_centerline(polygon)](#build_centerline_polygon_1) | Construire le diagramme de ligne centrale pour un polygone |
-| [build_centerline(sites)](#build_centerline_sites_2) | Construire le diagramme de ligne centrale pour une collection de points (sites) |
+| [build_centerline(polygon)](#build_centerline_polygon_1) | Construire le diagramme centerline pour le polygone |
+| [build_centerline(sites)](#build_centerline_sites_2) | Construire le diagramme centerline pour la collection de points (sites) |
 | [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Ferme les segments géométriques dans les anneaux si nécessaire. |
 | [create_midpoints(geometry)](#create_midpoints_geometry_4) | Créer des points milieux en ajoutant un nouveau point au centre de chaque segment. |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Supprimer les points qui sont trop proches les uns des autres. |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Extraire la collection de géométries depuis la couche |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Obtenir la longueur de la ligne centrale |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Obtenir la longueur de la ligne centrale |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Construire le diagramme "Voronoi" pour une collection de points (sites) |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Extraire la collection de géométrie depuis la couche |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Obtenir la longueur du centerline |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Obtenir la longueur du centerline |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Construire le diagramme "Voronoi" pour la collection de points (sites) |
 | [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Classer la collection de géométrie par type en quatre collections (point, ligne, polygone et autre type) |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Supprimer les points se trouvant sur le même segment. |
 
@@ -36,19 +36,19 @@ url: /fr/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(polygon) 
 ```
 
-Construire le diagramme de ligne centrale pour un polygone
+Construire le diagramme centerline pour le polygone
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygone pour le diagramme de ligne centrale |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygone pour le diagramme centerline |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collection d'arêtes de ligne centrale |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collection d'arêtes centerline |
 
 
 ### Method: build_centerline(sites)  [static] {#build_centerline_sites_2}
@@ -58,7 +58,7 @@ Construire le diagramme de ligne centrale pour un polygone
  build_centerline(sites) 
 ```
 
-Construire le diagramme de ligne centrale pour une collection de points (sites)
+Construire le diagramme centerline pour la collection de points (sites)
 
 **Parameters:**
 
@@ -70,7 +70,7 @@ Construire le diagramme de ligne centrale pour une collection de points (sites)
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collection d'arêtes de ligne centrale |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collection d'arêtes centerline |
 
 
 ### Method: close_linear_ring(geometry)  [static] {#close_linear_ring_geometry_3}
@@ -130,8 +130,8 @@ Supprimer les points qui sont trop proches les uns des autres.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Géométrie pour supprimer les points les plus proches. |
-| options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Options pour supprimer les points les plus proches. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Géométrie pour la suppression des points les plus proches. |
+| options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Options pour la suppression des points les plus proches. |
 
 **Returns**
 
@@ -147,7 +147,7 @@ Supprimer les points qui sont trop proches les uns des autres.
  extract_geometry_collection(layer) 
 ```
 
-Extraire la collection de géométries depuis la couche
+Extraire la collection de géométrie depuis la couche
 
 **Parameters:**
 
@@ -169,13 +169,13 @@ Extraire la collection de géométries depuis la couche
  get_centerline_length(polygon) 
 ```
 
-Obtenir la longueur de la ligne centrale
+Obtenir la longueur du centerline
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygone pour le diagramme de ligne centrale |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygone pour le diagramme centerline |
 
 **Returns**
 
@@ -191,7 +191,7 @@ Obtenir la longueur de la ligne centrale
  get_centerline_length(sites) 
 ```
 
-Obtenir la longueur de la ligne centrale
+Obtenir la longueur du centerline
 
 **Parameters:**
 
@@ -213,7 +213,7 @@ Obtenir la longueur de la ligne centrale
  make_voronoi_graph(sites) 
 ```
 
-Construire le diagramme "Voronoi" pour une collection de points (sites)
+Construire le diagramme "Voronoi" pour la collection de points (sites)
 
 **Parameters:**
 
@@ -241,7 +241,7 @@ Classer la collection de géométrie par type en quatre collections (point, lign
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Collection de géométrie pour l'ordre |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Collection de géométries pour l'ordre |
 
 **Returns**
 

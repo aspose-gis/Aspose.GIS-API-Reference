@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLineSegment Classe"
+title: "Classe MeasuredLineSegment"
 type: docs
 weight: 70
 url: /fr/python-net/aspose.gis.labeling.line/measuredlinesegment/

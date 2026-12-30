@@ -1,5 +1,5 @@
 ---
-title: "Classe GeocentricCrsEntry"
+title: "GeocentricCrsEntry Classe"
 type: docs
 weight: 40
 url: /fr/python-net/aspose.gis.epsg/geocentriccrsentry/
