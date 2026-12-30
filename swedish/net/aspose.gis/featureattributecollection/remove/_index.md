@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttributeCollection metod. Tar bort attributet från samlingen.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttributeCollection-metoden. Tar bort attributet från samlingen"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis/featureattributecollection/remove/
@@ -16,20 +16,20 @@ public void Remove(string name)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namn på attributet. |
+| namn | String | Namnet på attributet. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 | InvalidOperationException | Samlingen är låst. |
 
 ### Se även
 
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -47,15 +47,15 @@ public void Remove(int index)
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Samlingen är låst. |
-| ArgumentOutOfRangeException | Indexet ligger utanför intervallet. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
 
 ### Se även
 
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

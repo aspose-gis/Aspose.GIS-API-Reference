@@ -1,27 +1,27 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon fast egendom. Får antalet invändiga ringar.
+title: "Polygon.InteriorRingsCount"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon egenskap. Hämtar antalet inre ringar"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.geometries/polygon/interiorringscount/
 ---
 ## Polygon.InteriorRingsCount property
 
-Får antalet invändiga ringar.
+Hämtar antalet inre ringar.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Antalet invändiga ringar.
+Antalet inre ringar.
 
 ### Se även
 
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class DatabaseDriver
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.DatabaseDriver klass. En drivrutin för ett specifikt databasbaserat format.
+title: "Klass DatabaseDriver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.DatabaseDriver-klass. En drivrutin för ett specifikt databaserat format"
 type: docs
-weight: 60
+weight: 1410
 url: /sv/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
 
-En drivrutin för ett specifikt databasbaserat format.
+En drivrutin för ett specifikt databaserat format.
 
 ```csharp
 public abstract class DatabaseDriver : Driver
@@ -16,14 +16,14 @@ public abstract class DatabaseDriver : Driver
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Öppnar datasetet. |
 
 ### Se även
 
 * class [Driver](../driver/)
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

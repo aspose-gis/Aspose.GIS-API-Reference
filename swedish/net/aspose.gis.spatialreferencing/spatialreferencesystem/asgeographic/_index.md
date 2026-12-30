@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeographic
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem fast egendom. Returnerar denna SRS konverterad tillGeographicSpatialReferenceSystem . AnvändType för att ta reda på om konvertering är möjlig.
+title: "SpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-egenskap. Returnerar detta SRS konverterat till GeographicSpatialReferenceSystem. Använd Type för att ta reda på om konvertering är möjlig"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/
 ---
 ## SpatialReferenceSystem.AsGeographic property
 
-Returnerar denna SRS konverterad till[`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/) . Använd[`Type`](../type/) för att ta reda på om konvertering är möjlig.
+Returnerar detta SRS konverterat till [`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/). Använd [`Type`](../type/) för att ta reda på om konvertering är möjlig.
 
 ```csharp
 public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
@@ -16,7 +16,7 @@ public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Konvertering är inte möjlig. |
 
@@ -24,7 +24,7 @@ public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

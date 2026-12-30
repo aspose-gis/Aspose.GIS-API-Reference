@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontSize
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Storlek på texten.
+title: "SimpleLabeling.FontSize"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Storlek på texten"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
 ---
 ## SimpleLabeling.FontSize property
 
-Storlek på texten.
+Textens storlek.
 
 ```csharp
 public Measurement FontSize { get; set; }
@@ -16,7 +16,7 @@ public Measurement FontSize { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Värdet är inte positivt. |
 
@@ -24,7 +24,7 @@ public Measurement FontSize { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

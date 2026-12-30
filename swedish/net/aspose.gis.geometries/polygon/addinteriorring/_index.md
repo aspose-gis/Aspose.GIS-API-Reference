@@ -1,7 +1,7 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon metod. Lägger till en inre ring.
+title: "Polygon.AddInteriorRing"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-metod. Lägger till en innerring"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.geometries/polygon/addinteriorring/
@@ -20,16 +20,16 @@ public void AddInteriorRing(ILinearRing ring)
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av denna geometri och[`SpatialReferenceSystem`](../spatialreferencesystem/) av argument är båda not `null` och inte är lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för denna geometri och [`SpatialReferenceSystem`](../spatialreferencesystem/) för argumentet är båda inte `null` och är inte lika varandra. |
 
 ### Se även
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

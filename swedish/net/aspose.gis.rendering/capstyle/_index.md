@@ -1,30 +1,30 @@
 ---
-title: Enum CapStyle
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.CapStyle uppräkning. Anger hur linjer renderas i ändarna.
+title: "Enum CapStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.CapStyle-enum. Anger hur linjer renderas i sina ändar"
 type: docs
-weight: 1490
+weight: 3940
 url: /sv/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-Anger hur linjer renderas i ändarna.
+Anger hur linjer renderas i sina ändar.
 
 ```csharp
 public enum CapStyle
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
 | Butt | `0` | Skarp fyrkantig kant. |
-| Round | `1` | Rundad kant. |
-| Square | `2` | Något långsträckt fyrkantig kant. |
+| Round | `1` | Avrundad kant. |
+| Square | `2` | Lätt förlängd fyrkantig kant. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

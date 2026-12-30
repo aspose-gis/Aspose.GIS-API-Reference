@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.ToString
-second_title: Aspose.GIS för .NET API Referens
-description: IdentifiableObject metod. Returnerar en sträng som representerar det aktuella objektet.
+title: "IdentifiableObject.ToString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IdentifiableObject-metod. Returnerar en sträng som representerar det aktuella objektet"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
@@ -21,7 +21,7 @@ En sträng som representerar det aktuella objektet.
 ### Se även
 
 * class [IdentifiableObject](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

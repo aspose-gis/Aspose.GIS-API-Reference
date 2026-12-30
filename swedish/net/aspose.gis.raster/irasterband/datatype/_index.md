@@ -1,14 +1,14 @@
 ---
-title: IRasterBand.DataType
-second_title: Aspose.GIS för .NET API Referens
-description: IRasterBand fast egendom. Får typ av värden lagrade i varje cell.
+title: "IRasterBand.DataType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IRasterBand egenskap. Hämtar typ av värden som lagras i varje cell"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.raster/irasterband/datatype/
 ---
 ## IRasterBand.DataType property
 
-Får typ av värden lagrade i varje cell.
+Hämtar typen av värden som lagras i varje cell.
 
 ```csharp
 public BandTypes DataType { get; }
@@ -18,7 +18,7 @@ public BandTypes DataType { get; }
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterBand](../)
-* namnutrymme [Aspose.Gis.Raster](../../irasterband/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

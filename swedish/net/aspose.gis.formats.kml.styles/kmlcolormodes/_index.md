@@ -1,9 +1,9 @@
 ---
-title: Enum KmlColorModes
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Kml.Styles.KmlColorModes uppräkning. Anger färgläget för ett grafiskt element.
+title: "Enum KmlColorModes"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlColorModes enum. Anger färgläget för ett grafiskt element"
 type: docs
-weight: 440
+weight: 2080
 url: /sv/net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 ## KmlColorModes enumeration
@@ -14,16 +14,16 @@ Anger färgläget för ett grafiskt element.
 public enum KmlColorModes
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| Normal | `0` | Anger ett enskilt färgvärde. |
-| Random | `1` | Anger att använda ett slumpmässigt färgvärde. |
+| Normal | `0` | Anger ett enda färgvärde. |
+| Random | `1` | Anger att en slumpmässig färg ska användas. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

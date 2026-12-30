@@ -1,14 +1,14 @@
 ---
-title: GisException.GisException
-second_title: Aspose.GIS för .NET API Referens
-description: GisException byggare. Initierar en ny instans avGisException class.
+title: "GisException.GisException"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GisException-konstruktor. Initierar en ny instans av klassen GisException"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Initierar en ny instans av[`GisException`](../) class.
+Initierar en ny instans av klassen [`GisException`](../).
 
 ```csharp
 public GisException()
@@ -17,14 +17,14 @@ public GisException()
 ### Se även
 
 * class [GisException](../)
-* namnutrymme [Aspose.Gis](../../gisexception/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Initierar en ny instans av[`GisException`](../) class.
+Initierar en ny instans av klassen [`GisException`](../).
 
 ```csharp
 public GisException(string message)
@@ -32,19 +32,19 @@ public GisException(string message)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| message | String | Meddelandet som beskriver felet. |
+| meddelande | String | Meddelandet som beskriver felet. |
 
 ### Se även
 
 * class [GisException](../)
-* namnutrymme [Aspose.Gis](../../gisexception/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Initierar en ny instans av[`GisException`](../) class.
+Initierar en ny instans av klassen [`GisException`](../).
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -52,13 +52,13 @@ public GisException(string message, Exception inner)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| message | String | Meddelandet som beskriver felet. |
-| inner | Exception | Undantaget som är orsaken till det aktuella undantaget. |
+| meddelande | String | Meddelandet som beskriver felet. |
+| inre | Undantag | Undantaget som är orsaken till det aktuella undantaget. |
 
 ### Se även
 
 * class [GisException](../)
-* namnutrymme [Aspose.Gis](../../gisexception/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

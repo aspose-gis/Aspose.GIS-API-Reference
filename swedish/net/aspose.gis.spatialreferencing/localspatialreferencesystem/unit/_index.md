@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.Unit
-second_title: Aspose.GIS för .NET API Referens
-description: LocalSpatialReferenceSystem fast egendom. Enhet av denna SRS.
+title: "LocalSpatialReferenceSystem.Unit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LocalSpatialReferenceSystem egenskap. Enhet för detta SRS"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
 ---
 ## LocalSpatialReferenceSystem.Unit property
 
-Enhet av denna SRS.
+Enhet för detta SRS.
 
 ```csharp
 public Unit Unit { get; }
@@ -18,7 +18,7 @@ public Unit Unit { get; }
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Aspose.GIS för .NET API Referens
-description: Dataset metod. Tar bort vektorlagret med angivet namn.
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Dataset-metoden. Tar bort vektorlagret med angivet namn"
 type: docs
-weight: 130
+weight: 150
 url: /sv/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-Tar bort vektorlagret med angivet namn.
+Tar bort vektorlager med angivet namn.
 
 ```csharp
 public virtual void RemoveLayer(string name)
@@ -16,21 +16,21 @@ public virtual void RemoveLayer(string name)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Lagrets namn |
+| namn | String | Lagrets namn |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Inget lager med angivet namn hittades. |
+| ArgumentException | Ingen lager med angivet namn hittades. |
 | NotSupportedException | Borttagning av lager stöds inte. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../gisexception/) | Fel när lagret skulle tas bort. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../gisexception/) | Fel vid borttagning av lagret. |
 
 ### Se även
 
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

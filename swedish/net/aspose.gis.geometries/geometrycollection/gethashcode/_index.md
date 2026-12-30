@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.GetHashCode
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection metod. Fungerar som standard hashfunktion.
+title: "GeometryCollection.GetHashCode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection method. Fungerar som standardhashfunktion"
 type: docs
 weight: 160
 url: /sv/net/aspose.gis.geometries/geometrycollection/gethashcode/
 ---
 ## GeometryCollection.GetHashCode method
 
-Fungerar som standard hash-funktion.
+Fungerar som standardhashfunktion.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Returvärde
 
-En hash-kod för det aktuella objektet.
+En hashkod för det aktuella objektet.
 
 ### Se även
 
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

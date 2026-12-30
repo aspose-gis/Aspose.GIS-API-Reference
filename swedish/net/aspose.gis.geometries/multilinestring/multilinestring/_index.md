@@ -1,14 +1,14 @@
 ---
-title: MultiLineString.MultiLineString
-second_title: Aspose.GIS för .NET API Referens
-description: MultiLineString byggare. Initierar en ny instans avMultiLineString class.
+title: "MultiLineString.MultiLineString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiLineString-konstruktor. Initierar en ny instans av klassen MultiLineString"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/multilinestring/multilinestring/
 ---
 ## MultiLineString constructor
 
-Initierar en ny instans av[`MultiLineString`](../) class.
+Initierar en ny instans av klassen [`MultiLineString`](../).
 
 ```csharp
 public MultiLineString()
@@ -17,7 +17,7 @@ public MultiLineString()
 ### Se även
 
 * class [MultiLineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multilinestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

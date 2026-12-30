@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.HorizontalOffset
-second_title: Aspose.GIS för .NET API Referens
-description: RasterImageMarker fast egendom. Anger horisontell förskjutning från en punktposition till formankarpunkten.
+title: "RasterImageMarker.HorizontalOffset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterImageMarker‑egenskap. Anger horisontell förskjutning från en punktposition till formens ankarpunkt."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/
 ---
 ## RasterImageMarker.HorizontalOffset property
 
-Anger horisontell förskjutning från en punktposition till formankarpunkten.
+Anger horisontell förskjutning från en punktposition till formens ankarpunkt.
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

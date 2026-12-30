@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.CreateLayer
-second_title: Aspose.GIS för .NET API Referens
-description: CsvDriver metod. Skapar ett lager och öppnar det för att lägga till nya funktioner.
+title: "CsvDriver.CreateLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvDriver-metod. Skapar ett lager och öppnar det för att lägga till nya features"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.csv/csvdriver/createlayer/
@@ -16,16 +16,16 @@ public VectorLayer CreateLayer(string path, CsvOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | CsvOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | CsvOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -34,8 +34,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,16 +49,16 @@ public VectorLayer CreateLayer(AbstractPath path, CsvOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | CsvOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | CsvOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -68,8 +68,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -84,17 +84,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -105,8 +105,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -121,20 +121,20 @@ public VectorLayer CreateLayer(AbstractPath path, CsvOptions options,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | CsvOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | CsvOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
-| NotSupportedException | Det rumsliga referenssystemet stöds inte av föraren. |
+| NotSupportedException | Spatial referenssystem stöds inte av drivrutinen. |
 
 ### Se även
 
@@ -143,7 +143,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [CsvOptions](../../csvoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

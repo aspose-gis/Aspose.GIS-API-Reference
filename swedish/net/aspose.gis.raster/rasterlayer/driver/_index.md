@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Driver
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer fast egendom. FårDriver som instansierade det här lagret.
+title: "RasterLayer.Driver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer egenskap. Hämtar Driver som instansierade detta lager"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-Får`Driver` som instansierade det här lagret.
+Hämtar `Driver` som skapade detta lager.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../../aspose.gis/driver/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

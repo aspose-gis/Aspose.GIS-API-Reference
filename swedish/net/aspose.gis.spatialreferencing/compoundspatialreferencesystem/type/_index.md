@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.Type
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Typ av denna förening SRS. Kan varaGeographicif denna sammansatta SRS är en kombination av geografisk och vertikal SRS ellerProjected if denna sammansatta SRS är en kombination av projicerad och vertikal SRS.
+title: "CompoundSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Typ av detta sammansatta SRS. Kan vara Geographic om detta sammansatta SRS är en kombination av geografiskt och vertikalt SRS eller Projected om detta sammansatta SRS är en kombination av projicerat och vertikalt SRS."
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/type/
 ---
 ## CompoundSpatialReferenceSystem.Type property
 
-Typ av denna förening SRS. Kan varaGeographicif denna sammansatta SRS är en kombination av geografisk och vertikal SRS, ellerProjected if denna sammansatta SRS är en kombination av projicerad och vertikal SRS.
+Typ av detta sammansatta SRS. Kan vara Geographic om detta sammansatta SRS är en kombination av geografiskt och vertikalt SRS, eller Projected om det är en kombination av projicerat och vertikalt SRS.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

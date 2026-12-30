@@ -1,30 +1,30 @@
 ---
-title: Enum AutoIds
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.AutoIds uppräkning. Generera ID automatiskt.
+title: "Enum AutoIds"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.AutoIds-enum. Autogenerera id:n"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/autoids/
 ---
 ## AutoIds enumeration
 
-Generera ID automatiskt.
+Autogenerera ID:n.
 
 ```csharp
 public enum AutoIds
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| None | `0` | Dölj automatiska ID. |
-| Number | `1` | Öka nummer-ID. |
-| Guid | `2` | Generera guide-ID. |
+| None | `0` | Dölj Auto Ids. |
+| Number | `1` | Öka nummer-id:n. |
+| Guid | `2` | Generera Guid‑ID:n. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

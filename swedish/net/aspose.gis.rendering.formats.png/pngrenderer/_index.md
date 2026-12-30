@@ -1,14 +1,14 @@
 ---
-title: Class PngRenderer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer klass. ARenderer som återgerMap till PNGfil.
+title: "Klass PngRenderer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Formats.Png.PngRenderer klass. En Renderer som renderar Map till en PNG-fil"
 type: docs
-weight: 1580
+weight: 4030
 url: /sv/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) som återger[`Map`](../../aspose.gis.rendering/map/) till PNG-fil.
+En [`Renderer`](../../aspose.gis.rendering/renderer/) som renderar [`Map`](../../aspose.gis.rendering/map/) till PNG-fil.
 
 ```csharp
 public class PngRenderer : Renderer
@@ -16,15 +16,15 @@ public class PngRenderer : Renderer
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Återger kartan. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Återger kartan. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Renderar karta. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Renderar karta. |
 
 ### Se även
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* namnutrymme [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.Polygon
-second_title: Aspose.GIS för .NET API Referens
-description: KmlFeatureStyle fast egendom. Anger ritstilen för alla polygoner inklusive polygonextrudering och linjeextrudering. Användnull för att indikera en saknad stil. Standardvärdet ärnull .
+title: "KmlFeatureStyle.Polygon"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlFeatureStyle egenskap. Anger ritstilen för alla polygoner inklusive polygonextruderingar och linjeextruderingar. Använd null för att ange en saknad stil. Standardvärde är null"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/
 ---
 ## KmlFeatureStyle.Polygon property
 
-Anger ritstilen för alla polygoner, inklusive polygonextrudering och linjeextrudering. Använd`null` för att indikera en saknad stil. Standardvärdet är`null` .
+Anger ritstilen för alla polygoner, inklusive polygonextruderingar och linjeextruderingar. Använd `null` för att indikera en saknad stil. Standardvärdet är `null`.
 
 ```csharp
 public KmlPolygonStyle Polygon { get; set; }
@@ -18,7 +18,7 @@ public KmlPolygonStyle Polygon { get; set; }
 
 * class [KmlPolygonStyle](../../kmlpolygonstyle/)
 * class [KmlFeatureStyle](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

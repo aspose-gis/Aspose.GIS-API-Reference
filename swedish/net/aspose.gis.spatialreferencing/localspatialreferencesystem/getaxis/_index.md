@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS för .NET API Referens
-description: LocalSpatialReferenceSystem metod. HämtaAxis som beskriver dimension.
+title: "LocalSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LocalSpatialReferenceSystem metod. Hämta axel som beskriver dimension"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.spatialreferencing/localspatialreferencesystem/getaxis/
 ---
 ## LocalSpatialReferenceSystem.GetAxis method
 
-Hämta[`Axis`](../../axis/) som beskriver dimension.
+Hämta [`Axis`](../../axis/) som beskriver dimension.
 
 ```csharp
 public override Axis GetAxis(int dimension)
@@ -24,15 +24,15 @@ Axel som beskriver dimension.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större eller lika med[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större än eller lika med [`DimensionsCount`](../dimensionscount/) |
 
 ### Se även
 
 * class [Axis](../../axis/)
 * class [LocalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

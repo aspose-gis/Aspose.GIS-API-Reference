@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.Height
-second_title: Aspose.GIS för .NET API Referens
-description: RasterCellSize fast egendom. Beräkna pixelhöjden.
+title: "RasterCellSize.Height"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterCellSize egenskap. Beräkna pixelhöjden"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.raster/rastercellsize/height/
@@ -17,7 +17,7 @@ public double Height { get; }
 ### Se även
 
 * class [RasterCellSize](../)
-* namnutrymme [Aspose.Gis.Raster](../../rastercellsize/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

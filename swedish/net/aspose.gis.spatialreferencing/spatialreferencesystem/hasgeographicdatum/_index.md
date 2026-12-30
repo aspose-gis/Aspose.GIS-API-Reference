@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem fast egendom. Avgör om denna SRS har geografiskt datum. Detta gäller för alla geografiska projicerade och geocentriska SRS.
+title: "SpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-egenskap. Bestämmer om detta SRS har geografisk datum. Detta är sant för alla geografiska projicerade och geocentriska SRS."
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/hasgeographicdatum/
 ---
 ## SpatialReferenceSystem.HasGeographicDatum property
 
-Avgör om denna SRS har geografiskt datum. Detta gäller för alla geografiska, projicerade och geocentriska SRS.
+Bestämmer om detta SRS har geografisk datum. Detta är sant för varje geografisk, projicerad och geocentrisk SRS.
 
 ```csharp
 public abstract bool HasGeographicDatum { get; }
@@ -17,7 +17,7 @@ public abstract bool HasGeographicDatum { get; }
 ### Se även
 
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

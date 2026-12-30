@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Lock
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute metod. Låser detta attribut.
+title: "FeatureAttribute.Lock"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute metod. Låser detta attribut"
 type: docs
-weight: 110
+weight: 120
 url: /sv/net/aspose.gis/featureattribute/lock/
 ---
 ## FeatureAttribute.Lock method
@@ -17,7 +17,7 @@ public void Lock()
 ### Se även
 
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

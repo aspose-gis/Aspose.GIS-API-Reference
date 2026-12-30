@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MOrigin
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbCoordinatePrecisionGrid fast egendom. Hämtar eller ställer in ursprunget för Mkoordinaten. Om inställt pånull standarden används.
+title: "FileGdbCoordinatePrecisionGrid.MOrigin"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbCoordinatePrecisionGrid‑egenskap. Hämtar eller anger ursprunget för M‑koordinaten. Om den sätts till null används standardvärdet."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.MOrigin property
 
-Hämtar eller ställer in ursprunget för M-koordinaten. Om inställt på`null` standarden används.
+Hämtar eller anger ursprunget för M-koordinaten. Om den är satt till `null` används standardvärdet.
 
 ```csharp
 public double? MOrigin { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
 Standardvärdet är -1e5.
 
 ### Se även
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Geometry.SpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry fast egendom. Hämtar SpatialReferenceSystem för denna instans. Den här egenskapen kan varanull  är SpatialReferenceSystem är okänt. Att tilldela nytt SpatialReferenceSystem kommer inte att utföra någon koordinattransformation bara referensen kommer att ändras.
+title: "Geometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-egenskap. Hämtar SpatialReferenceSystem för denna instans. Denna egenskap kan vara null om SpatialReferenceSystem är okänt. Tilldelning av ett nytt SpatialReferenceSystem kommer inte att utföra någon koordinattransformation, endast referensen kommer att ändras."
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.geometries/geometry/spatialreferencesystem/
 ---
 ## Geometry.SpatialReferenceSystem property
 
-Hämtar SpatialReferenceSystem för denna instans. Den här egenskapen kan vara`null` , är SpatialReferenceSystem är okänt. Att tilldela nytt SpatialReferenceSystem kommer inte att utföra någon koordinattransformation, bara referensen kommer att ändras.
+Hämtar SpatialReferenceSystem för detta objekt. Denna egenskap kan vara `null`, om SpatialReferenceSystem är okänt. Tilldelning av ett nytt SpatialReferenceSystem kommer inte att utföra någon koordinattransformation, endast referensen kommer att ändras.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public abstract SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

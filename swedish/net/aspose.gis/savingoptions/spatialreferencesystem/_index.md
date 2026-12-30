@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: SavingOptions fast egendom. Drivrutinsspecifika alternativ för utdatalagret.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SavingOptions‑egenskap. Drivrutinsspecifika alternativ för utdata‑lagret"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/savingoptions/spatialreferencesystem/
 ---
 ## SavingOptions.SpatialReferenceSystem property
 
-Drivrutinsspecifika alternativ för utdatalagret.
+Drivrutinsspecifika alternativ för utdata‑lagret.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Om inte specificerat`SpatialReferenceSystem` av ingångsfunktionssekvensen används.
+Om inte specificerat används `SpatialReferenceSystem` för indata‑funktionernas sekvens.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* namnutrymme [Aspose.Gis](../../savingoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

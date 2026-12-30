@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystemParameters fast egendom. Axlarnas ordning. Standard tillXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystemParameters egenskap. Ordning på axlarna. Standard är XY."
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Axlarnas ordning. Standard tillXY .
+Ordning av axlar. Standard är XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Kastas in setter när argument inte är en giltig enum-medlem. |
+| ArgumentException | Kastas i settern när argumentet inte är en giltig enum‑medlem. |
 
 ### Se även
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

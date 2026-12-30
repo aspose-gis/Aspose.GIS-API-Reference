@@ -1,14 +1,14 @@
 ---
-title: Class MarkerCluster
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Symbolizers.MarkerCluster klass. Markörklustersymboliserare.
+title: "Klass MarkerCluster"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerCluster-klass. Markerkluster-symboliserare"
 type: docs
-weight: 1840
+weight: 4290
 url: /sv/net/aspose.gis.rendering.symbolizers/markercluster/
 ---
 ## MarkerCluster class
 
-Markörklustersymboliserare.
+Markörkluster-symbolizer.
 
 ```csharp
 public class MarkerCluster : VectorSymbolizer
@@ -16,23 +16,23 @@ public class MarkerCluster : VectorSymbolizer
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Initierar en ny instans av`MarkerCluster` class. |
-| [MarkerCluster](markercluster/#constructor)(Measurement) | Initierar en ny instans av`MarkerCluster` class. |
+| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Initierar en ny instans av klassen `MarkerCluster`. |
+| [MarkerCluster](markercluster/#constructor)(Measurement) | Initierar en ny instans av klassen `MarkerCluster`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | En återuppringning som används för att konfigurera denna symboliserare innan ett klustercenter återges. |
-| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Anger markörsymboliseraren i klustrets mitt. |
-| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | Anger markörsymboliseraren för kapslade klusterpunkter. Standard är[`Null`](../vectorsymbolizer/null/). |
+| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Ett återanrop som används för att konfigurera denna symboliserare innan rendering av ett klustercentrum. |
+| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Anger markörsymboliseraren i klustercentrumet. |
+| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | Anger markörsymboliseraren för nästlade klusterpunkter. Standard är [`Null`](../vectorsymbolizer/null/). |
 
 ### Se även
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

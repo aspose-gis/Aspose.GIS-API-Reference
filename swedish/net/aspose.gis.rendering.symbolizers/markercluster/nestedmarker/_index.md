@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.NestedMarker
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerCluster fast egendom. Anger markörsymboliseraren för kapslade klusterpunkter. Standard ärNull.
+title: "MarkerCluster.NestedMarker"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerCluster-egenskap. Anger markörsymboliseraren för nästlade klusterpunkter. Standardvärdet är Null."
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.symbolizers/markercluster/nestedmarker/
 ---
 ## MarkerCluster.NestedMarker property
 
-Anger markörsymboliseraren för kapslade klusterpunkter. Standard är[`Null`](../../vectorsymbolizer/null/).
+Anger markörsymboliseraren för nästlade klusterpunkter. Standardvärdet är [`Null`](../../vectorsymbolizer/null/).
 
 ```csharp
 public VectorSymbolizer NestedMarker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer NestedMarker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

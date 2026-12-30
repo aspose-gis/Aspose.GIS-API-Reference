@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.EsriAscii
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.EsriAscii namnutrymme tillhandahåller klasser för att arbeta med EsriAsciiformat.
+title: "Aspose.Gis.Formats.EsriAscii"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.EsriAscii namnutrymme tillhandahåller klasser för att arbeta med EsriAscii-format"
 type: docs
-weight: 30
+weight: 230
 url: /sv/net/aspose.gis.formats.esriascii/
 ---
-`Aspose.Gis.Formats.EsriAscii` namnutrymme tillhandahåller klasser för att arbeta med EsriAscii-format.
+`Aspose.Gis.Formats.EsriAscii` namnrymd tillhandahåller klasser för att arbeta med EsriAscii‑format.
 
 ## Klasser
 

@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.IsEmpty
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon fast egendom. Får ett värde som anger om denna instans är tom.
+title: "CurvePolygon.IsEmpty"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon egenskap. Hämtar ett värde som indikerar om denna instans är tom"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.geometries/curvepolygon/isempty/
 ---
 ## CurvePolygon.IsEmpty property
 
-Får ett värde som anger om denna instans är tom.
+Hämtar ett värde som anger om detta objekt är tomt.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans är tom; annat,`false` .
+`true` om denna instans är tom; annars `false`.
 
 ### Se även
 
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

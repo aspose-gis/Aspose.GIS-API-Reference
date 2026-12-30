@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.Csv
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Csv namnområdet tillhandahåller klasser för att arbeta med CSVformat.
+title: "Aspose.Gis.Formats.Csv"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Csv namnutrymme tillhandahåller klasser för att arbeta med CSV-format"
 type: docs
-weight: 20
+weight: 190
 url: /sv/net/aspose.gis.formats.csv/
 ---
-`Aspose.Gis.Formats.Csv` namnområdet tillhandahåller klasser för att arbeta med CSV-format.
+`Aspose.Gis.Formats.Csv` namnrymd tillhandahåller klasser för att arbeta med CSV‑format.
 
 ## Klasser
 

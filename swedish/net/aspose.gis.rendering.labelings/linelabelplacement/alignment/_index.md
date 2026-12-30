@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.Alignment
-second_title: Aspose.GIS för .NET API Referens
-description: LineLabelPlacement fast egendom. Anger hur etiketten är justerad med den linjära banan. Standard ärParallel .
+title: "LineLabelPlacement.Alignment"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineLabelPlacement-egenskap. Anger hur etiketten är justerad med den linjära vägen. Standard är Parallel"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering.labelings/linelabelplacement/alignment/
 ---
 ## LineLabelPlacement.Alignment property
 
-Anger hur etiketten är justerad med den linjära banan. Standard ärParallel .
+Anger hur etiketten är justerad med den linjära vägen. Standard är Parallell.
 
 ```csharp
 public LineLabelAlignment Alignment { get; set; }
@@ -18,7 +18,7 @@ public LineLabelAlignment Alignment { get; set; }
 
 * enum [LineLabelAlignment](../../linelabelalignment/)
 * class [LineLabelPlacement](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

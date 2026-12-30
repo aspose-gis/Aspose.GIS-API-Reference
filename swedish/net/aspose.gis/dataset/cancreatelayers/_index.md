@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanCreateLayers
-second_title: Aspose.GIS för .NET API Referens
-description: Dataset fast egendom. Får ett värde som indikerar om denna datauppsättning kan skapa vektorlager.
+title: "Dataset.CanCreateLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Dataset-egenskap. Hämtar ett värde som indikerar om detta dataset kan skapa vektorlager"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/dataset/cancreatelayers/
 ---
 ## Dataset.CanCreateLayers property
 
-Får ett värde som indikerar om denna datauppsättning kan skapa vektorlager.
+Hämtar ett värde som indikerar om detta dataset kan skapa vektorlager.
 
 ```csharp
 public virtual bool CanCreateLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om denna datauppsättning kan skapa vektorlager; annat,`false` .
+`true`, om detta dataset kan skapa vektorlager; annars `false`.
 
 ### Se även
 
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

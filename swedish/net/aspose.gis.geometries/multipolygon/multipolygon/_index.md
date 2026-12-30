@@ -1,14 +1,14 @@
 ---
-title: MultiPolygon.MultiPolygon
-second_title: Aspose.GIS för .NET API Referens
-description: MultiPolygon byggare. Initierar en ny instans avMultiPolygon class.
+title: "MultiPolygon.MultiPolygon"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiPolygon-konstruktor. Initierar en ny instans av MultiPolygon‑klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/multipolygon/multipolygon/
 ---
 ## MultiPolygon constructor
 
-Initierar en ny instans av[`MultiPolygon`](../) class.
+Initierar en ny instans av [`MultiPolygon`](../)‑klassen.
 
 ```csharp
 public MultiPolygon()
@@ -17,7 +17,7 @@ public MultiPolygon()
 ### Se även
 
 * class [MultiPolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multipolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

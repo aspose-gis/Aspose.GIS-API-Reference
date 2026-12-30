@@ -1,14 +1,14 @@
 ---
-title: KmlPolygonStyle.Outline
-second_title: Aspose.GIS för .NET API Referens
-description: KmlPolygonStyle fast egendom. Anger om polygonen ska kontureras. Standardvärdet ärtrue.
+title: "KmlPolygonStyle.Outline"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlPolygonStyle egenskap. Anger om polygonen ska kontureras. Standardvärdet är sant"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/
 ---
 ## KmlPolygonStyle.Outline property
 
-Anger om polygonen ska kontureras. Standardvärdet är`true`.
+Anger om polygonen ska kontureras. Standardvärdet är `true`.
 
 ```csharp
 public bool Outline { get; set; }
@@ -17,7 +17,7 @@ public bool Outline { get; set; }
 ### Se även
 
 * class [KmlPolygonStyle](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

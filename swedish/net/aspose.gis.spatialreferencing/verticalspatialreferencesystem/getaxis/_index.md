@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS för .NET API Referens
-description: VerticalSpatialReferenceSystem metod. HämtaAxis som beskriver dimension.
+title: "VerticalSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VerticalSpatialReferenceSystem-metod. Hämtar axel som beskriver dimension"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getaxis/
 ---
 ## VerticalSpatialReferenceSystem.GetAxis method
 
-Hämta[`Axis`](../../axis/) som beskriver dimension.
+Hämta [`Axis`](../../axis/) som beskriver dimension.
 
 ```csharp
 public override Axis GetAxis(int dimension)
@@ -24,15 +24,15 @@ Axel som beskriver dimension.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större eller lika med[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större än eller lika med [`DimensionsCount`](../dimensionscount/) |
 
 ### Se även
 
 * class [Axis](../../axis/)
 * class [VerticalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

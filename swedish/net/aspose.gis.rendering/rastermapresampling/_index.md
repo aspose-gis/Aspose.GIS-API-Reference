@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapResampling
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.RasterMapResampling klass. Den här klassen beskriver hur man samplar om ett rasterlager när man renderar en karta.
+title: "Klass RasterMapResampling"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.RasterMapResampling-klass. Denna klass beskriver hur man samplar om ett rasterlager vid rendering av en karta"
 type: docs
-weight: 1760
+weight: 4210
 url: /sv/net/aspose.gis.rendering/rastermapresampling/
 ---
 ## RasterMapResampling class
 
-Den här klassen beskriver hur man samplar om ett rasterlager när man renderar en karta.
+Denna klass beskriver hur man samplar om ett rasterlager vid rendering av en karta.
 
 ```csharp
 public class RasterMapResampling
@@ -16,20 +16,20 @@ public class RasterMapResampling
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [RasterMapResampling](rastermapresampling/)() | Default_Constructor |
+| [RasterMapResampling](rastermapresampling/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Anger rasterhöjd på en karta i pixlar och kolumner. Om värdet är satt till 0, beräknas höjden automatiskt. Standardvärdet är "0". |
-| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Anger rasterbredd på en karta i pixlar och kolumner. Om värdet är satt till 0, beräknas bredden automatiskt. Standardvärdet är "0". |
+| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Anger rasterhöjd på en karta i pixlar och kolumner. Om värdet är satt till 0 beräknas höjden automatiskt. Standardvärdet är \"0\". |
+| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Anger rasterbredd på en karta i pixlar och kolumner. Om värdet är satt till 0 beräknas bredden automatiskt. Standardvärdet är \"0\". |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

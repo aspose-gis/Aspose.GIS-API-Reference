@@ -1,14 +1,14 @@
 ---
-title: KmlCoordinate.YUnits
-second_title: Aspose.GIS för .NET API Referens
-description: KmlCoordinate fast egendom. Enheter där Yvärdet anges. Standardvärdet ärFraction.
+title: "KmlCoordinate.YUnits"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlCoordinate egenskap. Enheter i vilka Y-värdet anges. Standardvärdet är Fraction"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.kml.styles/kmlcoordinate/yunits/
 ---
 ## KmlCoordinate.YUnits property
 
-Enheter där Y-värdet anges. Standardvärdet ärFraction.
+Enheter som Y‑värdet anges i. Standardvärdet är Fraction.
 
 ```csharp
 public KmlUnits YUnits { get; set; }
@@ -18,7 +18,7 @@ public KmlUnits YUnits { get; set; }
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

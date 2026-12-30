@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.XyzTile
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.XyzTile namnutrymme tillhandahåller klasser för att arbeta med XyzTileformat.
+title: "Aspose.Gis.Formats.XyzTile"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.XyzTile namespace tillhandahåller klasser för att arbeta med XyzTile-format"
 type: docs
-weight: 210
+weight: 470
 url: /sv/net/aspose.gis.formats.xyztile/
 ---
-`Aspose.Gis.Formats.XyzTile` namnutrymme tillhandahåller klasser för att arbeta med XyzTile-format.
+`Aspose.Gis.Formats.XyzTile` namnrymd tillhandahåller klasser för att arbeta med XyzTile-format.
 
 ## Klasser
 
 | Klass | Beskrivning |
 | --- | --- |
 | [XyzConnection](./xyzconnection/) | En anslutning för XyzTiles-formatet. |
-| [XyzTiles](./xyztiles/) | En XyzTiles ger tillgång tillXyzTile objekt. |
-| [XyzTilesDriver](./xyztilesdriver/) | En drivrutin för XYZ sida vid sida webbkartor. |
+| [XyzTiles](./xyztiles/) | En XyzTiles ger åtkomst till XyzTile-objekt. |
+| [XyzTilesDriver](./xyztilesdriver/) | En drivrutin för XYZ-tilldelade webbkartor. |
 
 

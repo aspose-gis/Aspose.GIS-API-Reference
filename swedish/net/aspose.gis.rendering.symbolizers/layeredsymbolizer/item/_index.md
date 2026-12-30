@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Aspose.GIS för .NET API Referens
-description: LayeredSymbolizer fast egendom. Hämtar symboliseraren vid det angivna indexet.
+title: "LayeredSymbolizer.Item"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LayeredSymbolizer‑egenskap. Hämtar symbolisatorn på det angivna indexet."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
@@ -16,17 +16,17 @@ public VectorSymbolizer this[int index] { get; }
 
 | Parameter | Beskrivning |
 | --- | --- |
-| index | Det nollbaserade indexet för symboliseraren att få. |
+| index | Det nollbaserade indexet för symbolisatorn som ska hämtas. |
 
 ### Returvärde
 
-Symboliseraren vid angivet index.
+Symboliseraren på det angivna indexet.
 
 ### Se även
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

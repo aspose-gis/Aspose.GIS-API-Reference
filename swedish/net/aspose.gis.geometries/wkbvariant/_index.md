@@ -1,30 +1,30 @@
 ---
-title: Enum WkbVariant
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.WkbVariant uppräkning. Varianten av välkänd binär
+title: "Enum WkbVariant"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.WkbVariant enum. Varianten av WellKnown Binary"
 type: docs
-weight: 1220
+weight: 3000
 url: /sv/net/aspose.gis.geometries/wkbvariant/
 ---
 ## WkbVariant enumeration
 
-Varianten av välkänd binär
+Varianten av Well-Known Binary
 
 ```csharp
 public enum WkbVariant
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Välkänt binärt kompatibelt med Simple Feature Access-specifikationen, version 1.1. |
-| Iso | `1` | Välkänt binärt kompatibelt med ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" and Specifikation för enkel funktionstillgång, version 1.2. |
-| ExtendedPostGis | `2` | Utökad välkänd binär variant designad av PostGIS som exporterar Spatial Reference System-identifierare (EPSG-kod). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Binary som följer Simple Feature Access-specifikationen, version 1.1. |
+| Iso | `1` | Well-Known Binary som följer ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" och Simple Feature Access-specifikationen, version 1.2. |
+| ExtendedPostGis | `2` | Utökad Well-Known Binary-variant designad av PostGIS som exporterar Spatial Reference System-identifierare (EPSG-kod). |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

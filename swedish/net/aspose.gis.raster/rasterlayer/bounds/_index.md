@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Bounds
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer fast egendom. Får rastergränserna.
+title: "RasterLayer.Bounds"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer egenskap. Hämtar rastergränserna"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.raster/rasterlayer/bounds/
 ---
 ## RasterLayer.Bounds property
 
-Får rastergränserna.
+Hämtar rastergränserna.
 
 ```csharp
 public RasterRect Bounds { get; }
@@ -16,13 +16,13 @@ public RasterRect Bounds { get; }
 
 ### Returvärde
 
-Rastret gränsar.
+Rastergränserna.
 
 ### Se även
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

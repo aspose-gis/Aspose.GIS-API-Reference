@@ -1,14 +1,14 @@
 ---
-title: Feature.CopyValues
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Kopierar värden för attribut från en annan funktion.
+title: "Feature.CopyValues"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature-metod. Kopierar värden för attribut från en annan feature"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/feature/copyvalues/
 ---
 ## Feature.CopyValues method
 
-Kopierar värden för attribut från en annan funktion.
+Kopierar attributvärden från ett annat objekt.
 
 ```csharp
 public void CopyValues(Feature inputFeature)
@@ -20,22 +20,22 @@ public void CopyValues(Feature inputFeature)
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidOperationException | Inmatningsvärdet är null och attributet i den här funktionen kan inte vara null. |
+| InvalidOperationException | Inmatningsvärdet är `null` och attributet i denna feature får inte vara `null`. |
 | [GisException](../../gisexception/) | Ett attribut har samma namn men olika datatyper i funktionerna. |
 
-### Anmärkningar
+## Anmärkningar
 
-Den här metoden kopierar bara attribut med matchande namn.
+Denna metod kopierar endast attribut med matchande namn.
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

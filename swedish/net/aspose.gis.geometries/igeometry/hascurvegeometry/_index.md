@@ -1,27 +1,27 @@
 ---
-title: IGeometry.HasCurveGeometry
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry fast egendom. Får ett värde som indikerar om denna geometri är eller innehåller kurvgeometri ej linjär.
+title: "IGeometry.HasCurveGeometry"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-egenskap. Hämtar ett värde som indikerar om denna geometri är eller innehåller kurvformad, icke-linjär geometri"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/igeometry/hascurvegeometry/
 ---
 ## IGeometry.HasCurveGeometry property
 
-Får ett värde som indikerar om denna geometri är eller innehåller kurvgeometri (ej linjär).
+Hämtar ett värde som anger om denna geometri är eller innehåller kurvgeometri (inte linjär).
 
 ```csharp
 public bool HasCurveGeometry { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`false` om denna geometri och alla geometrier den innehåller är linjära; annat,`true` .
+`false` om denna geometri och alla geometrier den innehåller är linjära; annars `true`.
 
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

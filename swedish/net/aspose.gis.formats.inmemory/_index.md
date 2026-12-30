@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Formats.InMemory
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.InMemoryLayernamnområdet tillhandahåller klasser för att arbeta med InMemoryLayer.
+title: "Aspose.Gis.Formats.InMemory"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Namnområdet Aspose.Gis.Formats.InMemoryLayer tillhandahåller klasser för att arbeta med InMemoryLayer"
 type: docs
-weight: 110
+weight: 330
 url: /sv/net/aspose.gis.formats.inmemory/
 ---
-`Aspose.Gis.Formats.InMemoryLayer`namnområdet tillhandahåller klasser för att arbeta med InMemoryLayer.
+`Aspose.Gis.Formats.InMemoryLayer` namnrymd tillhandahåller klasser för att arbeta med InMemoryLayer.
 
 ## Klasser
 
 | Klass | Beskrivning |
 | --- | --- |
-| [InMemoryDriver](./inmemorydriver/) | En drivrutin för arbete med data i minnet. |
+| [InMemoryDriver](./inmemorydriver/) | En drivrutin för att arbeta med data i minnet. |
 
 

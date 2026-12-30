@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsElseRule
-second_title: Aspose.GIS för .NET API Referens
-description: LabelingRule fast egendom. Får ett värde som indikerar om denna regel är annan regel.
+title: "LabelingRule.IsElseRule"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LabelingRule egenskap. Hämtar ett värde som indikerar om denna regel är elserule"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.labelings/labelingrule/iselserule/
 ---
 ## LabelingRule.IsElseRule property
 
-Får ett värde som indikerar om denna regel är "annan regel".
+Hämtar ett värde som indikerar om denna regel är "else-rule".
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-"Annas regel" tillämpar märkning på en funktion om egenskapen inte matchar någon filterregel.
+"Else-rule" tillämpar märkning på en funktion om funktionen inte matchar någon filterregel.
 
 ### Se även
 
 * class [LabelingRule](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

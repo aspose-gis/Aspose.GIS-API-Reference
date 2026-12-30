@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanCreateDatasets
-second_title: Aspose.GIS för .NET API Referens
-description: FileDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+title: "FileDriver.CanCreateDatasets"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileDriver-egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/filedriver/cancreatedatasets/
 ---
 ## FileDriver.CanCreateDatasets property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset.
 
 ```csharp
 public abstract bool CanCreateDatasets { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa datauppsättningar; annat,`false` .
+`true`, om denna drivrutin kan skapa dataset; annars, `false`.
 
 ### Se även
 
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

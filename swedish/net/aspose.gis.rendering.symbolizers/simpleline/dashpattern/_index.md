@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.DashPattern
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLine fast egendom. Anger en matris med avstånd som anger längden på omväxlande streck och mellanslag med streckade linjer.
+title: "SimpleLine.DashPattern"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLine property. Anger en array av avstånd som specificerar längderna på alternerande streck och mellanslag i streckade linjer"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.symbolizers/simpleline/dashpattern/
 ---
 ## SimpleLine.DashPattern property
 
-Anger en matris med avstånd som anger längden på omväxlande streck och mellanslag med streckade linjer.
+Anger en array av avstånd som specificerar längderna på alternerande streck och mellanslag i streckade linjer.
 
 ```csharp
 public IEnumerable<Measurement> DashPattern { get; set; }
@@ -18,7 +18,7 @@ public IEnumerable<Measurement> DashPattern { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

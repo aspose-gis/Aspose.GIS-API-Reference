@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.ConversionOptions
-second_title: Aspose.GIS för .NET API Referens
-description: ConversionOptions byggare. Default_Constructor
+title: "ConversionOptions.ConversionOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ConversionOptions-konstruktor. Standardkonstruktorn"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/conversionoptions/conversionoptions/
 ---
 ## ConversionOptions constructor
 
-Default_Constructor
+Standardkonstruktören.
 
 ```csharp
 public ConversionOptions()
@@ -17,7 +17,7 @@ public ConversionOptions()
 ### Se även
 
 * class [ConversionOptions](../)
-* namnutrymme [Aspose.Gis](../../conversionoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: EsriJsonDriver.CanOpenLayers
-second_title: Aspose.GIS för .NET API Referens
-description: EsriJsonDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan öppna vektorlager.
+title: "EsriJsonDriver.CanOpenLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "EsriJsonDriver-egenskap. Hämtar ett värde som indikerar om denna drivrutin kan öppna vektorlager"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.esrijson/esrijsondriver/canopenlayers/
 ---
 ## EsriJsonDriver.CanOpenLayers property
 
-Får ett värde som indikerar om den här drivrutinen kan öppna vektorlager.
+Hämtar ett värde som indikerar om denna drivrutin kan öppna vektorlager.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan öppna vektorlager; annat,`false` .
+`true`, om denna drivrutin kan öppna vektorlager; annars, `false`.
 
 ### Se även
 
 * class [EsriJsonDriver](../)
-* namnutrymme [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

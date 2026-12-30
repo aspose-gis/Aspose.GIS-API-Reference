@@ -1,14 +1,14 @@
 ---
-title: Class PolygonGeneratorOptions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.GeoTools.PolygonGeneratorOptions klass. Alternativ från produktionslinjer på yta eller area.
+title: "Klass PolygonGeneratorOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.GeoTools.PolygonGeneratorOptions klass. Alternativ för att producera linjer på yta eller område"
 type: docs
-weight: 850
+weight: 2610
 url: /sv/net/aspose.gis.geotools/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions class
 
-Alternativ från produktionslinjer på yta eller area.
+Alternativ för att producera linjer på yta eller område.
 
 ```csharp
 public class PolygonGeneratorOptions
@@ -16,30 +16,30 @@ public class PolygonGeneratorOptions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Default_Constructor |
+| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Skapa en instans med init-fält som standard. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | Antal polygoner att skapa. |
 | [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | Den maximala längden på den genererade polygonen. |
-| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Minsta längd på den genererade polygonen. |
-| [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | Placera läge i genererade celler. |
-| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Ett tal som används för att beräkna startvärdet för en sekvens av pseudoslumptal. |
+| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Den minsta längden på den genererade polygonen. |
+| [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | Placeringstillstånd i genererade celler. |
+| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Ett tal som används för att beräkna frövärdet för en sekvens av pseudoslumpmässiga tal. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Klona objekt till varandra. |
 | override [ToString](../../aspose.gis.geotools/polygongeneratoroptions/tostring/)() | Returnerar en sträng som representerar det aktuella objektet. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CircularString.AddPoint
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString metod. Lägger till en punkt i slutet av den cirkulära strängen.
+title: "CircularString.AddPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString metod. Lägger till en punkt i slutet av den cirkulära strängen"
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.geometries/circularstring/addpoint/
@@ -16,22 +16,22 @@ public void AddPoint(IPoint point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | IPoint | Poängen att tillägga. |
+| punkt | IPoint | Punkten att lägga till. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
-| ArgumentException | Argumentet är tomt (dess[`IsEmpty`](../../igeometry/isempty/) är`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av denna geometri och[`SpatialReferenceSystem`](../spatialreferencesystem/) av argument är båda inte`null` och är inte lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | Argumentet är tomt (dess [`IsEmpty`](../../igeometry/isempty/) är `true`). |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för denna geometri och [`SpatialReferenceSystem`](../spatialreferencesystem/) för argumentet är båda inte `null` och är inte lika varandra. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,8 +51,8 @@ public void AddPoint(double x, double y)
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -68,13 +68,13 @@ public void AddPoint(double x, double y, double z)
 | --- | --- | --- |
 | x | Double | Värdet för X-koordinaten. |
 | y | Double | Värdet för Y-koordinaten. |
-| z | Double | Värdet för Z-koordinat. |
+| z | Double | Värdet för Z-koordinaten. |
 
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -90,13 +90,13 @@ public void AddPoint(double x, double y, double z, double m)
 | --- | --- | --- |
 | x | Double | Värdet för X-koordinaten. |
 | y | Double | Värdet för Y-koordinaten. |
-| z | Double | Värdet för Z-koordinat. |
-| m | Double | Värdet för M-koordinat. |
+| z | Double | Värdet för Z-koordinaten. |
+| m | Double | Värdet för M-koordinaten. |
 
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

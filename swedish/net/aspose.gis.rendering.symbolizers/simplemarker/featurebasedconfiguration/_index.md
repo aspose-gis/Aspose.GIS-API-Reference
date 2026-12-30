@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.FeatureBasedConfiguration
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleMarker fast egendom. En återuppringning som används för att konfigurera denna symboliserare innan en funktion renderas.
+title: "SimpleMarker.FeatureBasedConfiguration"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleMarker egenskap. En återuppringning som används för att konfigurera denna symboliserare innan ett objekt renderas"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering.symbolizers/simplemarker/featurebasedconfiguration/
@@ -14,15 +14,15 @@ En återuppringning som används för att konfigurera denna symboliserare innan 
 public Action<Feature, SimpleMarker> FeatureBasedConfiguration { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Denna återuppringning anropas innan varje funktion renderas. Den accepterar en funktion som är på väg att renderas och en klon av denna symboliserare. Genom att ändra egenskaper för klonen är det möjligt att uppdatera symbolizers beteende baserat på egenskapens attribut.
+Denna återuppringning anropas innan varje funktion renderas. Den accepterar en funktion som ska renderas och en klon av denna symboliserare. Genom att ändra klonens egenskaper är det möjligt att uppdatera symboliserarens beteende baserat på funktionens attribut.
 
 ### Se även
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

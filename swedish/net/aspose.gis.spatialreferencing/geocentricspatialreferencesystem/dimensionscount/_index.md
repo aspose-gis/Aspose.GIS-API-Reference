@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS för .NET API Referens
-description: GeocentricSpatialReferenceSystem fast egendom. Retur 3 eftersom geocentrisk SRS alltid är tredimensionell.
+title: "GeocentricSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeocentricSpatialReferenceSystem egenskap. Returnerar 3 eftersom geocentriskt SRS alltid är tredimensionellt"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/dimensionscount/
 ---
 ## GeocentricSpatialReferenceSystem.DimensionsCount property
 
-Retur 3, eftersom geocentrisk SRS alltid är tredimensionell.
+Returnera 3, eftersom geocentrisk SRS alltid är tredimensionell.
 
 ```csharp
 public override int DimensionsCount { get; }
@@ -17,7 +17,7 @@ public override int DimensionsCount { get; }
 ### Se även
 
 * class [GeocentricSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

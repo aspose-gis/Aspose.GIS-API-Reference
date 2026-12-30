@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Får en rumslig utsträckning av detta lager.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence-metod. Hämtar ett rumsligt omfång för detta lager"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-Får en rumslig utsträckning av detta lager.
+Hämtar ett rumsligt omfång för detta lager.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,19 +16,19 @@ public virtual Extent GetExtent()
 
 ### Returvärde
 
-En rumslig utsträckning av detta lager.
+Ett rumsligt omfång för detta lager.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | kastas om lagret öppnas skrivbara. |
+| InvalidOperationException | kastas om lagret öppnas skriv‑endast. |
 
 ### Se även
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

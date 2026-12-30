@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetSpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: WarpOptions fast egendom. Anger rumslig målreferens. Om satt tillnull  standard eller rumslig källreferens används.
+title: "WarpOptions.TargetSpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "WarpOptions-egenskap. Anger målrymdreferens. Om den är satt till null används standard- eller källrymdreferens."
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.raster/warpoptions/targetspatialreferencesystem/
 ---
 ## WarpOptions.TargetSpatialReferenceSystem property
 
-Anger rumslig målreferens. Om satt till`null` , standard eller rumslig källreferens används.
+Anger målrymdreferens. Om den är satt till `null` används standard- eller källrymdreferensen.
 
 ```csharp
 public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* namnutrymme [Aspose.Gis.Raster](../../warpoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

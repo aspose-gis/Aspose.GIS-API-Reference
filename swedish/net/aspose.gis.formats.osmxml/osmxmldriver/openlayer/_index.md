@@ -1,7 +1,7 @@
 ---
-title: OsmXmlDriver.OpenLayer
-second_title: Aspose.GIS för .NET API Referens
-description: OsmXmlDriver metod. Öppnar ett lager för läsning.
+title: "OsmXmlDriver.OpenLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "OsmXmlDriver-metod. Öppnar ett lager för läsning"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.osmxml/osmxmldriver/openlayer/
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, OsmXmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | OsmXmlOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | OsmXmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
@@ -56,8 +56,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [OsmXmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, OsmXmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | OsmXmlOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | OsmXmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
@@ -84,7 +84,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

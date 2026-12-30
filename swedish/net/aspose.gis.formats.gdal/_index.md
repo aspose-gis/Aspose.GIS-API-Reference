@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.GDAL
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.GDAL namnområdet tillhandahåller klasser för att arbeta med GDALformat.
+title: "Aspose.Gis.Formats.GDAL"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.GDAL-namnutrymmet tillhandahåller klasser för att arbeta med GDAL-format"
 type: docs
-weight: 60
+weight: 260
 url: /sv/net/aspose.gis.formats.gdal/
 ---
-`Aspose.Gis.Formats.GDAL` namnområdet tillhandahåller klasser för att arbeta med GDAL-format.
+`Aspose.Gis.Formats.GDAL` namnrymd tillhandahåller klasser för att arbeta med GDAL‑format.
 
 ## Klasser
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleMarker metod. Klonar den här instansen.
+title: "SimpleMarker.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleMarker-metod. Klonar denna instans"
 type: docs
 weight: 170
 url: /sv/net/aspose.gis.rendering.symbolizers/simplemarker/clone/
 ---
 ## SimpleMarker.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public SimpleMarker Clone()
@@ -21,7 +21,7 @@ En klon av denna instans.
 ### Se även
 
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

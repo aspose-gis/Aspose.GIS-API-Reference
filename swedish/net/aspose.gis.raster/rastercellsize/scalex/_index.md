@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.ScaleX
-second_title: Aspose.GIS för .NET API Referens
-description: RasterCellSize fast egendom. Hämtar eller ställer in xkomponenten av pixelbredden xskalan.
+title: "RasterCellSize.ScaleX"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterCellSize egenskap. Hämtar eller anger x-komponenten av pixelbredden xscale"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.raster/rastercellsize/scalex/
 ---
 ## RasterCellSize.ScaleX property
 
-Hämtar eller ställer in x-komponenten av pixelbredden (x-skalan).
+Hämtar eller anger x-komponenten av pixelbredden (x-skala).
 
 ```csharp
 public double ScaleX { get; set; }
@@ -17,7 +17,7 @@ public double ScaleX { get; set; }
 ### Se även
 
 * class [RasterCellSize](../)
-* namnutrymme [Aspose.Gis.Raster](../../rastercellsize/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

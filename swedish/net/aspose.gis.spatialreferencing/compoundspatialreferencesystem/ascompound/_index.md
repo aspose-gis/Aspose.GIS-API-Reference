@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Returnera detta.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Returnera detta"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
@@ -17,7 +17,7 @@ public override CompoundSpatialReferenceSystem AsCompound { get; }
 ### Se även
 
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

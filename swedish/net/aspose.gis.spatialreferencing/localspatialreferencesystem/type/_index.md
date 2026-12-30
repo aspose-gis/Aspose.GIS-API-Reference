@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.Type
-second_title: Aspose.GIS för .NET API Referens
-description: LocalSpatialReferenceSystem fast egendom. ReturLocal .
+title: "LocalSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LocalSpatialReferenceSystem egenskap. Returnera Local"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.spatialreferencing/localspatialreferencesystem/type/
 ---
 ## LocalSpatialReferenceSystem.Type property
 
-ReturLocal .
+Returnera Local.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [LocalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

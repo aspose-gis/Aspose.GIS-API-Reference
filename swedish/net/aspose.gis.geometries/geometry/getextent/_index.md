@@ -1,14 +1,14 @@
 ---
-title: Geometry.GetExtent
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Beräknar och returnerar en avgränsande utsträckning av denna geometri.
+title: "Geometry.GetExtent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-metod. Beräknar och returnerar ett omfång som omsluter denna geometri"
 type: docs
 weight: 250
 url: /sv/net/aspose.gis.geometries/geometry/getextent/
 ---
 ## Geometry.GetExtent method
 
-Beräknar och returnerar en avgränsande utsträckning av denna geometri.
+Beräknar och returnerar en omgivande utsträckning för denna geometri.
 
 ```csharp
 public Extent GetExtent()
@@ -16,13 +16,13 @@ public Extent GetExtent()
 
 ### Returvärde
 
-En begränsande omfattning av denna geometri.
+Ett omfång som omsluter denna geometri.
 
 ### Se även
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

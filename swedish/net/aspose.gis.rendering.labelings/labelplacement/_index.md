@@ -1,14 +1,14 @@
 ---
-title: Class LabelPlacement
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Labelings.LabelPlacement klass. Etikettplacering anger hur etiketter placeras i förhållande till objektets geometri.
+title: "Class LabelPlacement"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Labelings.LabelPlacement class. Etikettplacering anger hur etiketter placeras i förhållande till objektets geometri."
 type: docs
-weight: 1610
+weight: 4060
 url: /sv/net/aspose.gis.rendering.labelings/labelplacement/
 ---
 ## LabelPlacement class
 
-Etikettplacering anger hur etiketter placeras i förhållande till objektets geometri.
+Etikettplacering specificerar hur etiketter placeras relativt till funktionens geometri.
 
 ```csharp
 public abstract class LabelPlacement
@@ -16,13 +16,13 @@ public abstract class LabelPlacement
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Klonar denna instans. |
+| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Klonar detta objekt. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

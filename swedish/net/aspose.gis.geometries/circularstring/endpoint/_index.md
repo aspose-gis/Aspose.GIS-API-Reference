@@ -1,7 +1,7 @@
 ---
-title: CircularString.EndPoint
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString fast egendom. Returnerar en kopia av kurvans slutpunkt.
+title: "CircularString.EndPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString egenskap. Returnerar en kopia av kurvans slutpunkt"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/circularstring/endpoint/
@@ -16,7 +16,7 @@ public override IPoint EndPoint { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Geometrin är tom. |
 
@@ -24,7 +24,7 @@ public override IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

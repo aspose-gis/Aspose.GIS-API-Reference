@@ -1,14 +1,14 @@
 ---
-title: SingleBandColor.GrayBand
-second_title: Aspose.GIS för .NET API Referens
-description: SingleBandColor fast egendom. Anger den grå komponenten för vårt raster.
+title: "SingleBandColor.GrayBand"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SingleBandColor egenskap. Anger den grå komponenten för vår raster"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
 ---
 ## SingleBandColor.GrayBand property
 
-Anger den grå komponenten för vårt raster.
+Anger den grå komponenten för vår raster.
 
 ```csharp
 public BandColor GrayBand { get; set; }
@@ -18,7 +18,7 @@ public BandColor GrayBand { get; set; }
 
 * class [BandColor](../../bandcolor/)
 * class [SingleBandColor](../)
-* namnutrymme [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

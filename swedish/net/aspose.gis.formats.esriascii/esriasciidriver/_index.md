@@ -1,9 +1,9 @@
 ---
-title: Class EsriAsciiDriver
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver klass. En drivrutin för Esri ASCII Grid.
+title: "Klass EsriAsciiDriver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver-klass. En drivrutin för Esri ASCII Grid"
 type: docs
-weight: 210
+weight: 1800
 url: /sv/net/aspose.gis.formats.esriascii/esriasciidriver/
 ---
 ## EsriAsciiDriver class
@@ -16,13 +16,13 @@ public class EsriAsciiDriver : RasterDriver
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Får ett värde som indikerar om den här drivrutinen kan öppna rasterlager. |
+| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Hämtar ett värde som indikerar om den här drivrutinen kan öppna rasterlager. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(AbstractPath) | Öppnar lagret för läsning. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | Öppnar lagret för läsning. |
@@ -34,7 +34,7 @@ public class EsriAsciiDriver : RasterDriver
 ### Se även
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* namnutrymme [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: Point metod. Får en redigerbar kopia av denna geometri.
+title: "Point.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Point-metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 150
 url: /sv/net/aspose.gis.geometries/point/toeditable/
 ---
 ## Point.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public Point ToEditable()
@@ -21,7 +21,7 @@ En redigerbar kopia av denna geometri.
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

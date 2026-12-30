@@ -1,27 +1,27 @@
 ---
-title: GmlOptions.RestoreSchema
-second_title: Aspose.GIS för .NET API Referens
-description: GmlOptions fast egendom. Bestämmer om Aspose.GIS får tolka attribut i en Gmlfil där ett XMLschema saknas eller inte kan laddas. Om inställt påtrue  Aspose.GISläsaren kräver inte närvaron av ett XMLschema. Standard ärfalse .
+title: "GmlOptions.RestoreSchema"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GmlOptions egenskap. Bestämmer om Aspose.GIS får tolka attribut i en Gml-fil där ett XML-schema saknas eller inte kan laddas. Om den är satt till true kräver inte Aspose.GIS-läsaren närvaron av ett XML-schema. Standardvärdet är false"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.gml/gmloptions/restoreschema/
 ---
 ## GmlOptions.RestoreSchema property
 
-Bestämmer om Aspose.GIS får tolka attribut i en Gml-fil där ett XML-schema saknas eller inte kan laddas. Om inställt på`true` , Aspose.GIS-läsaren kräver inte närvaron av ett XML-schema. Standard är`false` .
+Bestämmer om Aspose.GIS får tolka attribut i en Gml-fil där ett XML-schema saknas eller inte kan laddas. Om den är `true` kräver inte Aspose.GIS-läsaren närvaron av ett XML-schema. Standard är `false`.
 
 ```csharp
 public bool RestoreSchema { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Drivrutinen försöker automatiskt analysera funktionsklasserna och deras associerade egenskaper genom att skanna filen och leta efter "kända" objekt för att fastställa organisationen. Även om detta tillvägagångssätt är felbenäget, har det fördelen att arbeta för GML-filer even om den tillhörande XML-schemat har gått förlorat eller kan inte laddas från Internet.
+Drivrutinen försöker automatiskt tolka feature-klasserna och deras associerade egenskaper genom att skanna filen och leta efter “kända” objekt för att bestämma strukturen. Även om detta tillvägagångssätt är felbenäget, har det fördelen att fungera för GML-filer även om det associerade XML-schemat har gått förlorat eller inte kan laddas från Internet.
 
 ### Se även
 
 * class [GmlOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

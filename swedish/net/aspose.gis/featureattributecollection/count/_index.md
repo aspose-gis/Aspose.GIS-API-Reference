@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.Count
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttributeCollection fast egendom. Får antalet attribut i enFeature .
+title: "FeatureAttributeCollection.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttributeCollection-egenskapen. Hämtar antalet attribut i ett Feature"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-Får antalet attribut i en[`Feature`](../../feature/) .
+Hämtar antalet attribut i ett [`Feature`](../../feature/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Antalet attribut i en[`Feature`](../../feature/) .
+Antalet attribut i ett [`Feature`](../../feature/).
 
 ### Se även
 
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

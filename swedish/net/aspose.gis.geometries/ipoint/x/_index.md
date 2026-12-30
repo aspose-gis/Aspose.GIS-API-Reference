@@ -1,14 +1,14 @@
 ---
-title: IPoint.X
-second_title: Aspose.GIS för .NET API Referens
-description: IPoint fast egendom. Får xkoordinaten.
+title: "IPoint.X"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IPoint egenskap. Hämtar x-koordinaten"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/ipoint/x/
 ---
 ## IPoint.X property
 
-Får x-koordinaten.
+Hämtar x-koordinaten.
 
 ```csharp
 public double X { get; }
@@ -17,7 +17,7 @@ public double X { get; }
 ### Se även
 
 * interface [IPoint](../)
-* namnutrymme [Aspose.Gis.Geometries](../../ipoint/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: Aspose.GIS för .NET API Referens
-description: SqlServerOptions byggare. Skapa ny instans.
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SqlServerOptions-konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
@@ -17,7 +17,7 @@ public SqlServerOptions()
 ### Se även
 
 * class [SqlServerOptions](../)
-* namnutrymme [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

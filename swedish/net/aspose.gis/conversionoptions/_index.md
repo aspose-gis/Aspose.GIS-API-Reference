@@ -1,9 +1,9 @@
 ---
-title: Class ConversionOptions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.ConversionOptions klass. Alternativ för att konvertera data mellan format.
+title: "Klass ConversionOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.ConversionOptions klass. Alternativ för konvertering av data mellan format"
 type: docs
-weight: 50
+weight: 1400
 url: /sv/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
@@ -16,22 +16,22 @@ public class ConversionOptions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ConversionOptions](conversionoptions/)() | Default_Constructor |
+| [ConversionOptions](conversionoptions/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | En anpassad omvandlare för attribut. Det tillåter oss att byta namn på eller utesluta destinationsattribut. Om inte`null` anropas det för varje attribut i källskiktet och förväntas ändra det vid behov. |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Drivrutinsspecifika alternativ för destinationslagret. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Rumsligt referenssystem att tilldela mållager. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Drivrutinsspecifika alternativ för källlagret. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | En anpassad konverterare för attribut. Den gör det möjligt att byta namn på eller utesluta destinationsattribut. Om den inte är `null` anropas den för varje attribut i källskiktet och förväntas ändra det vid behov. |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Drivrutinsspecifika alternativ för destinationsskiktet. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Spatial reference system att tilldela destinationsskiktet. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Drivrutinsspecifika alternativ för källskiktet |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

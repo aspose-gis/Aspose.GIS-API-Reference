@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbDriver metod. Öppnar datasetet.
+title: "FileGdbDriver.OpenDataset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbDriver-metod. Öppnar datasetet"
 type: docs
-weight: 70
+weight: 80
 url: /sv/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
@@ -16,30 +16,30 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
-| options | FileGdbOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till datamängden. |
+| alternativ | FileGdbOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../../aspose.gis/dataset/).
+En instans av [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Det gick inte att läsa lagret från datamängden. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Fel vid läsning av lagret från datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,22 +53,22 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../../aspose.gis/dataset/).
+En instans av [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Det gick inte att läsa lagret från datamängden. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Fel vid läsning av lagret från datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
@@ -76,8 +76,8 @@ Ett exempel på[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -91,22 +91,22 @@ public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
-| options | FileGdbOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
+| alternativ | FileGdbOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../../aspose.gis/dataset/).
+En instans av [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Det gick inte att läsa lagret från datamängden. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Fel vid läsning av lagret från datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
@@ -114,7 +114,7 @@ Ett exempel på[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

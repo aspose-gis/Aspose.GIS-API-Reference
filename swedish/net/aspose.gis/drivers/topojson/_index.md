@@ -1,9 +1,9 @@
 ---
-title: Drivers.TopoJson
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för TopoJSONformatet.
+title: "Drivers.TopoJson"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för TopoJSON-format"
 type: docs
-weight: 180
+weight: 240
 url: /sv/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
@@ -18,7 +18,7 @@ public static TopoJsonDriver TopoJson { get; }
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

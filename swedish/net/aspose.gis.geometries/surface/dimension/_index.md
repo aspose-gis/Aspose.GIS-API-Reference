@@ -1,14 +1,14 @@
 ---
-title: Surface.Dimension
-second_title: Aspose.GIS för .NET API Referens
-description: Surface fast egendom. Får den topologiska dimensionen av dettaGeometry .
+title: "Surface.Dimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Surface-egenskap. Hämtar den topologiska dimensionen för denna Geometry"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/surface/dimension/
 ---
 ## Surface.Dimension property
 
-Får den topologiska dimensionen av detta[`Geometry`](../../geometry/) .
+Hämtar den topologiska dimensionen för denna [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Surface](../)
-* namnutrymme [Aspose.Gis.Geometries](../../surface/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

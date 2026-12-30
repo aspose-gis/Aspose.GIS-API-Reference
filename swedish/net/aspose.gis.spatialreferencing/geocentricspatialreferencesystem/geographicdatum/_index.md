@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS för .NET API Referens
-description: GeocentricSpatialReferenceSystem fast egendom. Returnera geografiskt datum för denna SRS.
+title: "GeocentricSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeocentricSpatialReferenceSystem egenskap. Returnerar geografiskt datum för detta SRS"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/geographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.GeographicDatum property
 
-Returnera geografiskt datum för denna SRS.
+Returnera geografisk datum för denna SRS.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeocentricSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

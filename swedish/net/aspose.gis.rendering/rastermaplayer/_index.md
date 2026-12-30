@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapLayer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.RasterMapLayer klass. Ett lager inutiMap som representerar ett rasterlagerdata.
+title: "Klass RasterMapLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.RasterMapLayer-klass. Ett lager i Map som representerar rasterlagringsdata"
 type: docs
-weight: 1750
+weight: 4200
 url: /sv/net/aspose.gis.rendering/rastermaplayer/
 ---
 ## RasterMapLayer class
 
-Ett lager inuti[`Map`](../map/) som representerar ett rasterlagerdata.
+Ett lager i [`Map`](../map/) som representerar rasterlagringsdata.
 
 ```csharp
 public class RasterMapLayer : MapLayer
@@ -16,28 +16,28 @@ public class RasterMapLayer : MapLayer
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | Skapar ny instans. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Colorizer att använda för att rendera celler i rastret. |
+| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Färgläggare att använda för att rendera rasterceller. |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opacitet för lagret. |
-| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Anger förvrängningsalternativ för lagret på en karta. |
+| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Anger warp-alternativ för lagret på en karta. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Förfogar över resurser. |
+| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Frigör resurser. |
 
 ### Se även
 
 * class [MapLayer](../maplayer/)
-* namnutrymme [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

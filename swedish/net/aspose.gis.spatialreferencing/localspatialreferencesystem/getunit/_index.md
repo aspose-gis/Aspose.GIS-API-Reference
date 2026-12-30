@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.GetUnit
-second_title: Aspose.GIS för .NET API Referens
-description: LocalSpatialReferenceSystem metod. HämtaUnitav dimension.
+title: "LocalSpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LocalSpatialReferenceSystem metod. Hämta enhet för dimension"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.spatialreferencing/localspatialreferencesystem/getunit/
 ---
 ## LocalSpatialReferenceSystem.GetUnit method
 
-Hämta[`Unit`](../unit/)av dimension.
+Hämta [`Unit`](../unit/) för dimensionen.
 
 ```csharp
 public override Unit GetUnit(int dimension)
@@ -20,19 +20,19 @@ public override Unit GetUnit(int dimension)
 
 ### Returvärde
 
-Måttenhet.
+Enhet för dimension.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större eller lika med[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större än eller lika med [`DimensionsCount`](../dimensionscount/) |
 
 ### Se även
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

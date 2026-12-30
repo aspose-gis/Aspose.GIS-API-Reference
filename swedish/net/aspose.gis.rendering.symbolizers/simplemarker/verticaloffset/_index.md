@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.VerticalOffset
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleMarker fast egendom. Anger vertikal förskjutning från en punktposition till formankarpunkten.
+title: "SimpleMarker.VerticalOffset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleMarker egenskap. Anger vertikal förskjutning från en punktposition till formens ankarpunkt"
 type: docs
 weight: 160
 url: /sv/net/aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/
 ---
 ## SimpleMarker.VerticalOffset property
 
-Anger vertikal förskjutning från en punktposition till formankarpunkten.
+Anger vertikal förskjutning från en punktposition till formens ankarnpunkt.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

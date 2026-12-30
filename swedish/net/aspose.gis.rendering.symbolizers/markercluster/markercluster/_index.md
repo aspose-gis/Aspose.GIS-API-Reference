@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerCluster byggare. Initierar en ny instans avMarkerCluster class.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerCluster-konstruktor. Initierar en ny instans av MarkerCluster-klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-Initierar en ny instans av[`MarkerCluster`](../) class.
+Initierar en ny instans av klassen [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(Measurement distance)
@@ -16,11 +16,11 @@ public MarkerCluster(Measurement distance)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| distance | Measurement | Anger avståndet som samlar de närmaste punkterna. |
+| avstånd | Measurement | Anger avståndet som samlar de närmaste punkterna. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är mindre än eller lika med noll. |
 
@@ -28,14 +28,14 @@ public MarkerCluster(Measurement distance)
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-Initierar en ny instans av[`MarkerCluster`](../) class.
+Initierar en ny instans av klassen [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
@@ -43,18 +43,18 @@ public MarkerCluster(MarkerCluster other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | MarkerCluster | Den andra[`MarkerCluster`](../) att kopiera data från. |
+| other | MarkerCluster | Den andra [`MarkerCluster`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [MarkerCluster](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

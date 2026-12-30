@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: Aspose.GIS för .NET API Referens
-description: PointGeneratorOptions fast egendom. Antal poäng att skapa.
+title: "PointGeneratorOptions.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PointGeneratorOptions egenskap. Antal punkter att skapa"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geotools/pointgeneratoroptions/count/
 ---
 ## PointGeneratorOptions.Count property
 
-Antal poäng att skapa.
+Antal punkter att skapa.
 
 ```csharp
 public int Count { get; set; }
@@ -17,7 +17,7 @@ public int Count { get; set; }
 ### Se även
 
 * class [PointGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

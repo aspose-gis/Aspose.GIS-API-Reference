@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.GeometryExpression
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Ger ett sätt att ersätta objektsgeometrin med en modifierad för märkning. Denna återuppringning åberopas första gången efterFeatureBasedConfiguration . Standard ärnull använd funktionsgeometri som den är.
+title: "SimpleLabeling.GeometryExpression"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Tillhandahåller ett sätt att ersätta funktionens geometri med en som har modifierats för märkning. Denna återuppringning anropas först efter FeatureBasedConfiguration. Standard är null, använd funktionens geometri som den är."
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/geometryexpression/
 ---
 ## SimpleLabeling.GeometryExpression property
 
-Ger ett sätt att ersätta objektsgeometrin med en modifierad för märkning. Denna återuppringning åberopas första gången efter[`FeatureBasedConfiguration`](../featurebasedconfiguration/) . Standard är`null` (använd funktionsgeometri som den är).
+Tillhandahåller ett sätt att ersätta funktionens geometri med en som har modifierats för märkning. Denna återuppringning anropas först efter [`FeatureBasedConfiguration`](../featurebasedconfiguration/). Standard är `null` (använd funktionens geometri som den är).
 
 ```csharp
 public Func<Feature, IGeometry> GeometryExpression { get; set; }
@@ -19,7 +19,7 @@ public Func<Feature, IGeometry> GeometryExpression { get; set; }
 * class [Feature](../../../aspose.gis/feature/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnWkt
-second_title: Aspose.GIS för .NET API Referens
-description: CsvOptions fast egendom. Hämtar eller ställer in ett namn på kolumn som innehåller välkänd text för att representera geometri. Standard ärnull .
+title: "CsvOptions.ColumnWkt"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvOptions-egenskap. Hämtar eller anger namn på kolumn som innehåller WellKnown Text för att representera geometri. Standard är null"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.csv/csvoptions/columnwkt/
 ---
 ## CsvOptions.ColumnWkt property
 
-Hämtar eller ställer in ett namn på kolumn som innehåller välkänd text för att representera geometri. Standard är`null` .
+Hämtar eller anger ett namn på kolumn som innehåller Well-Known Text för att representera geometri. Standard är `null`.
 
 ```csharp
 public string ColumnWkt { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Om kolumnvärdet är`null` eller`empty string` en geometri baserad på välkänd text kommer inte att skapas.
+Om kolumnvärdet är `null` eller `tom sträng` kommer en geometri baserad på Well-Known Text inte att skapas.
 
 ### Se även
 
 * class [CsvOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

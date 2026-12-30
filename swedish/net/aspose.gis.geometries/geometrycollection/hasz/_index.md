@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasZ
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection fast egendom. Får ett värde som indikerar om denna instans har Zkoordinat.
+title: "GeometryCollection.HasZ"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection egenskap. Hämtar ett värde som indikerar om detta objekt har Z‑koordinat"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.geometries/geometrycollection/hasz/
 ---
 ## GeometryCollection.HasZ property
 
-Får ett värde som indikerar om denna instans har Z-koordinat.
+Hämtar ett värde som anger om detta objekt har Z-koordinat.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har Z-koordinat; annat,`false` .
+`true` om detta objekt har Z-koordinat; annars `false`.
 
 ### Se även
 
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

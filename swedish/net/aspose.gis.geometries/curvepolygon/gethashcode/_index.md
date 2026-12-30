@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetHashCode
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon metod. Fungerar som standard hashfunktion.
+title: "CurvePolygon.GetHashCode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon metod. Fungerar som standardhashfunktion"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.geometries/curvepolygon/gethashcode/
 ---
 ## CurvePolygon.GetHashCode method
 
-Fungerar som standard hash-funktion.
+Fungerar som standardhashfunktion.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Returvärde
 
-En hash-kod för det aktuella objektet.
+En hashkod för det aktuella objektet.
 
 ### Se även
 
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

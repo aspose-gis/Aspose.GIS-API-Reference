@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Warp
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer metod. Förvränger rasterlagret till ett annat.
+title: "RasterLayer.Warp"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer-metod. Warp rasterlagret till ett annat"
 type: docs
 weight: 210
 url: /sv/net/aspose.gis.raster/rasterlayer/warp/
 ---
 ## RasterLayer.Warp method
 
-Förvränger rasterlagret till ett annat.
+Transformerar rasterlagret till ett annat.
 
 ```csharp
 public RasterLayer Warp(WarpOptions options)
@@ -16,25 +16,25 @@ public RasterLayer Warp(WarpOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| options | WarpOptions | Alternativ för omprojektionsproceduren. |
+| alternativ | WarpOptions | Alternativ för reprojektionproceduren. |
 
 ### Returvärde
 
-Varp rasterskiktet.
+Warp-rasterlagret.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument kan inte vara null. Parameternamn: alternativ. |
-| ArgumentException | Okänt rumsligt referenssystem för källa. |
-| InvalidOperationException | Det ursprungliga lagret kan inte vara ett annat WarpRasterLayer. |
+| ArgumentNullException | Argumentet får inte vara null. Parameternamn: options. |
+| ArgumentException | Okänt källrumsligt referenssystem. |
+| InvalidOperationException | Ursprungslagret får inte vara en annan WarpRasterLayer. |
 
 ### Se även
 
 * class [WarpOptions](../../warpoptions/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CsvOptions.CsvOptions
-second_title: Aspose.GIS för .NET API Referens
-description: CsvOptions byggare. Skapa ny instans.
+title: "CsvOptions.CsvOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvOptions-konstruktor. Skapa en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.csv/csvoptions/csvoptions/
@@ -17,7 +17,7 @@ public CsvOptions()
 ### Se även
 
 * class [CsvOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

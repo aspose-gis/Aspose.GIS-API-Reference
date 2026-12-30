@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.OpenLayer
-second_title: Aspose.GIS för .NET API Referens
-description: KmlDriver metod. Öppnar ett lager för läsning.
+title: "KmlDriver.OpenLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlDriver-metod. Öppnar ett lager för läsning"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.kml/kmldriver/openlayer/
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, KmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | KmlOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | KmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
@@ -56,8 +56,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, KmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | KmlOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | KmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
@@ -84,7 +84,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

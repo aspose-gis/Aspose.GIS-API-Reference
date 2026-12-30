@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Aspose.GIS för .NET API Referens
-description: MapInfoInterchangeOptions byggare. Skapa ny instans.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MapInfoInterchangeOptions constructor. Skapa en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
@@ -17,7 +17,7 @@ public MapInfoInterchangeOptions()
 ### Se även
 
 * class [MapInfoInterchangeOptions](../)
-* namnutrymme [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

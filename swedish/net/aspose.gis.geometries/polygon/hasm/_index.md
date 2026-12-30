@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasM
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon fast egendom. Får ett värde som indikerar om denna instans har Mkoordinat.
+title: "Polygon.HasM"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-egenskap. Hämtar ett värde som indikerar om detta objekt har M‑koordinat"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/polygon/hasm/
 ---
 ## Polygon.HasM property
 
-Får ett värde som indikerar om denna instans har M-koordinat.
+Hämtar ett värde som anger om detta objekt har M-koordinat.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har M-koordinat; annat,`false` .
+`true` om den här instansen har M-koordinat; annars `false`.
 
 ### Se även
 
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

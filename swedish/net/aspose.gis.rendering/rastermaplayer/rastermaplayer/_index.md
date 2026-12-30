@@ -1,7 +1,7 @@
 ---
-title: RasterMapLayer.RasterMapLayer
-second_title: Aspose.GIS för .NET API Referens
-description: RasterMapLayer byggare. Skapar ny instans.
+title: "RasterMapLayer.RasterMapLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterMapLayer-konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering/rastermaplayer/rastermaplayer/
@@ -16,22 +16,22 @@ public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool 
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| layer | RasterLayer | Rasterlager. |
-| colorizer | RasterColorizer | Symboliserare att använda för att rendera lager. Om`null`, kommer standardfärgaren att användas. |
-| keepOpen | Boolean | `true` att lämna lagret öppet efter[`VectorMapLayer`](../../vectormaplayer/) föremål kasseras; annat,`false` . |
+| lager | RasterLayer | Rasterlager. |
+| färgsättare | RasterColorizer | Symbolizer att använda för att rendera lagret. Om `null` används standardfärgsättare. |
+| keepOpen | Boolean | `true` för att lämna lagret öppet efter att [`VectorMapLayer`](../../vectormaplayer/)-objektet har frigjorts; annars `false`. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Lager är`null`. |
+| ArgumentNullException | Lagret är `null`. |
 
 ### Se även
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../rastermaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

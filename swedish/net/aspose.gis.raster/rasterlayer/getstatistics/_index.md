@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetStatistics
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer metod. Beräkna sammanfattande statistik som består av antal summa medelvärde min max.
+title: "RasterLayer.GetStatistics"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer-metod. Beräkna sammanfattande statistik bestående av antal, summa, medel, min, max"
 type: docs
 weight: 160
 url: /sv/net/aspose.gis.raster/rasterlayer/getstatistics/
 ---
 ## RasterLayer.GetStatistics method
 
-Beräkna sammanfattande statistik som består av antal, summa, medelvärde, min, max.
+Beräkna sammanfattande statistik bestående av antal, summa, medelvärde, min, max.
 
 ```csharp
 public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue = true)
@@ -16,18 +16,18 @@ public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| bandIndex | Int32 | Bandets index. Numrering börjar från 0. |
-| excludeNodataValue | Boolean | Tillåter att exkludera 'nodata'-värden. Om 'excludeNodataValue' är inställt på false, kommer alla pixlar att beaktas. |
+| bandIndex | Int32 | Indexet för bandet. Numreringen börjar från 0. |
+| excludeNodataValue | Boolean | Tillåter att exkludera 'nodata'-värden. Om 'excludeNodataValue' är satt till false, betraktas alla pixlar. |
 
 ### Returvärde
 
-Den sammanfattande statistiken.
+Sammanfattande statistik.
 
 ### Se även
 
 * class [RasterStatistics](../../rasterstatistics/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

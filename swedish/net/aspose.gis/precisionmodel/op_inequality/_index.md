@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.op_Inequality
-second_title: Aspose.GIS för .NET API Referens
-description: PrecisionModel metod. Implementerar operatorn .
+title: "PrecisionModel.op_Inequality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PrecisionModel method. Implementerar operatorn"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis/precisionmodel/op_inequality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [PrecisionModel](../)
-* namnutrymme [Aspose.Gis](../../precisionmodel/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface ICompoundCurve
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.ICompoundCurve gränssnitt. En kurva som representerar en sekvens av sammanhängande kurvor så att intilliggande kurvor sammanfogas vid deras ändpunkter.
+title: "Gränssnitt ICompoundCurve"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.ICompoundCurve-gränssnitt. En kurva som representerar en sekvens av sammanhängande kurvor så att intilliggande kurvor är förenade vid sina ändpunkter."
 type: docs
-weight: 970
+weight: 2750
 url: /sv/net/aspose.gis.geometries/icompoundcurve/
 ---
 ## ICompoundCurve interface
 
-En kurva som representerar en sekvens av sammanhängande kurvor så att intilliggande kurvor sammanfogas vid deras ändpunkter.
+En kurva som representerar en sekvens av sammanhängande kurvor så att intilliggande kurvor är förenade vid sina ändpunkter.
 
 ```csharp
 public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompoundCurve>
@@ -16,21 +16,21 @@ public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompo
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Får antalet kurvor i`ICompoundCurve` . |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Får[`ICurve`](../icurve/) vid angivet index. |
+| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Hämtar antalet kurvor i `ICompoundCurve`. |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Hämtar [`ICurve`](../icurve/) på det angivna indexet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
 ### Se även
 
 * interface [ICurve](../icurve/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

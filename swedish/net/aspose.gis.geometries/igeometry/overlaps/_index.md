@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Overlaps
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Bestämmer om denna geometri överlappar med en specificerad geometri.
+title: "IGeometry.Overlaps"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Avgör om denna geometri överlappar med en specificerad geometri"
 type: docs
 weight: 280
 url: /sv/net/aspose.gis.geometries/igeometry/overlaps/
 ---
 ## IGeometry.Overlaps method
 
-Bestämmer om denna geometri överlappar med en specificerad geometri.
+Bestämmer om den här geometrin överlappar med en angiven geometri.
 
 ```csharp
 public bool Overlaps(IGeometry other)
@@ -16,36 +16,40 @@ public bool Overlaps(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri. |
+| annan | IGeometry | En geometri. |
 
 ### Returvärde
 
-`true` om denna geometri är "spatialt överlappar" en annan geometri.`false` annars.
+`true` om denna geometri \"spatially overlaps\" en annan geometri. `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod testar om geometrier är överlappningar i termer av DE-9IM skärningsmatris. Två geometrier överlappar om de har några men inte alla inre punkter gemensamma och skärningspunkten mellan geometrierna har samma dimension som geometrierna själva. För tvåPoint geometrier eller tvåSurface geometrier denna metod motsvarar: För tvåLine geometrier denna metod motsvarar: För två geometrier som inte är lika[`Dimension`](../dimension/) denna metod återkommer alltid`false`. Se OpenGIS Simple Features Specification för mer information om DE-9IM och "spatialt överlappande" relation.
+Denna metod testar om geometrier överlappar enligt DE-9IM-intersectionsmatrisen. Två geometrier överlappar om de har vissa, men inte alla, inre punkter gemensamt och skärningen av geometrierna har samma dimension som geometrierna själva. För två Point-geometrier eller två Surface-geometrier är denna metod ekvivalent med:
 
 ```csharp
 this.Relate(other, "T*T***T**");
 ```
 
+För två Line-geometrier är denna metod ekvivalent med:
+
 ```csharp
 this.Relate(other, "1*T***T**");
 ```
 
+För två geometrier med olika [`Dimension`](../dimension/) returnerar denna metod alltid `false`. Se OpenGIS Simple Features Specification för mer information om DE-9IM och relationen "spatially overlaps".
+
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

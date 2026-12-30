@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Height
-second_title: Aspose.GIS för .NET API Referens
-description: RasterImageMarker fast egendom. Anger markörens höjd.
+title: "RasterImageMarker.Height"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterImageMarker‑egenskap. Anger markörens höjd."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
@@ -16,7 +16,7 @@ public Measurement Height { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Värdet är mindre än noll. |
 
@@ -24,7 +24,7 @@ public Measurement Height { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

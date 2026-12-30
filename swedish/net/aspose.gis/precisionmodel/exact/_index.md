@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.Exact
-second_title: Aspose.GIS för .NET API Referens
-description: PrecisionModel fast egendom. Returnerar en exakt precisionsmodell. Enligt exakt precisionsmodell är alla siffror i ett dubbelvärde signifikanta.
+title: "PrecisionModel.Exact"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PrecisionModel egenskap. Returnerar en exakt precisionmodell. Enligt den exakta precisionmodellen är alla siffror i ett double‑värde signifikanta"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/precisionmodel/exact/
 ---
 ## PrecisionModel.Exact property
 
-Returnerar en exakt precisionsmodell. Enligt exakt precisionsmodell är alla siffror i ett dubbelvärde signifikanta.
+Returnerar en exakt precisionmodell. Enligt exakt precisionmodell är alla siffror i ett double‑värde signifikanta.
 
 ```csharp
 public static PrecisionModel Exact { get; }
@@ -17,7 +17,7 @@ public static PrecisionModel Exact { get; }
 ### Se även
 
 * class [PrecisionModel](../)
-* namnutrymme [Aspose.Gis](../../precisionmodel/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

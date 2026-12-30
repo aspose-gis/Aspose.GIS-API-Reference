@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Returnera nollmeridianen för denna SRS. Om bådaHead ochTail ha nollmeridian  returnera nollmeridian för huvud.
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Returnera primärmeridianen för detta SRS. Om både Head och Tail har primärmeridian, returnera primärmeridianen för head"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-Returnera nollmeridianen för denna SRS. Om båda[`Head`](../head/) och[`Tail`](../tail/) ha nollmeridian - returnera nollmeridian för huvud.
+Returnera primärmeridianen för detta SRS. Om både [`Head`](../head/) och [`Tail`](../tail/) har primärmeridian – returnera primärmeridianen för head.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

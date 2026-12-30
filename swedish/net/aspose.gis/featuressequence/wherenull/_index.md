@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Väljer funktioner med attribut lika med null.
+title: "FeaturesSequence.WhereNull"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence-metod. Väljer features med attribut lika med null"
 type: docs
-weight: 130
+weight: 140
 url: /sv/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-Väljer funktioner med attribut lika med null.
+Väljer objekt med attribut lika med null.
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
@@ -16,22 +16,22 @@ public virtual FeaturesSequence WhereNull(string attributeName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attributeName | String | Attribut att filtrera efter. |
+| attributeName | String | Attribut att filtrera på. |
 
 ### Returvärde
 
-Funktioner med attributvärde lika med null.
+Features med attributvärde lika med null.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Inget attribut med ett sådant namn finns i denna funktionssekvens. |
+| ArgumentException | Inget attribut med sådant namn finns i denna features-sekvens. |
 
 ### Se även
 
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

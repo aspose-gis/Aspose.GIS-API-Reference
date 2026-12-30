@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontColor
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Bestämmer färg på text.
+title: "SimpleLabeling.FontColor"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Bestämmer färgen på texten."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/fontcolor/
 ---
 ## SimpleLabeling.FontColor property
 
-Bestämmer färg på text.
+Bestämmer färgen på texten.
 
 ```csharp
 public Color FontColor { get; set; }
@@ -17,7 +17,7 @@ public Color FontColor { get; set; }
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

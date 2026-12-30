@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Skapar transformation från dettaSpatialReferenceSystem till en annanSpatialReferenceSystem .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Skapar transformation från detta SpatialReferenceSystem till ett annat SpatialReferenceSystem"
 type: docs
 weight: 180
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-Skapar transformation från detta`SpatialReferenceSystem` till en annan`SpatialReferenceSystem` .
+Skapar transformation från detta `SpatialReferenceSystem` till ett annat `SpatialReferenceSystem`.
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
@@ -16,25 +16,25 @@ public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialRefere
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Annan`SpatialReferenceSystem`. |
+| targetSrs | SpatialReferenceSystem | Ett annat `SpatialReferenceSystem`. |
 
 ### Returvärde
 
-Förvandling från detta`SpatialReferenceSystem` till en annan`SpatialReferenceSystem`.
+Transformation från detta `SpatialReferenceSystem` till ett annat `SpatialReferenceSystem`.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| NotSupportedException | Transformation mellan detta`SpatialReferenceSystem` och argument stöds inte. Detta kan hända eftersom en av projektionerna inte stöds, eller ett av systemen är[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) or [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | Transformation kunde inte skapas på grund av felaktiga parametrar inuti`SpatialReferenceSystem` . |
+| NotSupportedException | Transformation mellan detta `SpatialReferenceSystem` och argumentet stöds inte. Detta kan inträffa eftersom en av projektionerna inte stöds, eller så är ett av systemen [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) eller [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). |
+| [TransformationException](../../transformationexception/) | Transformationen kunde inte skapas på grund av felaktiga parametrar i `SpatialReferenceSystem`. |
 
 ### Se även
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

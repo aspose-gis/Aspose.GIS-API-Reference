@@ -1,7 +1,7 @@
 ---
-title: TransformationException.TransformationException
-second_title: Aspose.GIS för .NET API Referens
-description: TransformationException byggare. Skapa ny instans.
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "TransformationException-konstruktor. Skapar ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
@@ -17,8 +17,8 @@ public TransformationException()
 ### Se även
 
 * class [TransformationException](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,13 +32,13 @@ public TransformationException(string message)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| message | String | Felmeddelande. |
+| meddelande | String | Felmeddelande. |
 
 ### Se även
 
 * class [TransformationException](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -52,13 +52,13 @@ public TransformationException(string message, Exception inner)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| message | String | Felmeddelande. |
-| inner | Exception | Inre undantag |
+| meddelande | String | Felmeddelande. |
+| inre | Undantag | Inre undantag |
 
 ### Se även
 
 * class [TransformationException](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

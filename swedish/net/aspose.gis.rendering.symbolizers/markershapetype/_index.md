@@ -1,33 +1,33 @@
 ---
-title: Enum MarkerShapeType
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType uppräkning. En formtyp av markören.
+title: "Enum MarkerShapeType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerShapeType-enum. En formtyp för markören"
 type: docs
-weight: 1870
+weight: 4320
 url: /sv/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-En formtyp av markören.
+En formtyp för markören.
 
 ```csharp
 public enum MarkerShapeType
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
 | Circle | `0` | Cirkelform. |
 | Triangle | `1` | Triangelform. |
 | Square | `2` | Fyrkantig form. |
 | Star | `3` | Stjärnform. |
 | Cross | `4` | Korsform. |
-| X | `5` | "X" bokstavsform. |
+| X | `5` | 'X'-bokstavsform. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

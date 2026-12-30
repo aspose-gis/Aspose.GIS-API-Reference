@@ -1,14 +1,14 @@
 ---
-title: Point.Point
-second_title: Aspose.GIS för .NET API Referens
-description: Point byggare. Initierar en ny instans avPoint class.
+title: "Point.Point"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Point‑konstruktor. Initierar en ny instans av Point‑klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-Initierar en ny instans av[`Point`](../) class.
+Initierar en ny instans av klassen [`Point`](../).
 
 ```csharp
 public Point()
@@ -17,14 +17,14 @@ public Point()
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double) {#constructor_2}
 
-Initierar en ny instans av[`Point`](../) class.
+Initierar en ny instans av klassen [`Point`](../).
 
 ```csharp
 public Point(double x, double y)
@@ -38,14 +38,14 @@ public Point(double x, double y)
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double) {#constructor_3}
 
-Initierar en ny instans av[`Point`](../) class.
+Initierar en ny instans av klassen [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z)
@@ -55,19 +55,19 @@ public Point(double x, double y, double z)
 | --- | --- | --- |
 | x | Double | Värdet för X-koordinaten. |
 | y | Double | Värdet för Y-koordinaten. |
-| z | Double | Värdet för Z-koordinat. |
+| z | Double | Värdet för Z-koordinaten. |
 
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double, double) {#constructor_4}
 
-Initierar en ny instans av[`Point`](../) class.
+Initierar en ny instans av klassen [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z, double m)
@@ -77,20 +77,20 @@ public Point(double x, double y, double z, double m)
 | --- | --- | --- |
 | x | Double | Värdet för X-koordinaten. |
 | y | Double | Värdet för Y-koordinaten. |
-| z | Double | Värdet för Z-koordinat. |
-| m | Double | Värdet för M-koordinat. |
+| z | Double | Värdet för Z-koordinaten. |
+| m | Double | Värdet för M-koordinaten. |
 
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(IPoint) {#constructor_1}
 
-Initierar en ny instans av[`Point`](../) class.
+Initierar en ny instans av klassen [`Point`](../).
 
 ```csharp
 public Point(IPoint other)
@@ -98,19 +98,19 @@ public Point(IPoint other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IPoint | Den andra[`IPoint`](../../ipoint/) att kopiera data från. |
+| other | IPoint | Den andra [`IPoint`](../../ipoint/) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

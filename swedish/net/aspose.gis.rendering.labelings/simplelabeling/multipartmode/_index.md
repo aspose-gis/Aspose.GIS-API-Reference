@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.MultipartMode
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Anger renderingsbeteende för flerdelade geometrier. Standard ärAll .
+title: "SimpleLabeling.MultipartMode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Anger renderingsbeteende för multipart-geometrier. Standard är Alla."
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/multipartmode/
 ---
 ## SimpleLabeling.MultipartMode property
 
-Anger renderingsbeteende för flerdelade geometrier. Standard ärAll .
+Anger renderingsbeteende för multipart-geometrier. Standard är All.
 
 ```csharp
 public MultipartMode MultipartMode { get; set; }
@@ -18,7 +18,7 @@ public MultipartMode MultipartMode { get; set; }
 
 * enum [MultipartMode](../../multipartmode/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

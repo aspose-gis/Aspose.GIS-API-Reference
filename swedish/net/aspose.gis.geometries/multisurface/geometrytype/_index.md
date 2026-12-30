@@ -1,20 +1,20 @@
 ---
-title: MultiSurface.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: MultiSurface fast egendom. Hämtar typen av geometri.
+title: "MultiSurface.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiSurface-egenskap. Hämtar geometrins typ"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/multisurface/geometrytype/
 ---
 ## MultiSurface.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiSurface](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multisurface/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

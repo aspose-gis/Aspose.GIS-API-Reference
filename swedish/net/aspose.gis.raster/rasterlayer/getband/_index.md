@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetBand
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer metod. Får ett band med angivet index.
+title: "RasterLayer.GetBand"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer metod. Hämtar ett band med angivet index"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.raster/rasterlayer/getband/
 ---
 ## RasterLayer.GetBand method
 
-Får ett band med angivet index.
+Hämtar ett band med det angivna indexet.
 
 ```csharp
 public abstract IRasterBand GetBand(int index = 0)
@@ -22,15 +22,15 @@ public abstract IRasterBand GetBand(int index = 0)
 
 Returnerar grundläggande metadata om ett rasterband.
 
-### Anmärkningar
+## Anmärkningar
 
-Om rastret inte innehåller några band skapas ett fel.
+Om raster innehåller inga band kastas ett fel.
 
 ### Se även
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

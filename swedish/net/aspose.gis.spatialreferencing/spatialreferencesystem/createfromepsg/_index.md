@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Skapa ett rumsligt referenssystem baserat på den angivna EPSGkoden.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Skapa ett referenssystem baserat på den angivna EPSG‑koden"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
 ---
 ## SpatialReferenceSystem.CreateFromEpsg method
 
-Skapa ett rumsligt referenssystem baserat på den angivna EPSG-koden.
+Skapa ett rumligt referenssystem baserat på den angivna EPSG-koden.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
@@ -16,24 +16,24 @@ public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| epsg | Int32 | EPSG-kod för det rumsliga referenssystemet. |
+| epsg | Int32 | EPSG‑kod för referenssystemet. |
 
 ### Returvärde
 
-Ett nytt rumsligt referenssystem med den specificerade EPSG-koden.
+Ett nytt referenssystem med den angivna EPSG‑koden.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är inte positivt. |
-| NotSupportedException | Den angivna EPSG-koden är okänd. |
+| NotSupportedException | Den angivna EPSG‑koden är okänd. |
 
 ### Se även
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

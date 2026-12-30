@@ -1,30 +1,30 @@
 ---
-title: Enum ProjectedAxisesOrder
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder uppräkning. Representerar axelordningen i geografisk SRS.
+title: "Enum ProjectedAxisesOrder"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder‑enum. Representerar ordningen av axlar i ett geografiskt SRS."
 type: docs
-weight: 2210
+weight: 4660
 url: /sv/net/aspose.gis.spatialreferencing/projectedaxisesorder/
 ---
 ## ProjectedAxisesOrder enumeration
 
-Representerar axelordningen i geografisk SRS.
+Representerar ordning av axlar i geografiskt SRS.
 
 ```csharp
 public enum ProjectedAxisesOrder
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| Invalid | `-1` | Projicerad SRS är ogiltig och axelordningen kan inte fastställas. |
-| XY | `0` | Beställningen är (X, Y). (X är horisontell (öst, väst), Y är vertikal (nord, syd)). |
-| YX | `1` | Beställningen är (Y, X). (X är horisontell axel (öst, väst), Y är vertikal axel (nord, syd)). |
+| Invalid | `-1` | Projicerat SRS är ogiltigt och axelordning kan inte bestämmas. |
+| XY | `0` | Ordning är (X, Y). (X är horisontell (Öst, Väst), Y är vertikal (Norr, Söder)). |
+| YX | `1` | Ordning är (Y, X). (X är horisontell axel (Öst, Väst), Y är vertikal axel (Norr, Söder)). |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

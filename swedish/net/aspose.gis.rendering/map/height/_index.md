@@ -1,7 +1,7 @@
 ---
-title: Map.Height
-second_title: Aspose.GIS för .NET API Referens
-description: Map fast egendom. Visuell höjd på kartan.
+title: "Map.Height"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Map‑egenskap. Visuell höjd för kartan"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering/map/height/
@@ -16,16 +16,16 @@ public Measurement Height { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) av värdet ärMapUnits ellerMetersOnEarth . |
+| ArgumentException | [`Unit`](../../measurement/unit/) för värdet är MapUnits eller MetersOnEarth. |
 | ArgumentOutOfRangeException | Värdet är negativt eller noll. |
 
 ### Se även
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* namnutrymme [Aspose.Gis.Rendering](../../map/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

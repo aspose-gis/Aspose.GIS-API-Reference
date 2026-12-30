@@ -1,14 +1,14 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: Aspose.GIS för .NET API Referens
-description: AttributesConverterActions fast egendom. Setstrue för att utesluta attributet från destinationslagret. Det initiala värdet ärfalse .
+title: "AttributesConverterActions.Exclude"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "AttributesConverterActions property. Sätter true för att exkludera attributet från destinationslagret. Startvärdet är false"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-Sets`true` för att utesluta attributet från destinationslagret. Det initiala värdet är`false` .
+Sätter `true` för att utesluta attributet från destinationslagret. Standardvärdet är `false`.
 
 ```csharp
 public bool Exclude { get; set; }
@@ -17,7 +17,7 @@ public bool Exclude { get; set; }
 ### Se även
 
 * class [AttributesConverterActions](../)
-* namnutrymme [Aspose.Gis](../../attributesconverteractions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

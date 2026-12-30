@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.FeatureStyle klass. Den abstrakta rotklassen för funktionsstilshierarkin.
+title: "Klass FeatureStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.FeatureStyle-klass. Den abstrakta rotklassen för hierarkin av feature‑stilar"
 type: docs
-weight: 160
+weight: 1650
 url: /sv/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-Den abstrakta rotklassen för funktionsstilshierarkin.
+Den abstrakta rotklassen för hierarkin av feature-stilar.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -16,14 +16,14 @@ public abstract class FeatureStyle : IFeatureStyle
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Får en instans av nollstil. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Hämtar en instans av null‑stil. |
 
 ### Se även
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

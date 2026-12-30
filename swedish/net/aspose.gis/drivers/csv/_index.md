@@ -1,9 +1,9 @@
 ---
-title: Drivers.Csv
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för CSVformatet.
+title: "Drivers.Csv"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för CSV-formatet"
 type: docs
-weight: 10
+weight: 20
 url: /sv/net/aspose.gis/drivers/csv/
 ---
 ## Drivers.Csv property
@@ -18,7 +18,7 @@ public static CsvDriver Csv { get; }
 
 * class [CsvDriver](../../../aspose.gis.formats.csv/csvdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

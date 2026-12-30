@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Väljer funktioner där specificerat attribut inte är inställt.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence-metod. Väljer funktioner där specificerat attribut inte är satt"
 type: docs
-weight: 170
+weight: 180
 url: /sv/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Väljer funktioner där specificerat attribut inte är inställt.
+Väljer objekt där angivet attribut inte är satt.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
@@ -16,16 +16,16 @@ public virtual FeaturesSequence WhereUnset(string attributeName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attributeName | String | Attribut att filtrera efter. |
+| attributeName | String | Attribut att filtrera på. |
 
 ### Returvärde
 
-Funktioner med oinställt attributvärde.
+Funktioner med odefinierat attributvärde.
 
 ### Se även
 
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

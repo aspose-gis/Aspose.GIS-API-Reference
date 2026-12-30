@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasM
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry fast egendom. Får ett värde som indikerar om denna instans har Mkoordinat.
+title: "Geometry.HasM"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-egenskap. Hämtar ett värde som indikerar om denna instans har M-koordinat"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.geometries/geometry/hasm/
 ---
 ## Geometry.HasM property
 
-Får ett värde som indikerar om denna instans har M-koordinat.
+Hämtar ett värde som anger om detta objekt har M-koordinat.
 
 ```csharp
 public virtual bool HasM { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har M-koordinat; annat,`false` .
+`true` om den här instansen har M-koordinat; annars `false`.
 
 ### Se även
 
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

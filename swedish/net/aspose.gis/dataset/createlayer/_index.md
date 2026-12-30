@@ -1,7 +1,7 @@
 ---
-title: Dataset.CreateLayer
-second_title: Aspose.GIS för .NET API Referens
-description: Dataset metod. Skapar ett nytt vektorlager och öppnar det för tillägg.
+title: "Dataset.CreateLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Dataset-metoden. Skapar ett nytt vektorlager och öppnar det för tillägg"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis/dataset/createlayer/
@@ -16,14 +16,14 @@ public virtual VectorLayer CreateLayer()
 
 ### Returvärde
 
-A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
+Ett [`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,19 +37,19 @@ public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSy
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem för det nya lagret. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatialt referenssystem för det nya lagret. |
 
 ### Returvärde
 
-A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
+Ett [`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -64,20 +64,20 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| options | DriverOptions | Öppna alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem för det nya lagret. |
+| alternativ | DriverOptions | Öppningsalternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatialt referenssystem för det nya lagret. |
 
 ### Returvärde
 
-A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
+Ett [`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| NotSupportedException | Skapande av lager stöds inte för denna datauppsättning. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../gisexception/) | Fel när lagret skapades. |
+| NotSupportedException | Skapande av lager stöds inte för detta dataset. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../gisexception/) | Fel vid skapande av lagret. |
 
 ### Se även
 
@@ -85,8 +85,8 @@ A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -101,28 +101,28 @@ public virtual VectorLayer CreateLayer(string name,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Lagrets namn. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem för det nya lagret. |
+| namn | String | Lagrets namn. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatialt referenssystem för det nya lagret. |
 
 ### Returvärde
 
-A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
+Ett [`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| NotSupportedException | Skapande av lager stöds inte för denna datauppsättning. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../gisexception/) | Fel när lagret skapades. |
+| NotSupportedException | Skapande av lager stöds inte för detta dataset. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../gisexception/) | Fel vid skapande av lagret. |
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -137,21 +137,21 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Lagrets namn. |
-| options | DriverOptions | Öppna alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem för det nya lagret. |
+| namn | String | Lagrets namn. |
+| alternativ | DriverOptions | Öppningsalternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatialt referenssystem för det nya lagret. |
 
 ### Returvärde
 
-A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
+Ett [`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| NotSupportedException | Skapande av lager stöds inte för denna datauppsättning. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../gisexception/) | Fel när lagret skapades. |
+| NotSupportedException | Skapande av lager stöds inte för detta dataset. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../gisexception/) | Fel vid skapande av lagret. |
 
 ### Se även
 
@@ -159,7 +159,7 @@ A[`VectorLayer`](../../vectorlayer/) öppnat för skrivning.
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

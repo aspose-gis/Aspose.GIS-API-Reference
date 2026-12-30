@@ -1,14 +1,14 @@
 ---
-title: Polygon.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon metod. Klonar den här instansen.
+title: "Polygon.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-metod. Klonar denna instans."
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.geometries/polygon/clone/
 ---
 ## Polygon.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

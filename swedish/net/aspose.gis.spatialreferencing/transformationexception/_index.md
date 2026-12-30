@@ -1,14 +1,14 @@
 ---
-title: Class TransformationException
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferencing.TransformationException klass. Transformationsundantag skapas när fel uppstår under transformation av koordinat eller under transformation skapande.
+title: "Klass TransformationException"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferencing.TransformationException-klass. Transformationsundantag kastas när ett fel uppstår under transformation av en koordinat eller under skapande av en transformation."
 type: docs
-weight: 2280
+weight: 4730
 url: /sv/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
 
-Transformationsundantag skapas när fel uppstår under transformation av koordinat eller under transformation skapande.
+Transformationsundantaget kastas när ett fel uppstår under transformation av koordinat eller under skapande av transformation.
 
 ```csharp
 public class TransformationException : Exception
@@ -16,7 +16,7 @@ public class TransformationException : Exception
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [TransformationException](transformationexception/#constructor)() | Skapa ny instans. |
 | [TransformationException](transformationexception/#constructor_1)(string) | Skapa ny instans. |
@@ -24,7 +24,7 @@ public class TransformationException : Exception
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

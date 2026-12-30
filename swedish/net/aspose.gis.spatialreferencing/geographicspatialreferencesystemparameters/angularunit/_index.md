@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AngularUnit
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicSpatialReferenceSystemParameters fast egendom. Enheter som ska användas i denna SRS. Standard ärDegree .
+title: "GeographicSpatialReferenceSystemParameters.AngularUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicSpatialReferenceSystemParameters-egenskap. Enheter som ska användas i detta SRS. Standard är grad"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/
 ---
 ## GeographicSpatialReferenceSystemParameters.AngularUnit property
 
-Enheter som ska användas i denna SRS. Standard är[`Degree`](../../unit/degree/) .
+Enheter som ska användas i detta SRS. Standard är [`Degree`](../../unit/degree/).
 
 ```csharp
 public Unit AngularUnit { get; set; }
@@ -18,7 +18,7 @@ public Unit AngularUnit { get; set; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.CreateLayer
-second_title: Aspose.GIS för .NET API Referens
-description: KmlDriver metod. Skapar ett lager och öppnar det för att lägga till nya funktioner.
+title: "KmlDriver.CreateLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlDriver-metod. Skapar ett lager och öppnar det för att lägga till nya funktioner"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.kml/kmldriver/createlayer/
@@ -16,16 +16,16 @@ public VectorLayer CreateLayer(string path, KmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | KmlOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | KmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -34,8 +34,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,16 +49,16 @@ public VectorLayer CreateLayer(AbstractPath path, KmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | KmlOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | KmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -68,8 +68,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -84,17 +84,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -105,8 +105,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -121,20 +121,20 @@ public VectorLayer CreateLayer(AbstractPath path, KmlOptions options,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | KmlOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | KmlOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
-| NotSupportedException | Det rumsliga referenssystemet stöds inte av föraren. |
+| NotSupportedException | Spatial referenssystem stöds inte av drivrutinen. |
 
 ### Se även
 
@@ -143,7 +143,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [KmlOptions](../../kmloptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

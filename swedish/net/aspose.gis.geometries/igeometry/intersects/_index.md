@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Intersects
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Bestämmer om denna geometri skär en specificerad utsträckning.
+title: "IGeometry.Intersects"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Avgör om denna geometri skär en specificerad utbredning"
 type: docs
 weight: 270
 url: /sv/net/aspose.gis.geometries/igeometry/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Bestämmer om denna geometri skär en specificerad utsträckning.
+Bestämmer om den här geometrin skär en angiven omfattning.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,31 +16,31 @@ public bool Intersects(Extent extent)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| extent | Extent | Omfattningen. |
+| utbredning | Utbredning | Omfånget. |
 
 ### Returvärde
 
-`true` om denna geometri skär utsträckningen;`false` annars.
+`true` om denna geometri skär omfånget; `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Bestämmer om denna geometri och en specificerad geometri skär varandra.
+Bestämmer om den här geometrin och en angiven geometri skär varandra.
 
 ```csharp
 public bool Intersects(IGeometry other)
@@ -48,32 +48,34 @@ public bool Intersects(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri. |
+| annan | IGeometry | En geometri. |
 
 ### Returvärde
 
-`true` om denna geometri "spatialt skär" en annan geometri.`false` annars.
+`true` om denna geometri \"rumsligt skär\" en annan geometri. `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod motsvarar: Detta är negationen av[`Disjoint`](../disjoint/) . Ser[`Disjoint`](../disjoint/) för mer information.
+Denna metod är ekvivalent med:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
+Detta är negationen av [`Disjoint`](../disjoint/). Se [`Disjoint`](../disjoint/) för mer detaljer.
+
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

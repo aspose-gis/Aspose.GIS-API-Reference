@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Relate
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Bestämmer om DE9IM skärningsmatris för denna geometri och en specificerad geometri matchar det angivna mönstret.
+title: "IGeometry.Relate"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Avgör om DE9IM-intersektionmatrisen för denna geometri och en specificerad geometri matchar det angivna mönstret"
 type: docs
 weight: 290
 url: /sv/net/aspose.gis.geometries/igeometry/relate/
 ---
 ## IGeometry.Relate method
 
-Bestämmer om DE-9IM skärningsmatris för denna geometri och en specificerad geometri matchar det angivna mönstret.
+Bestämmer om DE-9IM-skärningsmatrisen för den här geometrin och en angiven geometri matchar det angivna mönstret.
 
 ```csharp
 public bool Relate(IGeometry other, string intersectionPatternMatrix)
@@ -16,37 +16,39 @@ public bool Relate(IGeometry other, string intersectionPatternMatrix)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri. |
-| intersectionPatternMatrix | String | Ett mönster att matcha med. Detta bör vara en sträng med längden lika med 9. Varje tecken i strängen representerar den förväntade dimensionen av en skärningspunkt: tecken 0 - mellan geometriernas interiörer.tecken 1 - mellan det inre av denna geometri och gränsen för en annan geometri.tecken 2 - mellan det inre av denna geometri och det yttre av en annan geometri.tecken 3 - mellan gränsen för denna geometri och insidan av en annan geometri.tecken 4 - mellan geometriernas gränser.tecken 5 - mellan gränsen för denna geometri och utsidan av en annan geometri.tecken 6 - mellan utsidan av denna geometri och insidan av en annan geometri.tecken 7 - mellan utsidan av denna geometri och gränsen för en annan geometri.tecken 8 - mellan exteriörerna av geometrierna. Möjliga värden för varje tecken är: * - vilket värde som helst;F - ingen korsning;T - vilken korsning som helst;0 - punktskärning (t.ex. delad punkt);1 - linjeskärning (t.ex. delat linjesegment);2 - områdesskärning (t.ex. delad del av polygon); Till exempel betyder ett skärningsmönster "F0*******" att det inte ska finnas skärning mellan geometrier interiors och skärningspunkten mellan geometriernas gränser måste vara en punkt. Se OpenGIS Simple Features Specification för mer information om korsningsmatris mönster. |
+| annan | IGeometry | En geometri. |
+| intersectionPatternMatrix | String | Ett mönster att matcha med. Detta bör vara en sträng med längd lika med 9. Varje tecken i strängen representerar förväntad dimension av en korsning: tecken 0 - mellan interiörer av geometrierna. tecken 1 - mellan interiören av denna geometri och gränsen av en annan geometri. tecken 2 - mellan interiören av denna geometri och exteriören av en annan geometri. tecken 3 - mellan gränsen av denna geometri och interiören av en annan geometri. tecken 4 - mellan gränserna av geometrierna. tecken 5 - mellan gränsen av denna geometri och exteriören av en annan geometri. tecken 6 - mellan exteriören av denna geometri och interiören av en annan geometri. tecken 7 - mellan exteriören av denna geometri och gränsen av en annan geometri. tecken 8 - mellan exteriörerna av geometrierna. Möjliga värden för varje tecken är: * - vilket värde som helst;F - ingen korsning;T - någon korsning;0 - punktkorsning (t.ex. delad punkt);1 - linjekorsning (t.ex. delat linjesegment);2 - områdeskorsning (t.ex. delad del av polygon); Till exempel betyder ett korsningsmönster \"F0*******\" att det inte ska finnas någon korsning mellan geometriernas interiörer och korsningen mellan geometriernas gränser måste vara en punkt. Se OpenGIS Simple Features Specification för mer detaljer om korsningsmatrisens mönster. |
 
 ### Returvärde
 
-`true` om denna skärningsmatris matchar mönster;`false` annars.
+`true` om denna korsningsmatris matchar mönstret; `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | *other* är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | *other* är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod bygger DE-9IM skärningsmatris och matchar den med pattern Se OpenGIS Simple Features Specification för mer information om DE-9IM skärningsmatris.
+Denna metod bygger DE-9IM korsningsmatris och matchar den med mönstret. Se OpenGIS Simple Features Specification för mer detaljer om DE-9IM korsningsmatris.
 
-### Exempel
+## Exempel
 
-Följande kod:  kommer att upptäcka om geometrierna är rymdmässigt lika.
+Följande kod:
 
 ```csharp
 geometry.Relate(other, "T*F**FFF*");
 ```
 
+kommer att upptäcka om geometrier är rumsligt lika.
+
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

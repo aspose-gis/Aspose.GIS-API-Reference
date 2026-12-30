@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Item
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttributeCollection fast egendom. Hämtar eller ställer inFeatureAttribute vid angivet index.
+title: "FeatureAttributeCollection.Item"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttributeCollection egenskap. Hämtar eller anger FeatureAttribute på det angivna indexet"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-Hämtar eller ställer in[`FeatureAttribute`](../../featureattribute/) vid angivet index.
+Hämtar eller anger [`FeatureAttribute`](../../featureattribute/) på det angivna indexet.
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
@@ -16,31 +16,31 @@ public FeatureAttribute this[int index] { get; set; }
 
 | Parameter | Beskrivning |
 | --- | --- |
-| index | Det nollbaserade indexet för attributet som ska hämtas eller ställas in. |
+| index | Det nollbaserade indexet för attributet att hämta eller ange. |
 
 ### Returvärde
 
-Attributet vid det angivna indexet.
+Attributet på det angivna indexet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Indexet ligger utanför intervallet. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
 | InvalidOperationException | Försök att ändra en låst samling. |
 
 ### Se även
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-Hämtar eller ställer in[`FeatureAttribute`](../../featureattribute/) med ett angivet namn.
+Hämtar eller anger [`FeatureAttribute`](../../featureattribute/) med ett angivet namn.
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
@@ -48,23 +48,23 @@ public FeatureAttribute this[string name] { get; }
 
 | Parameter | Beskrivning |
 | --- | --- |
-| name | Namn på attributen. |
+| namn | Namnet på attributen. |
 
 ### Returvärde
 
-Attributet med det angivna namnet, eller`null` om den inte hittas.
+Attributet med det angivna namnet, eller `null` om det inte hittas.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
+| ArgumentNullException | Attributnamnet är `null`. |
 
 ### Se även
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

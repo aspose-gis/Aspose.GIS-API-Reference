@@ -1,14 +1,14 @@
 ---
-title: LineString.Count
-second_title: Aspose.GIS för .NET API Referens
-description: LineString fast egendom. Får antalet poäng iLineString .
+title: "LineString.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineString-egenskap. Hämtar antalet punkter i LineString"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/linestring/count/
 ---
 ## LineString.Count property
 
-Får antalet poäng i[`LineString`](../) .
+Hämtar antalet punkter i [`LineString`](../).
 
 ```csharp
 public int Count { get; }
@@ -17,7 +17,7 @@ public int Count { get; }
 ### Se även
 
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

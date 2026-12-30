@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasZ
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon fast egendom. Får ett värde som indikerar om denna instans har Zkoordinat.
+title: "CurvePolygon.HasZ"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon egenskap. Hämtar ett värde som indikerar om detta objekt har Z-koordinat"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.geometries/curvepolygon/hasz/
 ---
 ## CurvePolygon.HasZ property
 
-Får ett värde som indikerar om denna instans har Z-koordinat.
+Hämtar ett värde som anger om detta objekt har Z-koordinat.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har Z-koordinat; annat,`false` .
+`true` om detta objekt har Z-koordinat; annars `false`.
 
 ### Se även
 
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

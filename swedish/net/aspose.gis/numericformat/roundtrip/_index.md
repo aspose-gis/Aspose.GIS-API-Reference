@@ -1,27 +1,27 @@
 ---
-title: NumericFormat.RoundTrip
-second_title: Aspose.GIS för .NET API Referens
-description: NumericFormat fast egendom. Konverterar och försöker säkerställa att ett numeriskt värde som konverteras till en sträng tolkas tillbaka till samma numeriska värde.
+title: "NumericFormat.RoundTrip"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "NumericFormat-egenskapen. Konverterar och försöker säkerställa att ett numeriskt värde som konverteras till en sträng parsas tillbaka till samma numeriska värde"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-Konverterar och försöker säkerställa att ett numeriskt värde som konverteras till en sträng tolkas tillbaka till samma numeriska värde.
+Konverterar och försöker säkerställa att ett numeriskt värde som konverteras till en sträng kan parsas tillbaka till samma numeriska värde.
 
 ```csharp
 public static NumericFormat RoundTrip { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Internt genererar kod nummersträngar för WKT via: coordinate.ToString("R", CultureInfo.InvariantCulture) decision.
+Intern kod genererar talsträngar för WKT via: coordinate.ToString("R", CultureInfo.InvariantCulture) beslut.
 
 ### Se även
 
 * class [NumericFormat](../)
-* namnutrymme [Aspose.Gis](../../numericformat/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

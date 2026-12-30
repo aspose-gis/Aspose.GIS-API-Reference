@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: Aspose.GIS för .NET API Referens
-description: RuleBasedSymbolizer fast egendom. Får antalet regler.
+title: "RuleBasedSymbolizer.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RuleBasedSymbolizer-egenskap. Hämtar antalet regler"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
 ---
 ## RuleBasedSymbolizer.Count property
 
-Får antalet regler.
+Hämtar antalet regler.
 
 ```csharp
 public int Count { get; }
@@ -21,7 +21,7 @@ Antalet regler.
 ### Se även
 
 * class [RuleBasedSymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

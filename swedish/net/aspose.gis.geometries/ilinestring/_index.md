@@ -1,9 +1,9 @@
 ---
-title: Interface ILineString
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.ILineString gränssnitt. En kurva med flera hörn med linjär interpolation mellan punkter.
+title: "Gränssnitt ILineString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.ILineString‑gränssnitt. En multivertexkurva med linjär interpolation mellan punkter"
 type: docs
-weight: 1020
+weight: 2800
 url: /sv/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
@@ -16,15 +16,15 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
 ### Se även
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

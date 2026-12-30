@@ -1,9 +1,9 @@
 ---
-title: Class License
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.License klass. Tillhandahåller metoder för att licensiera komponenten.
+title: "Klass License"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.License-klass. Tillhandahåller metoder för att licensiera komponenten"
 type: docs
-weight: 1270
+weight: 3410
 url: /sv/net/aspose.gis/license/
 ---
 ## License class
@@ -16,20 +16,20 @@ public class License
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [License](license/)() | Default_Constructor |
+| [License](license/)() | Initierar en ny instans av denna klass. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | Licensierar komponenten. |
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | Licensierar komponenten. |
 
-### Exempel
+## Exempel
 
-I det här exemplet kommer ett försök att göras att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande assembly, i mappen av assembly och sedan entry inbäddade resurser för den anropande församlingen.
+I det här exemplet kommer ett försök att hitta en licensfil med namnet MyLicense.lic i mappen som innehåller komponenten, i mappen som innehåller den anropande samlingen, i mappen för startsamlingen och sedan i de inbäddade resurserna i den anropande samlingen.
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
+komponentens jar-fil:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

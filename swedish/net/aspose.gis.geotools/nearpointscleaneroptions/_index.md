@@ -1,14 +1,14 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions klass. Alternativ för att ta bort punkter som är för nära varandra.
+title: "Klass NearPointsCleanerOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.GeoTools.NearPointsCleanerOptions-klass. Alternativ för att ta bort punkter som ligger för nära varandra."
 type: docs
-weight: 830
+weight: 2590
 url: /sv/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
 
-Alternativ för att ta bort punkter som är för nära varandra.
+Alternativ för att ta bort punkter som ligger för nära varandra.
 
 ```csharp
 public class NearPointsCleanerOptions
@@ -16,26 +16,26 @@ public class NearPointsCleanerOptions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Skapa en instans med init-fält som standard. |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Skapa kopia av instans`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Skapa en kopia av instansen `NearPointsCleanerOptions`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Parameter för kontroll är punkt nära en annan punkt. Standardvärdet är 0. |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Parameter för att kontrollera om en punkt är nära en annan punkt. Standardvärdet är 0. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Skapa kopia av objektet. |
+| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Skapa en kopia av objektet. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

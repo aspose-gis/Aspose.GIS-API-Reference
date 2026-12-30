@@ -1,14 +1,14 @@
 ---
-title: RasterBand.RasterBand
-second_title: Aspose.GIS för .NET API Referens
-description: RasterBand byggare. Skapa en instans avRasterBand .
+title: "RasterBand.RasterBand"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterBand konstruktor. Skapa en instans av RasterBand"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.raster/rasterband/rasterband/
 ---
 ## RasterBand constructor
 
-Skapa en instans av[`RasterBand`](../) .
+Skapa en instans av [`RasterBand`](../).
 
 ```csharp
 public RasterBand(BandTypes dataType)
@@ -22,7 +22,7 @@ public RasterBand(BandTypes dataType)
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterband/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

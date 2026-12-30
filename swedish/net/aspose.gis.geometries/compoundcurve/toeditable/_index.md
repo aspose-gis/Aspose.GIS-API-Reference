@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundCurve metod. Får en redigerbar kopia av denna geometri.
+title: "CompoundCurve.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundCurve method. Hämtar en redigerbar kopia av denna geometri."
 type: docs
 weight: 190
 url: /sv/net/aspose.gis.geometries/compoundcurve/toeditable/
 ---
 ## CompoundCurve.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public CompoundCurve ToEditable()
@@ -21,7 +21,7 @@ En redigerbar kopia av denna geometri.
 ### Se även
 
 * class [CompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../compoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

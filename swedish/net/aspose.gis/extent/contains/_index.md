@@ -1,14 +1,14 @@
 ---
-title: Extent.Contains
-second_title: Aspose.GIS för .NET API Referens
-description: Extent metod. Bestämmer om denna utsträckning innehåller en koordinat som definieras av argumenten.
+title: "Extent.Contains"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-metod. Bestämmer om detta område innehåller en koordinat som definieras av argumenten"
 type: docs
 weight: 120
 url: /sv/net/aspose.gis/extent/contains/
 ---
 ## Contains(double, double) {#contains_2}
 
-Bestämmer om denna utsträckning innehåller en koordinat som definieras av argumenten.
+Bestämmer om denna utbredning innehåller en koordinat som definieras av argumenten.
 
 ```csharp
 public bool Contains(double x, double y)
@@ -21,23 +21,23 @@ public bool Contains(double x, double y)
 
 ### Returvärde
 
-Värde som indikerar om koordinaten är inuti begränsningsrutan.
+Värde som anger om koordinaten är inom begränsningsrutan.
 
-### Anmärkningar
+## Anmärkningar
 
-Koordinater som ligger på gränsen för detta[`Extent`](../) are anses omfattas av detta[`Extent`](../) .
+Koordinater som ligger på gränserna för detta [`Extent`](../) anses vara innehållna av detta [`Extent`](../).
 
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(Extent) {#contains}
 
-Avgör om denna utsträckning innehåller argumentet.
+Bestämmer om denna utbredning innehåller argumentet.
 
 ```csharp
 public bool Contains(Extent extent)
@@ -45,34 +45,34 @@ public bool Contains(Extent extent)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| extent | Extent | En annan utsträckning. |
+| utbredning | Utbredning | Ett annat extent. |
 
 ### Returvärde
 
-Värde, som anger om denna omfattning innehåller argumentet.
+Värde som anger om detta område innehåller argumentet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av denna omfattning och argumentet är båda inte`null` och inte lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för detta extent och argumentet är båda inte `null` och inte lika med varandra. |
 
-### Anmärkningar
+## Anmärkningar
 
-Koordinater som ligger på gränsen för detta[`Extent`](../) are anses omfattas av detta[`Extent`](../) . Av denna anledning anses lika omfattningar innehålla varandra.
+Koordinater som ligger på gränserna för detta [`Extent`](../) anses vara innehållna av detta [`Extent`](../). Av den anledningen anses lika områden innehålla varandra.
 
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(IGeometry) {#contains_1}
 
-Avgör om denna utsträckning innehåller argumentet.
+Bestämmer om denna utbredning innehåller argumentet.
 
 ```csharp
 public bool Contains(IGeometry geometry)
@@ -80,28 +80,28 @@ public bool Contains(IGeometry geometry)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| geometry | IGeometry | En geometri att testa för inneslutning. |
+| geometri | IGeometry | En geometri för att testa innehåll. |
 
 ### Returvärde
 
-Värde, som anger om denna omfattning innehåller argumentet.
+Värde som anger om detta område innehåller argumentet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av denna omfattning och argumentet är båda inte`null` och inte lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för detta extent och argumentet är båda inte `null` och inte lika med varandra. |
 
-### Anmärkningar
+## Anmärkningar
 
-Koordinater som ligger på gränsen för detta[`Extent`](../) are anses omfattas av detta[`Extent`](../) .
+Koordinater som ligger på gränserna för detta [`Extent`](../) anses vara innehållna av detta [`Extent`](../).
 
 ### Se även
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class SingleBandColor
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Colorizers.SingleBandColor klass. Single band colorizer anger en grå komponent för ett raster.
+title: "Klass SingleBandColor"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Colorizers.SingleBandColor-klass. Enkelbandfärgläggare specificerar en grå komponent för en raster."
 type: docs
-weight: 1540
+weight: 3990
 url: /sv/net/aspose.gis.rendering.colorizers/singlebandcolor/
 ---
 ## SingleBandColor class
 
-Single band colorizer anger en grå komponent för ett raster.
+Single‑band‑colorizer specificerar en grå komponent för ett raster.
 
 ```csharp
 public class SingleBandColor : RasterColorizer
@@ -16,20 +16,20 @@ public class SingleBandColor : RasterColorizer
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [SingleBandColor](singlebandcolor/)() | Default_Constructor |
+| [SingleBandColor](singlebandcolor/)() | Initierar en ny instans av `SingleBandColor`-klassen. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Anger den grå komponenten för vårt raster. |
+| [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Anger den grå komponenten för vår raster. |
 
 ### Se även
 
 * class [RasterColorizer](../rastercolorizer/)
-* namnutrymme [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon metod. Lägger till en inre ring.
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon metod. Lägger till en inre ring"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -20,16 +20,16 @@ public void AddInteriorRing(ICurve ring)
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av denna geometri och[`SpatialReferenceSystem`](../spatialreferencesystem/) av argument är båda not `null` och inte är lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för denna geometri och [`SpatialReferenceSystem`](../spatialreferencesystem/) för argumentet är båda inte `null` och är inte lika varandra. |
 
 ### Se även
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

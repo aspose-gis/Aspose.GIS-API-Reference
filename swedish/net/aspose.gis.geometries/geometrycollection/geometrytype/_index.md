@@ -1,20 +1,20 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection fast egendom. Hämtar typen av geometri.
+title: "GeometryCollection.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection property. Hämtar typen av geometrin"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/geometrycollection/geometrytype/
 ---
 ## GeometryCollection.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Detekterar om denna SRS är likvärdig med annan SRS. .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Detekterar om detta SRS är ekvivalent med ett annat SRS."
 type: docs
 weight: 220
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-Detekterar om denna SRS är likvärdig med annan SRS. .
+Detekterar om detta SRS är ekvivalent med ett annat SRS. .
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
@@ -16,23 +16,23 @@ public virtual bool IsEquivalent(SpatialReferenceSystem other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Övriga SRS. |
+| annan | SpatialReferenceSystem | Annat SRS. |
 
 ### Returvärde
 
-bool-värde, som indikerar om detta SRS är ekvivalent med andra SRS.
+bool‑värde, som indikerar om detta SRS är ekvivalent med ett annat SRS.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-Bestämmer om två SRS är ekvivalenta. Samma koordinater för motsvarande SRS matchar samma plats på jorden. Vissa parametrar för ekvivalenta SRS kan vara olika, till exempel[`Name`](../../identifiableobject/name/) .
+Bestämmer om två SRS är ekvivalenta. Samma koordinater för ekvivalent SRS motsvarar samma plats på jorden. Vissa parametrar för ekvivalent SRS kan vara olika, till exempel [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
@@ -45,12 +45,12 @@ public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSys
 
 ### Returvärde
 
-bool-värde, som indikerar om två SRS är ekvivalenta.
+bool-värde som indikerar om två SRS är ekvivalenta.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

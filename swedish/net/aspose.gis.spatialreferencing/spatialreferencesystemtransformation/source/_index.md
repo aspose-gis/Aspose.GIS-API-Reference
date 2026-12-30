@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystemTransformation fast egendom. Rumsligt referenssystem för källa.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystemTransformation egenskap. Källans rumsliga referenssystem"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
 ---
 ## SpatialReferenceSystemTransformation.Source property
 
-Rumsligt referenssystem för källa.
+Källans rumsliga referenssystem.
 
 ```csharp
 public SpatialReferenceSystem Source { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Source { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

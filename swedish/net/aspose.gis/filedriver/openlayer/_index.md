@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenLayer
-second_title: Aspose.GIS för .NET API Referens
-description: FileDriver metod. Öppnar lagret för läsning.
+title: "FileDriver.OpenLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileDriver-metod. Öppnar lagret för läsning"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis/filedriver/openlayer/
@@ -16,27 +16,27 @@ public VectorLayer OpenLayer(string path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
+| sökväg | String | Sökväg till filen. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../vectorlayer/).
+En instans av [`VectorLayer`](../../vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa funktionen från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna vektorlager (se[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av objektet från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna vektorlager (se [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public VectorLayer OpenLayer(AbstractPath path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
+| sökväg | AbstractPath | Sökväg till filen. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../vectorlayer/).
+En instans av [`VectorLayer`](../../vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa funktionen från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna vektorlager (se[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av objektet från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna vektorlager (se [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public VectorLayer OpenLayer(string path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../vectorlayer/).
+En instans av [`VectorLayer`](../../vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa funktionen från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna vektorlager (se[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av objektet från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna vektorlager (se [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,22 +122,22 @@ public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../vectorlayer/).
+En instans av [`VectorLayer`](../../vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa funktionen från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna vektorlager (se[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av objektet från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna vektorlager (se [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Se även
 
@@ -145,7 +145,7 @@ Ett exempel på[`VectorLayer`](../../vectorlayer/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

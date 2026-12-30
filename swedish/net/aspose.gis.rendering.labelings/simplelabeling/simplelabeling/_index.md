@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.SimpleLabeling
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling byggare. Initierar en ny instans avSimpleLabeling class.
+title: "SimpleLabeling.SimpleLabeling"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-konstruktor. Initierar en ny instans av SimpleLabeling-klassen."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-Initierar en ny instans av[`SimpleLabeling`](../) class.
+Initierar en ny instans av klassen [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling()
@@ -17,14 +17,14 @@ public SimpleLabeling()
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(string) {#constructor_2}
 
-Initierar en ny instans av[`SimpleLabeling`](../) class.
+Initierar en ny instans av klassen [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
@@ -32,19 +32,19 @@ public SimpleLabeling(string labelAttribute)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| labelAttribute | String | Attributnamn som ska användas som källa till etiketter. |
+| labelAttribute | String | Attributnamn att använda som källa för etiketter. |
 
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-Initierar en ny instans av[`SimpleLabeling`](../) class.
+Initierar en ny instans av klassen [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
@@ -52,18 +52,18 @@ public SimpleLabeling(SimpleLabeling other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | SimpleLabeling | Den andra[`SimpleLabeling`](../) att kopiera data från. |
+| other | SimpleLabeling | Den andra [`SimpleLabeling`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

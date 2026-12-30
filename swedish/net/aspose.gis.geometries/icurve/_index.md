@@ -1,14 +1,14 @@
 ---
-title: Interface ICurve
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.ICurve gränssnitt. AICurve är en sekvens av punkter.
+title: "Gränssnitt ICurve"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.ICurve-gränssnitt. Ett gränssnitt för ICurve-typen ICurve är en sekvens av punkter"
 type: docs
-weight: 980
+weight: 2760
 url: /sv/net/aspose.gis.geometries/icurve/
 ---
 ## ICurve interface
 
-A`ICurve` är en sekvens av punkter.
+Ett gränssnitt för ICurve-typen `ICurve` är en sekvens av punkter.
 
 ```csharp
 public interface ICurve : IGeometry
@@ -16,24 +16,24 @@ public interface ICurve : IGeometry
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [EndPoint](../../aspose.gis.geometries/icurve/endpoint/) { get; } | Returnerar en kopia av kurvans slutpunkt. |
-| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Får ett värde som indikerar om en kurva är stängd. En kurva stängs om dess startpunkt är lika med dess slutpunkt. |
-| [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Returnerar en kopia av startpunkten för kurvan. |
+| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Hämtar ett värde som indikerar om en kurva är sluten. En kurva är sluten om dess startpunkt är lika med slutpunkten. |
+| [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Returnerar en kopia av kurvans startpunkt. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Får en redigerbar kopia av denna geometri. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Får ungefärlig eller likvärdig icke-kurv version av denna geometri med standard`tolerans` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Får ungefärlig eller likvärdig icke-kurv version av denna geometri med den angivna`tolerans` . |
+| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med standard `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med den angivna `tolerance`. |
 
 ### Se även
 
 * interface [IGeometry](../igeometry/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

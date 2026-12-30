@@ -1,7 +1,7 @@
 ---
-title: Feature.GetValues
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Returnerar värdena för alla attribut i en array.
+title: "Feature.GetValues"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature-metod. Returnerar värdena för alla attribut i en array."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/feature/getvalues/
@@ -16,28 +16,28 @@ public int GetValues(object[] values, object defaultValue = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| values | Object[] | Arrayen som attributvärdena ska kopieras till. |
-| defaultValue | Object | Värdet som ska returneras om attributvärdet saknas (ej inställt). Standardvärdet är`null`. Överväg att använda 'DBNull.Value' för att separera 'unset' och '`null` värden. |
+| värden | Object[] | Arrayen som attributvärdena ska kopieras till. |
+| defaultValue | Object | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är `null`. Överväg att använda 'DBNull.Value' för att skilja mellan 'ej satt' och '`null`'-värden. |
 
 ### Returvärde
 
-Ett antal attribut har kopierats.
+Ett antal attribut kopierade.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 | InvalidOperationException | Attributet är inte låst. |
 
-### Anmärkningar
+## Anmärkningar
 
-Funktionens värdeattribut kopieras till värdematrisen som skickas som en parameter. För attribut med unset värde returneras den angivna 'unsetValue'-parametern.  Längden på värdematrisen behöver inte matcha antalet attribut i funktionen. Om matrislängden är större än antalet attribut, kopieras alla attributvärden till matrisen; om den är mindre, endast arraylängden antal attributvärden kopieras in i arrayen, med början på attributvärdet med ordningen 0.
+Värdeattributen för funktionen kopieras till värdearrayen som skickas som parameter. För attribut med odefinierat värde returneras den angivna 'unsetValue'-parametern. Längden på värdearrayen behöver inte matcha antalet attribut i funktionen. Om arrayens längd är större än antalet attribut kopieras alla attributvärden till arrayen; om den är kortare kopieras endast så många attributvärden som arrayens längd, med början vid attributvärdet med ordinal 0.
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

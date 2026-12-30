@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Första underliggande SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Första underliggande SRS"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Head { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

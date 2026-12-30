@@ -1,14 +1,14 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Aspose.GIS för .NET API Referens
-description: MapLayersGenerator metod. Producera karta.
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MapLayersGenerator metod. Skapa karta"
 type: docs
-weight: 20
+weight: 30
 url: /sv/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
 
-Producera karta.
+Skapa karta.
 
 ```csharp
 public static Map ProduceMap(MapGeneratorOptions options)
@@ -16,7 +16,7 @@ public static Map ProduceMap(MapGeneratorOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| options | MapGeneratorOptions | Alternativ för kartgenerator. |
+| alternativ | MapGeneratorOptions | Alternativ för kartgenerator. |
 
 ### Returvärde
 
@@ -27,7 +27,7 @@ Den färdiga kartan.
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* namnutrymme [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

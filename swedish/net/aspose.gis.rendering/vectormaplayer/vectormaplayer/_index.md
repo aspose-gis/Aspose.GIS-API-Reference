@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.VectorMapLayer
-second_title: Aspose.GIS för .NET API Referens
-description: VectorMapLayer byggare. Skapar ny instans med standardsymbolizer.
+title: "VectorMapLayer.VectorMapLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorMapLayer konstruktor. Skapar en ny instans med standard-symbolizer"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering/vectormaplayer/vectormaplayer/
 ---
 ## VectorMapLayer(FeaturesSequence) {#constructor}
 
-Skapar ny instans med standardsymbolizer.
+Skapar en ny instans med standard‑symbolisator.
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence)
@@ -16,26 +16,26 @@ public VectorMapLayer(FeaturesSequence featuresSequence)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Funktioner sekvens. |
+| featuresSequence | FeaturesSequence | Funktionsekvens. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## VectorMapLayer(FeaturesSequence, VectorSymbolizer) {#constructor_1}
 
-Skapar ny instans med standardsymbolizer.
+Skapar en ny instans med standard‑symbolisator.
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
@@ -43,60 +43,62 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Funktioner sekvens. |
-| symbolizer | VectorSymbolizer | Symboliserare att använda för att rendera lager. Om`null`, kommer standardsymboliseraren att användas. |
+| featuresSequence | FeaturesSequence | Funktionsekvens. |
+| symbolizer | VectorSymbolizer | Symbolizer att använda för att rendera lagret. Om `null` kommer standard-symbolizer att användas. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling) {#constructor_2}
+## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) {#constructor_2}
 
-Skapar ny instans med standardsymbolizer.
+Skapar en ny instans med standard‑symbolisator.
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
-    Labeling labeling)
+    Labeling labeling, SpatialReferenceSystem defaultReferenceSystem = null)
 ```
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Funktioner sekvens. |
-| symbolizer | VectorSymbolizer | Symboliserare att använda för att rendera lager. Om`null`, kommer standardsymboliseraren att användas. |
-| labeling | Labeling | Märkning att använda för att märka funktioner i lager. Om`null` , standard[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kommer att användas. |
+| featuresSequence | FeaturesSequence | Funktionsekvens. |
+| symbolizer | VectorSymbolizer | Symbolizer att använda för att rendera lagret. Om `null` kommer standard-symbolizer att användas. |
+| labeling | Labeling | Etikettering att använda för att märka funktioner i lagret. Om `null`, används standard [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
+| defaultReferenceSystem | SpatialReferenceSystem | Anger ett värde för en källrumslig referens (layer\sequence) om den saknas. Standard **null** kommer att användas. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, bool) {#constructor_5}
+## VectorMapLayer(VectorLayer, bool) {#constructor_6}
 
-Skapar ny instans med standardsymbolizer.
+Skapar en ny instans med standard‑symbolisator.
 
 ```csharp
 public VectorMapLayer(VectorLayer layer, bool keepOpen = true)
@@ -104,25 +106,25 @@ public VectorMapLayer(VectorLayer layer, bool keepOpen = true)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| layer | VectorLayer | Vektor lager. |
-| keepOpen | Boolean | `true` att lämna lagret öppet efter[`VectorMapLayer`](../) föremål kasseras; annat,`false` . |
+| lager | VectorLayer | Vektorlager. |
+| keepOpen | Boolean | `true` för att lämna lagret öppet efter att [`VectorMapLayer`](../)-objektet har frigjorts; annars `false`. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Lager är`null`. |
+| ArgumentNullException | Lagret är `null`. |
 
 ### Se även
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, VectorSymbolizer, bool) {#constructor_4}
+## VectorMapLayer(VectorLayer, VectorSymbolizer, bool) {#constructor_5}
 
 Skapar ny instans.
 
@@ -132,27 +134,27 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, bool keepO
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| layer | VectorLayer | Vektor lager. |
-| symbolizer | VectorSymbolizer | Symboliserare att använda för att rendera lager. Om`null`, kommer standardsymboliseraren att användas. |
-| keepOpen | Boolean | `true` att lämna lagret öppet efter[`VectorMapLayer`](../) föremål kasseras; annat,`false` . |
+| lager | VectorLayer | Vektorlager. |
+| symbolizer | VectorSymbolizer | Symbolizer att använda för att rendera lagret. Om `null` kommer standard-symbolizer att användas. |
+| keepOpen | Boolean | `true` för att lämna lagret öppet efter att [`VectorMapLayer`](../)-objektet har frigjorts; annars `false`. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Lager är`null`. |
+| ArgumentNullException | Lagret är `null`. |
 
 ### Se även
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, bool) {#constructor_3}
+## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, bool) {#constructor_4}
 
 Skapar ny instans.
 
@@ -163,16 +165,16 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| layer | VectorLayer | Vektor lager. |
-| symbolizer | VectorSymbolizer | Symboliserare att använda för att rendera lager. Om`null` standardsymboliseraren kommer att användas. |
-| labeling | Labeling | Märkning att använda för att märka funktioner i lager. Om`null` , standard[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) kommer att användas. |
-| keepOpen | Boolean | `true` att lämna lagret öppet efter[`VectorMapLayer`](../) föremål kasseras; annat,`false` . |
+| lager | VectorLayer | Vektorlager. |
+| symbolizer | VectorSymbolizer | Symbolizer att använda för att rendera lagret. Om `null` kommer standard-symbolizer att användas. |
+| labeling | Labeling | Etikettering att använda för att märka funktioner i lagret. Om `null`, används standard [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
+| keepOpen | Boolean | `true` för att lämna lagret öppet efter att [`VectorMapLayer`](../)-objektet har frigjorts; annars `false`. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Lager är`null`. |
+| ArgumentNullException | Lagret är `null`. |
 
 ### Se även
 
@@ -180,7 +182,42 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#constructor_3}
+
+Skapar ny instans.
+
+```csharp
+public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = true)
+```
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| lager | VectorLayer | Vektorlager. |
+| symbolizer | VectorSymbolizer | Symbolizer att använda för att rendera lagret. Om `null` kommer standard-symbolizer att användas. |
+| labeling | Labeling | Etikettering att använda för att märka funktioner i lagret. Om `null`, används standard [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
+| defaultReferenceSystem | SpatialReferenceSystem | Anger ett värde för en källrumslig referens (layer\sequence) om den saknas. Standard **null** kommer att användas. |
+| keepOpen | Boolean | `true` för att lämna lagret öppet efter att [`VectorMapLayer`](../)-objektet har frigjorts; annars `false`. |
+
+### Undantag
+
+| undantag | villkor |
+| --- | --- |
+| ArgumentNullException | Lagret är `null`. |
+
+### Se även
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [VectorMapLayer](../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

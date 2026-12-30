@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.Kml
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Kml namnområdet tillhandahåller klasser för att arbeta med KMLformat.
+title: "Aspose.Gis.Formats.Kml"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Kml namnutrymme tillhandahåller klasser för att arbeta med KML-format"
 type: docs
-weight: 120
+weight: 350
 url: /sv/net/aspose.gis.formats.kml/
 ---
-`Aspose.Gis.Formats.Kml` namnområdet tillhandahåller klasser för att arbeta med KML-format.
+`Aspose.Gis.Formats.Kml` namnrymd tillhandahåller klasser för att arbeta med KML‑format.
 
 ## Klasser
 

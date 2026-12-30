@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection metod. Klonar den här instansen.
+title: "GeometryCollection.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection metod. Klonar detta objekt"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.geometries/geometrycollection/clone/
 ---
 ## GeometryCollection.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

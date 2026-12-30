@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.Colorizer
-second_title: Aspose.GIS för .NET API Referens
-description: RasterMapLayer fast egendom. Colorizer att använda för att rendera celler i rastret.
+title: "RasterMapLayer.Colorizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterMapLayer-egenskap. Färgläggare att använda för att rendera rastercellerna"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering/rastermaplayer/colorizer/
 ---
 ## RasterMapLayer.Colorizer property
 
-Colorizer att använda för att rendera celler i rastret.
+Färgläggare att använda för att rendera rasterceller.
 
 ```csharp
 public RasterColorizer Colorizer { get; set; }
@@ -18,7 +18,7 @@ public RasterColorizer Colorizer { get; set; }
 
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../rastermaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

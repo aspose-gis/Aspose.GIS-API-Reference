@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.Name
-second_title: Aspose.GIS för .NET API Referens
-description: GeoJsonOptions fast egendom. Namn på funktionssamlingsnivå för att skapa lager
+title: "GeoJsonOptions.Name"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoJsonOptions-egenskap. Namn på feature-samlingsnivå för lagerskapande"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.formats.geojson/geojsonoptions/name/
 ---
 ## GeoJsonOptions.Name property
 
-Namn på funktionssamlingsnivå (för att skapa lager)
+Namn på feature-samlingsnivå (för lagerkapning)
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Se även
 
 * class [GeoJsonOptions](../)
-* namnutrymme [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

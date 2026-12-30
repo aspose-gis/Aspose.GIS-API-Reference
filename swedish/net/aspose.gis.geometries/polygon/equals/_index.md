@@ -1,7 +1,7 @@
 ---
-title: Polygon.Equals
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon metod. Bestämmer om det angivna objektet är lika med det aktuella objektet.
+title: "Polygon.Equals"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-metod. Avgör om det angivna objektet är lika med det aktuella objektet"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.geometries/polygon/equals/
@@ -16,18 +16,18 @@ public bool Equals(ICurvePolygon other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | ICurvePolygon | Objektet som ska jämföras med det aktuella objektet. |
+| annan | ICurvePolygon | Objektet att jämföra med det aktuella objektet. |
 
 ### Returvärde
 
-sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
+Sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
 
 ### Se även
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,18 +41,18 @@ public bool Equals(IPolygon other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IPolygon | Objektet som ska jämföras med det aktuella objektet. |
+| annan | IPolygon | Objektet att jämföra med det aktuella objektet. |
 
 ### Returvärde
 
-sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
+Sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
 
 ### Se även
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -66,16 +66,16 @@ public override bool Equals(object obj)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj | Object | Objektet som ska jämföras med det aktuella objektet. |
+| obj | Object | Objektet att jämföra med det aktuella objektet. |
 
 ### Returvärde
 
-sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
+Sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
 
 ### Se även
 
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

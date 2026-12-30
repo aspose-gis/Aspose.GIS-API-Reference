@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon metod. Klonar den här instansen.
+title: "CurvePolygon.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon metod. Klonar detta objekt"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.geometries/curvepolygon/clone/
 ---
 ## CurvePolygon.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

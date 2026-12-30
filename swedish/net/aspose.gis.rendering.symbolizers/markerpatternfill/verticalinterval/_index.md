@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.VerticalInterval
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerPatternFill fast egendom. Anger det vertikala intervallet mellan markörer.
+title: "MarkerPatternFill.VerticalInterval"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerPatternFill-egenskap. Anger det vertikala intervallet mellan markörer."
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticalinterval/
@@ -18,7 +18,7 @@ public Measurement VerticalInterval { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

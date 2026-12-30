@@ -1,9 +1,9 @@
 ---
-title: Drivers.FileGdb
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för ESRI File Geodatabaseformatet.
+title: "Drivers.FileGdb"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för ESRI File Geodatabase-formatet"
 type: docs
-weight: 40
+weight: 50
 url: /sv/net/aspose.gis/drivers/filegdb/
 ---
 ## Drivers.FileGdb property
@@ -18,7 +18,7 @@ public static FileGdbDriver FileGdb { get; }
 
 * class [FileGdbDriver](../../../aspose.gis.formats.filegdb/filegdbdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

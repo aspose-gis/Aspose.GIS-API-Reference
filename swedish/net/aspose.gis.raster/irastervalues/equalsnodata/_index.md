@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.EqualsNoData
-second_title: Aspose.GIS för .NET API Referens
-description: IRasterValues metod. Kontrollerar om värdet representerar bakgrund eller ingen data i det angivna bandet.
+title: "IRasterValues.EqualsNoData"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IRasterValues‑metoden. Kontrollerar om värdet representerar bakgrund eller ingen data i det angivna bandet"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.raster/irastervalues/equalsnodata/
 ---
 ## IRasterValues.EqualsNoData method
 
-Kontrollerar om värdet representerar bakgrund eller "ingen data" i det angivna bandet.
+Kontrollerar om värdet representerar bakgrund eller 'ingen data' i det angivna bandet.
 
 ```csharp
 public bool EqualsNoData(int bandIndex = 0)
@@ -16,16 +16,16 @@ public bool EqualsNoData(int bandIndex = 0)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| bandIndex | Int32 | Bandets index. Numrering börjar från 0. |
+| bandIndex | Int32 | Indexet för bandet. Numreringen börjar från 0. |
 
 ### Returvärde
 
-Returnera "true" om det representerar bakgrund eller "ingen data".
+Returnerar 'true' om det representerar bakgrund eller 'no data'.
 
 ### Se även
 
 * interface [IRasterValues](../)
-* namnutrymme [Aspose.Gis.Raster](../../irastervalues/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

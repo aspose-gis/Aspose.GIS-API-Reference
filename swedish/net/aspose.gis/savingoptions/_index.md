@@ -1,14 +1,14 @@
 ---
-title: Class SavingOptions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SavingOptions klass. Alternativ för att sparaFeaturesSequence till fil.
+title: "Klass SavingOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SavingOptions‑klass. Alternativ för att spara FeaturesSequence till fil"
 type: docs
-weight: 2010
+weight: 4460
 url: /sv/net/aspose.gis/savingoptions/
 ---
 ## SavingOptions class
 
-Alternativ för att spara[`FeaturesSequence`](../featuressequence/) till fil.
+Alternativ för att spara [`FeaturesSequence`](../featuressequence/) till fil.
 
 ```csharp
 public class SavingOptions
@@ -16,21 +16,21 @@ public class SavingOptions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [SavingOptions](savingoptions/)() | Default_Constructor |
+| [SavingOptions](savingoptions/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | En anpassad omvandlare för attribut. Om inte`null` , det anropas för varje attribut i källlagret och förväntas ändra det vid behov. |
-| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Drivrutinsspecifika alternativ för utdatalagret. |
-| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Drivrutinsspecifika alternativ för utdatalagret. |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | En anpassad konverterare för attribut. Om den inte är `null` anropas den för varje attribut i käll‑lagret och förväntas ändra det vid behov. |
+| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Drivrutinsspecifika alternativ för utdata‑lagret. |
+| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Drivrutinsspecifika alternativ för utdata‑lagret. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

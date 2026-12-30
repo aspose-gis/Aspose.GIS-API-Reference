@@ -1,14 +1,14 @@
 ---
-title: Rule.Filter
-second_title: Aspose.GIS för .NET API Referens
-description: Rule fast egendom. Bestämmer om filterregel ska tillämpa symboliserare på funktionen. If returnerartrue symboliserare används annars hoppas funktionen över.
+title: "Rule.Filter"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Rule egenskap. Bestämmer om filterrule ska tillämpa symbolizer på feature. Om den returnerar true används symbolizer annars hoppas feature över"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-Bestämmer om "filter-regel" ska tillämpa symboliserare på funktionen. If returnerar`true` symboliserare används; annars hoppas funktionen över.
+Bestämmer om "filter-rule" ska tillämpa symbolizer på objektet. Om den returnerar `true` används symbolizer; annars hoppas objektet över.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
@@ -18,7 +18,7 @@ public Func<Feature, bool> Filter { get; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Rule](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

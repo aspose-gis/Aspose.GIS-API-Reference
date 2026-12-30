@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer fast egendom. Hämtar typen av geometri för lagret.
+title: "VectorLayer.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer-egenskap. Hämtar typen av geometrin för lagret"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Hämtar typen av geometri för lagret.
+Hämtar typen av geometrin för lagret.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | kastas om lagret öppnas skrivbara. |
+| InvalidOperationException | kastas om lagret öppnas skriv‑endast. |
 
 ### Se även
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

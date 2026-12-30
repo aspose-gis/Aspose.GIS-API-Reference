@@ -1,14 +1,14 @@
 ---
-title: MultiPolygon.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: MultiPolygon metod. Får en redigerbar kopia av denna geometri.
+title: "MultiPolygon.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiPolygon-metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/multipolygon/toeditable/
 ---
 ## MultiPolygon.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public MultiPolygon ToEditable()
@@ -21,7 +21,7 @@ En redigerbar kopia av denna geometri.
 ### Se även
 
 * class [MultiPolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multipolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

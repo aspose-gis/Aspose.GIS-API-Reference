@@ -1,12 +1,12 @@
 ---
-title: OsmXmlDriver.CreateLayer
-second_title: Aspose.GIS för .NET API Referens
-description: OsmXmlDriver metod. Skapar ett lager och öppnar det för att lägga till nya funktioner.
+title: "OsmXmlDriver.CreateLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "OsmXmlDriver-metod. Skapar ett lager och öppnar det för att lägga till nya funktioner"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.osmxml/osmxmldriver/createlayer/
 ---
-## CreateLayer(string, OsmXmlOptions) {#createlayer_7}
+## CreateLayer(string, OsmXmlOptions) {#createlayer_8}
 
 Skapar ett lager och öppnar det för att lägga till nya funktioner.
 
@@ -16,16 +16,16 @@ public VectorLayer CreateLayer(string path, OsmXmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | OsmXmlOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | OsmXmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -34,8 +34,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,17 +50,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -71,12 +71,12 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## CreateLayer(string, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_8}
+## CreateLayer(string, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_9}
 
 Skapar ett lager och öppnar det för att lägga till nya funktioner.
 
@@ -87,20 +87,20 @@ public VectorLayer CreateLayer(string path, OsmXmlOptions options,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | OsmXmlOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | OsmXmlOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
-| NotSupportedException | Det rumsliga referenssystemet stöds inte av föraren. |
+| NotSupportedException | Spatial referenssystem stöds inte av drivrutinen. |
 
 ### Se även
 
@@ -108,7 +108,45 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(AbstractPath, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_3}
+
+Skapar ett lager och öppnar det för att lägga till nya funktioner.
+
+```csharp
+public VectorLayer CreateLayer(AbstractPath path, OsmXmlOptions options, 
+    SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | OsmXmlOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
+
+### Returvärde
+
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Undantag
+
+| undantag | villkor |
+| --- | --- |
+| InvalidOperationException | Lagret finns redan. |
+| NotSupportedException | Spatial referenssystem stöds inte av drivrutinen. |
+
+### Se även
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [AbstractPath](../../../aspose.gis/abstractpath/)
+* class [OsmXmlOptions](../../osmxmloptions/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [OsmXmlDriver](../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

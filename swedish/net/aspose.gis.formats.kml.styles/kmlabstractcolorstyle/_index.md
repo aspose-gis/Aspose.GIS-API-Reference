@@ -1,14 +1,14 @@
 ---
-title: Class KmlAbstractColorStyle
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle klass. Tillhandahåller element för att specificera färg och färgläge för stiltyper som härrör från det.
+title: "Klass KmlAbstractColorStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle klass. Tillhandahåller element för att ange färg och färgläge för stiltyper som härleds från den."
 type: docs
-weight: 420
+weight: 2060
 url: /sv/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle class
 
-Tillhandahåller element för att specificera färg och färgläge för stiltyper som härrör från det.
+Tillhandahåller element för att specificera färg och färgläge för stiltyper som härstammar från den.
 
 ```csharp
 public class KmlAbstractColorStyle
@@ -16,20 +16,20 @@ public class KmlAbstractColorStyle
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [KmlAbstractColorStyle](kmlabstractcolorstyle/)() | Default_Constructor |
+| [KmlAbstractColorStyle](kmlabstractcolorstyle/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Anger färgen på det grafiska elementet. StandardvärdeWhite . |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Anger färgen på det grafiska elementet. Standardvärde White. |
 | [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Anger färgläget för det grafiska elementet. Standardvärde: normal. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

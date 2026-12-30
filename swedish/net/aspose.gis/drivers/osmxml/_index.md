@@ -1,9 +1,9 @@
 ---
-title: Drivers.OsmXml
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för OSM XMLformatet.
+title: "Drivers.OsmXml"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för OSM XML-format"
 type: docs
-weight: 140
+weight: 180
 url: /sv/net/aspose.gis/drivers/osmxml/
 ---
 ## Drivers.OsmXml property
@@ -18,7 +18,7 @@ public static OsmXmlDriver OsmXml { get; }
 
 * class [OsmXmlDriver](../../../aspose.gis.formats.osmxml/osmxmldriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

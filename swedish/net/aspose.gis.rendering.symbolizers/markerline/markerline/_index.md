@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.MarkerLine
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerLine byggare. Initierar en ny instans avMarkerLine class.
+title: "MarkerLine.MarkerLine"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerLine konstruktor. Initierar en ny instans av MarkerLine‑klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-Initierar en ny instans av[`MarkerLine`](../) class.
+Initierar en ny instans av klassen [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine()
@@ -17,14 +17,14 @@ public MarkerLine()
 ### Se även
 
 * class [MarkerLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-Initierar en ny instans av[`MarkerLine`](../) class.
+Initierar en ny instans av klassen [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine(MarkerLine other)
@@ -32,18 +32,18 @@ public MarkerLine(MarkerLine other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | MarkerLine | Den andra[`MarkerLine`](../) att kopiera data från. |
+| other | MarkerLine | Den andra [`MarkerLine`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [MarkerLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

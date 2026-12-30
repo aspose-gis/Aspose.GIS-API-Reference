@@ -1,14 +1,14 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: FileDriver metod. Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileDriver-metod. Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis/filedriver/supportsspatialreferencesystem/
 ---
 ## FileDriver.SupportsSpatialReferenceSystem method
 
-Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+Bestämmer om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 ```csharp
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Booleskt värde, som indikerar om specificerat rumsligt referenssystem stöds av drivrutinen. `null` anses stöds av alla drivrutiner.
+Booleskt värde som indikerar om det angivna rumsliga referenssystemet stöds av drivrutinen. `null` anses stödjas av alla drivrutiner.
 
-### Anmärkningar
+## Anmärkningar
 
-Om det rumsliga referenssystemet inte stöds, och du skickar det till[`CreateLayer`](../createlayer/) metod, aNotSupportedException kommer att kastas.
+Om det rumsliga referenssystemet inte stöds och du skickar det till [`CreateLayer`](../createlayer/) metoden, kommer ett NotSupportedException att kastas.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

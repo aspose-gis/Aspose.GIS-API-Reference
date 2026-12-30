@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Metered klass. Tillhandahåller metoder för att ställa in mätnyckel.
+title: "Klass Metered"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Metered-klass. Tillhandahåller metoder för att ställa in mätt nyckel"
 type: docs
-weight: 1280
+weight: 3420
 url: /sv/net/aspose.gis/metered/
 ---
 ## Metered class
 
-Tillhandahåller metoder för att ställa in mätnyckel.
+Tillhandahåller metoder för att ange en mätad nyckel.
 
 ```csharp
 public class Metered
@@ -16,16 +16,16 @@ public class Metered
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Får konsumtionskredit |
-| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Får förbrukningsfilstorlek |
-| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Tar bort tidigare installationslicens |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Ställer in mätt offentlig och privat nyckel |
+| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Hämtar konsumtionskredit |
+| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Hämtar konsumtionsfilens storlek |
+| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Tar bort tidigare konfigurerad licens |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Ställer in den mätta offentliga och privata nyckeln |
 
-### Exempel
+## Exempel
 
-I det här exemplet kommer ett försök att göras att ställa in mätt offentlig och privat nyckel
+I det här exemplet kommer ett försök att göras att ställa in den mätta offentliga och privata nyckeln
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
+komponentens jar-fil:
+
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

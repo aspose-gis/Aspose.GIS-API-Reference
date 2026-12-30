@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiCurve
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.IMultiCurve gränssnitt. AMultiCurve är en endimensionellGeometryCollection vars element ärCurve s.
+title: "Gränssnitt IMultiCurve"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.IMultiCurve-gränssnitt. En MultiCurve är en endimensionell GeometryCollection vars element är Curves."
 type: docs
-weight: 1040
+weight: 2820
 url: /sv/net/aspose.gis.geometries/imulticurve/
 ---
 ## IMultiCurve interface
 
-A[`MultiCurve`](../multicurve/) är en endimensionell[`GeometryCollection`](../geometrycollection/) vars element är[`Curve`](../curve/) s.
+En [`MultiCurve`](../multicurve/) är en endimensionell [`GeometryCollection`](../geometrycollection/) vars element är [`Curve`](../curve/)s.
 
 ```csharp
 public interface IMultiCurve : IGeometryCollection
@@ -16,16 +16,16 @@ public interface IMultiCurve : IGeometryCollection
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | Får en redigerbar kopia av denna geometri. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | Får ungefärlig eller likvärdig icke-kurv version av denna geometri med standard`tolerans` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | Får ungefärlig eller likvärdig icke-kurv version av denna geometri med den angivna`tolerans` . |
+| [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med standard `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med den angivna `tolerance`. |
 
 ### Se även
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

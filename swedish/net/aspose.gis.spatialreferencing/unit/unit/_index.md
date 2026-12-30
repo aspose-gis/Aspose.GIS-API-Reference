@@ -1,7 +1,7 @@
 ---
-title: Unit.Unit
-second_title: Aspose.GIS för .NET API Referens
-description: Unit byggare. Skapa ny instans.
+title: "Unit.Unit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Unit-konstruktor. Skapar ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/unit/unit/
@@ -16,15 +16,15 @@ public Unit(string name, double factor, Identifier identifier = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namn på enheten. |
-| factor | Double | Faktor till meter, om detta är längdenhet, eller till radian, om detta är vinkelenhet. |
-| identifier | Identifier | Identifierare av enhet. |
+| namn | String | Enhetens namn. |
+| faktor | Double | Faktor till meter, om detta är en längdenhet, eller till radian, om detta är en vinkelenhet. |
+| identifierare | Identifierare | Enhetens identifierare. |
 
 ### Se även
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../unit/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

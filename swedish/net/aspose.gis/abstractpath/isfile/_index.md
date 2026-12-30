@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.IsFile
-second_title: Aspose.GIS för .NET API Referens
-description: AbstractPath metod. Får ett värde som indikerar om denna sökväg pekar på en befintlig fil som kan öppnas för läsning.
+title: "AbstractPath.IsFile"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "AbstractPath‑metod. Hämtar ett värde som indikerar om denna sökväg pekar på en befintlig fil som kan öppnas för läsning"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis/abstractpath/isfile/
 ---
 ## AbstractPath.IsFile method
 
-Får ett värde som indikerar om denna sökväg pekar på en befintlig fil som kan öppnas för läsning.
+Hämtar ett värde som indikerar om den här sökvägen pekar på en befintlig fil som kan öppnas för läsning.
 
 ```csharp
 public abstract bool IsFile()
@@ -16,12 +16,12 @@ public abstract bool IsFile()
 
 ### Returvärde
 
-`true` om platsen pekar på en fil;`false` annat.
+`true` om platsen pekar på en fil; `false` annars.
 
 ### Se även
 
 * class [AbstractPath](../)
-* namnutrymme [Aspose.Gis](../../abstractpath/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

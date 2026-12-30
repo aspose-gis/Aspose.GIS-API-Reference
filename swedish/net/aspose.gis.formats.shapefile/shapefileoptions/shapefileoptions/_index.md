@@ -1,7 +1,7 @@
 ---
-title: ShapefileOptions.ShapefileOptions
-second_title: Aspose.GIS för .NET API Referens
-description: ShapefileOptions byggare. Skapa ny instans.
+title: "ShapefileOptions.ShapefileOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ShapefileOptions-konstruktör. Skapa ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.shapefile/shapefileoptions/shapefileoptions/
@@ -17,7 +17,7 @@ public ShapefileOptions()
 ### Se även
 
 * class [ShapefileOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

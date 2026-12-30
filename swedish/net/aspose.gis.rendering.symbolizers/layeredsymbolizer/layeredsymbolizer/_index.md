@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.LayeredSymbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: LayeredSymbolizer byggare. Skapar ny instans.
+title: "LayeredSymbolizer.LayeredSymbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LayeredSymbolizer konstruktor. Skapar en ny instans."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/layeredsymbolizer/
@@ -17,8 +17,8 @@ public LayeredSymbolizer()
 ### Se även
 
 * class [LayeredSymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,13 +32,13 @@ public LayeredSymbolizer(RenderingOrder renderingOrder)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| renderingOrder | RenderingOrder | Bestämmer renderingsordningen. ByFeatures - rendera funktionen med alla symboliserar, fortsätt sedan till nästa funktion.ByLayers - rendera alla funktioner med en symboliserare, fortsätt sedan med att rita funktioner till nästa symboliserare. |
+| renderingOrder | RenderingOrder | Bestämmer renderingsordningen. ByFeatures – rendera funktionen med alla symbolisatorer, och gå sedan vidare till nästa funktion. ByLayers – rendera alla funktioner med en symbolisator, och fortsätt med att rita funktioner till nästa symbolisator. |
 
 ### Se även
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

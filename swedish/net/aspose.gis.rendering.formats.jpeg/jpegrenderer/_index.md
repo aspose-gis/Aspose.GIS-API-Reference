@@ -1,14 +1,14 @@
 ---
-title: Class JpegRenderer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer klass. ARenderer som återgerMap till JPEGfil.
+title: "Klass JpegRenderer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer klass. En Renderer som renderar Map till JPEG-fil"
 type: docs
-weight: 1570
+weight: 4020
 url: /sv/net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 ---
 ## JpegRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) som återger[`Map`](../../aspose.gis.rendering/map/) till JPEG-fil.
+En [`Renderer`](../../aspose.gis.rendering/renderer/) som renderar [`Map`](../../aspose.gis.rendering/map/) till JPEG-fil.
 
 ```csharp
 public class JpegRenderer : Renderer
@@ -16,15 +16,15 @@ public class JpegRenderer : Renderer
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Återger kartan. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Återger kartan. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Renderar karta. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Renderar karta. |
 
 ### Se även
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* namnutrymme [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
+* assembly [Aspose.GIS](../../)
 
 

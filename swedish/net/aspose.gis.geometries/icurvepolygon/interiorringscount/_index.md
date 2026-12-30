@@ -1,27 +1,27 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS för .NET API Referens
-description: ICurvePolygon fast egendom. Får antalet invändiga ringar.
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ICurvePolygon egenskap. Hämtar antalet inre ringar"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
 ---
 ## ICurvePolygon.InteriorRingsCount property
 
-Får antalet invändiga ringar.
+Hämtar antalet inre ringar.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Antalet invändiga ringar.
+Antalet inre ringar.
 
 ### Se även
 
 * interface [ICurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../icurvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

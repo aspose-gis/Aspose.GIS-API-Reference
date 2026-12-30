@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetArea
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Beräknar arean av denna geometri.
+title: "IGeometry.GetArea"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry metod. Beräknar arean för denna geometri"
 type: docs
 weight: 190
 url: /sv/net/aspose.gis.geometries/igeometry/getarea/
@@ -16,12 +16,12 @@ public double GetArea()
 
 ### Returvärde
 
-Arean av denna geometri. Summan av arean av element i denna geometri om denna geometri är en[`GeometryCollection`](../../geometrycollection/) .
+Arean för denna geometri. Summan av områdena för element i denna geometri om denna geometri är en [`GeometryCollection`](../../geometrycollection/).
 
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

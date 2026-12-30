@@ -1,14 +1,14 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Aspose.GIS för .NET API Referens
-description: LinearRing metod. Bestämmer om ringen har medurslindning.
+title: "LinearRing.IsClockwise"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LinearRing metod. Bestämmer om ringen har medurs vridning"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Bestämmer om ringen har medurslindning.
+Bestämmer om ringen har medursvarvning.
 
 ```csharp
 public bool IsClockwise()
@@ -16,16 +16,16 @@ public bool IsClockwise()
 
 ### Returvärde
 
-`true` om medurs; annat`false`.
+`true` om medurs; annars `false`.
 
-### Anmärkningar
+## Anmärkningar
 
-Om den linjära ringen inte är giltig (till exempel är den självskärande), då är funktionsresultatet odefinierat.
+Om linjär ring inte är giltig (till exempel om den korsar sig själv), är funktionsresultatet odefinierat.
 
 ### Se även
 
 * class [LinearRing](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linearring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

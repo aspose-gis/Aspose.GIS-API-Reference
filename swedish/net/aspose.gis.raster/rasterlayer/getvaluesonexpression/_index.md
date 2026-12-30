@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetValuesOnExpression
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer metod. Läser och bearbetar bandvärden i ett uttryck.
+title: "RasterLayer.GetValuesOnExpression"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer metod. Läser och bearbetar bandvärden i ett uttryck"
 type: docs
 weight: 190
 url: /sv/net/aspose.gis.raster/rasterlayer/getvaluesonexpression/
@@ -16,15 +16,15 @@ public void GetValuesOnExpression(RasterRect rect, RasterReadExpression expressi
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RasterRect | Block med rasterceller där värden läses. |
-| expression | RasterReadExpression | Ger ett sätt att bearbeta ett bandvärde. |
+| rektangel | RasterRect | Block av rasterceller där värden läses. |
+| uttryck | RasterReadExpression | Tillhandahåller ett sätt att bearbeta ett bandvärde. |
 
 ### Se även
 
 * class [RasterRect](../../rasterrect/)
 * delegate [RasterReadExpression](../../rasterreadexpression/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Extent.Grow
-second_title: Aspose.GIS för .NET API Referens
-description: Extent metod. Ökar denna utsträckning så att det inkluderar argumentet.
+title: "Extent.Grow"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-metod. Utökar detta omfång så att det inkluderar argumentet"
 type: docs
 weight: 160
 url: /sv/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Ökar denna utsträckning så att det inkluderar argumentet.
+Utökar denna utbredning så att den inkluderar argumentet.
 
 ```csharp
 public void Grow(Extent extent)
@@ -16,30 +16,30 @@ public void Grow(Extent extent)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| extent | Extent | Annan omfattning. |
+| utbredning | Utbredning | Annat omfång. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av denna omfattning och argumentet är båda inte`null` och inte lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för detta extent och argumentet är båda inte `null` och inte lika med varandra. |
 
-### Anmärkningar
+## Anmärkningar
 
-Om[`SpatialReferenceSystem`](../spatialreferencesystem/) av denna SRS är`null` sedan uppdateras den med SRS för argumentet.
+Om [`SpatialReferenceSystem`](../spatialreferencesystem/) för detta SRS är `null` så uppdateras det med SRS från argumentet.
 
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Växer i denna utsträckning så att den inkluderar den angivna punkten.
+Utökar denna utbredning så att den inkluderar den angivna punkten.
 
 ```csharp
 public void Grow(double x, double y)
@@ -53,7 +53,7 @@ public void Grow(double x, double y)
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

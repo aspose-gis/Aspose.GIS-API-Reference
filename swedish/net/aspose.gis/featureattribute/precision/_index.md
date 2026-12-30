@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Precision
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute fast egendom. Hämtar eller ställer in maximalt antal decimalsiffror att lagra.
+title: "FeatureAttribute.Precision"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute egenskap. Hämtar eller anger maximalt antal decimaler att lagra"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis/featureattribute/precision/
 ---
 ## FeatureAttribute.Precision property
 
-Hämtar eller ställer in maximalt antal decimalsiffror att lagra.
+Hämtar eller anger maximalt antal decimaler som ska lagras.
 
 ```csharp
 public int? Precision { get; set; }
@@ -16,14 +16,14 @@ public int? Precision { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Attributet är låst. |
 
 ### Se även
 
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

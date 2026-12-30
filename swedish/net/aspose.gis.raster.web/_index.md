@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Raster.Web
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Raster.Webnamnutrymme tillhandahåller klasser för att arbeta med webbförvrängning.
+title: "Aspose.Gis.Raster.Web"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Raster.Web-namnutrymmet tillhandahåller klasser för att arbeta med webbwarping."
 type: docs
-weight: 260
+weight: 640
 url: /sv/net/aspose.gis.raster.web/
 ---
-`Aspose.Gis.Raster.Web`namnutrymme tillhandahåller klasser för att arbeta med webbförvrängning.
+`Aspose.Gis.Raster.Web` namnrymd tillhandahåller klasser för att arbeta med webbwarping.
 
 ## Klasser
 
 | Klass | Beskrivning |
 | --- | --- |
-| [WebTile](./webtile/) | Abstrakt webbplattamodell. |
-| [WebTiles](./webtiles/) | Ger tillgång till webbplattor. |
+| [WebTile](./webtile/) | Abstrakt Web Tile Model. |
+| [WebTiles](./webtiles/) | Tillhandahåller åtkomst till webbplattor. |
 
 

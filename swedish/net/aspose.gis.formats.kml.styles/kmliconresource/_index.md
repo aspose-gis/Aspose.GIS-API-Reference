@@ -1,9 +1,9 @@
 ---
-title: Class KmlIconResource
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource klass. Anger en ikonresursplats
+title: "Klass KmlIconResource"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconResource klass. Anger en ikonresursplats"
 type: docs
-weight: 480
+weight: 2120
 url: /sv/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
@@ -16,19 +16,19 @@ public class KmlIconResource
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [KmlIconResource](kmliconresource/)() | Default_Constructor |
+| [KmlIconResource](kmliconresource/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Anger resursplatsen som URL. Standardvärdet är`null` betyder att href är ingen. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Anger resursplatsen som en URL. Standardvärdet är `null` betyder att href är ingen. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

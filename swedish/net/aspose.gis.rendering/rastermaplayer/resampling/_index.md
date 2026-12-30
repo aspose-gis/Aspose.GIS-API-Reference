@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.Resampling
-second_title: Aspose.GIS för .NET API Referens
-description: RasterMapLayer fast egendom. Anger förvrängningsalternativ för lagret på en karta.
+title: "RasterMapLayer.Resampling"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterMapLayer-egenskap. Anger warp-alternativ för lagret på en karta"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering/rastermaplayer/resampling/
 ---
 ## RasterMapLayer.Resampling property
 
-Anger förvrängningsalternativ för lagret på en karta.
+Anger warp-alternativ för lagret på en karta.
 
 ```csharp
 public RasterMapResampling Resampling { get; set; }
@@ -18,7 +18,7 @@ public RasterMapResampling Resampling { get; set; }
 
 * class [RasterMapResampling](../../rastermapresampling/)
 * class [RasterMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../rastermaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

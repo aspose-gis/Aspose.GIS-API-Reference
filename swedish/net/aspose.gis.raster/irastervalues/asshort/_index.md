@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsShort
-second_title: Aspose.GIS för .NET API Referens
-description: IRasterValues metod. Konverterar specificerad banddata till enshort värde.
+title: "IRasterValues.AsShort"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IRasterValues‑metoden. Konverterar den angivna banddata till ett short‑värde"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.raster/irastervalues/asshort/
 ---
 ## IRasterValues.AsShort method
 
-Konverterar specificerad banddata till en`short` värde.
+Konverterar den angivna banddata till ett `short`-värde.
 
 ```csharp
 public short AsShort(int bandIndex = 0)
@@ -16,7 +16,7 @@ public short AsShort(int bandIndex = 0)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| bandIndex | Int32 | Bandets index. Numrering börjar från 0. |
+| bandIndex | Int32 | Indexet för bandet. Numreringen börjar från 0. |
 
 ### Returvärde
 
@@ -25,7 +25,7 @@ Det konverterade värdet.
 ### Se även
 
 * interface [IRasterValues](../)
-* namnutrymme [Aspose.Gis.Raster](../../irastervalues/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

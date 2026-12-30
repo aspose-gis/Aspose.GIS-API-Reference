@@ -1,7 +1,7 @@
 ---
-title: Dataset.Open
-second_title: Aspose.GIS för .NET API Referens
-description: Dataset metod. Öppnar datasetet.
+title: "Dataset.Open"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Dataset-metod. Öppnar datasetet"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/dataset/open/
@@ -16,27 +16,27 @@ public static Dataset Open(string path, FileDriver driver)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
-| driver | FileDriver | Drivrutin att använda. |
+| sökväg | String | Sökväg till datamängden. |
+| drivrutin | FileDriver | Drivrutin att använda. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../).
+En instans av [`Dataset`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
-| driver | FileDriver | Drivrutin att använda. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
+| drivrutin | FileDriver | Drivrutin att använda. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../).
+En instans av [`Dataset`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
-| driver | FileDriver | Drivrutin att använda. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till datamängden. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../).
+En instans av [`Dataset`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,22 +122,22 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
-| driver | FileDriver | Drivrutin att använda. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../).
+En instans av [`Dataset`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
@@ -145,8 +145,8 @@ Ett exempel på[`Dataset`](../).
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -160,27 +160,27 @@ public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| connection | IDbConnection | Öppnad anslutning till databasen. |
-| driver | DatabaseDriver | Drivrutin att använda. |
+| anslutning | IDbConnection | Öppnad anslutning till databasen. |
+| drivrutin | DatabaseDriver | Drivrutin att använda. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../).
+En instans av [`Dataset`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

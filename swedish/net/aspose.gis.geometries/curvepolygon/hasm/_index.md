@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasM
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon fast egendom. Får ett värde som indikerar om denna instans har Mkoordinat.
+title: "CurvePolygon.HasM"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon egenskap. Hämtar ett värde som indikerar om detta objekt har M-koordinat"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.geometries/curvepolygon/hasm/
 ---
 ## CurvePolygon.HasM property
 
-Får ett värde som indikerar om denna instans har M-koordinat.
+Hämtar ett värde som anger om detta objekt har M-koordinat.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har M-koordinat; annat,`false` .
+`true` om den här instansen har M-koordinat; annars `false`.
 
 ### Se även
 
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

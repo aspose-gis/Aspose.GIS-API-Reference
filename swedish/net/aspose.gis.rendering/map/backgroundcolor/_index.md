@@ -1,27 +1,27 @@
 ---
-title: Map.BackgroundColor
-second_title: Aspose.GIS för .NET API Referens
-description: Map fast egendom. Bakgrundsfärg på kartan. Standard tillTransparent .
+title: "Map.BackgroundColor"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Map-egenskap. Bakgrundsfärg för kartan. Standard är Transparent"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering/map/backgroundcolor/
 ---
 ## Map.BackgroundColor property
 
-Bakgrundsfärg på kartan. Standard tillTransparent .
+Bakgrundsfärg för kartan. Standard är Transparent.
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Om transparent bakgrund inte stöds av utdataformatet ställs bakgrundsfärgen in på vit.
+Om transparent bakgrund inte stöds av utdataformatet, sätts bakgrundsfärgen till vit.
 
 ### Se även
 
 * class [Map](../)
-* namnutrymme [Aspose.Gis.Rendering](../../map/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

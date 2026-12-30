@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.DashOffset
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLine fast egendom. Anger avståndet från början av en linje till början av ett streckmönster.
+title: "SimpleLine.DashOffset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLine property. Anger avståndet från början av en linje till starten av ett streckmönster"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.symbolizers/simpleline/dashoffset/
@@ -18,7 +18,7 @@ public Measurement DashOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

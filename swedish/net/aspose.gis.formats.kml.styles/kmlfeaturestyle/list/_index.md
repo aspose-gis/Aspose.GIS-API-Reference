@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.List
-second_title: Aspose.GIS för .NET API Referens
-description: KmlFeatureStyle fast egendom. Anger hur en funktion visas i listvyn. Användnull för att indikera en saknad stil. Standardvärdet ärnull .
+title: "KmlFeatureStyle.List"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlFeatureStyle egenskap. Anger hur ett Feature visas i listvyn. Använd null för att indikera en saknad stil. Standardvärdet är null"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/list/
 ---
 ## KmlFeatureStyle.List property
 
-Anger hur en funktion visas i listvyn. Använd`null` för att indikera en saknad stil. Standardvärdet är`null` .
+Anger hur ett Feature visas i listvyn. Använd `null` för att indikera en saknad stil. Standardvärdet är `null`.
 
 ```csharp
 public KmlListStyle List { get; set; }
@@ -18,7 +18,7 @@ public KmlListStyle List { get; set; }
 
 * class [KmlListStyle](../../kmlliststyle/)
 * class [KmlFeatureStyle](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

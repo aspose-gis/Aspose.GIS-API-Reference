@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.Rounding
-second_title: Aspose.GIS för .NET API Referens
-description: PrecisionModel metod. Returnerar en avrundningsprecisionsmodell. Enligt avrundningsprecisionsmodellen är endast ett begränsat antal siffror signifikanta.
+title: "PrecisionModel.Rounding"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PrecisionModel method. Returnerar en avrundningsprecisionmodell. Enligt avrundningsprecisionmodellen är endast ett begränsat antal siffror signifikanta"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/precisionmodel/rounding/
 ---
 ## PrecisionModel.Rounding method
 
-Returnerar en avrundningsprecisionsmodell. Enligt avrundningsprecisionsmodellen är endast ett begränsat antal siffror signifikanta.
+Returnerar en avrundande precisionmodell. Enligt avrundande precisionmodell är endast ett begränsat antal siffror signifikanta.
 
 ```csharp
 public static PrecisionModel Rounding(int significantDigits)
@@ -20,17 +20,17 @@ public static PrecisionModel Rounding(int significantDigits)
 
 ### Returvärde
 
-Rundande precisionsmodell.
+Avrundningsprecisionmodell.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Antal signifikanta siffror är mindre än 0 eller fler än 15. |
+| ArgumentOutOfRangeException | Antal signifikanta siffror är mindre än 0 eller större än 15. |
 
-### Anmärkningar
+## Anmärkningar
 
-När den tillämpas på en koordinat används följande kod för att minska precisionen:
+När den appliceras på en koordinat används följande kod för att minska precisionen:
 
 ```csharp
 double rounded = Math.Round(value, significantDigits);
@@ -39,7 +39,7 @@ double rounded = Math.Round(value, significantDigits);
 ### Se även
 
 * class [PrecisionModel](../)
-* namnutrymme [Aspose.Gis](../../precisionmodel/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

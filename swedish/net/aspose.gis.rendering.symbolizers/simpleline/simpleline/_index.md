@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLine byggare. Skapar ny instans.
+title: "SimpleLine.SimpleLine"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLine konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
@@ -17,14 +17,14 @@ public SimpleLine()
 ### Se även
 
 * class [SimpleLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Initierar en ny instans av[`SimpleLine`](../) class.
+Initierar en ny instans av klassen [`SimpleLine`](../).
 
 ```csharp
 public SimpleLine(SimpleLine other)
@@ -32,18 +32,18 @@ public SimpleLine(SimpleLine other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | SimpleLine | Den andra[`SimpleLine`](../) att kopiera data från. |
+| other | SimpleLine | Den andra [`SimpleLine`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [SimpleLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

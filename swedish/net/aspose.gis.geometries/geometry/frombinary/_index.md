@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromBinary
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Skapar en geometri från dess välkända binära representation.
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-metod. Skapar en geometri från dess WellKnown Binary-representation"
 type: docs
-weight: 460
+weight: 470
 url: /sv/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Skapar en geometri från dess välkända binära representation.
+Skapar en geometri från dess Well-Known Binary-representation.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -16,7 +16,7 @@ public static IGeometry FromBinary(byte[] wkb)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| wkb | Byte[] | Välkänd binär representation av en geometri. |
+| wkb | Byte[] | Well-Known Binary-representation av en geometri. |
 
 ### Returvärde
 
@@ -24,24 +24,24 @@ En geometri som representeras av argumentet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är ogiltigt. |
-| NotSupportedException | Argument representerar en geometri som inte stöds. |
-| FormatException | Argument är inte en giltig välkänd binär. |
+| ArgumentNullException | Argumentet är null. |
+| NotSupportedException | Argumentet representerar en geometri av en typ som inte stöds. |
+| FormatException | Argumentet är inte en giltig Well-Known Binary. |
 
 ### Se även
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Skapar en geometri från dess välkända binära representation.
+Skapar en geometri från dess Well-Known Binary-representation.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,8 +49,8 @@ public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialRef
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| wkb | Byte[] | Välkänd binär representation av en geometri. |
-| spatialReferenceSystem | SpatialReferenceSystem | Spatial Reference System som ska tilldelas geometrin. |
+| wkb | Byte[] | Well-Known Binary-representation av en geometri. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatialt referenssystem som ska tilldelas geometrin. |
 
 ### Returvärde
 
@@ -58,22 +58,22 @@ En geometri som representeras av argumentet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är ogiltigt. |
-| NotSupportedException | Argument representerar en geometri som inte stöds. |
-| FormatException | Argument är inte en giltig välkänd binär. |
+| ArgumentNullException | Argumentet är null. |
+| NotSupportedException | Argumentet representerar en geometri av en typ som inte stöds. |
+| FormatException | Argumentet är inte en giltig Well-Known Binary. |
 
-### Anmärkningar
+## Anmärkningar
 
-Om det finns extra byte efter geometrin aFormatException undantag kastas.
+Om det finns extra byte efter geometrin kastas ett FormatException-undantag.
 
 ### Se även
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IGeometry.SymDifference
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Bygger en symmetrisk skillnad mellan denna geometri och en specificerad geometri.
+title: "IGeometry.SymDifference"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Skapar en symmetrisk differens mellan denna geometri och en specificerad geometri"
 type: docs
 weight: 330
 url: /sv/net/aspose.gis.geometries/igeometry/symdifference/
 ---
 ## IGeometry.SymDifference method
 
-Bygger en symmetrisk skillnad mellan denna geometri och en specificerad geometri.
+Skapar en symmetrisk differens mellan den här geometrin och en angiven geometri.
 
 ```csharp
 public IGeometry SymDifference(IGeometry other)
@@ -16,24 +16,24 @@ public IGeometry SymDifference(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri att beräkna symmetrisk skillnad med. |
+| annan | IGeometry | En geometri att beräkna symmetrisk differens med. |
 
 ### Returvärde
 
-En geometri som representerar en symmetrisk skillnad mellan denna geometri och ett argument. Resultatgeometrin innehåller punktuppsättning som finns i en av geometrierna men som inte finns i båda.
+En geometri som representerar en symmetrisk differens av denna geometri och ett argument. Resultatgeometrin innehåller en punktmängd som finns i en av geometrierna men inte i båda.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | *other* är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | *other* är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

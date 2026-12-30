@@ -1,30 +1,30 @@
 ---
-title: Enum SpatialReferenceSystemMode
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferenceSystemMode uppräkning. Anger ett läge för Spatial Reference System SRS skrivning i database om det är en okänd SRS.
+title: "Enum SpatialReferenceSystemMode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferenceSystemMode enum. Anger ett läge för hur Spatial Reference System (SRS) skrivs i databasen om det är ett okänt SRS"
 type: docs
-weight: 2020
+weight: 4470
 url: /sv/net/aspose.gis/spatialreferencesystemmode/
 ---
 ## SpatialReferenceSystemMode enumeration
 
-Anger ett läge för Spatial Reference System (SRS) skrivning i database om det är en okänd SRS.
+Anger ett läge för Spatial Reference System (SRS) skrivning i databasen om det är ett okänt SRS.
 
 ```csharp
 public enum SpatialReferenceSystemMode
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| ThrowException | `0` | Kasta undantag om det är en okänd SRS för databasen. |
-| WriteInSystemTable | `1` | Skriv SRS-information i systemtabellen om det är en okänd SRS för databasen. |
-| SetupToZero | `2` | Ställ in SRID för en geometri till "noll" om det är en okänd SRS för databasen. |
+| ThrowException | `0` | Kasta undantag om det är ett okänt SRS för databasen. |
+| WriteInSystemTable | `1` | Skriv SRS‑information i systemtabellen om det är ett okänt SRS för databasen. |
+| SetupToZero | `2` | Ställ in SRID för en geometri till 'zero' om det är ett okänt SRS för databasen. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

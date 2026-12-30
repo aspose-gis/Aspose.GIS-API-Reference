@@ -1,14 +1,14 @@
 ---
-title: Curve.IsClosed
-second_title: Aspose.GIS för .NET API Referens
-description: Curve fast egendom. Får ett värde som indikerar om en kurva är stängd. En kurva stängs om dess startpunkt är lika med dess slutpunkt.
+title: "Curve.IsClosed"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Curve‑egenskapen. Hämtar ett värde som indikerar om en kurva är sluten. En kurva är sluten om dess startpunkt är lika med dess slutpunkt"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/curve/isclosed/
 ---
 ## Curve.IsClosed property
 
-Får ett värde som indikerar om en kurva är stängd. En kurva stängs om dess startpunkt är lika med dess slutpunkt.
+Hämtar ett värde som indikerar om en kurva är sluten. En kurva är sluten om dess startpunkt är lika med slutpunkten.
 
 ```csharp
 public bool IsClosed { get; }
@@ -17,7 +17,7 @@ public bool IsClosed { get; }
 ### Se även
 
 * class [Curve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Aspose.GIS för .NET API Referens
-description: AbstractPath metod. Skapar enAbstractPath som representerar en plats på det lokala filsystemet.
+title: "AbstractPath.FromLocalPath"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "AbstractPath‑metod. Skapar ett AbstractPath som representerar en plats på det lokala filsystemet"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-Skapar en[`AbstractPath`](../) som representerar en plats på det lokala filsystemet.
+Skapar ett [`AbstractPath`](../) som representerar en plats på det lokala filsystemet.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
@@ -16,22 +16,22 @@ public static AbstractPath FromLocalPath(string path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | En sökväg på det lokala filsystemet, som`"C:\\file.shp"` eller`"D:\\katalog\\"`. |
+| sökväg | String | En sökväg på det lokala filsystemet, till exempel `"C:\\file.shp"` eller `"D:\\directory\\"`. |
 
 ### Returvärde
 
-An[`AbstractPath`](../) som representerar den plats som definieras av*path* .
+Ett [`AbstractPath`](../) som representerar den plats som definieras av *path*.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [AbstractPath](../)
-* namnutrymme [Aspose.Gis](../../abstractpath/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

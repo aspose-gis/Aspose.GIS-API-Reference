@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.ImportSldFromString
-second_title: Aspose.GIS för .NET API Referens
-description: VectorMapLayer metod. Importerar stil från den angivna strängen för beskrivning av stillager.
+title: "VectorMapLayer.ImportSldFromString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorMapLayer‑metod. Importerar stil från den angivna Styled Layer Descriptor‑strängen"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.rendering/vectormaplayer/importsldfromstring/
 ---
 ## VectorMapLayer.ImportSldFromString method
 
-Importerar stil från den angivna strängen för beskrivning av stillager.
+Importerar stil från den angivna Styled Layer Descriptor‑strängen.
 
 ```csharp
 public void ImportSldFromString(string sld, SldImportOptions options = null)
@@ -16,26 +16,26 @@ public void ImportSldFromString(string sld, SldImportOptions options = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| sld | String | Utformad lagerbeskrivning. |
-| options | SldImportOptions | Importalternativ. |
+| sld | String | Stiliserad lagerbeskrivning. |
+| alternativ | SldImportOptions | Importalternativ. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| XmlException | Ett fel uppstod vid analys av XML. |
-| FormatException | Ingen SLD-stil hittades i XML. |
+| ArgumentNullException | Argumentet är `null`. |
+| XmlException | Ett fel inträffade när XML‑filen skulle parsas. |
+| FormatException | Ingen SLD‑stil hittades i XML‑filen. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod skriver över värdet på[`Symbolizer`](../symbolizer/) egenskap.
+Denna metod skriver över värdet för [`Symbolizer`](../symbolizer/)‑egenskapen.
 
 ### Se även
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

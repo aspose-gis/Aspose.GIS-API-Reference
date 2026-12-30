@@ -1,14 +1,14 @@
 ---
-title: MapLayersGenerator.MapLayersGenerator
-second_title: Aspose.GIS för .NET API Referens
-description: MapLayersGenerator byggare. Default_Constructor
+title: "MapLayersGenerator.MapLayersGenerator"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MapLayersGenerator konstruktor. Standardkonstruktorn"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerator/
 ---
 ## MapLayersGenerator constructor
 
-Default_Constructor
+Standardkonstruktören.
 
 ```csharp
 public MapLayersGenerator()
@@ -17,7 +17,7 @@ public MapLayersGenerator()
 ### Se även
 
 * class [MapLayersGenerator](../)
-* namnutrymme [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

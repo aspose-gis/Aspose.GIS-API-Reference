@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.UpperLeftX
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer fast egendom. Får xkoordinaten för rastrets övre vänstra hörn.
+title: "RasterLayer.UpperLeftX"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer-egenskap. Hämtar x-koordinaten för rasterlagrets övre vänstra hörn"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.raster/rasterlayer/upperleftx/
 ---
 ## RasterLayer.UpperLeftX property
 
-Får x-koordinaten för rastrets övre vänstra hörn.
+Hämtar x-koordinaten för rasterns övre vänstra hörn.
 
 ```csharp
 public abstract double UpperLeftX { get; }
@@ -17,7 +17,7 @@ public abstract double UpperLeftX { get; }
 ### Se även
 
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

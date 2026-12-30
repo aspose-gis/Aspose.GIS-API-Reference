@@ -1,7 +1,7 @@
 ---
-title: Projection.LinearParametersUnit
-second_title: Aspose.GIS för .NET API Referens
-description: Projection fast egendom. Enhet som används för linjära parametrar.
+title: "Projection.LinearParametersUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Projection egenskap. Enhet som används för linjära parametrar"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/projection/linearparametersunit/
@@ -18,7 +18,7 @@ public Unit LinearParametersUnit { get; }
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

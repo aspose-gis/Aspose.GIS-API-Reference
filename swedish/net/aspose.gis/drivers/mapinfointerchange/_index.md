@@ -1,9 +1,9 @@
 ---
-title: Drivers.MapInfoInterchange
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för MapInfo Interchange Format.
+title: "Drivers.MapInfoInterchange"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för MapInfo Interchange-formatet"
 type: docs
-weight: 120
+weight: 160
 url: /sv/net/aspose.gis/drivers/mapinfointerchange/
 ---
 ## Drivers.MapInfoInterchange property
@@ -18,7 +18,7 @@ public static MapInfoInterchangeDriver MapInfoInterchange { get; }
 
 * class [MapInfoInterchangeDriver](../../../aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

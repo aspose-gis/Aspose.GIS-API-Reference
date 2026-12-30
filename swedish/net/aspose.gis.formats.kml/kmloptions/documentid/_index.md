@@ -1,14 +1,14 @@
 ---
-title: KmlOptions.DocumentId
-second_title: Aspose.GIS för .NET API Referens
-description: KmlOptions fast egendom. Används för att ange ID för roten Dokument node
+title: "KmlOptions.DocumentId"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlOptions-egenskap. Används för att ange id:t för rot-Document-noden"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.kml/kmloptions/documentid/
 ---
 ## KmlOptions.DocumentId property
 
-Används för att ange ID för roten "Dokument" node
+Används för att ange id för rot-'Document'-noden
 
 ```csharp
 public string DocumentId { get; set; }
@@ -17,7 +17,7 @@ public string DocumentId { get; set; }
 ### Se även
 
 * class [KmlOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

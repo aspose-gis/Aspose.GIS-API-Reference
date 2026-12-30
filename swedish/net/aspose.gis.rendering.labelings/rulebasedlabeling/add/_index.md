@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: Aspose.GIS för .NET API Referens
-description: RuleBasedLabeling metod. Lägger till nyttLabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RuleBasedLabeling-metod. Lägger till en ny LabelingRule"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-Lägger till nytt[`LabelingRule`](../../labelingrule/) .
+Lägger till en ny [`LabelingRule`](../../labelingrule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
@@ -16,16 +16,16 @@ public void Add(Func<Feature, bool> filter, Labeling labeling)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filter | Func`2 | Bestämmer när märkning ska tillämpas på en funktion. |
-| labeling | Labeling | Märkning att tillämpa på en funktion när*filter* returnerar sant. |
+| filter | Func`2 | Bestämmer när märkning ska tillämpas på ett objekt. |
+| märkning | Märkning | Märkning som ska tillämpas på ett objekt när *filter* returnerar true. |
 
 ### Se även
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,19 +39,19 @@ public void Add(LabelingRule rule)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rule | LabelingRule | Regel att lägga till. |
+| regel | LabelingRule | Regel att lägga till. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

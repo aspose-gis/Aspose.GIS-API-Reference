@@ -1,14 +1,14 @@
 ---
-title: Extent.Center
-second_title: Aspose.GIS för .NET API Referens
-description: Extent fast egendom. Mitten av omfattningen.
+title: "Extent.Center"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-egenskap. Centrum för området."
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/extent/center/
 ---
 ## Extent.Center property
 
-Mitten av omfattningen.
+Centrum för avgränsningen.
 
 ```csharp
 public IPoint Center { get; }
@@ -18,7 +18,7 @@ public IPoint Center { get; }
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence fast egendom. Hämtar rumsligt referenssystem för denna funktionssekvens.
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence-egenskap. Hämtar det rumsliga referenssystemet för denna funktionssekvens"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/featuressequence/spatialreferencesystem/
 ---
 ## FeaturesSequence.SpatialReferenceSystem property
 
-Hämtar rumsligt referenssystem för denna funktionssekvens.
+Hämtar det rumsliga referenssystemet för denna funktionssekvens.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Rumsligt referenssystem. Kan vara`null` om det är okänt.
+Rumsligt referenssystem. Kan vara `null` om det är okänt.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.LabelExpression
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Ger ett sätt att anpassa och formatera etiketttext. Om inställt åsidosätterLabelAttribute . AntingenLabelAttribute ellerLabelExpression måste ställas in innan rendering InvalidOperationException kastas annars.
+title: "SimpleLabeling.LabelExpression"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Tillhandahåller ett sätt att anpassa och formatera etiketttext. Om den är angiven åsidosätter den LabelAttribute. Antingen LabelAttribute eller LabelExpression måste vara angivna innan rendering, annars kastas InvalidOperationException."
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-Ger ett sätt att anpassa och formatera etiketttext. Om inställt, åsidosätter[`LabelAttribute`](../labelattribute/) . Antingen[`LabelAttribute`](../labelattribute/) eller`LabelExpression` måste ställas in innan rendering; InvalidOperationException kastas annars.
+Tillhandahåller ett sätt att anpassa och formatera etiketttext. Om den är angiven, åsidosätter den [`LabelAttribute`](../labelattribute/). Antingen [`LabelAttribute`](../labelattribute/) eller `LabelExpression` måste vara angivna innan rendering; annars kastas InvalidOperationException.
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }
@@ -18,7 +18,7 @@ public Func<Feature, string> LabelExpression { get; set; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

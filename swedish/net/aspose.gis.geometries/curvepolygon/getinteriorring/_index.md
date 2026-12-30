@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetInteriorRing
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon metod. Får den inre ringen genom dess index.
+title: "CurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon metod. Hämtar den inre ringen med dess index"
 type: docs
 weight: 140
 url: /sv/net/aspose.gis.geometries/curvepolygon/getinteriorring/
 ---
 ## CurvePolygon.GetInteriorRing method
 
-Får den inre ringen genom dess index.
+Hämtar den inre ringen efter dess index.
 
 ```csharp
 public ICurve GetInteriorRing(int index)
@@ -24,15 +24,15 @@ Den inre ringen.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Indexet ligger utanför intervallet. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
 
 ### Se även
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

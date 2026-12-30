@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Projection
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystem fast egendom. Projektion som applicerades påBase för att få denna SRS.
+title: "ProjectedSpatialReferenceSystem.Projection"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystem egenskap. Projection som tillämpades på Base för att få detta SRS"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-Projektion, som applicerades på[`Base`](../base/) för att få denna SRS.
+Projection som tillämpades på [`Base`](../base/) för att få detta SRS.
 
 ```csharp
 public abstract Projection Projection { get; }
@@ -18,7 +18,7 @@ public abstract Projection Projection { get; }
 
 * class [Projection](../../projection/)
 * class [ProjectedSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

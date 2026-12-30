@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.DateAsString
-second_title: Aspose.GIS för .NET API Referens
-description: GeoJsonOptions fast egendom. Om JSon datum/tid/datumtid ska exponeras som sträng.
+title: "GeoJsonOptions.DateAsString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoJsonOptions-egenskap. Anger om JSon datum/tid/datetime ska exponeras som sträng"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.geojson/geojsonoptions/dateasstring/
@@ -17,7 +17,7 @@ public bool DateAsString { get; set; }
 ### Se även
 
 * class [GeoJsonOptions](../)
-* namnutrymme [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

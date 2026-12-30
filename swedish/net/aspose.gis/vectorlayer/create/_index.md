@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Create
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Skapar lagret och öppnar det för att lägga till nya funktioner.
+title: "VectorLayer.Create"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer-metod. Skapar lagret och öppnar det för att lägga till nya features"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/vectorlayer/create/
@@ -16,28 +16,28 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
+| sökväg | String | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
 
 ### Returvärde
 
-Ett skrivskyddslager.
+Ett skrivskyddat lager.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
+| ArgumentNullException | Sökvägen är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att skriva funktionen till filen. |
-| IOException | Ett I/O-fel uppstod. |
+| [GisException](../../gisexception/) | Fel vid skrivning av objektet till filen. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,30 +51,30 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett skrivskyddslager.
+Ett skrivskyddat lager.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
+| ArgumentNullException | Sökvägen är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att skriva funktionen till filen. |
-| IOException | Ett I/O-fel uppstod. |
+| [GisException](../../gisexception/) | Fel vid skrivning av objektet till filen. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -88,29 +88,29 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
 
 ### Returvärde
 
-Ett skrivskyddslager.
+Ett skrivskyddat lager.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
+| ArgumentNullException | Sökvägen är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att skriva funktionen till filen. |
-| IOException | Ett I/O-fel uppstod. |
+| [GisException](../../gisexception/) | Fel vid skrivning av objektet till filen. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -124,22 +124,22 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett skrivskyddslager.
+Ett skrivskyddat lager.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
+| ArgumentNullException | Sökvägen är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att skriva funktionen till filen. |
-| IOException | Ett I/O-fel uppstod. |
+| [GisException](../../gisexception/) | Fel vid skrivning av objektet till filen. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
@@ -147,14 +147,14 @@ Ett skrivskyddslager.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, SpatialReferenceSystem) {#create_7}
 
-Skapar lagret och öppnar det för att läggas till.
+Skapar lagret och öppnar det för tillägg.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, 
@@ -163,36 +163,36 @@ public static VectorLayer Create(string path, FileDriver driver,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | String | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../).
+En instans av [`VectorLayer`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Rumsligt referenssystem stöds inte av drivrutinen. Använd[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Det rumsliga referenssystemet stöds inte av drivrutinen. Använd [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, SpatialReferenceSystem) {#create_3}
 
-Skapar lagret och öppnar det för att läggas till.
+Skapar lagret och öppnar det för tillägg.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, 
@@ -201,22 +201,22 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../).
+En instans av [`VectorLayer`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Rumsligt referenssystem stöds inte av drivrutinen. Använd[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Det rumsliga referenssystemet stöds inte av drivrutinen. Använd [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
 
 ### Se även
 
@@ -224,14 +224,14 @@ Ett exempel på[`VectorLayer`](../).
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_6}
 
-Skapar lagret och öppnar det för att läggas till.
+Skapar lagret och öppnar det för tillägg.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options, 
@@ -240,24 +240,24 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | String | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../).
+En instans av [`VectorLayer`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
+| ArgumentNullException | Sökvägen är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Rumsligt referenssystem stöds inte av drivrutinen. Använd[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Det rumsliga referenssystemet stöds inte av drivrutinen. Använd [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
 
 ### Se även
 
@@ -265,14 +265,14 @@ Ett exempel på[`VectorLayer`](../).
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_2}
 
-Skapar lagret och öppnar det för att läggas till.
+Skapar lagret och öppnar det för tillägg.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options, 
@@ -281,24 +281,24 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| driver | FileDriver | Drivrutin att använda. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| drivrutin | FileDriver | Drivrutin att använda. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../).
+En instans av [`VectorLayer`](../).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
+| ArgumentNullException | Sökvägen är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Rumsligt referenssystem stöds inte av drivrutinen. Använd[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Det rumsliga referenssystemet stöds inte av drivrutinen. Använd [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) för att kontrollera om det rumsliga referenssystemet stöds. |
 
 ### Se även
 
@@ -307,7 +307,7 @@ Ett exempel på[`VectorLayer`](../).
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

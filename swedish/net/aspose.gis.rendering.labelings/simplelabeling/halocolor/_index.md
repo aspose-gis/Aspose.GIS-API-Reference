@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.HaloColor
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Färg på gloria strecken runt text.
+title: "SimpleLabeling.HaloColor"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Färg på halo-strecket runt texten"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/halocolor/
 ---
 ## SimpleLabeling.HaloColor property
 
-Färg på gloria (strecken) runt text.
+Färgen på halo (kontur) runt texten.
 
 ```csharp
 public Color HaloColor { get; set; }
@@ -17,7 +17,7 @@ public Color HaloColor { get; set; }
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: WebTile.CellX
-second_title: Aspose.GIS för .NET API Referens
-description: WebTile fast egendom. Xkolumnen av en bricka.
+title: "WebTile.CellX"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "WebTile egenskap. XColumn för en tile"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.raster.web/webtile/cellx/
 ---
 ## WebTile.CellX property
 
-X-kolumnen av en bricka.
+X-kolumnen för en tile.
 
 ```csharp
 public abstract int CellX { get; }
@@ -17,7 +17,7 @@ public abstract int CellX { get; }
 ### Se även
 
 * class [WebTile](../)
-* namnutrymme [Aspose.Gis.Raster.Web](../../webtile/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

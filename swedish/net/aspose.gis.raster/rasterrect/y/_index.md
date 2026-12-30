@@ -1,14 +1,14 @@
 ---
-title: RasterRect.Y
-second_title: Aspose.GIS för .NET API Referens
-description: RasterRect fast egendom. Får startrad ykoordinat.
+title: "RasterRect.Y"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterRect egenskap. Hämtar startradens y-koordinat"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.raster/rasterrect/y/
 ---
 ## RasterRect.Y property
 
-Får startrad (y-koordinat).
+Hämtar startrad (y-koordinat).
 
 ```csharp
 public int Y { get; }
@@ -17,7 +17,7 @@ public int Y { get; }
 ### Se även
 
 * class [RasterRect](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterrect/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

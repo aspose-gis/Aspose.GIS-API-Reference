@@ -1,27 +1,27 @@
 ---
-title: KmlDriver.CanCreateDatasets
-second_title: Aspose.GIS för .NET API Referens
-description: KmlDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+title: "KmlDriver.CanCreateDatasets"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlDriver egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.kml/kmldriver/cancreatedatasets/
 ---
 ## KmlDriver.CanCreateDatasets property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa datauppsättningar; annat,`false` .
+`true`, om denna drivrutin kan skapa dataset; annars, `false`.
 
 ### Se även
 
 * class [KmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.ShapeType
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleMarker fast egendom. Anger formen på markören.
+title: "SimpleMarker.ShapeType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleMarker egenskap. Anger markörens form"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.rendering.symbolizers/simplemarker/shapetype/
 ---
 ## SimpleMarker.ShapeType property
 
-Anger formen på markören.
+Anger markörens form.
 
 ```csharp
 public MarkerShapeType ShapeType { get; set; }
@@ -18,7 +18,7 @@ public MarkerShapeType ShapeType { get; set; }
 
 * enum [MarkerShapeType](../../markershapetype/)
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Geometry.GetCentroid
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Beräknar tyngdpunkten för denna geometri.
+title: "Geometry.GetCentroid"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-metod. Beräknar centroiden för denna geometri"
 type: docs
 weight: 220
 url: /sv/net/aspose.gis.geometries/geometry/getcentroid/
 ---
 ## Geometry.GetCentroid method
 
-Beräknar tyngdpunkten för denna geometri.
+Beräknar centroiden för denna geometri.
 
 ```csharp
 public IPoint GetCentroid()
@@ -16,13 +16,13 @@ public IPoint GetCentroid()
 
 ### Returvärde
 
-Centroiden för denna geometri. Om denna geometri är tom returneras en tom punkt. Tyngdpunkten är lika med tyngdpunkten för de högsta dimensionsgeometrierna i denna geometri (t.ex. om både punkter och linjer ingår i geometrin, bidrar endast linjer till tyngdpunkten).
+Centroiden för denna geometri. Om denna geometri är tom returneras en tom punkt. Centroiden är lika med centroiden för de högsta dimensionsgeometrierna i denna geometri (t.ex. om både punkter och linjer finns i geometrin, bidrar endast linjer till centroiden).
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

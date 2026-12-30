@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.YAxis
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystemParameters fast egendom. Axel som beskriver Y vertikal dimension. Standard för axel med nordlig riktning.
+title: "ProjectedSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystemParameters egenskap. Axel som beskriver Y:s vertikala dimension. Standard är en axel med norriktning."
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.YAxis property
 
-Axel som beskriver Y (vertikal) dimension. Standard för axel med nordlig riktning.
+Axel som beskriver Y‑dimensionen (vertikal). Standard är en axel med nordlig riktning.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis YAxis { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Kastas från ställaren om axelriktningen inte är detNorth ellerSouth . |
+| ArgumentException | Kastas från settern om axelns riktning inte är Nord eller Syd. |
 
 ### Se även
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

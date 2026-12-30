@@ -1,14 +1,14 @@
 ---
-title: LabelPlacement.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: LabelPlacement metod. Klonar denna instans.
+title: "LabelPlacement.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LabelPlacement-metod. Klonar detta objekt."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.labelings/labelplacement/clone/
 ---
 ## LabelPlacement.Clone method
 
-Klonar denna instans.
+Klonar detta objekt.
 
 ```csharp
 public abstract LabelPlacement Clone()
@@ -21,7 +21,7 @@ En klon av denna instans.
 ### Se även
 
 * class [LabelPlacement](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Extent.GrowY
-second_title: Aspose.GIS för .NET API Referens
-description: Extent metod. Växer denna utsträckning längs Yaxeln så att den inkluderar det angivna värdet.
+title: "Extent.GrowY"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-metod. Utökar detta omfång längs Y-axeln så att det inkluderar det angivna värdet"
 type: docs
 weight: 180
 url: /sv/net/aspose.gis/extent/growy/
 ---
 ## Extent.GrowY method
 
-Växer denna utsträckning längs Y-axeln så att den inkluderar det angivna värdet.
+Utökar denna utbredning längs Y-axeln så att den inkluderar det angivna värdet.
 
 ```csharp
 public void GrowY(double value)
@@ -16,12 +16,12 @@ public void GrowY(double value)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| value | Double | Värde att inkludera. |
+| värde | Double | Värde att inkludera. |
 
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

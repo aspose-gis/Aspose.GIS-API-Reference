@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MScale
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbCoordinatePrecisionGrid fast egendom. Hämtar eller ställer in skalan för Mkoordinaten. Om inställt pånull standarden används.
+title: "FileGdbCoordinatePrecisionGrid.MScale"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbCoordinatePrecisionGrid egenskap. Hämtar eller anger skalan för M-koordinaten. Om den är null används standardvärdet."
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-Hämtar eller ställer in skalan för M-koordinaten. Om inställt på`null` standarden används.
+Hämtar eller anger skalan för M-koordinaten. Om den är satt till `null` används standardvärdet.
 
 ```csharp
 public double? MScale { get; set; }
@@ -16,18 +16,18 @@ public double? MScale { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är inte positivt. |
 
-### Anmärkningar
+## Anmärkningar
 
-Standardvärdet är`Mskala = 1 / MTolerans * 10` .
+Standardvärdet är `MScale = 1 / MTolerance * 10`.
 
 ### Se även
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.Width
-second_title: Aspose.GIS för .NET API Referens
-description: RasterCellSize fast egendom. Beräkna pixelbredden.
+title: "RasterCellSize.Width"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterCellSize egenskap. Beräkna pixelbredden"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.raster/rastercellsize/width/
@@ -17,7 +17,7 @@ public double Width { get; }
 ### Se även
 
 * class [RasterCellSize](../)
-* namnutrymme [Aspose.Gis.Raster](../../rastercellsize/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

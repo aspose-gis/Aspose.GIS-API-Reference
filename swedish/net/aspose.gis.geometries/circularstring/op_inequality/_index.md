@@ -1,7 +1,7 @@
 ---
-title: CircularString.op_Inequality
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString metod. Implementerar operatorn .
+title: "CircularString.op_Inequality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString metod. Implementerar operatorn"
 type: docs
 weight: 210
 url: /sv/net/aspose.gis.geometries/circularstring/op_inequality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

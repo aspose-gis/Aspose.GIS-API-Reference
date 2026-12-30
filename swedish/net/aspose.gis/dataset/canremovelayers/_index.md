@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Aspose.GIS för .NET API Referens
-description: Dataset fast egendom. Får ett värde som indikerar om denna datauppsättning kan ta bort vektorlager.
+title: "Dataset.CanRemoveLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Dataset-egenskap. Hämtar ett värde som indikerar om detta dataset kan ta bort vektorlager"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/dataset/canremovelayers/
 ---
 ## Dataset.CanRemoveLayers property
 
-Får ett värde som indikerar om denna datauppsättning kan ta bort vektorlager.
+Hämtar ett värde som indikerar om detta dataset kan ta bort vektorlager.
 
 ```csharp
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om denna datauppsättning kan ta bort vektorlager; annat,`false` .
+`true`, om detta dataset kan ta bort vektorlager; annars, `false`.
 
 ### Se även
 
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

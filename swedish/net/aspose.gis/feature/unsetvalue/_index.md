@@ -1,14 +1,14 @@
 ---
-title: Feature.UnsetValue
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Tar bort attributvärdet från denna funktion.
+title: "Feature.UnsetValue"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature-metod. Tar bort attributvärdet från denna feature"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis/feature/unsetvalue/
 ---
 ## Feature.UnsetValue method
 
-Tar bort attributvärdet från denna funktion.
+Tar bort attributvärdet från detta objekt.
 
 ```csharp
 public void UnsetValue(string attributeName)
@@ -16,21 +16,21 @@ public void UnsetValue(string attributeName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attributeName | String | Namn på attributet. |
+| attributeName | String | Namnet på attributet. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidOperationException | Värdet för detta attribut kan inte återställas. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
-| ArgumentNullException | Attributnamnet är`null`. |
+| InvalidOperationException | Värdet för detta attribut kan inte tas bort. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
+| ArgumentNullException | Attributnamnet är `null`. |
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

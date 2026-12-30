@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem fast egendom. Returnerar nollmeridianen för denna SRS.
+title: "SpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-egenskap. Returnerar primärmeridianen för detta SRS."
 type: docs
 weight: 160
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
 ---
 ## SpatialReferenceSystem.PrimeMeridian property
 
-Returnerar nollmeridianen för denna SRS.
+Returnerar primärmeridianen för detta SRS.
 
 ```csharp
 public abstract PrimeMeridian PrimeMeridian { get; }
@@ -16,15 +16,15 @@ public abstract PrimeMeridian PrimeMeridian { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | Denna SRS har inte nollmeridian.[`HasPrimeMeridian`](../hasprimemeridian/) |
+| InvalidOperationException | Detta SRS har ingen primärmeridian. [`HasPrimeMeridian`](../hasprimemeridian/) |
 
 ### Se även
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

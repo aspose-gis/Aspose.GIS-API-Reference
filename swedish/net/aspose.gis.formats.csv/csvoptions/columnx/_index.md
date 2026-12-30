@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnX
-second_title: Aspose.GIS för .NET API Referens
-description: CsvOptions fast egendom. Hämtar eller ställer in ett namn på kolumn innehåller Xkoordinatvärde. Standard ärnull .
+title: "CsvOptions.ColumnX"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvOptions-egenskap. Hämtar eller anger ett namn på kolumn som innehåller X‑koordinatvärdet. Standard är null."
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.csv/csvoptions/columnx/
 ---
 ## CsvOptions.ColumnX property
 
-Hämtar eller ställer in ett namn på kolumn innehåller X-koordinatvärde. Standard är`null` .
+Hämtar eller anger ett namn på kolumn som innehåller X-koordinatvärde. Standard är `null`.
 
 ```csharp
 public string ColumnX { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Om kolumnvärdet är`null` eller`empty string` en punktgeometri kommer inte att skapas.
+Om kolumnvärdet är `null` eller `tom sträng` kommer en Point‑geometri inte att skapas.
 
 ### Se även
 
 * class [CsvOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

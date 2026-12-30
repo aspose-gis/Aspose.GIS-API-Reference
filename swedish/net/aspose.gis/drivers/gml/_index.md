@@ -1,9 +1,9 @@
 ---
-title: Drivers.Gml
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för GMLformatet.
+title: "Drivers.Gml"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för GML-formatet"
 type: docs
-weight: 80
+weight: 100
 url: /sv/net/aspose.gis/drivers/gml/
 ---
 ## Drivers.Gml property
@@ -18,7 +18,7 @@ public static GmlDriver Gml { get; }
 
 * class [GmlDriver](../../../aspose.gis.formats.gml/gmldriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

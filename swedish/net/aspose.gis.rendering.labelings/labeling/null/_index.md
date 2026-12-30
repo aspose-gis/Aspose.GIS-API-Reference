@@ -1,14 +1,14 @@
 ---
-title: Labeling.Null
-second_title: Aspose.GIS för .NET API Referens
-description: Labeling fast egendom. Får en instans avNullLabeling .
+title: "Labeling.Null"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Labeling-egenskap. Hämtar en instans av NullLabeling"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-Får en instans av[`NullLabeling`](../../nulllabeling/) .
+Hämtar en instans av [`NullLabeling`](../../nulllabeling/).
 
 ```csharp
 public static NullLabeling Null { get; }
@@ -18,7 +18,7 @@ public static NullLabeling Null { get; }
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IGeometry.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Får en redigerbar kopia av denna geometri.
+title: "IGeometry.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 340
 url: /sv/net/aspose.gis.geometries/igeometry/toeditable/
 ---
 ## ToEditable() {#toeditable}
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public Geometry ToEditable()
@@ -22,14 +22,14 @@ En redigerbar kopia av denna geometri.
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToEditable&lt;T&gt;() {#toeditable_1}
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public T ToEditable<T>()
@@ -38,7 +38,7 @@ public T ToEditable<T>()
 
 | Parameter | Beskrivning |
 | --- | --- |
-| T | Typ av geometri som ska hämtas. Måste vara en arvtagare till[`Geometry`](../../geometry/) class. |
+| T | Typ av geometri att hämta. Måste vara en arvtagare av klassen [`Geometry`](../../geometry/). |
 
 ### Returvärde
 
@@ -46,15 +46,15 @@ En redigerbar kopia av denna geometri.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidCastException | Det går inte att casta en redigerbar kopia av denna geometri till typ*T* . |
+| InvalidCastException | Kunde inte kasta en redigerbar kopia av denna geometri till typen *T*. |
 
 ### Se även
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

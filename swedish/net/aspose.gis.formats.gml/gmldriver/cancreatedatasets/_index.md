@@ -1,27 +1,27 @@
 ---
-title: GmlDriver.CanCreateDatasets
-second_title: Aspose.GIS för .NET API Referens
-description: GmlDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+title: "GmlDriver.CanCreateDatasets"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GmlDriver‑egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.gml/gmldriver/cancreatedatasets/
 ---
 ## GmlDriver.CanCreateDatasets property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa datauppsättningar; annat,`false` .
+`true`, om denna drivrutin kan skapa dataset; annars, `false`.
 
 ### Se även
 
 * class [GmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

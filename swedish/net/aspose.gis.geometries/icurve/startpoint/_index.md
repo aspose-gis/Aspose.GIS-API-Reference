@@ -1,14 +1,14 @@
 ---
-title: ICurve.StartPoint
-second_title: Aspose.GIS för .NET API Referens
-description: ICurve fast egendom. Returnerar en kopia av startpunkten för kurvan.
+title: "ICurve.StartPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ICurve egenskap. Returnerar en kopia av kurvans startpunkt"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/icurve/startpoint/
 ---
 ## ICurve.StartPoint property
 
-Returnerar en kopia av startpunkten för kurvan.
+Returnerar en kopia av kurvans startpunkt.
 
 ```csharp
 public IPoint StartPoint { get; }
@@ -16,7 +16,7 @@ public IPoint StartPoint { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Geometrin är tom. |
 
@@ -24,7 +24,7 @@ public IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../icurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

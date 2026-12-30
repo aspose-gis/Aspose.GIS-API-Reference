@@ -1,14 +1,14 @@
 ---
-title: ILinearRing.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: ILinearRing metod. Får en redigerbar kopia av denna geometri.
+title: "ILinearRing.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ILinearRing metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/ilinearring/toeditable/
 ---
 ## ILinearRing.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public LinearRing ToEditable()
@@ -22,7 +22,7 @@ En redigerbar kopia av denna geometri.
 
 * class [LinearRing](../../linearring/)
 * interface [ILinearRing](../)
-* namnutrymme [Aspose.Gis.Geometries](../../ilinearring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Drivers.Gpx
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för GPXformatet.
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för GPX-formatet"
 type: docs
-weight: 90
+weight: 110
 url: /sv/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
@@ -18,7 +18,7 @@ public static GpxDriver Gpx { get; }
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

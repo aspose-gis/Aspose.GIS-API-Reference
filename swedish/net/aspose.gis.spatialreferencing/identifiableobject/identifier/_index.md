@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Identifier
-second_title: Aspose.GIS för .NET API Referens
-description: IdentifiableObject fast egendom. Identifierare för detta identifierbara objekt.
+title: "IdentifiableObject.Identifier"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IdentifiableObject-egenskap. Identifierare för detta identifierbara objekt"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/identifiableobject/identifier/
@@ -18,7 +18,7 @@ public Identifier Identifier { get; }
 
 * class [Identifier](../../identifier/)
 * class [IdentifiableObject](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

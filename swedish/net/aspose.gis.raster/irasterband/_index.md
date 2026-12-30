@@ -1,9 +1,9 @@
 ---
-title: Interface IRasterBand
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Raster.IRasterBand gränssnitt. Innehåller metadata om ett rasterband.
+title: "Gränssnitt IRasterBand"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Raster.IRasterBand-gränssnitt. Innehåller metadata om ett rasterband"
 type: docs
-weight: 1330
+weight: 3770
 url: /sv/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
@@ -16,13 +16,13 @@ public interface IRasterBand
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | Får typ av värden lagrade i varje cell. |
+| [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | Hämtar typen av värden som lagras i varje cell. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

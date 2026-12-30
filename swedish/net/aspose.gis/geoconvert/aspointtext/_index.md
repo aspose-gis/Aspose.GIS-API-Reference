@@ -1,7 +1,7 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Aspose.GIS för .NET API Referens
-description: GeoConvert metod. Returnerar den beräknade positionen som en sträng i det angivna formatet.
+title: "GeoConvert.AsPointText"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoConvert metod. Returnerar den beräknade positionen som en sträng i det angivna formatet."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/geoconvert/aspointtext/
@@ -16,20 +16,20 @@ public static string AsPointText(double latitude, double longitude, PointFormats
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| latitude | Double | Positionera latitud. |
-| longitude | Double | Position longitud. |
-| format | PointFormats | Resultatets format. |
+| latitude | Double | Position latitud. |
+| longitud | Double | Position longitud. |
+| format | PointFormats | Format på resultatet. |
 
 ### Returvärde
 
-Placera som sträng.
+Position som sträng.
 
 ### Se även
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* namnutrymme [Aspose.Gis](../../geoconvert/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,19 +43,19 @@ public static string AsPointText(IPoint point, PointFormats format)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | IPoint | IPoint-objekt. |
-| format | PointFormats | Resultatets format. |
+| punkt | IPoint | IPoint‑objekt. |
+| format | PointFormats | Format på resultatet. |
 
 ### Returvärde
 
-Placera som sträng.
+Position som sträng.
 
 ### Se även
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* namnutrymme [Aspose.Gis](../../geoconvert/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

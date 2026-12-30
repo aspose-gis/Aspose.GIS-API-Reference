@@ -1,14 +1,14 @@
 ---
-title: Class MapLayersGenerator
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator klass. Kartlagergenerator
+title: "Klass MapLayersGenerator"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator klass. Generator för kartlager"
 type: docs
-weight: 820
+weight: 2580
 url: /sv/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ---
 ## MapLayersGenerator class
 
-Kartlagergenerator
+Generator för kartlager
 
 ```csharp
 public class MapLayersGenerator
@@ -16,19 +16,20 @@ public class MapLayersGenerator
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [MapLayersGenerator](maplayersgenerator/)() | Default_Constructor |
+| [MapLayersGenerator](maplayersgenerator/)() | Standardkonstruktören. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Producera karta. |
+| static [GetListOfLayers](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/)(MapGeneratorOptions) | Hämta lista över lager: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Skapa karta. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

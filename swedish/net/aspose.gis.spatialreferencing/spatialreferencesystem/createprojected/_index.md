@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateProjected
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Skapa projicerad SRS från anpassade parametrar.
+title: "SpatialReferenceSystem.CreateProjected"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Skapa projicerat SRS från anpassade parametrar"
 type: docs
 weight: 380
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
@@ -17,18 +17,18 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| parameters | ProjectedSpatialReferenceSystemParameters | Parametrar att skapa från. |
-| identifier | Identifier | Identifierare, som kommer att kopplas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS-parametrar. Det är upp till dig att säkerställa överensstämmelse mellan identifierare och SRS-parametrar. |
+| parametrar | ProjectedSpatialReferenceSystemParameters | Parametrar att skapa från. |
+| identifierare | Identifierare | Identifierare som kommer att bifogas till SRS. Att bifoga en Identifierare kommer inte att ändra andra SRS‑parametrar. Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 ### Returvärde
 
-Ny projicerad SRS.
+Nytt projicerat SRS.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | Bas SRS i parametrar är`null` . Projektionsmetod i parametrar är`null` . |
+| InvalidOperationException | Bas-SRS i parametrar är `null`. Projektionmetod i parametrar är `null`. |
 
 ### Se även
 
@@ -36,7 +36,7 @@ Ny projicerad SRS.
 * class [ProjectedSpatialReferenceSystemParameters](../../projectedspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

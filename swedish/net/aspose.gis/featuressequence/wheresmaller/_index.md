@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Väljer funktioner med ett attributvärde som är mindre än det angivna värdet.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence method. Väljer funktioner med attributvärde mindre än det angivna värdet"
 type: docs
-weight: 150
+weight: 160
 url: /sv/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
 
-Väljer funktioner med ett attributvärde som är mindre än det angivna värdet.
+Väljer objekt med attributvärde mindre än det angivna värdet.
 
 ```csharp
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 
 | Parameter | Beskrivning |
 | --- | --- |
-| T | Typ av värde att jämföra mot. |
-| attributeName | Attribut att filtrera efter. |
-| value | Värde att jämföra mot. |
+| T | Typ av värde att jämföra med. |
+| attributeName | Attribut att filtrera på. |
+| värde | Värde att jämföra med. |
 
 ### Returvärde
 
-Funktioner med ett attributvärde som är mindre än det angivna värdet.
+Funktioner med attributvärde mindre än det angivna värdet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Inget attribut med ett sådant namn finns i denna funktionssekvens. |
+| ArgumentException | Inget attribut med sådant namn finns i denna features-sekvens. |
 
 ### Se även
 
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

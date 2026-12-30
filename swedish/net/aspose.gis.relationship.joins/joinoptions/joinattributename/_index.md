@@ -1,14 +1,14 @@
 ---
-title: JoinOptions.JoinAttributeName
-second_title: Aspose.GIS för .NET API Referens
-description: JoinOptions fast egendom. Anger ett attributnamn för det sammanfogade lagret som värdet ska användas iConditionComparer.
+title: "JoinOptions.JoinAttributeName"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "JoinOptions-egenskap. Anger ett attributnamn för det sammanslagna lagret vars värde kommer att användas i ConditionComparer."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.relationship.joins/joinoptions/joinattributename/
 ---
 ## JoinOptions.JoinAttributeName property
 
-Anger ett attributnamn för det sammanfogade lagret som värdet ska användas i[`ConditionComparer`](../conditioncomparer/).
+Anger ett attributnamn för det sammanslagna lagret vars värde kommer att användas i [`ConditionComparer`](../conditioncomparer/).
 
 ```csharp
 public string JoinAttributeName { get; set; }
@@ -17,7 +17,7 @@ public string JoinAttributeName { get; set; }
 ### Se även
 
 * class [JoinOptions](../)
-* namnutrymme [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

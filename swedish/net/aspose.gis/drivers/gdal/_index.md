@@ -1,9 +1,9 @@
 ---
-title: Drivers.GDAL
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för GDALformatet.
+title: "Drivers.GDAL"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för GDAL-format"
 type: docs
-weight: 50
+weight: 60
 url: /sv/net/aspose.gis/drivers/gdal/
 ---
 ## Drivers.GDAL property
@@ -18,7 +18,7 @@ public static GdalDriver GDAL { get; }
 
 * class [GdalDriver](../../../aspose.gis.formats.gdal/gdaldriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

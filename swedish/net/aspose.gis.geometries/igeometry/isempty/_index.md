@@ -1,27 +1,27 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry fast egendom. Får ett värde som indikerar om denna instans är tom representerar den tomma punktuppsättningen.
+title: "IGeometry.IsEmpty"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-egenskap. Hämtar ett värde som indikerar om detta objekt är tomt och representerar den tomma punktmängden"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.geometries/igeometry/isempty/
 ---
 ## IGeometry.IsEmpty property
 
-Får ett värde som indikerar om denna instans är tom (representerar den tomma punktuppsättningen).
+Hämtar ett värde som indikerar om detta objekt är tomt (representerar den tomma punktmängden).
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans är tom; annat,`false` .
+`true` om denna instans är tom; annars `false`.
 
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: Enum GeometryDimension
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.GeometryDimension uppräkning. Topologisk dimension av enGeometry .
+title: "Enum GeometryDimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.GeometryDimension‑enum. Topologisk dimension för en Geometry"
 type: docs
-weight: 940
+weight: 2720
 url: /sv/net/aspose.gis.geometries/geometrydimension/
 ---
 ## GeometryDimension enumeration
 
-Topologisk dimension av en[`Geometry`](../geometry/) .
+Topologisk dimension för en [`Geometry`](../geometry/).
 
 ```csharp
 public enum GeometryDimension
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
 | Point | `0` | 0-dimensionell (en punkt). |
 | Line | `1` | 1-dimensionell (en linje). |
@@ -24,7 +24,7 @@ public enum GeometryDimension
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

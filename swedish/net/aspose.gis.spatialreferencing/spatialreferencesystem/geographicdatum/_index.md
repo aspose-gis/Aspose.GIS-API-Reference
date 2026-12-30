@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem fast egendom. Returnerar geografiskt datum för denna SRS.
+title: "SpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem egenskap. Returnerar geografiskt datum för detta SRS"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/
 ---
 ## SpatialReferenceSystem.GeographicDatum property
 
-Returnerar geografiskt datum för denna SRS.
+Returnerar geografisk datum för detta SRS.
 
 ```csharp
 public abstract GeographicDatum GeographicDatum { get; }
@@ -16,15 +16,15 @@ public abstract GeographicDatum GeographicDatum { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | Denna SRS har inget geografiskt datum.[`HasGeographicDatum`](../hasgeographicdatum/) |
+| InvalidOperationException | Detta SRS har inte geografiskt datum. [`HasGeographicDatum`](../hasgeographicdatum/) |
 
 ### Se även
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

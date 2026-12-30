@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicSpatialReferenceSystemParameters fast egendom. Primmeridianen för denna SRS. Standard ärGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicSpatialReferenceSystemParameters-egenskap. Primär meridian för detta SRS. Standard är Greenwich"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-Primmeridianen för denna SRS. Standard är[`Greenwich`](../../primemeridian/greenwich/) .
+Primärmeridian för detta SRS. Standard är [`Greenwich`](../../primemeridian/greenwich/).
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
@@ -18,7 +18,7 @@ public PrimeMeridian PrimeMeridian { get; set; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

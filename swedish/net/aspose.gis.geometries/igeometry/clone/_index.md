@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Klonar den här instansen.
+title: "IGeometry.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Klonar detta objekt"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.geometries/igeometry/clone/
 ---
 ## IGeometry.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

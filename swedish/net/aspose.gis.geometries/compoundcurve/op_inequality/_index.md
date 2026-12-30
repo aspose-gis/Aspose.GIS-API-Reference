@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.op_Inequality
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundCurve metod. Implementerar operatorn .
+title: "CompoundCurve.op_Inequality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundCurve-metod. Implementerar operatorn"
 type: docs
 weight: 210
 url: /sv/net/aspose.gis.geometries/compoundcurve/op_inequality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [CompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../compoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

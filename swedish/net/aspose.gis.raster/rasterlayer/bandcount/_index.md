@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.BandCount
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer fast egendom. Hämtar antalet band i rasterlagret.
+title: "RasterLayer.BandCount"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer egenskap. Hämtar antalet band i rasterlagret."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.raster/rasterlayer/bandcount/
@@ -14,14 +14,14 @@ Hämtar antalet band i rasterlagret.
 public abstract int BandCount { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Ett enkelbandsraster returnerar alltid '1'-värdet.
+Enkelbåndsraster returnerar alltid värdet '1'.
 
 ### Se även
 
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

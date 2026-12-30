@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Aspose.GIS för .NET API Referens
-description: Ellipsoid metod. Bestämmer om två ellipsoider är ekvivalenta. Om ellipsoid A är ekvivalent med ellipsoid B så har de samma semistoraxel och invers avplattning.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Ellipsoid-metod. Bestämmer om två ellipsoider är ekvivalenta. Om ellipsoid A är ekvivalent med ellipsoid B har de samma halvstoraxel och omvänd plattning"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-Bestämmer om två ellipsoider är ekvivalenta. Om ellipsoid A är ekvivalent med ellipsoid B, så har de samma semi-storaxel och invers avplattning.
+Bestämmer om två ellipsoider är ekvivalenta. Om ellipsoid A är ekvivalent med ellipsoid B, har de samma semimajoraxel och invers plattning.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
@@ -21,19 +21,19 @@ public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 
 ### Returvärde
 
-bool-värde, som indikerar om två ellipsoider är ekvivalenta.
+bool-värde som indikerar om två ellipsoider är ekvivalenta.
 
 ### Se även
 
 * class [Ellipsoid](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-Bestämmer om två ellipsoider är ekvivalenta. Om ellipsoid A är ekvivalent med ellipsoid B, så har de samma semi-storaxel och invers avplattning.
+Bestämmer om två ellipsoider är ekvivalenta. Om ellipsoid A är ekvivalent med ellipsoid B, har de samma semimajoraxel och invers plattning.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
@@ -41,16 +41,16 @@ public bool IsEquivalent(Ellipsoid other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | Ellipsoid | Annan ellipsoid. |
+| annan | Ellipsoid | Annan ellipsoid. |
 
 ### Returvärde
 
-bool-värde, som indikerar om två ellipsoider är ekvivalenta.
+bool-värde som indikerar om två ellipsoider är ekvivalenta.
 
 ### Se även
 
 * class [Ellipsoid](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

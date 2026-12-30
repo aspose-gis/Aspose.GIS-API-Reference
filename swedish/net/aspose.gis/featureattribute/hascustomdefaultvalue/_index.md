@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute fast egendom. Får ett värde som anger om det fördefinierade standardvärdet för detta attribut åsidosattes med ett anpassat värde.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute egenskap. Hämtar ett värde som indikerar om det fördefinierade standardvärdet för detta attribut har överskrivits med ett anpassat värde"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Får ett värde som anger om det fördefinierade standardvärdet för detta attribut åsidosattes med ett anpassat värde.
+Hämtar ett värde som indikerar om det fördefinierade standardvärdet för detta attribut har åsidosatts med ett anpassat värde.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`Sann` om den här instansen har ett anpassat standardvärde; annat,`falsk` .
+`true` om den här instansen har ett anpassat standardvärde; annars `false`.
 
-### Anmärkningar
+## Anmärkningar
 
-Om inteObject) kallades, värde av denna fastighet är`falsk` .
+Om inte Object) anropades, är värdet för den här egenskapen `false`.
 
 ### Se även
 
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

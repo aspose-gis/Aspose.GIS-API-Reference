@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: LineLabelPlacement metod. Klonar den här instansen.
+title: "LineLabelPlacement.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineLabelPlacement-metod. Klonar denna instans"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.labelings/linelabelplacement/clone/
 ---
 ## LineLabelPlacement.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override LabelPlacement Clone()
@@ -22,7 +22,7 @@ En klon av denna instans.
 
 * class [LabelPlacement](../../labelplacement/)
 * class [LineLabelPlacement](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

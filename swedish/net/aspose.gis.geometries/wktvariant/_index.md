@@ -1,30 +1,30 @@
 ---
-title: Enum WktVariant
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.WktVariant uppräkning. Varianten av välkänd text
+title: "Enum WktVariant"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.WktVariant enum. Varianten av WellKnown Text"
 type: docs
-weight: 1230
+weight: 3010
 url: /sv/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-Varianten av välkänd text
+Varianten av Well-Known Text
 
 ```csharp
 public enum WktVariant
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Välkänd text kompatibel med specifikationen Simple Feature Access, version 1.1. |
-| Iso | `1` | Välkänd text kompatibel med ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" and Specifikation för enkel funktionstillgång, version 1.2. |
-| ExtendedPostGis | `2` | Utökad välkänd textvariant designad av PostGIS som exporterar Spatial Reference System-identifierare (EPSG-kod). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Text som följer Simple Feature Access-specifikationen, version 1.1. |
+| Iso | `1` | Well-Known Text som följer ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" och Simple Feature Access-specifikationen, version 1.2. |
+| ExtendedPostGis | `2` | Utökad Well-Known Text-variant designad av PostGIS som exporterar identifierare för Spatial Reference System (EPSG-kod). |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

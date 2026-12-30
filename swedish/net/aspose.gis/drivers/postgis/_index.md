@@ -1,9 +1,9 @@
 ---
-title: Drivers.PostGis
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för PostGISdatabasen.
+title: "Drivers.PostGis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för PostGIS-databasen"
 type: docs
-weight: 150
+weight: 200
 url: /sv/net/aspose.gis/drivers/postgis/
 ---
 ## Drivers.PostGis property
@@ -18,7 +18,7 @@ public static PostGisDriver PostGis { get; }
 
 * class [PostGisDriver](../../../aspose.gis.formats.postgis/postgisdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

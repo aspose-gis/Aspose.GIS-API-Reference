@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Får den funktion som ligger närmast den angivna koordinaten.
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer-metod. Hämtar den närmaste feature till den angivna koordinaten"
 type: docs
-weight: 150
+weight: 170
 url: /sv/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Får den funktion som ligger närmast den angivna koordinaten.
+Hämtar det närmaste objektet till den angivna koordinaten.
 
 ```csharp
 public Feature NearestTo(double x, double y)
@@ -21,20 +21,20 @@ public Feature NearestTo(double x, double y)
 
 ### Returvärde
 
-Funktionen närmast den angivna koordinaten.
+Den närmaste feature till den angivna koordinaten.
 
 ### Se även
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Får den funktion som ligger närmast den angivna punkten.
+Hämtar det närmaste objektet till den angivna punkten.
 
 ```csharp
 public Feature NearestTo(IPoint point)
@@ -42,25 +42,25 @@ public Feature NearestTo(IPoint point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | IPoint | Punkten. |
+| punkt | IPoint | Punkten. |
 
 ### Returvärde
 
-Det särdrag som ligger närmast den angivna punkten.
+Den närmaste feature till den angivna punkten.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Poängen är`null`. |
-| ArgumentException | Punkten är tom eller inte giltig. |
+| ArgumentNullException | Punkt är `null`. |
+| ArgumentException | Punkt är tom eller ogiltig. |
 
 ### Se även
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

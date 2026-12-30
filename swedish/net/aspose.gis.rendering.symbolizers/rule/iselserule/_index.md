@@ -1,27 +1,27 @@
 ---
-title: Rule.IsElseRule
-second_title: Aspose.GIS för .NET API Referens
-description: Rule fast egendom. Får ett värde som indikerar om denna regel är annan regel.
+title: "Rule.IsElseRule"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Rule egenskap. Hämtar ett värde som indikerar om denna regel är elserule"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.symbolizers/rule/iselserule/
 ---
 ## Rule.IsElseRule property
 
-Får ett värde som indikerar om denna regel är "annan regel".
+Hämtar ett värde som indikerar om denna regel är "else-rule".
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-"Annas regel" tillämpar symboliserare på en funktion om egenskapen inte matchar någon filterregel.
+\"Else-rule\" tillämpar symbolizer på en feature om feature inte matchar någon filterregel.
 
 ### Se även
 
 * class [Rule](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

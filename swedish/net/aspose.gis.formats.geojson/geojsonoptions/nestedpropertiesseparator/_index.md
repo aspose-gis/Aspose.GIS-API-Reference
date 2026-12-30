@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS för .NET API Referens
-description: GeoJsonOptions fast egendom. Hämtar eller ställer in en sträng som används för att separera komponenter av kapslade attribut. Standard är _.
+title: "GeoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoJsonOptions-egenskap. Hämtar eller anger en sträng som används för att separera komponenter av nästlade attribut. Standard är _"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.formats.geojson/geojsonoptions/nestedpropertiesseparator/
 ---
 ## GeoJsonOptions.NestedPropertiesSeparator property
 
-Hämtar eller ställer in en sträng som används för att separera komponenter av kapslade attribut. Standard är "_".
+Hämtar eller anger en sträng som används för att separera komponenter i nästlade attribut. Standard är "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Detta är ett läsalternativ - det påverkar inte skrivandet.
+Detta är ett läsalternativ – det påverkar inte skrivning.
 
 ### Se även
 
 * class [GeoJsonOptions](../)
-* namnutrymme [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CircularString.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString metod. Klonar den här instansen.
+title: "CircularString.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString metod. Klonar detta objekt"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.geometries/circularstring/clone/
 ---
 ## CircularString.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

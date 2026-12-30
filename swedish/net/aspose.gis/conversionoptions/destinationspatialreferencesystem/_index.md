@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: ConversionOptions fast egendom. Rumsligt referenssystem att tilldela mållager.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ConversionOptions-egenskap. Rumsligt referenssystem att tilldela destinationslagret"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 ---
 ## ConversionOptions.DestinationSpatialReferenceSystem property
 
-Rumsligt referenssystem att tilldela mållager.
+Spatial reference system att tilldela destinationsskiktet.
 
 ```csharp
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* namnutrymme [Aspose.Gis](../../conversionoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

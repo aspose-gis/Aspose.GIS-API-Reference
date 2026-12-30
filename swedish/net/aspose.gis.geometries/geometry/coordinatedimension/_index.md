@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry fast egendom. Hämtar antalet koordinatdimensioner för dettaGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-egenskap. Hämtar antalet koordinatdimensioner för denna Geometry"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-Hämtar antalet koordinatdimensioner för detta[`Geometry`](../) .
+Hämtar antalet koordinatdimensioner för denna [`Geometry`](../).
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Antalet koordinatdimensioner.
 
 ### Se även
 
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

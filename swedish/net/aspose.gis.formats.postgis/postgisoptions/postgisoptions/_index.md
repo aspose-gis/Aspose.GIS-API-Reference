@@ -1,7 +1,7 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: Aspose.GIS för .NET API Referens
-description: PostGisOptions byggare. Skapa ny instans.
+title: "PostGisOptions.PostGisOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PostGisOptions‑konstruktor. Skapa ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
@@ -17,7 +17,7 @@ public PostGisOptions()
 ### Se även
 
 * class [PostGisOptions](../)
-* namnutrymme [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

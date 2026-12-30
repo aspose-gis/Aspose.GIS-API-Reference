@@ -1,20 +1,20 @@
 ---
-title: VectorLayer.Attributes
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer fast egendom. Får samlingen av anpassade attribut för funktioner i dettaVectorLayer .
+title: "VectorLayer.Attributes"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer egenskap. Hämtar samlingen av anpassade attribut för funktioner i detta VectorLayer"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-Får samlingen av anpassade attribut för funktioner i detta[`VectorLayer`](../) .
+Hämtar samlingen av anpassade attribut för funktioner i detta [`VectorLayer`](../).
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Samlingen av attribut.
 
@@ -22,7 +22,7 @@ Samlingen av attribut.
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 
