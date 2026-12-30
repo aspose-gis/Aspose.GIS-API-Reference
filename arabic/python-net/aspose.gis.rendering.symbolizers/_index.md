@@ -11,16 +11,16 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [GeometryGenerator](/psd/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/) | تزيين symbolizer لتعديل هندسة العنصر قبل العرض. |
-| [LayeredSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/) | symbolizer يقوم بعرض عدة symbolizers أخرى. |
+| [GeometryGenerator](/psd/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/) | تزيين symbolizer لتعديل هندسة feature قبل العرض. |
+| [LayeredSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/) | symbolizer يعرض عدة symbolizers أخرى. |
 | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) | symbolizer لتجميع العلامات. |
 | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) | symbolizer لخط العلامة. |
 | [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) | symbolizer لتعبئة نمط العلامة. |
-| [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | يطبق symbolizer المناسب على هندسة العنصر وفقًا لنوع هندستها. |
+| [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | يطبق symbolizer الصحيح على هندسة feature وفقًا لنوع هندستها. |
 | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) | الـ <c>NullSymbolizer</c> لا يرسم شيئًا ويتخطى فعليًا عرض الهندسة التي يُطبق عليها. |
-| [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) | هذا symbolizer يعرض صورة نقطية مُقدمة. |
+| [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) | هذا symbolizer يعرض صورة نقطية مقدمة. |
 | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule/) | قاعدة معرفة من قبل المستخدم لـ [RuleBasedSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/). |
-| [RuleBasedSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) | يطبق symbolizer على هندسات العناصر وفقًا لقواعد معرفة من قبل المستخدم. |
+| [RuleBasedSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) | يطبق symbolizer على هندسات feature وفقًا لقواعد معرفة من قبل المستخدم. |
 | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) | symbolizer بسيط للمضلعات. |
 | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) | symbolizer بسيط للخطوط. |
 | [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) | symbolizer بسيط للنقاط. |
@@ -28,7 +28,7 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/
 ## **Enumerations**
 | **Enumeration** | **Description** |
 | :- | :- |
-| [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | يحدد الجانب الذي سيتم محاذاته أفقياً. |
+| [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | يحدد الجانب الذي يجب محاذاته أفقيًا. |
 | [MarkerShapeType](/psd/python-net/aspose.gis.rendering.symbolizers/markershapetype/) | نوع الشكل للعلامة. |
 | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) | يحدد ترتيب العرض. |
-| [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | يحدد الجانب الذي سيتم محاذاته عمودياً. |
+| [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | يحدد الجانب الذي يجب محاذاته عموديًا. |

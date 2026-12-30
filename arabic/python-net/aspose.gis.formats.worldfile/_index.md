@@ -11,4 +11,4 @@ url: /ar/python-net/aspose.gis.formats.worldfile/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | برنامج تشغيل لتنسيقات الصور النقطية مع ملف world |
+| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | محرك لتنسيقات الصور النقطية مع ملف world |

@@ -11,5 +11,5 @@ url: /ar/python-net/aspose.gis.formats.shapefile/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | برنامج تشغيل لتنسيق Shapefile. |
-| [ShapefileOptions](/psd/python-net/aspose.gis.formats.shapefile/shapefileoptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق Shapefile.<br/>            في الوقت الحالي، لا يوفر برنامج التشغيل أي خيارات قابلة للتخصيص. |
+| [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | محرك لتنسيق Shapefile. |
+| [ShapefileOptions](/psd/python-net/aspose.gis.formats.shapefile/shapefileoptions/) | خيارات خاصة بالمحرك لتنسيق Shapefile.<br/>            في الوقت الحالي، لا يوفر المحرك أي خيارات قابلة للتخصيص. |

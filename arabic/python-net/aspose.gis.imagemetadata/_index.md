@@ -12,7 +12,7 @@ url: /ar/python-net/aspose.gis.imagemetadata/
 | **Class** | **Description** |
 | :- | :- |
 | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation/) | الفئة التي تمثل موقعًا جغرافيًا |
-| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata/) | فئة تحتوي على جميع وسوم EXIF المدعومة المستخرجة |
+| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata/) | فئة تحتوي على جميع وسوم EXIF المستخرجة المدعومة |
 | [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader/) | فئة لتعديل وإضافة بعض وسوم EXIF |
 | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize/) | الفئة التي تمثل حجم الصورة |
 ## **Enumerations**

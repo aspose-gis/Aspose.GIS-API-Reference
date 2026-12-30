@@ -11,4 +11,4 @@ url: /ar/python-net/aspose.gis.rendering.formats.bmp/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | أداة [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) التي تقوم بتحويل [Map](/psd/python-net/aspose.gis.rendering/map/) إلى ملف BMP. |
+| [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | محرك [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) الذي يقوم بتحويل [Map](/psd/python-net/aspose.gis.rendering/map/) إلى ملف BMP. |
