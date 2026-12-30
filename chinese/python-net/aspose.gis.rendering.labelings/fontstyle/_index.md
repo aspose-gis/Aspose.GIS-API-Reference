@@ -14,10 +14,10 @@ url: /zh/python-net/aspose.gis.rendering.labelings/fontstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
-| BOLD | 粗体文本。 |
-| ITALIC | 斜体文本。 |
+| 粗体 | 粗体文本。 |
+| 斜体 | 斜体文本。 |
 | REGULAR | 常规文本。 |
-| STRIKEOUT | 带有中划线的文本。 |
-| UNDERLINE | 带下划线的文本。 |
+| 删除线 | 中间有横线的文本。 |
+| 下划线 | 带下划线的文本。 |

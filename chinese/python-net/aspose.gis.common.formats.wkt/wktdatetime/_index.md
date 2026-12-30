@@ -16,16 +16,16 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [WktDateTime(value)](#WktDateTime_value_1) | 初始化 WktDateTime 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | string | r |  |
+| 值 | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -45,7 +45,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | string |  |
+| 值 | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 
@@ -82,7 +82,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: to_string() {#to_string__3}

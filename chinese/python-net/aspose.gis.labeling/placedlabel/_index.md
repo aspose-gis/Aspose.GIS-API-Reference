@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.labeling/placedlabel/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | 初始化 PlacedLabel 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) | r |    |
 | position | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) | r |    |
@@ -38,5 +38,5 @@ url: /zh/python-net/aspose.gis.labeling/placedlabel/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) |  |
-| position_index | 整数 |  |
+| position_index | int |  |
 

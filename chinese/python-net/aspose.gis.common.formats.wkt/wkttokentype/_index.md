@@ -14,7 +14,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
 | 关闭 |  |
 | 逗号 |  |
@@ -26,4 +26,4 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 | 数字 |  |
 | 打开 |  |
 | SEMI_COLON |  |
-| 字符串 |  |
+| STRING |  |

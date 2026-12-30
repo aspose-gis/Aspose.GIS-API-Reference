@@ -14,12 +14,12 @@ url: /zh/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | 初始化 XmlReplacedStreamReader 类的新实例 |
 | [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | 初始化 XmlReplacedStreamReader 类的新实例 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | set_symbol_to_replace_illegal(symbol_to_replace_illegal) |  |
 
@@ -37,7 +37,7 @@ url: /zh/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| 流 | _io.BufferedRandom |  |
 
 ### Constructor: XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) {#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2}
 
@@ -52,7 +52,7 @@ url: /zh/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| 流 | _io.BufferedRandom |  |
 | 编码 | System.Text.Encoding |  |
 | detect_encoding_from_byte_order_marks | bool |  |
 

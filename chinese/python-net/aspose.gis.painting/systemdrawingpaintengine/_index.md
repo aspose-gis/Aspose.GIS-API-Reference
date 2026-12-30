@@ -16,12 +16,12 @@ url: /zh/python-net/aspose.gis.painting/systemdrawingpaintengine/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | close() |  |
 | draw_characters(text_path) |  |

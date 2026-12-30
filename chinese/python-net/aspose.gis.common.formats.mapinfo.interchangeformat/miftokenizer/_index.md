@@ -14,18 +14,18 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [MifTokenizer(path)](#MifTokenizer_path_1) | 初始化 MifTokenizer 类的新实例 |
 | [MifTokenizer(path)](#MifTokenizer_path_2) | 初始化 MifTokenizer 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | 编码 | System.Text.Encoding | r/w |  |
-| line_number | 长整数 | r |  |
-| 位置 | 长整数 | r |  |
+| line_number | long | r |  |
+| 位置 | long | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [peek_token()](#peek_token__1) |    |
 | [read_char(description)](#read_char_description_2) |    |
@@ -52,7 +52,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 
 ### Constructor: MifTokenizer(path) {#MifTokenizer_path_2}
 
@@ -104,7 +104,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | 类型 | 描述 |
 | :- | :- |
-| 字符 |  |
+| char |  |
 
 
 ### Method: read_double(description) {#read_double_description_3}
@@ -148,7 +148,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: read_keyword(description) {#read_keyword_description_5}

@@ -14,7 +14,7 @@ url: /zh/python-net/aspose.gis.projections/projectionmethodidentifier/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
 | ALBERS_CONIC_EQUAL_AREA |  |
 | AZIMUTHAL_EQUIDISTANT |  |
@@ -23,24 +23,24 @@ url: /zh/python-net/aspose.gis.projections/projectionmethodidentifier/
 | CASSINI_SOLDNER |  |
 | COLOMBIA_URBAN |  |
 | CYLINDRICAL_EQUAL_AREA |  |
-| 等距矩形投影 |  |
-| 球面正割投影 |  |
-| 谷歌墨卡托投影 |  |
-| 霍廷斜墨卡托投影 |  |
-| 霍廷斜墨卡托投影（方位中心） |  |
+| EQUIRECTANGULAR |  |
+| 正射投影 |  |
+| 谷歌墨卡托 |  |
+| 霍廷斜切墨卡托 |  |
+| 霍廷斜切墨卡托（方位中心） |  |
 | 无效 |  |
-| 克罗瓦克投影 |  |
-| 拉博德斜墨卡托投影 |  |
-| 兰伯特等面积方位投影 |  |
-| 兰伯特等角圆锥投影（比利时） |  |
-| 兰伯特等角圆锥投影（单标准纬线） |  |
-| 兰伯特等角圆锥投影（双标准纬线） |  |
-| 墨卡托投影（单标准纬线） |  |
-| 墨卡托投影（双标准纬线） |  |
+| 克罗瓦克 |  |
+| 拉博德斜切墨卡托 |  |
+| 兰伯特方位等面积投影 |  |
+| 兰伯特等角圆锥（比利时） |  |
+| 兰伯特等角圆锥（单标准纬线） |  |
+| 兰伯特等角圆锥（双标准纬线） |  |
+| 墨卡托（单标准纬线） |  |
+| 墨卡托（双标准纬线） |  |
 | 新西兰地图网格 |  |
 | 斜方位投影 |  |
 | 正射投影 |  |
-| 极区立体投影 |  |
+| 极地立体投影 |  |
 | 多圆锥投影 |  |
 | 伪平面投影 |  |
 | 立体投影 |  |

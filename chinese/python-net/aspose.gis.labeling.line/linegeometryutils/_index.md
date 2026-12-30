@@ -14,7 +14,7 @@ url: /zh/python-net/aspose.gis.labeling.line/linegeometryutils/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [angle(end, start)](#angle_end_start_1) |    |
 | [angle_anti(end, start)](#angle_anti_end_start_2) |    |

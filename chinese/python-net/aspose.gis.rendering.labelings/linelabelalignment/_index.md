@@ -14,8 +14,8 @@ url: /zh/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
-| CURVED | 标签沿着线的形状排列。 |
-| HORIZONTAL | 无对齐。标签是水平的。 |
-| PARALLEL | 标签与线平行。 |
+| 弯曲 | 标签沿线条形状排列。 |
+| 水平 | 无对齐方式。标签为水平。 |
+| 平行 | 标签与线条平行。 |

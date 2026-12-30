@@ -14,16 +14,16 @@ url: /zh/python-net/aspose.gis.epsg/verticaldatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [VerticalDatumEntry()](#VerticalDatumEntry__1) | 初始化 VerticalDatumEntry 类的新实例 |
 | [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | 初始化 VerticalDatumEntry 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | 名称 | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 

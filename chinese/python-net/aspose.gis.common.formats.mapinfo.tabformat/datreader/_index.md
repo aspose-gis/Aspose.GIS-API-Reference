@@ -16,7 +16,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [open_dbf(path, encoding, columns)](#open_dbf_path_encoding_columns_1) |    |
 | [open_dbf(path, encoding, columns)](#open_dbf_path_encoding_columns_2) |    |
@@ -37,7 +37,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 | 编码 | System.Text.Encoding |  |
 | 列 | System.Collections.Generic.IReadOnlyList<Column> |  |
 
@@ -85,7 +85,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 | 编码 | System.Text.Encoding |  |
 | 列 | System.Collections.Generic.IReadOnlyList<Column> |  |
 

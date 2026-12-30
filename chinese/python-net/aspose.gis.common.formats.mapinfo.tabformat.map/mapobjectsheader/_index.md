@@ -14,17 +14,17 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [MapObjectsHeader()](#MapObjectsHeader__1) | 初始化 MapObjectsHeader 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| center_x | 整数 | r/w |  |
-| center_y | 整数 | r/w |  |
-| first_coordinate_block | 整数 | r/w |  |
+| center_x | int | r/w |  |
+| center_y | int | r/w |  |
+| first_coordinate_block | int | r/w |  |
 | 标识符 | short | r/w |  |
-| last_coordinate_block | 整数 | r/w |  |
+| last_coordinate_block | int | r/w |  |
 | used_bytes_count | short | r/w |  |
 
 

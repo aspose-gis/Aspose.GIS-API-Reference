@@ -14,16 +14,16 @@ url: /zh/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | 默认使用初始化字段创建实例。 |
 | [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | 创建实例的副本 [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/)。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 距离 | double | r/w | 用于检查点是否靠近线段的参数。默认值为 0。 |
+| distance | double | r/w | 用于检查的参数是点是否接近线段。默认值为 0。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [clone()](#clone__1) | 创建对象的副本。 |
 
@@ -65,6 +65,6 @@ url: /zh/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 | 类型 | 描述 |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 选项的克隆。 |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 选项克隆。 |
 
 

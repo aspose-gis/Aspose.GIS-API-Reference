@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.common/idsequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [IdSequence(prefix)](#IdSequence_prefix_1) | 初始化 IdSequence 类的新实例 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [get_next()](#get_next__1) |    |
 

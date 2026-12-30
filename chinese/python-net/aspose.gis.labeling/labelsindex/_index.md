@@ -14,16 +14,16 @@ url: /zh/python-net/aspose.gis.labeling/labelsindex/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [LabelsIndex()](#LabelsIndex__1) | 初始化 LabelsIndex 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 计数 | 整数 | r |  |
+| 计数 | int | r |  |
 | 标签 | System.Collections.Generic.IEnumerable<PlacedLabel> | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | add_label(label) |  |
 | [has_intersections(position)](#has_intersections_position_1) |    |

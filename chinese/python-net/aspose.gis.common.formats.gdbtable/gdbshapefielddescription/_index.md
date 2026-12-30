@@ -16,13 +16,13 @@ url: /zh/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | 初始化 GdbShapeFieldDescription 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 别名 | string | r/w |  |
+| alias | string | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
 | default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |

@@ -14,12 +14,12 @@ url: /zh/python-net/aspose.gis.common/abstractpathinternal/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | location | string | r |  |
-| separator | 字符 | r |  |
+| separator | char | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -43,7 +43,7 @@ url: /zh/python-net/aspose.gis.common/abstractpathinternal/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 
 **Returns**
 
@@ -141,7 +141,7 @@ url: /zh/python-net/aspose.gis.common/abstractpathinternal/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 
 **Returns**
 

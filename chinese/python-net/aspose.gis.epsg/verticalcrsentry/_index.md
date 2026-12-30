@@ -14,18 +14,18 @@ url: /zh/python-net/aspose.gis.epsg/verticalcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [VerticalCrsEntry()](#VerticalCrsEntry__1) | 初始化 VerticalCrsEntry 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| datum_code | 整数 | r |  |
+| datum_code | int | r |  |
 | 名称 | string | r |  |
-| unit_code | 整数 | r |  |
+| unit_code | int | r |  |
 | 上 | bool | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [create(name, unit_code, datum_code, up)](#create_name_unit_code_datum_code_up_1) |    |
 
@@ -53,8 +53,8 @@ url: /zh/python-net/aspose.gis.epsg/verticalcrsentry/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | 名称 | string |  |
-| unit_code | 整数 |  |
-| datum_code | 整数 |  |
+| unit_code | int |  |
+| datum_code | int |  |
 | 上 | bool |  |
 
 **Returns**

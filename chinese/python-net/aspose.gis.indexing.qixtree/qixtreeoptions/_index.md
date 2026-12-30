@@ -14,13 +14,13 @@ url: /zh/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [QixTreeOptions()](#QixTreeOptions__1) | 初始化 QixTreeOptions 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| cache_size | 整数 | r/w |  |
+| cache_size | int | r/w |  |
 
 
 ### Constructor: QixTreeOptions() {#QixTreeOptions__1}

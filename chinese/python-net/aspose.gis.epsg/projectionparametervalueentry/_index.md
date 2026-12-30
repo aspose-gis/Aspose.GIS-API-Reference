@@ -14,17 +14,17 @@ url: /zh/python-net/aspose.gis.epsg/projectionparametervalueentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | 初始化 ProjectionParameterValueEntry 类的新实例 |
 | [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | 初始化 ProjectionParameterValueEntry 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| parameter_code | 整数 | r |  |
-| value | double | r |  |
+| parameter_code | int | r |  |
+| 值 | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [create(parameter_code, value)](#create_parameter_code_value_1) |    |
 
@@ -51,8 +51,8 @@ url: /zh/python-net/aspose.gis.epsg/projectionparametervalueentry/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| parameter_code | 整数 |  |
-| value | double |  |
+| parameter_code | int |  |
+| 值 | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -67,8 +67,8 @@ url: /zh/python-net/aspose.gis.epsg/projectionparametervalueentry/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| parameter_code | 整数 |  |
-| value | double |  |
+| parameter_code | int |  |
+| 值 | double |  |
 
 **Returns**
 

@@ -16,22 +16,22 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | 获取此 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 中特征的自定义属性集合。 |
-| 计数 | 整数 | r | 获取此图层中的特征数量。 |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | 获取实例化此图层的 [KmlLayer.driver](/psd/python-net/aspose.gis.formats.kml/kmllayer/)。 |
+| attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | 获取此 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 中要素的自定义属性集合。 |
+| 计数 | int | r | 获取此图层中的要素数量。 |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | 获取实例化此图层的 [KmlLayer.driver](/psd/python-net/aspose.gis.formats.kml/kmllayer/) |
 | features | [Feature[]](/psd/python-net/aspose.gis/feature) | r | 获取要素列表。 |
-| geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | 获取图层几何的类型。 |
+| geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | 获取图层几何体的类型。 |
 | ground_overlay_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlGroundOverlayInfo> | r | 来自 GroundOverlay 节点的 KmlGroundOverlayInfo 列表 |
 | network_link_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlNetworkLinkInfo> | r | 来自 NetworkLink 节点的 KmlNetworkLinkInfo 列表 |
 | region_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlRegionInfo> | r | 来自 Region 节点的 KmlRegionInfo 列表 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | 获取此图层的空间参考系统。对于 KML，始终为 WGS84。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [add(feature)](#add_feature_1) | 向图层添加新要素，如果由 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的 [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持。 |
-| [add(feature, style)](#add_feature_style_2) | 向图层添加具有指定样式的新要素，如果由 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的 [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持。 |
+| [add(feature)](#add_feature_1) | 向图层添加新要素，如果该 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持的话。 |
+| [add(feature, style)](#add_feature_style_2) | 向图层添加具有指定样式的新要素，如果该 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持的话。 |
 | [as_in_memory()](#as_in_memory__3) | 创建一个以 InMemory 格式的图层克隆。 |
 | [construct_feature()](#construct_feature__4) | 创建（但不添加到图层）一个属性与此图层属性集合匹配的新要素。<br/>            完成要素数据设置后，使用 [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) 将要素添加到图层。 |
 | [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | 将图层转换为其他格式。 |
@@ -49,26 +49,26 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | 创建图层并以追加方式打开它。 |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_18) | 创建图层并以追加方式打开它。 |
 | [get_extent()](#get_extent__19) | 获取此图层的空间范围。 |
-| [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | 通过几何将一个图层与当前图层相交。 |
-| [join(layer, options)](#join_layer_options_21) | 将一个图层加入当前图层。 |
-| [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | 通过几何将一个图层加入当前图层。 |
-| [nearest_to(point)](#nearest_to_point_23) | 获取离提供的点最近的要素。 |
-| [nearest_to(x, y)](#nearest_to_x_y_24) | 获取离提供的坐标最近的要素。 |
+| [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | 通过几何将图层与当前图层相交。 |
+| [join(layer, options)](#join_layer_options_21) | 将图层加入当前图层。 |
+| [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | 通过几何将图层加入当前图层。 |
+| [nearest_to(point)](#nearest_to_point_23) | 获取最近于提供的点的要素。 |
+| [nearest_to(x, y)](#nearest_to_x_y_24) | 获取最近于提供的坐标的要素。 |
 | [open(path, driver)](#open_path_driver_25) | 以读取方式打开图层。 |
 | [open(path, driver)](#open_path_driver_26) | 以读取方式打开图层。 |
 | [open(path, driver, options)](#open_path_driver_options_27) | 以读取方式打开图层。 |
 | [open(path, driver, options)](#open_path_driver_options_28) | 以读取方式打开图层。 |
-| [remove_at(index)](#remove_at_index_29) | 删除指定索引处的 [Feature](/psd/python-net/aspose.gis/feature/)。 |
-| [replace_at(index, feature)](#replace_at_index_feature_30) | 替换指定索引处的 [Feature](/psd/python-net/aspose.gis/feature/)。 |
+| [remove_at(index)](#remove_at_index_29) | 移除位于指定索引的 [Feature](/psd/python-net/aspose.gis/feature/)。 |
+| [replace_at(index, feature)](#replace_at_index_feature_30) | 替换位于指定索引的 [Feature](/psd/python-net/aspose.gis/feature/)。 |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_31) | 将要素序列保存到图层。 |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_32) | 将要素序列保存到图层。 |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_33) | 将要素序列保存到图层。 |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_34) | 将要素序列保存到图层。 |
 | [split_to()](#split_to__35) | 按几何类型拆分要素。 |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | 加载属性索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。 |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | 加载属性索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。 |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | 加载空间索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            和 Aspose.Gis.VectorLayer.NearestTo(float,float)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。 |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | 加载空间索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            和 Aspose.Gis.VectorLayer.NearestTo(float,float)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。 |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | 加载属性索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。 |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | 加载属性索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。 |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | 加载空间索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)）和 Aspose.Gis.VectorLayer.NearestTo(float,float) 中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。 |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | 加载空间索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)）和 Aspose.Gis.VectorLayer.NearestTo(float,float) 中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。 |
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | 选择属性值等于提供值的要素。 |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | 选择属性值大于提供值的要素。 |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | 选择属性值大于或等于提供值的要素。 |
@@ -81,7 +81,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | [where_set(attribute_name)](#where_set_attribute_name_49) | 选择已设置属性的要素。 |
 | [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | 选择属性值小于提供值的要素。 |
 | [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | 选择属性值小于或等于提供值的要素。 |
-| [where_unset(attribute_name)](#where_unset_attribute_name_52) | 选择未设置指定属性的要素。 |
+| [where_unset(attribute_name)](#where_unset_attribute_name_52) | 选择指定属性未设置的要素。 |
 
 
 ### Method: add(feature) {#add_feature_1}
@@ -91,7 +91,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  add(feature) 
 ```
 
-向图层添加新要素，如果由 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的 [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持。
+向图层添加新要素，如果该 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持的话。
 
 **Parameters:**
 
@@ -106,14 +106,14 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  add(feature, style) 
 ```
 
-向图层添加具有指定样式的新要素，如果由 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的 [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持。
+向图层添加具有指定样式的新要素，如果该 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/) 支持的话。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | 要添加的要素。 |
-| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | 要素样式。使用 <see langword=\"null\" /> 表示缺少样式。 |
+| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | 要素样式。使用 <see langword=\"null\" /> 表示缺失的样式。 |
 
 ### Method: as_in_memory() {#as_in_memory__3}
 
@@ -160,9 +160,9 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| source_path | string | 将被转换的图层路径。 |
+| source_path | string | 将要转换的图层的路径。 |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 源图层的格式驱动程序。 |
-| destination_path | string | 转换后将创建的图层路径。 |
+| destination_path | string | 转换后将创建的图层的路径。 |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 目标图层的格式驱动程序。 |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_6}
@@ -178,9 +178,9 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 将被转换的图层路径。 |
+| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 将要转换的图层的路径。 |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 源图层的格式驱动程序。 |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 转换后将创建的图层路径。 |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 转换后将创建的图层的路径。 |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 目标图层的格式驱动程序。 |
 
 ### Method: convert(source_path, source_driver, destination_path, destination_driver, options)  [static] {#convert_source_path_source_driver_destination_path_destination_driver_options_7}
@@ -196,9 +196,9 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| source_path | string | 将被转换的图层路径。 |
+| source_path | string | 将要转换的图层的路径。 |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 源图层的格式驱动程序。 |
-| destination_path | string | 转换后将创建的图层路径。 |
+| destination_path | string | 转换后将创建的图层的路径。 |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 目标图层的格式驱动程序。 |
 | options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | 转换过程的选项。 |
 
@@ -215,9 +215,9 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 将被转换的图层路径。 |
+| source_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 将要转换的图层的路径。 |
 | source_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 源图层的格式驱动程序。 |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 转换后将创建的图层路径。 |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 转换后将创建的图层的路径。 |
 | destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 目标图层的格式驱动程序。 |
 | options | [ConversionOptions](/psd/python-net/aspose.gis/conversionoptions) | 转换过程的选项。 |
 
@@ -234,7 +234,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 用于复制属性的要素序列。 |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 要从中复制属性的要素序列。 |
 
 ### Method: copy_attributes(features_sequence, converter) {#copy_attributes_features_sequence_converter_10}
 
@@ -249,7 +249,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 用于复制属性的要素序列。 |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 要从中复制属性的要素序列。 |
 | converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | 自定义 [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter/) 的实例，将逐个处理属性。 |
 
 ### Method: create(path, driver)  [static] {#create_path_driver_11}
@@ -265,7 +265,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 要使用的驱动程序。 |
 
 **Returns**
@@ -311,7 +311,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 要使用的驱动程序。 |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 驱动程序特定的选项。 |
 
@@ -359,7 +359,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 要使用的驱动程序。 |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 驱动程序特定的选项。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 空间参考系统。 |
@@ -368,7 +368,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 实例。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的实例。 |
 
 
 ### Method: create(path, driver, options, spatial_reference_system)  [static] {#create_path_driver_options_spatial_reference_system_16}
@@ -393,7 +393,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 实例。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的实例。 |
 
 
 ### Method: create(path, driver, spatial_reference_system)  [static] {#create_path_driver_spatial_reference_system_17}
@@ -409,7 +409,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 要使用的驱动程序。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 空间参考系统。 |
 
@@ -417,7 +417,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 实例。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的实例。 |
 
 
 ### Method: create(path, driver, spatial_reference_system)  [static] {#create_path_driver_spatial_reference_system_18}
@@ -441,7 +441,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 实例。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 一个 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) 的实例。 |
 
 
 ### Method: get_extent() {#get_extent__19}
@@ -467,7 +467,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  intersection_by_geometry(layer) 
 ```
 
-通过几何将一个图层与当前图层相交。
+通过几何将图层与当前图层相交。
 
 **Parameters:**
 
@@ -479,7 +479,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 两个图层相交的结果生成的新图层。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 交叉两个图层后产生的新图层。 |
 
 
 ### Method: join(layer, options) {#join_layer_options_21}
@@ -489,20 +489,20 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  join(layer, options) 
 ```
 
-将一个图层加入当前图层。
+将图层加入当前图层。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 用于连接的图层。 |
-| options | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | 连接参数。 |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 要合并的图层。 |
+| options | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | 合并参数。 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 两个图层连接的结果生成的新图层。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 合并两个图层后产生的新图层。 |
 
 
 ### Method: join_by_geometry(layer, options) {#join_by_geometry_layer_options_22}
@@ -512,20 +512,20 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  join_by_geometry(layer, options) 
 ```
 
-通过几何将一个图层加入当前图层。
+通过几何将图层加入当前图层。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 用于连接的图层。 |
-| options | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | 连接参数。 |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 要合并的图层。 |
+| options | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | 合并参数。 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 两个图层连接的结果生成的新图层。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 合并两个图层后产生的新图层。 |
 
 
 ### Method: nearest_to(point) {#nearest_to_point_23}
@@ -535,19 +535,19 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  nearest_to(point) 
 ```
 
-获取离提供的点最近的要素。
+获取最近于提供的点的要素。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | 该点。 |
+| point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | 点。 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| [Feature](/psd/python-net/aspose.gis/feature) | 提供的点最近的要素。 |
+| [Feature](/psd/python-net/aspose.gis/feature) | 离提供的点最近的要素。 |
 
 
 ### Method: nearest_to(x, y) {#nearest_to_x_y_24}
@@ -557,7 +557,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  nearest_to(x, y) 
 ```
 
-获取离提供的坐标最近的要素。
+获取最近于提供的坐标的要素。
 
 **Parameters:**
 
@@ -570,7 +570,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [Feature](/psd/python-net/aspose.gis/feature) | 提供的坐标最近的要素。 |
+| [Feature](/psd/python-net/aspose.gis/feature) | 离提供的坐标最近的要素。 |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_25}
@@ -586,7 +586,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 要使用的驱动程序。 |
 
 **Returns**
@@ -632,7 +632,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 要使用的驱动程序。 |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 驱动程序特定的选项。 |
 
@@ -674,13 +674,13 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  remove_at(index) 
 ```
 
-删除指定索引处的 [Feature](/psd/python-net/aspose.gis/feature/)。
+移除位于指定索引的 [Feature](/psd/python-net/aspose.gis/feature/)。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 | 要素的索引。 |
+| 索引 | int | 要素的索引。 |
 
 ### Method: replace_at(index, feature) {#replace_at_index_feature_30}
 
@@ -689,13 +689,13 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  replace_at(index, feature) 
 ```
 
-替换指定索引处的 [Feature](/psd/python-net/aspose.gis/feature/)。
+替换位于指定索引的 [Feature](/psd/python-net/aspose.gis/feature/)。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 | 要素的索引。 |
+| 索引 | int | 要素的索引。 |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | 要设置的要素。 |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_31}
@@ -787,7 +787,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-加载属性索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。
+加载属性索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。
 
 **Parameters:**
 
@@ -804,7 +804,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-加载属性索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。
+加载属性索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0)）中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。
 
 **Parameters:**
 
@@ -821,7 +821,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-加载空间索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            和 Aspose.Gis.VectorLayer.NearestTo(float,float)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。
+加载空间索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)）和 Aspose.Gis.VectorLayer.NearestTo(float,float) 中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。
 
 **Parameters:**
 
@@ -837,7 +837,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-加载空间索引以加速在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            和 Aspose.Gis.VectorLayer.NearestTo(float,float)）中按属性值进行过滤。<br/>            如果索引不存在，则先创建。使用 <paramref name=\"forceRebuild\" /> 强制重新创建索引。
+加载空间索引以加快在过滤方法（如 Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)）和 Aspose.Gis.VectorLayer.NearestTo(float,float) 中按属性值进行过滤的速度。<br/>            如果索引不存在，则首先创建它。使用 <paramref name="forceRebuild" /> 强制重新创建索引。
 
 **Parameters:**
 
@@ -860,7 +860,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | attribute_name | string | 用于过滤的属性。 |
-| value | object | 用于比较的值。 |
+| 值 | object | 用于比较的值。 |
 
 **Returns**
 
@@ -883,7 +883,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | attribute_name | string | 用于过滤的属性。 |
-| value | object | 用于比较的值。 |
+| 值 | object | 用于比较的值。 |
 
 **Returns**
 
@@ -906,7 +906,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | attribute_name | string | 用于过滤的属性。 |
-| value | object | 用于比较的值。 |
+| 值 | object | 用于比较的值。 |
 
 **Returns**
 
@@ -995,7 +995,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | attribute_name | string | 用于过滤的属性。 |
-| value | object | 用于比较的值。 |
+| 值 | object | 用于比较的值。 |
 
 **Returns**
 
@@ -1084,7 +1084,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | attribute_name | string | 用于过滤的属性。 |
-| value | object | 用于比较的值。 |
+| 值 | object | 用于比较的值。 |
 
 **Returns**
 
@@ -1107,7 +1107,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | attribute_name | string | 用于过滤的属性。 |
-| value | object | 用于比较的值。 |
+| 值 | object | 用于比较的值。 |
 
 **Returns**
 
@@ -1123,7 +1123,7 @@ url: /zh/python-net/aspose.gis.formats.kml/kmllayer/
  where_unset(attribute_name) 
 ```
 
-选择未设置指定属性的要素。
+选择指定属性未设置的要素。
 
 **Parameters:**
 

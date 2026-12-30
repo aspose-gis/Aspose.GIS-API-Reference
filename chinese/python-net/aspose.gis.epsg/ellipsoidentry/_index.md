@@ -14,18 +14,18 @@ url: /zh/python-net/aspose.gis.epsg/ellipsoidentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [EllipsoidEntry()](#EllipsoidEntry__1) | 初始化 EllipsoidEntry 类的新实例 |
 | [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | 初始化 EllipsoidEntry 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | inverse_flattening | double | r |  |
 | 名称 | string | r |  |
 | semi_major_axis | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [create(name, semi_major_axis, inverse_flattening)](#create_name_semi_major_axis_inverse_flattening_1) |    |
 

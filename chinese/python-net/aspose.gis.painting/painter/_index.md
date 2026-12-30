@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.painting/painter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [Painter(engine)](#Painter_engine_1) | 初始化 Painter 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | 字体 | System.Drawing.Font | r/w |  |
@@ -27,7 +27,7 @@ url: /zh/python-net/aspose.gis.painting/painter/
 | rounded_width | double | r |  |
 | tranformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | draw_characters(path) |  |
 | draw_ellipse(center, rx, ry) |  |

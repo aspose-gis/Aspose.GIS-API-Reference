@@ -14,13 +14,13 @@ url: /zh/python-net/aspose.gis.common.io/bomstream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [BomStream(stream)](#BomStream_stream_1) | 初始化 BomStream 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| bom_offset | 整数 | r |  |
+| bom_offset | int | r |  |
 
 
 ### Constructor: BomStream(stream) {#BomStream_stream_1}
@@ -36,5 +36,5 @@ url: /zh/python-net/aspose.gis.common.io/bomstream/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| 流 | _io.BufferedRandom |  |
 

@@ -14,12 +14,12 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | big_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 | little_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [get_bytes(value)](#get_bytes_value_1) |    |
 | [get_bytes(value)](#get_bytes_value_2) |    |
@@ -57,7 +57,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | bool |  |
+| 值 | bool |  |
 
 **Returns**
 
@@ -79,7 +79,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | short |  |
+| 值 | short |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | 整数 |  |
+| 值 | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | 长整数 |  |
+| 值 | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | 字符 |  |
+| 值 | char |  |
 
 **Returns**
 
@@ -167,7 +167,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | ushort |  |
+| 值 | ushort |  |
 
 **Returns**
 
@@ -189,7 +189,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | uint |  |
+| 值 | uint |  |
 
 **Returns**
 
@@ -211,7 +211,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | ulong |  |
+| 值 | ulong |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | 浮点数 |  |
+| 值 | float |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | double |  |
+| 值 | double |  |
 
 **Returns**
 
@@ -277,8 +277,8 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -300,14 +300,14 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| 字符 |  |
+| char |  |
 
 
 ### Method: to_double(value, start_index) {#to_double_value_start_index_13}
@@ -323,8 +323,8 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -346,8 +346,8 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -369,14 +369,14 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: to_int64(value, start_index) {#to_int64_value_start_index_16}
@@ -392,14 +392,14 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| 长整数 |  |
+| long |  |
 
 
 ### Method: to_s_byte(value) {#to_s_byte_value_17}
@@ -415,7 +415,7 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
+| 值 | byte |  |
 
 **Returns**
 
@@ -437,14 +437,14 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| 浮点数 |  |
+| float |  |
 
 
 ### Method: to_u_int16(value, start_index) {#to_u_int16_value_start_index_19}
@@ -460,8 +460,8 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -483,8 +483,8 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -506,8 +506,8 @@ url: /zh/python-net/aspose.gis.common/binaryconverter/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | byte |  |
-| start_index | 整数 |  |
+| 值 | byte |  |
+| start_index | int |  |
 
 **Returns**
 

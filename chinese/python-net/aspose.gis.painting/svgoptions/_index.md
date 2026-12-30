@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.painting/svgoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [SvgOptions()](#SvgOptions__1) | 初始化 SvgOptions 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 | 高度 | string | r/w |  |

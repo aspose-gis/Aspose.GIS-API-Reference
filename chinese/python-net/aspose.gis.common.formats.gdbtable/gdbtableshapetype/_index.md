@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
 | MULTI_PATCH |  |
-| MULTI_POINT |  |
-| 无 |  |
-| POINT |  |
+| 多点 |  |
+| NONE |  |
+| 点 |  |
 | POLYGON |  |
-| POLYLINE |  |
+| 折线 |  |

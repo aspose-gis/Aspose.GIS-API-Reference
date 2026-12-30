@@ -14,22 +14,22 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| band_count | 整数 | r | 获取栅格图层中的波段数量。 |
+| band_count | int | r | 获取栅格图层中的波段数量。 |
 | bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | 获取栅格范围。 |
 | cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | 获取栅格的单元格或像素大小。 |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | 获取实例化此图层的 [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/)。 |
-| 高度 | 整数 | r | 获取栅格的像素高度。它也被称为行数。 |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | 获取表示栅格背景或“无数据”的值。 |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | 获取栅格的空间参考系统。<br/>            如果未知，则可以为 <see langword="null" />。 |
+| 高度 | int | r | 获取栅格的像素高度。它也被称为行数。 |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | 获取表示栅格背景或‘无数据’的值。 |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | 获取栅格的空间参考系统。<br/>            如果未知，则可能为 <see langword="null" />。 |
 | upper_left_x | double | r | 获取栅格左上角的 X 坐标。 |
 | upper_left_y | double | r | 获取栅格左上角的 Y 坐标。 |
-| width | 整数 | r | 获取栅格的像素宽度。它也被称为列数。 |
+| width | int | r | 获取栅格的像素宽度。它也被称为列数。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | 使用形状表单（以及波段掩码）裁剪栅格图层。 |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | 使用形状（以及波段掩码）裁剪栅格图层。 |
 | [crop(masks)](#crop_masks_2) | 使用波段掩码裁剪栅格图层)。 |
 | [get_band(index)](#get_band_index_3) | 按指定索引获取波段。 |
 | [get_extent()](#get_extent__4) | 计算此图层的空间范围。 |
@@ -47,20 +47,20 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-使用形状表单（以及波段掩码）裁剪栅格图层。
+使用形状（以及波段掩码）裁剪栅格图层。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 几何表示形状表单。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 几何表示形状。 |
 | 掩码 | double | 裁剪层的掩码 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | 已裁剪的栅格层。如果未找到交叉则返回 <see langword=\"null\" />。 |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | 已裁剪的栅格层。如果未找到交叉则返回 <see langword="null" />。 |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -82,7 +82,7 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
 
 | 类型 | 描述 |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | 已裁剪的栅格层。如果未找到交叉则返回 <see langword=\"null\" />。 |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | 已裁剪的栅格层。如果未找到交叉则返回 <see langword="null" />。 |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -98,7 +98,7 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 | 波段编号从 0 开始，如果未指定则默认波段为 0。 |
+| 索引 | int | 波段编号从 0 开始，如果未指定则默认波段为 0。 |
 
 **Returns**
 
@@ -136,8 +136,8 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| cell_x | 整数 | 列（x 坐标）的值。编号从 0 开始。 |
-| cell_y | 整数 | 行（y 坐标）的值。编号从 0 开始。 |
+| cell_x | int | 列（x 坐标）的值。编号从 0 开始。 |
+| cell_y | int | 行（y 坐标）的值。编号从 0 开始。 |
 
 **Returns**
 
@@ -159,8 +159,8 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| band_index | 整数 | 波段的索引。编号从 0 开始。 |
-| exclude_nodata_value | bool | 允许排除 'nodata' 值。如果将 'excludeNodataValue' 设置为 false，则所有像素都被视为有效。 |
+| band_index | int | 波段的索引。编号从 0 开始。 |
+| exclude_nodata_value | bool | 允许排除 'nodata' 值。如果将 'excludeNodataValue' 设置为 false，则所有像素都会被考虑。 |
 
 **Returns**
 
@@ -182,8 +182,8 @@ url: /zh/python-net/aspose.gis.raster/rasterlayer/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| cell_x | 整数 | 列（x 坐标）的值。编号从 0 开始。 |
-| cell_y | 整数 | 行（y 坐标）的值。编号从 0 开始。 |
+| cell_x | int | 列（x 坐标）的值。编号从 0 开始。 |
+| cell_y | int | 行（y 坐标）的值。编号从 0 开始。 |
 
 **Returns**
 

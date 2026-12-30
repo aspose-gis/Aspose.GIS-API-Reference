@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.common/matrixtransformation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [MatrixTransformation()](#MatrixTransformation__1) | 初始化 MatrixTransformation 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | dx | double | r/w |  |
 | dy | double | r/w |  |
@@ -30,7 +30,7 @@ url: /zh/python-net/aspose.gis.common/matrixtransformation/
 | m22 | double | r/w |  |
 | 旋转 | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [clone()](#clone__1) | 创建一个新对象，该对象是当前实例的副本。 |
 | lock_from_editing() |  |

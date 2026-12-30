@@ -14,15 +14,15 @@ url: /zh/python-net/aspose.gis.raster.web/webtile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| cell_x | 整数 | r | 瓦片的 X 列。 |
-| cell_y | 整数 | r | 瓦片的 Y 行。 |
+| cell_x | int | r | 瓦片的 X 列。 |
+| cell_y | int | r | 瓦片的 Y 行。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | 返回图像字节序列 |
-| [as_path()](#as_path__2) | 将瓦片内容呈现为 URL 或文件路径。 |
+| [as_path()](#as_path__2) | 以 URL 或文件路径的形式呈现瓦片内容。 |
 | [as_raster()](#as_raster__3) | 以栅格图层的形式呈现瓦片内容。 |
 | [get_extent()](#get_extent__4) | 呈现此图层的空间范围。 |
 
@@ -50,7 +50,7 @@ url: /zh/python-net/aspose.gis.raster.web/webtile/
  as_path() 
 ```
 
-将瓦片内容呈现为 URL 或文件路径。
+以 URL 或文件路径的形式呈现瓦片内容。
 
 **Returns**
 
@@ -72,7 +72,7 @@ url: /zh/python-net/aspose.gis.raster.web/webtile/
 
 | 类型 | 描述 |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | 栅格。 |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | 该栅格。 |
 
 
 ### Method: get_extent() {#get_extent__4}

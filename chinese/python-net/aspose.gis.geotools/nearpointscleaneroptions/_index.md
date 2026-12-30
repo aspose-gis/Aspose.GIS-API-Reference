@@ -14,16 +14,16 @@ url: /zh/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | 默认使用初始化字段创建实例。 |
 | [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | 创建 [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) 实例的副本。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 距离 | double | r/w | 用于检查点是否接近另一个点的参数。默认值为 0。 |
+| distance | double | r/w | 用于检查点是否接近另一个点的参数。默认值为 0。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [clone()](#clone__1) | 创建对象的副本。 |
 
@@ -65,6 +65,6 @@ url: /zh/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 
 | 类型 | 描述 |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | 选项的克隆。 |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | 选项克隆。 |
 
 

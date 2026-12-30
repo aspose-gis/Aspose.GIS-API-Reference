@@ -14,12 +14,12 @@ url: /zh/python-net/aspose.gis.common/boundingrectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [BoundingRectangle()](#BoundingRectangle__1) | 初始化 BoundingRectangle 类的新实例 |
 | [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | 初始化 BoundingRectangle 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | 面积 | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -33,7 +33,7 @@ url: /zh/python-net/aspose.gis.common/boundingrectangle/
 | y_max | double | r/w |  |
 | y_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [clone()](#clone__1) | 创建一个新对象，该对象是当前实例的副本。 |
 | [contains(c)](#contains_c_2) |    |

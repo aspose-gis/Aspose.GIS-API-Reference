@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [CoordinateSystem()](#CoordinateSystem__1) | 初始化 CoordinateSystem 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | datum | [Datum](/psd/python-net/aspose.gis.common.formats.mapinfo/datum) | r |    |
 | projection_id | byte | r/w |  |
