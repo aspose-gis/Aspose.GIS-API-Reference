@@ -1,14 +1,14 @@
 ---
-title: Class EsriAsciiDriver
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver clase. Un controlador para Esri ASCII Grid.
+title: "Clase EsriAsciiDriver"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver. Un controlador para la cuadrícula ASCII de Esri"
 type: docs
-weight: 210
+weight: 1800
 url: /es/net/aspose.gis.formats.esriascii/esriasciidriver/
 ---
 ## EsriAsciiDriver class
 
-Un controlador para Esri ASCII Grid.
+Un controlador para la cuadrícula Esri ASCII.
 
 ```csharp
 public class EsriAsciiDriver : RasterDriver
@@ -18,7 +18,7 @@ public class EsriAsciiDriver : RasterDriver
 
 | Nombre | Descripción |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Obtiene un valor que indica si este controlador puede abrir capas ráster. |
+| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Obtiene un valor que indica si este controlador puede abrir capas raster. |
 
 ## Métodos
 
@@ -34,7 +34,7 @@ public class EsriAsciiDriver : RasterDriver
 ### Ver también
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* espacio de nombres [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.Null
-second_title: Referencia de API de Aspose.GIS para .NET
-description: BursaWolfParameters propiedad. Valor especial que indica que se desconocen los parámetros.
+title: "BursaWolfParameters.Null"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "BursaWolfParameters propiedad. Valor especial que indica que los parámetros son desconocidos"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.spatialreferencing/bursawolfparameters/null/
 ---
 ## BursaWolfParameters.Null property
 
-Valor especial, que indica que se desconocen los parámetros.
+Valor especial, que indica que los parámetros son desconocidos.
 
 ```csharp
 public static BursaWolfParameters Null { get; }
@@ -17,7 +17,7 @@ public static BursaWolfParameters Null { get; }
 ### Ver también
 
 * class [BursaWolfParameters](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

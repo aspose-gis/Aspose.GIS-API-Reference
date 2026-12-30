@@ -1,9 +1,9 @@
 ---
-title: GeometryOperations.CloseLinearRing
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryOperations método. Cierra segmentos geométricos en anillos si es necesario.
+title: "GeometryOperations.CloseLinearRing"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeometryOperations. Cierra segmentos geométricos en anillos si es necesario"
 type: docs
-weight: 10
+weight: 20
 url: /es/net/aspose.gis.geotools/geometryoperations/closelinearring/
 ---
 ## GeometryOperations.CloseLinearRing method
@@ -14,19 +14,19 @@ Cierra segmentos geométricos en anillos si es necesario.
 public static IGeometry CloseLinearRing(IGeometry geometry)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| geometry | IGeometry | Geometría para cierre. |
+| geometría | IGeometry | Geometría para cerrar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-La geometría después del cierre.
+La geometría después de cerrar.
 
 ### Ver también
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../geometryoperations/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

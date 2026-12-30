@@ -1,24 +1,24 @@
 ---
-title: LabelingRule.CreateElseRule
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LabelingRule método. Crea una nueva regla que aplica un etiquetado a la característica siempre que no coincida con ninguna regla de filtro.
+title: "LabelingRule.CreateElseRule"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método LabelingRule. Crea una nueva regla que aplica un labeling a la característica siempre que no coincida con ninguna regla de filtro"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.labelings/labelingrule/createelserule/
 ---
 ## LabelingRule.CreateElseRule method
 
-Crea una nueva regla que aplica un etiquetado a la característica siempre que no coincida con ninguna regla de filtro.
+Crea una nueva regla que aplica un etiquetado a la entidad siempre que no coincida con ninguna regla de filtro.
 
 ```csharp
 public static LabelingRule CreateElseRule(Labeling labeling)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| labeling | Labeling | Etiquetado a aplicar. |
+| labeling | Labeling | Labeling a aplicar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Nuevo objeto LabelingRule.
 
@@ -26,7 +26,7 @@ Nuevo objeto LabelingRule.
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

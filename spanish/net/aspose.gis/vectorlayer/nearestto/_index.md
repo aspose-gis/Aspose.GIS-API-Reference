@@ -1,58 +1,58 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer método. Obtiene la entidad más cercana a la coordenada proporcionada.
+title: "VectorLayer.NearestTo"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VectorLayer. Obtiene la feature más cercana a la coordenada proporcionada."
 type: docs
-weight: 150
+weight: 170
 url: /es/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Obtiene la entidad más cercana a la coordenada proporcionada.
+Obtiene la característica más cercana a la coordenada proporcionada.
 
 ```csharp
 public Feature NearestTo(double x, double y)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | x | Double | X de la coordenada. |
 | y | Double | Y de la coordenada. |
 
-### Valor_devuelto
+### Valor devuelto
 
-La entidad más cercana a la coordenada proporcionada.
+La feature más cercana a la coordenada proporcionada.
 
 ### Ver también
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Obtiene la entidad más cercana al punto proporcionado.
+Obtiene la característica más cercana al punto proporcionado.
 
 ```csharp
 public Feature NearestTo(IPoint point)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| point | IPoint | El punto. |
+| punto | IPoint | El punto. |
 
-### Valor_devuelto
+### Valor devuelto
 
-La entidad más cercana al punto proporcionado.
+La feature más cercana al punto proporcionado.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El punto es`null`. |
+| ArgumentNullException | El punto es `null`. |
 | ArgumentException | El punto está vacío o no es válido. |
 
 ### Ver también
@@ -60,7 +60,7 @@ La entidad más cercana al punto proporcionado.
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

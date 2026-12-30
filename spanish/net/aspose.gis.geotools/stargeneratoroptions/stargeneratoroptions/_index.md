@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.StarGeneratorOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: StarGeneratorOptions constructor. Constructor predeterminado
+title: "StarGeneratorOptions.StarGeneratorOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor StarGeneratorOptions. Crea una instancia con campos iniciales por defecto"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-Constructor predeterminado
+Crea una instancia con campos de inicialización por defecto.
 
 ```csharp
 public StarGeneratorOptions()
@@ -17,7 +17,7 @@ public StarGeneratorOptions()
 ### Ver también
 
 * class [StarGeneratorOptions](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

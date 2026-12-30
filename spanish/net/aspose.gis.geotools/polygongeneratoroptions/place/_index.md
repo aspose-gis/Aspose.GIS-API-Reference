@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Place
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PolygonGeneratorOptions propiedad. Modo de colocación en celdas generadas.
+title: "PolygonGeneratorOptions.Place"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad PolygonGeneratorOptions. Modo de colocación en celdas generadas"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.geotools/polygongeneratoroptions/place/
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PolygonGeneratorOptions](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

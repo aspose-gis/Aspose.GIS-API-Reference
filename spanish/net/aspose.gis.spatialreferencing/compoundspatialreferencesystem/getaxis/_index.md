@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.GetAxis
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundSpatialReferenceSystem método. ObtenerAxis que describe dimension.
+title: "CompoundSpatialReferenceSystem.GetAxis"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CompoundSpatialReferenceSystem. Obtiene el eje que describe la dimensión"
 type: docs
 weight: 130
 url: /es/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/getaxis/
 ---
 ## CompoundSpatialReferenceSystem.GetAxis method
 
-Obtener[`Axis`](../../axis/) que describe dimension.
+Obtén [`Axis`](../../axis/) que describe la dimensión.
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| dimension | Int32 | Número de dimensión. |
+| dimensión | Int32 | Número de dimensión. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Eje que describe la dimensión.
 
@@ -26,13 +26,13 @@ Eje que describe la dimensión.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* es menor que 0 o mayor o igual a[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensión* es menor que 0 o mayor o igual a [`DimensionsCount`](../dimensionscount/) |
 
 ### Ver también
 
 * class [Axis](../../axis/)
 * class [CompoundSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

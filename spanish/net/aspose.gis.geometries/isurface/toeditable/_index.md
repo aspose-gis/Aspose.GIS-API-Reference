@@ -1,7 +1,7 @@
 ---
-title: ISurface.ToEditable
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ISurface método. Obtiene una copia editable de esta geometría.
+title: "ISurface.ToEditable"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método ISurface. Obtiene una copia editable de esta geometría"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.geometries/isurface/toeditable/
@@ -14,7 +14,7 @@ Obtiene una copia editable de esta geometría.
 public Surface ToEditable()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
@@ -22,7 +22,7 @@ Una copia editable de esta geometría.
 
 * class [Surface](../../surface/)
 * interface [ISurface](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../isurface/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

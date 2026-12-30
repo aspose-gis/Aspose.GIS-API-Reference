@@ -1,14 +1,14 @@
 ---
-title: CircularString.SetEmpty
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CircularString método. hace estoGeometry vacío.
+title: "CircularString.SetEmpty"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CircularString. Hace que esta Geometría esté vacía"
 type: docs
 weight: 180
 url: /es/net/aspose.gis.geometries/circularstring/setempty/
 ---
 ## CircularString.SetEmpty method
 
-hace esto[`Geometry`](../../geometry/) vacío.
+Hace que esta [`Geometry`](../../geometry/) quede vacía.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Ver también
 
 * class [CircularString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../circularstring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

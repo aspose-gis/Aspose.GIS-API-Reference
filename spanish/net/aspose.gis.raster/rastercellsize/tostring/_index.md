@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.ToString
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterCellSize método. Devuelve una cadena que representa el objeto actual.
+title: "RasterCellSize.ToString"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método RasterCellSize. Devuelve una cadena que representa el objeto actual"
 type: docs
 weight: 80
 url: /es/net/aspose.gis.raster/rastercellsize/tostring/
@@ -14,14 +14,14 @@ Devuelve una cadena que representa el objeto actual.
 public override string ToString()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una cadena que representa el objeto actual.
 
 ### Ver también
 
 * class [RasterCellSize](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rastercellsize/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

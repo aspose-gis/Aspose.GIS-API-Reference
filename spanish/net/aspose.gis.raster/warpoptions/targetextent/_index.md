@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetExtent
-second_title: Referencia de API de Aspose.GIS para .NET
-description: WarpOptions propiedad. Especifica los límites de la capa ráster para deformar. Si se establece ennull  la extensión se calcula durante la deformación para incluir todas las celdas del ráster.
+title: "WarpOptions.TargetExtent"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad WarpOptions. Especifica los límites de la capa raster a deformar. Si se establece en null, la extensión se calcula durante la deformación para incluir todas las celdas del raster."
 type: docs
 weight: 60
 url: /es/net/aspose.gis.raster/warpoptions/targetextent/
 ---
 ## WarpOptions.TargetExtent property
 
-Especifica los límites de la capa ráster para deformar. Si se establece en`null` , la extensión se calcula durante la deformación para incluir todas las celdas del ráster.
+Especifica los límites de la capa raster para deformar. Si se establece en `null`, la extensión se calcula durante la deformación para incluir todas las celdas del raster.
 
 ```csharp
 public Extent TargetExtent { get; set; }
@@ -18,7 +18,7 @@ public Extent TargetExtent { get; set; }
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WarpOptions](../)
-* espacio de nombres [Aspose.Gis.Raster](../../warpoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Geometry.Crosses
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Determina si esta geometría y una geometría especificada se cruzan.
+title: "Geometry.Crosses"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Determina si esta geometría y una geometría especificada se cruzan"
 type: docs
 weight: 170
 url: /es/net/aspose.gis.geometries/geometry/crosses/
@@ -14,31 +14,31 @@ Determina si esta geometría y una geometría especificada se cruzan.
 public bool Crosses(IGeometry other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | IGeometry | Una geometría. |
+| otro | IGeometry | Una geometría. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si esta geometría "cruza espacialmente" otra geometría.`false` de lo contrario.
+`true` si esta geometría "cruza espacialmente" otra geometría. `false` de lo contrario.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
-| ArgumentException | Una de las geometrías no es válida por lo que no se puede finalizar la operación. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de geometrías no son equivalentes. Puede utilizar[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir geometrías al mismo sistema de referencia espacial . |
+| ArgumentNullException | El argumento es `null`. |
+| ArgumentException | Una de las geometrías es inválida de tal manera que la operación no puede completarse. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de las geometrías no son equivalentes. Puede usar [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir las geometrías al mismo sistema de referencia espacial. |
 
-### Observaciones
+## Observaciones
 
-Este método prueba si las geometrías son cruces en términos de la matriz de intersección DE-9IM. Dos geometrías se cruzan entre sí si tienen algunos puntos interiores en común, pero no todos, y la dimensión de la intersección es menor que la dimensión de al menos uno de los geometrías. Es decir: dos[`LineString`](../../linestring/) s cross, si forman una letra 'X', una LineString y una[`Polygon`](../../polygon/) cruce si LineString atraviesa el interior de un polígono. Consulte la Especificación de características simples de OpenGIS para obtener más detalles sobre DE-9IM y la relación de "cruces espaciales".
+Este método prueba si las geometrías se cruzan en términos de la matriz de intersección DE-9IM. Dos geometrías se cruzan entre sí si comparten algunos, pero no todos, los puntos interiores y la dimensión de la intersección es menor que la dimensión de al menos una de las geometrías. Es decir: dos [`LineString`](../../linestring/) se cruzan si forman una letra 'X', un `LineString` y un [`Polygon`](../../polygon/) se cruzan si el `LineString` atraviesa el interior de un `Polygon`. Consulte la especificación OpenGIS Simple Features para obtener más detalles sobre DE-9IM y la relación "spatially crosses".
 
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

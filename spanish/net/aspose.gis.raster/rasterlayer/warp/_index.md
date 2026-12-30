@@ -1,40 +1,40 @@
 ---
-title: RasterLayer.Warp
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterLayer método. Deforma la capa ráster a otra.
+title: "RasterLayer.Warp"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método RasterLayer. Deforma la capa raster a otra"
 type: docs
 weight: 210
 url: /es/net/aspose.gis.raster/rasterlayer/warp/
 ---
 ## RasterLayer.Warp method
 
-Deforma la capa ráster a otra.
+Deforma la capa raster a otra.
 
 ```csharp
 public RasterLayer Warp(WarpOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| options | WarpOptions | Opciones para el procedimiento de reproyección. |
+| opciones | WarpOptions | Opciones para el procedimiento de reproyección. |
 
-### Valor_devuelto
+### Valor devuelto
 
-La capa ráster warp.
+La capa raster deformada.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento no puede ser nulo. Nombre del parámetro: opciones. |
+| ArgumentNullException | El argumento no puede ser nulo. Nombre del parámetro: options. |
 | ArgumentException | Sistema de referencia espacial de origen desconocido. |
-| InvalidOperationException | La capa original no puede ser otra WarpRasterLayer. |
+| InvalidOperationException | La capa original no puede ser otro WarpRasterLayer. |
 
 ### Ver también
 
 * class [WarpOptions](../../warpoptions/)
 * class [RasterLayer](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

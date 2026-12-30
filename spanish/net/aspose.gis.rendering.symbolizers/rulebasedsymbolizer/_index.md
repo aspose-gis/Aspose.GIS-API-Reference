@@ -1,14 +1,14 @@
 ---
-title: Class RuleBasedSymbolizer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer clase. Aplica un símbolo a las geometrías de entidades de acuerdo con las reglas definidas por el usuario.
+title: "Clase RuleBasedSymbolizer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer. Aplica un symbolizer a las geometrías de características según reglas definidas por el usuario"
 type: docs
-weight: 1930
+weight: 4380
 url: /es/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ---
 ## RuleBasedSymbolizer class
 
-Aplica un símbolo a las geometrías de entidades de acuerdo con las reglas definidas por el usuario.
+Aplica un simbolizador a las geometrías de características según reglas definidas por el usuario.
 
 ```csharp
 public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
@@ -18,7 +18,7 @@ public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
 
 | Nombre | Descripción |
 | --- | --- |
-| [RuleBasedSymbolizer](rulebasedsymbolizer/)() | Constructor predeterminado |
+| [RuleBasedSymbolizer](rulebasedsymbolizer/)() | El constructor predeterminado. |
 
 ## Propiedades
 
@@ -32,15 +32,15 @@ public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
 | Nombre | Descripción |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add)(Rule) | Agrega una regla. |
-| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Agrega nuevo[`Rule`](../rule/) . |
-| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | Agrega un símbolo que se aplicará a las entidades que no coincidan con ninguna regla de filtrado. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | Devuelve un enumerador que itera a través de las reglas. |
+| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Agrega una nueva [`Rule`](../rule/). |
+| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | Agrega un symbolizer que se aplicará a las características que no coincidan con ninguna regla de filtrado. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | Devuelve un enumerador que recorre las reglas. |
 
 ### Ver también
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
 * class [Rule](../rule/)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.Interval
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MarkerLine propiedad. Especifica el intervalo entre los marcadores a lo largo de la línea.
+title: "MarkerLine.Interval"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MarkerLine. Especifica el intervalo entre marcadores a lo largo de la línea"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.rendering.symbolizers/markerline/interval/
 ---
 ## MarkerLine.Interval property
 
-Especifica el intervalo entre los marcadores a lo largo de la línea.
+Especifica el intervalo entre marcadores a lo largo de la línea.
 
 ```csharp
 public Measurement Interval { get; set; }
@@ -18,7 +18,7 @@ public Measurement Interval { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

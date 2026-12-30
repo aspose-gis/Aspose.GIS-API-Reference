@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Sld El espacio de nombres proporciona clases para configurar SLD import.
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "El espacio de nombres Aspose.Gis.Rendering.Sld proporciona clases para configurar la importación de SLD"
 type: docs
-weight: 350
+weight: 730
 url: /es/net/aspose.gis.rendering.sld/
 ---
-`Aspose.Gis.Rendering.Sld` El espacio de nombres proporciona clases para configurar SLD import.
+El espacio de nombres `Aspose.Gis.Rendering.Sld` proporciona clases para configurar la importación de SLD.
 
 ## Clases
 

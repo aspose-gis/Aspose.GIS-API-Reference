@@ -1,9 +1,9 @@
 ---
-title: Enum LineLabelAlignment
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Labelings.LineLabelAlignment enumeración. Especifica cómo se alinea la etiqueta con la línea.
+title: "Enumeración LineLabelAlignment"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelAlignment enum. Especifica cómo se alinea la etiqueta con la línea"
 type: docs
-weight: 1640
+weight: 4090
 url: /es/net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 ## LineLabelAlignment enumeration
@@ -24,7 +24,7 @@ public enum LineLabelAlignment
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

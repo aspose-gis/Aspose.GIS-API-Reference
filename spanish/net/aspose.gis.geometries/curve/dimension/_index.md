@@ -1,14 +1,14 @@
 ---
-title: Curve.Dimension
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Curve propiedad. Obtiene la dimensión topológica de esteGeometry .
+title: "Curve.Dimension"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Curve. Obtiene la dimensión topológica de esta Geometry"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/curve/dimension/
 ---
 ## Curve.Dimension property
 
-Obtiene la dimensión topológica de este[`Geometry`](../../geometry/) .
+Obtiene la dimensión topológica de esta [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Curve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../curve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

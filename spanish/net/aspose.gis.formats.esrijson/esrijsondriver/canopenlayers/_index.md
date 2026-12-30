@@ -1,7 +1,7 @@
 ---
-title: EsriJsonDriver.CanOpenLayers
-second_title: Referencia de API de Aspose.GIS para .NET
-description: EsriJsonDriver propiedad. Obtiene un valor que indica si este controlador puede abrir capas vectoriales.
+title: "EsriJsonDriver.CanOpenLayers"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de EsriJsonDriver. Obtiene un valor que indica si este controlador puede abrir capas vectoriales"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.formats.esrijson/esrijsondriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si este controlador puede abrir capas vectoriales.
 public override bool CanOpenLayers { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` , si este controlador puede abrir capas vectoriales; de lo contrario,`false` .
+`true`, si este controlador puede abrir capas vectoriales; de lo contrario, `false`.
 
 ### Ver también
 
 * class [EsriJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

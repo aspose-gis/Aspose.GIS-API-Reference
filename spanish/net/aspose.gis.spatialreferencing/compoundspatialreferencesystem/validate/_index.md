@@ -1,31 +1,31 @@
 ---
-title: CompoundSpatialReferenceSystem.Validate
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundSpatialReferenceSystem método. Determine si este SRS es válido. VerValidate para descripción de validez.
+title: "CompoundSpatialReferenceSystem.Validate"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CompoundSpatialReferenceSystem. Determina si este SRS es válido. Consulte Validate para la descripción de validez"
 type: docs
 weight: 160
 url: /es/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/validate/
 ---
 ## CompoundSpatialReferenceSystem.Validate method
 
-Determine si este SRS es válido. Ver[`Validate`](../../spatialreferencesystem/validate/) para descripción de validez.
+Determina si este SRS es válido. Ver [`Validate`](../../spatialreferencesystem/validate/) para la descripción de validez.
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| errorMessage | String& | Descripción de la invalidez (si el resultado es`false`) |
+| errorMessage | String& | Descripción de la invalidez (si el resultado es `false`) |
 
-### Valor_devuelto
+### Valor devuelto
 
-Si este SRS es válido -`true` , de lo contrario -`false`.
+Si este SRS es válido - `true`, de lo contrario - `false`.
 
 ### Ver también
 
 * class [CompoundSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

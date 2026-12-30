@@ -1,7 +1,7 @@
 ---
-title: Projection.GetParameterValue
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Projection método. Obtiene el parámetro con el nombre especificado de esta proyección.
+title: "Projection.GetParameterValue"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Projection método. Obtiene el parámetro con el nombre especificado de esta proyección"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.spatialreferencing/projection/getparametervalue/
@@ -14,14 +14,14 @@ Obtiene el parámetro con el nombre especificado de esta proyección.
 public double GetParameterValue(string name, ParameterType type = ParameterType.Other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| name | String | Nombre del parámetro. |
-| type | ParameterType | Tipo de parámetro. Define el factor unitario que se dejará de aplicar: si el tipo esLinear entonces[`LinearParametersUnit`](../linearparametersunit/) se dejará de aplicar y el resultado estará en metros. si el tipo esAngular entonces[`AngularParametersUnit`](../angularparametersunit/) se dejará de aplicar y el resultado estará en radianes. si el tipo esOtherel valor del parámetro se devolverá 'tal cual'. |
+| nombre | String | Nombre del parámetro. |
+| type | ParameterType | Tipo de parámetro. Define el factor de unidad que se aplicará: si el tipo es Linear entonces [`LinearParametersUnit`](../linearparametersunit/) se aplicará y el resultado estará en metros. si el tipo es Angular entonces [`AngularParametersUnit`](../angularparametersunit/) se aplicará y el resultado estará en radianes. si el tipo es Other el valor del parámetro se devolverá 'as is'. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Parámetro con nombre especificado.
+Parámetro con el nombre especificado.
 
 ### Excepciones
 
@@ -34,7 +34,7 @@ Parámetro con nombre especificado.
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../projection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

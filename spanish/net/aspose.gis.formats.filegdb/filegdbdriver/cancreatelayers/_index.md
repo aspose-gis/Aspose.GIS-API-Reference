@@ -1,7 +1,7 @@
 ---
-title: FileGdbDriver.CanCreateLayers
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileGdbDriver propiedad. Obtiene un valor que indica si este controlador puede crear capas vectoriales.
+title: "FileGdbDriver.CanCreateLayers"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad FileGdbDriver. Obtiene un valor que indica si este controlador puede crear capas vectoriales"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.formats.filegdb/filegdbdriver/cancreatelayers/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si este controlador puede crear capas vectoriales.
 public override bool CanCreateLayers { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` , si este controlador puede crear capas vectoriales; de lo contrario,`false` .
+`true`, si este controlador puede crear capas vectoriales; de lo contrario, `false`.
 
 ### Ver también
 
 * class [FileGdbDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

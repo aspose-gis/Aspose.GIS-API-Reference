@@ -1,7 +1,7 @@
 ---
-title: Geometry.RoundM
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Redondea la coordenada M a un número especificado de dígitos fraccionarios.
+title: "Geometry.RoundM"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método de Geometry. Redondea la coordenada M a un número especificado de dígitos fraccionarios."
 type: docs
 weight: 320
 url: /es/net/aspose.gis.geometries/geometry/roundm/
@@ -14,9 +14,9 @@ Redondea la coordenada M a un número especificado de dígitos fraccionarios.
 public void RoundM(int digits)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| digits | Int32 | Número de dígitos fraccionarios. |
+| dígitos | Int32 | Número de dígitos fraccionarios. |
 
 ### Excepciones
 
@@ -27,7 +27,7 @@ public void RoundM(int digits)
 ### Ver también
 
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

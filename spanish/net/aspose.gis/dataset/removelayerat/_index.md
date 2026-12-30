@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayerAt
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Dataset método. Elimina la capa vectorial en el índice especificado.
+title: "Dataset.RemoveLayerAt"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Dataset. Elimina la capa vectorial en el índice especificado"
 type: docs
-weight: 140
+weight: 160
 url: /es/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
@@ -14,23 +14,23 @@ Elimina la capa vectorial en el índice especificado.
 public virtual void RemoveLayerAt(int index)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| index | Int32 | índice de la capa |
+| índice | Int32 | Índice de la capa |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
 | ArgumentOutOfRangeException | El índice está fuera de rango. |
-| NotSupportedException | No se admite la eliminación de capas. |
-| IOException | Se produjo un error de E/S. |
+| NotSupportedException | La eliminación de capas no está soportada. |
+| IOException | Ocurrió un error de E/S. |
 | [GisException](../../gisexception/) | Error al eliminar la capa. |
 
 ### Ver también
 
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

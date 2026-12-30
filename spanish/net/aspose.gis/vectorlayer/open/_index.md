@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Open
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer método. Abre la capa para lectura.
+title: "VectorLayer.Open"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VectorLayer. Abra la capa para lectura"
 type: docs
 weight: 20
 url: /es/net/aspose.gis/vectorlayer/open/
@@ -14,12 +14,12 @@ Abre la capa para lectura.
 public static VectorLayer Open(string path, FileDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | String | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo lectura.
 
@@ -27,17 +27,17 @@ Una capa de solo lectura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,12 +49,12 @@ Abre la capa para lectura.
 public static VectorLayer Open(AbstractPath path, FileDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | AbstractPath | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo lectura.
 
@@ -62,18 +62,18 @@ Una capa de solo lectura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,13 +85,13 @@ Abre la capa para lectura.
 public static VectorLayer Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo lectura.
 
@@ -99,18 +99,18 @@ Una capa de solo lectura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,13 +122,13 @@ Abre la capa para lectura.
 public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo lectura.
 
@@ -136,10 +136,10 @@ Una capa de solo lectura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
@@ -147,7 +147,7 @@ Una capa de solo lectura.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

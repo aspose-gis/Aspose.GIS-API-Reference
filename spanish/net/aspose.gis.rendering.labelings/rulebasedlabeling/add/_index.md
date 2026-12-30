@@ -1,31 +1,31 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RuleBasedLabeling método. Agrega nuevoLabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método RuleBasedLabeling. Añade un nuevo LabelingRule"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-Agrega nuevo[`LabelingRule`](../../labelingrule/) .
+Añade un nuevo [`LabelingRule`](../../labelingrule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | filter | Func`2 | Determina cuándo se debe aplicar el etiquetado a una entidad. |
-| labeling | Labeling | Etiquetado para aplicar a una característica cuando*filter* devuelve verdadero. |
+| labeling | Labeling | Etiquetado a aplicar a una entidad cuando *filter* devuelve true. |
 
 ### Ver también
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,21 +37,21 @@ Agrega una regla.
 public void Add(LabelingRule rule)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rule | LabelingRule | Regla para agregar. |
+| regla | LabelingRule | Regla a añadir. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 
 ### Ver también
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

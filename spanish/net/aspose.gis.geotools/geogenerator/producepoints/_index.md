@@ -1,34 +1,34 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeoGenerator método. Crea una matriz de puntos pertenecientes al área especificada.
+title: "GeoGenerator.ProducePoints"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeoGenerator. Crea una matriz de puntos que pertenecen al área especificada"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.geotools/geogenerator/producepoints/
 ---
 ## GeoGenerator.ProducePoints method
 
-Crea una matriz de puntos pertenecientes al área especificada.
+Crea una matriz de puntos que pertenecen al área especificada.
 
 ```csharp
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | Extent | Área especificada (ver[`Medida`](../../../aspose.gis/extent/)). |
-| options | PointGeneratorOptions | Opciones de creación de puntos (ver[`Opciones del generador de puntos`](../../pointgeneratoroptions/)). |
+| rect | Extent | Área especificada (ver [`Extent`](../../../aspose.gis/extent/)). |
+| options | PointGeneratorOptions | Opciones de creación de puntos (ver [`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
 
-### Valor_devuelto
+### Valor devuelto
 
-Matriz de puntos (ver enumeración de[`IGeometría`](../../../aspose.gis.geometries/igeometry/)).
+Matriz de puntos (ver enumeración de [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
 | ArgumentOutOfRangeException | El número de puntos debe ser mayor que uno. |
-| NullReferenceException | La extensión debe tener un valor (no ser NULL). |
+| NullReferenceException | El Extent debe tener un valor (no ser NULL). |
 
 ### Ver también
 
@@ -36,7 +36,7 @@ Matriz de puntos (ver enumeración de[`IGeometría`](../../../aspose.gis.geometr
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../geogenerator/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

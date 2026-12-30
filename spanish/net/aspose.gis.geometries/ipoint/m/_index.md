@@ -1,7 +1,7 @@
 ---
-title: IPoint.M
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IPoint propiedad. Obtiene la coordenada m.
+title: "IPoint.M"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad IPoint. Obtiene la mcoordinate"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/ipoint/m/
@@ -17,7 +17,7 @@ public double M { get; }
 ### Ver también
 
 * interface [IPoint](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../ipoint/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

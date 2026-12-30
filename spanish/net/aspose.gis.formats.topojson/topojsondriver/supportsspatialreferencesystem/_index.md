@@ -1,7 +1,7 @@
 ---
-title: TopoJsonDriver.SupportsSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: TopoJsonDriver método. Determina si el sistema de referencia espacial especificado es compatible con el controlador.
+title: "TopoJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método de TopoJsonDriver. Determina si el sistema de referencia espacial especificado es compatible con el controlador"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.formats.topojson/topojsondriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Determina si el sistema de referencia espacial especificado es compatible con el
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador.
 
-### Observaciones
+## Observaciones
 
-Para TopoJSON, el único sistema de referencia espacial admitido es 'nulo', ya que no hay forma de almacenar información del sistema de referencia espacial en el archivo TopoJSON y la especificación TopoJSON no especifica cuál es el sistema de referencia espacial de geometrías en el archivo TopoJSON.
+Para TopoJSON, el único sistema de referencia espacial compatible es 'null', ya que no hay forma de almacenar información del sistema de referencia espacial en un archivo TopoJSON y la especificación de TopoJSON no especifica cuál es el sistema de referencia espacial de las geometrías en un archivo TopoJSON.
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

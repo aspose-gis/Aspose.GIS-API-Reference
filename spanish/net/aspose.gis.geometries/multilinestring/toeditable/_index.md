@@ -1,7 +1,7 @@
 ---
-title: MultiLineString.ToEditable
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MultiLineString método. Obtiene una copia editable de esta geometría.
+title: "MultiLineString.ToEditable"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método MultiLineString. Obtiene una copia editable de esta geometría"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geometries/multilinestring/toeditable/
@@ -14,14 +14,14 @@ Obtiene una copia editable de esta geometría.
 public MultiLineString ToEditable()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
 ### Ver también
 
 * class [MultiLineString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../multilinestring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

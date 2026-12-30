@@ -1,38 +1,39 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystem método. Crear SRS local.
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método SpatialReferenceSystem. Crear un Sistema de Referencia Espacial local"
 type: docs
 weight: 370
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-Crear SRS local.
+Cree un Sistema de Referencia Espacial local.
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
     ICollection<Axis> axises, Identifier identifier = null)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| name | String | Nombre de SRS. |
-| datum | LocalDatum | Dato a utilizar en SRS. |
-| unit | Unit | Unidad a utilizar en SRS. |
-| axises | ICollection`1 | Ejes a utilizar en SRS. No debe estar vacío |
-| identifier | Identifier | Identificador, que se adjuntará al SRS. Adjuntar un identificador no modificará otros parámetros de SRS. Depende de usted garantizar la coherencia del identificador y los parámetros de SRS. |
+| nombre | String | Nombre del Sistema de Referencia Espacial. |
+| datum | LocalDatum | Datum a usar en SRS. |
+| unidad | Unidad | Unidad a usar en SRS. |
+| ejes | ICollection`1 | Ejes a usar en SRS. Debe no estar vacío |
+| identificador | Identificador | Identificador que se adjuntará al SRS. Adjuntar un Identificador no modificará otros parámetros del SRS. Depende de ti asegurar la consistencia del identificador y los parámetros del SRS. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Nuevo SRS Local.
+Nuevo Sistema de Referencia Espacial local.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| InvalidOperationException | *axises* esta vacio. |
-| ArgumentNullException | Cualquier argumento, excepto*identifier* es nulo. |
+| InvalidOperationException | Debe haber al menos un eje. |
+| InvalidOperationException | *ejes* está vacío. |
+| ArgumentNullException | Cualquier argumento, excepto *identificador*, es nulo. |
 
 ### Ver también
 
@@ -42,7 +43,7 @@ Nuevo SRS Local.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

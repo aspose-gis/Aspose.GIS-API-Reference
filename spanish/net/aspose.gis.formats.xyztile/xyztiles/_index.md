@@ -1,14 +1,14 @@
 ---
-title: Class XyzTiles
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.XyzTile.XyzTiles clase. A XyzTiles proporciona acceso aXyzTile objetos.
+title: "Clase XyzTiles"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Formats.XyzTile.XyzTiles clase. Un XyzTiles proporciona acceso a objetos XyzTile"
 type: docs
-weight: 740
+weight: 2410
 url: /es/net/aspose.gis.formats.xyztile/xyztiles/
 ---
 ## XyzTiles class
 
-A XyzTiles proporciona acceso aXyzTile objetos.
+Un XyzTiles proporciona acceso a objetos XyzTile.
 
 ```csharp
 public sealed class XyzTiles : WebTiles
@@ -18,20 +18,20 @@ public sealed class XyzTiles : WebTiles
 
 | Nombre | Descripción |
 | --- | --- |
-| [XyzTiles](xyztiles/)(XyzConnection) | Crear una instancia de`XyzTiles` . |
+| [XyzTiles](xyztiles/)(XyzConnection) | Crea una instancia de `XyzTiles`. |
 
 ## Métodos
 
 | Nombre | Descripción |
 | --- | --- |
-| override [Dispose](../../aspose.gis.formats.xyztile/xyztiles/dispose/)() | Realiza tareas definidas por la aplicación asociadas con la liberación, la liberación o el restablecimiento de recursos no administrados. |
+| override [Dispose](../../aspose.gis.formats.xyztile/xyztiles/dispose/)() | Realiza tareas definidas por la aplicación asociadas con la liberación, el despacho o el restablecimiento de recursos no administrados. |
 | [GetTile](../../aspose.gis.formats.xyztile/xyztiles/gettile/)(int, int, int) | Carga el mosaico especificado. |
-| [GetTiles](../../aspose.gis.formats.xyztile/xyztiles/gettiles/)(int, Extent) | Carga mosaicos por el cuadro delimitador espacial y el nivel de zoom. |
+| [GetTiles](../../aspose.gis.formats.xyztile/xyztiles/gettiles/)(int, Extent) | Carga mosaicos según el cuadro delimitador espacial y el nivel de zoom. |
 
 ### Ver también
 
 * class [WebTiles](../../aspose.gis.raster.web/webtiles/)
-* espacio de nombres [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.DriverOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SavingOptions propiedad. Opciones específicas del controlador para la capa de salida.
+title: "SavingOptions.DriverOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SavingOptions. Opciones específicas del controlador para la capa de salida"
 type: docs
 weight: 30
 url: /es/net/aspose.gis/savingoptions/driveroptions/
@@ -18,7 +18,7 @@ public DriverOptions DriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [SavingOptions](../)
-* espacio de nombres [Aspose.Gis](../../savingoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

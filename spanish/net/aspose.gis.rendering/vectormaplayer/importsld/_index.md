@@ -1,76 +1,76 @@
 ---
-title: VectorMapLayer.ImportSld
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorMapLayer método. Importa el estilo del archivo Styled Layer Descriptor ubicado en la ruta especificada.
+title: "VectorMapLayer.ImportSld"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VectorMapLayer. Importa estilo desde el archivo Styled Layer Descriptor ubicado en la ruta especificada"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.rendering/vectormaplayer/importsld/
 ---
 ## ImportSld(string, SldImportOptions) {#importsld_1}
 
-Importa el estilo del archivo Styled Layer Descriptor ubicado en la ruta especificada.
+Importa estilo desde el archivo Styled Layer Descriptor ubicado en la ruta especificada.
 
 ```csharp
 public void ImportSld(string path, SldImportOptions options = null)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo descriptor de capa con estilo. |
-| options | SldImportOptions | Opciones de importación. |
+| ruta | String | Ruta al archivo Styled Layer Descriptor. |
+| opciones | SldImportOptions | Opciones de importación. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 | XmlException | Se produjo un error al analizar el XML. |
-| FormatException | No se encontró ningún estilo SLD en el XML. |
+| FormatException | No se encontró estilo SLD en el XML. |
 
-### Observaciones
+## Observaciones
 
-Este método sobrescribe el valor del[`Symbolizer`](../symbolizer/) propiedad.
+Este método sobrescribe el valor de la propiedad [`Symbolizer`](../symbolizer/).
 
 ### Ver también
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../vectormaplayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ImportSld(AbstractPath, SldImportOptions) {#importsld}
 
-Importa el estilo del archivo Styled Layer Descriptor ubicado en la ruta especificada.
+Importa estilo desde el archivo Styled Layer Descriptor ubicado en la ruta especificada.
 
 ```csharp
 public void ImportSld(AbstractPath path, SldImportOptions options = null)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo descriptor de capa con estilo. |
-| options | SldImportOptions | Opciones de importación. |
+| ruta | AbstractPath | Ruta al archivo Styled Layer Descriptor. |
+| opciones | SldImportOptions | Opciones de importación. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 | XmlException | Se produjo un error al analizar el XML. |
-| FormatException | No se encontró ningún estilo SLD en el XML. |
+| FormatException | No se encontró estilo SLD en el XML. |
 
-### Observaciones
+## Observaciones
 
-Este método sobrescribe el valor del[`Symbolizer`](../symbolizer/) propiedad.
+Este método sobrescribe el valor de la propiedad [`Symbolizer`](../symbolizer/).
 
 ### Ver también
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../vectormaplayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

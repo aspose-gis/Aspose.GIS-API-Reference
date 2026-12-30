@@ -1,14 +1,14 @@
 ---
-title: Class GeoTiffDriver
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.GeoTiff.GeoTiffDriver clase. Un controlador para el ráster Geo TIFF.
+title: "Clase GeoTiffDriver"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Formats.GeoTiff.GeoTiffDriver clase. Un controlador para el ráster Geo TIFF"
 type: docs
-weight: 320
+weight: 1930
 url: /es/net/aspose.gis.formats.geotiff/geotiffdriver/
 ---
 ## GeoTiffDriver class
 
-Un controlador para el ráster Geo TIFF.
+Un controlador para el raster Geo TIFF.
 
 ```csharp
 public class GeoTiffDriver : RasterDriver
@@ -18,7 +18,7 @@ public class GeoTiffDriver : RasterDriver
 
 | Nombre | Descripción |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Obtiene un valor que indica si este controlador puede abrir capas ráster. |
+| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Obtiene un valor que indica si este controlador puede abrir capas raster. |
 
 ## Métodos
 
@@ -34,7 +34,7 @@ public class GeoTiffDriver : RasterDriver
 ### Ver también
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* espacio de nombres [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MixedGeometrySymbolizer.MixedGeometrySymbolizer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MixedGeometrySymbolizer constructor. Constructor predeterminado
+title: "MixedGeometrySymbolizer.MixedGeometrySymbolizer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "MixedGeometrySymbolizer constructor. Crea una nueva instancia"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer constructor
 
-Constructor predeterminado
+Crea una nueva instancia.
 
 ```csharp
 public MixedGeometrySymbolizer()
@@ -17,7 +17,7 @@ public MixedGeometrySymbolizer()
 ### Ver también
 
 * class [MixedGeometrySymbolizer](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

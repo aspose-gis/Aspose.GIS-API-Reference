@@ -1,7 +1,7 @@
 ---
-title: CircularString.IsEmpty
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CircularString propiedad. Obtiene un valor que indica si esta instancia está vacía.
+title: "CircularString.IsEmpty"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad CircularString. Obtiene un valor que indica si esta instancia está vacía"
 type: docs
 weight: 80
 url: /es/net/aspose.gis.geometries/circularstring/isempty/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia está vacía.
 public override bool IsEmpty { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia está vacía; de lo contrario,`false` .
+`true` si esta instancia está vacía; de lo contrario, `false`.
 
 ### Ver también
 
 * class [CircularString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../circularstring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

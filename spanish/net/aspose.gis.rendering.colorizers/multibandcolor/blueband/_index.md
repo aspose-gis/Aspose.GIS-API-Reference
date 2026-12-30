@@ -1,7 +1,7 @@
 ---
-title: MultiBandColor.BlueBand
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MultiBandColor propiedad. Especifica el componente azul para nuestro ráster.
+title: "MultiBandColor.BlueBand"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MultiBandColor. Especifica el componente azul para nuestro ráster"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.rendering.colorizers/multibandcolor/blueband/
@@ -18,7 +18,7 @@ public BandColor BlueBand { get; set; }
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* espacio de nombres [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

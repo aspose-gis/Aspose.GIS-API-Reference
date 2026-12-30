@@ -1,20 +1,20 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CurvePolygon método. Encuentra un punto que está garantizado para estar en este polígono curvo.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CurvePolygon. Encuentra un punto que está garantizado que se encuentre en este polígono curvo"
 type: docs
 weight: 150
 url: /es/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-Encuentra un punto que está garantizado para estar en este polígono curvo.
+Encuentra un punto que se garantiza que está en este polígono curvo.
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Un punto en este polígono curvo. Un punto vacío si este polígono curvo no tiene interior.
 
@@ -22,13 +22,13 @@ Un punto en este polígono curvo. Un punto vacío si este polígono curvo no tie
 
 | excepción | condición |
 | --- | --- |
-| InvalidOperationException | polígono curvo no es válido de tal manera que la operación no se puede completar. |
+| InvalidOperationException | El polígono curvo es inválido de tal manera que la operación no puede completarse. |
 
 ### Ver también
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../curvepolygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

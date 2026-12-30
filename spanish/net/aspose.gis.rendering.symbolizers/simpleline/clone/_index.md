@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Clone
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleLine método. Clona esta instancia.
+title: "SimpleLine.Clone"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método SimpleLine. Clona esta instancia"
 type: docs
 weight: 110
 url: /es/net/aspose.gis.rendering.symbolizers/simpleline/clone/
@@ -14,14 +14,14 @@ Clona esta instancia.
 public SimpleLine Clone()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Un clon de esta instancia.
+Una copia de esta instancia.
 
 ### Ver también
 
 * class [SimpleLine](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

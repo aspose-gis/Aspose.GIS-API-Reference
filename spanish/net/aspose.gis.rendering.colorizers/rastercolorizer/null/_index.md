@@ -1,14 +1,14 @@
 ---
-title: RasterColorizer.Null
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterColorizer propiedad. ElNullColorizer no dibuja nada y efectivamente omite la representación de las celdas a las que se aplica.
+title: "RasterColorizer.Null"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "RasterColorizer propiedad. El NullColorizer no dibuja nada y efectivamente omite el renderizado de las celdas a las que se aplica"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.colorizers/rastercolorizer/null/
 ---
 ## RasterColorizer.Null property
 
-El[`NullColorizer`](../../nullcolorizer/) no dibuja nada y efectivamente omite la representación de las celdas a las que se aplica.
+El [`NullColorizer`](../../nullcolorizer/) no dibuja nada y efectivamente omite el renderizado de las celdas a las que se aplica.
 
 ```csharp
 public static NullColorizer Null { get; }
@@ -18,7 +18,7 @@ public static NullColorizer Null { get; }
 
 * class [NullColorizer](../../nullcolorizer/)
 * class [RasterColorizer](../)
-* espacio de nombres [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

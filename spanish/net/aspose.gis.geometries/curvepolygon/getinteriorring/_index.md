@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.GetInteriorRing
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CurvePolygon método. Obtiene el anillo interior por su índice.
+title: "CurvePolygon.GetInteriorRing"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CurvePolygon. Obtiene el anillo interior por su índice"
 type: docs
 weight: 140
 url: /es/net/aspose.gis.geometries/curvepolygon/getinteriorring/
@@ -14,11 +14,11 @@ Obtiene el anillo interior por su índice.
 public ICurve GetInteriorRing(int index)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| index | Int32 | El índice. |
+| índice | Int32 | El índice. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El anillo interior.
 
@@ -32,7 +32,7 @@ El anillo interior.
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../curvepolygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

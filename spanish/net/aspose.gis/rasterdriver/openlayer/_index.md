@@ -1,7 +1,7 @@
 ---
-title: RasterDriver.OpenLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterDriver método. Abre la capa para lectura.
+title: "RasterDriver.OpenLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método RasterDriver. Abre la capa para lectura"
 type: docs
 weight: 20
 url: /es/net/aspose.gis/rasterdriver/openlayer/
@@ -14,23 +14,23 @@ Abre la capa para lectura.
 public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | RasterDriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | RasterDriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Una instancia de [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas ráster (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas raster (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
@@ -38,8 +38,8 @@ una instancia de[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* espacio de nombres [Aspose.Gis](../../rasterdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,28 +51,28 @@ Abre la capa para lectura.
 public RasterLayer OpenLayer(string path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
+| ruta | String | Ruta al archivo. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Una instancia de [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas ráster (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | La ruta es `null`. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas raster (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriver](../)
-* espacio de nombres [Aspose.Gis](../../rasterdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -84,29 +84,29 @@ Abre la capa para lectura.
 public RasterLayer OpenLayer(AbstractPath path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
+| ruta | AbstractPath | Ruta al archivo. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Una instancia de [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas ráster (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | La ruta es `null`. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas raster (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriver](../)
-* espacio de nombres [Aspose.Gis](../../rasterdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -118,30 +118,30 @@ Abre la capa para lectura.
 public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| options | RasterDriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| opciones | RasterDriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Una instancia de [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas ráster (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas raster (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* espacio de nombres [Aspose.Gis](../../rasterdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

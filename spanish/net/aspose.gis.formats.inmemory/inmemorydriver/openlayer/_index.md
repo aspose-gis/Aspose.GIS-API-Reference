@@ -1,7 +1,7 @@
 ---
-title: InMemoryDriver.OpenLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: InMemoryDriver método. Abre una capa para lectura.
+title: "InMemoryDriver.OpenLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método InMemoryDriver. Abre una capa para lectura."
 type: docs
 weight: 50
 url: /es/net/aspose.gis.formats.inmemory/inmemorydriver/openlayer/
@@ -14,14 +14,14 @@ Abre una capa para lectura.
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ver también
 
@@ -29,7 +29,7 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [InMemoryDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

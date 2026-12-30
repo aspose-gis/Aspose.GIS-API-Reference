@@ -1,7 +1,7 @@
 ---
-title: RasterRect.Y
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterRect propiedad. Obtiene la fila inicial coordenada y.
+title: "RasterRect.Y"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterRect. Obtiene la coordenada y de la fila inicial"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.raster/rasterrect/y/
@@ -17,7 +17,7 @@ public int Y { get; }
 ### Ver también
 
 * class [RasterRect](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterrect/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class RasterImageMarker
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Symbolizers.RasterImageMarker clase. Este símbolo representa una imagen ráster proporcionada.
+title: "Clase RasterImageMarker"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Symbolizers.RasterImageMarker. Este simbolizador renderiza una imagen raster proporcionada"
 type: docs
-weight: 1900
+weight: 4350
 url: /es/net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 ---
 ## RasterImageMarker class
 
-Este símbolo representa una imagen ráster proporcionada.
+Este simbolizador renderiza una imagen raster proporcionada.
 
 ```csharp
 public class RasterImageMarker : VectorSymbolizer
@@ -18,22 +18,22 @@ public class RasterImageMarker : VectorSymbolizer
 
 | Nombre | Descripción |
 | --- | --- |
-| [RasterImageMarker](rasterimagemarker/#constructor)(AbstractPath) | Inicializa una nueva instancia del`RasterImageMarker` clase. |
-| [RasterImageMarker](rasterimagemarker/#constructor_1)(RasterImageMarker) | Inicializa una nueva instancia del`RasterImageMarker` clase. |
-| [RasterImageMarker](rasterimagemarker/#constructor_2)(string) | Inicializa una nueva instancia del`RasterImageMarker` clase. |
+| [RasterImageMarker](rasterimagemarker/#constructor)(AbstractPath) | Inicializa una nueva instancia de la clase `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor_1)(RasterImageMarker) | Inicializa una nueva instancia de la clase `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor_2)(string) | Inicializa una nueva instancia de la clase `RasterImageMarker`. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | Una devolución de llamada que se usa para configurar este símbolo antes de representar una característica. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | Una devolución de llamada que se usa para configurar este simbolizador antes de renderizar una entidad. |
 | [Height](../../aspose.gis.rendering.symbolizers/rasterimagemarker/height/) { get; set; } | Especifica la altura del marcador. |
-| [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/) { get; set; } | especifica qué lado de la forma de un marcador se alineará horizontalmente con la ubicación del punto. |
-| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/) { get; set; } | Especifica el desfase horizontal desde una ubicación de punto hasta el punto de anclaje de la forma. |
-| [Opacity](../../aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/) { get; set; } | Opacidad de la capa. El valor predeterminado es 1,0. |
-| [Rotation](../../aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/) { get; set; } | Especifica la rotación del símbolo sobre su punto central, en grados decimales. Los valores positivos indican rotación en el sentido de las agujas del reloj, los valores negativos indican rotación en sentido antihorario. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/) { get; set; } | Especifica qué lado de la forma de un marcador se alineará verticalmente con la ubicación del punto. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/) { get; set; } | Especifica el desfase vertical desde la ubicación de un punto hasta el punto de anclaje de la forma. |
+| [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/) { get; set; } | especifica qué lado de la forma del marcador se alineará horizontalmente con la ubicación del punto. |
+| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/) { get; set; } | Especifica el desplazamiento horizontal desde la ubicación de un punto hasta el punto de anclaje de la forma. |
+| [Opacity](../../aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/) { get; set; } | Opacidad de la capa. El valor predeterminado es 1.0. |
+| [Rotation](../../aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/) { get; set; } | Especifica la rotación del símbolo alrededor de su punto central, en grados decimales. Los valores positivos indican rotación en sentido horario, los valores negativos indican rotación en sentido antihorario. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/) { get; set; } | Especifica qué lado de una forma de marcador se alineará verticalmente con la ubicación del punto. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/) { get; set; } | Especifica el desplazamiento vertical desde la ubicación del punto hasta el punto de anclaje de la forma. |
 | [Width](../../aspose.gis.rendering.symbolizers/rasterimagemarker/width/) { get; set; } | Especifica el ancho del marcador. |
 
 ## Métodos
@@ -45,7 +45,7 @@ public class RasterImageMarker : VectorSymbolizer
 ### Ver también
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

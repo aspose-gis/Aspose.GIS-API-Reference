@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.AsByte
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IRasterValues método. Convierte los datos de banda especificados en unbyte valor.
+title: "IRasterValues.AsByte"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método IRasterValues. Convierte los datos de la banda especificada a un valor byte"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.raster/irastervalues/asbyte/
 ---
 ## IRasterValues.AsByte method
 
-Convierte los datos de banda especificados en un`byte` valor.
+Convierte los datos de la banda especificada a un valor `byte`.
 
 ```csharp
 public byte AsByte(int bandIndex = 0)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| bandIndex | Int32 | El índice de la banda. La numeración comienza desde 0. |
+| bandIndex | Int32 | El índice de la banda. La numeración comienza en 0. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El valor convertido.
 
 ### Ver también
 
 * interface [IRasterValues](../)
-* espacio de nombres [Aspose.Gis.Raster](../../irastervalues/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

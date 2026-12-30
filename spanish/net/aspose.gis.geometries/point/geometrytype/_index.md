@@ -1,7 +1,7 @@
 ---
-title: Point.GeometryType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Point propiedad. Obtiene el tipo de la geometría.
+title: "Point.GeometryType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Point. Obtiene el tipo de la geometría"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/point/geometrytype/
@@ -14,7 +14,7 @@ Obtiene el tipo de la geometría.
 public override GeometryType GeometryType { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El tipo de la geometría.
 
@@ -22,7 +22,7 @@ El tipo de la geometría.
 
 * enum [GeometryType](../../geometrytype/)
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

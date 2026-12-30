@@ -1,20 +1,20 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer propiedad. Obtiene el tipo de geometría de la capa.
+title: "VectorLayer.GeometryType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VectorLayer. Obtiene el tipo de la geometría de la capa"
 type: docs
 weight: 60
 url: /es/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Obtiene el tipo de geometría de la capa.
+Obtiene el tipo de la geometría para la capa.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El tipo de la geometría.
 
@@ -28,7 +28,7 @@ El tipo de la geometría.
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

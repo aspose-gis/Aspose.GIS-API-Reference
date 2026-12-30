@@ -1,7 +1,7 @@
 ---
-title: Polygon.GetInteriorRing
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Polygon método. Obtiene el anillo interior por su índice.
+title: "Polygon.GetInteriorRing"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Polygon. Obtiene el anillo interior por su índice"
 type: docs
 weight: 130
 url: /es/net/aspose.gis.geometries/polygon/getinteriorring/
@@ -14,11 +14,11 @@ Obtiene el anillo interior por su índice.
 public ILinearRing GetInteriorRing(int index)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| index | Int32 | El índice. |
+| índice | Int32 | El índice. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El anillo interior.
 
@@ -32,7 +32,7 @@ El anillo interior.
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../polygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

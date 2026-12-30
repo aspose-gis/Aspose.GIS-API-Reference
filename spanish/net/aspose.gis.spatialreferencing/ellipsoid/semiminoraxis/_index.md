@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.SemiMinorAxis
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Ellipsoid propiedad. Eje semimenor del elipsoide. Igual al semieje mayor si se trata de una esfera.
+title: "Ellipsoid.SemiMinorAxis"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Ellipsoid. Eje semi menor del elipsoide. Igual al eje semi mayor si es una esfera"
 type: docs
 weight: 100
 url: /es/net/aspose.gis.spatialreferencing/ellipsoid/semiminoraxis/
 ---
 ## Ellipsoid.SemiMinorAxis property
 
-Eje semimenor del elipsoide. Igual al semieje mayor si se trata de una esfera.
+Eje semi menor del elipsoide. Igual al eje semi mayor si esto es una esfera.
 
 ```csharp
 public double SemiMinorAxis { get; }
@@ -17,7 +17,7 @@ public double SemiMinorAxis { get; }
 ### Ver también
 
 * class [Ellipsoid](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

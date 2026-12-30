@@ -1,14 +1,14 @@
 ---
-title: Drivers.GeoTiff
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Drivers propiedad. Un controlador para el formato de trama GeoTIFF o TIFF.
+title: "Drivers.GeoTiff"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Drivers. Un controlador para el formato raster GeoTIFF o TIFF"
 type: docs
-weight: 70
+weight: 90
 url: /es/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
 
-Un controlador para el formato de trama GeoTIFF o TIFF.
+Un controlador para el formato raster GeoTIFF o TIFF.
 
 ```csharp
 public static GeoTiffDriver GeoTiff { get; }
@@ -18,7 +18,7 @@ public static GeoTiffDriver GeoTiff { get; }
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* espacio de nombres [Aspose.Gis](../../drivers/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

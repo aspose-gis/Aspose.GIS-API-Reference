@@ -1,14 +1,14 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions clase. Opciones de producir geometrías en superficie o área.
+title: "Clase MapGeneratorOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions clase. Opciones para producir geometrías en superficie o área"
 type: docs
-weight: 810
+weight: 2570
 url: /es/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Opciones de producir geometrías en superficie o área.
+Opciones para generar geometrías en superficie o área.
 
 ```csharp
 public class MapGeneratorOptions
@@ -18,7 +18,7 @@ public class MapGeneratorOptions
 
 | Nombre | Descripción |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Constructor predeterminado |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Crear una instancia usando opciones predeterminadas. |
 
 ## Propiedades
 
@@ -31,11 +31,11 @@ public class MapGeneratorOptions
 
 | Nombre | Descripción |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Clonar objeto entre sí. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Clonar objeto a otro. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

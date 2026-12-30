@@ -1,31 +1,31 @@
 ---
-title: Measurement.MetersOnEarth
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Measurement método. Devuelve una nueva instancia deMedición que representa la longitud en metros en la Tierra.
+title: "Measurement.MetersOnEarth"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Measurement. Devuelve una nueva instancia de Measurement que representa una longitud en metros en la Tierra"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.rendering/measurement/metersonearth/
 ---
 ## Measurement.MetersOnEarth method
 
-Devuelve una nueva instancia de`Medición` que representa la longitud en metros en la Tierra.
+Devuelve una nueva instancia de `Measurement` que representa la longitud en metros en la Tierra.
 
 ```csharp
 public static Measurement MetersOnEarth(double value)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| value | Double | Número de metros. |
+| valor | Double | Número de metros. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Nueva instancia de`Medición` clase.
+Nueva instancia de la clase `Measurement`.
 
 ### Ver también
 
 * struct [Measurement](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../measurement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

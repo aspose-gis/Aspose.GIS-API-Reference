@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.Symbolizer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorMapLayer propiedad. Simbolizador a usar para renderizar características de la capa.
+title: "VectorMapLayer.Symbolizer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VectorMapLayer. Symbolizer a usar para representar las características de la capa"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.rendering/vectormaplayer/symbolizer/
 ---
 ## VectorMapLayer.Symbolizer property
 
-Simbolizador a usar para renderizar características de la capa.
+Simbolizador a usar para renderizar las características de la capa.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Symbolizer { get; set; }
 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../vectormaplayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

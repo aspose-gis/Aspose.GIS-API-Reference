@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.FillStyle
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleFill propiedad. Especifica el estilo de relleno.
+title: "SimpleFill.FillStyle"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "SimpleFill propiedad. Especifica el estilo de relleno"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.rendering.symbolizers/simplefill/fillstyle/
@@ -18,7 +18,7 @@ public FillStyle FillStyle { get; set; }
 
 * enum [FillStyle](../../../aspose.gis.rendering/fillstyle/)
 * class [SimpleFill](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

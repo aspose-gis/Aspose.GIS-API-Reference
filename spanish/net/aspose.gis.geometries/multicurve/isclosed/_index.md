@@ -1,27 +1,27 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MultiCurve propiedad. Determina si esta curva es cerrada.
+title: "MultiCurve.IsClosed"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MultiCurve. Determina si esta curva está cerrada"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geometries/multicurve/isclosed/
 ---
 ## MultiCurve.IsClosed property
 
-Determina si esta curva es cerrada.
+Determina si esta curva está cerrada.
 
 ```csharp
 public virtual bool IsClosed { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia está cerrada; de lo contrario,`false` .
+`true` si esta instancia está cerrada; de lo contrario, `false`.
 
 ### Ver también
 
 * class [MultiCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../multicurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

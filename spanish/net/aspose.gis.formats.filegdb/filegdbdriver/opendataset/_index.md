@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileGdbDriver método. Abre el conjunto de datos.
+title: "FileGdbDriver.OpenDataset"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FileGdbDriver. Abre el conjunto de datos"
 type: docs
-weight: 70
+weight: 80
 url: /es/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
@@ -14,32 +14,32 @@ Abre el conjunto de datos.
 public Dataset OpenDataset(string path, FileGdbOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al conjunto de datos. |
-| options | FileGdbOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al conjunto de datos. |
+| opciones | FileGdbOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../../aspose.gis/dataset/).
+Una instancia de [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Error al leer la capa del conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,24 +51,24 @@ Abre el conjunto de datos.
 public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al conjunto de datos. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al conjunto de datos. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../../aspose.gis/dataset/).
+Una instancia de [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Error al leer la capa del conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
@@ -76,8 +76,8 @@ una instancia de[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -89,24 +89,24 @@ Abre el conjunto de datos.
 public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al conjunto de datos. |
-| options | FileGdbOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al conjunto de datos. |
+| opciones | FileGdbOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../../aspose.gis/dataset/).
+Una instancia de [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Error al leer la capa del conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
@@ -114,7 +114,7 @@ una instancia de[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

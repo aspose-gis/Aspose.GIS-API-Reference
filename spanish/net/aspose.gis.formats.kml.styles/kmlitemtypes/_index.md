@@ -1,14 +1,14 @@
 ---
-title: Enum KmlItemTypes
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemTypes enumeración. Especifica cómo se mostrarán una característica kmlFeature y su contenido como elementos en una vista de lista.
+title: "Enumeración KmlItemTypes"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Enumeración Aspose.Gis.Formats.Kml.Styles.KmlItemTypes. Especifica cómo se debe mostrar un kmlFeature y su contenido como elementos en una vista de lista"
 type: docs
-weight: 520
+weight: 2160
 url: /es/net/aspose.gis.formats.kml.styles/kmlitemtypes/
 ---
 ## KmlItemTypes enumeration
 
-Especifica cómo se mostrarán una característica kml:Feature y su contenido como elementos en una vista de lista.
+Especifica cómo se deben mostrar un kml:Feature y su contenido como elementos en una vista de lista.
 
 ```csharp
 public enum KmlItemTypes
@@ -18,14 +18,14 @@ public enum KmlItemTypes
 
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
-| RadioFolder | `0` | Solo uno de los artículos será visible a la vez. |
-| Check | `1` | La visibilidad está ligada a la casilla de verificación de su elemento. |
-| CheckHideChildren | `2` | Utilice una casilla de verificación normal para la visibilidad, pero no muestre los elementos secundarios del elemento en la vista de lista. |
-| CheckOffOnly | `3` | Evita que todos los elementos se hagan visibles a la vez, es decir, el usuario puede apagar todo en el grupo de contenedores pero no puede encenderlo todo al mismo tiempo. |
+| RadioFolder | `0` | Solo uno de los elementos debe ser visible a la vez. |
+| Check | `1` | La visibilidad está vinculada a la casilla de verificación del elemento |
+| CheckHideChildren | `2` | Utiliza una casilla de verificación normal para la visibilidad pero no muestres los hijos del elemento en la vista de lista. |
+| CheckOffOnly | `3` | Impide que todos los elementos se vuelvan visibles a la vez—es decir, el usuario puede desactivar todo en el Container Group pero no puede activar todo al mismo tiempo. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

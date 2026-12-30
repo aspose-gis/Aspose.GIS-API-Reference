@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.HasGeographicDatum
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VerticalSpatialReferenceSystem propiedad. Devolucionesfalse  ya que Vertical SRS no tiene datum geográfico.
+title: "VerticalSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VerticalSpatialReferenceSystem. Devuelve false ya que el SRS vertical no tiene datum geográfico"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/hasgeographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.HasGeographicDatum property
 
-Devoluciones`false` , ya que Vertical SRS no tiene datum geográfico.
+Devuelve `false`, ya que el SRS vertical no tiene datum geográfico.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
@@ -17,7 +17,7 @@ public override bool HasGeographicDatum { get; }
 ### Ver también
 
 * class [VerticalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

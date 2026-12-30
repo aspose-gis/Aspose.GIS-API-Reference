@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.HasAttributeNames
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CsvOptions propiedad. Determina si existe una fila de encabezado con nombres de atributos. El valor predeterminado estrue .
+title: "CsvOptions.HasAttributeNames"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad CsvOptions. Determina si existe una fila de encabezado con nombres de atributos. El valor predeterminado es true"
 type: docs
 weight: 90
 url: /es/net/aspose.gis.formats.csv/csvoptions/hasattributenames/
 ---
 ## CsvOptions.HasAttributeNames property
 
-Determina si existe una fila de encabezado con nombres de atributos. El valor predeterminado es`true` .
+Determina si existe una fila de encabezado con nombres de atributos. El valor predeterminado es `true`.
 
 ```csharp
 public bool HasAttributeNames { get; set; }
 ```
 
-### Observaciones
+## Observaciones
 
-En caso de`true` a[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) se nombrará de acuerdo con la fila del encabezado. De lo contrario, se nombrará como:`campo_1, campo_2, etc.`
+En caso de `true` un [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) se nombrará de acuerdo con la fila de encabezado. De lo contrario se nombrará como: `field_1, field_2, etc.`
 
 ### Ver también
 
 * class [CsvOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

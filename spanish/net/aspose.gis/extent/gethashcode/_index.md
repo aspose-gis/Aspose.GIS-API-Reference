@@ -1,7 +1,7 @@
 ---
-title: Extent.GetHashCode
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Extent método. Sirve como la función hash predeterminada.
+title: "Extent.GetHashCode"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Extent. Sirve como la función hash predeterminada"
 type: docs
 weight: 140
 url: /es/net/aspose.gis/extent/gethashcode/
@@ -14,14 +14,14 @@ Sirve como la función hash predeterminada.
 public override int GetHashCode()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Un código hash para el objeto actual.
 
 ### Ver también
 
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

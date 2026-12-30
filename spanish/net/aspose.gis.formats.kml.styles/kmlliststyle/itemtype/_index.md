@@ -1,14 +1,14 @@
 ---
-title: KmlListStyle.ItemType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlListStyle propiedad. Especifica cómo se mostrará una carpeta kmlFolder y su contenido como elementos en la vista de lista. El valor predeterminado esCheck .
+title: "KmlListStyle.ItemType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad KmlListStyle. Especifica cómo se debe mostrar una kmlFolder y su contenido como elementos en la vista de lista. El valor predeterminado es Check"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.formats.kml.styles/kmlliststyle/itemtype/
 ---
 ## KmlListStyle.ItemType property
 
-Especifica cómo se mostrará una carpeta kml:Folder y su contenido como elementos en la vista de lista. El valor predeterminado esCheck .
+Especifica cómo se debe mostrar un kml:Folder y su contenido como elementos en la vista de lista. El valor predeterminado es Check.
 
 ```csharp
 public KmlItemTypes ItemType { get; set; }
@@ -18,7 +18,7 @@ public KmlItemTypes ItemType { get; set; }
 
 * enum [KmlItemTypes](../../kmlitemtypes/)
 * class [KmlListStyle](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Dataset.OpenLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Dataset método. Abre la capa con el nombre especificado para lectura.
+title: "Dataset.OpenLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Dataset. Abre la capa con el nombre especificado para lectura"
 type: docs
-weight: 110
+weight: 130
 url: /es/net/aspose.gis/dataset/openlayer/
 ---
 ## Dataset.OpenLayer method
@@ -14,31 +14,31 @@ Abre la capa con el nombre especificado para lectura.
 public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| name | String | Nombre de la capa a abrir. |
-| options | DriverOptions | Opciones abiertas. |
+| nombre | String | Nombre de la capa a abrir. |
+| opciones | DriverOptions | Opciones de apertura. |
 
-### Valor_devuelto
+### Valor devuelto
 
-La capa se abrió para lectura.
+La capa abierta para lectura.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | La capa con el nombre especificado no existe; El objeto de opciones tiene un tipo incorrecto para este conjunto de datos. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este conjunto de datos. |
-| ArgumentNullException | El nombre es`null`. |
-| [GisException](../../gisexception/) | Error al leer la entidad de la capa. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentException | La capa con el nombre especificado no existe; el objeto Options tiene un tipo incorrecto para este conjunto de datos. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este conjunto de datos. |
+| ArgumentNullException | El nombre es `null`. |
+| [GisException](../../gisexception/) | Error al leer la característica de la capa. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

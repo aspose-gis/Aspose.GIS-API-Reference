@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.SetEmpty
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection método. hace estoGeometry vacío.
+title: "GeometryCollection.SetEmpty"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeometryCollection. Hace que esta geometría esté vacía"
 type: docs
 weight: 200
 url: /es/net/aspose.gis.geometries/geometrycollection/setempty/
 ---
 ## GeometryCollection.SetEmpty method
 
-hace esto[`Geometry`](../../geometry/) vacío.
+Hace que esta [`Geometry`](../../geometry/) quede vacía.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Ver también
 
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

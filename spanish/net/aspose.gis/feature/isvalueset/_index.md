@@ -1,7 +1,7 @@
 ---
-title: Feature.IsValueSet
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Feature método. Comprueba si el valor del atributo está establecido en esta característica.
+title: "Feature.IsValueSet"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Feature. Verifica si el valor del atributo está establecido en esta entidad"
 type: docs
 weight: 90
 url: /es/net/aspose.gis/feature/isvalueset/
@@ -14,13 +14,13 @@ Comprueba si el valor del atributo está establecido en esta característica.
 public bool IsValueSet(string attributeName)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | attributeName | String | Nombre del atributo. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true`si se establece el valor para el atributo especificado; de lo contrario,`false` .
+`true` si el valor del atributo especificado está establecido; de lo contrario, `false`.
 
 ### Excepciones
 
@@ -28,12 +28,12 @@ public bool IsValueSet(string attributeName)
 | --- | --- |
 | InvalidOperationException | El atributo no está bloqueado. |
 | ArgumentException | El atributo con este nombre no existe en esta capa. |
-| ArgumentNullException | El nombre del atributo es`null`. |
+| ArgumentNullException | El nombre del atributo es `null`. |
 
 ### Ver también
 
 * class [Feature](../)
-* espacio de nombres [Aspose.Gis](../../feature/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

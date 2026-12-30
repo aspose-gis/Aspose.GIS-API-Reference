@@ -1,32 +1,32 @@
 ---
-title: Rule.CreateElseRule
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Rule método. Crea una nueva regla que aplica un símbolo a la entidad siempre que no coincida con ninguna regla de filtro.
+title: "Rule.CreateElseRule"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Rule método. Crea una nueva regla que aplica un simbolizador a la entidad siempre que no coincida con ninguna regla de filtro"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-Crea una nueva regla que aplica un símbolo a la entidad siempre que no coincida con ninguna regla de filtro.
+Crea una nueva regla que aplica un simbolizador a la entidad siempre que no coincida con ninguna regla de filtro.
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | symbolizer | VectorSymbolizer | Simbolizador a aplicar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Nuevo objeto de regla.
+Nuevo objeto Rule.
 
 ### Ver también
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

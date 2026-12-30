@@ -1,7 +1,7 @@
 ---
-title: Extent.Equals
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Extent método. Indica si el objeto actual es igual a otro objeto del mismo tipo.
+title: "Extent.Equals"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Extent. Indica si el objeto actual es igual a otro objeto del mismo tipo"
 type: docs
 weight: 130
 url: /es/net/aspose.gis/extent/equals/
@@ -14,19 +14,19 @@ Indica si el objeto actual es igual a otro objeto del mismo tipo.
 public bool Equals(Extent other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | Extent | Un objeto para comparar con este objeto. |
+| otro | Extent | Un objeto para comparar con este objeto. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si el objeto actual es igual al*other* parámetro; de lo contrario,`false`.
+`true` si el objeto actual es igual al parámetro *other*; de lo contrario, `false`.
 
 ### Ver también
 
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Determina si el objeto especificado es igual al objeto actual.
 public override bool Equals(object obj)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | obj | Object | El objeto a comparar con el objeto actual. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si el objeto especificado es igual al objeto actual; de lo contrario,`false`.
+`true` si el objeto especificado es igual al objeto actual; de lo contrario, `false`.
 
 ### Ver también
 
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

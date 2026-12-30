@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Dimension
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection propiedad. Obtiene la dimensión topológica de esteGeometry . Si la colección está vacíaPoint se devuelve.
+title: "GeometryCollection.Dimension"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "GeometryCollection propiedad. Obtiene la dimensión topológica de este Geometry. Si la colección está vacía, se devuelve Point"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/geometrycollection/dimension/
 ---
 ## GeometryCollection.Dimension property
 
-Obtiene la dimensión topológica de este[`Geometry`](../../geometry/) . Si la colección está vacía,Point se devuelve.
+Obtiene la dimensión topológica de este [`Geometry`](../../geometry/). Si la colección está vacía, se devuelve Point.
 
 ```csharp
 public override GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public override GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

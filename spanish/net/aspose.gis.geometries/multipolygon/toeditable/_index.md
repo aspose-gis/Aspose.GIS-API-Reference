@@ -1,7 +1,7 @@
 ---
-title: MultiPolygon.ToEditable
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MultiPolygon método. Obtiene una copia editable de esta geometría.
+title: "MultiPolygon.ToEditable"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método MultiPolygon. Obtiene una copia editable de esta geometría"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geometries/multipolygon/toeditable/
@@ -14,14 +14,14 @@ Obtiene una copia editable de esta geometría.
 public MultiPolygon ToEditable()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
 ### Ver también
 
 * class [MultiPolygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../multipolygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class PostGisDriver
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.PostGis.PostGisDriver clase. Un controlador para la base de datos PostGIS.
+title: "Clase PostGisDriver"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Formats.PostGis.PostGisDriver. Un controlador para la base de datos PostGIS"
 type: docs
-weight: 640
+weight: 2290
 url: /es/net/aspose.gis.formats.postgis/postgisdriver/
 ---
 ## PostGisDriver class
@@ -18,12 +18,14 @@ public class PostGisDriver : DatabaseDriver
 
 | Nombre | Descripción |
 | --- | --- |
+| [FromDefinition](../../aspose.gis.formats.postgis/postgisdriver/fromdefinition/)(string) | Permite iniciar el proceso de configuración de la fuente de datos [`IFromDefinitionDataSource`](../../aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) para trabajar con ella. |
+| [FromQuery](../../aspose.gis.formats.postgis/postgisdriver/fromquery/)(string) | Configurando la fuente de datos para consultas de bases de datos personalizadas. |
 | override [OpenDataset](../../aspose.gis.formats.postgis/postgisdriver/opendataset/)(IDbConnection) | Abre el conjunto de datos. |
 
 ### Ver también
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* espacio de nombres [Aspose.Gis.Formats.PostGis](../../aspose.gis.formats.postgis/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../aspose.gis.formats.postgis/)
+* assembly [Aspose.GIS](../../)
 
 

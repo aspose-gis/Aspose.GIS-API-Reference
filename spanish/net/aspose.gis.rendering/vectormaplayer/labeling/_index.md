@@ -1,7 +1,7 @@
 ---
-title: VectorMapLayer.Labeling
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorMapLayer propiedad. Especifica las opciones de deformación de la capa del mapa.
+title: "VectorMapLayer.Labeling"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VectorMapLayer. Especifica las opciones de deformación de la capa del mapa."
 type: docs
 weight: 30
 url: /es/net/aspose.gis.rendering/vectormaplayer/labeling/
@@ -18,7 +18,7 @@ public Labeling Labeling { get; set; }
 
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../vectormaplayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

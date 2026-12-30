@@ -1,31 +1,31 @@
 ---
-title: Measurement.op_Implicit
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Measurement método. Devuelve una nueva instancia deMedición que representa la longitud en píxeles.
+title: "Measurement.op_Implicit"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Measurement. Devuelve una nueva instancia de Measurement que representa una longitud en píxeles"
 type: docs
 weight: 130
 url: /es/net/aspose.gis.rendering/measurement/op_implicit/
 ---
 ## Measurement Implicit operator
 
-Devuelve una nueva instancia de`Medición` que representa la longitud en píxeles.
+Devuelve una nueva instancia de `Measurement` que representa la longitud en píxeles.
 
 ```csharp
 public static implicit operator Measurement(double pixels)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| pixels | Double | Número de píxeles. |
+| píxeles | Double | Número de píxeles. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Nueva instancia de`Medición` clase.
+Nueva instancia de la clase `Measurement`.
 
 ### Ver también
 
 * struct [Measurement](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../measurement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

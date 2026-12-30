@@ -1,33 +1,33 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MapLayersGenerator método. Producir mapa.
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método MapLayersGenerator. Produce el mapa"
 type: docs
-weight: 20
+weight: 30
 url: /es/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
 
-Producir mapa.
+Generar mapa.
 
 ```csharp
 public static Map ProduceMap(MapGeneratorOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| options | MapGeneratorOptions | Opciones del generador de mapas. |
+| opciones | MapGeneratorOptions | Opciones del generador de mapas. |
 
-### Valor_devuelto
+### Valor devuelto
 
-El mapa completo.
+El mapa completado.
 
 ### Ver también
 
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* espacio de nombres [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

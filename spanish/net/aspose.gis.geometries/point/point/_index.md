@@ -1,14 +1,14 @@
 ---
-title: Point.Point
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Point constructor. Inicializa una nueva instancia delPoint clase.
+title: "Point.Point"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor Point. Inicializa una nueva instancia de la clase Point"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-Inicializa una nueva instancia del[`Point`](../) clase.
+Inicializa una nueva instancia de la clase [`Point`](../).
 
 ```csharp
 public Point()
@@ -17,100 +17,100 @@ public Point()
 ### Ver también
 
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double) {#constructor_2}
 
-Inicializa una nueva instancia del[`Point`](../) clase.
+Inicializa una nueva instancia de la clase [`Point`](../).
 
 ```csharp
 public Point(double x, double y)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| x | Double | El valor de la coordenada X. |
-| y | Double | El valor de la coordenada Y. |
+| x | Double | El valor para la coordenada X. |
+| y | Double | El valor para la coordenada Y. |
 
 ### Ver también
 
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double) {#constructor_3}
 
-Inicializa una nueva instancia del[`Point`](../) clase.
+Inicializa una nueva instancia de la clase [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| x | Double | El valor de la coordenada X. |
-| y | Double | El valor de la coordenada Y. |
-| z | Double | El valor de la coordenada Z. |
+| x | Double | El valor para la coordenada X. |
+| y | Double | El valor para la coordenada Y. |
+| z | Double | El valor para la coordenada Z. |
 
 ### Ver también
 
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double, double) {#constructor_4}
 
-Inicializa una nueva instancia del[`Point`](../) clase.
+Inicializa una nueva instancia de la clase [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z, double m)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| x | Double | El valor de la coordenada X. |
-| y | Double | El valor de la coordenada Y. |
-| z | Double | El valor de la coordenada Z. |
-| m | Double | El valor de la coordenada M. |
+| x | Double | El valor para la coordenada X. |
+| y | Double | El valor para la coordenada Y. |
+| z | Double | El valor para la coordenada Z. |
+| m | Double | El valor para la coordenada M. |
 
 ### Ver también
 
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(IPoint) {#constructor_1}
 
-Inicializa una nueva instancia del[`Point`](../) clase.
+Inicializa una nueva instancia de la clase [`Point`](../).
 
 ```csharp
 public Point(IPoint other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | IPoint | El otro[`IPoint`](../../ipoint/) para copiar datos de. |
+| other | IPoint | El otro [`IPoint`](../../ipoint/) del cual copiar datos. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 
 ### Ver también
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

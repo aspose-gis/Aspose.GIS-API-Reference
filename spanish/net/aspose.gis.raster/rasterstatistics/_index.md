@@ -1,14 +1,14 @@
 ---
-title: Class RasterStatistics
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Raster.RasterStatistics clase. Las estadísticas de cualquier capa ráster.
+title: "Clase RasterStatistics"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Raster.RasterStatistics. Las estadísticas para cualquier capa raster"
 type: docs
-weight: 1420
+weight: 3860
 url: /es/net/aspose.gis.raster/rasterstatistics/
 ---
 ## RasterStatistics class
 
-Las estadísticas de cualquier capa ráster.
+Las estadísticas para cualquier capa raster.
 
 ```csharp
 public class RasterStatistics
@@ -18,11 +18,11 @@ public class RasterStatistics
 
 | Nombre | Descripción |
 | --- | --- |
-| [Count](../../aspose.gis.raster/rasterstatistics/count/) { get; } | Número de celdas o píxeles contados para las estadísticas de resumen. |
-| [Max](../../aspose.gis.raster/rasterstatistics/max/) { get; } | Valor máximo de celdas contadas o valores de píxeles. |
+| [Count](../../aspose.gis.raster/rasterstatistics/count/) { get; } | Número de celdas o píxeles contados para las estadísticas resumidas. |
+| [Max](../../aspose.gis.raster/rasterstatistics/max/) { get; } | Valor máximo de las celdas contadas o valores de píxeles. |
 | [Mean](../../aspose.gis.raster/rasterstatistics/mean/) { get; } | Media aritmética de todas las celdas contadas o valores de píxeles. |
-| [Min](../../aspose.gis.raster/rasterstatistics/min/) { get; } | Valor mínimo de celdas contadas o valores de píxeles. |
-| [Sum](../../aspose.gis.raster/rasterstatistics/sum/) { get; } | Suma de todas las celdas o valores de píxeles contados. |
+| [Min](../../aspose.gis.raster/rasterstatistics/min/) { get; } | Valor mínimo de las celdas contadas o valores de píxeles. |
+| [Sum](../../aspose.gis.raster/rasterstatistics/sum/) { get; } | Suma de todas las celdas contadas o valores de píxeles. |
 
 ## Métodos
 
@@ -32,7 +32,7 @@ public class RasterStatistics
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

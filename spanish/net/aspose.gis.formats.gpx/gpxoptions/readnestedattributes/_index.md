@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.ReadNestedAttributes
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GpxOptions propiedad. Determina si los puntos GPX como trkpt y rtept contienen atributos internos y si deben leerse. Predeterminado afalse .
+title: "GpxOptions.ReadNestedAttributes"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GpxOptions. Determina si los puntos GPX como trkpt y rtept contienen atributos internos y si deben leerse. El valor predeterminado es false."
 type: docs
 weight: 40
 url: /es/net/aspose.gis.formats.gpx/gpxoptions/readnestedattributes/
 ---
 ## GpxOptions.ReadNestedAttributes property
 
-Determina si los puntos GPX, como 'trkpt' y 'rtept', contienen atributos internos y si deben leerse. Predeterminado a`false` .
+Determina si los puntos GPX, como 'trkpt' y 'rtept', contienen atributos internos y si deben leerse. Por defecto `false`.
 
 ```csharp
 public bool ReadNestedAttributes { get; set; }
@@ -17,7 +17,7 @@ public bool ReadNestedAttributes { get; set; }
 ### Ver también
 
 * class [GpxOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

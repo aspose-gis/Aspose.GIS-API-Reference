@@ -1,28 +1,28 @@
 ---
-title: SimpleLabeling.FeatureBasedConfiguration
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleLabeling propiedad. Una devolución de llamada que se usa para configurar este etiquetado antes de manejar una característica.
+title: "SimpleLabeling.FeatureBasedConfiguration"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de SimpleLabeling. Una función de devolución de llamada que se usa para configurar este etiquetado antes de procesar una entidad"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering.labelings/simplelabeling/featurebasedconfiguration/
 ---
 ## SimpleLabeling.FeatureBasedConfiguration property
 
-Una devolución de llamada que se usa para configurar este etiquetado antes de manejar una característica.
+Una devolución de llamada que se usa para configurar este etiquetado antes de procesar una entidad.
 
 ```csharp
 public Action<Feature, SimpleLabeling> FeatureBasedConfiguration { get; set; }
 ```
 
-### Observaciones
+## Observaciones
 
-Esta devolución de llamada se invoca antes de etiquetar cada función. Acepta una característica que está a punto de ser etiquetada y un clon de este etiquetado. Al cambiar las propiedades del clon, es posible actualizar el comportamiento del etiquetado en función de los atributos de la entidad.
+Esta devolución de llamada se invoca antes de etiquetar cada característica. Acepta una característica que está a punto de ser etiquetada y una copia de este etiquetado. Al cambiar las propiedades de la copia, es posible actualizar el comportamiento del etiquetado según los atributos de la característica.
 
 ### Ver también
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

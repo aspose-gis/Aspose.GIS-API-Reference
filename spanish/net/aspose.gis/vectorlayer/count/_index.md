@@ -1,22 +1,22 @@
 ---
-title: VectorLayer.Count
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer propiedad. Obtiene el número de entidades en esta capa.
+title: "VectorLayer.Count"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VectorLayer. Obtiene el número de características en esta capa."
 type: docs
 weight: 40
 url: /es/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-Obtiene el número de entidades en esta capa.
+Obtiene el número de características en esta capa.
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-El número de entidades en esta capa.
+El número de características en esta capa.
 
 ### Excepciones
 
@@ -27,7 +27,7 @@ El número de entidades en esta capa.
 ### Ver también
 
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

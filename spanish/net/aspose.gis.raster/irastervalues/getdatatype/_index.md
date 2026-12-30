@@ -1,7 +1,7 @@
 ---
-title: IRasterValues.GetDataType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IRasterValues método. Obtiene el tipo de valores.
+title: "IRasterValues.GetDataType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método IRasterValues. Obtiene el tipo de valores"
 type: docs
 weight: 110
 url: /es/net/aspose.gis.raster/irastervalues/getdatatype/
@@ -14,11 +14,11 @@ Obtiene el tipo de valores.
 public BandTypes GetDataType(int bandIndex = 0)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| bandIndex | Int32 | El índice de la banda. La numeración comienza desde 0. |
+| bandIndex | Int32 | El índice de la banda. La numeración comienza en 0. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El tipo de valores.
 
@@ -26,7 +26,7 @@ El tipo de valores.
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterValues](../)
-* espacio de nombres [Aspose.Gis.Raster](../../irastervalues/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

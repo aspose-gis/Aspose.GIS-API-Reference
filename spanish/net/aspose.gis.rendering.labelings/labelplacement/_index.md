@@ -1,14 +1,14 @@
 ---
-title: Class LabelPlacement
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Labelings.LabelPlacement clase. La ubicación de la etiqueta especifica cómo se colocan las etiquetas en relación con la geometría de la entidad.
+title: "Clase LabelPlacement"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Rendering.Labelings.LabelPlacement class. La colocación de etiquetas especifica cómo se colocan las etiquetas en relación con la geometría de las entidades"
 type: docs
-weight: 1610
+weight: 4060
 url: /es/net/aspose.gis.rendering.labelings/labelplacement/
 ---
 ## LabelPlacement class
 
-La ubicación de la etiqueta especifica cómo se colocan las etiquetas en relación con la geometría de la entidad.
+La colocación de etiquetas especifica cómo se colocan las etiquetas en relación con la geometría de la característica.
 
 ```csharp
 public abstract class LabelPlacement
@@ -22,7 +22,7 @@ public abstract class LabelPlacement
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

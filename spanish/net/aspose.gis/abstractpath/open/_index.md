@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: Referencia de API de Aspose.GIS para .NET
-description: AbstractPath método. Abre estoruta abstractacomo archivo.
+title: "AbstractPath.Open"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método AbstractPath. Abre este AbstractPath como un archivo"
 type: docs
 weight: 120
 url: /es/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-Abre esto`ruta abstracta`como archivo.
+Abre este `AbstractPath` como un archivo.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| access | FileAccess | Especifica un subconjunto de operaciones que se pueden realizar en unStream. |
+| acceso | FileAccess | Especifica un subconjunto de operaciones que pueden realizarse en un Stream. |
 
-### Valor_devuelto
+### Valor devuelto
 
-AStream abierto con el especificadoFileAccess .
+Un Stream abierto con el FileAccess especificado.
 
-### Observaciones
+## Observaciones
 
-Si*access* tiene la banderaWrite establecido, y el archivo no existe, un heredero debe crearlo. Un`ruta abstracta` se puede abrir varias veces por`Aspose.GIS` . Esto es necesario para leer un archivo de forma independiente con varias secuencias. No debe almacenar en caché el resultado, sino devolver un nuevoStream cada vez que se llama a este método.
+Si *access* tiene la bandera Write activada y el archivo no existe, un heredero debe crearlo.  Un `AbstractPath` puede abrirse múltiples veces por `Aspose.GIS`. Esto es necesario para leer un archivo de forma independiente con múltiples streams. No debe almacenar en caché el resultado, sino devolver un nuevo Stream cada vez que se llama a este método.
 
 ### Ver también
 
 * class [AbstractPath](../)
-* espacio de nombres [Aspose.Gis](../../abstractpath/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

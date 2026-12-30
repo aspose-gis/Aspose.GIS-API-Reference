@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.VerticalOffset
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleMarker propiedad. Especifica el desfase vertical desde la ubicación de un punto hasta el punto de anclaje de la forma.
+title: "SimpleMarker.VerticalOffset"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleMarker. Especifica el desplazamiento vertical desde la ubicación de un punto hasta el punto de anclaje de la forma"
 type: docs
 weight: 160
 url: /es/net/aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/
 ---
 ## SimpleMarker.VerticalOffset property
 
-Especifica el desfase vertical desde la ubicación de un punto hasta el punto de anclaje de la forma.
+Especifica el desplazamiento vertical desde la ubicación del punto hasta el punto de anclaje de la forma.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

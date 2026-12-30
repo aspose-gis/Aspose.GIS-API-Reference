@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CanOpenDatasets
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileDriver propiedad. Obtiene un valor que indica si este controlador puede abrir conjuntos de datos.
+title: "FileDriver.CanOpenDatasets"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad FileDriver. Obtiene un valor que indica si este controlador puede abrir conjuntos de datos"
 type: docs
 weight: 30
 url: /es/net/aspose.gis/filedriver/canopendatasets/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si este controlador puede abrir conjuntos de datos.
 public virtual bool CanOpenDatasets { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` , si este controlador puede abrir conjuntos de datos; de lo contrario,`false` .
+`true`, si este controlador puede abrir conjuntos de datos; de lo contrario, `false`.
 
 ### Ver también
 
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

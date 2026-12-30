@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeatureAttributeCollection método. Elimina el atributo de la colección.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "FeatureAttributeCollection método. Elimina el atributo de la colección"
 type: docs
 weight: 90
 url: /es/net/aspose.gis/featureattributecollection/remove/
@@ -14,22 +14,22 @@ Elimina el atributo de la colección.
 public void Remove(string name)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| name | String | Nombre del atributo. |
+| nombre | String | Nombre del atributo. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 | InvalidOperationException | La colección está bloqueada. |
 
 ### Ver también
 
 * class [FeatureAttributeCollection](../)
-* espacio de nombres [Aspose.Gis](../../featureattributecollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,9 +41,9 @@ Elimina el atributo de la colección.
 public void Remove(int index)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| index | Int32 | Índice del atributo. |
+| índice | Int32 | Índice del atributo. |
 
 ### Excepciones
 
@@ -55,7 +55,7 @@ public void Remove(int index)
 ### Ver también
 
 * class [FeatureAttributeCollection](../)
-* espacio de nombres [Aspose.Gis](../../featureattributecollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

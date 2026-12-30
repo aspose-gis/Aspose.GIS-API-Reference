@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Metered método. Establece claves públicas y privadas medidas
+title: "Metered.SetMeteredKey"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Metered. Establece la clave pública y privada medida"
 type: docs
 weight: 40
 url: /es/net/aspose.gis/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Establece claves públicas y privadas medidas
+Establece la clave pública y privada medida
 
 ```csharp
 public static void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| publicKey | String | Llave pública |
-| privateKey | String | llave privada |
+| publicKey | String | clave pública |
+| privateKey | String | clave privada |
 
 ### Ver también
 
 * class [Metered](../)
-* espacio de nombres [Aspose.Gis](../../metered/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

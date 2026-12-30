@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.IsEmpty
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection propiedad. Obtiene un valor que indica si esta instancia está vacía.
+title: "GeometryCollection.IsEmpty"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GeometryCollection. Obtiene un valor que indica si esta instancia está vacía"
 type: docs
 weight: 80
 url: /es/net/aspose.gis.geometries/geometrycollection/isempty/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia está vacía.
 public override bool IsEmpty { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia está vacía; de lo contrario,`false` .
+`true` si esta instancia está vacía; de lo contrario, `false`.
 
 ### Ver también
 
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

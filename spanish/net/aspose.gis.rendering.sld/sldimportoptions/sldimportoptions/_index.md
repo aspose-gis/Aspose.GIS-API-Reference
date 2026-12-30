@@ -1,14 +1,14 @@
 ---
-title: SldImportOptions.SldImportOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SldImportOptions constructor. Constructor predeterminado
+title: "SldImportOptions.SldImportOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor SldImportOptions. El constructor predeterminado"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
 ---
 ## SldImportOptions constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public SldImportOptions()
@@ -17,7 +17,7 @@ public SldImportOptions()
 ### Ver también
 
 * class [SldImportOptions](../)
-* espacio de nombres [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

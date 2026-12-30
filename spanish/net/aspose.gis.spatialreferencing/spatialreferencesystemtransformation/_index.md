@@ -1,9 +1,9 @@
 ---
-title: Class SpatialReferenceSystemTransformation
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation clase. La transformación del sistema de referencia espacial transforma geometrías del sistema de referencia espacial de origen al sistema de referencia espacial de destino.
+title: "Clase SpatialReferenceSystemTransformation"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation. La transformación del sistema de referencia espacial transforma geometrías del sistema de referencia espacial de origen al sistema de referencia espacial de destino"
 type: docs
-weight: 2260
+weight: 4710
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation class
@@ -18,14 +18,14 @@ public class SpatialReferenceSystemTransformation
 
 | Nombre | Descripción |
 | --- | --- |
-| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Crea nueva instancia. |
+| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Crea una nueva instancia. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
 | [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Sistema de referencia espacial de origen. |
-| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Sistema de referencia espacial objetivo. |
+| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Sistema de referencia espacial de destino. |
 
 ## Métodos
 
@@ -35,7 +35,7 @@ public class SpatialReferenceSystemTransformation
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

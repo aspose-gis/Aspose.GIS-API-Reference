@@ -1,27 +1,27 @@
 ---
-title: GeoJsonDriver.CreateLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeoJsonDriver método. Crea una capa y la abre para agregar nuevas características.
+title: "GeoJsonDriver.CreateLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeoJsonDriver. Crea una capa y la abre para añadir nuevas características"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.formats.geojson/geojsondriver/createlayer/
 ---
 ## CreateLayer(string, GeoJsonOptions) {#createlayer_9}
 
-Crea una capa y la abre para agregar nuevas características.
+Crea una capa y la abre para añadir nuevas entidades.
 
 ```csharp
 public VectorLayer CreateLayer(string path, GeoJsonOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| options | GeoJsonOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| opciones | GeoJsonOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Excepciones
 
@@ -34,27 +34,27 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [GeoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, GeoJsonOptions) {#createlayer_3}
 
-Crea una capa y la abre para agregar nuevas características.
+Crea una capa y la abre para añadir nuevas entidades.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, GeoJsonOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | GeoJsonOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | GeoJsonOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Excepciones
 
@@ -68,29 +68,29 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [GeoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crea una capa y la abre para agregar nuevas características.
+Crea una capa y la abre para añadir nuevas entidades.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Excepciones
 
@@ -105,36 +105,36 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, GeoJsonOptions, SpatialReferenceSystem) {#createlayer_4}
 
-Crea una capa y la abre para agregar nuevas características.
+Crea una capa y la abre para añadir nuevas entidades.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, GeoJsonOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | GeoJsonOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | GeoJsonOptions | Opciones específicas del controlador. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
 | InvalidOperationException | La capa ya existe. |
-| NotSupportedException | El controlador no admite el sistema de referencia espacial. |
+| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. |
 
 ### Ver también
 
@@ -143,7 +143,7 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

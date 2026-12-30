@@ -1,7 +1,7 @@
 ---
-title: GeoJsonDriver.SupportsSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeoJsonDriver método. Determina si el sistema de referencia espacial especificado es compatible con el controlador.
+title: "GeoJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeoJsonDriver. Determina si el sistema de referencia espacial especificado es compatible con el controlador"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.formats.geojson/geojsondriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Determina si el sistema de referencia espacial especificado es compatible con el
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador.
 
-### Observaciones
+## Observaciones
 
-Para GeoJSON, el único sistema de referencia espacial admitido es WGS84.
+Para GeoJSON, el único sistema de referencia espacial compatible es WGS84.
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

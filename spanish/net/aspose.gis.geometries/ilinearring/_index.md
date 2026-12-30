@@ -1,14 +1,14 @@
 ---
-title: Interface ILinearRing
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Geometries.ILinearRing interfaz. Un anillo de varios vértices.
+title: "Interfaz ILinearRing"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Geometries.ILinearRing interface. Un anillo multivértice"
 type: docs
-weight: 1030
+weight: 2810
 url: /es/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
 
-Un anillo de varios vértices.
+Un anillo multi‑vértice.
 
 ```csharp
 public interface ILinearRing : ILineString
@@ -18,13 +18,13 @@ public interface ILinearRing : ILineString
 
 | Nombre | Descripción |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Determina si el anillo tiene giro horario |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Determina si el anillo tiene un enrollamiento horario |
 | [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Obtiene una copia editable de esta geometría. |
 
 ### Ver también
 
 * interface [ILineString](../ilinestring/)
-* espacio de nombres [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

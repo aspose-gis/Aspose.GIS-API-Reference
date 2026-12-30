@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystemTransformation propiedad. Sistema de referencia espacial de origen.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SpatialReferenceSystemTransformation. Sistema de referencia espacial de origen"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Source { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

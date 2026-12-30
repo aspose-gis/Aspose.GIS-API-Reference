@@ -1,14 +1,14 @@
 ---
-title: Class LineGeneratorOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.GeoTools.LineGeneratorOptions clase. Opciones de líneas de producción en superficie o área.
+title: "Clase LineGeneratorOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.GeoTools.LineGeneratorOptions. Opciones para generar líneas en una superficie o área"
 type: docs
-weight: 800
+weight: 2560
 url: /es/net/aspose.gis.geotools/linegeneratoroptions/
 ---
 ## LineGeneratorOptions class
 
-Opciones de líneas de producción en superficie o área.
+Opciones para producir líneas en superficie o área.
 
 ```csharp
 public class LineGeneratorOptions
@@ -18,7 +18,7 @@ public class LineGeneratorOptions
 
 | Nombre | Descripción |
 | --- | --- |
-| [LineGeneratorOptions](linegeneratoroptions/)() | Constructor predeterminado |
+| [LineGeneratorOptions](linegeneratoroptions/)() | Crea una instancia con campos de inicialización por defecto. |
 
 ## Propiedades
 
@@ -26,18 +26,18 @@ public class LineGeneratorOptions
 | --- | --- |
 | [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | Número de líneas a crear. |
 | [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | Modo de colocación en celdas generadas. |
-| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | Un número utilizado para calcular el valor inicial de una secuencia de números pseudoaleatorios. |
+| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | Un número usado para calcular el valor semilla para una secuencia de números pseudoaleatorios. |
 
 ## Métodos
 
 | Nombre | Descripción |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/linegeneratoroptions/clone/)() | Clonar objeto entre sí. |
+| [Clone](../../aspose.gis.geotools/linegeneratoroptions/clone/)() | Clonar objeto a otro. |
 | override [ToString](../../aspose.gis.geotools/linegeneratoroptions/tostring/)() | Devuelve una cadena que representa el objeto actual. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

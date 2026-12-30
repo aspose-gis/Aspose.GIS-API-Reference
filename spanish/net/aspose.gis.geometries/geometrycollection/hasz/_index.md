@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.HasZ
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection propiedad. Obtiene un valor que indica si esta instancia tiene coordenada Z.
+title: "GeometryCollection.HasZ"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "GeometryCollection propiedad. Obtiene un valor que indica si esta instancia tiene coordenada Z"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.geometries/geometrycollection/hasz/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia tiene coordenada Z.
 public override bool HasZ { get; set; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia tiene coordenada Z; de lo contrario,`false` .
+`true` si esta instancia tiene coordenada Z; de lo contrario, `false`.
 
 ### Ver también
 
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

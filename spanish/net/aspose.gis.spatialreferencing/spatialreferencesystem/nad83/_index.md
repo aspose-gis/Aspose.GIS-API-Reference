@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Nad83
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystem propiedad. Sistema de referencia espacial NAD 83 EPSG4269.
+title: "SpatialReferenceSystem.Nad83"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SpatialReferenceSystem. Sistema de referencia espacial NAD 83 EPSG4269"
 type: docs
 weight: 280
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystem/nad83/
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Nad83 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

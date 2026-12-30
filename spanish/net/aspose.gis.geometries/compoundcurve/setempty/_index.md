@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.SetEmpty
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundCurve método. hace estoGeometry vacío.
+title: "CompoundCurve.SetEmpty"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CompoundCurve. Hace que esta Geometría esté vacía"
 type: docs
 weight: 180
 url: /es/net/aspose.gis.geometries/compoundcurve/setempty/
 ---
 ## CompoundCurve.SetEmpty method
 
-hace esto[`Geometry`](../../geometry/) vacío.
+Hace que esta [`Geometry`](../../geometry/) quede vacía.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Ver también
 
 * class [CompoundCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../compoundcurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

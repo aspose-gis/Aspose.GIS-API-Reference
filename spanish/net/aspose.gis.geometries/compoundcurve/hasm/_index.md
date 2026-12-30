@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.HasM
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundCurve propiedad. Obtiene un valor que indica si esta instancia tiene coordenada M.
+title: "CompoundCurve.HasM"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "CompoundCurve propiedad. Obtiene un valor que indica si esta instancia tiene coordenada M"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.geometries/compoundcurve/hasm/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia tiene coordenada M.
 public bool HasM { get; set; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia tiene coordenada M; de lo contrario,`false` .
+`true` si esta instancia tiene coordenada M; de lo contrario, `false`.
 
 ### Ver también
 
 * class [CompoundCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../compoundcurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

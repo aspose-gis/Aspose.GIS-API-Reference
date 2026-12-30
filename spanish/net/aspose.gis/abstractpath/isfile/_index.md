@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.IsFile
-second_title: Referencia de API de Aspose.GIS para .NET
-description: AbstractPath método. Obtiene un valor que indica si esta ruta apunta a un archivo existente que se puede abrir para lectura.
+title: "AbstractPath.IsFile"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método AbstractPath. Obtiene un valor que indica si esta ruta apunta a un archivo existente que puede abrirse para lectura"
 type: docs
 weight: 100
 url: /es/net/aspose.gis/abstractpath/isfile/
 ---
 ## AbstractPath.IsFile method
 
-Obtiene un valor que indica si esta ruta apunta a un archivo existente que se puede abrir para lectura.
+Obtiene un valor que indica si esta ruta apunta a un archivo existente que puede abrirse para lectura.
 
 ```csharp
 public abstract bool IsFile()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si la ubicación apunta a un archivo;`false` de lo contrario.
+`true` si la ubicación apunta a un archivo; `false` en caso contrario.
 
 ### Ver también
 
 * class [AbstractPath](../)
-* espacio de nombres [Aspose.Gis](../../abstractpath/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

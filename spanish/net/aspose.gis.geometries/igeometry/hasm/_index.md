@@ -1,7 +1,7 @@
 ---
-title: IGeometry.HasM
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IGeometry propiedad. Obtiene un valor que indica si esta instancia tiene coordenada M.
+title: "IGeometry.HasM"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad IGeometry. Obtiene un valor que indica si esta instancia tiene coordenada M"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geometries/igeometry/hasm/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia tiene coordenada M.
 public bool HasM { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia tiene coordenada M; de lo contrario,`false` .
+`true` si esta instancia tiene coordenada M; de lo contrario, `false`.
 
 ### Ver también
 
 * interface [IGeometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../igeometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

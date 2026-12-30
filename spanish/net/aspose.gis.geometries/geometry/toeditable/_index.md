@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToEditable
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Obtiene una copia editable de esta geometría.
+title: "Geometry.ToEditable"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Obtiene una copia editable de esta geometría"
 type: docs
 weight: 390
 url: /es/net/aspose.gis.geometries/geometry/toeditable/
@@ -14,15 +14,15 @@ Obtiene una copia editable de esta geometría.
 public Geometry ToEditable()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
 ### Ver también
 
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,9 +37,9 @@ public T ToEditable<T>()
 
 | Parámetro | Descripción |
 | --- | --- |
-| T | Tipo de geometría a obtener. Debe ser heredero de[`Geometry`](../) clase. |
+| T | Tipo de la geometría a obtener. Debe ser un heredero de la clase [`Geometry`](../). |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
@@ -47,12 +47,12 @@ Una copia editable de esta geometría.
 
 | excepción | condición |
 | --- | --- |
-| InvalidCastException | No se puede convertir una copia editable de esta geometría para escribir*T* . |
+| InvalidCastException | No se puede convertir una copia editable de esta geometría al tipo *T*. |
 
 ### Ver también
 
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

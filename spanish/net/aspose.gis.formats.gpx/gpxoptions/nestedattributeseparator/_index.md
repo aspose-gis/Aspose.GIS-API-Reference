@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.NestedAttributeSeparator
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GpxOptions propiedad. Una cadena para separar el nombre del atributo anidado y sus índices. El valor predeterminado es el guión bajo doble __.
+title: "GpxOptions.NestedAttributeSeparator"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GpxOptions. Una cadena para separar el nombre del atributo anidado y sus índices. El valor predeterminado es doble guión bajo __."
 type: docs
 weight: 30
 url: /es/net/aspose.gis.formats.gpx/gpxoptions/nestedattributeseparator/
 ---
 ## GpxOptions.NestedAttributeSeparator property
 
-Una cadena para separar el nombre del atributo anidado y sus índices. El valor predeterminado es el guión bajo doble "__".
+Una cadena para separar el nombre del atributo anidado y sus índices. Por defecto es doble guión bajo "__".
 
 ```csharp
 public string NestedAttributeSeparator { get; }
@@ -17,7 +17,7 @@ public string NestedAttributeSeparator { get; }
 ### Ver también
 
 * class [GpxOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

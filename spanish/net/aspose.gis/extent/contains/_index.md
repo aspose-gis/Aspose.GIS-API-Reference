@@ -1,7 +1,7 @@
 ---
-title: Extent.Contains
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Extent método. Determina si esta extensión contiene una coordenada definida por los argumentos.
+title: "Extent.Contains"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Extent. Determina si esta extensión contiene una coordenada definida por los argumentos"
 type: docs
 weight: 120
 url: /es/net/aspose.gis/extent/contains/
@@ -14,24 +14,24 @@ Determina si esta extensión contiene una coordenada definida por los argumentos
 public bool Contains(double x, double y)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | x | Double | X de la coordenada. |
 | y | Double | Y de la coordenada. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor, que indica si la coordenada está dentro del cuadro delimitador.
 
-### Observaciones
+## Observaciones
 
-Coordenadas ubicadas en los límites de este[`Extent`](../) are considerados como contenidos por este[`Extent`](../) .
+Las coordenadas ubicadas en los límites de este [`Extent`](../) se consideran contenidas por este [`Extent`](../).
 
 ### Ver también
 
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,11 +43,11 @@ Determina si esta extensión contiene el argumento.
 public bool Contains(Extent extent)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| extent | Extent | Otra medida. |
+| extent | Extent | Otro extent. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor, que indica si esta extensión contiene el argumento.
 
@@ -55,18 +55,18 @@ Valor, que indica si esta extensión contiene el argumento.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de esta medida y el argumento no son ambos`null` y no iguales entre sí. |
+| ArgumentNullException | El argumento es `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de este extent y del argumento no son `null` y no son iguales entre sí. |
 
-### Observaciones
+## Observaciones
 
-Coordenadas ubicadas en los límites de este[`Extent`](../) are considerados como contenidos por este[`Extent`](../) . Por esta razón, se considera que las extensiones iguales se contienen entre sí.
+Las coordenadas ubicadas en los límites de este [`Extent`](../) se consideran contenidas por este [`Extent`](../). Por esta razón, las extensiones iguales se consideran que se contienen mutuamente.
 
 ### Ver también
 
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -78,11 +78,11 @@ Determina si esta extensión contiene el argumento.
 public bool Contains(IGeometry geometry)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| geometry | IGeometry | Una geometría para probar la contención. |
+| geometría | IGeometry | Una geometría para probar la contención. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor, que indica si esta extensión contiene el argumento.
 
@@ -90,18 +90,18 @@ Valor, que indica si esta extensión contiene el argumento.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de esta medida y el argumento no son ambos`null` y no iguales entre sí. |
+| ArgumentNullException | El argumento es `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de este extent y del argumento no son `null` y no son iguales entre sí. |
 
-### Observaciones
+## Observaciones
 
-Coordenadas ubicadas en los límites de este[`Extent`](../) are considerados como contenidos por este[`Extent`](../) .
+Las coordenadas ubicadas en los límites de este [`Extent`](../) se consideran contenidas por este [`Extent`](../).
 
 ### Ver también
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

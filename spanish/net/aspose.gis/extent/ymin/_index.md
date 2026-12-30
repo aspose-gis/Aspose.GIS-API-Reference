@@ -1,7 +1,7 @@
 ---
-title: Extent.YMin
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Extent propiedad. Valor mínimo de la coordenada Y.
+title: "Extent.YMin"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Extent. Valor mínimo de la coordenada Y"
 type: docs
 weight: 100
 url: /es/net/aspose.gis/extent/ymin/
@@ -17,7 +17,7 @@ public double YMin { get; set; }
 ### Ver también
 
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

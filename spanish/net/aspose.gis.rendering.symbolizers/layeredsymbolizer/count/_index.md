@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Count
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LayeredSymbolizer propiedad. Obtiene el número de simbolizadores.
+title: "LayeredSymbolizer.Count"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad LayeredSymbolizer. Obtiene el número de simbolizadores"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/count/
@@ -14,14 +14,14 @@ Obtiene el número de simbolizadores.
 public int Count { get; }
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-El número de símbolos.
+El número de simbolizadores.
 
 ### Ver también
 
 * class [LayeredSymbolizer](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

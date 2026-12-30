@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterBand
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Raster.IRasterBand interfaz. Contiene metadatos sobre una banda de ráster.
+title: "Interfaz IRasterBand"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.Raster.IRasterBand. Contiene metadatos sobre una banda raster."
 type: docs
-weight: 1330
+weight: 3770
 url: /es/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
 
-Contiene metadatos sobre una banda de ráster.
+Contiene metadatos sobre una banda raster.
 
 ```csharp
 public interface IRasterBand
@@ -22,7 +22,7 @@ public interface IRasterBand
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

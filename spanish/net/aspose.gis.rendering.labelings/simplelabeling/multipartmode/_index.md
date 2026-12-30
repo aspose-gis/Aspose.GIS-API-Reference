@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.MultipartMode
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleLabeling propiedad. Especifica el comportamiento de representación para geometrías multiparte. El valor predeterminado esAll .
+title: "SimpleLabeling.MultipartMode"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleLabeling. Especifica el comportamiento de renderizado para geometrías multipartes. El valor predeterminado es All."
 type: docs
 weight: 120
 url: /es/net/aspose.gis.rendering.labelings/simplelabeling/multipartmode/
 ---
 ## SimpleLabeling.MultipartMode property
 
-Especifica el comportamiento de representación para geometrías multiparte. El valor predeterminado esAll .
+Especifica el comportamiento de renderizado para geometrías multipartes. El valor predeterminado es All.
 
 ```csharp
 public MultipartMode MultipartMode { get; set; }
@@ -18,7 +18,7 @@ public MultipartMode MultipartMode { get; set; }
 
 * enum [MultipartMode](../../multipartmode/)
 * class [SimpleLabeling](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

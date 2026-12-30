@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Type
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ProjectedSpatialReferenceSystem propiedad. DevolucionesProjected .
+title: "ProjectedSpatialReferenceSystem.Type"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad ProjectedSpatialReferenceSystem. Devuelve Projected"
 type: docs
 weight: 100
 url: /es/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-DevolucionesProjected .
+Devuelve Projected.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [ProjectedSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

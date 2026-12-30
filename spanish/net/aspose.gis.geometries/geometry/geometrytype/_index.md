@@ -1,7 +1,7 @@
 ---
-title: Geometry.GeometryType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry propiedad. Obtiene el tipo de la geometría.
+title: "Geometry.GeometryType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Geometry. Obtiene el tipo de la geometría"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/geometry/geometrytype/
@@ -14,7 +14,7 @@ Obtiene el tipo de la geometría.
 public abstract GeometryType GeometryType { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El tipo de la geometría.
 
@@ -22,7 +22,7 @@ El tipo de la geometría.
 
 * enum [GeometryType](../../geometrytype/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

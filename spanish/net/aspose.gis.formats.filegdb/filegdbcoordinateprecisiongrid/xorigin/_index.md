@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.XOrigin
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileGdbCoordinatePrecisionGrid propiedad. Obtiene o establece el origen de la coordenada X. Si se establece ennull se usa el predeterminado.
+title: "FileGdbCoordinatePrecisionGrid.XOrigin"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad FileGdbCoordinatePrecisionGrid. Obtiene o establece el origen de la coordenada X. Si se establece en null se usa el valor predeterminado"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.XOrigin property
 
-Obtiene o establece el origen de la coordenada X. Si se establece en`null` se usa el predeterminado.
+Obtiene o establece el origen de la coordenada X. Si se establece en `null` se usa el valor predeterminado.
 
 ```csharp
 public double? XOrigin { get; set; }
 ```
 
-### Observaciones
+## Observaciones
 
-El valor predeterminado es -400 para[`VectorLayer`](../../../aspose.gis/vectorlayer/)con geográfica[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) y -2147483647 para[`VectorLayer`](../../../aspose.gis/vectorlayer/) con proyectado[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+El valor predeterminado es -400 para [`VectorLayer`](../../../aspose.gis/vectorlayer/) con [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) geográfico y -2147483647 para [`VectorLayer`](../../../aspose.gis/vectorlayer/) con [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) proyectado.
 
 ### Ver también
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

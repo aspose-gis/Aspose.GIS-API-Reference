@@ -1,31 +1,31 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeaturesSequence método. Selecciona entidades donde el atributo especificado no está establecido.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FeaturesSequence. Selecciona características donde el atributo especificado no está establecido"
 type: docs
-weight: 170
+weight: 180
 url: /es/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Selecciona entidades donde el atributo especificado no está establecido.
+Selecciona las características donde el atributo especificado no está establecido.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| attributeName | String | Atributo por el que filtrar. |
+| attributeName | String | Atributo por el cual filtrar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Entidades con valor de atributo no establecido.
+Características con valor de atributo no establecido.
 
 ### Ver también
 
 * class [FeaturesSequence](../)
-* espacio de nombres [Aspose.Gis](../../featuressequence/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

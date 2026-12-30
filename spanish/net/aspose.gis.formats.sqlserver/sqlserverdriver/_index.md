@@ -1,14 +1,14 @@
 ---
-title: Class SqlServerDriver
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.SqlServer.SqlServerDriver clase. Un controlador para la base de datos de SQL Server.
+title: "Clase SqlServerDriver"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Formats.SqlServer.SqlServerDriver. Un controlador para la base de datos SQL Server"
 type: docs
-weight: 680
+weight: 2330
 url: /es/net/aspose.gis.formats.sqlserver/sqlserverdriver/
 ---
 ## SqlServerDriver class
 
-Un controlador para la base de datos de SQL Server.
+Un controlador para la base de datos SQL Server.
 
 ```csharp
 public class SqlServerDriver : DatabaseDriver
@@ -23,7 +23,7 @@ public class SqlServerDriver : DatabaseDriver
 ### Ver también
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* espacio de nombres [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
+* assembly [Aspose.GIS](../../)
 
 

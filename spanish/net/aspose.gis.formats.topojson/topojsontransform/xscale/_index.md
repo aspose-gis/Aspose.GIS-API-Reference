@@ -1,7 +1,7 @@
 ---
-title: TopoJsonTransform.XScale
-second_title: Referencia de API de Aspose.GIS para .NET
-description: TopoJsonTransform propiedad. Escala a aplicar a la coordenada X.
+title: "TopoJsonTransform.XScale"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad TopoJsonTransform. Escalar para aplicar a la coordenada X"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.formats.topojson/topojsontransform/xscale/
@@ -17,7 +17,7 @@ public double XScale { get; set; }
 ### Ver también
 
 * class [TopoJsonTransform](../)
-* espacio de nombres [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

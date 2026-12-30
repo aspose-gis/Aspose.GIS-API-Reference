@@ -1,20 +1,20 @@
 ---
-title: Polygon.GetPointOnSurface
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Polygon método. Encuentra un punto que está garantizado para estar en este polígono.
+title: "Polygon.GetPointOnSurface"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Polygon. Encuentra un punto que está garantizado que se encuentre en este polígono"
 type: docs
 weight: 140
 url: /es/net/aspose.gis.geometries/polygon/getpointonsurface/
 ---
 ## Polygon.GetPointOnSurface method
 
-Encuentra un punto que está garantizado para estar en este polígono.
+Encuentra un punto que se garantiza que está en este polígono.
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Un punto en este polígono. Un punto vacío si este polígono no tiene interior.
 
@@ -22,13 +22,13 @@ Un punto en este polígono. Un punto vacío si este polígono no tiene interior.
 
 | excepción | condición |
 | --- | --- |
-| InvalidOperationException | El polígono no es válido de tal manera que la operación no se puede completar. |
+| InvalidOperationException | Polygon es inválido de tal manera que la operación no puede completarse. |
 
 ### Ver también
 
 * interface [IPoint](../../ipoint/)
 * class [Polygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../polygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

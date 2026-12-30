@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPolygon
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Geometries.IMultiPolygon interfaz. AIMultiPolygon es un unidimensionalIGeometryCollection cuyos elementos sonIPolygon s.
+title: "Interfaz IMultiPolygon"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.Geometries.IMultiPolygon. Un IMultiPolygon es una IGeometryCollection unidimensional cuyos elementos son IPolygons"
 type: docs
-weight: 1070
+weight: 2850
 url: /es/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-A`IMultiPolygon` es un unidimensional[`IGeometryCollection`](../igeometrycollection/) cuyos elementos son[`IPolygon`](../ipolygon/) s.
+Un `IMultiPolygon` es una [`IGeometryCollection`](../igeometrycollection/) unidimensional cuyos elementos son [`IPolygon`](../ipolygon/)s.
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
@@ -23,7 +23,7 @@ public interface IMultiPolygon : IMultiSurface
 ### Ver también
 
 * interface [IMultiSurface](../imultisurface/)
-* espacio de nombres [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.ShapeType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleMarker propiedad. Especifica la forma del marcador.
+title: "SimpleMarker.ShapeType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleMarker. Especifica la forma del marcador"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.rendering.symbolizers/simplemarker/shapetype/
@@ -18,7 +18,7 @@ public MarkerShapeType ShapeType { get; set; }
 
 * enum [MarkerShapeType](../../markershapetype/)
 * class [SimpleMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

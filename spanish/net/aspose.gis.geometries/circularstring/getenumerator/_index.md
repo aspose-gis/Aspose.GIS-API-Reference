@@ -1,7 +1,7 @@
 ---
-title: CircularString.GetEnumerator
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CircularString método. Devuelve un enumerador que itera a través de la colección.
+title: "CircularString.GetEnumerator"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CircularString. Devuelve un enumerador que recorre la colección"
 type: docs
 weight: 150
 url: /es/net/aspose.gis.geometries/circularstring/getenumerator/
@@ -14,15 +14,15 @@ Devuelve un enumerador que itera a través de la colección.
 public IEnumerator<IPoint> GetEnumerator()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Un enumerador que se puede usar para iterar a través de la colección.
+Un enumerador que puede usarse para iterar a través de la colección.
 
 ### Ver también
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../circularstring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

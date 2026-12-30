@@ -1,14 +1,14 @@
 ---
-title: Point.Dimension
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Point propiedad. Obtiene la dimensión topológica de esteGeometry .
+title: "Point.Dimension"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Point. Obtiene la dimensión topológica de esta Geometría"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.geometries/point/dimension/
 ---
 ## Point.Dimension property
 
-Obtiene la dimensión topológica de este[`Geometry`](../../geometry/) .
+Obtiene la dimensión topológica de esta [`Geometry`](../../geometry/).
 
 ```csharp
 public override GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public override GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: IRasterValues.AsRawBits
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IRasterValues método. Obtener bits sin procesar de todos los valores de las bandas.
+title: "IRasterValues.AsRawBits"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método IRasterValues. Obtiene los bits sin procesar de los valores de todas las bandas"
 type: docs
 weight: 80
 url: /es/net/aspose.gis.raster/irastervalues/asrawbits/
 ---
 ## IRasterValues.AsRawBits method
 
-Obtener bits sin procesar de todos los valores de las bandas.
+Obtiene los bits sin procesar de los valores de todas las bandas.
 
 ```csharp
 public BitArray AsRawBits()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Los pedacitos crudos.
+Los bits sin procesar.
 
 ### Ver también
 
 * interface [IRasterValues](../)
-* espacio de nombres [Aspose.Gis.Raster](../../irastervalues/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

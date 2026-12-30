@@ -1,9 +1,9 @@
 ---
-title: Dataset.GetLayerName
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Dataset método. Obtiene el nombre de la capa en el índice especificado.
+title: "Dataset.GetLayerName"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Dataset. Obtiene el nombre de la capa en el índice especificado"
 type: docs
-weight: 100
+weight: 110
 url: /es/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
@@ -14,11 +14,11 @@ Obtiene el nombre de la capa en el índice especificado.
 public abstract string GetLayerName(int index)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| index | Int32 | Índice de la capa. |
+| índice | Int32 | Índice de la capa. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Nombre de la capa.
 
@@ -31,7 +31,7 @@ Nombre de la capa.
 ### Ver también
 
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeaturesSequence método. Selecciona entidades con un valor de atributo menor que el valor proporcionado.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FeaturesSequence. Selecciona entidades cuyo valor de atributo es menor que el valor proporcionado"
 type: docs
-weight: 150
+weight: 160
 url: /es/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
 
-Selecciona entidades con un valor de atributo menor que el valor proporcionado.
+Selecciona las características cuyo valor de atributo es menor que el valor proporcionado.
 
 ```csharp
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
@@ -16,11 +16,11 @@ public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 
 | Parámetro | Descripción |
 | --- | --- |
-| T | Tipo del valor con el que comparar. |
-| attributeName | Atributo por el que filtrar. |
-| value | Valor con el que comparar. |
+| T | Tipo del valor contra el cual comparar. |
+| attributeName | Atributo por el cual filtrar. |
+| valor | Valor contra el cual comparar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Entidades con valor de atributo menor que el valor proporcionado.
 
@@ -33,7 +33,7 @@ Entidades con valor de atributo menor que el valor proporcionado.
 ### Ver también
 
 * class [FeaturesSequence](../)
-* espacio de nombres [Aspose.Gis](../../featuressequence/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

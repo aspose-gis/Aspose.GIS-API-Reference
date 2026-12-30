@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.Type
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VerticalSpatialReferenceSystem propiedad. VolverVertical .
+title: "VerticalSpatialReferenceSystem.Type"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VerticalSpatialReferenceSystem. Devuelve Vertical"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/type/
 ---
 ## VerticalSpatialReferenceSystem.Type property
 
-VolverVertical .
+Devuelve Vertical.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [VerticalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RuleBasedLabeling constructor. Constructor predeterminado
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor RuleBasedLabeling. El constructor predeterminado."
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
 ---
 ## RuleBasedLabeling constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public RuleBasedLabeling()
@@ -17,7 +17,7 @@ public RuleBasedLabeling()
 ### Ver también
 
 * class [RuleBasedLabeling](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

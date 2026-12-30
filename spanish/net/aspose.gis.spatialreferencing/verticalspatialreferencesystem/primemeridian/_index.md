@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.PrimeMeridian
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VerticalSpatialReferenceSystem propiedad. LanzaInvalidOperationException  ya que Vertical SRS no tiene primer meridiano.
+title: "VerticalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VerticalSpatialReferenceSystem. Lanza InvalidOperationException ya que el SRS vertical no tiene meridiano principal"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/primemeridian/
 ---
 ## VerticalSpatialReferenceSystem.PrimeMeridian property
 
-LanzaInvalidOperationException , ya que Vertical SRS no tiene primer meridiano.
+Lanza InvalidOperationException, ya que el SRS vertical no tiene meridiano principal.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [VerticalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

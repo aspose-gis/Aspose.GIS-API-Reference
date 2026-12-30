@@ -1,9 +1,9 @@
 ---
-title: Class GeoGenerator
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.GeoTools.GeoGenerator clase. Generador de puntos líneas y polígonos aleatorios en planos dados.
+title: "Clase GeoGenerator"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.GeoTools.GeoGenerator. Generador de puntos, líneas y polígonos aleatorios en planos dados"
 type: docs
-weight: 780
+weight: 2480
 url: /es/net/aspose.gis.geotools/geogenerator/
 ---
 ## GeoGenerator class
@@ -18,14 +18,14 @@ public static class GeoGenerator
 
 | Nombre | Descripción |
 | --- | --- |
-| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | Crea un nuevo Enumerador ILineString con un número determinado de elementos aleatorios, todos ellos dentro de una extensión determinada. |
-| static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | Crea una matriz de puntos pertenecientes al área especificada. |
-| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | Crea un nuevo Enumerador IPolygon con un número determinado de elementos aleatorios, todos ellos dentro de una extensión determinada. |
-| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | Crea una matriz de estrellas, todas dentro de una determinada extensión. |
+| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | Crea un nuevo enumerador ILineString con un número dado de elementos aleatorios, todos dentro de una extensión dada. |
+| static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | Crea una matriz de puntos que pertenecen al área especificada. |
+| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | Crea un nuevo enumerador IPolygon con un número dado de elementos aleatorios, todos dentro de una extensión dada. |
+| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | Crea una matriz de estrellas, todas dentro de una extensión dada. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

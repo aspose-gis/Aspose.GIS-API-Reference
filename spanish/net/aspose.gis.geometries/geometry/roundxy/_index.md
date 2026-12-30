@@ -1,7 +1,7 @@
 ---
-title: Geometry.RoundXY
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Redondea las coordenadas X e Y a un número especificado de dígitos fraccionarios.
+title: "Geometry.RoundXY"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Redondea las coordenadas X e Y a un número especificado de dígitos fraccionarios"
 type: docs
 weight: 330
 url: /es/net/aspose.gis.geometries/geometry/roundxy/
@@ -14,9 +14,9 @@ Redondea las coordenadas X e Y a un número especificado de dígitos fraccionari
 public void RoundXY(int digits)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| digits | Int32 | Número de dígitos fraccionarios. |
+| dígitos | Int32 | Número de dígitos fraccionarios. |
 
 ### Excepciones
 
@@ -27,7 +27,7 @@ public void RoundXY(int digits)
 ### Ver también
 
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

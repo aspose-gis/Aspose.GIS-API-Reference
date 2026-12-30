@@ -1,14 +1,14 @@
 ---
-title: KmlItemIcon.KmlItemIcon
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlItemIcon constructor. Constructor predeterminado
+title: "KmlItemIcon.KmlItemIcon"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor KmlItemIcon. El constructor predeterminado"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.formats.kml.styles/kmlitemicon/kmlitemicon/
 ---
 ## KmlItemIcon constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public KmlItemIcon()
@@ -17,7 +17,7 @@ public KmlItemIcon()
 ### Ver también
 
 * class [KmlItemIcon](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

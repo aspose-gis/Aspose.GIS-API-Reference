@@ -1,9 +1,9 @@
 ---
-title: Interface IAttributesConverter
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.IAttributesConverter interfaz. Un convertidor personalizado para atributos de capa.
+title: "Interfaz IAttributesConverter"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.IAttributesConverter. Un convertidor personalizado para atributos de capa"
 type: docs
-weight: 1250
+weight: 3030
 url: /es/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
@@ -18,11 +18,11 @@ public interface IAttributesConverter
 
 | Nombre | Descripción |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Ajusta un[`FeatureAttribute`](../featureattribute/) según sea necesario para la capa de destino. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Ajusta un [`FeatureAttribute`](../featureattribute/) según sea necesario para la capa de destino. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis](../../aspose.gis/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

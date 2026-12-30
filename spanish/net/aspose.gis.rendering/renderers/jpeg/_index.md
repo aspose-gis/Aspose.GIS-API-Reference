@@ -1,14 +1,14 @@
 ---
-title: Renderers.Jpeg
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Renderers propiedad. Un renderizador que renderiza en formato JPEG.
+title: "Renderers.Jpeg"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Renderers. Un renderizador que genera en formato JPEG"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering/renderers/jpeg/
 ---
 ## Renderers.Jpeg property
 
-Un renderizador que renderiza en formato JPEG.
+Un renderizador que genera en formato JPEG.
 
 ```csharp
 public static JpegRenderer Jpeg { get; }
@@ -18,7 +18,7 @@ public static JpegRenderer Jpeg { get; }
 
 * class [JpegRenderer](../../../aspose.gis.rendering.formats.jpeg/jpegrenderer/)
 * class [Renderers](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../renderers/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RuleBasedSymbolizer propiedad. Obtiene el número de reglas.
+title: "RuleBasedSymbolizer.Count"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RuleBasedSymbolizer. Obtiene el número de reglas"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
@@ -14,14 +14,14 @@ Obtiene el número de reglas.
 public int Count { get; }
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 El número de reglas.
 
 ### Ver también
 
 * class [RuleBasedSymbolizer](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.HorizontalAnchorPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleMarker propiedad. Especifica qué lado de la forma de un marcador se alineará horizontalmente con la ubicación del punto.
+title: "SimpleMarker.HorizontalAnchorPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleMarker. Especifica qué lado de la forma del marcador se alineará horizontalmente con la ubicación del punto"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/
 ---
 ## SimpleMarker.HorizontalAnchorPoint property
 
-Especifica qué lado de la forma de un marcador se alineará horizontalmente con la ubicación del punto.
+Especifica qué lado de la forma del marcador se alineará horizontalmente con la ubicación del punto.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [SimpleMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

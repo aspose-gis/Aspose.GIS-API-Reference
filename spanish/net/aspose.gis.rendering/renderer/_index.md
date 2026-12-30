@@ -1,9 +1,9 @@
 ---
-title: Class Renderer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Renderer clase. Una clase base para renderizadores.
+title: "Clase Renderer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Renderer. Una clase base para renderizadores"
 type: docs
-weight: 1770
+weight: 4220
 url: /es/net/aspose.gis.rendering/renderer/
 ---
 ## Renderer class
@@ -18,12 +18,12 @@ public abstract class Renderer
 
 | Nombre | Descripción |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Renderiza mapa. |
-| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Renderiza mapa. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Renderiza el mapa. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Renderiza el mapa. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Unit.Radian
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Unit propiedad. Obtenga la Unidad que representa los radianes.
+title: "Unit.Radian"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Unit. Obtiene la unidad que representa radianes"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.spatialreferencing/unit/radian/
 ---
 ## Unit.Radian property
 
-Obtenga la Unidad que representa los radianes.
+Obtiene la Unidad que representa radianes.
 
 ```csharp
 public static Unit Radian { get; }
@@ -17,7 +17,7 @@ public static Unit Radian { get; }
 ### Ver también
 
 * class [Unit](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../unit/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

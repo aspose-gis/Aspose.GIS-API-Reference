@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.GDAL
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.GDAL El espacio de nombres proporciona clases para trabajar con el formato GDAL.
+title: "Aspose.Gis.Formats.GDAL"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "El espacio de nombres Aspose.Gis.Formats.GDAL proporciona clases para trabajar con el formato GDAL"
 type: docs
-weight: 60
+weight: 260
 url: /es/net/aspose.gis.formats.gdal/
 ---
-`Aspose.Gis.Formats.GDAL` El espacio de nombres proporciona clases para trabajar con el formato GDAL.
+`Aspose.Gis.Formats.GDAL` namespace proporciona clases para trabajar con el formato GDAL.
 
 ## Clases
 

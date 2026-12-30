@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileDriver método. Abre la capa para lectura.
+title: "FileDriver.OpenLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FileDriver. Abre la capa para lectura."
 type: docs
 weight: 90
 url: /es/net/aspose.gis/filedriver/openlayer/
@@ -14,29 +14,29 @@ Abre la capa para lectura.
 public VectorLayer OpenLayer(string path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
+| ruta | String | Ruta al archivo. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../vectorlayer/).
+Una instancia de [`VectorLayer`](../../vectorlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas vectoriales (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas vectoriales (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,30 +48,30 @@ Abre la capa para lectura.
 public VectorLayer OpenLayer(AbstractPath path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
+| ruta | AbstractPath | Ruta al archivo. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../vectorlayer/).
+Una instancia de [`VectorLayer`](../../vectorlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas vectoriales (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas vectoriales (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,32 +83,32 @@ Abre la capa para lectura.
 public VectorLayer OpenLayer(string path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../vectorlayer/).
+Una instancia de [`VectorLayer`](../../vectorlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas vectoriales (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas vectoriales (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,24 +120,24 @@ Abre la capa para lectura.
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../vectorlayer/).
+Una instancia de [`VectorLayer`](../../vectorlayer/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir capas vectoriales (ver[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir capas vectoriales (ver [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Ver también
 
@@ -145,7 +145,7 @@ una instancia de[`VectorLayer`](../../vectorlayer/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

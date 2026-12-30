@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleLine constructor. Crea nueva instancia.
+title: "SimpleLine.SimpleLine"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor de SimpleLine. Crea una nueva instancia"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
 ---
 ## SimpleLine() {#constructor}
 
-Crea nueva instancia.
+Crea una nueva instancia.
 
 ```csharp
 public SimpleLine()
@@ -17,33 +17,33 @@ public SimpleLine()
 ### Ver también
 
 * class [SimpleLine](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Inicializa una nueva instancia del[`SimpleLine`](../) clase.
+Inicializa una nueva instancia de la clase [`SimpleLine`](../).
 
 ```csharp
 public SimpleLine(SimpleLine other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | SimpleLine | El otro[`SimpleLine`](../) para copiar datos de. |
+| other | SimpleLine | El otro [`SimpleLine`](../) del cual copiar datos. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 
 ### Ver también
 
 * class [SimpleLine](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

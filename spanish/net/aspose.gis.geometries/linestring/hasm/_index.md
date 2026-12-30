@@ -1,7 +1,7 @@
 ---
-title: LineString.HasM
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LineString propiedad. Obtiene un valor que indica si esta instancia tiene coordenada M.
+title: "LineString.HasM"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad LineString. Obtiene un valor que indica si esta instancia tiene coordenada M"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.geometries/linestring/hasm/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia tiene coordenada M.
 public bool HasM { get; set; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia tiene coordenada M; de lo contrario,`false` .
+`true` si esta instancia tiene coordenada M; de lo contrario, `false`.
 
 ### Ver también
 
 * class [LineString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../linestring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

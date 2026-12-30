@@ -1,14 +1,14 @@
 ---
-title: KmlListStyle.KmlListStyle
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlListStyle constructor. Constructor predeterminado
+title: "KmlListStyle.KmlListStyle"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor KmlListStyle. El constructor predeterminado"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.formats.kml.styles/kmlliststyle/kmlliststyle/
 ---
 ## KmlListStyle constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public KmlListStyle()
@@ -17,7 +17,7 @@ public KmlListStyle()
 ### Ver también
 
 * class [KmlListStyle](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

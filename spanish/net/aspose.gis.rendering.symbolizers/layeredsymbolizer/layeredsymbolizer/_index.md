@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.LayeredSymbolizer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LayeredSymbolizer constructor. Crea nueva instancia.
+title: "LayeredSymbolizer.LayeredSymbolizer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor LayeredSymbolizer. Crea una nueva instancia"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/layeredsymbolizer/
 ---
 ## LayeredSymbolizer() {#constructor}
 
-Crea nueva instancia.
+Crea una nueva instancia.
 
 ```csharp
 public LayeredSymbolizer()
@@ -17,28 +17,28 @@ public LayeredSymbolizer()
 ### Ver también
 
 * class [LayeredSymbolizer](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LayeredSymbolizer(RenderingOrder) {#constructor_1}
 
-Crea nueva instancia.
+Crea una nueva instancia.
 
 ```csharp
 public LayeredSymbolizer(RenderingOrder renderingOrder)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| renderingOrder | RenderingOrder | Determina el orden de renderizado. ByFeatures - función de representación con todos los símbolos, luego continúe con la siguiente función.ByLayers - renderice todas las entidades con un simbolizador, luego proceda con las entidades de dibujo al siguiente simbolizador. |
+| renderingOrder | RenderingOrder | Determina el orden de renderizado. ByFeatures - renderiza la característica con todos los simbolizadores, luego procede a la siguiente característica. ByLayers - renderiza todas las características con un simbolizador, luego procede con el dibujo de características al siguiente simbolizador. |
 
 ### Ver también
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.MinimumStarVertex
-second_title: Referencia de API de Aspose.GIS para .NET
-description: StarGeneratorOptions propiedad. El vértice exterior mínimo del lado generado.
+title: "StarGeneratorOptions.MinimumStarVertex"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad StarGeneratorOptions. El vértice exterior mínimo del lado generado"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/
 ---
 ## StarGeneratorOptions.MinimumStarVertex property
 
-El vértice exterior mínimo del lado generado.
+El vértice externo mínimo del lado generado.
 
 ```csharp
 public int MinimumStarVertex { get; set; }
@@ -17,7 +17,7 @@ public int MinimumStarVertex { get; set; }
 ### Ver también
 
 * class [StarGeneratorOptions](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 
