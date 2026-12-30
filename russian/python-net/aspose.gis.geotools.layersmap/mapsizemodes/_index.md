@@ -5,7 +5,7 @@ weight: 60
 url: /ru/python-net/aspose.gis.geotools.layersmap/mapsizemodes/
 ---
 
-Режимы размера карты для [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/).
+Режимы размеров карты для [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/).
 
 **Module:** [aspose.gis.geotools.layersmap](/psd/python-net/aspose.gis.geotools.layersmap/)
 

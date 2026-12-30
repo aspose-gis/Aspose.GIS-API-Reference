@@ -1,5 +1,5 @@
 ---
-title: "Перечисление ByteOrder"
+title: "ByteOrder Перечисление"
 type: docs
 weight: 100
 url: /ru/python-net/aspose.gis.common.io/byteorder/

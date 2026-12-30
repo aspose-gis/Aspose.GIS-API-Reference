@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | Инициализирует новый экземпляр класса KmlLineStyle. |
+| [KmlLineStyle()](#KmlLineStyle__1) | Инициализирует новый экземпляр класса KmlLineStyle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -34,5 +34,5 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-Инициализирует новый экземпляр класса KmlLineStyle.
+Инициализирует новый экземпляр класса KmlLineStyle
 

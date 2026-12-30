@@ -1,5 +1,5 @@
 ---
-title: "Datum Класс"
+title: "Класс Datum"
 type: docs
 weight: 70
 url: /ru/python-net/aspose.gis.common.formats.mapinfo/datum/

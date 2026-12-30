@@ -20,8 +20,8 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| alias | string | r/w |  |
-| default_value | object | r/w |  |
+| псевдоним | string | r/w |  |
+| default_value | объект | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | is_nullable | bool | r/w |  |
 | имя | string | r/w |  |

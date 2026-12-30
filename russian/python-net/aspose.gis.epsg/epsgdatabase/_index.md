@@ -1,5 +1,5 @@
 ---
-title: "Класс EpsgDatabase"
+title: "EpsgDatabase Класс"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.epsg/epsgdatabase/

@@ -1,5 +1,5 @@
 ---
-title: "MapHeader Класс"
+title: "Класс MapHeader"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
@@ -20,30 +20,30 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| block_size | short | r/w |  |
+| размер_блока | short | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| brushes_count | int | r/w |  |
-| coordinate_precision | byte | r/w |  |
+| количество_кистей | int | r/w |  |
+| точность_координат | byte | r/w |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| coordinate_system_to_distance_units | double | r/w |  |
-| distance_units_code | byte | r/w |  |
-| first_block_size | short | r |  |
-| first_garbage_block_position | int | r/w |  |
-| first_index_block_position | int | r/w |  |
-| first_tool_block_position | int | r/w |  |
-| fonts_count | int | r/w |  |
-| lines_count | int | r/w |  |
-| map_file_version | short | r/w |  |
-| maximal_coordinates_buffer_size | int | r/w |  |
-| maximal_spatial_index_depth | byte | r/w |  |
-| objects_length_array_id | byte | r/w |  |
-| pens_count | int | r/w |  |
-| points_count | int | r/w |  |
-| reflect_x_axis_coordinate | byte | r/w |  |
-| regions_count | int | r/w |  |
-| symbols_count | int | r/w |  |
-| texts_count | int | r/w |  |
-| tool_blocks_count | int | r/w |  |
+| система_координат_в_единицы_расстояния | double | r/w |  |
+| код_единиц_расстояния | byte | r/w |  |
+| размер_первого_блока | short | r |  |
+| позиция_первого_мусорного_блока | int | r/w |  |
+| позиция_первого_индексного_блока | int | r/w |  |
+| позиция_первого_инструментального_блока | int | r/w |  |
+| количество_шрифтов | int | r/w |  |
+| количество_строк | int | r/w |  |
+| версия_файла_карты | short | r/w |  |
+| максимальный_размер_буфера_координат | int | r/w |  |
+| максимальная_глубина_пространственного_индекса | byte | r/w |  |
+| идентификатор_массива_длины_объектов | byte | r/w |  |
+| количество_ручек | int | r/w |  |
+| количество_точек | int | r/w |  |
+| координата_отражения_по_оси_X | byte | r/w |  |
+| количество_регионов | int | r/w |  |
+| количество_символов | int | r/w |  |
+| количество_текстов | int | r/w |  |
+| количество_инструментальных_блоков | int | r/w |  |
 | transform | [MapTransform](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform) | r/w |    |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "DBaseException Класс"
+title: "Класс DBaseException"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.common.formats.dbase/dbaseexception/

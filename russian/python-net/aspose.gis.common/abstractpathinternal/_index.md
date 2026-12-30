@@ -81,7 +81,7 @@ url: /ru/python-net/aspose.gis.common/abstractpathinternal/
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

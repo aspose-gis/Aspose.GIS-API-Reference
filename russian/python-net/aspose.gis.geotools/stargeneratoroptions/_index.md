@@ -21,8 +21,8 @@ url: /ru/python-net/aspose.gis.geotools/stargeneratoroptions/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | количество | int | r/w | Количество полигонов для создания. |
-| maximum_star_vertex | int | r/w | Максимальная внешняя вершина генерируемой стороны. |
-| minimum_star_vertex | int | r/w | Минимальная внешняя вершина генерируемой стороны. |
+| maximum_star_vertex | int | r/w | Максимальная внешняя вершина сгенерированной стороны. |
+| minimum_star_vertex | int | r/w | Минимальная внешняя вершина сгенерированной стороны. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Режим размещения в сгенерированных ячейках. |
 | seed | int | r/w | Число, используемое для вычисления значения seed для последовательности псевдослучайных чисел. |
 ## **Methods**
@@ -53,6 +53,6 @@ url: /ru/python-net/aspose.gis.geotools/stargeneratoroptions/
 
 | Тип | Описание |
 | :- | :- |
-| [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Клонировать объект друг в друга [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
+| [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Клонировать объект в другой [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 
 

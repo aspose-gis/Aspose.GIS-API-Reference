@@ -1,5 +1,5 @@
 ---
-title: "GeometryDimension Перечисление"
+title: "Перечисление GeometryDimension"
 type: docs
 weight: 330
 url: /ru/python-net/aspose.gis.geometries/geometrydimension/

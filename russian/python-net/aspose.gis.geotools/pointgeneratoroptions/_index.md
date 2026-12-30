@@ -51,6 +51,6 @@ url: /ru/python-net/aspose.gis.geotools/pointgeneratoroptions/
 
 | Тип | Описание |
 | :- | :- |
-| [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Клонировать объект друг в друга [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
+| [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Клонировать объект в другой [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
 
 

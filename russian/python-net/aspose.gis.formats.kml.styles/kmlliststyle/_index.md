@@ -21,8 +21,8 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlliststyle/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Указывает цвет фона графического элемента. Значение по умолчанию — . |
-| item_icons | System.Collections.Generic.IReadOnlyList<KmlItemIcon> | r/w | Значок, используемый в представлении списка и отражающий состояние получения Folder или Link.<br/>            Значение по умолчанию — <see langword="null" /> означает, что значки отсутствуют. |
-| item_type | [KmlItemTypes](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemtypes) | r/w | Указывает, как kml:Folder и его содержимое будут отображаться как элементы в представлении списка.<br/>            Значение по умолчанию — [KmlItemTypes.CHECK](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemtypes/). |
+| item_icons | System.Collections.Generic.IReadOnlyList<KmlItemIcon> | r/w | Значок, используемый в представлении списка и отражающий состояние Folder или получения Link.<br/>            Значение по умолчанию — <see langword="null" /> означает, что значки отсутствуют. |
+| item_type | [KmlItemTypes](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemtypes) | r/w | Указывает, как kml:Folder и его содержимое будут отображаться в виде элементов в представлении списка.<br/>            Значение по умолчанию — [KmlItemTypes.CHECK](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemtypes/). |
 | max_snippet_lines | int | r/w | Указывает максимальное количество строк для отображения в представлении списка. Значение по умолчанию — '2'. |
 
 

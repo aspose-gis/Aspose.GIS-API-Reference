@@ -16,6 +16,6 @@ url: /ru/python-net/aspose.gis.geometries/wkbvariant/
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| EXTENDED_POST_GIS | Расширенный вариант Well-Known Binary, разработанный PostGIS, который экспортирует идентификатор системы пространственных ссылок (EPSG код). |
-| ISO | Well-Known Binary, соответствующий стандарту ISO \"SQL Multimedia and application packages - Part 3: Spatial\" и<br/>            спецификации Simple Feature Access, версия 1.2. |
+| EXTENDED_POST_GIS | Расширенный вариант Well-Known Binary, разработанный PostGIS, который экспортирует идентификатор системы координат (EPSG код). |
+| ISO | Well-Known Binary, соответствующий стандарту ISO "SQL Multimedia and application packages - Part 3: Spatial" и<br/>            спецификации Simple Feature Access, версия 1.2. |
 | SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Binary, соответствующий спецификации Simple Feature Access, версия 1.1. |

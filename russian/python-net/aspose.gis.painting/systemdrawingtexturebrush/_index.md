@@ -1,5 +1,5 @@
 ---
-title: "Класс SystemDrawingTextureBrush"
+title: "SystemDrawingTextureBrush Класс"
 type: docs
 weight: 200
 url: /ru/python-net/aspose.gis.painting/systemdrawingtexturebrush/

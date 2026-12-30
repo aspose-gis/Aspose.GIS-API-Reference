@@ -1,5 +1,5 @@
 ---
-title: "GeoPackageDriver Класс"
+title: "Класс GeoPackageDriver"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.formats.geopackage/geopackagedriver/
@@ -18,14 +18,14 @@ url: /ru/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [GeoPackageDriver()](#GeoPackageDriver__1) | Инициализирует новый экземпляр класса GeoPackageDriver |
+| [GeoPackageDriver()](#GeoPackageDriver__1) | Инициализирует новый экземпляр класса GeoPackageDriver. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | Возвращает значение, указывающее, может ли данный драйвер создавать наборы данных. |
-| can_create_layers | bool | r | Возвращает значение, указывающее, может ли данный драйвер создавать векторные слои. |
-| can_open_datasets | bool | r | Возвращает значение, указывающее, может ли данный драйвер открывать наборы данных. |
-| can_open_layers | bool | r | Возвращает значение, указывающее, может ли данный драйвер открывать векторные слои. |
+| can_create_datasets | bool | r | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| can_create_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| can_open_datasets | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| can_open_layers | bool | r | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -62,7 +62,7 @@ url: /ru/python-net/aspose.gis.formats.geopackage/geopackagedriver/
  GeoPackageDriver() 
 ```
 
-Инициализирует новый экземпляр класса GeoPackageDriver
+Инициализирует новый экземпляр класса GeoPackageDriver.
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
 
@@ -606,6 +606,6 @@ url: /ru/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 
 | Тип | Описание |
 | :- | :- |
-| bool | Логическое значение, указывающее, поддерживается ли указанная система пространственных ссылок драйвером.<br/>            <see langword="null" /> считается поддерживаемой любым драйвером. |
+| bool | Булево значение, указывающее, поддерживается ли указанная система пространственных ссылок драйвером.<br/>            <see langword=\"null\" /> считается поддерживаемой любым драйвером. |
 
 

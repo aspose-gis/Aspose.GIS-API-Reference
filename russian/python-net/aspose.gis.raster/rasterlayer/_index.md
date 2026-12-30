@@ -16,28 +16,28 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| band_count | int | r | Возвращает количество полос в растровом слое. |
-| bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Возвращает границы растра. |
-| cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Возвращает размер ячейки или пикселя растра. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Возвращает [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) который создал этот слой. |
-| высота | int | r | Возвращает высоту растра в пикселях. Также известна как количество строк. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Возвращает значения, представляющие фон или «нет данных» растра. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Возвращает систему пространственной привязки растра.<br/>            Может быть <see langword=\"null\" /> если она неизвестна. |
-| upper_left_x | double | r | Возвращает координату x верхнего левого угла растра. |
-| upper_left_y | double | r | Возвращает координату y верхнего левого угла растра. |
-| width | int | r | Возвращает ширину растра в пикселях. Также известна как количество столбцов. |
+| band_count | int | r | Получает количество полос в растровом слое. |
+| bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Получает границы растра. |
+| cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Получает размер ячейки или пикселя растра. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Получает [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/), который создал этот слой. |
+| высота | int | r | Получает высоту растера в пикселях. Также известна как количество строк. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Получает значения, представляющие фон или 'нет данных' растера. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Получает систему пространственной привязки растера.<br/>            Может быть <see langword="null" /> если неизвестна. |
+| upper_left_x | double | r | Получает координату x верхнего левого угла растера. |
+| upper_left_y | double | r | Получает координату y верхнего левого угла растера. |
+| width | int | r | Получает ширину растера в пикселях. Также известна как количество столбцов. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | Обрезает растровый слой с использованием формы (и маски полос). |
-| [crop(masks)](#crop_masks_2) | Обрезает растровый слой с использованием маски полос). |
-| [get_band(index)](#get_band_index_3) | Возвращает полосу по указанному индексу. |
-| [get_extent()](#get_extent__4) | Вычисляет пространственное покрытие этого слоя. |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | Обрезает слой растера, используя форму (и маску канала). |
+| [crop(masks)](#crop_masks_2) | Обрезает слой растера, используя маску канала). |
+| [get_band(index)](#get_band_index_3) | Получает канал по указанному индексу. |
+| [get_extent()](#get_extent__4) | Вычисляет пространственное охват этого слоя. |
 | [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Преобразует указанные столбец и строку в пространственную координату. |
-| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Вычисляет сводную статистику, включающую количество, сумму, среднее, минимум, максимум. |
+| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Вычисляет сводную статистику, включающую количество, сумму, среднее, минимум и максимум. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Считывает значения в указанной ячейке. |
 | [get_values_dump(rect)](#get_values_dump_rect_8) | Считывает значения в указанном блоке как одномерный массив. |
-| [warp(options)](#warp_options_9) | Перекладывает растровый слой в другой. |
+| [warp(options)](#warp_options_9) | Преобразует слой растера в другой. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -47,20 +47,20 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-Обрезает растровый слой с использованием формы (и маски полос).
+Обрезает слой растера, используя форму (и маску канала).
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Геометрия представляет форму. |
-| маски | double | Маска для слоя обрезки |
+| маски | double | Маска для обрезаемого слоя |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Обрезанный растровый слой. Если пересечения не найдены, возвращает <see langword=\"null\" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Обрезанный слой растера. Если пересечений не найдено, возвращает <see langword="null" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -70,19 +70,19 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
  crop(masks) 
 ```
 
-Обрезает растровый слой с использованием маски полос).
+Обрезает слой растера, используя маску канала).
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| маски | double | Маска для слоя обрезки |
+| маски | double | Маска для обрезаемого слоя |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Обрезанный растровый слой. Если пересечения не найдены, возвращает <see langword=\"null\" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Обрезанный слой растера. Если пересечений не найдено, возвращает <see langword="null" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -92,19 +92,19 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
  get_band(index) 
 ```
 
-Возвращает полосу по указанному индексу.
+Получает канал по указанному индексу.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Номера полос начинаются с 0, и полоса считается равной 0, если не указано иначе. |
+| index | int | Номера каналов начинаются с 0, и канал считается 0, если не указан. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Возвращает базовые метаданные о растровой полосе. |
+| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Возвращает базовые метаданные о канале растера. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -114,13 +114,13 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
  get_extent() 
 ```
 
-Вычисляет пространственное покрытие этого слоя.
+Вычисляет пространственное охват этого слоя.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Пространственный экстент этого слоя. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Пространственное покрытие этого слоя. |
 
 
 ### Method: get_spatial_point(cell_x, cell_y) {#get_spatial_point_cell_x_cell_y_5}
@@ -136,14 +136,14 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| cell_x | int | Значение столбца (координата x). Нумерация начинается с 0. |
+| cell_x | int | Значение для столбца (координата x). Нумерация начинается с 0. |
 | cell_y | int | Значение строки (координата y). Нумерация начинается с 0. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Возвращает координату x верхнего левого угла по заданному столбцу и строке. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Возвращает координату x верхнего левого угла, заданного столбцом и строкой. |
 
 
 ### Method: get_statistics(band_index, exclude_nodata_value) {#get_statistics_band_index_exclude_nodata_value_6}
@@ -153,13 +153,13 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
  get_statistics(band_index, exclude_nodata_value) 
 ```
 
-Вычисляет сводную статистику, включающую количество, сумму, среднее, минимум, максимум.
+Вычисляет сводную статистику, включающую количество, сумму, среднее, минимум и максимум.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| band_index | int | Индекс диапазона. Нумерация начинается с 0. |
+| band_index | int | Индекс полосы. Нумерация начинается с 0. |
 | exclude_nodata_value | bool | Позволяет исключать значения 'nodata'. Если 'excludeNodataValue' установлено в false, то учитываются все пиксели. |
 
 **Returns**
@@ -182,7 +182,7 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| cell_x | int | Значение столбца (координата x). Нумерация начинается с 0. |
+| cell_x | int | Значение для столбца (координата x). Нумерация начинается с 0. |
 | cell_y | int | Значение строки (координата y). Нумерация начинается с 0. |
 
 **Returns**
@@ -205,7 +205,7 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | Блок растровых ячеек, из которых читается дамп. |
+| rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | Блок растровых ячеек, из которого читается дамп. |
 
 **Returns**
 
@@ -221,7 +221,7 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
  warp(options) 
 ```
 
-Перекладывает растровый слой в другой.
+Преобразует слой растера в другой.
 
 **Parameters:**
 
@@ -233,6 +233,6 @@ url: /ru/python-net/aspose.gis.raster/rasterlayer/
 
 | Тип | Описание |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Слой искажения растра. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Слой искажённого растра. |
 
 

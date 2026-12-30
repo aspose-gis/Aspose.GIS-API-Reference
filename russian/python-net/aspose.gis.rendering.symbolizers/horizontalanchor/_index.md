@@ -5,7 +5,7 @@ weight: 150
 url: /ru/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 
-Указывает сторону, выравниваемую по горизонтали.
+Указывает сторону, которую следует выровнять по горизонтали.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 

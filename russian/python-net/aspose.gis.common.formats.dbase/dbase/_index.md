@@ -1,5 +1,5 @@
 ---
-title: "DBase Класс"
+title: "Класс DBase"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.common.formats.dbase/dbase/

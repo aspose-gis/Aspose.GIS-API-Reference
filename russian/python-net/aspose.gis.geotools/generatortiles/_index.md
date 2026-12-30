@@ -16,10 +16,10 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [generate_tiles(layer, out_directory, zoom, extent, options)](#generate_tiles_layer_out_directory_zoom_extent_options_1) | Создать тайлы с масштабом в выходной каталог |
-| [generate_tiles(layer, out_directory, zoom, options)](#generate_tiles_layer_out_directory_zoom_options_2) | Создать тайлы с масштабом в выходной каталог |
-| [generate_tiles(layers, out_directory, zoom, extent, options)](#generate_tiles_layers_out_directory_zoom_extent_options_3) | Создать тайлы с масштабом в выходной каталог |
-| [generate_tiles(layers, out_directory, zoom, options)](#generate_tiles_layers_out_directory_zoom_options_4) | Создать тайлы с масштабом в выходной каталог |
+| [generate_tiles(layer, out_directory, zoom, extent, options)](#generate_tiles_layer_out_directory_zoom_extent_options_1) | Создавать тайлы с масштабом в выходной каталог |
+| [generate_tiles(layer, out_directory, zoom, options)](#generate_tiles_layer_out_directory_zoom_options_2) | Создавать тайлы с масштабом в выходной каталог |
+| [generate_tiles(layers, out_directory, zoom, extent, options)](#generate_tiles_layers_out_directory_zoom_extent_options_3) | Создавать тайлы с масштабом в выходной каталог |
+| [generate_tiles(layers, out_directory, zoom, options)](#generate_tiles_layers_out_directory_zoom_options_4) | Создавать тайлы с масштабом в выходной каталог |
 
 
 ### Method: generate_tiles(layer, out_directory, zoom, extent, options)  [static] {#generate_tiles_layer_out_directory_zoom_extent_options_1}
@@ -29,7 +29,7 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
  generate_tiles(layer, out_directory, zoom, extent, options) 
 ```
 
-Создать тайлы с масштабом в выходной каталог
+Создавать тайлы с масштабом в выходной каталог
 
 **Parameters:**
 
@@ -37,8 +37,8 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Выходной каталог |
-| zoom | int | Уровень масштабирования тайлов |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Граничный прямоугольник для рендеринга тайлов |
+| zoom | int | Уровень масштабирования для тайлов |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Граничный прямоугольник для отрисовки тайлов |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Параметры рендеринга тайлов |
 
 ### Method: generate_tiles(layer, out_directory, zoom, options)  [static] {#generate_tiles_layer_out_directory_zoom_options_2}
@@ -48,7 +48,7 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
  generate_tiles(layer, out_directory, zoom, options) 
 ```
 
-Создать тайлы с масштабом в выходной каталог
+Создавать тайлы с масштабом в выходной каталог
 
 **Parameters:**
 
@@ -56,7 +56,7 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Выходной каталог |
-| zoom | int | Уровень масштабирования тайлов |
+| zoom | int | Уровень масштабирования для тайлов |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Параметры рендеринга тайлов |
 
 ### Method: generate_tiles(layers, out_directory, zoom, extent, options)  [static] {#generate_tiles_layers_out_directory_zoom_extent_options_3}
@@ -66,16 +66,16 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
  generate_tiles(layers, out_directory, zoom, extent, options) 
 ```
 
-Создать тайлы с масштабом в выходной каталог
+Создавать тайлы с масштабом в выходной каталог
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| слои | System.Collections.Generic.IEnumerable<VectorLayer> | Входные слои |
+| слои | System.Collections.Generic.IEnumerable<VectorLayer> | Слои ввода |
 | out_directory | string | Выходной каталог |
-| zoom | int | Уровень масштабирования тайлов |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Граничный прямоугольник для рендеринга тайлов |
+| zoom | int | Уровень масштабирования для тайлов |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Граничный прямоугольник для отрисовки тайлов |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Параметры рендеринга тайлов |
 
 ### Method: generate_tiles(layers, out_directory, zoom, options)  [static] {#generate_tiles_layers_out_directory_zoom_options_4}
@@ -85,14 +85,14 @@ url: /ru/python-net/aspose.gis.geotools/generatortiles/
  generate_tiles(layers, out_directory, zoom, options) 
 ```
 
-Создать тайлы с масштабом в выходной каталог
+Создавать тайлы с масштабом в выходной каталог
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| слои | System.Collections.Generic.IEnumerable<VectorLayer> | Входные слои |
+| слои | System.Collections.Generic.IEnumerable<VectorLayer> | Слои ввода |
 | out_directory | string | Выходной каталог |
-| zoom | int | Уровень масштабирования тайлов |
+| zoom | int | Уровень масштабирования для тайлов |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Параметры рендеринга тайлов |
 

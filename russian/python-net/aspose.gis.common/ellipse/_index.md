@@ -88,7 +88,7 @@ url: /ru/python-net/aspose.gis.common/ellipse/
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| по часовой стрелке | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 

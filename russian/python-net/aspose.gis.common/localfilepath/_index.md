@@ -102,7 +102,7 @@ url: /ru/python-net/aspose.gis.common/localfilepath/
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

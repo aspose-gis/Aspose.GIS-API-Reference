@@ -25,10 +25,10 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/markerline/
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает интервал между маркерами вдоль линии. |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Указывает символизатор маркера вдоль линии. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
 | offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает смещение от исходной линии.<br/>            Для положительного расстояния смещение будет находиться слева от входной линии (относительно направления линии).<br/>            Для отрицательного расстояния оно будет находиться справа. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Указывает смещение вдоль линии для первого маркера. |
-| rotate_markers | bool | r/w | Указывает, следует ли вращать маркеры вдоль линии. |
+| rotate_markers | bool | r/w | Указывает, должны ли маркеры вращаться вдоль линии. |
 
 
 ### Constructor: MarkerLine() {#MarkerLine__1}
@@ -53,5 +53,5 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/markerline/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | Другой [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/), из которого копировать данные. |
+| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | Другой [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) для копирования данных. |
 

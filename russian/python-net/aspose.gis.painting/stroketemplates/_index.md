@@ -1,5 +1,5 @@
 ---
-title: "Класс StrokeTemplates"
+title: "StrokeTemplates Класс"
 type: docs
 weight: 140
 url: /ru/python-net/aspose.gis.painting/stroketemplates/
@@ -52,7 +52,7 @@ url: /ru/python-net/aspose.gis.painting/stroketemplates/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| мультипликаторы | double |  |
+| множители | double |  |
 | шаблон | float |  |
 
 **Returns**

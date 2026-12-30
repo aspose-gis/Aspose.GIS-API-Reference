@@ -12,4 +12,4 @@ url: /ru/python-net/aspose.gis.formats.sqlserver/
 | **Класс** | **Описание** |
 | :- | :- |
 | [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | Драйвер для базы данных SQL Server. |
-| [SqlServerOptions](/psd/python-net/aspose.gis.formats.sqlserver/sqlserveroptions/) | Опции, специфичные для драйвера, для формата SqlServer.<br/>            В данный момент драйвер не предоставляет настраиваемых опций. |
+| [SqlServerOptions](/psd/python-net/aspose.gis.formats.sqlserver/sqlserveroptions/) | Опции, специфичные для драйвера формата SqlServer.<br/>            В данный момент драйвер не предоставляет настраиваемых опций. |

@@ -1,5 +1,5 @@
 ---
-title: "NullVectorSymbolizer Класс"
+title: "Класс NullVectorSymbolizer"
 type: docs
 weight: 70
 url: /ru/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
@@ -19,6 +19,6 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | instance [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Получает экземпляр <c>NullSymbolizer</c>. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
 
 

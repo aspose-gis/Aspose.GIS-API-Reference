@@ -49,7 +49,7 @@ url: /ru/python-net/aspose.gis.common/singlestreampath/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 
 ### Method: combine(path) {#combine_path_1}
 
@@ -102,7 +102,7 @@ url: /ru/python-net/aspose.gis.common/singlestreampath/
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

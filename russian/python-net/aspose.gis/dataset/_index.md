@@ -27,23 +27,23 @@ url: /ru/python-net/aspose.gis/dataset/
 | [create(path, driver)](#create_path_driver_2) | Создаёт набор данных. |
 | [create(path, driver, options)](#create_path_driver_options_3) | Создаёт набор данных. |
 | [create(path, driver, options)](#create_path_driver_options_4) | Создаёт набор данных. |
-| [create_layer()](#create_layer__5) | Создает новый векторный слой и открывает его для добавления. |
-| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Создает новый векторный слой с указанным именем и открывает его для добавления. |
-| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Создает новый векторный слой с указанным именем и открывает его для добавления. |
-| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Создает новый векторный слой и открывает его для добавления. |
-| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Создает новый векторный слой и открывает его для добавления. |
+| [create_layer()](#create_layer__5) | Создаёт новый векторный слой и открывает его для добавления. |
+| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Создаёт новый векторный слой с указанным именем и открывает его для добавления. |
+| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Создаёт новый векторный слой с указанным именем и открывает его для добавления. |
+| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Создаёт новый векторный слой и открывает его для добавления. |
+| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Создаёт новый векторный слой и открывает его для добавления. |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Открывает слой с указанным именем для редактирования. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Открывает слой с указанным именем для редактирования. |
-| [get_layer_name(index)](#get_layer_name_index_12) | Получает имя слоя по указанному индексу. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Проверяет, имеет ли текущий набор данных слой с конкретным именем. |
+| [get_layer_name(index)](#get_layer_name_index_12) | Возвращает имя слоя по указанному индексу. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Проверьте, содержит ли текущий набор данных слой с определённым именем |
 | [open(path, driver)](#open_path_driver_14) | Открывает набор данных. |
 | [open(path, driver)](#open_path_driver_15) | Открывает набор данных. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Открывает набор данных. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Открывает набор данных. |
 | [open_layer(name, options)](#open_layer_name_options_18) | Открывает слой с указанным именем для чтения. |
-| [open_layer_at(index, options)](#open_layer_at_index_options_19) | Открывает слой по указанному индексу для чтения. |
+| [open_layer_at(index, options)](#open_layer_at_index_options_19) | Открывает слой с указанным индексом для чтения. |
 | [remove_layer(name)](#remove_layer_name_20) | Удаляет векторный слой с указанным именем. |
-| [remove_layer_at(index)](#remove_layer_at_index_21) | Удаляет векторный слой по указанному индексу. |
+| [remove_layer_at(index)](#remove_layer_at_index_21) | Удаляет векторный слой с указанным индексом. |
 | [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Переименовать слой в наборе данных |
 
 
@@ -148,7 +148,7 @@ url: /ru/python-net/aspose.gis/dataset/
  create_layer() 
 ```
 
-Создает новый векторный слой и открывает его для добавления.
+Создаёт новый векторный слой и открывает его для добавления.
 
 **Returns**
 
@@ -164,7 +164,7 @@ url: /ru/python-net/aspose.gis/dataset/
  create_layer(name, options, spatial_reference_system) 
 ```
 
-Создает новый векторный слой с указанным именем и открывает его для добавления.
+Создаёт новый векторный слой с указанным именем и открывает его для добавления.
 
 **Parameters:**
 
@@ -188,7 +188,7 @@ url: /ru/python-net/aspose.gis/dataset/
  create_layer(name, spatial_reference_system) 
 ```
 
-Создает новый векторный слой с указанным именем и открывает его для добавления.
+Создаёт новый векторный слой с указанным именем и открывает его для добавления.
 
 **Parameters:**
 
@@ -211,7 +211,7 @@ url: /ru/python-net/aspose.gis/dataset/
  create_layer(options, spatial_reference_system) 
 ```
 
-Создает новый векторный слой и открывает его для добавления.
+Создаёт новый векторный слой и открывает его для добавления.
 
 **Parameters:**
 
@@ -234,7 +234,7 @@ url: /ru/python-net/aspose.gis/dataset/
  create_layer(spatial_reference_system) 
 ```
 
-Создает новый векторный слой и открывает его для добавления.
+Создаёт новый векторный слой и открывает его для добавления.
 
 **Parameters:**
 
@@ -270,7 +270,7 @@ url: /ru/python-net/aspose.gis/dataset/
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой, открытый для редактирования. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой открыт для редактирования. |
 
 
 ### Method: edit_layer_at(index, options, spatial_reference_system) {#edit_layer_at_index_options_spatial_reference_system_11}
@@ -286,7 +286,7 @@ url: /ru/python-net/aspose.gis/dataset/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс слоя для редактирования. |
+| index | int | Индекс слоя для редактирования. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Параметры открытия. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Система пространственных координат для новых геометрий. |
 
@@ -294,7 +294,7 @@ url: /ru/python-net/aspose.gis/dataset/
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой, открытый для редактирования. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой открыт для редактирования. |
 
 
 ### Method: get_layer_name(index) {#get_layer_name_index_12}
@@ -304,13 +304,13 @@ url: /ru/python-net/aspose.gis/dataset/
  get_layer_name(index) 
 ```
 
-Получает имя слоя по указанному индексу.
+Возвращает имя слоя по указанному индексу.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс слоя. |
+| index | int | Индекс слоя. |
 
 **Returns**
 
@@ -326,7 +326,7 @@ url: /ru/python-net/aspose.gis/dataset/
  has_layer_with_name(name) 
 ```
 
-Проверяет, имеет ли текущий набор данных слой с конкретным именем.
+Проверьте, содержит ли текущий набор данных слой с определённым именем
 
 **Parameters:**
 
@@ -338,7 +338,7 @@ url: /ru/python-net/aspose.gis/dataset/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" />, если набор данных имеет слой с этим именем; иначе, <see langword=\"false\" /> |
+| bool | <see langword="true" />, если набор данных содержит слой с этим именем; иначе, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -455,7 +455,7 @@ url: /ru/python-net/aspose.gis/dataset/
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой, открытый для чтения. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой открыт для чтения. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_19}
@@ -465,20 +465,20 @@ url: /ru/python-net/aspose.gis/dataset/
  open_layer_at(index, options) 
 ```
 
-Открывает слой по указанному индексу для чтения.
+Открывает слой с указанным индексом для чтения.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс слоя для открытия. |
+| index | int | Индекс слоя для открытия. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Параметры открытия. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой, открытый для чтения. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой открыт для чтения. |
 
 
 ### Method: remove_layer(name) {#remove_layer_name_20}
@@ -503,13 +503,13 @@ url: /ru/python-net/aspose.gis/dataset/
  remove_layer_at(index) 
 ```
 
-Удаляет векторный слой по указанному индексу.
+Удаляет векторный слой с указанным индексом.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс слоя |
+| index | int | Индекс слоя |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_22}
 

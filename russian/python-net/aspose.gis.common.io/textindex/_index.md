@@ -1,5 +1,5 @@
 ---
-title: "TextIndex Класс"
+title: "Класс TextIndex"
 type: docs
 weight: 80
 url: /ru/python-net/aspose.gis.common.io/textindex/
@@ -41,7 +41,7 @@ url: /ru/python-net/aspose.gis.common.io/textindex/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 | buffer_size | int |  |
 
 ### Method: read_line() {#read_line__1}

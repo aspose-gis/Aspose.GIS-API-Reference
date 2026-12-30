@@ -23,7 +23,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktnumber/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | double | r |  |
+| значение | double | r |  |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -45,7 +45,7 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wktnumber/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double |  |
+| значение | double |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

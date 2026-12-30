@@ -1,5 +1,5 @@
 ---
-title: "RuleBasedSymbolizer Класс"
+title: "Класс RuleBasedSymbolizer"
 type: docs
 weight: 100
 url: /ru/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
@@ -22,12 +22,12 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Элемент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применён. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Компонент [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ничего не рисует и фактически пропускает отрисовку геометрии, к которой он применяется. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Добавляет правило. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Добавляет символизатор, который будет применяться к объектам, которые не соответствуют ни одному правилу фильтрации. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Добавляет символизатор, который будет применён к объектам, не соответствующим ни одному правилу фильтрации. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -61,7 +61,7 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  add_else_rule(symbolizer) 
 ```
 
-Добавляет символизатор, который будет применяться к объектам, которые не соответствуют ни одному правилу фильтрации.
+Добавляет символизатор, который будет применён к объектам, не соответствующим ни одному правилу фильтрации.
 
 **Parameters:**
 

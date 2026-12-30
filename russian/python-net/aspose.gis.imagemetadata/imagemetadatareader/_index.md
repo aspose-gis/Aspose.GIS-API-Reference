@@ -70,7 +70,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | Поток источника данных изображения |
+| поток | _io.BufferedRandom | Поток источника данных изображения |
 
 **Returns**
 
@@ -108,7 +108,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| file_name | string | Полное имя целевого файла |
+| file_name | string | Полное имя файла назначения |
 
 ### Method: save(file_name, format) {#save_file_name_format_5}
 
@@ -123,8 +123,8 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| file_name | string | Полное имя целевого файла |
-| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Указывает формат сохранения |
+| file_name | string | Полное имя файла назначения |
+| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Указывает формат для сохранения |
 
 ### Method: save(stream) {#save_stream_6}
 
@@ -139,7 +139,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | Поток назначения |
+| поток | _io.BufferedRandom | Поток назначения |
 
 ### Method: save(stream, format) {#save_stream_format_7}
 
@@ -154,8 +154,8 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | Поток назначения |
-| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Указывает формат сохранения |
+| поток | _io.BufferedRandom | Поток назначения |
+| format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Указывает формат для сохранения |
 
 ### Method: set_artist(artist) {#set_artist_artist_8}
 
@@ -170,7 +170,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| artist | string | Автор. |
+| artist | string | Художник. |
 
 ### Method: set_description(description) {#set_description_description_9}
 
@@ -185,7 +185,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | string | Описание. |
+| description | string | Описание. |
 
 ### Method: set_geo_location(latitude, longitude) {#set_geo_location_latitude_longitude_10}
 
@@ -247,7 +247,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| artist | Строка | Автор. |
+| artist | Строка | Художник. |
 
 **Returns**
 
@@ -269,7 +269,7 @@ url: /ru/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | Строка | Описание. |
+| description | Строка | Описание. |
 
 **Returns**
 

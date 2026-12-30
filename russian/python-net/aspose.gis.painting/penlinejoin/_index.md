@@ -1,5 +1,5 @@
 ---
-title: "Перечисление PenLineJoin"
+title: "PenLineJoin Перечисление"
 type: docs
 weight: 230
 url: /ru/python-net/aspose.gis.painting/penlinejoin/

@@ -1,5 +1,5 @@
 ---
-title: "GeoGenerator Класс"
+title: "Класс GeoGenerator"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.geotools/geogenerator/
@@ -16,10 +16,10 @@ url: /ru/python-net/aspose.gis.geotools/geogenerator/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Создает новый перечислитель ILineString с заданным числом случайных элементов, все они находятся в заданном диапазоне. |
-| [produce_points(rect, options)](#produce_points_rect_options_2) | Создает массив точек, принадлежащих указанной области. |
-| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Создает новый перечислитель IPolygon с заданным числом случайных элементов, все они находятся в заданном диапазоне. |
-| [produce_stars(rect, options)](#produce_stars_rect_options_4) | Создает массив звёзд, все они находятся в заданном диапазоне. |
+| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Создаёт новый перечислитель ILineString с заданным количеством случайных элементов, все они находятся в заданном диапазоне. |
+| [produce_points(rect, options)](#produce_points_rect_options_2) | Создаёт массив точек, принадлежащих указанной области. |
+| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Создаёт новый перечислитель IPolygon с заданным количеством случайных элементов, все они находятся в заданном диапазоне. |
+| [produce_stars(rect, options)](#produce_stars_rect_options_4) | Создаёт массив звёзд, все они находятся в заданном диапазоне. |
 
 
 ### Method: produce_lines(rect, options)  [static] {#produce_lines_rect_options_1}
@@ -29,20 +29,20 @@ url: /ru/python-net/aspose.gis.geotools/geogenerator/
  produce_lines(rect, options) 
 ```
 
-Создает новый перечислитель ILineString с заданным числом случайных элементов, все они находятся в заданном диапазоне.
+Создаёт новый перечислитель ILineString с заданным количеством случайных элементов, все они находятся в заданном диапазоне.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (см. <see cref="T:Aspose.Gis.Extent">Extent</see>) |
-| options | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Параметры создания линии (см. <see cref="T:Aspose.Gis.GeoTools.LineGeneratorOptions">LineGeneratorOptions</see>) |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (see <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
+| options | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Параметры создания линии (see <see cref=\"T:Aspose.Gis.GeoTools.LineGeneratorOptions\">LineGeneratorOptions</see>) |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.ILineString> | Массив линий (см. перечисление <see cref="T:Aspose.Gis.Geometries.ILineString">ILineString</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.ILineString> | Массив линий (see enumeration of <see cref=\"T:Aspose.Gis.Geometries.ILineString\">ILineString</see>) |
 
 
 ### Method: produce_points(rect, options)  [static] {#produce_points_rect_options_2}
@@ -52,20 +52,20 @@ url: /ru/python-net/aspose.gis.geotools/geogenerator/
  produce_points(rect, options) 
 ```
 
-Создает массив точек, принадлежащих указанной области.
+Создаёт массив точек, принадлежащих указанной области.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (см. <see cref="T:Aspose.Gis.Extent">Extent</see>). |
-| options | [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Параметры создания точки (см. <see cref="T:Aspose.Gis.GeoTools.PointGeneratorOptions">PointGeneratorOptions</see>). |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (see <see cref=\"T:Aspose.Gis.Extent\">Extent</see>). |
+| options | [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Параметры создания точек (see <see cref=\"T:Aspose.Gis.GeoTools.PointGeneratorOptions\">PointGeneratorOptions</see>). |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Массив точек (см. перечисление <see cref="T:Aspose.Gis.Geometries.IGeometry">IGeometry</see>). |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Массив точек (see enumeration of <see cref=\"T:Aspose.Gis.Geometries.IGeometry\">IGeometry</see>). |
 
 
 ### Method: produce_polygons(rect, options)  [static] {#produce_polygons_rect_options_3}
@@ -75,20 +75,20 @@ url: /ru/python-net/aspose.gis.geotools/geogenerator/
  produce_polygons(rect, options) 
 ```
 
-Создает новый перечислитель IPolygon с заданным числом случайных элементов, все они находятся в заданном диапазоне.
+Создаёт новый перечислитель IPolygon с заданным количеством случайных элементов, все они находятся в заданном диапазоне.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (см. <see cref="T:Aspose.Gis.Extent">Extent</see>) |
-| options | [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Параметры создания полигона (см. <see cref="T:Aspose.Gis.GeoTools.PolygonGeneratorOptions">PolygonGeneratorOptions</see>) |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (see <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
+| options | [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Параметры создания полигона (see <see cref=\"T:Aspose.Gis.GeoTools.PolygonGeneratorOptions\">PolygonGeneratorOptions</see>) |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Массив полигонов (см. перечисление <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Массив полигонов (see enumeration of <see cref=\"T:Aspose.Gis.Geometries.IPolygon\">IPolygon</see>) |
 
 
 ### Method: produce_stars(rect, options)  [static] {#produce_stars_rect_options_4}
@@ -98,19 +98,19 @@ url: /ru/python-net/aspose.gis.geotools/geogenerator/
  produce_stars(rect, options) 
 ```
 
-Создает массив звёзд, все они находятся в заданном диапазоне.
+Создаёт массив звёзд, все они находятся в заданном диапазоне.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (см. <see cref="T:Aspose.Gis.Extent">Extent</see>) |
-| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Параметры создания полигонов (см. <see cref="T:Aspose.Gis.GeoTools.StarGeneratorOptions">StarGeneratorOptions</see>) |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Указанная область (see <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
+| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Параметры создания полигона (see <see cref=\"T:Aspose.Gis.GeoTools.StarGeneratorOptions\">StarGeneratorOptions</see>) |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Массив звёзд (см. перечисление <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Массив звёзд (see enumeration of <see cref=\"T:Aspose.Gis.Geometries.IPolygon\">IPolygon</see>) |
 
 

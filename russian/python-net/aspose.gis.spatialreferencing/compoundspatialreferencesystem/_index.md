@@ -20,54 +20,54 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 | :- | :- | :- | :- |
 | as_compound | [CompoundSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem) | r | Вернуть это. |
 | as_geocentric | [GeocentricSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem) | r | Возвращает эту СРС, преобразованную в [GeocentricSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/).<br/>            Используйте [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) чтобы узнать, возможна ли конверсия. |
-| as_geographic | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Возвращает географическое представление этой СРС. Если эта составная СРС действительно представляет географическую СРС, результат будет<br/>            трёхмерной географической СРС (с измерениями долготы, широты, высоты). В противном случае будет выброшено исключение. |
+| as_geographic | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Возвращает географическое представление этой СРС. Если эта составная СРС действительно представляет географическую СРС, результат будет<br/>            трехмерной географической СРС (с измерениями долготы, широты, высоты). В противном случае будет выброшено исключение. |
 | as_local | [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | r | Возвращает эту СРС, преобразованную в [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem/).<br/>            Используйте [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) чтобы узнать, возможна ли конверсия. |
-| as_projected | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Возвращает проекционное представление этой СРС. Если эта составная СРС действительно представляет проекционную СРС, результат будет<br/>            трёхмерной проекционной СРС (с измерениями X, Y, высоты). В противном случае будет выброшено исключение. |
+| as_projected | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Возвращает проекционное представление этой СРС. Если эта составная СРС действительно представляет проекционную СРС, результат будет<br/>            трехмерной проекционной СРС (с измерениями X, Y, высоты). В противном случае будет выброшено исключение. |
 | as_vertical | [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem) | r | Возвращает эту СРС, преобразованную в [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/).<br/>            Используйте [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) чтобы узнать, возможна ли конверсия. |
-| dimensions_count | int | r | Количество измерений. Для составной SRS это сумма количества измерений базовой SRS. |
-| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором — вернуть его код. В противном случае — вернуть -1. |
-| etrs89 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | ETRS 89 (EPSG:4258) система пространственных координат. |
-| etrs_89_lambert_azimuthal_equal_area [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / ETRS Lambert Azimuthal Equal Area (EPSG:3035) система пространственных координат. |
-| etrs_89_lambert_conformal_conic [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / Lambert Conformal Conic (EPSG:3034) система пространственных координат. |
-| geographic_datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Возвращает географический датум этой SRS.<br/>            Если и [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) и [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) имеют географический датум - возвращает географический датум головы. |
-| has_geographic_datum | bool | r | Составная SRS имеет географический датум, если любой из базовых SRS имеет географический датум. |
-| has_prime_meridian | bool | r | Составная SRS имеет главный меридиан, если любой из базовых SRS имеет главный меридиан. |
-| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | r | Первый базовый SRS. |
+| dimensions_count | int | r | Количество измерений. Для составной СРС это сумма количества измерений базовых СРС. |
+| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором, вернуть его код. В противном случае вернуть -1. |
+| etrs89 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | ETRS 89 (EPSG:4258) система пространственных ссылок. |
+| etrs_89_lambert_azimuthal_equal_area [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / ETRS Lambert Azimuthal Equal Area (EPSG:3035) система пространственных ссылок. |
+| etrs_89_lambert_conformal_conic [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / Lambert Conformal Conic (EPSG:3034) система пространственных ссылок. |
+| geographic_datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Возвращает географический датум этой СРС.<br/>            Если и [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/), и [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) имеют географический датум — возвращается географический датум головы. |
+| has_geographic_datum | bool | r | Составная СРС имеет географический датум, если любой из базовых СРС имеет географический датум. |
+| has_prime_meridian | bool | r | Составная СРС имеет главный меридиан, если любой из базовых СРС имеет главный меридиан. |
+| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | r | Первая базовая СРС. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Идентификатор этого идентифицируемого объекта. |
 | is_compound | bool | r | Возвращает <see langword="true" />. |
-| is_single | bool | r | Возвращает, является ли эта СРС одиночной (не объединением двух СРС). |
-| is_valid | bool | r | То же, что и <see cref="M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)" />, но не возвращает сообщение об ошибке. |
-| nad83 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | NAD 83 (EPSG:4269) система пространственных координат. |
+| is_single | bool | r | Возвращает, является ли эта SRS одиночной (не объединением двух SRS). |
+| is_valid | bool | r | То же, что и <see cref="M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)" />, но не возвращать сообщение об ошибке. |
+| nad83 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | NAD 83 (EPSG:4269) система пространственных ссылок. |
 | имя | string | r | Имя этого объекта. |
-| osgb36 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | OSGB 36 (EPSG:4277) система пространственных координат. |
-| osgb_36_british_national_grid [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | OSGB 36 / British National Grid (EPSG:27700) система пространственных координат. |
-| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Возвращает главный меридиан этой SRS.<br/>            Если и [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) и [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) имеют главный меридиан - возвращает главный меридиан головы. |
+| osgb36 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | OSGB 36 (EPSG:4277) система пространственных ссылок. |
+| osgb_36_british_national_grid [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | OSGB 36 / British National Grid (EPSG:27700) система пространственных ссылок. |
+| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Возвращает главный меридиан этой SRS.<br/>            Если у обоих [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) и [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) есть главный меридиан — возвращает главный меридиан головы. |
 | tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | r | Второй базовый SRS. |
-| type | [SpatialReferenceSystemType](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype) | r | Тип этой составной SRS. Может быть [SpatialReferenceSystemType.GEOGRAPHIC](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) если<br/>            эта составная SRS является комбинацией географической и вертикальной SRS, или [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) если<br/>            эта составная SRS является комбинацией проекционной и вертикальной SRS. |
-| web_mercator [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Пространственная система координат Web Mercator (EPSG:3857). |
-| wgs72 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Пространственная система координат WGS 72 (EPSG:4322). |
-| wgs84 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Пространственная система координат WGS 84 (EPSG:4326). |
+| type | [SpatialReferenceSystemType](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype) | r | Тип этой Compound SRS. Может быть [SpatialReferenceSystemType.GEOGRAPHIC](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) если<br/>            эта Compound SRS является комбинацией географической и вертикальной SRS, или [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) если<br/>            эта Compound SRS является комбинацией проекционной и вертикальной SRS. |
+| web_mercator [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Web Mercator (EPSG:3857) система пространственных ссылок. |
+| wgs72 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | WGS 72 (EPSG:4322) система пространственных ссылок. |
+| wgs84 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | WGS 84 (EPSG:4326) система пространственных ссылок. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
 | [create_compound(name, head, tail, identifier)](#create_compound_name_head_tail_identifier_1) | Создать составную SRS. |
-| [create_from_epsg(epsg)](#create_from_epsg_epsg_2) | Создать систему координат, основанную на указанном коде EPSG. |
-| [create_from_wkt(wkt)](#create_from_wkt_wkt_3) | Создаёт новый <c>SpatialReferenceSystem</c>, основанный на строке WKT (Well-Known Text). |
+| [create_from_epsg(epsg)](#create_from_epsg_epsg_2) | Создать систему пространственных ссылок на основе указанного кода EPSG. |
+| [create_from_wkt(wkt)](#create_from_wkt_wkt_3) | Создает новый <c>SpatialReferenceSystem</c> на основе строки WKT (Well-Known Text). |
 | [create_geocentric(parameters, identifier)](#create_geocentric_parameters_identifier_4) | Создать геоцентрическую SRS из пользовательских параметров. |
 | [create_geographic(parameters, identifier)](#create_geographic_parameters_identifier_5) | Создать географическую SRS из пользовательских параметров. |
-| [create_local(name, datum, unit, axises, identifier)](#create_local_name_datum_unit_axises_identifier_6) | Создать локальную систему координат. |
+| [create_local(name, datum, unit, axises, identifier)](#create_local_name_datum_unit_axises_identifier_6) | Создать локальную Spatial Reference System. |
 | [create_projected(parameters, identifier)](#create_projected_parameters_identifier_7) | Создать проекционную SRS из пользовательских параметров. |
-| [create_transformation_to(target_srs)](#create_transformation_to_target_srs_8) | Создаёт преобразование из этого <c>SpatialReferenceSystem</c> в другой <c>SpatialReferenceSystem</c>. |
+| [create_transformation_to(target_srs)](#create_transformation_to_target_srs_8) | Создает преобразование от этой <c>SpatialReferenceSystem</c> к другой <c>SpatialReferenceSystem</c>. |
 | [create_vertical(name, vertical_datum, vertical_unit, vertical_axis, identifier)](#create_vertical_name_vertical_datum_vertical_unit_vertical_axis_identifier_9) | Создать вертикальную SRS. |
-| [export_to_wkt()](#export_to_wkt__10) | Возвращает представление этой SRS в виде строки WKT.<br/>            Полученная строка WKT будет соответствовать спецификации OGC 01-009, обычно именуемой "WKT1". |
+| [export_to_wkt()](#export_to_wkt__10) | Возвращает представление этой SRS в виде строки WKT.<br/>            Результирующая строка WKT будет соответствовать спецификации OGC 01-009, обычно называемой "WKT1". |
 | [get_axis(dimension)](#get_axis_dimension_11) | Получить [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis/), описывающий измерение. |
 | [get_unit(dimension)](#get_unit_dimension_12) | Получить [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) измерения. |
 | [is_equivalent(other)](#is_equivalent_other_13) | Определяет, эквивалентна ли эта SRS другой SRS. [SpatialReferenceSystem.is_equivalent(srs1, srs2)](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/). |
 | [is_equivalent(srs1, srs2)](#is_equivalent_srs1_srs2_14) | Определяет, эквивалентны ли две SRS.<br/>            Одни и те же координаты эквивалентных SRS соответствуют одному и тому же месту на Земле.<br/>            Некоторые параметры эквивалентных SRS могут различаться, например [IdentifiableObject.name](/psd/python-net/aspose.gis.spatialreferencing/identifiableobject/). |
-| [try_create_from_epsg(epsg, value)](#try_create_from_epsg_epsg_value_15) | Создать систему координат, основанную на указанном коде EPSG. |
-| [try_create_from_wkt(wkt, value)](#try_create_from_wkt_wkt_value_16) | Создаёт новый <c>SpatialReferenceSystem</c>, основанный на строке WKT (Well-Known Text). |
-| [try_create_transformation_to(target_srs, value)](#try_create_transformation_to_target_srs_value_17) | Создаёт преобразование из этого <c>SpatialReferenceSystem</c> в другой <c>SpatialReferenceSystem</c>. |
-| [validate(error_message)](#validate_error_message_18) | Определить, является ли этот SRS действительным. Смотрите <see cref=\"M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)\" /> для описания валидности. |
+| [try_create_from_epsg(epsg, value)](#try_create_from_epsg_epsg_value_15) | Создать систему пространственных ссылок на основе указанного кода EPSG. |
+| [try_create_from_wkt(wkt, value)](#try_create_from_wkt_wkt_value_16) | Создает новый <c>SpatialReferenceSystem</c> на основе строки WKT (Well-Known Text). |
+| [try_create_transformation_to(target_srs, value)](#try_create_transformation_to_target_srs_value_17) | Создает преобразование от этой <c>SpatialReferenceSystem</c> к другой <c>SpatialReferenceSystem</c>. |
+| [validate(error_message)](#validate_error_message_18) | Определите, является ли этот SRS действительным. См. <see cref="M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)" /> для описания валидности. |
 
 
 ### Method: create_compound(name, head, tail, identifier)  [static] {#create_compound_name_head_tail_identifier_1}
@@ -84,7 +84,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | имя | string | Имя новой SRS. |
-| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Главная SRS новой SRS. |
+| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Начальная SRS новой SRS. |
 | tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Конечная SRS новой SRS. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Идентификатор, который будет прикреплён к SRS. Прикрепление идентификатора не изменит другие параметры SRS.<br/>            От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
@@ -102,19 +102,19 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  create_from_epsg(epsg) 
 ```
 
-Создать систему координат, основанную на указанном коде EPSG.
+Создать систему пространственных ссылок на основе указанного кода EPSG.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| epsg | int | Код EPSG системы пространственных ссылок. |
+| epsg | int | Код EPSG пространственной системы координат. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Новая система пространственных ссылок с указанным кодом EPSG. |
+| [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Новая пространственная система координат с указанным кодом EPSG. |
 
 
 ### Method: create_from_wkt(wkt)  [static] {#create_from_wkt_wkt_3}
@@ -124,7 +124,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  create_from_wkt(wkt) 
 ```
 
-Создаёт новый <c>SpatialReferenceSystem</c>, основанный на строке WKT (Well-Known Text).
+Создает новый <c>SpatialReferenceSystem</c> на основе строки WKT (Well-Known Text).
 
 **Parameters:**
 
@@ -192,23 +192,23 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  create_local(name, datum, unit, axises, identifier) 
 ```
 
-Создать локальную систему координат.
+Создать локальную Spatial Reference System.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| имя | string | Имя системы пространственных ссылок. |
-| datum | [LocalDatum](/psd/python-net/aspose.gis.spatialreferencing/localdatum) | Датум, используемый в SRS. |
-| unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Единица измерения, используемая в SRS. |
-| оси | System.Collections.Generic.ICollection<Axis> | Оси, используемые в SRS. Должны быть непустыми. |
+| имя | string | Имя Spatial Reference System. |
+| datum | [LocalDatum](/psd/python-net/aspose.gis.spatialreferencing/localdatum) | Datum, используемый в SRS. |
+| unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Единица, используемая в SRS. |
+| оси | System.Collections.Generic.ICollection<Axis> | Оси, используемые в SRS. Должны быть непустыми |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Идентификатор, который будет прикреплён к SRS. Прикрепление идентификатора не изменит другие параметры SRS.<br/>            От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | Новая локальная система пространственных ссылок. |
+| [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | Новая локальная Spatial Reference System. |
 
 
 ### Method: create_projected(parameters, identifier)  [static] {#create_projected_parameters_identifier_7}
@@ -231,7 +231,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 
 | Тип | Описание |
 | :- | :- |
-| [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | Новая проецируемая SRS. |
+| [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | Новая проецированная SRS. |
 
 
 ### Method: create_transformation_to(target_srs) {#create_transformation_to_target_srs_8}
@@ -241,19 +241,19 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  create_transformation_to(target_srs) 
 ```
 
-Создаёт преобразование из этого <c>SpatialReferenceSystem</c> в другой <c>SpatialReferenceSystem</c>.
+Создает преобразование от этой <c>SpatialReferenceSystem</c> к другой <c>SpatialReferenceSystem</c>.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Другая <c>SpatialReferenceSystem</c>. |
+| target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Другой <c>SpatialReferenceSystem</c>. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [SpatialReferenceSystemTransformation](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | Преобразование из этой <c>SpatialReferenceSystem</c> в другую <c>SpatialReferenceSystem</c>. |
+| [SpatialReferenceSystemTransformation](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | Преобразование из этого <c>SpatialReferenceSystem</c> в другой <c>SpatialReferenceSystem</c>. |
 
 
 ### Method: create_vertical(name, vertical_datum, vertical_unit, vertical_axis, identifier)  [static] {#create_vertical_name_vertical_datum_vertical_unit_vertical_axis_identifier_9}
@@ -270,8 +270,8 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | имя | string | Имя SRS. Если <see langword=\"null\" />. |
-| vertical_datum | [VerticalDatum](/psd/python-net/aspose.gis.spatialreferencing/verticaldatum) | Датум, используемый в SRS. |
-| vertical_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Единица измерения, используемая в SRS. Если <see langword=\"null\" />, будет использована [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| vertical_datum | [VerticalDatum](/psd/python-net/aspose.gis.spatialreferencing/verticaldatum) | Datum, используемый в SRS. |
+| vertical_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Единица, используемая в SRS. Если <see langword=\"null\" />, будет использована [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
 | vertical_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | Ось с направлением \"up\" или \"down\", используемая в SRS. Если <see langword=\"null\" />, будет использована ось с направлением up. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Идентификатор, который будет прикреплён к SRS. Прикрепление идентификатора не изменит другие параметры SRS.<br/>            От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
@@ -289,13 +289,13 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  export_to_wkt() 
 ```
 
-Возвращает представление этой SRS в виде строки WKT.<br/>            Полученная строка WKT будет соответствовать спецификации OGC 01-009, обычно именуемой "WKT1".
+Возвращает представление этой SRS в виде строки WKT.<br/>            Результирующая строка WKT будет соответствовать спецификации OGC 01-009, обычно называемой "WKT1".
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| string | Представление WKT этой SRS. |
+| string | WKT-представление этой SRS. |
 
 
 ### Method: get_axis(dimension) {#get_axis_dimension_11}
@@ -355,13 +355,13 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| other | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Другой SRS. |
+| other | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Другая SRS. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | логическое значение, указывающее, эквивалентен ли этот SRS другому SRS. |
+| bool | Булево значение, указывающее, эквивалентна ли эта SRS другой SRS. |
 
 
 ### Method: is_equivalent(srs1, srs2)  [static] {#is_equivalent_srs1_srs2_14}
@@ -377,14 +377,14 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| srs1 | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Первый SRS. |
-| srs2 | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Второй SRS. |
+| srs1 | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Первая SRS. |
+| srs2 | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Вторая SRS. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | логическое значение, указывающее, эквивалентны ли два SRS. |
+| bool | Булево значение, указывающее, эквивалентны ли две SRS. |
 
 
 ### Method: try_create_from_epsg(epsg, value)  [static] {#try_create_from_epsg_epsg_value_15}
@@ -394,20 +394,20 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  try_create_from_epsg(epsg, value) 
 ```
 
-Создать систему координат, основанную на указанном коде EPSG.
+Создать систему пространственных ссылок на основе указанного кода EPSG.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| epsg | int | Код EPSG системы пространственных ссылок. |
-| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Когда этот метод возвращает <see langword=\"true\" />, содержит SRS с указанным кодом EPSG; в противном случае,<br/>            содержит <see langword=\"null\" />. |
+| epsg | int | Код EPSG пространственной системы координат. |
+| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Когда этот метод возвращает <see langword="true" />, содержит SRS с указанным кодом EPSG; в противном случае,<br/>            содержит <see langword="null" />. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если указанный код EPSG известен и SRS был создан; <see langword=\"false\" /> в противном случае. |
+| bool | <see langword="true" /> если указанный код EPSG известен и SRS был создан; <see langword="false" /> в противном случае. |
 
 
 ### Method: try_create_from_wkt(wkt, value)  [static] {#try_create_from_wkt_wkt_value_16}
@@ -417,20 +417,20 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  try_create_from_wkt(wkt, value) 
 ```
 
-Создаёт новый <c>SpatialReferenceSystem</c>, основанный на строке WKT (Well-Known Text).
+Создает новый <c>SpatialReferenceSystem</c> на основе строки WKT (Well-Known Text).
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | wkt | string | Строка WKT. |
-| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Когда этот метод возвращает <see langword=\"true\" />, содержит SRS, созданный из WKT; в противном случае,<br/>            содержит <see langword=\"null\" />. |
+| value | [SpatialReferenceSystem[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Когда этот метод возвращает <see langword="true" />, содержит SRS, созданный из WKT; в противном случае,<br/>            содержит <see langword="null" />. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если SRS был успешно создан; <see langword=\"false\" /> в противном случае. |
+| bool | <see langword="true" /> если SRS был успешно создан; <see langword="false" /> в противном случае. |
 
 
 ### Method: try_create_transformation_to(target_srs, value) {#try_create_transformation_to_target_srs_value_17}
@@ -440,20 +440,20 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  try_create_transformation_to(target_srs, value) 
 ```
 
-Создаёт преобразование из этого <c>SpatialReferenceSystem</c> в другой <c>SpatialReferenceSystem</c>.
+Создает преобразование от этой <c>SpatialReferenceSystem</c> к другой <c>SpatialReferenceSystem</c>.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Другая <c>SpatialReferenceSystem</c>. |
-| value | [SpatialReferenceSystemTransformation[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | Когда этот метод возвращает <see langword=\"true\" />, содержит преобразование; в противном случае содержит <see langword=\"null\" />. |
+| target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | Другой <c>SpatialReferenceSystem</c>. |
+| value | [SpatialReferenceSystemTransformation[]](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation) | Когда этот метод возвращает <see langword="true" />, содержит трансформацию; в противном случае содержит <see langword="null" />. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | Преобразование из этой <c>SpatialReferenceSystem</c> в другую <c>SpatialReferenceSystem</c>. |
+| bool | Преобразование из этого <c>SpatialReferenceSystem</c> в другой <c>SpatialReferenceSystem</c>. |
 
 
 ### Method: validate(error_message) {#validate_error_message_18}
@@ -463,18 +463,18 @@ url: /ru/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
  validate(error_message) 
 ```
 
-Определить, является ли этот SRS действительным. Смотрите <see cref=\"M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)\" /> для описания валидности.
+Определите, является ли этот SRS действительным. См. <see cref="M:Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.Validate(string@)" /> для описания валидности.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| error_message | Строка | Описание недействительности (если результат <see langword="false" />) |
+| сообщение_об_ошибке | Строка | Описание недействительности (если результат <see langword="false" />) |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | Если эта SRS действительна - <see langword="true" />, иначе - <see langword="false" />. |
+| bool | Если этот SRS действителен — <see langword="true" />, иначе — <see langword="false" />. |
 
 

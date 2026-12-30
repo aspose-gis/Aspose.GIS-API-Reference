@@ -46,5 +46,5 @@ url: /ru/python-net/aspose.gis/license/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | Поток, содержащий лицензию. |
+| поток | _io.BufferedRandom | Поток, содержащий лицензию. |
 

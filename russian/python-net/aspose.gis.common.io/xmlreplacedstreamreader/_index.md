@@ -1,5 +1,5 @@
 ---
-title: "XmlReplacedStreamReader Класс"
+title: "Класс XmlReplacedStreamReader"
 type: docs
 weight: 90
 url: /ru/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
@@ -37,7 +37,7 @@ url: /ru/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 
 ### Constructor: XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) {#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2}
 
@@ -52,7 +52,7 @@ url: /ru/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 | кодировка | System.Text.Encoding |  |
 | detect_encoding_from_byte_order_marks | bool |  |
 

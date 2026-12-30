@@ -1,5 +1,5 @@
 ---
-title: "Text Класс"
+title: "Класс Text"
 type: docs
 weight: 140
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/

@@ -22,9 +22,9 @@ url: /ru/python-net/aspose.gis.raster.web/webtile/
 | **Name** | **Описание** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Возвращает последовательность байтов изображения |
-| [as_path()](#as_path__2) | Представляет содержимое плитки как URL или путь к файлу. |
+| [as_path()](#as_path__2) | Представляет содержимое плитки как Url или путь к файлу. |
 | [as_raster()](#as_raster__3) | Представляет содержимое плитки как растровый слой. |
-| [get_extent()](#get_extent__4) | Представляет пространственное покрытие этого слоя. |
+| [get_extent()](#get_extent__4) | Представляет пространственное охват этого слоя. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -50,13 +50,13 @@ url: /ru/python-net/aspose.gis.raster.web/webtile/
  as_path() 
 ```
 
-Представляет содержимое плитки как URL или путь к файлу.
+Представляет содержимое плитки как Url или путь к файлу.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| string | URL или путь к файлу |
+| string | Url или путь к файлу |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -82,12 +82,12 @@ url: /ru/python-net/aspose.gis.raster.web/webtile/
  get_extent() 
 ```
 
-Представляет пространственное покрытие этого слоя.
+Представляет пространственное охват этого слоя.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Пространственный экстент этого слоя. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Пространственное покрытие этого слоя. |
 
 

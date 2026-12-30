@@ -1,5 +1,5 @@
 ---
-title: "Класс SolidPainterBrush"
+title: "SolidPainterBrush Класс"
 type: docs
 weight: 130
 url: /ru/python-net/aspose.gis.painting/solidpainterbrush/

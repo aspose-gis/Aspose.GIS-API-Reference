@@ -1,5 +1,5 @@
 ---
-title: "MapGeneratorOptions Класс"
+title: "Класс MapGeneratorOptions"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/

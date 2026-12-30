@@ -24,7 +24,7 @@ url: /ru/python-net/aspose.gis.rendering/rastermaplayer/
 | :- | :- | :- | :- |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Колоризатор, используемый для отрисовки ячеек растрового изображения. |
 | opacity | double | r/w | Непрозрачность слоя. |
-| resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Указывает параметры деформации слоя на карте. |
+| resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Указывает параметры искажения слоя на карте. |
 
 
 ### Constructor: RasterMapLayer(layer, colorizer, keep_open) {#RasterMapLayer_layer_colorizer_keep_open_1}
@@ -41,6 +41,6 @@ url: /ru/python-net/aspose.gis.rendering/rastermaplayer/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Растровый слой. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword="null" />, будет использован цветовой по умолчанию. |
-| keep_open | bool | <see langword="true" /> чтобы оставить слой открытым после освобождения объекта [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); в противном случае <see langword="false" />. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Символизатор, используемый для отрисовки слоя. Если <see langword=\"null\" />, будет использован colorizer по умолчанию. |
+| keep_open | bool | <see langword=\"true\" /> — оставить слой открытым после того, как объект [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) будет освобожден; в противном случае, <see langword=\"false\" />. |
 

@@ -1,5 +1,5 @@
 ---
-title: "Перечисление AttributeDataType"
+title: "AttributeDataType Перечисление"
 type: docs
 weight: 4420
 url: /ru/python-net/aspose.gis/attributedatatype/
@@ -16,12 +16,12 @@ url: /ru/python-net/aspose.gis/attributedatatype/
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| BOOLEAN | Значение Boolean (true/false). |
-| DATE | Значение даты. |
-| DATE_TIME | Значение даты и времени. |
-| DOUBLE | Число двойной точности. |
+| BOOLEAN | Boolean (true/false) значение. |
+| DATE | Date значение. |
+| DATE_TIME | Date и время значение. |
+| DOUBLE | Double-precision вещественное число. |
 | GUID | Глобальный уникальный идентификатор (GUID). |
-| INTEGER | 32-битное целое число. |
-| LONG | 64-битное целое число. |
-| STRING | Значение строки. |
-| TIME | Значение времени. |
+| INTEGER | 32-bit целое число. |
+| LONG | 64-bit целое число. |
+| STRING | String значение. |
+| ВРЕМЯ | Значение времени. |

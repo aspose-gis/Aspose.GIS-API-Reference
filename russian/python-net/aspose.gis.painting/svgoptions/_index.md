@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions Класс"
+title: "Класс SvgOptions"
 type: docs
 weight: 160
 url: /ru/python-net/aspose.gis.painting/svgoptions/

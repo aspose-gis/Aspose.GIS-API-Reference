@@ -18,13 +18,13 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | Создаёт новый экземпляр класса GdbShapeFieldDescription |
+| [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | Инициализирует новый экземпляр класса GdbShapeFieldDescription |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| alias | string | r/w |  |
+| псевдоним | string | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| default_value | object | r/w |  |
+| default_value | объект | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | has_m | bool | r/w |  |
 | has_z | bool | r/w |  |
@@ -52,5 +52,5 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
  GdbShapeFieldDescription() 
 ```
 
-Создаёт новый экземпляр класса GdbShapeFieldDescription
+Инициализирует новый экземпляр класса GdbShapeFieldDescription
 

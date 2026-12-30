@@ -1,5 +1,5 @@
 ---
-title: "DBaseField Класс"
+title: "Класс DBaseField"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.common.formats.dbase/dbasefield/

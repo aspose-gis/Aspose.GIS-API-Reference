@@ -1,5 +1,5 @@
 ---
-title: "MarkerShapeType Перечисление"
+title: "Перечисление MarkerShapeType"
 type: docs
 weight: 160
 url: /ru/python-net/aspose.gis.rendering.symbolizers/markershapetype/
@@ -17,8 +17,8 @@ url: /ru/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 | **Имя члена** | **Описание** |
 | :- | :- |
 | CIRCLE | Форма круга. |
-| CROSS | Форма креста. |
+| CROSS | Форма крестика. |
 | SQUARE | Форма квадрата. |
 | STAR | Форма звезды. |
 | TRIANGLE | Форма треугольника. |
-| X | 'X' форма буквы. |
+| X | Форма буквы 'X'. |

@@ -12,7 +12,7 @@ url: /ru/python-net/aspose.gis.formats.kml/
 | **Класс** | **Описание** |
 | :- | :- |
 | [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | Драйвер для формата KML |
-| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Представляет слой Kml с недеструктивным поведением, поддерживающий чтение и запись объектов и атрибутов одновременно.<br/>            Слой Kml — это набор географических объектов, хранящихся в файле. |
+| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Представляет слой Kml с недеструктивным поведением, поддерживающим чтение и запись объектов и атрибутов одновременно.<br/>            Слой Kml — это коллекция географических объектов, хранящихся в файле. |
 | [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | Параметры драйвера, специфичные для формата KML. |
 ## **Enumerations**
 | **Перечисление** | **Описание** |

@@ -1,5 +1,5 @@
 ---
-title: "KmlLabelStyle Класс"
+title: "Класс KmlLabelStyle"
 type: docs
 weight: 80
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/

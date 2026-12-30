@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [GdbMultiPointShape()](#GdbMultiPointShape__1) | Создаёт новый экземпляр класса GdbMultiPointShape |
+| [GdbMultiPointShape()](#GdbMultiPointShape__1) | Инициализирует новый экземпляр класса GdbMultiPointShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -37,5 +37,5 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
  GdbMultiPointShape() 
 ```
 
-Создаёт новый экземпляр класса GdbMultiPointShape
+Инициализирует новый экземпляр класса GdbMultiPointShape
 

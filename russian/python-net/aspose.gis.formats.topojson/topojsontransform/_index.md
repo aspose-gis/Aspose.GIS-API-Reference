@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.formats.topojson/topojsontransform/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Создать новый экземпляр [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
+| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Создайте новый экземпляр [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /ru/python-net/aspose.gis.formats.topojson/topojsontransform/
  TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) 
 ```
 
-Создать новый экземпляр [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
+Создайте новый экземпляр [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
 
 **Parameters:**
 

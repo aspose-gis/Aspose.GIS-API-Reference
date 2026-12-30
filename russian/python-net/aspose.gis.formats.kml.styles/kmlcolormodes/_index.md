@@ -1,5 +1,5 @@
 ---
-title: "KmlColorModes Enumeration"
+title: "KmlColorModes Перечисление"
 type: docs
 weight: 120
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/

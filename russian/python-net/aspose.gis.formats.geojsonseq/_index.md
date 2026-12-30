@@ -12,4 +12,4 @@ url: /ru/python-net/aspose.gis.formats.geojsonseq/
 | **Класс** | **Описание** |
 | :- | :- |
 | [GeoJsonSeqDriver](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqdriver/) | Драйвер для формата GeoJSON Seq. |
-| [GeoJsonSeqOptions](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqoptions/) | Параметры драйвера, специфичные для GeoJsonSeq. |
+| [GeoJsonSeqOptions](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqoptions/) | Опции, специфичные для драйвера GeoJsonSeq. |

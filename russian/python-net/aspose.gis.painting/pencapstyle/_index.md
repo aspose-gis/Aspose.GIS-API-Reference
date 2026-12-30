@@ -1,5 +1,5 @@
 ---
-title: "Перечисление PenCapStyle"
+title: "PenCapStyle Перечисление"
 type: docs
 weight: 220
 url: /ru/python-net/aspose.gis.painting/pencapstyle/

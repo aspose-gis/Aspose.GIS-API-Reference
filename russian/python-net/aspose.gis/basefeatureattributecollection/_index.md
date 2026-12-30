@@ -16,14 +16,14 @@ url: /ru/python-net/aspose.gis/basefeatureattributecollection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| count | int | r | Возвращает количество атрибутов в [Feature](/psd/python-net/aspose.gis/feature/). |
+| count | int | r | Возвращает количество атрибутов в объекте [Feature](/psd/python-net/aspose.gis/feature/). |
 | is_locked | bool | r | Возвращает значение, указывающее, заблокирована ли эта коллекция атрибутов. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | Добавляет атрибут в коллекцию. |
 | [contains(name)](#contains_name_2) | Определяет, содержит ли коллекция атрибутов атрибут с указанным именем. |
-| [index_of(name)](#index_of_name_3) | Ищет атрибут и возвращает его нулевой (начиная с нуля) индекс. |
+| [index_of(name)](#index_of_name_3) | Ищет атрибут и возвращает его нулевой индекс. |
 | lock() | Блокирует эту коллекцию атрибутов, чтобы предотвратить дальнейшие изменения. |
 | [remove(index)](#remove_index_4) | Удаляет атрибут из коллекции. |
 | [remove(name)](#remove_name_5) | Удаляет атрибут из коллекции. |
@@ -63,7 +63,7 @@ url: /ru/python-net/aspose.gis/basefeatureattributecollection/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword="true" /> если коллекция атрибутов содержит атрибут с указанным именем; иначе <see langword="false" />. |
+| bool | <see langword=\"true\" /> если коллекция атрибутов содержит атрибут с указанным именем; в противном случае <see langword=\"false\" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}
@@ -73,7 +73,7 @@ url: /ru/python-net/aspose.gis/basefeatureattributecollection/
  index_of(name) 
 ```
 
-Ищет атрибут и возвращает его нулевой (начиная с нуля) индекс.
+Ищет атрибут и возвращает его нулевой индекс.
 
 **Parameters:**
 
@@ -85,7 +85,7 @@ url: /ru/python-net/aspose.gis/basefeatureattributecollection/
 
 | Тип | Описание |
 | :- | :- |
-| int | Нулевой (начиная с нуля) индекс атрибута в коллекции, если найден; иначе –1. |
+| int | Нулевой индекс атрибута в коллекции, если найден; в противном случае –1. |
 
 
 ### Method: remove(index) {#remove_index_4}
@@ -101,7 +101,7 @@ url: /ru/python-net/aspose.gis/basefeatureattributecollection/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| индекс | int | Индекс атрибута. |
+| index | int | Индекс атрибута. |
 
 ### Method: remove(name) {#remove_name_5}
 

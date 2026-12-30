@@ -42,7 +42,7 @@ url: /ru/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| поток | _io.BufferedRandom |  |
 | dispose_stream | bool |  |
 
 ### Method: has_line_info() {#has_line_info__1}

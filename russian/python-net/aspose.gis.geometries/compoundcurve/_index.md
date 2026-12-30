@@ -18,26 +18,26 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [CompoundCurve()](#CompoundCurve__1) | Инициализирует новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
-| [CompoundCurve(curves)](#CompoundCurve_curves_2) | Инициализирует новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
-| [CompoundCurve(other)](#CompoundCurve_other_3) | Инициализирует новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
+| [CompoundCurve()](#CompoundCurve__1) | Создаёт новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
+| [CompoundCurve(curves)](#CompoundCurve_curves_2) | Создаёт новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
+| [CompoundCurve(other)](#CompoundCurve_other_3) | Создаёт новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| coordinate_dimension | int | r | Возвращает количество координатных измерений для этой [Geometry](/psd/python-net/aspose.gis.geometries/geometry/). |
+| coordinate_dimension | int | r | Получает количество координатных измерений для этой [Geometry](/psd/python-net/aspose.gis.geometries/geometry/). |
 | count | int | r | Получает количество кривых в [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
-| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Возвращает топологическое измерение этой [Geometry](/psd/python-net/aspose.gis.geometries/geometry/). |
+| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Получает топологическое измерение этой [Geometry](/psd/python-net/aspose.gis.geometries/geometry/). |
 | end_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | Возвращает копию конечной точки кривой. |
-| geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype) | r | Возвращает тип геометрии. |
-| has_curve_geometry | bool | r | Возвращает значение, указывающее, является ли эта геометрия или содержит кривую (не линейную) геометрию. |
-| has_m | bool | r/w | Возвращает значение, указывающее, имеет ли этот экземпляр координату M. |
-| has_z | bool | r/w | Возвращает значение, указывающее, имеет ли этот экземпляр координату Z. |
-| is_closed | bool | r | Получает значение, указывающее, замкнута ли кривая. <br/>            Кривая считается замкнутой, если её начальная точка равна конечной точке. |
-| is_empty | bool | r | Возвращает значение, указывающее, пуст ли этот экземпляр. |
-| is_simple | bool | r | Возвращает значение, указывающее, является ли этот экземпляр простым с точки зрения SFA. |
-| is_valid | bool | r | Возвращает значение, указывающее, является ли этот экземпляр действительным. |
-| null [static] | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | r | Возвращает экземпляр нулевой геометрии. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Получает SpatialReferenceSystem этого экземпляра.<br/>            Это свойство может быть <see langword="null" />, если SpatialReferenceSystem не установлен.<br/>            Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка. |
+| geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype) | r | Получает тип геометрии. |
+| has_curve_geometry | bool | r | Получает значение, указывающее, содержит ли эта геометрия кривую (не линейную) геометрию. |
+| has_m | bool | r/w | Получает значение, указывающее, имеет ли этот экземпляр координату M. |
+| has_z | bool | r/w | Получает значение, указывающее, имеет ли этот экземпляр координату Z. |
+| is_closed | bool | r | Получает значение, указывающее, замкнута ли кривая. <br/> Кривая замкнута, если её начальная точка равна конечной точке. |
+| is_empty | bool | r | Получает значение, указывающее, пустой ли этот экземпляр. |
+| is_simple | bool | r | Получает значение, указывающее, является ли этот экземпляр простым с точки зрения SFA. |
+| is_valid | bool | r | Получает значение, указывающее, является ли этот экземпляр действительным. |
+| null [static] | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | r | Получает экземпляр пустой (null) геометрии. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Получает SpatialReferenceSystem этого экземпляра.<br/> Это свойство может быть <see langword=\"null\" />, если SpatialReferenceSystem не установлен.<br/> Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка. |
 | start_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | Возвращает копию начальной точки кривой. |
 ## **Methods**
 | **Name** | **Описание** |
@@ -45,13 +45,13 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | [add_curve(curve)](#add_curve_curve_1) | Добавляет кривую в конец этого [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). |
 | [as_binary()](#as_binary__2) | Преобразует эту геометрию в её представление Well-Known Binary. |
 | [as_binary(variant)](#as_binary_variant_3) | Преобразует эту геометрию в её представление Well-Known Binary. |
-| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_4) | Экспортирует эту геометрию в представление изображения. |
-| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_5) | Экспортирует эту геометрию в представление изображения. |
-| [as_image(width, height, renderer, symbolizer)](#as_image_width_height_renderer_symbolizer_6) | Экспортирует эту геометрию в представление изображения. |
+| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_4) | Экспортирует эту геометрию в изображение. |
+| [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_5) | Экспортирует эту геометрию в изображение. |
+| [as_image(width, height, renderer, symbolizer)](#as_image_width_height_renderer_symbolizer_6) | Экспортирует эту геометрию в изображение. |
 | [as_text()](#as_text__7) | Преобразует эту геометрию в её представление Well-Known Text. |
 | [as_text(variant)](#as_text_variant_8) | Преобразует эту геометрию в её представление Well-Known Text. |
 | [as_text(variant, format)](#as_text_variant_format_9) | Преобразует эту геометрию в её представление Well-Known Text. |
-| [clone()](#clone__10) | Создаёт клон этого экземпляра. |
+| [clone()](#clone__10) | Клонирует этот экземпляр. |
 | [covered_by(other)](#covered_by_other_11) | Определяет, покрывается ли эта геометрия указанной геометрией. |
 | [covers(other)](#covers_other_12) | Определяет, покрывает ли эта геометрия указанную геометрию. |
 | [crosses(other)](#crosses_other_13) | Определяет, пересекаются ли эта геометрия и указанная геометрия. |
@@ -66,26 +66,26 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | [get_centroid()](#get_centroid__22) | Вычисляет центр масс этой геометрии. |
 | [get_convex_hull()](#get_convex_hull__23) | Вычисляет выпуклую оболочку этой геометрии. |
 | [get_distance_to(other)](#get_distance_to_other_24) | Вычисляет минимальное расстояние между этой геометрией и указанной геометрией. |
-| [get_extent()](#get_extent__25) | Вычисляет и возвращает ограничивающий объём этой геометрии. |
+| [get_extent()](#get_extent__25) | Вычисляет и возвращает ограничивающий прямоугольник этой геометрии. |
 | [get_length()](#get_length__26) | Вычисляет длину этой геометрии. |
-| [intersection(other)](#intersection_other_27) | Создаёт пересечение между этой геометрией и указанной геометрией. |
+| [intersection(other)](#intersection_other_27) | Строит пересечение между этой геометрией и указанной геометрией. |
 | [intersects(extent)](#intersects_extent_28) | Определяет, пересекает ли эта геометрия указанный охват. |
 | [intersects(other)](#intersects_other_29) | Определяет, пересекаются ли эта геометрия и указанная геометрия. |
 | [overlaps(other)](#overlaps_other_30) | Определяет, перекрывается ли эта геометрия с указанной геометрией. |
-| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_31) | Определяет, соответствует ли матрица пересечения DE-9IM этой геометрии и указанной геометрии заданному шаблону. |
+| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_31) | Определяет, соответствует ли матрица пересечения DE-9IM этой геометрии и указанной геометрии предоставленному шаблону. |
 | [replace_polygons_by_lines()](#replace_polygons_by_lines__32) | Получает полигоны, представленные в виде линий этой геометрии. |
-| reverse() | Разворачивает этот [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). То есть — меняет порядок кривых и каждую кривую внутри этого составного контура. |
+| reverse() | Разворачивает этот [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/). То есть — меняет порядок кривых и каждую кривую внутри этой составной кривой. |
 | [round_m(digits)](#round_m_digits_33) | Округляет координату M до указанного количества знаков после запятой. |
 | [round_xy(digits)](#round_xy_digits_34) | Округляет координаты X и Y до указанного количества знаков после запятой. |
 | [round_z(digits)](#round_z_digits_35) | Округляет координату Z до указанного количества знаков после запятой. |
 | set_empty() | Делает эту [Geometry](/psd/python-net/aspose.gis.geometries/geometry/) пустой. |
-| [spatially_contains(other)](#spatially_contains_other_36) | Определяет, содержит ли эта геометрия пространственно указанную геометрию. |
-| [spatially_equals(other)](#spatially_equals_other_37) | Определяет, равна ли эта геометрия пространственно указанной геометрии. |
-| [sym_difference(other)](#sym_difference_other_38) | Создает симметричную разность между этой геометрией и указанной геометрией. |
+| [spatially_contains(other)](#spatially_contains_other_36) | Определяет, содержит ли эта геометрия указанную геометрию в пространстве. |
+| [spatially_equals(other)](#spatially_equals_other_37) | Определяет, равна ли эта геометрия указанной геометрии в пространственном отношении. |
+| [sym_difference(other)](#sym_difference_other_38) | Создаёт симметричную разность между этой геометрией и указанной геометрией. |
 | [to_editable()](#to_editable__39) | Получает редактируемую копию этой геометрии. |
-| [to_linear_geometry()](#to_linear_geometry__40) | Получает приближённую или эквивалентную нелинейную версию этой геометрии, используя значение <c>tolerance</c> по умолчанию. |
-| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_41) | Получает приближённую или эквивалентную нелинейную версию этой геометрии, используя указанное значение <c>tolerance</c>. |
-| [to_svg(extent)](#to_svg_extent_42) | Преобразует эту геометрию в представление Svg. |
+| [to_linear_geometry()](#to_linear_geometry__40) | Получает приближённую или эквивалентную некриволинейную версию этой геометрии, используя значение <c>tolerance</c> по умолчанию. |
+| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_41) | Получает приближённую или эквивалентную некриволинейную версию этой геометрии, используя указанное значение <c>tolerance</c>. |
+| [to_svg(extent)](#to_svg_extent_42) | Переводит эту геометрию в представление Svg. |
 | [touches(other)](#touches_other_43) | Определяет, соприкасаются ли эта геометрия и указанная геометрия. |
 | [union(other)](#union_other_44) | Объединяет эту геометрию и указанную геометрию. |
 | [union(other)](#union_other_45) | Объединяет эту геометрию и указанную геометрию. |
@@ -100,7 +100,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  CompoundCurve() 
 ```
 
-Инициализирует новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/).
+Создаёт новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/).
 
 ### Constructor: CompoundCurve(curves) {#CompoundCurve_curves_2}
 
@@ -109,7 +109,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  CompoundCurve(curves) 
 ```
 
-Инициализирует новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/).
+Создаёт новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/).
 
 **Parameters:**
 
@@ -124,7 +124,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  CompoundCurve(other) 
 ```
 
-Инициализирует новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/).
+Создаёт новый экземпляр класса [CompoundCurve](/psd/python-net/aspose.gis.geometries/compoundcurve/).
 
 **Parameters:**
 
@@ -160,7 +160,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| byte | Представление этой геометрии в формате Well-Known Binary. |
+| byte | Представление Well-Known Binary этой геометрии. |
 
 
 ### Method: as_binary(variant) {#as_binary_variant_3}
@@ -182,7 +182,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| byte | Представление этой геометрии в формате Well-Known Binary. |
+| byte | Представление Well-Known Binary этой геометрии. |
 
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_4}
@@ -192,7 +192,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  as_image(output_path, width, height, renderer, symbolizer) 
 ```
 
-Экспортирует эту геометрию в представление изображения.
+Экспортирует эту геометрию в изображение.
 
 **Parameters:**
 
@@ -201,8 +201,8 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Путь к выходному изображению. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ширина карты. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Высота карты. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Рендерер для использования. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор для рендеринга. Если <see langword=\"null\" />, используется символизатор по умолчанию. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Средство визуализации для использования. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор для визуализации. Если <see langword="null" />, используется символизатор по умолчанию. |
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_5}
 
@@ -211,7 +211,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  as_image(output_path, width, height, renderer, symbolizer) 
 ```
 
-Экспортирует эту геометрию в представление изображения.
+Экспортирует эту геометрию в изображение.
 
 **Parameters:**
 
@@ -220,8 +220,8 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | output_path | string | Путь к выходному изображению. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ширина карты. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Высота карты. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Рендерер для использования. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор для рендеринга. Если <see langword=\"null\" />, используется символизатор по умолчанию. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Средство визуализации для использования. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор для визуализации. Если <see langword="null" />, используется символизатор по умолчанию. |
 
 ### Method: as_image(width, height, renderer, symbolizer) {#as_image_width_height_renderer_symbolizer_6}
 
@@ -230,7 +230,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  as_image(width, height, renderer, symbolizer) 
 ```
 
-Экспортирует эту геометрию в представление изображения.
+Экспортирует эту геометрию в изображение.
 
 **Parameters:**
 
@@ -238,8 +238,8 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | :- | :- | :- |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ширина карты. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Высота карты. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Рендерер для использования. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор для рендеринга. Если <see langword=\"null\" />, используется символизатор по умолчанию. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Средство визуализации для использования. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Символизатор для визуализации. Если <see langword="null" />, используется символизатор по умолчанию. |
 
 **Returns**
 
@@ -261,7 +261,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| string | Представление этой геометрии в формате Well-Known Text. |
+| string | Представление Well-Known Text этой геометрии. |
 
 
 ### Method: as_text(variant) {#as_text_variant_8}
@@ -283,7 +283,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| string | Представление этой геометрии в формате Well-Known Text. |
+| string | Представление Well-Known Text этой геометрии. |
 
 
 ### Method: as_text(variant, format) {#as_text_variant_format_9}
@@ -306,7 +306,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| string | Представление этой геометрии в формате Well-Known Text. |
+| string | Представление Well-Known Text этой геометрии. |
 
 
 ### Method: clone() {#clone__10}
@@ -316,7 +316,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  clone() 
 ```
 
-Создаёт клон этого экземпляра.
+Клонирует этот экземпляр.
 
 **Returns**
 
@@ -344,7 +344,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно покрывается\" другой геометрией. <see langword=\"false\" /> в противном случае. |
+| bool | <see langword="true" /> если эта геометрия "пространственно покрывается" другой геометрией. <see langword="false" /> в противном случае. |
 
 
 ### Method: covers(other) {#covers_other_12}
@@ -366,7 +366,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно покрывает\" другую геометрию. <see langword=\"false\" /> в противном случае. |
+| bool | <see langword="true" /> если эта геометрия "пространственно покрывает" другую геометрию. <see langword="false" /> в противном случае. |
 
 
 ### Method: crosses(other) {#crosses_other_13}
@@ -388,7 +388,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно пересекает\" другую геометрию. <see langword=\"false\" /> в противном случае. |
+| bool | <see langword="true" /> если эта геометрия "пространственно пересекает" другую геометрию. <see langword="false" /> в противном случае. |
 
 
 ### Method: difference(other) {#difference_other_14}
@@ -410,7 +410,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, представляющая разность этой геометрии и аргумента. Результирующая геометрия содержит<br/>            набор точек, присутствующих в этой геометрии, но отсутствующих в аргументе. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, представляющая разность этой геометрии и аргумента. Результирующая геометрия содержит<br/>            набор точек, присутствующих в этой геометрии, но не присутствующих в аргументе. |
 
 
 ### Method: disjoint(other) {#disjoint_other_15}
@@ -432,7 +432,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно разобщена\" с другой геометрией. <see langword=\"false\" /> в противном случае. |
+| bool | <see langword=\"true\" /> если эта геометрия "пространственно разъединена" с другой геометрией. <see langword=\"false\" /> в противном случае. |
 
 
 ### Method: from_binary(wkb)  [static] {#from_binary_wkb_16}
@@ -471,7 +471,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | wkb | byte | Представление геометрии в формате Well-Known Binary. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Система пространственных координат, назначаемая геометрии. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Система пространственной привязки, которая будет назначена геометрии. |
 
 **Returns**
 
@@ -516,7 +516,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | wkt | string | Представление геометрии в формате Well-Known Text. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Система пространственных координат, назначаемая геометрии. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Система пространственной привязки, которая будет назначена геометрии. |
 
 **Returns**
 
@@ -538,7 +538,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| double | Площадь этой геометрии.<br/>            Сумма площадей элементов этой геометрии, если эта геометрия является [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
+| double | Площадь этой геометрии.<br/>            Сумма площадей элементов этой геометрии, если она является [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
 
 
 ### Method: get_buffer(distance, quadrant_segments) {#get_buffer_distance_quadrant_segments_21}
@@ -554,7 +554,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| расстояние | double | Ширина буферной зоны (в единицах пространственной ссылки). |
+| расстояние | double | Ширина буферной области (в единицах пространственной ссылки). |
 | quadrant_segments | int | Количество сегментов, используемых для аппроксимации 90‑градусного изгиба.<br/>            Чем больше это число, тем лучше получается аппроксимация кривых.<br/>            По умолчанию 30. |
 
 **Returns**
@@ -577,7 +577,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Центроид этой геометрии. Если эта геометрия пуста, возвращается пустая точка.<br/>            Центроид равен центроиду геометрий наивысшего измерения в этой геометрии<br/>            (например, если в геометрии содержатся как точки, так и линии, к центроиду учитываются только линии). |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Центроид этой геометрии. Если геометрия пуста, возвращается пустая точка.<br/>            Центроид равен центроиду геометрий наивысшего измерения в этой геометрии<br/>            (например, если в геометрии содержатся как точки, так и линии, к центроиду учитываются только линии). |
 
 
 ### Method: get_convex_hull() {#get_convex_hull__23}
@@ -593,7 +593,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, представляющая выпуклую оболочку этой геометрии.<br/>            Если у этой геометрии нет точек, результатом является [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Если у этой геометрии только одна точка, результатом является эта точка.<br/>            Если у этой геометрии только две точки, результатом является [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) с этими точками.<br/>            Если у этой геометрии три и более точек, результатом является [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/), представляющий выпуклую<br/>            оболочку вокруг всех точек геометрий. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, представляющая выпуклую оболочку этой геометрии.<br/>            Если в этой геометрии нет точек, результатом будет [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Если в геометрии только одна точка, результатом будет эта точка.<br/>            Если в геометрии две точки, результатом будет [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) с этими точками.<br/>            Если в геометрии три и более точек, результатом будет [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/), представляющий выпуклую<br/>            оболочку вокруг всех точек геометрии. |
 
 
 ### Method: get_distance_to(other) {#get_distance_to_other_24}
@@ -609,13 +609,13 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, к которой вычисляется расстояние. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, до которой нужно найти расстояние. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| double | Если обе геометрии не являются [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - расстояние между ближайшими точками геометрий.<br/>            Если хотя бы одна геометрия пуста, возвращается -1. |
+| double | Если обе геометрии не являются [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/), возвращается расстояние между ближайшими точками геометрий.<br/> Если хотя бы одна геометрия пуста, возвращается -1. |
 
 
 ### Method: get_extent() {#get_extent__25}
@@ -625,7 +625,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  get_extent() 
 ```
 
-Вычисляет и возвращает ограничивающий объём этой геометрии.
+Вычисляет и возвращает ограничивающий прямоугольник этой геометрии.
 
 **Returns**
 
@@ -647,7 +647,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| double | Длина этой геометрии.<br/>            Периметр, если это [Polygon](/psd/python-net/aspose.gis.geometries/polygon/).<br/>            Сумма длин элементов этой геометрии, если эта геометрия является [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
+| double | Длина этой геометрии.<br/>            Периметр, если это [Polygon](/psd/python-net/aspose.gis.geometries/polygon/).<br/>            Сумма длин элементов этой геометрии, если она является [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
 
 
 ### Method: intersection(other) {#intersection_other_27}
@@ -657,13 +657,13 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  intersection(other) 
 ```
 
-Создаёт пересечение между этой геометрией и указанной геометрией.
+Строит пересечение между этой геометрией и указанной геометрией.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия для вычисления пересечения. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, с которой вычисляется пересечение. |
 
 **Returns**
 
@@ -691,7 +691,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия пересекает область; <see langword=\"false\" /> иначе. |
+| bool | <see langword="true" /> если эта геометрия пересекает область; <see langword="false" /> иначе. |
 
 
 ### Method: intersects(other) {#intersects_other_29}
@@ -713,7 +713,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно пересекает\" другую геометрию. <see langword=\"false\" /> иначе. |
+| bool | <see langword="true" /> если эта геометрия "пространственно пересекает" другую геометрию. <see langword="false" /> иначе. |
 
 
 ### Method: overlaps(other) {#overlaps_other_30}
@@ -735,7 +735,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно перекрывается\" с другой геометрией. <see langword=\"false\" /> иначе. |
+| bool | <see langword="true" /> если эта геометрия "пространственно перекрывает" другую геометрию. <see langword="false" /> иначе. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_31}
@@ -745,20 +745,20 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  relate(other, intersection_pattern_matrix) 
 ```
 
-Определяет, соответствует ли матрица пересечения DE-9IM этой геометрии и указанной геометрии заданному шаблону.
+Определяет, соответствует ли матрица пересечения DE-9IM этой геометрии и указанной геометрии предоставленному шаблону.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия. |
-| intersection_pattern_matrix | string | Шаблон для сопоставления.<br/>            Это должна быть строка длиной 9 символов.<br/>            Каждый символ строки представляет ожидаемое измерение пересечения:<br/>            <ul><br/>            <li>символ 0 — между внутренними частями геометрий.</li><br/>            <li>символ 1 — между внутренней частью этой геометрии и границей другой геометрии.</li><br/>            <li>символ 2 — между внутренней частью этой геометрии и внешней частью другой геометрии.</li><br/>            <li>символ 3 — между границей этой геометрии и внутренней частью другой геометрии.</li><br/>            <li>символ 4 — между границами геометрий.</li><br/>            <li>символ 5 — между границей этой геометрии и внешней частью другой геометрии.</li><br/>            <li>символ 6 — между внешней частью этой геометрии и внутренней частью другой геометрии.</li><br/>            <li>символ 7 — между внешней частью этой геометрии и границей другой геометрии.</li><br/>            <li>символ 8 — между внешними частями геометрий.</li><br/>            </ul><br/>            Возможные значения каждого символа:<br/>            <ul><br/>            <li>* — любое значение;</li><br/>            <li>F — отсутствие пересечения;</li><br/>            <li>T — любое пересечение;</li><br/>            <li>0 — точечное пересечение (например, общая точка);</li><br/>            <li>1 — линейное пересечение (например, общий отрезок линии);</li><br/>            <li>2 — площадное пересечение (например, общая часть полигона);</li><br/>            </ul><br/>            Например, шаблон пересечения \"F0*******\" означает, что не должно быть пересечения между внутренними частями геометрий, а пересечение границ геометрий должно быть точкой.<br/>            См. спецификацию OpenGIS Simple Features для получения более подробной информации о шаблоне матрицы пересечений. |
+| intersection_pattern_matrix | string | Шаблон для сопоставления.<br/>            Это должна быть строка длиной 9 символов.<br/>            Каждый символ строки представляет ожидаемое измерение пересечения:<br/>            <ul><br/>            <li>символ 0 – между внутренними областями геометрий.</li><br/>            <li>символ 1 – между внутренней областью этой геометрии и границей другой геометрии.</li><br/>            <li>символ 2 – между внутренней областью этой геометрии и внешней областью другой геометрии.</li><br/>            <li>символ 3 – между границей этой геометрии и внутренней областью другой геометрии.</li><br/>            <li>символ 4 – между границами геометрий.</li><br/>            <li>символ 5 – между границей этой геометрии и внешней областью другой геометрии.</li><br/>            <li>символ 6 – между внешней областью этой геометрии и внутренней областью другой геометрии.</li><br/>            <li>символ 7 – между внешней областью этой геометрии и границей другой геометрии.</li><br/>            <li>символ 8 – между внешними областями геометрий.</li><br/>            </ul><br/>            Возможные значения каждого символа:<br/>            <ul><br/>            <li>* – любое значение;</li><br/>            <li>F – отсутствие пересечения;</li><br/>            <li>T – любое пересечение;</li><br/>            <li>0 – точечное пересечение (например, общая точка);</li><br/>            <li>1 – линейное пересечение (например, общий отрезок линии);</li><br/>            <li>2 – площадное пересечение (например, общая часть полигона);</li><br/>            </ul><br/>            Например, шаблон пересечения "F0*******" означает, что не должно быть пересечения между внутренними областями геометрий,<br/>            а пересечение границ геометрий должно быть точкой.<br/>            См. спецификацию OpenGIS Simple Features для получения более подробной информации о шаблонах матрицы пересечения. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта матрица пересечений соответствует шаблону; <see langword=\"false\" /> иначе. |
+| bool | <see langword="true" /> если эта матрица пересечения соответствует шаблону; <see langword="false" /> иначе. |
 
 
 ### Method: replace_polygons_by_lines() {#replace_polygons_by_lines__32}
@@ -829,7 +829,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  spatially_contains(other) 
 ```
 
-Определяет, содержит ли эта геометрия пространственно указанную геометрию.
+Определяет, содержит ли эта геометрия указанную геометрию в пространстве.
 
 **Parameters:**
 
@@ -841,7 +841,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно содержит\" другую геометрию. <see langword=\"false\" /> иначе. |
+| bool | <see langword="true" /> если эта геометрия "пространственно содержит" другую геометрию. <see langword="false" /> иначе. |
 
 
 ### Method: spatially_equals(other) {#spatially_equals_other_37}
@@ -851,7 +851,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  spatially_equals(other) 
 ```
 
-Определяет, равна ли эта геометрия пространственно указанной геометрии.
+Определяет, равна ли эта геометрия указанной геометрии в пространственном отношении.
 
 **Parameters:**
 
@@ -863,7 +863,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия \"пространственно равна\" указанной геометрии. <see langword=\"false\" /> иначе. |
+| bool | <see langword="true" /> если эта геометрия "пространственно равна" указанной геометрии. <see langword="false" /> иначе. |
 
 
 ### Method: sym_difference(other) {#sym_difference_other_38}
@@ -873,7 +873,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  sym_difference(other) 
 ```
 
-Создает симметричную разность между этой геометрией и указанной геометрией.
+Создаёт симметричную разность между этой геометрией и указанной геометрией.
 
 **Parameters:**
 
@@ -885,7 +885,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, представляющая симметричную разность этой геометрии и аргумента. Результирующая геометрия содержит<br/> набор точек, присутствующих в одной из геометрий, но не в обеих. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Геометрия, представляющая симметричную разность этой геометрии и аргумента. Результирующая геометрия содержит<br/>            набор точек, присутствующих в одной из геометрий, но не в обеих. |
 
 
 ### Method: to_editable() {#to_editable__39}
@@ -911,13 +911,13 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  to_linear_geometry() 
 ```
 
-Получает приближённую или эквивалентную нелинейную версию этой геометрии, используя значение <c>tolerance</c> по умолчанию.
+Получает приближённую или эквивалентную некриволинейную версию этой геометрии, используя значение <c>tolerance</c> по умолчанию.
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | Объект [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) приближается или эквивалентен этой кривой.<br/>            Это эквивалент <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) с<br/>            значением по умолчанию <c>tolerance</c>. Значение <c>tolerance</c> по умолчанию зависит от [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/>            этой геометрии:<br/>            <ul><br/>            <li> Для проецируемой СК допуск составляет 0.001 метра (в единицах СК) </li><br/>            <li> Для географической СК допуск составляет <c>1e-5</c> градусов (в единицах СК) </li><br/>            <li> Для неизвестной СК допуск составляет <c>1e-5</c> </li><br/>            </ul><br/>            Для получения более подробной информации о применяемых преобразованиях см. спецификацию <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float). |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) который приближает или эквивалентен этой кривой.<br/> Это эквивалент <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) с<br/> значением по умолчанию <c>tolerance</c>. Значение <c>tolerance</c> по умолчанию зависит от [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/> этой геометрии:<br/> <ul><br/> <li> Для проецируемой СРС допускается 0.001 метра (в единицах СРС) </li><br/> <li> Для географической СРС допускается <c>1e-5</c> градусов (в единицах СРС) </li><br/> <li> Для неизвестной СРС допускается <c>1e-5</c> </li><br/> </ul><br/> Для получения более подробной информации о применяемых преобразованиях см. спецификацию <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float). |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_41}
@@ -927,19 +927,19 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  to_linear_geometry(tolerance) 
 ```
 
-Получает приближённую или эквивалентную нелинейную версию этой геометрии, используя указанное значение <c>tolerance</c>.
+Получает приближённую или эквивалентную некриволинейную версию этой геометрии, используя указанное значение <c>tolerance</c>.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| допуск | double | Значение <c>tolerance</c> для использования. Результат гарантировано будет находиться на расстоянии менее <c>tolerance</c> от<br/> изогнутой геометрии, если только количество точек, необходимых для линеаризации геометрии, не превысит максимум на квадрант,<br/> в настоящее время равный 10000 точек. |
+| допуск | double | Значение <c>tolerance</c>, которое следует использовать. Результат гарантировано будет находиться на расстоянии менее <c>tolerance</c> от<br/> изогнутой геометрии, если только количество точек, необходимых для линеаризации геометрии, не превысит максимально допустимое количество на квадрант,<br/> в настоящее время равное 10000 точек. |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | Объект [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/), который приближает или эквивалентен этой кривой:<br/>             <ul><br/>             Если этот объект является [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) сам по себе, результат эквивалентен этому объекту<br/>             Если этот объект является [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/), результат — линейзация круговой строки с указанным <paramref name="tolerance" /><br/>             Если этот объект является [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/), все кривые из него линейзируются и затем объединяются в [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) который приближает или эквивалентен этой кривой:<br/> <ul><br/> Если этот объект является [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) сам, результат эквивалентен этому объекту<br/> Если этот объект является [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) результат — линейзация круговой строки с указанным <paramref name="tolerance" /><br/> Если этот объект является [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) — все кривые из него линейзируются и затем объединяются в [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/> </ul> |
 
 
 ### Method: to_svg(extent) {#to_svg_extent_42}
@@ -949,19 +949,19 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
  to_svg(extent) 
 ```
 
-Преобразует эту геометрию в представление Svg.
+Переводит эту геометрию в представление Svg.
 
 **Parameters:**
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Область для преобразования этой геометрии в SVG |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Охват для преобразования этой геометрии в SVG |
 
 **Returns**
 
 | Тип | Описание |
 | :- | :- |
-| string | Представление в SVG. |
+| string | SVG-представление. |
 
 
 ### Method: touches(other) {#touches_other_43}
@@ -1049,7 +1049,7 @@ url: /ru/python-net/aspose.gis.geometries/compoundcurve/
 
 | Тип | Описание |
 | :- | :- |
-| bool | <see langword=\"true\" /> если эта геометрия находится в пределах области; <see langword=\"false\" /> иначе. |
+| bool | <see langword=\"true\" /> если эта геометрия находится в пределах охвата; <see langword=\"false\" /> иначе. |
 
 
 ### Method: within(other) {#within_other_47}

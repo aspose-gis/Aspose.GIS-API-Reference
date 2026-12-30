@@ -1,5 +1,5 @@
 ---
-title: "MatrixTransformation Класс"
+title: "Класс MatrixTransformation"
 type: docs
 weight: 670
 url: /ru/python-net/aspose.gis.common/matrixtransformation/
@@ -32,7 +32,7 @@ url: /ru/python-net/aspose.gis.common/matrixtransformation/
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [clone()](#clone__1) | Создает новый объект, являющийся копией текущего экземпляра. |
+| [clone()](#clone__1) | Создает новый объект, который является копией текущего экземпляра. |
 | lock_from_editing() |  |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |
@@ -59,7 +59,7 @@ url: /ru/python-net/aspose.gis.common/matrixtransformation/
  clone() 
 ```
 
-Создает новый объект, являющийся копией текущего экземпляра.
+Создает новый объект, который является копией текущего экземпляра.
 
 **Returns**
 

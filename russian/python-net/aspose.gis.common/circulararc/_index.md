@@ -1,5 +1,5 @@
 ---
-title: "CircularArc Класс"
+title: "Класс CircularArc"
 type: docs
 weight: 140
 url: /ru/python-net/aspose.gis.common/circulararc/
@@ -131,7 +131,7 @@ url: /ru/python-net/aspose.gis.common/circulararc/
 | радиус | double |  |
 | start_angle_rad | double |  |
 | end_angle_rad | double |  |
-| по часовой стрелке | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ url: /ru/python-net/aspose.gis.common/circulararc/
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| по часовой стрелке | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 

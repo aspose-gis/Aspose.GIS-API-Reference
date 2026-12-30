@@ -1,5 +1,5 @@
 ---
-title: "IDataRow Класс"
+title: "Класс IDataRow"
 type: docs
 weight: 110
 url: /ru/python-net/aspose.gis.common.formats.mapinfo/idatarow/

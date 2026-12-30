@@ -23,10 +23,10 @@ url: /ru/python-net/aspose.gis/featureattribute/
 | :- | :- | :- | :- |
 | can_be_null | bool | r/w | Возвращает значение, указывающее, может ли этот экземпляр быть null. |
 | can_be_unset | bool | r/w | Получает или задает значение, указывающее, может ли значение этого атрибута быть опущено. |
-| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Получает тип данных атрибута. |
-| default_value | object | r/w | Получает или задает значение для атрибута, указывающее на отсутствие данных. |
-| has_custom_default_value | bool | r | Возвращает значение, указывающее, было ли предопределённое значение по умолчанию для этого атрибута переопределено пользовательским значением. |
-| is_locked | bool | r | Возвращает значение, указывающее, заблокирован ли этот атрибут. |
+| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Возвращает тип данных атрибута. |
+| default_value | объект | r/w | Получает или задает значение атрибута, указывающего отсутствующие данные. |
+| has_custom_default_value | bool | r | Получает значение, указывающее, был ли предопределенный значение по умолчанию для этого атрибута переопределено пользовательским значением. |
+| is_locked | bool | r | Получает значение, указывающее, заблокирован ли этот атрибут. |
 | имя | string | r/w | Получает имя атрибута. |
 | precision | Nullable<int> | r/w | Получает или задает максимальное количество десятичных знаков для хранения. |
 | type_name | string | r/w | Имя типа атрибута. |
@@ -68,5 +68,5 @@ url: /ru/python-net/aspose.gis/featureattribute/
 | :- | :- | :- |
 | имя | string | Имя атрибута. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Тип данных атрибута. |
-| can_be_null | bool | <see langword="true" /> если этот экземпляр может быть null; иначе <see langword="false" />. |
+| can_be_null | bool | <see langword="true" /> если этот экземпляр может быть null; иначе, <see langword="false" />. |
 

@@ -1,5 +1,5 @@
 ---
-title: "MidReader Класс"
+title: "Класс MidReader"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/

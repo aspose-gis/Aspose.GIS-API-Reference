@@ -12,4 +12,4 @@ url: /ru/python-net/aspose.gis.formats.geojson/
 | **Класс** | **Описание** |
 | :- | :- |
 | [GeoJsonDriver](/psd/python-net/aspose.gis.formats.geojson/geojsondriver/) | Драйвер для формата GeoJSON. |
-| [GeoJsonOptions](/psd/python-net/aspose.gis.formats.geojson/geojsonoptions/) | Параметры драйвера, специфичные для формата GeoJSON. |
+| [GeoJsonOptions](/psd/python-net/aspose.gis.formats.geojson/geojsonoptions/) | Опции, специфичные для драйвера формата GeoJSON. |

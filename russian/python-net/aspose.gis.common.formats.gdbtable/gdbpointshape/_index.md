@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [GdbPointShape()](#GdbPointShape__1) | Создаёт новый экземпляр класса GdbPointShape |
+| [GdbPointShape()](#GdbPointShape__1) | Инициализирует новый экземпляр класса GdbPointShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -38,5 +38,5 @@ url: /ru/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
  GdbPointShape() 
 ```
 
-Создаёт новый экземпляр класса GdbPointShape
+Инициализирует новый экземпляр класса GdbPointShape
 

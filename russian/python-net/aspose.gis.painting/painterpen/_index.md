@@ -1,5 +1,5 @@
 ---
-title: "Класс PainterPen"
+title: "PainterPen Класс"
 type: docs
 weight: 80
 url: /ru/python-net/aspose.gis.painting/painterpen/

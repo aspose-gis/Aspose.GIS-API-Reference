@@ -1,5 +1,5 @@
 ---
-title: "Класс ProjectionException"
+title: "ProjectionException Класс"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.projections/projectionexception/
@@ -16,8 +16,8 @@ url: /ru/python-net/aspose.gis.projections/projectionexception/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [ProjectionException()](#ProjectionException__1) | Инициализирует новый экземпляр класса ProjectionException |
-| [ProjectionException(message)](#ProjectionException_message_2) | Инициализирует новый экземпляр класса ProjectionException |
+| [ProjectionException()](#ProjectionException__1) | Инициализирует новый экземпляр ProjectionException класса |
+| [ProjectionException(message)](#ProjectionException_message_2) | Инициализирует новый экземпляр ProjectionException класса |
 
 
 ### Constructor: ProjectionException() {#ProjectionException__1}
@@ -27,7 +27,7 @@ url: /ru/python-net/aspose.gis.projections/projectionexception/
  ProjectionException() 
 ```
 
-Инициализирует новый экземпляр класса ProjectionException
+Инициализирует новый экземпляр ProjectionException класса
 
 ### Constructor: ProjectionException(message) {#ProjectionException_message_2}
 
@@ -36,7 +36,7 @@ url: /ru/python-net/aspose.gis.projections/projectionexception/
  ProjectionException(message) 
 ```
 
-Инициализирует новый экземпляр класса ProjectionException
+Инициализирует новый экземпляр ProjectionException класса
 
 **Parameters:**
 

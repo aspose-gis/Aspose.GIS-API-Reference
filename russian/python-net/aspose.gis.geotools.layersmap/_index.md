@@ -19,4 +19,4 @@ url: /ru/python-net/aspose.gis.geotools.layersmap/
 ## **Enumerations**
 | **Перечисление** | **Описание** |
 | :- | :- |
-| [MapSizeModes](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) | Режимы размера карты для [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/). |
+| [MapSizeModes](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) | Режимы размеров карты для [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/). |

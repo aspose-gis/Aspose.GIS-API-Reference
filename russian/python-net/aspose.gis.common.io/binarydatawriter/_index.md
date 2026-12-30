@@ -1,5 +1,5 @@
 ---
-title: "Класс BinaryDataWriter"
+title: "BinaryDataWriter Класс"
 type: docs
 weight: 20
 url: /ru/python-net/aspose.gis.common.io/binarydatawriter/
@@ -49,7 +49,7 @@ url: /ru/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| вывод | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -72,7 +72,7 @@ url: /ru/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| вывод | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

@@ -1,5 +1,5 @@
 ---
-title: "Класс MapInfoSizes"
+title: "MapInfoSizes Класс"
 type: docs
 weight: 200
 url: /ru/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/

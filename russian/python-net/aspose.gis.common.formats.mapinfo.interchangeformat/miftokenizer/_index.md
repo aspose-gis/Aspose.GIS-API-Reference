@@ -1,5 +1,5 @@
 ---
-title: "MifTokenizer Класс"
+title: "Класс MifTokenizer"
 type: docs
 weight: 40
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/
@@ -98,7 +98,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | string |  |
+| description | string |  |
 
 **Returns**
 
@@ -120,7 +120,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | string |  |
+| description | string |  |
 
 **Returns**
 
@@ -142,7 +142,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | string |  |
+| description | string |  |
 
 **Returns**
 
@@ -164,7 +164,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | string |  |
+| description | string |  |
 
 **Returns**
 
@@ -186,7 +186,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| описание | string |  |
+| description | string |  |
 
 **Returns**
 
@@ -225,7 +225,7 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | expected_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) |  |
-| описание | string |  |
+| description | string |  |
 
 **Returns**
 

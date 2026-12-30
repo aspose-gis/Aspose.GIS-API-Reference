@@ -1,5 +1,5 @@
 ---
-title: "MifTokenType Перечисление"
+title: "Перечисление MifTokenType"
 type: docs
 weight: 50
 url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/
@@ -16,11 +16,11 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| ЗАКРЫТЬ |  |
-| ЗАПЯТАЯ |  |
-| Конец файла |  |
-| КЛЮЧЕВОЕ_СЛОВО |  |
-| НОВАЯ_СТРОКА |  |
+| CLOSE |  |
+| COMMA |  |
+| EOF |  |
+| KEYWORD |  |
+| NEWLINE |  |
 | NUMBER |  |
 | OPEN |  |
 | STRING |  |

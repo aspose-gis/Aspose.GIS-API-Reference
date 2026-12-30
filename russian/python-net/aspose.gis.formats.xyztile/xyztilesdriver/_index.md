@@ -1,5 +1,5 @@
 ---
-title: "XyzTilesDriver Класс"
+title: "Класс XyzTilesDriver"
 type: docs
 weight: 30
 url: /ru/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -18,7 +18,7 @@ url: /ru/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | Инициализирует новый экземпляр класса XyzTilesDriver. |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | Инициализирует новый экземпляр класса XyzTilesDriver |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /ru/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-Инициализирует новый экземпляр класса XyzTilesDriver.
+Инициализирует новый экземпляр класса XyzTilesDriver
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -47,7 +47,7 @@ url: /ru/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | Подключение к формату XyzTiles. |
+| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | Подключение для формата XyzTiles. |
 
 **Returns**
 

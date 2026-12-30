@@ -18,11 +18,11 @@ url: /ru/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [RuleBasedLabeling()](#RuleBasedLabeling__1) | Инициализирует новый экземпляр класса RuleBasedLabeling |
+| [RuleBasedLabeling()](#RuleBasedLabeling__1) | Инициализирует новый экземпляр класса RuleBasedLabeling. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Получает экземпляр [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Возвращает экземпляр [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /ru/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  RuleBasedLabeling() 
 ```
 
-Инициализирует новый экземпляр класса RuleBasedLabeling
+Инициализирует новый экземпляр класса RuleBasedLabeling.
 
 ### Method: add(rule) {#add_rule_1}
 

@@ -1,5 +1,5 @@
 ---
-title: "EventableStream Класс"
+title: "Класс EventableStream"
 type: docs
 weight: 50
 url: /ru/python-net/aspose.gis.common.io/eventablestream/

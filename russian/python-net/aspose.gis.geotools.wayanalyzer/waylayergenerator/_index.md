@@ -1,5 +1,5 @@
 ---
-title: "WayLayerGenerator Класс"
+title: "Класс WayLayerGenerator"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
@@ -56,7 +56,7 @@ url: /ru/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 | x | int | x блока |
 | y | int | y блока |
 | size_x | int | sizeX блока |
-| size_y | int | размер sizeY блока |
+| size_y | int | sizeY блока |
 | скорость | double | скорость блока |
 
 ### Method: add_road(start_point, end_point, velocity) {#add_road_start_point_end_point_velocity_2}
@@ -89,8 +89,8 @@ url: /ru/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | начальная точка |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | целевая точка |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | начальная Point |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | этот goa lPoint |
 | радиус | double | радиус для поиска |
 
 **Returns**

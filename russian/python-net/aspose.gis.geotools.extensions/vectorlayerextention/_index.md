@@ -1,5 +1,5 @@
 ---
-title: "Класс VectorLayerExtention"
+title: "VectorLayerExtention Класс"
 type: docs
 weight: 10
 url: /ru/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
@@ -34,7 +34,7 @@ url: /ru/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 | Параметр | Тип | Описание |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Слой для добавления. |
-| geometries | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Входные геометрии. |
+| геометрии | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Входные геометрии. |
 
 ### Method: read_geometries(layer)  [static] {#read_geometries_layer_2}
 

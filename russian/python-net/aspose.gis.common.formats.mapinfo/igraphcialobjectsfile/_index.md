@@ -1,5 +1,5 @@
 ---
-title: "IGraphcialObjectsFile Класс"
+title: "Класс IGraphcialObjectsFile"
 type: docs
 weight: 130
 url: /ru/python-net/aspose.gis.common.formats.mapinfo/igraphcialobjectsfile/

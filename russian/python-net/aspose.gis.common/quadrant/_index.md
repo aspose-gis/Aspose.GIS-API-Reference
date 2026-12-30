@@ -1,5 +1,5 @@
 ---
-title: "Quadrant Перечисление"
+title: "Перечисление Quadrant"
 type: docs
 weight: 1200
 url: /ru/python-net/aspose.gis.common/quadrant/

@@ -24,7 +24,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | dx | double | r | Dx в метрах. |
 | dy | double | r | Dy в метрах. |
 | dz | double | r | Dz в метрах. |
-| is_null | bool | r | Определить, является ли этот экземпляр [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| is_null | bool | r | Определите, является ли данный экземпляр [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Специальное значение, указывающее, что параметры неизвестны. |
 | rx | double | r | Rx в секундах. |
 | ry | double | r | Ry в секундах. |

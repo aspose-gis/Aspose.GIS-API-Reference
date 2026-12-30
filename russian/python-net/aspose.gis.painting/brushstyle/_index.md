@@ -1,5 +1,5 @@
 ---
-title: "Перечисление BrushStyle"
+title: "BrushStyle Перечисление"
 type: docs
 weight: 210
 url: /ru/python-net/aspose.gis.painting/brushstyle/

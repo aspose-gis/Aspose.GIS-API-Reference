@@ -1,5 +1,5 @@
 ---
-title: "KmlIconResource Класс"
+title: "Класс KmlIconResource"
 type: docs
 weight: 50
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmliconresource/
@@ -20,7 +20,7 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
-| href | string | r/w | Указывает расположение ресурса в виде URL.<br/>            Значение по умолчанию — <see langword=\"null\" /> означает, что href отсутствует. |
+| href | string | r/w | Указывает расположение ресурса в виде URL.<br/> Значение по умолчанию — <see langword="null" /> означает, что href отсутствует. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

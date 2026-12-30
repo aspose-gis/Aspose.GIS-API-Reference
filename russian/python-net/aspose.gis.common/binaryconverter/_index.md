@@ -57,7 +57,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | bool |  |
+| значение | bool |  |
 
 **Returns**
 
@@ -79,7 +79,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | short |  |
+| значение | short |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | int |  |
+| значение | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | long |  |
+| значение | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | char |  |
+| значение | char |  |
 
 **Returns**
 
@@ -167,7 +167,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | ushort |  |
+| значение | ushort |  |
 
 **Returns**
 
@@ -189,7 +189,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | uint |  |
+| значение | uint |  |
 
 **Returns**
 
@@ -211,7 +211,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | ulong |  |
+| значение | ulong |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | float |  |
+| значение | float |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | double |  |
+| значение | double |  |
 
 **Returns**
 
@@ -277,7 +277,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -300,7 +300,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -323,7 +323,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -346,7 +346,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -369,7 +369,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -392,7 +392,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -415,7 +415,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 
 **Returns**
 
@@ -437,7 +437,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -460,7 +460,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -483,7 +483,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -506,7 +506,7 @@ url: /ru/python-net/aspose.gis.common/binaryconverter/
 
 | Параметр | Тип | Описание |
 | :- | :- | :- |
-| value | byte |  |
+| значение | byte |  |
 | start_index | int |  |
 
 **Returns**

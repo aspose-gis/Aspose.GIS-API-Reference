@@ -1,5 +1,5 @@
 ---
-title: "UnitId Перечисление"
+title: "Перечисление UnitId"
 type: docs
 weight: 440
 url: /ru/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -22,13 +22,13 @@ url: /ru/python-net/aspose.gis.common.formats.mapinfo/unitid/
 | EMPTY |  |
 | INCH |  |
 | INTERNATIONAL_FOOT |  |
-| КИЛОМЕТР |  |
-| ССЫЛКА |  |
-| МЕТР |  |
-| МИЛЯ |  |
-| МИЛЛИМЕТР |  |
-| НАВИГАЦИОННАЯ_МИЛЯ |  |
-| РОД |  |
+| KILOMETER |  |
+| LINK |  |
+| METER |  |
+| MILE |  |
+| MILLIMETER |  |
+| NAUTICAL_MILE |  |
+| ROD |  |
 | НЕИЗВЕСТНО |  |
 | US_SURVEY_FOOT |  |
 | ЯРД |  |

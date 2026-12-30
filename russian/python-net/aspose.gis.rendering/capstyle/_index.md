@@ -5,7 +5,7 @@ weight: 410
 url: /ru/python-net/aspose.gis.rendering/capstyle/
 ---
 
-Указывает, как линии отрисовываются на их концах.
+Указывает, как линии отрисовываются на своих концах.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -17,5 +17,5 @@ url: /ru/python-net/aspose.gis.rendering/capstyle/
 | **Имя члена** | **Описание** |
 | :- | :- |
 | BUTT | Острый квадратный край. |
-| ROUND | Скруглённый край. |
-| SQUARE | Слегка вытянутый квадратный край. |
+| ROUND | Округлённый край. |
+| SQUARE | Слегка удлинённый квадратный край. |

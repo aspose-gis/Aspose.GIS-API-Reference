@@ -1,5 +1,5 @@
 ---
-title: "KmlPolygonStyle Класс"
+title: "Класс KmlPolygonStyle"
 type: docs
 weight: 110
 url: /ru/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
@@ -24,8 +24,8 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 | :- | :- | :- | :- |
 | color | System.Drawing.Color | r/w | Указывает цвет графического элемента. Значение по умолчанию . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Указывает режим цвета графического элемента. Значение по умолчанию: normal. |
-| fill | bool | r/w | Указывает, следует ли заполнять полигон. Значение по умолчанию — <see langword=\"true\" />. |
-| outline | bool | r/w | Указывает, следует ли обводить полигон. Значение по умолчанию — <see langword=\"true\" />. |
+| fill | bool | r/w | Указывает, следует ли заполнять полигон. Значение по умолчанию — <see langword="true" />. |
+| outline | bool | r/w | Указывает, следует ли обводить полигон. Значение по умолчанию — <see langword="true" />. |
 
 
 ### Constructor: KmlPolygonStyle() {#KmlPolygonStyle__1}

@@ -23,22 +23,22 @@ url: /ru/python-net/aspose.gis.spatialreferencing/ellipsoid/
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
 | airy [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Эллипсоид Airy. |
-| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором — вернуть его код. В противном случае — вернуть -1. |
+| epsg_code | int | r | Если идентификатор этого объекта является EPSG‑идентификатором, вернуть его код. В противном случае вернуть -1. |
 | grs80 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Эллипсоид GRS 1980. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Идентификатор этого идентифицируемого объекта. |
 | inverse_flattening | double | r | Обратное сплющивание эллипсоида. 0, если это сфера. |
-| is_sphere | bool | r | Определяет, является ли данный эллипсоид сферой. |
+| is_sphere | bool | r | Определяет, является ли этот эллипсоид сферой. |
 | is_valid | bool | r | Определяет, является ли эллипсоид корректным: его большая полуось больше 0, а обратное сплющивание положительно или равно 0. |
 | имя | string | r | Имя этого объекта. |
 | semi_major_axis | double | r | Большая полуось эллипсоида. |
-| semi_minor_axis | double | r | Малая полуось эллипсоида. Совпадает с большой полуосью, если это сфера. |
+| semi_minor_axis | double | r | Полу‑малая ось эллипсоида. Равна полу‑большой оси, если это сфера. |
 | wgs72 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Эллипсоид WGS 72. |
 | wgs84 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Эллипсоид WGS 84. |
 ## **Methods**
 | **Name** | **Описание** |
 | :- | :- |
-| [is_equivalent(ellipsoid1, ellipsoid2)](#is_equivalent_ellipsoid1_ellipsoid2_1) | Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая большая полуось и обратное сплющивание. |
-| [is_equivalent(other)](#is_equivalent_other_2) | Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая большая полуось и обратное сплющивание. |
+| [is_equivalent(ellipsoid1, ellipsoid2)](#is_equivalent_ellipsoid1_ellipsoid2_1) | Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая полу‑большая ось и обратное сплющивание. |
+| [is_equivalent(other)](#is_equivalent_other_2) | Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая полу‑большая ось и обратное сплющивание. |
 
 
 ### Constructor: Ellipsoid(name, semi_major_axis, inverse_flattening, identifier) {#Ellipsoid_name_semi_major_axis_inverse_flattening_identifier_1}
@@ -66,7 +66,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/ellipsoid/
  is_equivalent(ellipsoid1, ellipsoid2) 
 ```
 
-Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая большая полуось и обратное сплющивание.
+Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая полу‑большая ось и обратное сплющивание.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/ellipsoid/
 
 | Тип | Описание |
 | :- | :- |
-| bool | логическое значение, указывающее, эквивалентны ли два эллипсоида. |
+| bool | Булево значение, указывающее, эквивалентны ли два эллипсоида. |
 
 
 ### Method: is_equivalent(other) {#is_equivalent_other_2}
@@ -89,7 +89,7 @@ url: /ru/python-net/aspose.gis.spatialreferencing/ellipsoid/
  is_equivalent(other) 
 ```
 
-Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая большая полуось и обратное сплющивание.
+Определяет, эквивалентны ли два эллипсоида.<br/>            Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая полу‑большая ось и обратное сплющивание.
 
 **Parameters:**
 
@@ -101,6 +101,6 @@ url: /ru/python-net/aspose.gis.spatialreferencing/ellipsoid/
 
 | Тип | Описание |
 | :- | :- |
-| bool | логическое значение, указывающее, эквивалентны ли два эллипсоида. |
+| bool | Булево значение, указывающее, эквивалентны ли два эллипсоида. |
 
 

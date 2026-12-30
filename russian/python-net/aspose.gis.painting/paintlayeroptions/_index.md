@@ -1,5 +1,5 @@
 ---
-title: "Класс PaintLayerOptions"
+title: "PaintLayerOptions Класс"
 type: docs
 weight: 50
 url: /ru/python-net/aspose.gis.painting/paintlayeroptions/
@@ -25,7 +25,7 @@ url: /ru/python-net/aspose.gis.painting/paintlayeroptions/
 | **Name** | **Описание** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
-| [clone()](#clone__2) | Создает новый объект, являющийся копией текущего экземпляра. |
+| [clone()](#clone__2) | Создает новый объект, который является копией текущего экземпляра. |
 | [nearly_equal(other)](#nearly_equal_other_3) |    |
 | [with_opacity(new_opacity)](#with_opacity_new_opacity_4) |    |
 | [with_scale(new_scale_x, new_scale_y)](#with_scale_new_scale_x_new_scale_y_5) |    |
@@ -54,7 +54,7 @@ url: /ru/python-net/aspose.gis.painting/paintlayeroptions/
  clone() 
 ```
 
-Создает новый объект, являющийся копией текущего экземпляра.
+Создает новый объект, который является копией текущего экземпляра.
 
 **Returns**
 

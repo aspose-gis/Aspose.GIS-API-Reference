@@ -1,5 +1,5 @@
 ---
-title: "Класс SystemDrawingAdapter"
+title: "SystemDrawingAdapter Класс"
 type: docs
 weight: 180
 url: /ru/python-net/aspose.gis.painting/systemdrawingadapter/

@@ -1,5 +1,5 @@
 ---
-title: "Перечисление WktTokenType"
+title: "WktTokenType Перечисление"
 type: docs
 weight: 110
 url: /ru/python-net/aspose.gis.common.formats.wkt/wkttokentype/
@@ -16,13 +16,13 @@ url: /ru/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 ## **Members**
 | **Имя члена** | **Описание** |
 | :- | :- |
-| ЗАКРЫТЬ |  |
-| ЗАПЯТАЯ |  |
+| CLOSE |  |
+| COMMA |  |
 | DATE_TIME |  |
-| Конец файла |  |
+| EOF |  |
 | EQUALS |  |
 | НЕДЕЙСТВИТЕЛЬНЫЙ |  |
-| КЛЮЧЕВОЕ_СЛОВО |  |
+| KEYWORD |  |
 | NUMBER |  |
 | OPEN |  |
 | SEMI_COLON |  |

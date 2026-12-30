@@ -16,7 +16,7 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ## **Constructors**
 | **Name** | **Описание** |
 | :- | :- |
-| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Инициализирует новый экземпляр класса KmlAbstractColorStyle. |
+| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Инициализирует новый экземпляр класса KmlAbstractColorStyle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Описание** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /ru/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
  KmlAbstractColorStyle() 
 ```
 
-Инициализирует новый экземпляр класса KmlAbstractColorStyle.
+Инициализирует новый экземпляр класса KmlAbstractColorStyle
 
