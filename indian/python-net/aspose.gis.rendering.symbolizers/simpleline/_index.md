@@ -16,24 +16,24 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/simpleline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [SimpleLine()](#SimpleLine__1) | नया इंस्टेंस बनाता है। |
-| [SimpleLine(other)](#SimpleLine_other_2) | नया इंस्टेंस प्रारंभ करता है [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) क्लास का। |
+| [SimpleLine(other)](#SimpleLine_other_2) | नया उदाहरण प्रारंभ करता है [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) क्लास का। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | निर्दिष्ट करता है कि लाइनों के अंत में कैसे रेंडर किया जाता है। |
+| cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | निर्देश देता है कि लाइनों के अंत में कैसे रेंडर किया जाता है। |
 | रंग | System.Drawing.Color | r/w | रेखा को दिया गया रंग और पारदर्शिता निर्दिष्ट करता है। |
 | dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | रेखा की शुरुआत से डैश पैटर्न की शुरुआत तक की दूरी निर्दिष्ट करता है। |
-| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | एक दूरीयों की सरणी निर्दिष्ट करता है जो वैकल्पिक डैश और स्पेस की लंबाइयों को निर्दिष्ट करती है<br/>            डैश वाली रेखाओं में। |
-| line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | निर्धारित करता है कि रेखाएँ रेखा खंडों के प्रतिच्छेदन पर कैसे रेंडर की जाती हैं। |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को छोड़ देता है जिस पर यह लागू किया गया है। |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मूल रेखा से ऑफसेट निर्दिष्ट करता है।<br/>            सकारात्मक दूरी के लिए ऑफसेट इनपुट रेखा के बाएँ पक्ष में होगा (रेखा दिशा के सापेक्ष)।<br/>            नकारात्मक दूरी के लिए यह दाएँ पक्ष में होगा। |
-| style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | निर्दिष्ट करता है कि प्रतीक रेखाएँ कैसे खींची जानी चाहिए। |
+| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | एक एरे ऑफ़ दूरी निर्दिष्ट करता है जो वैकल्पिक डैश और स्पेस की लंबाई को निर्धारित करता है<br/>            डैश्ड लाइनों में। |
+| line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | निर्धारित करता है कि रेखा खंडों के छेद पर रेखाएँ कैसे रेंडर की जाती हैं। |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | यह [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को स्किप करता है जिस पर यह लागू किया गया है। |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मूल रेखा से ऑफसेट निर्दिष्ट करता है।<br/>            सकारात्मक दूरी के लिए ऑफसेट इनपुट रेखा के बाएँ पक्ष पर होगा (रेखा दिशा के सापेक्ष)।<br/>            नकारात्मक दूरी के लिए यह दाएँ पक्ष पर होगा। |
+| style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | सिंबल रेखाओं को कैसे खींचा जाना चाहिए, यह निर्दिष्ट करता है। |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | रेखा की चौड़ाई निर्दिष्ट करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clone()](#clone__1) | इस उदाहरण की प्रतिलिपि बनाता है। |
 
@@ -54,13 +54,13 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/simpleline/
  SimpleLine(other) 
 ```
 
-नया इंस्टेंस प्रारंभ करता है [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) क्लास का।
+नया उदाहरण प्रारंभ करता है [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) क्लास का।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | अन्य [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) से डेटा कॉपी करने के लिए। |
+| other | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | डेटा कॉपी करने के लिए अन्य [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/)। |
 
 ### Method: clone() {#clone__1}
 

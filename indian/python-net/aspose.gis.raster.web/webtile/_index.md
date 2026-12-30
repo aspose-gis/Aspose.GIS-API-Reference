@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.raster.web/webtile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| cell_x | इंट | r | टाइल की X-स्तंभ। |
-| cell_y | इंट | r | टाइल की Y-पंक्ति। |
+| cell_x | int | r | टाइल की X-स्तम्भ। |
+| cell_y | int | r | टाइल की Y-पंक्ति। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [as_binary()](#as_binary__1) | छवि बाइट अनुक्रम लौटाता है। |
+| [as_binary()](#as_binary__1) | छवि बाइट अनुक्रम लौटाता है |
 | [as_path()](#as_path__2) | टाइल की सामग्री को URL या फ़ाइल के पथ के रूप में प्रस्तुत करता है। |
-| [as_raster()](#as_raster__3) | टाइल सामग्री को एक रास्टर लेयर के रूप में प्रस्तुत करता है। |
+| [as_raster()](#as_raster__3) | टाइल की सामग्री को रास्टर लेयर के रूप में प्रस्तुत करता है। |
 | [get_extent()](#get_extent__4) | इस लेयर का स्थानिक विस्तार प्रस्तुत करता है। |
 
 
@@ -34,7 +34,7 @@ url: /hi/python-net/aspose.gis.raster.web/webtile/
  as_binary() 
 ```
 
-छवि बाइट अनुक्रम लौटाता है।
+छवि बाइट अनुक्रम लौटाता है
 
 **Returns**
 
@@ -56,7 +56,7 @@ url: /hi/python-net/aspose.gis.raster.web/webtile/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | फ़ाइल का URL या पथ |
+| स्ट्रिंग | URL या फ़ाइल का पथ |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ url: /hi/python-net/aspose.gis.raster.web/webtile/
  as_raster() 
 ```
 
-टाइल सामग्री को एक रास्टर लेयर के रूप में प्रस्तुत करता है।
+टाइल की सामग्री को रास्टर लेयर के रूप में प्रस्तुत करता है।
 
 **Returns**
 

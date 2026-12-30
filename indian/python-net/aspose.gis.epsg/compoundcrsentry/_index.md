@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.epsg/compoundcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [CompoundCrsEntry()](#CompoundCrsEntry__1) | CompoundCrsEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [CompoundCrsEntry()](#CompoundCrsEntry__1) | CompoundCrsEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| horizontal_crs_code | इंट | r |  |
-| नाम | string | r |  |
-| vertical_crs_code | इंट | r |  |
+| horizontal_crs_code | int | r |  |
+| नाम | स्ट्रिंग | r |  |
+| vertical_crs_code | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, horizontal_crs_code, vertical_crs_code)](#create_name_horizontal_crs_code_vertical_crs_code_1) |    |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.epsg/compoundcrsentry/
  CompoundCrsEntry() 
 ```
 
-CompoundCrsEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+CompoundCrsEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Method: create(name, horizontal_crs_code, vertical_crs_code)  [static] {#create_name_horizontal_crs_code_vertical_crs_code_1}
 
@@ -51,9 +51,9 @@ CompoundCrsEntry क्लास का एक नया उदाहरण प�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| horizontal_crs_code | इंट |  |
-| vertical_crs_code | इंट |  |
+| नाम | स्ट्रिंग |  |
+| horizontal_crs_code | int |  |
+| vertical_crs_code | int |  |
 
 **Returns**
 

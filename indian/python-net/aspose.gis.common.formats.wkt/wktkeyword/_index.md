@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [WktKeyword(value)](#WktKeyword_value_1) | WktKeyword क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [WktKeyword(value)](#WktKeyword_value_1) | WktKeyword क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| मान | string | r |  |
+| मान | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -39,13 +39,13 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktkeyword/
  WktKeyword(value) 
 ```
 
-WktKeyword क्लास का एक नया उदाहरण प्रारंभ करता है
+WktKeyword क्लास का एक नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| मान | string |  |
+| मान | स्ट्रिंग |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 
@@ -60,7 +60,7 @@ WktKeyword क्लास का एक नया उदाहरण प्र�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | स्ट्रिंग |  |
 
 **Returns**
 
@@ -82,7 +82,7 @@ WktKeyword क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: to_string() {#to_string__3}
@@ -98,6 +98,6 @@ WktKeyword क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 

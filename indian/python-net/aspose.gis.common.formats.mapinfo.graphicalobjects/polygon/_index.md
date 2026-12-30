@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Polygon()](#Polygon__1) | Polygon क्लास का नया उदाहरण प्रारंभ करता है |
+| [Polygon()](#Polygon__1) | Polygon क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| बाहरी_रिंग | System.Collections.Generic.List<Coordinate> | r/w |  |
-| आंतरिक_रिंग्स | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| exterior_ring | System.Collections.Generic.List<Coordinate> | r/w |  |
+| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
 
 
 ### Constructor: Polygon() {#Polygon__1}
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
  Polygon() 
 ```
 
-Polygon क्लास का नया उदाहरण प्रारंभ करता है
+Polygon क्लास का नया उदाहरण आरंभ करता है
 

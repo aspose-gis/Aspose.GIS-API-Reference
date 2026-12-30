@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common/abstractpathinternal/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| स्थान | string | r |  |
-| separator | चर | r |  |
+| location | स्ट्रिंग | r |  |
+| separator | char | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -43,7 +43,7 @@ url: /hi/python-net/aspose.gis.common/abstractpathinternal/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 
@@ -81,7 +81,7 @@ url: /hi/python-net/aspose.gis.common/abstractpathinternal/
 
 | प्रकार | विवरण |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
 
 
 ### Method: open(access) {#open_access_4}
@@ -119,7 +119,7 @@ url: /hi/python-net/aspose.gis.common/abstractpathinternal/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| new_extension | string |  |
+| new_extension | स्ट्रिंग |  |
 
 **Returns**
 
@@ -141,7 +141,7 @@ url: /hi/python-net/aspose.gis.common/abstractpathinternal/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 

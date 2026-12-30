@@ -14,9 +14,9 @@ url: /hi/python-net/aspose.gis.imagemetadata/imagesize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| ऊँचाई | इंट | r | छवि की ऊँचाई |
-| width | इंट | r | छवि की चौड़ाई |
+| ऊँचाई | int | r | Image की ऊँचाई |
+| width | int | r | Image की चौड़ाई |
 
 

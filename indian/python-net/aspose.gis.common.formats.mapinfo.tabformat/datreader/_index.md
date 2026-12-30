@@ -16,7 +16,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [open_dbf(path, encoding, columns)](#open_dbf_path_encoding_columns_1) |    |
 | [open_dbf(path, encoding, columns)](#open_dbf_path_encoding_columns_2) |    |
@@ -37,9 +37,9 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 | एन्कोडिंग | System.Text.Encoding |  |
-| कॉलम | System.Collections.Generic.IReadOnlyList<Column> |  |
+| स्तंभ | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
 
@@ -63,7 +63,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | एन्कोडिंग | System.Text.Encoding |  |
-| कॉलम | System.Collections.Generic.IReadOnlyList<Column> |  |
+| स्तंभ | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
 
@@ -85,9 +85,9 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 | एन्कोडिंग | System.Text.Encoding |  |
-| कॉलम | System.Collections.Generic.IReadOnlyList<Column> |  |
+| स्तंभ | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
 
@@ -111,7 +111,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | एन्कोडिंग | System.Text.Encoding |  |
-| कॉलम | System.Collections.Generic.IReadOnlyList<Column> |  |
+| स्तंभ | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
 

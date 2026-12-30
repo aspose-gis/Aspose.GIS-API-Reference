@@ -14,9 +14,9 @@ url: /hi/python-net/aspose.gis.common.io/bufferingreadstream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | BufferingReadStream क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | BufferingReadStream क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 
 
 ### Constructor: BufferingReadStream(stream) {#BufferingReadStream_stream_1}
@@ -26,11 +26,11 @@ url: /hi/python-net/aspose.gis.common.io/bufferingreadstream/
  BufferingReadStream(stream) 
 ```
 
-BufferingReadStream क्लास का एक नया उदाहरण प्रारंभ करता है
+BufferingReadStream क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| स्ट्रीम | _io.BufferedRandom |  |
+| stream | _io.BufferedRandom |  |
 

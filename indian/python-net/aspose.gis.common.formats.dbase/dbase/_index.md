@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | एन्कोडिंग | System.Text.Encoding | r |  |
 | फ़ील्ड्स | System.Collections.Generic.IList<DBaseField> | r |  |
-| रिकॉर्ड्स_गणना | लॉन्ग | r |  |
+| records_count | long | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | add_field(name, type, width, precision) |  |
 | [add_record()](#add_record__1) |    |
@@ -67,7 +67,7 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग |  |
+| long |  |
 
 
 ### Method: create(path, options)  [static] {#create_path_options_2}
@@ -83,7 +83,7 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
@@ -153,8 +153,8 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -176,7 +176,7 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
+| record_index | long |  |
 
 **Returns**
 
@@ -198,7 +198,7 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 | एन्कोडिंग | System.Text.Encoding |  |
 
 **Returns**
@@ -244,14 +244,14 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_character(record_index, field_index) {#read_character_record_index_field_index_10}
@@ -267,14 +267,14 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: read_date(record_index, field_index, is_ignore_wrong_data) {#read_date_record_index_field_index_is_ignore_wrong_data_11}
@@ -290,8 +290,8 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 | is_ignore_wrong_data | bool |  |
 
 **Returns**
@@ -314,14 +314,14 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: read_integer(record_index, field_index, is_ignore_wrong_data) {#read_integer_record_index_field_index_is_ignore_wrong_data_13}
@@ -337,15 +337,15 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 | is_ignore_wrong_data | bool |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_integer64(record_index, field_index, is_ignore_wrong_data) {#read_integer64_record_index_field_index_is_ignore_wrong_data_14}
@@ -361,15 +361,15 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 | is_ignore_wrong_data | bool |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग |  |
+| long |  |
 
 
 ### Method: read_logical(record_index, field_index, is_ignore_wrong_data) {#read_logical_record_index_field_index_is_ignore_wrong_data_15}
@@ -385,8 +385,8 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 | is_ignore_wrong_data | bool |  |
 
 **Returns**
@@ -409,8 +409,8 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 | is_ignore_wrong_data | bool |  |
 
 **Returns**
@@ -433,8 +433,8 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| record_index | लॉन्ग |  |
-| field_index | इंट |  |
+| record_index | long |  |
+| field_index | int |  |
 
 **Returns**
 

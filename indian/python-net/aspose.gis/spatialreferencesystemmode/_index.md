@@ -1,5 +1,5 @@
 ---
-title: "SpatialReferenceSystemMode एन्यूमरेशन"
+title: "SpatialReferenceSystemMode एनेमरेशन"
 type: docs
 weight: 4930
 url: /hi/python-net/aspose.gis/spatialreferencesystemmode/
@@ -16,6 +16,6 @@ url: /hi/python-net/aspose.gis/spatialreferencesystemmode/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| SETUP_TO_ZERO | यदि डेटाबेस के लिए SRS अज्ञात है तो जियोमेट्री के SRID को 'zero' पर सेट करें। |
+| SETUP_TO_ZERO | यदि डेटाबेस के लिए SRS अज्ञात है तो जियोमेट्री का SRID 'zero' पर सेट करें। |
 | THROW_EXCEPTION | यदि डेटाबेस के लिए SRS अज्ञात है तो अपवाद फेंके। |
-| WRITE_IN_SYSTEM_TABLE | यदि डेटाबेस के लिए SRS अज्ञात है तो सिस्टम टेबल में SRS जानकारी लिखें। |
+| WRITE_IN_SYSTEM_TABLE | यदि डेटाबेस के लिए SRS अज्ञात है तो सिस्टम तालिका में SRS जानकारी लिखें। |

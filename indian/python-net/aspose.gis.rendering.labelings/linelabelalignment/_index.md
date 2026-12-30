@@ -1,11 +1,11 @@
 ---
-title: "LineLabelAlignment Enumeration"
+title: "LineLabelAlignment एन्यूमरेशन"
 type: docs
 weight: 100
 url: /hi/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 
-लेबल रेखा के साथ कैसे संरेखित है, यह निर्दिष्ट करता है।
+लेबल को लाइन के साथ कैसे संरेखित किया जाए, यह निर्दिष्ट करता है।
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 

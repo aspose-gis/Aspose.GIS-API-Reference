@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.raster/irastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ऊँचाई | double | r | सेल या पिक्सेल की ऊँचाई प्राप्त करता है, हमेशा सकारात्मक। |
 | scale_x | double | r | सेल या पिक्सेल की चौड़ाई (x-स्केल) का x-घटक प्राप्त करता है। |

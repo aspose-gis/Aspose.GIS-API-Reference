@@ -16,15 +16,15 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | SystemDrawingTextureBrush क्लास का एक नया उदाहरण आरंभ करता है |
+| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | SystemDrawingTextureBrush क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ब्रश | System.Drawing.TextureBrush | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingtexturebrush/
  SystemDrawingTextureBrush(brush) 
 ```
 
-SystemDrawingTextureBrush क्लास का एक नया उदाहरण आरंभ करता है
+SystemDrawingTextureBrush क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
@@ -57,6 +57,6 @@ SystemDrawingTextureBrush क्लास का एक नया उदाह�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

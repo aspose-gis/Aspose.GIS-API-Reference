@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक उदाहरण बनाएं। |
-| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | उदाहरण की कॉपी बनाएं [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं। |
+| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | इंस्टेंस [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) की कॉपी बनाएं। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | दूरी | double | r/w | जाँच के लिए पैरामीटर यह है कि बिंदु दूसरे बिंदु के निकट है या नहीं। डिफ़ॉल्ट मान 0 है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [clone()](#clone__1) | ऑब्जेक्ट की प्रतिलिपि बनाएं। |
+| [clone()](#clone__1) | ऑब्जेक्ट की कॉपी बनाएं। |
 
 
 ### Constructor: NearPointsCleanerOptions() {#NearPointsCleanerOptions__1}
@@ -35,7 +35,7 @@ url: /hi/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक उदाहरण बनाएं।
+डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं।
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 
@@ -44,7 +44,7 @@ url: /hi/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions(source) 
 ```
 
-उदाहरण की कॉपी बनाएं [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
+इंस्टेंस [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) की कॉपी बनाएं।
 
 **Parameters:**
 
@@ -59,12 +59,12 @@ url: /hi/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  clone() 
 ```
 
-ऑब्जेक्ट की प्रतिलिपि बनाएं।
+ऑब्जेक्ट की कॉपी बनाएं।
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | विकल्प क्लोन। |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | विकल्पों की क्लोन। |
 
 

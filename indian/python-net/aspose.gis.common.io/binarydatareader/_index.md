@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | base_stream | _io.BufferedRandom | r |  |
 | is_little_endian | bool | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [big_endian(input, leave_open)](#big_endian_input_leave_open_1) |    |
 | [create(byte_order, input, leave_open)](#create_byte_order_input_leave_open_2) |    |
@@ -49,7 +49,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| इनपुट | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -73,7 +73,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | byte_order | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder) |  |
-| input | _io.BufferedRandom |  |
+| इनपुट | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -96,7 +96,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| इनपुट | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -167,7 +167,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_int64() {#read_int64__8}
@@ -183,7 +183,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग |  |
+| long |  |
 
 
 ### Method: read_s_byte() {#read_s_byte__9}
@@ -215,7 +215,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatareader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| float |  |
+| फ़्लोट |  |
 
 
 ### Method: read_u_int16() {#read_u_int16__11}

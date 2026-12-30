@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common/boundingbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [BoundingBox()](#BoundingBox__1) | BoundingBox क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [BoundingBox()](#BoundingBox__1) | BoundingBox क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) | r |    |
 | has_m | bool | r |  |
@@ -41,10 +41,10 @@ url: /hi/python-net/aspose.gis.common/boundingbox/
 | z_max | double | r/w |  |
 | z_min | double | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | clear() |  |
-| [clone()](#clone__1) | वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है। |
+| [clone()](#clone__1) | वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है। |
 | grow(other, has_z, has_m) |  |
 | grow_m(m) |  |
 | grow_x(x) |  |
@@ -60,7 +60,7 @@ url: /hi/python-net/aspose.gis.common/boundingbox/
  BoundingBox() 
 ```
 
-BoundingBox क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
+BoundingBox क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Method: clone() {#clone__1}
 
@@ -69,7 +69,7 @@ BoundingBox क्लास का नया इंस्टेंस इनि�
  clone() 
 ```
 
-वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है।
+वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है।
 
 **Returns**
 

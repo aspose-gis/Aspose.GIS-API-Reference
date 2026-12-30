@@ -1,5 +1,5 @@
 ---
-title: "KmlIconStyle क्लास"
+title: "KmlIconStyle वर्ग"
 type: docs
 weight: 60
 url: /hi/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
@@ -16,18 +16,18 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [KmlIconStyle()](#KmlIconStyle__1) | KmlIconStyle क्लास का नया उदाहरण प्रारंभ करता है |
+| [KmlIconStyle()](#KmlIconStyle__1) | KmlIconStyle वर्ग की नई इंस्टेंस को प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | रंग | System.Drawing.Color | r/w | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | ग्राफिक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal. |
 | शीर्षक | double | r/w | दिशा (North, South, East, West), दशमलव डिग्री में। मान 0 (North) से 360 डिग्री तक होते हैं। डिफ़ॉल्ट मान '0' है। |
-| hot_spot | [KmlCoordinate](/psd/python-net/aspose.gis.formats.kml.styles/kmlcoordinate) | r/w | आइकन पर रेफ़रेंस पॉइंट की स्थिति निर्दिष्ट करता है जो Placemark में निर्दिष्ट बिंदु पर एंकर किया गया है।<br/>            डिफ़ॉल्ट मान <see langword=\"null\" /> है, जिसका अर्थ है कि HotSpot अनुपलब्ध है। |
+| hot_spot | [KmlCoordinate](/psd/python-net/aspose.gis.formats.kml.styles/kmlcoordinate) | r/w | आइकन पर रेफ़रेंस पॉइंट की स्थिति निर्दिष्ट करता है जो Placemark में निर्दिष्ट Point से जुड़ी होती है।<br/>            डिफ़ॉल्ट मान <see langword=\"null\" /> है, जिसका अर्थ है कि HotSpot अनुपलब्ध है। |
 | resource | [KmlIconResource](/psd/python-net/aspose.gis.formats.kml.styles/kmliconresource) | r/w | संसाधन स्थान निर्दिष्ट करता है। डिफ़ॉल्ट मान <see langword=\"null\" /> है, जिसका अर्थ है कि आइकन अनुपलब्ध है। |
-| स्केल | double | r/w | ग्राफिक तत्व पर लागू होने वाला स्केल फ़ैक्टर निर्दिष्ट करता है। डिफ़ॉल्ट मान '1' है। |
+| स्केल | double | r/w | ग्राफ़िक तत्व पर लागू होने वाले स्केल फ़ैक्टर को निर्दिष्ट करता है। डिफ़ॉल्ट मान '1' है। |
 
 
 ### Constructor: KmlIconStyle() {#KmlIconStyle__1}
@@ -37,5 +37,5 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
  KmlIconStyle() 
 ```
 
-KmlIconStyle क्लास का नया उदाहरण प्रारंभ करता है
+KmlIconStyle वर्ग की नई इंस्टेंस को प्रारंभ करता है
 

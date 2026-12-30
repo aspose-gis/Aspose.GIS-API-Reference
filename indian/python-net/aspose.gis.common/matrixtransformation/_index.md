@@ -14,25 +14,25 @@ url: /hi/python-net/aspose.gis.common/matrixtransformation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MatrixTransformation()](#MatrixTransformation__1) | MatrixTransformation क्लास का नया उदाहरण प्रारंभ करता है |
+| [MatrixTransformation()](#MatrixTransformation__1) | MatrixTransformation क्लास की नई इंस्टेंस को प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | dx | double | r/w |  |
 | dy | double | r/w |  |
-| is_editable | bool | r |  |
-| is_null | bool | r |  |
+| संपादन_योग्य | bool | r |  |
+| शून्य_है | bool | r |  |
 | m11 | double | r/w |  |
 | m12 | double | r/w |  |
 | m21 | double | r/w |  |
 | m22 | double | r/w |  |
 | रोटेशन | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [clone()](#clone__1) | वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है। |
+| [clone()](#clone__1) | वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है। |
 | lock_from_editing() |  |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |
@@ -50,7 +50,7 @@ url: /hi/python-net/aspose.gis.common/matrixtransformation/
  MatrixTransformation() 
 ```
 
-MatrixTransformation क्लास का नया उदाहरण प्रारंभ करता है
+MatrixTransformation क्लास की नई इंस्टेंस को प्रारंभ करता है
 
 ### Method: clone() {#clone__1}
 
@@ -59,7 +59,7 @@ MatrixTransformation क्लास का नया उदाहरण प्�
  clone() 
 ```
 
-वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है।
+वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है।
 
 **Returns**
 

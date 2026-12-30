@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.labeling/label/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Label क्लास का नया उदाहरण आरंभ करता है |
+| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Label क्लास का एक नया इंस्टेंस प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| प्राथमिकता | इंट | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
-| text | string | r |  |
+| text | स्ट्रिंग | r |  |
 
 
 ### Constructor: Label(text, style, positions, priority) {#Label_text_style_positions_priority_1}
@@ -33,14 +33,14 @@ url: /hi/python-net/aspose.gis.labeling/label/
  Label(text, style, positions, priority) 
 ```
 
-Label क्लास का नया उदाहरण आरंभ करता है
+Label क्लास का एक नया इंस्टेंस प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
 | positions | System.Collections.Generic.List<LabelPosition> |  |
-| प्राथमिकता | इंट |  |
+| priority | int |  |
 

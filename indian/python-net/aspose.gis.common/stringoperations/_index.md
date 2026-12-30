@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.common/stringoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [is_ascii(text)](#is_ascii_text_1) |    |
 | [matches(text, pattern, options)](#matches_text_pattern_options_2) |    |
@@ -33,7 +33,7 @@ url: /hi/python-net/aspose.gis.common/stringoperations/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 
@@ -55,8 +55,8 @@ url: /hi/python-net/aspose.gis.common/stringoperations/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
-| पैटर्न | string |  |
+| text | स्ट्रिंग |  |
+| पैटर्न | स्ट्रिंग |  |
 | options | [GlobOptions](/psd/python-net/aspose.gis.common/globoptions) |  |
 
 **Returns**

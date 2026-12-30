@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.epsg/projectionmethodentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | ProjectionMethodEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | ProjectionMethodEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | ProjectionMethodEntry क्लास का नया उदाहरण प्रारंभ करता है |
+| [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | ProjectionMethodEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| नाम | string | r |  |
+| नाम | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 
@@ -35,7 +35,7 @@ url: /hi/python-net/aspose.gis.epsg/projectionmethodentry/
  ProjectionMethodEntry() 
 ```
 
-ProjectionMethodEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+ProjectionMethodEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Constructor: ProjectionMethodEntry(name) {#ProjectionMethodEntry_name_2}
 
@@ -44,13 +44,13 @@ ProjectionMethodEntry क्लास का एक नया उदाहरण
  ProjectionMethodEntry(name) 
 ```
 
-ProjectionMethodEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+ProjectionMethodEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 
 ### Method: create(name)  [static] {#create_name_1}
 
@@ -65,7 +65,7 @@ ProjectionMethodEntry क्लास का एक नया उदाहरण
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 
 **Returns**
 

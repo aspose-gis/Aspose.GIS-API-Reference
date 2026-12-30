@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.painting/polylinesshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PolylinesShape()](#PolylinesShape__1) | PolylinesShape क्लास का एक नया उदाहरण आरंभ करता है |
+| [PolylinesShape()](#PolylinesShape__1) | PolylinesShape क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| पॉलीलाइन | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
+| polylines | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | add_polyline(coordinates) |  |
 | add_rectangle(rectangle) |  |
@@ -35,5 +35,5 @@ url: /hi/python-net/aspose.gis.painting/polylinesshape/
  PolylinesShape() 
 ```
 
-PolylinesShape क्लास का एक नया उदाहरण आरंभ करता है
+PolylinesShape क्लास का एक नया उदाहरण प्रारंभ करता है
 

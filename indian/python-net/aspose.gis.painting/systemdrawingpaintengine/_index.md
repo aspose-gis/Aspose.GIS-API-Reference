@@ -16,12 +16,12 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingpaintengine/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | close() |  |
 | draw_characters(text_path) |  |
@@ -50,7 +50,7 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingpaintengine/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 | text_font | System.Drawing.Font |  |
 
 **Returns**
@@ -73,7 +73,7 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingpaintengine/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 | text_font | System.Drawing.Font |  |
 
 **Returns**

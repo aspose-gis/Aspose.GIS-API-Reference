@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GraphicalCollection()](#GraphicalCollection__1) | GraphicalCollection क्लास का नया उदाहरण आरंभ करता है |
+| [GraphicalCollection()](#GraphicalCollection__1) | GraphicalCollection क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | तत्व | System.Collections.Generic.List<GraphicalObject> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
  GraphicalCollection() 
 ```
 
-GraphicalCollection क्लास का नया उदाहरण आरंभ करता है
+GraphicalCollection क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -52,6 +52,6 @@ GraphicalCollection क्लास का नया उदाहरण आर�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

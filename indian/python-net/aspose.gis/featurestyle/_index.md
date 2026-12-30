@@ -16,7 +16,7 @@ url: /hi/python-net/aspose.gis/featurestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | नल शैली का एक उदाहरण प्राप्त करता है। |
 

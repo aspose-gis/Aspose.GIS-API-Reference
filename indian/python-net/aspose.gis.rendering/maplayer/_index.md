@@ -14,8 +14,8 @@ url: /hi/python-net/aspose.gis.rendering/maplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| opacity | double | r/w | लेयर की अपारदर्शिता। |
+| अपारदर्शिता | double | r/w | लेयर की अपारदर्शिता। |
 
 

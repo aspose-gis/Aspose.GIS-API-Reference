@@ -16,21 +16,21 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | GdbCircularArcSegment क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate_is_interior | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| रेखा_है | bool | r/w |  |
+| छोटा_है | bool | r/w |  |
+| बिंदु_है | bool | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | इंट | r/w |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbCircularArcSegment() {#GdbCircularArcSegment__1}

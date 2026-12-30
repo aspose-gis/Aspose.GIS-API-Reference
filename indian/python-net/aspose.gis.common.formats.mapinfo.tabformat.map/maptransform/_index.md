@@ -1,5 +1,5 @@
 ---
-title: "MapTransform क्लास"
+title: "MapTransform वर्ग"
 type: docs
 weight: 70
 url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/
@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant)](#MapTransform_x_displacement_y_displacement_x_scale_y_scale_coordinates_origin_quadrant_1) | MapTransform क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant)](#MapTransform_x_displacement_y_displacement_x_scale_y_scale_coordinates_origin_quadrant_1) | MapTransform वर्ग का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | coordinates_origin_quadrant | [Quadrant](/psd/python-net/aspose.gis.common/quadrant) | r |    |
 | coordinates_origin_quadrant_byte | byte | r |  |
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 | y_displacement | double | r |  |
 | y_scale | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [apply(ix, iy)](#apply_ix_iy_1) |    |
 | to_int_coordinate(coordinate, n_x, n_y) |  |
@@ -40,7 +40,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
  MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant) 
 ```
 
-MapTransform क्लास का एक नया उदाहरण प्रारंभ करता है
+MapTransform वर्ग का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
@@ -65,8 +65,8 @@ MapTransform क्लास का एक नया उदाहरण प्�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| ix | इंट |  |
-| iy | इंट |  |
+| ix | int |  |
+| iy | int |  |
 
 **Returns**
 

@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GdbMultiPartShape()](#GdbMultiPartShape__1) | GdbMultiPartShape क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [GdbMultiPartShape()](#GdbMultiPartShape__1) | GdbMultiPartShape क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | curves | [GdbCurveSegment[]](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegment) | r/w |    |
@@ -28,7 +28,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 | has_m | bool | r |  |
 | has_z | bool | r |  |
 | m | double | r/w |  |
-| parts_sizes | इंट | r/w |  |
+| parts_sizes | int | r/w |  |
 | xy | [Coordinate[]](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | z | double | r/w |  |
 
@@ -40,5 +40,5 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
  GdbMultiPartShape() 
 ```
 
-GdbMultiPartShape क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
+GdbMultiPartShape क्लास का एक नया उदाहरण प्रारंभ करता है
 

@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | एक इंस्टेंस बनाएं [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [add_block(x, y, size_x, size_y, velocity)](#add_block_x_y_size_x_size_y_velocity_1) | सेल में ब्लॉक जोड़ें |
 | [add_road(start_point, end_point, velocity)](#add_road_start_point_end_point_velocity_2) | सेल में सड़क जोड़ें |
@@ -53,10 +53,10 @@ url: /hi/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| x | इंट | ब्लॉक का x |
-| y | इंट | ब्लॉक का y |
-| size_x | इंट | ब्लॉक का sizeX |
-| size_y | इंट | ब्लॉक का sizeY |
+| x | int | ब्लॉक का x |
+| y | int | ब्लॉक का y |
+| size_x | int | ब्लॉक का sizeX |
+| size_y | int | ब्लॉक का sizeY |
 | वेग | double | ब्लॉक का वेग |
 
 ### Method: add_road(start_point, end_point, velocity) {#add_road_start_point_end_point_velocity_2}
@@ -72,8 +72,8 @@ url: /hi/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | शुरूआती बिंदु. |
-| end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | अंत बिंदु. |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | शुरूआती बिंदु। |
+| end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | अंत बिंदु। |
 | वेग | double | वेग। |
 
 ### Method: find_the_way(start_point, goal_point, radius) {#find_the_way_start_point_goal_point_radius_3}
@@ -91,7 +91,7 @@ url: /hi/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 | :- | :- | :- |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | शुरूआती बिंदु |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | लक्ष्य बिंदु |
-| त्रिज्या | double | खोजने के लिए त्रिज्या |
+| त्रिज्या | double | खोज के लिए त्रिज्या |
 
 **Returns**
 

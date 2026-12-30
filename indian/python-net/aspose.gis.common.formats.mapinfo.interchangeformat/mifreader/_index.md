@@ -16,19 +16,19 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MifReader(path)](#MifReader_path_1) | MifReader क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [MifReader(path)](#MifReader_path_2) | MifReader क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [MifReader(path)](#MifReader_path_1) | MifReader क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [MifReader(path)](#MifReader_path_2) | MifReader क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | charset_encoding | System.Text.Encoding | r |  |
-| कॉलम | System.Collections.Generic.IReadOnlyList<Column> | r |  |
+| स्तंभ | System.Collections.Generic.IReadOnlyList<Column> | r |  |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| delimiter | चर | r |  |
-| संस्करण | इंट | r |  |
+| डिलिमिटर | char | r |  |
+| संस्करण | int | r |  |
 
 
 ### Constructor: MifReader(path) {#MifReader_path_1}
@@ -38,13 +38,13 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
  MifReader(path) 
 ```
 
-MifReader क्लास का एक नया उदाहरण प्रारंभ करता है
+MifReader क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 ### Constructor: MifReader(path) {#MifReader_path_2}
 
@@ -53,7 +53,7 @@ MifReader क्लास का एक नया उदाहरण प्र�
  MifReader(path) 
 ```
 
-MifReader क्लास का एक नया उदाहरण प्रारंभ करता है
+MifReader क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 

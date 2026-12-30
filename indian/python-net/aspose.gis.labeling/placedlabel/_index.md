@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.labeling/placedlabel/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | PlacedLabel क्लास का नया उदाहरण आरंभ करता है |
+| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | PlacedLabel क्लास का एक नया इंस्टेंस प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) | r |    |
 | position | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) | r |    |
@@ -31,12 +31,12 @@ url: /hi/python-net/aspose.gis.labeling/placedlabel/
  PlacedLabel(label, position_index) 
 ```
 
-PlacedLabel क्लास का नया उदाहरण आरंभ करता है
+PlacedLabel क्लास का एक नया इंस्टेंस प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) |  |
-| position_index | इंट |  |
+| position_index | int |  |
 

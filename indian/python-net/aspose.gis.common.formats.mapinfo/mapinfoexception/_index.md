@@ -14,10 +14,10 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapInfoException()](#MapInfoException__1) | MapInfoException क्लास का एक नया उदाहरण आरंभ करता है |
-| [MapInfoException(message)](#MapInfoException_message_2) | MapInfoException क्लास का एक नया उदाहरण आरंभ करता है |
+| [MapInfoException()](#MapInfoException__1) | MapInfoException क्लास का एक नया इंस्टेंस प्रारंभ करता है |
+| [MapInfoException(message)](#MapInfoException_message_2) | MapInfoException क्लास का एक नया इंस्टेंस प्रारंभ करता है |
 
 
 ### Constructor: MapInfoException() {#MapInfoException__1}
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
  MapInfoException() 
 ```
 
-MapInfoException क्लास का एक नया उदाहरण आरंभ करता है
+MapInfoException क्लास का एक नया इंस्टेंस प्रारंभ करता है
 
 ### Constructor: MapInfoException(message) {#MapInfoException_message_2}
 
@@ -36,11 +36,11 @@ MapInfoException क्लास का एक नया उदाहरण आ�
  MapInfoException(message) 
 ```
 
-MapInfoException क्लास का एक नया उदाहरण आरंभ करता है
+MapInfoException क्लास का एक नया इंस्टेंस प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| संदेश | string |  |
+| संदेश | स्ट्रिंग |  |
 

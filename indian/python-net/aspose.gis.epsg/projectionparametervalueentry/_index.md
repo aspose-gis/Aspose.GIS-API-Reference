@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.epsg/projectionparametervalueentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | ProjectionParameterValueEntry क्लास का नया उदाहरण प्रारंभ करता है |
 | [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | ProjectionParameterValueEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| parameter_code | इंट | r |  |
+| parameter_code | int | r |  |
 | मान | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(parameter_code, value)](#create_parameter_code_value_1) |    |
 
@@ -51,7 +51,7 @@ ProjectionParameterValueEntry क्लास का नया उदाहर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| parameter_code | इंट |  |
+| parameter_code | int |  |
 | मान | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
@@ -67,7 +67,7 @@ ProjectionParameterValueEntry क्लास का नया उदाहर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| parameter_code | इंट |  |
+| parameter_code | int |  |
 | मान | double |  |
 
 **Returns**

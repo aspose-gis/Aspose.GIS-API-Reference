@@ -14,36 +14,36 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapHeader()](#MapHeader__1) | MapHeader क्लास का नया उदाहरण प्रारंभ करता है |
+| [MapHeader()](#MapHeader__1) | MapHeader क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | block_size | short | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| brushes_count | इंट | r/w |  |
+| brushes_count | int | r/w |  |
 | coordinate_precision | byte | r/w |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
 | coordinate_system_to_distance_units | double | r/w |  |
 | distance_units_code | byte | r/w |  |
 | first_block_size | short | r |  |
-| first_garbage_block_position | इंट | r/w |  |
-| first_index_block_position | इंट | r/w |  |
-| first_tool_block_position | इंट | r/w |  |
-| fonts_count | इंट | r/w |  |
-| lines_count | इंट | r/w |  |
+| first_garbage_block_position | int | r/w |  |
+| first_index_block_position | int | r/w |  |
+| first_tool_block_position | int | r/w |  |
+| fonts_count | int | r/w |  |
+| lines_count | int | r/w |  |
 | map_file_version | short | r/w |  |
-| maximal_coordinates_buffer_size | इंट | r/w |  |
+| maximal_coordinates_buffer_size | int | r/w |  |
 | maximal_spatial_index_depth | byte | r/w |  |
 | objects_length_array_id | byte | r/w |  |
-| pens_count | इंट | r/w |  |
-| points_count | इंट | r/w |  |
+| pens_count | int | r/w |  |
+| points_count | int | r/w |  |
 | reflect_x_axis_coordinate | byte | r/w |  |
-| regions_count | इंट | r/w |  |
-| प्रतीकों_की_संख्या | इंट | r/w |  |
-| पाठ_की_संख्या | इंट | r/w |  |
-| टूल_ब्लॉक्स_की_संख्या | इंट | r/w |  |
+| regions_count | int | r/w |  |
+| symbols_count | int | r/w |  |
+| texts_count | int | r/w |  |
+| tool_blocks_count | int | r/w |  |
 | transform | [MapTransform](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform) | r/w |    |
 
 
@@ -54,5 +54,5 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
  MapHeader() 
 ```
 
-MapHeader क्लास का नया उदाहरण प्रारंभ करता है
+MapHeader क्लास का एक नया उदाहरण आरंभ करता है
 

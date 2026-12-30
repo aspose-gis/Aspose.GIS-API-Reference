@@ -14,19 +14,19 @@ url: /hi/python-net/aspose.gis.spatialreferencing/identifier/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | नया उदाहरण बनाएं। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | authority_name | string | r | एक प्राधिकरण का नाम, जिसने एक [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) प्रदान किया। |
-| authority_unique_identifier | string | r | एक अनूठा तरीका जिससे एक वस्तु को [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) के भीतर दर्शाया जा सकता है। |
+| authority_unique_identifier | string | r | एक अनोखा तरीका जिससे किसी वस्तु को एक [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) के भीतर दर्शाया जा सकता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [epsg(epsg_code)](#epsg_epsg_code_1) | एक नया Identifier बनाता है जो कोड <paramref name="epsgCode" /> के साथ EPSG पहचानकर्ता को दर्शाता है। |
-| [get_epsg_code()](#get_epsg_code__2) | यदि यह वस्तु एक मान्य EPSG पहचानकर्ता को दर्शाती है (उदा. - प्राधिकरण नाम "EPSG" है और प्राधिकरण का अद्वितीय पहचानकर्ता पूर्णांक है) -<br/>            इसे लौटाएँ। अन्यथा - -1 लौटाएँ। |
+| [get_epsg_code()](#get_epsg_code__2) | यदि यह वस्तु एक वैध EPSG पहचानकर्ता का प्रतिनिधित्व करती है (उदा. - प्राधिकरण नाम "EPSG" है और प्राधिकरण का अद्वितीय पहचानकर्ता पूर्णांक है) -<br/>            इसे लौटाएँ। अन्यथा - -1 लौटाएँ। |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -58,13 +58,13 @@ url: /hi/python-net/aspose.gis.spatialreferencing/identifier/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| epsg_code | इंट | Epsg कोड। |
+| epsg_code | int | EPSG कोड। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | नया पहचानकर्ता [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" और [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" /> के साथ।<br/> यदि <paramref name=\"epsgCode\" /> 0 से कम है - <see langword=\"null\" /> लौटाएँ; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | नया पहचानकर्ता जिसमें [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" और [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" /> है।<br/>            यदि <paramref name="epsgCode" /> 0 से कम है - <see langword="null" /> लौटाएँ; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,12 +74,12 @@ url: /hi/python-net/aspose.gis.spatialreferencing/identifier/
  get_epsg_code() 
 ```
 
-यदि यह वस्तु एक मान्य EPSG पहचानकर्ता को दर्शाती है (उदा. - प्राधिकरण नाम "EPSG" है और प्राधिकरण का अद्वितीय पहचानकर्ता पूर्णांक है) -<br/>            इसे लौटाएँ। अन्यथा - -1 लौटाएँ।
+यदि यह वस्तु एक वैध EPSG पहचानकर्ता का प्रतिनिधित्व करती है (उदा. - प्राधिकरण नाम "EPSG" है और प्राधिकरण का अद्वितीय पहचानकर्ता पूर्णांक है) -<br/>            इसे लौटाएँ। अन्यथा - -1 लौटाएँ।
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट | इस वस्तु द्वारा दर्शाया गया EPSG पहचानकर्ता। यदि यह वस्तु EPSG पहचानकर्ता का प्रतिनिधित्व नहीं करती - -1 लौटाएँ। |
+| int | इस वस्तु द्वारा दर्शाया गया EPSG पहचानकर्ता। यदि यह वस्तु EPSG पहचानकर्ता का प्रतिनिधित्व नहीं करती है - -1 लौटाएँ। |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "Rule क्लास"
+title: "रूल क्लास"
 type: docs
 weight: 90
 url: /hi/python-net/aspose.gis.rendering.symbolizers/rule/
@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/rule/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| is_else_rule | bool | r | एक मान प्राप्त करता है जो दर्शाता है कि यह नियम "else-rule" है या नहीं। |
-| is_filter_rule | bool | r | एक मान प्राप्त करता है जो दर्शाता है कि यह नियम "filter-rule" है या नहीं। |
+| is_else_rule | bool | r | यह मान प्राप्त करता है जो दर्शाता है कि यह नियम "else-rule" है या नहीं। |
+| is_filter_rule | bool | r | यह मान प्राप्त करता है जो दर्शाता है कि यह नियम "filter-rule" है या नहीं। |
 | symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | फ़ीचर पर लागू करने के लिए सिम्बोलाइज़र। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | एक नया नियम बनाता है जो फ़ीचर पर सिम्बोलाइज़र लागू करता है जब भी वह किसी फ़िल्टर नियम से मेल नहीं खाता। |
 
@@ -44,6 +44,6 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/rule/
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | नया Rule ऑब्जेक्ट। |
+| [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | नया नियम ऑब्जेक्ट। |
 
 

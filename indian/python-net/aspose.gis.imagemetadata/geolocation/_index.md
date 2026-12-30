@@ -14,9 +14,9 @@ url: /hi/python-net/aspose.gis.imagemetadata/geolocation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| अक्षांश | double | r | GeoLocation की अक्षांश |
-| देशांतर | double | r | GeoLocation की देशांतर |
+| अक्षांश | double | r | Latitude का GeoLocation |
+| देशांतर | double | r | Longitude का GeoLocation |
 
 

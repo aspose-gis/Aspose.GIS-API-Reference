@@ -14,10 +14,10 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [DBaseException()](#DBaseException__1) | DBaseException क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [DBaseException(message)](#DBaseException_message_2) | DBaseException क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [DBaseException()](#DBaseException__1) | DBaseException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [DBaseException(message)](#DBaseException_message_2) | DBaseException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 
 
 ### Constructor: DBaseException() {#DBaseException__1}
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException() 
 ```
 
-DBaseException क्लास का एक नया उदाहरण प्रारंभ करता है
+DBaseException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 ### Constructor: DBaseException(message) {#DBaseException_message_2}
 
@@ -36,11 +36,11 @@ DBaseException क्लास का एक नया उदाहरण प्
  DBaseException(message) 
 ```
 
-DBaseException क्लास का एक नया उदाहरण प्रारंभ करता है
+DBaseException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| संदेश | string |  |
+| संदेश | स्ट्रिंग |  |
 

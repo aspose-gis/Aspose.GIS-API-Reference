@@ -16,13 +16,13 @@ url: /hi/python-net/aspose.gis.imagemetadata/imageformat/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| BMP | Bmp इमेज फ़ॉर्मेट |
-| EMF | Emf इमेज फ़ॉर्मेट |
-| EXIF | Exif इमेज फ़ॉर्मेट |
-| GIF | Gif इमेज फ़ॉर्मेट |
-| ICON | Icon इमेज फ़ॉर्मेट |
-| JPEG | Jpeg इमेज फ़ॉर्मेट |
-| MEMORY_BMP | MemoryBmp छवि फ़ॉर्मेट |
-| PNG | Png छवि फ़ॉर्मेट |
-| TIFF | Tiff छवि फ़ॉर्मेट |
-| WMF | Wmf छवि फ़ॉर्मेट |
+| BMP | Bmp छवि प्रारूप |
+| EMF | Emf छवि प्रारूप |
+| EXIF | Exif छवि प्रारूप |
+| GIF | Gif छवि प्रारूप |
+| ICON | Icon छवि प्रारूप |
+| JPEG | Jpeg छवि प्रारूप |
+| MEMORY_BMP | MemoryBmp छवि प्रारूप |
+| PNG | Png छवि प्रारूप |
+| TIFF | Tiff छवि प्रारूप |
+| WMF | Wmf छवि प्रारूप |

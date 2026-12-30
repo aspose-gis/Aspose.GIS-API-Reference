@@ -16,17 +16,17 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MultiPoint()](#MultiPoint__1) | MultiPoint क्लास का नया उदाहरण आरंभ करता है |
+| [MultiPoint()](#MultiPoint__1) | MultiPoint क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | निर्देशांक | System.Collections.Generic.List<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | प्रतीक | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -38,7 +38,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
  MultiPoint() 
 ```
 
-MultiPoint क्लास का नया उदाहरण आरंभ करता है
+MultiPoint क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -53,6 +53,6 @@ MultiPoint क्लास का नया उदाहरण आरंभ क�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

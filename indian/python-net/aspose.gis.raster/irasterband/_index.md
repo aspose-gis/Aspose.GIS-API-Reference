@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.raster/irasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | प्रत्येक सेल में संग्रहीत मानों का प्रकार प्राप्त करता है। |
 

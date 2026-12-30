@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis/license/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [License()](#License__1) | इस क्लास की नई इंस्टेंस को प्रारंभ करता है। |
+| [License()](#License__1) | इस क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | set_license(license_name) |  |
-| [set_license(stream)](#set_license_stream_1) | घटक को लाइसेंस करता है। |
+| [set_license(stream)](#set_license_stream_1) | घटक को लाइसेंस देता है। |
 
 
 ### Constructor: License() {#License__1}
@@ -31,7 +31,7 @@ url: /hi/python-net/aspose.gis/license/
  License() 
 ```
 
-इस क्लास की नई इंस्टेंस को प्रारंभ करता है।
+इस क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है।
 
 ### Method: set_license(stream) {#set_license_stream_1}
 
@@ -40,11 +40,11 @@ url: /hi/python-net/aspose.gis/license/
  set_license(stream) 
 ```
 
-घटक को लाइसेंस करता है।
+घटक को लाइसेंस देता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| स्ट्रीम | _io.BufferedRandom | एक स्ट्रीम जिसमें लाइसेंस शामिल है। |
+| stream | _io.BufferedRandom | एक स्ट्रीम जिसमें लाइसेंस शामिल है। |
 

@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.epsg/primemeridianentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | PrimeMeridianEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | PrimeMeridianEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | PrimeMeridianEntry क्लास का नया उदाहरण प्रारंभ करता है |
+| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | PrimeMeridianEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | longitude_in_degrees | double | r |  |
-| नाम | string | r |  |
+| नाम | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, longitude_in_degrees)](#create_name_longitude_in_degrees_1) |    |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.epsg/primemeridianentry/
  PrimeMeridianEntry() 
 ```
 
-PrimeMeridianEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+PrimeMeridianEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Constructor: PrimeMeridianEntry(name, longitude_in_degrees) {#PrimeMeridianEntry_name_longitude_in_degrees_2}
 
@@ -45,13 +45,13 @@ PrimeMeridianEntry क्लास का एक नया उदाहरण �
  PrimeMeridianEntry(name, longitude_in_degrees) 
 ```
 
-PrimeMeridianEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+PrimeMeridianEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 | longitude_in_degrees | double |  |
 
 ### Method: create(name, longitude_in_degrees)  [static] {#create_name_longitude_in_degrees_1}
@@ -67,7 +67,7 @@ PrimeMeridianEntry क्लास का एक नया उदाहरण �
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 | longitude_in_degrees | double |  |
 
 **Returns**

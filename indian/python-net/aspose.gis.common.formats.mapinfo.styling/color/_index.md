@@ -1,5 +1,5 @@
 ---
-title: "Color क्लास"
+title: "कलर क्लास"
 type: docs
 weight: 20
 url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/color/
@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Color()](#Color__1) | Color क्लास का नया उदाहरण प्रारंभ करता है |
-| [Color(r, g, b)](#Color_r_g_b_2) | Color क्लास का नया उदाहरण प्रारंभ करता है |
+| [Color()](#Color__1) | Color क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
+| [Color(r, g, b)](#Color_r_g_b_2) | Color क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | नीला | byte | r |  |
 | हरा | byte | r |  |
@@ -33,7 +33,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color() 
 ```
 
-Color क्लास का नया उदाहरण प्रारंभ करता है
+Color क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Constructor: Color(r, g, b) {#Color_r_g_b_2}
 
@@ -42,7 +42,7 @@ Color क्लास का नया उदाहरण प्रारंभ 
  Color(r, g, b) 
 ```
 
-Color क्लास का नया उदाहरण प्रारंभ करता है
+Color क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 

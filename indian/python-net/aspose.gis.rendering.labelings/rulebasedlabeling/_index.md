@@ -16,18 +16,18 @@ url: /hi/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RuleBasedLabeling()](#RuleBasedLabeling__1) | RuleBasedLabeling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
+| [RuleBasedLabeling()](#RuleBasedLabeling__1) | RuleBasedLabeling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | एक इंस्टेंस प्राप्त करता है [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | एक इंस्टेंस प्राप्त करता है [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) का। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | एक नियम जोड़ता है। |
-| [add_else_rule(labeling)](#add_else_rule_labeling_2) | एक लेबलिंग जोड़ता है जो उन फीचर्स पर लागू होगी जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते। |
+| [add_else_rule(labeling)](#add_else_rule_labeling_2) | ऐसे लेबलिंग को जोड़ता है जो उन फीचर्स पर लागू होगा जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते। |
 
 
 ### Constructor: RuleBasedLabeling() {#RuleBasedLabeling__1}
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  RuleBasedLabeling() 
 ```
 
-RuleBasedLabeling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
+RuleBasedLabeling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -61,7 +61,7 @@ RuleBasedLabeling क्लास का नया इंस्टेंस इ�
  add_else_rule(labeling) 
 ```
 
-एक लेबलिंग जोड़ता है जो उन फीचर्स पर लागू होगी जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते।
+ऐसे लेबलिंग को जोड़ता है जो उन फीचर्स पर लागू होगा जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते।
 
 **Parameters:**
 

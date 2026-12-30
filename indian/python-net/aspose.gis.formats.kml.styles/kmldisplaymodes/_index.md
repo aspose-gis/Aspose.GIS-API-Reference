@@ -1,11 +1,11 @@
 ---
-title: "KmlDisplayModes एन्यूमरेशन"
+title: "KmlDisplayModes Enumeration"
 type: docs
 weight: 130
 url: /hi/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 
-नियंत्रित करता है कि तत्व प्रदर्शित है या छिपा है।
+नियंत्रित करता है कि तत्व प्रदर्शित हो या छिपा हो।
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 

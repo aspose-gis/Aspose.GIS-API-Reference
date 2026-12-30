@@ -1,5 +1,5 @@
 ---
-title: "RasterRect वर्ग"
+title: "RasterRect क्लास"
 type: docs
 weight: 80
 url: /hi/python-net/aspose.gis.raster/rasterrect/
@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.raster/rasterrect/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RasterRect(x, y, width, height)](#RasterRect_x_y_width_height_1) | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) का एक उदाहरण बनाएँ। |
+| [RasterRect(x, y, width, height)](#RasterRect_x_y_width_height_1) | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) का एक इंस्टेंस बनाएँ। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| ऊँचाई | इंट | r | ऊँचाई (पंक्तियों की संख्या) प्राप्त करता है। |
-| width | इंट | r | चौड़ाई (स्तंभों की संख्या) प्राप्त करता है। |
-| x | इंट | r | प्रारंभिक स्तंभ (x-निर्देशांक) प्राप्त करता है। |
-| y | इंट | r | प्रारंभिक पंक्ति (y-निर्देशांक) प्राप्त करता है। |
+| ऊँचाई | int | r | ऊँचाई (पंक्तियों की संख्या) प्राप्त करता है। |
+| width | int | r | चौड़ाई (स्तंभों की संख्या) प्राप्त करता है। |
+| x | int | r | प्रारंभिक स्तंभ (x-निर्देशांक) प्राप्त करता है। |
+| y | int | r | प्रारंभिक पंक्ति (y-निर्देशांक) प्राप्त करता है। |
 
 
 ### Constructor: RasterRect(x, y, width, height) {#RasterRect_x_y_width_height_1}
@@ -33,14 +33,14 @@ url: /hi/python-net/aspose.gis.raster/rasterrect/
  RasterRect(x, y, width, height) 
 ```
 
-[RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) का एक उदाहरण बनाएँ।
+[RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) का एक इंस्टेंस बनाएँ।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| x | इंट | ऊपरी-बाएँ कोने (प्रारंभिक स्तंभ) का x-निर्देशांक। क्रमांक 0 से शुरू होता है। |
-| y | इंट | ऊपरी-बाएँ कोने (प्रारंभिक पंक्ति) का y-निर्देशांक। क्रमांक 0 से शुरू होता है। |
-| width | इंट | चौड़ाई (स्तंभ संख्या) के लिए मान। |
-| ऊँचाई | इंट | ऊँचाई (पंक्ति संख्या) के लिए मान। |
+| x | int | ऊपरी-बाएँ कोने (प्रारंभिक स्तंभ) का x-निर्देशांक। क्रमांकन 0 से शुरू होता है। |
+| y | int | ऊपरी-बाएँ कोने (प्रारंभिक पंक्ति) का y-निर्देशांक। क्रमांकन 0 से शुरू होता है। |
+| width | int | चौड़ाई (स्तंभों की संख्या) के लिए मान। |
+| ऊँचाई | int | ऊँचाई (पंक्तियों की संख्या) के लिए मान। |
 

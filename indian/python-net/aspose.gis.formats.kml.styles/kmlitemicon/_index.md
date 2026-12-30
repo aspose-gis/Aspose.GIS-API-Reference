@@ -1,5 +1,5 @@
 ---
-title: "KmlItemIcon क्लास"
+title: "KmlItemIcon वर्ग"
 type: docs
 weight: 70
 url: /hi/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [KmlItemIcon()](#KmlItemIcon__1) | KmlItemIcon क्लास का नया उदाहरण प्रारंभ करता है |
+| [KmlItemIcon()](#KmlItemIcon__1) | KmlItemIcon वर्ग की नई इंस्टेंस को प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| href | string | r/w | संसाधन स्थान को URL के रूप में निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान <see langword=\"null\" /> है, जिसका अर्थ है कि href नहीं है। |
-| state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | NetworkLink या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/) है। |
-| sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | NetworkLink या फ़ोल्डर की अतिरिक्त स्थिति निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/) है। |
+| href | स्ट्रिंग | r/w | संसाधन स्थान को URL के रूप में निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान <see langword=\"null\" /> है, जिसका अर्थ है कि href नहीं है। |
+| state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | NetworkLink या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान है [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
+| sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | NetworkLink या फ़ोल्डर की अतिरिक्त स्थिति निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान है [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 
 
 ### Constructor: KmlItemIcon() {#KmlItemIcon__1}
@@ -32,5 +32,5 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
  KmlItemIcon() 
 ```
 
-KmlItemIcon क्लास का नया उदाहरण प्रारंभ करता है
+KmlItemIcon वर्ग की नई इंस्टेंस को प्रारंभ करता है
 

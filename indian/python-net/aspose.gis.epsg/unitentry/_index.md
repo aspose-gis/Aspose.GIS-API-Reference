@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.epsg/unitentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [UnitEntry()](#UnitEntry__1) | UnitEntry क्लास का नया उदाहरण आरंभ करता है |
-| [UnitEntry(name, factor)](#UnitEntry_name_factor_2) | UnitEntry क्लास का नया उदाहरण आरंभ करता है |
+| [UnitEntry()](#UnitEntry__1) | UnitEntry क्लास का नया उदाहरण प्रारंभ करता है |
+| [UnitEntry(name, factor)](#UnitEntry_name_factor_2) | UnitEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | कारक | double | r |  |
-| नाम | string | r |  |
+| नाम | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, factor)](#create_name_factor_1) |    |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.epsg/unitentry/
  UnitEntry() 
 ```
 
-UnitEntry क्लास का नया उदाहरण आरंभ करता है
+UnitEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Constructor: UnitEntry(name, factor) {#UnitEntry_name_factor_2}
 
@@ -45,13 +45,13 @@ UnitEntry क्लास का नया उदाहरण आरंभ क�
  UnitEntry(name, factor) 
 ```
 
-UnitEntry क्लास का नया उदाहरण आरंभ करता है
+UnitEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 | कारक | double |  |
 
 ### Method: create(name, factor)  [static] {#create_name_factor_1}
@@ -67,7 +67,7 @@ UnitEntry क्लास का नया उदाहरण आरंभ क�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 | कारक | double |  |
 
 **Returns**

@@ -16,13 +16,13 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | GdbShapeFieldDescription क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| उपनाम | string | r/w |  |
+| उपनाम | स्ट्रिंग | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
 | default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
@@ -32,9 +32,9 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 | m_origin | double | r/w |  |
 | m_scale | double | r/w |  |
 | m_tolerance | double | r/w |  |
-| नाम | string | r/w |  |
-| srs_wkt | string | r/w |  |
-| unknown_srs_string [स्थैतिक] | string | r |  |
+| नाम | स्ट्रिंग | r/w |  |
+| srs_wkt | स्ट्रिंग | r/w |  |
+| unknown_srs_string [static] | स्ट्रिंग | r |  |
 | width | uint | r/w |  |
 | x_origin | double | r/w |  |
 | xy_scale | double | r/w |  |

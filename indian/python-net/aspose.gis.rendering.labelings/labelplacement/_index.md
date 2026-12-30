@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.rendering.labelings/labelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clone()](#clone__1) | इस उदाहरण की प्रतिलिपि बनाता है। |
 

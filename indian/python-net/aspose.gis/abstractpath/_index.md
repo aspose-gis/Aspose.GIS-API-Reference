@@ -14,24 +14,24 @@ url: /hi/python-net/aspose.gis/abstractpath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| स्थान | string | r | इस <c>AbstractPath</c> के स्थान की स्ट्रिंग प्रतिनिधित्व प्राप्त करता है। |
-| separator | char | r | डायरेक्टरी स्तरों को अलग करने के लिए उपयोग किए जाने वाले विभाजक अक्षर को प्राप्त करता है [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) स्ट्रिंग। |
+| location | स्ट्रिंग | r | इस <c>AbstractPath</c> के स्थान का स्ट्रिंग प्रतिनिधित्व प्राप्त करता है। |
+| separator | char | r | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) स्ट्रिंग के डायरेक्टरी लेवल को अलग करने के लिए उपयोग किए जाने वाले सेपरेटर कैरेक्टर को प्राप्त करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [combine(location)](#combine_location_1) | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) को निर्दिष्ट पाथ घटकों के साथ संयोजित करता है। |
-| delete() | इस पाथ द्वारा इंगित फ़ाइल को हटाता है। |
-| [from_local_path(path)](#from_local_path_path_2) | एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाता है जो स्थानीय फ़ाइल सिस्टम पर एक स्थान को दर्शाता है। |
+| [combine(location)](#combine_location_1) | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) को निर्दिष्ट पथ घटकों के साथ मिलाता है। |
+| delete() | इस पथ द्वारा इंगित फ़ाइल को हटाता है। |
+| [from_local_path(path)](#from_local_path_path_2) | स्थानीय फ़ाइल प्रणाली पर एक स्थान का प्रतिनिधित्व करने वाला एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाता है। |
 | [from_stream(stream)](#from_stream_stream_3) | एक स्ट्रीम से एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाता है। |
 | [get_extension()](#get_extension__4) | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का एक्सटेंशन लौटाता है। |
 | [get_file_name()](#get_file_name__5) | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का फ़ाइल नाम और एक्सटेंशन लौटाता है। |
-| [get_file_name_without_extension()](#get_file_name_without_extension__6) | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का फ़ाइल नाम एक्सटेंशन के बिना लौटाता है। |
-| [is_file()](#is_file__7) | एक मान प्राप्त करता है जो दर्शाता है कि यह पाथ किसी मौजूदा फ़ाइल की ओर इशारा करता है जिसे पढ़ने के लिए खोला जा सकता है। |
-| [list_directory()](#list_directory__8) | यदि यह एक डायरेक्टरी है, तो इस <c>AbstractPath</c> के अंदर स्थित पाथ लौटाता है। |
+| [get_file_name_without_extension()](#get_file_name_without_extension__6) | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का फ़ाइल नाम, बिना एक्सटेंशन के, लौटाता है। |
+| [is_file()](#is_file__7) | एक मान प्राप्त करता है जो दर्शाता है कि क्या यह पथ किसी मौजूदा फ़ाइल की ओर संकेत करता है जिसे पढ़ने के लिए खोला जा सकता है। |
+| [list_directory()](#list_directory__8) | यदि यह एक निर्देशिका है, तो इस <c>AbstractPath</c> के अंदर स्थित पथों को लौटाता है। |
 | [open(access)](#open_access_9) | इस <c>AbstractPath</c> को फ़ाइल के रूप में खोलता है। |
-| [with_extension(new_extension)](#with_extension_new_extension_10) | निर्दिष्ट मान में फ़ाइल एक्सटेंशन बदलकर एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) लौटाता है। |
+| [with_extension(new_extension)](#with_extension_new_extension_10) | फ़ाइल एक्सटेंशन को निर्दिष्ट मान में बदलकर एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) लौटाता है। |
 
 
 ### Method: combine(location) {#combine_location_1}
@@ -41,7 +41,7 @@ url: /hi/python-net/aspose.gis/abstractpath/
  combine(location) 
 ```
 
-इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) को निर्दिष्ट पाथ घटकों के साथ संयोजित करता है।
+इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) को निर्दिष्ट पथ घटकों के साथ मिलाता है।
 
 **Parameters:**
 
@@ -53,7 +53,7 @@ url: /hi/python-net/aspose.gis/abstractpath/
 
 | प्रकार | विवरण |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) जो एक [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) की ओर इंगित करता है, जो इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) और<br/>            तर्क के स्थानों के संयोजन से बना है। |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) जो एक [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) की ओर संकेत करता है, जो इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) के स्थानों और<br/>            तर्क के संयोजन से बना है। |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -63,19 +63,19 @@ url: /hi/python-net/aspose.gis/abstractpath/
  from_local_path(path) 
 ```
 
-एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाता है जो स्थानीय फ़ाइल सिस्टम पर एक स्थान को दर्शाता है।
+स्थानीय फ़ाइल प्रणाली पर एक स्थान का प्रतिनिधित्व करने वाला एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | स्थानीय फ़ाइल प्रणाली पर एक पथ, जैसे <c>"C:\\file.shp"</c> या <c>"D:\\directory\\"</c>। |
+| पथ | स्ट्रिंग | स्थानीय फ़ाइल प्रणाली पर एक पथ, जैसे <c>"C:\\file.shp"</c> या <c>"D:\\directory\\"</c>। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | <paramref name="path" /> द्वारा परिभाषित स्थान को दर्शाने वाला एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)। |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | <paramref name="path" /> द्वारा परिभाषित स्थान का प्रतिनिधित्व करने वाला एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)। |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -91,7 +91,7 @@ url: /hi/python-net/aspose.gis/abstractpath/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | एक स्ट्रीम जिससे एक [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाया जा सके। <c>Aspose.GIS</c> स्ट्रीम को नष्ट नहीं करता। |
+| stream | _io.BufferedRandom | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) बनाने के लिए एक स्ट्रीम। <c>Aspose.GIS</c> स्ट्रीम को नष्ट नहीं करता है। |
 
 **Returns**
 
@@ -113,7 +113,7 @@ url: /hi/python-net/aspose.gis/abstractpath/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का विस्तार ("." सहित) या<br/>            यदि [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) में कोई विस्तार नहीं है तो एक खाली स्ट्रिंग। |
+| string | इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (समेत अवधि ".") या<br/>            यदि [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) में कोई एक्सटेंशन नहीं है तो खाली स्ट्रिंग। |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -129,7 +129,7 @@ url: /hi/python-net/aspose.gis/abstractpath/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) में अंतिम [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) अक्षर के बाद के अक्षर। यदि<br/>            अंतिम अक्षर [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) है, तो एक खाली स्ट्रिंग लौटाई जाती है। यदि [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) में कोई<br/>            [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) अक्षर नहीं है, तो स्वयं [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) लौटाया जाता है। |
+| string | अंतिम [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) अक्षर के बाद के अक्षर [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) में। यदि<br/>            अंतिम अक्षर [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) है, तो खाली स्ट्रिंग लौटाई जाती है। यदि कोई<br/>            [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) अक्षर [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) में नहीं है, तो [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) स्वयं लौटाया जाता है। |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -139,13 +139,13 @@ url: /hi/python-net/aspose.gis/abstractpath/
  get_file_name_without_extension() 
 ```
 
-इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का फ़ाइल नाम एक्सटेंशन के बिना लौटाता है।
+इस [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) का फ़ाइल नाम, बिना एक्सटेंशन के, लौटाता है।
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) द्वारा लौटाई गई स्ट्रिंग, अंतिम बिंदु और उसके बाद के सभी अक्षरों को हटाकर। |
+| string | [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) द्वारा लौटाई गई स्ट्रिंग, अंतिम अवधि और उसके बाद के सभी अक्षरों को हटाकर। |
 
 
 ### Method: is_file() {#is_file__7}
@@ -155,13 +155,13 @@ url: /hi/python-net/aspose.gis/abstractpath/
  is_file() 
 ```
 
-एक मान प्राप्त करता है जो दर्शाता है कि यह पाथ किसी मौजूदा फ़ाइल की ओर इशारा करता है जिसे पढ़ने के लिए खोला जा सकता है।
+एक मान प्राप्त करता है जो दर्शाता है कि क्या यह पथ किसी मौजूदा फ़ाइल की ओर संकेत करता है जिसे पढ़ने के लिए खोला जा सकता है।
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | यदि स्थान फ़ाइल की ओर इशारा करता है तो <see langword="true" />, अन्यथा <see langword="false" />। |
+| bool | <see langword="true" /> यदि स्थान फ़ाइल की ओर संकेत करता है; <see langword="false" /> अन्यथा। |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -171,7 +171,7 @@ url: /hi/python-net/aspose.gis/abstractpath/
  list_directory() 
 ```
 
-यदि यह एक डायरेक्टरी है, तो इस <c>AbstractPath</c> के अंदर स्थित पाथ लौटाता है।
+यदि यह एक निर्देशिका है, तो इस <c>AbstractPath</c> के अंदर स्थित पथों को लौटाता है।
 
 **Returns**
 
@@ -193,13 +193,13 @@ url: /hi/python-net/aspose.gis/abstractpath/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| पहुंच | System.IO.FileAccess | स्ट्रीम पर किए जा सकने वाले संचालन के उपसमुच्चय को निर्दिष्ट करता है। |
+| पहुंच | System.IO.FileAccess | स्ट्रीम पर किए जा सकने वाले कार्यों का उपसमुच्चय निर्दिष्ट करता है। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| _io.BufferedRandom | निर्दिष्ट FileAccess के साथ खोली गई एक स्ट्रीम। |
+| _io.BufferedRandom | निर्दिष्ट FileAccess के साथ खोला गया एक स्ट्रीम। |
 
 
 ### Method: with_extension(new_extension) {#with_extension_new_extension_10}
@@ -209,18 +209,18 @@ url: /hi/python-net/aspose.gis/abstractpath/
  with_extension(new_extension) 
 ```
 
-निर्दिष्ट मान में फ़ाइल एक्सटेंशन बदलकर एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) लौटाता है।
+फ़ाइल एक्सटेंशन को निर्दिष्ट मान में बदलकर एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) लौटाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| new_extension | string | एक नया विस्तार। |
+| new_extension | स्ट्रिंग | एक नया एक्सटेंशन। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/), जो उसी निर्देशिका में एक फ़ाइल की ओर इंगित करता है, लेकिन एक नए विस्तार के साथ। |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | एक नया [AbstractPath](/psd/python-net/aspose.gis/abstractpath/), जो समान निर्देशिका में फ़ाइल की ओर संकेत करता है, लेकिन नया एक्सटेंशन के साथ। |
 
 

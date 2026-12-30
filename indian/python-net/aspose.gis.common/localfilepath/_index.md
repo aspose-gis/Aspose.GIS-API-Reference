@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.common/localfilepath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [LocalFilePath(path)](#LocalFilePath_path_1) | LocalFilePath क्लास का एक नया उदाहरण आरंभ करता है |
+| [LocalFilePath(path)](#LocalFilePath_path_1) | LocalFilePath क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| स्थान | string | r |  |
-| separator | चर | r |  |
+| location | स्ट्रिंग | r |  |
+| separator | char | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [combine(filename)](#combine_filename_1) |    |
 | delete() |  |
@@ -43,13 +43,13 @@ url: /hi/python-net/aspose.gis.common/localfilepath/
  LocalFilePath(path) 
 ```
 
-LocalFilePath क्लास का एक नया उदाहरण आरंभ करता है
+LocalFilePath क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 ### Method: combine(filename) {#combine_filename_1}
 
@@ -64,7 +64,7 @@ LocalFilePath क्लास का एक नया उदाहरण आर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| filename | string |  |
+| filename | स्ट्रिंग |  |
 
 **Returns**
 
@@ -102,7 +102,7 @@ LocalFilePath क्लास का एक नया उदाहरण आर�
 
 | प्रकार | विवरण |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
 
 
 ### Method: open(access) {#open_access_4}
@@ -140,7 +140,7 @@ LocalFilePath क्लास का एक नया उदाहरण आर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| new_extension | string |  |
+| new_extension | स्ट्रिंग |  |
 
 **Returns**
 
@@ -162,7 +162,7 @@ LocalFilePath क्लास का एक नया उदाहरण आर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| new_location | string |  |
+| new_location | स्ट्रिंग |  |
 
 **Returns**
 

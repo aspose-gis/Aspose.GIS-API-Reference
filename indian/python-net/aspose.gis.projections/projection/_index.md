@@ -1,5 +1,5 @@
 ---
-title: "Projection क्लास"
+title: "प्रोजेक्शन क्लास"
 type: docs
 weight: 20
 url: /hi/python-net/aspose.gis.projections/projection/
@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.projections/projection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(projection_method_id, parameters)](#create_projection_method_id_parameters_1) |    |
 | [to_geographic(easting, northing, longitude, latitude)](#to_geographic_easting_northing_longitude_latitude_2) |    |
@@ -57,8 +57,8 @@ url: /hi/python-net/aspose.gis.projections/projection/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| पूर्वनिर्देश | double |  |
-| उत्तरीनिर्देश | double |  |
+| ईस्टिंग | double |  |
+| नॉर्थिंग | double |  |
 | देशांतर | float[] |  |
 | अक्षांश | float[] |  |
 
@@ -84,8 +84,8 @@ url: /hi/python-net/aspose.gis.projections/projection/
 | :- | :- | :- |
 | देशांतर | double |  |
 | अक्षांश | double |  |
-| पूर्वनिर्देश | float[] |  |
-| उत्तरीनिर्देश | float[] |  |
+| ईस्टिंग | float[] |  |
+| नॉर्थिंग | float[] |  |
 
 **Returns**
 

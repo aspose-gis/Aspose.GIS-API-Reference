@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.relationship.joins/joinoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [JoinOptions()](#JoinOptions__1) | एक नया इंस्टेंस बनाएं। |
+| [JoinOptions()](#JoinOptions__1) | एक नया उदाहरण बनाएं। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| join_attribute_name | string | r/w | जुड़े हुए लेयर का एट्रिब्यूट नाम निर्दिष्ट करता है जिसका मान [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) में उपयोग किया जाएगा। |
-| join_attribute_names | list[str] | r/w | जुड़ने के लिए एट्रिब्यूट नामों की सूची निर्दिष्ट करता है।<br/>            यदि यह <see langword="null" /> या खाली है, तो जुड़े हुए लेयर के सभी एट्रिब्यूट जुड़ जाएंगे। |
-| joined_attributes_prefix | string | r/w | जुड़े हुए एट्रिब्यूट के नामों के लिए एक प्रीफ़िक्स स्ट्रिंग निर्दिष्ट करता है। डिफ़ॉल्ट है "joined_"। |
-| target_attribute_name | string | r/w | मुख्य लेयर का एट्रिब्यूट नाम निर्दिष्ट करता है जिसका मान [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) में उपयोग किया जाएगा। |
+| join_attribute_name | string | r/w | जुड़ी हुई लेयर के एक गुण नाम को निर्दिष्ट करता है जिसका मान [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) में उपयोग किया जाएगा। |
+| join_attribute_names | list[str] | r/w | जुड़ने वाले गुण नामों की सूची को निर्दिष्ट करता है।<br/>            यदि यह <see langword="null" /> या खाली है, तो जुड़ी हुई लेयर के सभी गुण जुड़ जाएंगे। |
+| joined_attributes_prefix | स्ट्रिंग | r/w | जुड़े हुए गुणों के नामों के लिए एक उपसर्ग स्ट्रिंग निर्दिष्ट करता है। डिफ़ॉल्ट "joined_" है। |
+| target_attribute_name | string | r/w | मुख्य लेयर के एक गुण नाम को निर्दिष्ट करता है जिसका मान [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) में उपयोग किया जाएगा। |
 
 
 ### Constructor: JoinOptions() {#JoinOptions__1}
@@ -33,5 +33,5 @@ url: /hi/python-net/aspose.gis.relationship.joins/joinoptions/
  JoinOptions() 
 ```
 
-एक नया इंस्टेंस बनाएं।
+एक नया उदाहरण बनाएं।
 

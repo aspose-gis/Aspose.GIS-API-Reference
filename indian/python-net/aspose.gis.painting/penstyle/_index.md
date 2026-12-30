@@ -16,10 +16,10 @@ url: /hi/python-net/aspose.gis.painting/penstyle/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| कस्टम |  |
+| CUSTOM |  |
 | DASH |  |
 | DASH_DOT |  |
 | DASH_DOT_DOT |  |
-| DOT |  |
+| डॉट |  |
 | कोई नहीं |  |
 | SOLID |  |

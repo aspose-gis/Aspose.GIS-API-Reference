@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | एक नया इंस्टेंस बनाएं। |
+| [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | एक नया उदाहरण बनाएं। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | r/w | जुड़े हुए एट्रिब्यूट के नामों के लिए एक प्रीफ़िक्स स्ट्रिंग निर्दिष्ट करता है। डिफ़ॉल्ट है "joined_"। |
-| त्रिज्या | double | r/w | जुड़ी हुई ज्योमेट्री को खोजने के लिए एक त्रिज्या निर्दिष्ट करता है। |
+| joined_attributes_prefix | स्ट्रिंग | r/w | जुड़े हुए गुणों के नामों के लिए एक उपसर्ग स्ट्रिंग निर्दिष्ट करता है। डिफ़ॉल्ट "joined_" है। |
+| त्रिज्या | double | r/w | जुड़ी हुई ज्यामिति को खोजने के लिए त्रिज्या निर्दिष्ट करता है। |
 
 
 ### Constructor: JoinByGeometryOptions() {#JoinByGeometryOptions__1}
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
  JoinByGeometryOptions() 
 ```
 
-एक नया इंस्टेंस बनाएं।
+एक नया उदाहरण बनाएं।
 

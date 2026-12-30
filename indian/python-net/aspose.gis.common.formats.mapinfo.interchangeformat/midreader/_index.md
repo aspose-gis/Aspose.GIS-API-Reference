@@ -16,10 +16,10 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | MidReader क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | MidReader क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | MidReader क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | MidReader क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_1}
@@ -29,14 +29,14 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
  MidReader(path, separator, encoding) 
 ```
 
-MidReader क्लास का एक नया उदाहरण प्रारंभ करता है
+MidReader क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
-| separator | चर |  |
+| पथ | स्ट्रिंग |  |
+| separator | char |  |
 | एन्कोडिंग | System.Text.Encoding |  |
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_2}
@@ -46,13 +46,13 @@ MidReader क्लास का एक नया उदाहरण प्र�
  MidReader(path, separator, encoding) 
 ```
 
-MidReader क्लास का एक नया उदाहरण प्रारंभ करता है
+MidReader क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| separator | चर |  |
+| separator | char |  |
 | एन्कोडिंग | System.Text.Encoding |  |
 

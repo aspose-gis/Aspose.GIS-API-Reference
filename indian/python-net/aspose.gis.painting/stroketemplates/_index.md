@@ -1,5 +1,5 @@
 ---
-title: "StrokeTemplates वर्ग"
+title: "StrokeTemplates क्लास"
 type: docs
 weight: 140
 url: /hi/python-net/aspose.gis.painting/stroketemplates/
@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.painting/stroketemplates/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [StrokeTemplates()](#StrokeTemplates__1) | StrokeTemplates वर्ग की नई इंस्टेंस को प्रारंभ करता है |
+| [StrokeTemplates()](#StrokeTemplates__1) | StrokeTemplates क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | DASH_DOT_DOT_MULTIPLIERS [static] | double | r |  |
 | DASH_DOT_MULTIPLIERS [static] | double | r |  |
 | DASH_MULTIPLIERS [static] | double | r |  |
 | DOT_MULTIPLIERS [static] | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [is_equal_pattern(multipliers, pattern)](#is_equal_pattern_multipliers_pattern_1) |    |
 
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.painting/stroketemplates/
  StrokeTemplates() 
 ```
 
-StrokeTemplates वर्ग की नई इंस्टेंस को प्रारंभ करता है
+StrokeTemplates क्लास का एक नया उदाहरण प्रारंभ करता है
 
 ### Method: is_equal_pattern(multipliers, pattern)  [static] {#is_equal_pattern_multipliers_pattern_1}
 
@@ -53,7 +53,7 @@ StrokeTemplates वर्ग की नई इंस्टेंस को प�
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | गुणक | double |  |
-| पैटर्न | float |  |
+| पैटर्न | फ़्लोट |  |
 
 **Returns**
 

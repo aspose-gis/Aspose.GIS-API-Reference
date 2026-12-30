@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.painting/paintlayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
-| opacity | double | r |  |
+| अपारदर्शिता | double | r |  |
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
-| [clone()](#clone__2) | वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है। |
+| [clone()](#clone__2) | वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है। |
 | [nearly_equal(other)](#nearly_equal_other_3) |    |
 | [with_opacity(new_opacity)](#with_opacity_new_opacity_4) |    |
 | [with_scale(new_scale_x, new_scale_y)](#with_scale_new_scale_x_new_scale_y_5) |    |
@@ -54,7 +54,7 @@ url: /hi/python-net/aspose.gis.painting/paintlayeroptions/
  clone() 
 ```
 
-वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है।
+वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है।
 
 **Returns**
 

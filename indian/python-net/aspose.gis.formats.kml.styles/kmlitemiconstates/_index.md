@@ -1,5 +1,5 @@
 ---
-title: "KmlItemIconStates एन्यूमरेशन"
+title: "KmlItemIconStates Enumeration"
 type: docs
 weight: 140
 url: /hi/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -21,5 +21,5 @@ kml:NetworkLink या kml:Folder की वर्तमान स्थित�
 | FETCHING0 | फ़ेच स्थिति 0। |
 | FETCHING1 | फ़ेच स्थिति 1। |
 | FETCHING2 | फ़ेच स्थिति 2। |
-| कोई नहीं | अपरिभाषित (कोई नहीं)। |
-| खोलें | फ़ोल्डर खोलें। |
+| कोई नहीं | अपरिभाषित (कोई नहीं). |
+| खोलें | फ़ोल्डर खोलें. |

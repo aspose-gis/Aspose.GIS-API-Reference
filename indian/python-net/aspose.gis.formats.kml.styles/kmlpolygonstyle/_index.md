@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [KmlPolygonStyle()](#KmlPolygonStyle__1) | KmlPolygonStyle क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
+| [KmlPolygonStyle()](#KmlPolygonStyle__1) | KmlPolygonStyle क्लास का नया इंस्टेंस प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | रंग | System.Drawing.Color | r/w | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | ग्राफिक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal. |
-| fill | bool | r/w | बहुभुज को भरने के लिए निर्दिष्ट करता है। डिफ़ॉल्ट मान <see langword="true" /> है। |
-| outline | bool | r/w | बहुभुज की रूपरेखा निर्धारित करता है। डिफ़ॉल्ट मान <see langword="true" /> है। |
+| fill | bool | r/w | बहुभुज को भरना है या नहीं, इसे निर्दिष्ट करता है। डिफ़ॉल्ट मान <see langword=\"true\" /> है। |
+| outline | bool | r/w | बहुभुज की रूपरेखा बनानी है या नहीं, इसे निर्दिष्ट करता है। डिफ़ॉल्ट मान <see langword=\"true\" /> है। |
 
 
 ### Constructor: KmlPolygonStyle() {#KmlPolygonStyle__1}
@@ -35,5 +35,5 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
  KmlPolygonStyle() 
 ```
 
-KmlPolygonStyle क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है।
+KmlPolygonStyle क्लास का नया इंस्टेंस प्रारंभ करता है
 

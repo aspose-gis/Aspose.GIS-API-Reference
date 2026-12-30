@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [DBaseOptions()](#DBaseOptions__1) | DBaseOptions क्लास का एक नया उदाहरण आरंभ करता है। |
+| [DBaseOptions()](#DBaseOptions__1) | DBaseOptions क्लास का एक नया उदाहरण प्रारंभ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | is_trim_long_data | bool | r/w |  |
 | write_code_page_file | bool | r/w |  |
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
  DBaseOptions() 
 ```
 
-DBaseOptions क्लास का एक नया उदाहरण आरंभ करता है।
+DBaseOptions क्लास का एक नया उदाहरण प्रारंभ करता है।
 

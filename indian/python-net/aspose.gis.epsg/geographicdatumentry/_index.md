@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.epsg/geographicdatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GeographicDatumEntry()](#GeographicDatumEntry__1) | GeographicDatumEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [GeographicDatumEntry()](#GeographicDatumEntry__1) | GeographicDatumEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| ellipsoid_code | इंट | r |  |
-| नाम | string | r |  |
-| prime_meridian_code | इंट | r |  |
+| ellipsoid_code | int | r |  |
+| नाम | स्ट्रिंग | r |  |
+| prime_meridian_code | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, ellipsoid_code, prime_meridian_code)](#create_name_ellipsoid_code_prime_meridian_code_1) |    |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.epsg/geographicdatumentry/
  GeographicDatumEntry() 
 ```
 
-GeographicDatumEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+GeographicDatumEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Method: create(name, ellipsoid_code, prime_meridian_code)  [static] {#create_name_ellipsoid_code_prime_meridian_code_1}
 
@@ -51,9 +51,9 @@ GeographicDatumEntry क्लास का एक नया उदाहरण 
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| ellipsoid_code | इंट |  |
-| prime_meridian_code | इंट |  |
+| नाम | स्ट्रिंग |  |
+| ellipsoid_code | int |  |
+| prime_meridian_code | int |  |
 
 **Returns**
 

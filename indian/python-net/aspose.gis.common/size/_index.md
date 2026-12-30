@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.common/size/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Size()](#Size__1) | Size क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
-| [Size(width, height)](#Size_width_height_2) | Size क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [Size()](#Size__1) | Size क्लास का नया उदाहरण प्रारंभ करता है |
+| [Size(width, height)](#Size_width_height_2) | Size क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ऊँचाई | double | r |  |
 | width | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [to_coordinate()](#to_coordinate__1) |    |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.common/size/
  Size() 
 ```
 
-Size क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
+Size क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Constructor: Size(width, height) {#Size_width_height_2}
 
@@ -45,7 +45,7 @@ Size क्लास का नया इंस्टेंस इनिशि�
  Size(width, height) 
 ```
 
-Size क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
+Size क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 

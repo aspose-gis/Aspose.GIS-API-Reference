@@ -1,11 +1,11 @@
 ---
-title: "AutoIds एन्यूमरेशन"
+title: "AutoIds एनेमरेशन"
 type: docs
 weight: 4430
 url: /hi/python-net/aspose.gis/autoids/
 ---
 
-आईडी स्वचालित रूप से उत्पन्न करें।
+आईडीज़ को स्वचालित रूप से उत्पन्न करें।
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 
@@ -17,5 +17,5 @@ url: /hi/python-net/aspose.gis/autoids/
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
 | GUID | Guid आईडी उत्पन्न करें। |
-| कोई नहीं | Auto Ids छिपाएँ। |
-| NUMBER | संख्या आईडी बढ़ाएँ। |
+| कोई नहीं | Auto आईडी छुपाएँ। |
+| संख्या | संख्या आईडी बढ़ाएँ। |

@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.common/ensure/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | in_range(arg, min, max_exclusive, parameter_name) |  |
 | in_range(arg, min, max_exclusive, parameter_name) |  |

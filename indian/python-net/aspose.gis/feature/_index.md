@@ -14,25 +14,25 @@ url: /hi/python-net/aspose.gis/feature/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | फ़ीचर की ज्यामिति प्राप्त करता है या सेट करता है।<br/>            इसे <see langword=\"null\" /> नहीं किया जा सकता, गायब ज्यामिति दर्शाने के लिए [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) का उपयोग करें। |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | फ़ीचर की ज्यामिति प्राप्त करता है या सेट करता है।<br/>            इसे <see langword="null" /> नहीं किया जा सकता, अनुपस्थित ज्यामिति दर्शाने के लिए [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) का उपयोग करें। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [copy_values(input_feature)](#copy_values_input_feature_1) | एक अन्य फ़ीचर से गुणों के मानों की प्रतिलिपि बनाता है। |
 | [get_value(attribute_name)](#get_value_attribute_name_2) | किसी गुण का मान प्राप्त करता है। |
-| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_3) | किसी गुण का मान प्राप्त करता है, या यदि मान सेट नहीं है या <c>null</c> है तो [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) लौटाता है। |
-| [get_values(values, default_value)](#get_values_values_default_value_4) | एक एरे में सभी गुणों के मान लौटाता है। |
-| [get_values(values_count, default_value)](#get_values_values_count_default_value_5) | एक एरे में सभी गुणों के मान लौटाता है। |
-| [get_values_dump(default_value)](#get_values_dump_default_value_6) | एक एरे में सभी गुणों के मान लौटाता है।<br/>            अतिरिक्त मेमोरी आवंटन से बचने के लिए Aspose.Gis.Feature.GetValues(int,System.Object) मेथड का उपयोग करने पर विचार करें। |
-| [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_7) | मानों की सूची प्राप्त करता है। List T GetValuesList का गैर-जनरिक समानार्थी |
-| [is_value_null(attribute_name)](#is_value_null_attribute_name_8) | निर्धारित करता है कि निर्दिष्ट विशेषता को स्पष्ट रूप से <c>null</c> मान पर सेट किया गया है या नहीं। |
-| [is_value_set(attribute_name)](#is_value_set_attribute_name_9) | जाँचता है कि इस फीचर में विशेषता मान सेट है या नहीं। |
-| [set_value(attribute_name, value)](#set_value_attribute_name_value_10) | मान सेट करता है। void SetValue (string attributeName, T value) का गैर-जनरिक समानार्थी |
-| [set_value_null(attribute_name)](#set_value_null_attribute_name_11) | विशेषता का मान <c>null</c> पर सेट करता है। |
-| [set_values(values)](#set_values_values_12) | सभी विशेषताओं के लिए नए मान सेट करता है।<br/>            एक ही कॉल में मान सेट करने को सरल बनाने के लिए [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) मेथड का उपयोग करने पर भी विचार करें। |
-| [unset_value(attribute_name)](#unset_value_attribute_name_13) | इस फीचर से विशेषता मान को हटाता है। |
+| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_3) | किसी गुण का मान प्राप्त करता है, या यदि मान सेट नहीं है या <c>null</c> है तो [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) का उपयोग करता है। |
+| [get_values(values, default_value)](#get_values_values_default_value_4) | सभी गुणों के मानों को एक एरे में लौटाता है। |
+| [get_values(values_count, default_value)](#get_values_values_count_default_value_5) | सभी गुणों के मानों को एक एरे में लौटाता है। |
+| [get_values_dump(default_value)](#get_values_dump_default_value_6) | सभी गुणों के मानों को एक एरे में लौटाता है।<br/>            अतिरिक्त मेमोरी आवंटन से बचने के लिए Aspose.Gis.Feature.GetValues(int,System.Object) मेथड का उपयोग करने पर विचार करें। |
+| [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_7) | मानों की सूची प्राप्त करता है। List T GetValuesList का नॉन-जनरिक समकक्ष। |
+| [is_value_null(attribute_name)](#is_value_null_attribute_name_8) | निर्धारित करता है कि निर्दिष्ट गुण को स्पष्ट रूप से <c>null</c> मान पर सेट किया गया है या नहीं। |
+| [is_value_set(attribute_name)](#is_value_set_attribute_name_9) | जाँचता है कि इस फ़ीचर में गुण का मान सेट है या नहीं। |
+| [set_value(attribute_name, value)](#set_value_attribute_name_value_10) | मान सेट करता है। void SetValue (string attributeName, T value) का नॉन-जनरिक समकक्ष। |
+| [set_value_null(attribute_name)](#set_value_null_attribute_name_11) | गुण का मान <c>null</c> पर सेट करता है। |
+| [set_values(values)](#set_values_values_12) | सभी गुणों के लिए नए मान सेट करता है।<br/>            एक ही कॉल में मान सेट करने को सरल बनाने के लिए [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) मेथड का उपयोग करने पर भी विचार करें। |
+| [unset_value(attribute_name)](#unset_value_attribute_name_13) | इस फीचर से एट्रिब्यूट मान को हटाता है। |
 
 
 ### Method: copy_values(input_feature) {#copy_values_input_feature_1}
@@ -48,7 +48,7 @@ url: /hi/python-net/aspose.gis/feature/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | जिस फीचर से मान कॉपी किए जाने हैं। |
+| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | वह फीचर जिससे मानों को कॉपी किया जाता है। |
 
 ### Method: get_value(attribute_name) {#get_value_attribute_name_2}
 
@@ -63,13 +63,13 @@ url: /hi/python-net/aspose.gis/feature/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
+| attribute_name | स्ट्रिंग | गुण का नाम। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| object | विशेषता का मान। |
+| object | एट्रिब्यूट का मान। |
 
 
 ### Method: get_value_or_default(attribute_name, default_value) {#get_value_or_default_attribute_name_default_value_3}
@@ -79,20 +79,20 @@ url: /hi/python-net/aspose.gis/feature/
  get_value_or_default(attribute_name, default_value) 
 ```
 
-किसी गुण का मान प्राप्त करता है, या यदि मान सेट नहीं है या <c>null</c> है तो [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) लौटाता है।
+किसी गुण का मान प्राप्त करता है, या यदि मान सेट नहीं है या <c>null</c> है तो [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) का उपयोग करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
-| default_value | object | यदि विशेषता मान अनुपलब्ध है तो लौटाने वाला मान। डिफ़ॉल्ट मान <see langword="null" /> है। |
+| attribute_name | स्ट्रिंग | गुण का नाम। |
+| default_value | object | यदि एट्रिब्यूट मान अनुपलब्ध हो तो लौटाने वाला मान। डिफ़ॉल्ट मान है <see langword="null" />। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| object | विशेषता का मान। |
+| object | एट्रिब्यूट का मान। |
 
 
 ### Method: get_values(values, default_value) {#get_values_values_default_value_4}
@@ -102,20 +102,20 @@ url: /hi/python-net/aspose.gis/feature/
  get_values(values, default_value) 
 ```
 
-एक एरे में सभी गुणों के मान लौटाता है।
+सभी गुणों के मानों को एक एरे में लौटाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | object |  |
-| default_value | object | यदि विशेषता मान अनुपलब्ध (अनसेट) है तो लौटाने वाला मान। डिफ़ॉल्ट मान <see langword="null" /> है।<br/>            'अनसेट' और '<see langword="null" />' मानों को अलग करने के लिए '.Value' का उपयोग करने पर विचार करें। |
+| default_value | object | यदि एट्रिब्यूट मान अनुपलब्ध (अनसेट) हो तो लौटाने वाला मान। डिफ़ॉल्ट मान है <see langword="null" />।<br/>            'अनसेट' और '<see langword="null" />' मानों को अलग करने के लिए '.Value' का उपयोग करने पर विचार करें। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट | कॉपी की गई विशेषताओं की संख्या। |
+| int | कॉपी किए गए एट्रिब्यूट्स की संख्या। |
 
 
 ### Method: get_values(values_count, default_value) {#get_values_values_count_default_value_5}
@@ -125,20 +125,20 @@ url: /hi/python-net/aspose.gis/feature/
  get_values(values_count, default_value) 
 ```
 
-एक एरे में सभी गुणों के मान लौटाता है।
+सभी गुणों के मानों को एक एरे में लौटाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| values_count | इंट | मानों की गिनती। |
-| default_value | object | यदि विशेषता मान अनुपलब्ध (अनसेट) है तो लौटाने वाला मान। डिफ़ॉल्ट मान <see langword="null" /> है।<br/>            'अनसेट' और '<see langword="null" />' मानों को अलग करने के लिए '.Value' का उपयोग करने पर विचार करें। |
+| values_count | int | मानों की गिनती। |
+| default_value | object | यदि एट्रिब्यूट मान अनुपलब्ध (अनसेट) हो तो लौटाने वाला मान। डिफ़ॉल्ट मान है <see langword="null" />।<br/>            'अनसेट' और '<see langword="null" />' मानों को अलग करने के लिए '.Value' का उपयोग करने पर विचार करें। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| object | कॉपी की गई विशेषताओं की संख्या। |
+| object | कॉपी किए गए एट्रिब्यूट्स की संख्या। |
 
 
 ### Method: get_values_dump(default_value) {#get_values_dump_default_value_6}
@@ -148,19 +148,19 @@ url: /hi/python-net/aspose.gis/feature/
  get_values_dump(default_value) 
 ```
 
-एक एरे में सभी गुणों के मान लौटाता है।<br/>            अतिरिक्त मेमोरी आवंटन से बचने के लिए Aspose.Gis.Feature.GetValues(int,System.Object) मेथड का उपयोग करने पर विचार करें।
+सभी गुणों के मानों को एक एरे में लौटाता है।<br/>            अतिरिक्त मेमोरी आवंटन से बचने के लिए Aspose.Gis.Feature.GetValues(int,System.Object) मेथड का उपयोग करने पर विचार करें।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| default_value | object | यदि विशेषता मान अनुपलब्ध (अनसेट) है तो लौटाने वाला मान। डिफ़ॉल्ट मान <see langword="null" /> है।<br/>            'अनसेट' और '<see langword="null" />' मानों को अलग करने के लिए '.Value' का उपयोग करने पर विचार करें। |
+| default_value | object | यदि एट्रिब्यूट मान अनुपलब्ध (अनसेट) हो तो लौटाने वाला मान। डिफ़ॉल्ट मान है <see langword="null" />।<br/>            'अनसेट' और '<see langword="null" />' मानों को अलग करने के लिए '.Value' का उपयोग करने पर विचार करें। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| object | एक नया एरे जिसमें विशेषताओं के मान कॉपी किए जाएंगे। |
+| object | एक नया एरे जिसमें एट्रिब्यूट मानों को कॉपी किया जाएगा। |
 
 
 ### Method: get_values_list(attribute_name, separator, count) {#get_values_list_attribute_name_separator_count_7}
@@ -170,21 +170,21 @@ url: /hi/python-net/aspose.gis/feature/
  get_values_list(attribute_name, separator, count) 
 ```
 
-मानों की सूची प्राप्त करता है। List T GetValuesList का गैर-जनरिक समानार्थी
+मानों की सूची प्राप्त करता है। List T GetValuesList का नॉन-जनरिक समकक्ष।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
-| separator | string | एक स्ट्रिंग जिसका उपयोग अनुक्रम के विशेषता नाम और अनुक्रमांक मान को अलग करने के लिए किया जाता है। |
-| गिनती | इंट | लौटाने के लिए मानों की गिनती (छूटे हुए मान को null से भरें) |
+| attribute_name | स्ट्रिंग | गुण का नाम। |
+| separator | स्ट्रिंग | एक स्ट्रिंग जिसका उपयोग एट्रिब्यूट नाम और क्रम के इंडेक्स मान को अलग करने के लिए किया जाता है। |
+| गणना | int | लौटाने के लिए मानों की गिनती (छूटा हुआ मान null से भरा जाएगा) |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| object | विशेषताओं के मानों की सूची जिनके नाम अनुक्रमांक मान के अनुसार अलग हैं। |
+| object | एट्रिब्यूट्स के मानों की सूची जिनके नाम क्रम के इंडेक्स मान के अनुसार अलग होते हैं। |
 
 
 ### Method: is_value_null(attribute_name) {#is_value_null_attribute_name_8}
@@ -194,19 +194,19 @@ url: /hi/python-net/aspose.gis/feature/
  is_value_null(attribute_name) 
 ```
 
-निर्धारित करता है कि निर्दिष्ट विशेषता को स्पष्ट रूप से <c>null</c> मान पर सेट किया गया है या नहीं।
+निर्धारित करता है कि निर्दिष्ट गुण को स्पष्ट रूप से <c>null</c> मान पर सेट किया गया है या नहीं।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
+| attribute_name | स्ट्रिंग | गुण का नाम। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | <see langword="true" /> यदि विशेषता मान <c>null</c> है; अन्यथा, <see langword="false" />। |
+| bool | <see langword="true" /> यदि एट्रिब्यूट मान <c>null</c> है; अन्यथा, <see langword="false" />। |
 
 
 ### Method: is_value_set(attribute_name) {#is_value_set_attribute_name_9}
@@ -216,19 +216,19 @@ url: /hi/python-net/aspose.gis/feature/
  is_value_set(attribute_name) 
 ```
 
-जाँचता है कि इस फीचर में विशेषता मान सेट है या नहीं।
+जाँचता है कि इस फ़ीचर में गुण का मान सेट है या नहीं।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
+| attribute_name | स्ट्रिंग | गुण का नाम। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | <see langword="true" /> यदि निर्दिष्ट विशेषता का मान सेट है; अन्यथा, <see langword="false" />। |
+| bool | <see langword="true" /> यदि निर्दिष्ट एट्रिब्यूट का मान सेट है; अन्यथा, <see langword="false" />। |
 
 
 ### Method: set_value(attribute_name, value) {#set_value_attribute_name_value_10}
@@ -238,14 +238,14 @@ url: /hi/python-net/aspose.gis/feature/
  set_value(attribute_name, value) 
 ```
 
-मान सेट करता है। void SetValue (string attributeName, T value) का गैर-जनरिक समानार्थी
+मान सेट करता है। void SetValue (string attributeName, T value) का नॉन-जनरिक समकक्ष।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
-| मान | object | विशेषता का मान। |
+| attribute_name | स्ट्रिंग | गुणधर्म का नाम। |
+| मान | object | एट्रिब्यूट का मान। |
 
 ### Method: set_value_null(attribute_name) {#set_value_null_attribute_name_11}
 
@@ -254,13 +254,13 @@ url: /hi/python-net/aspose.gis/feature/
  set_value_null(attribute_name) 
 ```
 
-विशेषता का मान <c>null</c> पर सेट करता है।
+गुण का मान <c>null</c> पर सेट करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
+| attribute_name | स्ट्रिंग | गुणधर्म का नाम। |
 
 ### Method: set_values(values) {#set_values_values_12}
 
@@ -269,7 +269,7 @@ url: /hi/python-net/aspose.gis/feature/
  set_values(values) 
 ```
 
-सभी विशेषताओं के लिए नए मान सेट करता है।<br/>            एक ही कॉल में मान सेट करने को सरल बनाने के लिए [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) मेथड का उपयोग करने पर भी विचार करें।
+सभी गुणों के लिए नए मान सेट करता है।<br/>            एक ही कॉल में मान सेट करने को सरल बनाने के लिए [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) मेथड का उपयोग करने पर भी विचार करें।
 
 **Parameters:**
 
@@ -281,7 +281,7 @@ url: /hi/python-net/aspose.gis/feature/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट | सेट किए गए एट्रिब्यूट मानों की संख्या। |
+| int | सेट किए गए एट्रिब्यूट मानों की संख्या। |
 
 
 ### Method: unset_value(attribute_name) {#unset_value_attribute_name_13}
@@ -291,11 +291,11 @@ url: /hi/python-net/aspose.gis/feature/
  unset_value(attribute_name) 
 ```
 
-इस फीचर से विशेषता मान को हटाता है।
+इस फीचर से एट्रिब्यूट मान को हटाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| attribute_name | string | विशेषता का नाम। |
+| attribute_name | स्ट्रिंग | गुण का नाम। |
 

@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis/iattributesconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | लक्ष्य लेयर के लिए आवश्यकतानुसार एक [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) को समायोजित करता है। |
 

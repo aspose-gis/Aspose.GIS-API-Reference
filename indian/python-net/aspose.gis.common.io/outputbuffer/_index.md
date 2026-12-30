@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.common.io/outputbuffer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | OutputBuffer क्लास का नया उदाहरण प्रारंभ करता है |
+| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | OutputBuffer क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| आकार | इंट | r |  |
+| आकार | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | reset_and_fix_size(size_limit) |  |
 | reset_and_grow() |  |
@@ -39,11 +39,11 @@ url: /hi/python-net/aspose.gis.common.io/outputbuffer/
  OutputBuffer(initial_size) 
 ```
 
-OutputBuffer क्लास का नया उदाहरण प्रारंभ करता है
+OutputBuffer क्लास का एक नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| initial_size | इंट |  |
+| initial_size | int |  |
 

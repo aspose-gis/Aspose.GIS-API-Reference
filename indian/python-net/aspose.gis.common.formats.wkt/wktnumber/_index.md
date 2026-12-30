@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktnumber/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [WktNumber(value)](#WktNumber_value_1) | WktNumber क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [WktNumber(value)](#WktNumber_value_1) | WktNumber क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 | मान | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktnumber/
  WktNumber(value) 
 ```
 
-WktNumber क्लास का एक नया उदाहरण प्रारंभ करता है
+WktNumber क्लास का एक नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
@@ -60,7 +60,7 @@ WktNumber क्लास का एक नया उदाहरण प्र�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | स्ट्रिंग |  |
 
 **Returns**
 
@@ -82,7 +82,7 @@ WktNumber क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: to_string() {#to_string__3}
@@ -98,6 +98,6 @@ WktNumber क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 

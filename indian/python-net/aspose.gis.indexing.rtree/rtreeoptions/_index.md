@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.indexing.rtree/rtreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RTreeOptions()](#RTreeOptions__1) | RTreeOptions क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
+| [RTreeOptions()](#RTreeOptions__1) | RTreeOptions क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| cache_size | इंट | r/w |  |
-| dirty_nodes_capacity | इंट | r/w |  |
-| max_values_per_node | इंट | r/w |  |
+| cache_size | int | r/w |  |
+| dirty_nodes_capacity | int | r/w |  |
+| max_values_per_node | int | r/w |  |
 
 
 ### Constructor: RTreeOptions() {#RTreeOptions__1}
@@ -32,5 +32,5 @@ url: /hi/python-net/aspose.gis.indexing.rtree/rtreeoptions/
  RTreeOptions() 
 ```
 
-RTreeOptions क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
+RTreeOptions क्लास का नया उदाहरण प्रारंभ करता है
 

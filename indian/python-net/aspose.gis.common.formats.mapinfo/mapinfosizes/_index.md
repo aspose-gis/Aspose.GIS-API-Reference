@@ -14,19 +14,19 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapInfoSizes()](#MapInfoSizes__1) | MapInfoSizes क्लास का एक नया उदाहरण आरंभ करता है |
+| [MapInfoSizes()](#MapInfoSizes__1) | MapInfoSizes क्लास का एक नया इंस्टेंस प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| COMPRESSED_COORDINATE [स्थिर] | short | r |  |
-| COORDINATE_HEADER [स्थिर] | short | r |  |
-| HEADER_SIZE [स्थिर] | short | r |  |
-| OBJECTS_HEADER [स्थिर] | short | r |  |
-| SEGMENT_HEADER [स्थिर] | short | r |  |
-| SEGMENT_HEADER450 [स्थिर] | short | r |  |
-| UNCOMPRESSED_COORDINATE [स्थिर] | short | r |  |
+| COMPRESSED_COORDINATE [static] | short | r |  |
+| COORDINATE_HEADER [static] | short | r |  |
+| HEADER_SIZE [static] | short | r |  |
+| OBJECTS_HEADER [static] | short | r |  |
+| SEGMENT_HEADER [static] | short | r |  |
+| SEGMENT_HEADER450 [static] | short | r |  |
+| UNCOMPRESSED_COORDINATE [static] | short | r |  |
 
 
 ### Constructor: MapInfoSizes() {#MapInfoSizes__1}
@@ -36,5 +36,5 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
  MapInfoSizes() 
 ```
 
-MapInfoSizes क्लास का एक नया उदाहरण आरंभ करता है
+MapInfoSizes क्लास का एक नया इंस्टेंस प्रारंभ करता है
 

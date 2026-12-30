@@ -16,14 +16,14 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SingleBandColor()](#SingleBandColor__1) | [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) क्लास का एक नया उदाहरण आरंभ करता है। |
+| [SingleBandColor()](#SingleBandColor__1) | एक नया इंस्टेंस प्रारंभ करता है [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) क्लास का। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | हमारे रास्टर के लिए ग्रे घटक निर्दिष्ट करता है। |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर यह लागू किया जाता है। |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता है और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर इसे लागू किया जाता है। |
 
 
 ### Constructor: SingleBandColor() {#SingleBandColor__1}
@@ -33,5 +33,5 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
  SingleBandColor() 
 ```
 
-[SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) क्लास का एक नया उदाहरण आरंभ करता है।
+एक नया इंस्टेंस प्रारंभ करता है [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) क्लास का।
 

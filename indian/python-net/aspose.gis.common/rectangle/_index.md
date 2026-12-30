@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.common/rectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Rectangle()](#Rectangle__1) | Rectangle क्लास का नया उदाहरण प्रारंभ करता है |
-| [Rectangle(top_left, size)](#Rectangle_top_left_size_2) | Rectangle क्लास का नया उदाहरण प्रारंभ करता है |
-| [Rectangle(x, y, width, height)](#Rectangle_x_y_width_height_3) | Rectangle क्लास का नया उदाहरण प्रारंभ करता है |
+| [Rectangle()](#Rectangle__1) | Rectangle क्लास का नया उदाहरण आरंभ करता है |
+| [Rectangle(top_left, size)](#Rectangle_top_left_size_2) | Rectangle क्लास का नया उदाहरण आरंभ करता है |
+| [Rectangle(x, y, width, height)](#Rectangle_x_y_width_height_3) | Rectangle क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | क्षेत्रफल | double | r |  |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -42,7 +42,7 @@ url: /hi/python-net/aspose.gis.common/rectangle/
  Rectangle() 
 ```
 
-Rectangle क्लास का नया उदाहरण प्रारंभ करता है
+Rectangle क्लास का नया उदाहरण आरंभ करता है
 
 ### Constructor: Rectangle(top_left, size) {#Rectangle_top_left_size_2}
 
@@ -51,7 +51,7 @@ Rectangle क्लास का नया उदाहरण प्रारं
  Rectangle(top_left, size) 
 ```
 
-Rectangle क्लास का नया उदाहरण प्रारंभ करता है
+Rectangle क्लास का नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
@@ -67,7 +67,7 @@ Rectangle क्लास का नया उदाहरण प्रारं
  Rectangle(x, y, width, height) 
 ```
 
-Rectangle क्लास का नया उदाहरण प्रारंभ करता है
+Rectangle क्लास का नया उदाहरण आरंभ करता है
 
 **Parameters:**
 

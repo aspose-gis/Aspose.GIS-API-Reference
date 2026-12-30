@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [add_attribute(name, type)](#add_attribute_name_type_1) | फ़ीचर एट्रिब्यूट के लिए जानकारी रखने वाले फ़ील्ड का नाम कॉन्फ़िगर करता है। |
-| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | परिणामी लेयर को बदलावों को ट्रैक करने के लिए कॉन्फ़िगर करें और किए गए बदलावों को सिंक्रनाइज़ करने के लिए डेटा स्रोत बनाएं। |
-| [build()](#build__3) | यह मेथड [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) का इम्प्लीमेंटेशन प्राप्त करता है। |
-| [geometry_field(name)](#geometry_field_name_4) | उस फ़ील्ड का नाम कॉन्फ़िगर करता है जिससे ज्यामिति निकाली जाएगी। |
-| [srid_field(name)](#srid_field_name_5) | स्पैशियल रेफ़रेंस सिस्टम आइडेंटिफ़ायर (srid) रखने वाले क्वेरी फ़ील्ड के नाम को कॉन्फ़िगर करना। |
-| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | आपको डेटा स्रोत को थर्ड-पार्टी स्पैशियल रेफ़रेंस सिस्टम डेटा उपयोग करने के लिए कॉन्फ़िगर करने की अनुमति देता है, Aspose.GIS लाइब्रेरी में प्री-इंस्टॉल्ड डेटा को बायपास करते हुए। |
+| [add_attribute(name, type)](#add_attribute_name_type_1) | फ़ीचर एट्रिब्यूट की जानकारी रखने वाले फ़ील्ड का नाम कॉन्फ़िगर करता है। |
+| [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | परिणामी लेयर को परिवर्तन ट्रैक करने के लिए कॉन्फ़िगर करें और किए गए परिवर्तनों को सिंक्रनाइज़ करने के लिए डेटा स्रोत बनाएं। |
+| [build()](#build__3) | यह मेथड [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) का कार्यान्वयन प्राप्त करता है। |
+| [geometry_field(name)](#geometry_field_name_4) | ज्यामिति निकाले जाने वाले फ़ील्ड का नाम कॉन्फ़िगर करता है। |
+| [srid_field(name)](#srid_field_name_5) | स्पेशियल रेफरेंस सिस्टम आइडेंटिफ़ायर (srid) रखने वाले क्वेरी फ़ील्ड का नाम कॉन्फ़िगर करना। |
+| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | आपको डेटा स्रोत को कॉन्फ़िगर करने की अनुमति देता है ताकि वह थर्ड-पार्टी स्पेशियल रेफरेंस सिस्टम डेटा का उपयोग करे, Aspose.GIS लाइब्रेरी में पूर्व-स्थापित डेटा को बायपास करते हुए। |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -31,14 +31,14 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  add_attribute(name, type) 
 ```
 
-फ़ीचर एट्रिब्यूट के लिए जानकारी रखने वाले फ़ील्ड का नाम कॉन्फ़िगर करता है।
+फ़ीचर एट्रिब्यूट की जानकारी रखने वाले फ़ील्ड का नाम कॉन्फ़िगर करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | एट्रिब्यूट के लिए क्वेरी फ़ील्ड का नाम। |
-| type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | डेटाबेस से डेटा को जिस प्रकार के डेटा में परिवर्तित किया जाना चाहिए। |
+| नाम | स्ट्रिंग | एट्रिब्यूट के लिए क्वेरी फ़ील्ड का नाम। |
+| type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | डेटाबेस से डेटा को जिस प्रकार में परिवर्तित किया जाना चाहिए, उसका प्रकार। |
 
 **Returns**
 
@@ -54,16 +54,16 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func) 
 ```
 
-परिणामी लेयर को बदलावों को ट्रैक करने के लिए कॉन्फ़िगर करें और किए गए बदलावों को सिंक्रनाइज़ करने के लिए डेटा स्रोत बनाएं।
+परिणामी लेयर को परिवर्तन ट्रैक करने के लिए कॉन्फ़िगर करें और किए गए परिवर्तनों को सिंक्रनाइज़ करने के लिए डेटा स्रोत बनाएं।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| table_name | string | टेबल का नाम जहाँ बदलाव किए जाएंगे। |
-| identity_attribute | string | एक विशेषता जो किसी फीचर को अद्वितीय रूप से पहचानने के लिए मानी जाएगी। |
-| overwrite_same_key | bool | यदि यह फ़्लैग true पर सेट किया गया है, तो लेयर में पहले से मौजूद समान यूनिक आइडेंटिफ़ायर वाले नए जोड़े गए फीचर को वर्तमान वाला ओवरराइट कर दिया जाएगा, और यदि अंतर पाया जाता है तो डेटा को अपडेटेड के रूप में पढ़ा जाएगा। |
-| db_func | string | फ़ंक्शन जो SQL क्वेरी में प्रदान किया जाएगा ताकि बाइनरी डेटा को वर्तमान डेटाबेस के जियोग्राफिक डेटा प्रतिनिधित्व में परिवर्तित किया जा सके। |
+| table_name | स्ट्रिंग | टेबल का वह नाम जहाँ परिवर्तन किए जाएंगे। |
+| identity_attribute | स्ट्रिंग | एक फ़ीचर का एट्रिब्यूट जो फ़ीचर को विशिष्ट रूप से पहचानने के लिए माना जाएगा। |
+| overwrite_same_key | bool | यदि यह फ़्लैग true पर सेट किया जाता है, तो लेयर में पहले से मौजूद समान यूनिक आइडेंटिफ़ायर वाले नए जोड़े गए फीचर को वर्तमान वाला ओवरराइट कर दिया जाएगा, और यदि अंतर पाया जाता है तो डेटा को अपडेटेड के रूप में पढ़ा जाएगा। |
+| db_func | स्ट्रिंग | फ़ंक्शन जो SQL क्वेरी में प्रदान किया जाएगा ताकि बाइनरी डेटा को वर्तमान डेटाबेस के जियोग्राफिक डेटा प्रतिनिधित्व में परिवर्तित किया जा सके। |
 
 **Returns**
 
@@ -79,13 +79,13 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  build() 
 ```
 
-यह मेथड [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) का इम्प्लीमेंटेशन प्राप्त करता है।
+यह मेथड [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) का कार्यान्वयन प्राप्त करता है।
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) का इम्प्लीमेंटेशन |
+| [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) का कार्यान्वयन |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_4}
@@ -95,13 +95,13 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  geometry_field(name) 
 ```
 
-उस फ़ील्ड का नाम कॉन्फ़िगर करता है जिससे ज्यामिति निकाली जाएगी।
+ज्यामिति निकाले जाने वाले फ़ील्ड का नाम कॉन्फ़िगर करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | ज्यामिति फ़ील्ड का नाम। |
+| नाम | स्ट्रिंग | ज्यामिति फ़ील्ड का नाम। |
 
 **Returns**
 
@@ -117,13 +117,13 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  srid_field(name) 
 ```
 
-स्पैशियल रेफ़रेंस सिस्टम आइडेंटिफ़ायर (srid) रखने वाले क्वेरी फ़ील्ड के नाम को कॉन्फ़िगर करना।
+स्पेशियल रेफरेंस सिस्टम आइडेंटिफ़ायर (srid) रखने वाले क्वेरी फ़ील्ड का नाम कॉन्फ़िगर करना।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | स्पैशियल रेफ़रेंस सिस्टम आइडेंटिफ़ायर रखने वाले क्वेरी फ़ील्ड का नाम। |
+| नाम | स्ट्रिंग | स्पेशियल रेफरेंस सिस्टम आइडेंटिफ़ायर रखने वाले क्वेरी फ़ील्ड का नाम। |
 
 **Returns**
 
@@ -139,13 +139,13 @@ url: /hi/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  use_external_srs_from_query(srs_query) 
 ```
 
-आपको डेटा स्रोत को थर्ड-पार्टी स्पैशियल रेफ़रेंस सिस्टम डेटा उपयोग करने के लिए कॉन्फ़िगर करने की अनुमति देता है, Aspose.GIS लाइब्रेरी में प्री-इंस्टॉल्ड डेटा को बायपास करते हुए।
+आपको डेटा स्रोत को कॉन्फ़िगर करने की अनुमति देता है ताकि वह थर्ड-पार्टी स्पेशियल रेफरेंस सिस्टम डेटा का उपयोग करे, Aspose.GIS लाइब्रेरी में पूर्व-स्थापित डेटा को बायपास करते हुए।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| srs_query | string | मुख्य क्वेरी में उपयोग किए गए अतिरिक्त स्थानिक निर्देशांक प्रणालियों के बारे में जानकारी प्राप्त करने के लिए क्वेरी। |
+| srs_query | स्ट्रिंग | मुख्य क्वेरी में उपयोग किए गए अतिरिक्त स्थानिक निर्देशांक प्रणालियों के बारे में जानकारी प्राप्त करने के लिए क्वेरी। |
 
 **Returns**
 

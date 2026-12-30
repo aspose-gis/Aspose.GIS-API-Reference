@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | DatabaseDataSourceBuilder क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | DatabaseDataSourceBuilder क्लास का एक नया इंस्टेंस प्रारंभ करता है |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [from_query(query)](#from_query_query_1) | कस्टम डेटाबेस क्वेरीज़ के लिए डेटा स्रोत को कॉन्फ़िगर करना। |
 
@@ -30,7 +30,7 @@ url: /hi/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
  DatabaseDataSourceBuilder() 
 ```
 
-DatabaseDataSourceBuilder क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
+DatabaseDataSourceBuilder क्लास का एक नया इंस्टेंस प्रारंभ करता है
 
 ### Method: from_query(query) {#from_query_query_1}
 
@@ -45,7 +45,7 @@ DatabaseDataSourceBuilder क्लास का नया इंस्टें
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| query | string | क्वेरी स्ट्रिंग। |
+| query | स्ट्रिंग | क्वेरी स्ट्रिंग। |
 
 **Returns**
 

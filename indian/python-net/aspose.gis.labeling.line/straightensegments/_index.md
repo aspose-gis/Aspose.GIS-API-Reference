@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.labeling.line/straightensegments/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | StraightenSegments क्लास का नया उदाहरण प्रारंभ करता है। |
+| [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | StraightenSegments क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | longest_length | double | r |  |
-| सेगमेंट्स | System.Collections.Generic.IReadOnlyList<MeasuredLineSegment> | r |  |
+| segments | System.Collections.Generic.IReadOnlyList<MeasuredLineSegment> | r |  |
 
 
 ### Constructor: StraightenSegments(measured_line) {#StraightenSegments_measured_line_1}
@@ -31,7 +31,7 @@ url: /hi/python-net/aspose.gis.labeling.line/straightensegments/
  StraightenSegments(measured_line) 
 ```
 
-StraightenSegments क्लास का नया उदाहरण प्रारंभ करता है।
+StraightenSegments क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 

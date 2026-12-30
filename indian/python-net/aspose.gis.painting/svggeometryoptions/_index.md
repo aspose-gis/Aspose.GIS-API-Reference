@@ -1,5 +1,5 @@
 ---
-title: "SvgGeometryOptions वर्ग"
+title: "SvgGeometryOptions क्लास"
 type: docs
 weight: 150
 url: /hi/python-net/aspose.gis.painting/svggeometryoptions/
@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.painting/svggeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SvgGeometryOptions()](#SvgGeometryOptions__1) | SvgGeometryOptions वर्ग की नई इंस्टेंस को प्रारंभ करता है |
+| [SvgGeometryOptions()](#SvgGeometryOptions__1) | SvgGeometryOptions क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 
@@ -30,5 +30,5 @@ url: /hi/python-net/aspose.gis.painting/svggeometryoptions/
  SvgGeometryOptions() 
 ```
 
-SvgGeometryOptions वर्ग की नई इंस्टेंस को प्रारंभ करता है
+SvgGeometryOptions क्लास का एक नया उदाहरण प्रारंभ करता है
 

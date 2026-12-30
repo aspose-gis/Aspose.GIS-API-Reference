@@ -14,9 +14,9 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [LayersMapBuilder()](#LayersMapBuilder__1) | LayersMapBuilder क्लास का नया उदाहरण आरंभ करता है |
+| [LayersMapBuilder()](#LayersMapBuilder__1) | LayersMapBuilder class का नया उदाहरण प्रारंभ करता है। |
 
 
 ### Constructor: LayersMapBuilder() {#LayersMapBuilder__1}
@@ -26,5 +26,5 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
  LayersMapBuilder() 
 ```
 
-LayersMapBuilder क्लास का नया उदाहरण आरंभ करता है
+LayersMapBuilder class का नया उदाहरण प्रारंभ करता है।
 

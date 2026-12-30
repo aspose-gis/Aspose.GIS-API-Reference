@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.common/globoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GlobOptions()](#GlobOptions__1) | GlobOptions क्लास का नया इंस्टेंस प्रारंभ करता है |
+| [GlobOptions()](#GlobOptions__1) | GlobOptions क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| escape_char | चर | r/w |  |
+| escape_char | char | r/w |  |
 | match_case | bool | r/w |  |
-| single_char | चर | r/w |  |
-| wild_card | चर | r/w |  |
+| single_char | char | r/w |  |
+| wild_card | char | r/w |  |
 
 
 ### Constructor: GlobOptions() {#GlobOptions__1}
@@ -33,5 +33,5 @@ url: /hi/python-net/aspose.gis.common/globoptions/
  GlobOptions() 
 ```
 
-GlobOptions क्लास का नया इंस्टेंस प्रारंभ करता है
+GlobOptions क्लास का एक नया उदाहरण प्रारंभ करता है
 

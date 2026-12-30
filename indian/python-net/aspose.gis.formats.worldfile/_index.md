@@ -11,4 +11,4 @@ url: /hi/python-net/aspose.gis.formats.worldfile/
 ## **Classes**
 | **क्लास** | **विवरण** |
 | :- | :- |
-| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | वर्ल्ड फ़ाइल के साथ रास्टर फ़ॉर्मेट्स के लिए एक ड्राइवर |
+| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | वर्ल्ड फ़ाइल के साथ रास्टर फ़ॉर्मेट के लिए एक ड्राइवर |

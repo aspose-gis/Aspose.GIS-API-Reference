@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.painting/placedcharacter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PlacedCharacter()](#PlacedCharacter__1) | PlacedCharacter क्लास का एक नया उदाहरण आरंभ करता है |
+| [PlacedCharacter()](#PlacedCharacter__1) | PlacedCharacter क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
 | घुमाएँ | double | r/w |  |
-| प्रतीक | चर | r/w |  |
+| प्रतीक | char | r/w |  |
 
 
 ### Constructor: PlacedCharacter() {#PlacedCharacter__1}
@@ -32,5 +32,5 @@ url: /hi/python-net/aspose.gis.painting/placedcharacter/
  PlacedCharacter() 
 ```
 
-PlacedCharacter क्लास का एक नया उदाहरण आरंभ करता है
+PlacedCharacter क्लास का एक नया उदाहरण प्रारंभ करता है
 

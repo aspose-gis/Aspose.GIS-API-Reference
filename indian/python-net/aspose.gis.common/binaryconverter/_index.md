@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | big_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 | little_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_bytes(value)](#get_bytes_value_1) |    |
 | [get_bytes(value)](#get_bytes_value_2) |    |
@@ -101,7 +101,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| मान | इंट |  |
+| मान | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| मान | लॉन्ग |  |
+| मान | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| मान | चर |  |
+| मान | char |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| मान | float |  |
+| मान | फ़्लोट |  |
 
 **Returns**
 
@@ -278,7 +278,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -301,13 +301,13 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| चर |  |
+| char |  |
 
 
 ### Method: to_double(value, start_index) {#to_double_value_start_index_13}
@@ -324,7 +324,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -347,7 +347,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -370,13 +370,13 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: to_int64(value, start_index) {#to_int64_value_start_index_16}
@@ -393,13 +393,13 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग |  |
+| long |  |
 
 
 ### Method: to_s_byte(value) {#to_s_byte_value_17}
@@ -438,13 +438,13 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| float |  |
+| फ़्लोट |  |
 
 
 ### Method: to_u_int16(value, start_index) {#to_u_int16_value_start_index_19}
@@ -461,7 +461,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -484,7 +484,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 
@@ -507,7 +507,7 @@ url: /hi/python-net/aspose.gis.common/binaryconverter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | मान | byte |  |
-| start_index | इंट |  |
+| start_index | int |  |
 
 **Returns**
 

@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | एक नया उदाहरण प्रारंभ करता है [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) क्लास का। |
+| [MultiBandColor()](#MultiBandColor__1) | नया उदाहरण प्रारंभ करता है [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) क्लास का। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | हमारे रास्टर के लिए अल्फा घटक निर्दिष्ट करता है। |
 | blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | हमारे रास्टर के लिए नीला घटक निर्दिष्ट करता है। |
 | green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | हमारे रास्टर के लिए हरा घटक निर्दिष्ट करता है। |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर यह लागू किया जाता है। |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता है और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर इसे लागू किया जाता है। |
 | red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | हमारे रास्टर के लिए लाल घटक निर्दिष्ट करता है। |
 
 
@@ -36,5 +36,5 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-एक नया उदाहरण प्रारंभ करता है [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) क्लास का।
+नया उदाहरण प्रारंभ करता है [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) क्लास का।
 

@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | field_description | [GdbFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription) | r |    |
 | has_field | bool | r |  |
 | is_field_null | bool | r |  |
-| row_id | इंट | r |  |
+| row_id | int | r |  |
 | table | [GdbTableFile](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [read_binary()](#read_binary__1) |    |
 | [read_date_time()](#read_date_time__2) |    |
@@ -84,7 +84,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| float |  |
+| फ़्लोट |  |
 
 
 ### Method: read_float64() {#read_float64__4}
@@ -164,7 +164,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_raster() {#read_raster__9}
@@ -180,7 +180,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_shape() {#read_shape__10}
@@ -212,7 +212,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: read_xml() {#read_xml__12}
@@ -228,6 +228,6 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 

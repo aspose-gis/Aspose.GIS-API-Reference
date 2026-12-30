@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbasefield/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [DBaseField()](#DBaseField__1) | DBaseField क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | DBaseField क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [DBaseField()](#DBaseField__1) | DBaseField क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | DBaseField क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| दशमलव | इंट | r |  |
-| लंबाई | इंट | r |  |
-| नाम | string | r |  |
-| ऑफ़सेट | इंट | r |  |
-| प्रकार | चर | r |  |
+| दशमलव | int | r |  |
+| लंबाई | int | r |  |
+| नाम | स्ट्रिंग | r |  |
+| ऑफ़सेट | int | r |  |
+| प्रकार | char | r |  |
 
 
 ### Constructor: DBaseField() {#DBaseField__1}
@@ -35,7 +35,7 @@ url: /hi/python-net/aspose.gis.common.formats.dbase/dbasefield/
  DBaseField() 
 ```
 
-DBaseField क्लास का एक नया उदाहरण प्रारंभ करता है
+DBaseField क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 ### Constructor: DBaseField(name, type, length, decimals, offset) {#DBaseField_name_type_length_decimals_offset_2}
 
@@ -44,15 +44,15 @@ DBaseField क्लास का एक नया उदाहरण प्र�
  DBaseField(name, type, length, decimals, offset) 
 ```
 
-DBaseField क्लास का एक नया उदाहरण प्रारंभ करता है
+DBaseField क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| प्रकार | चर |  |
-| लंबाई | इंट |  |
-| दशमलव | इंट |  |
-| ऑफ़सेट | इंट |  |
+| नाम | स्ट्रिंग |  |
+| प्रकार | char |  |
+| लंबाई | int |  |
+| दशमलव | int |  |
+| ऑफ़सेट | int |  |
 

@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | GdbFieldDescription क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | GdbFieldDescription क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| उपनाम | string | r/w |  |
+| उपनाम | स्ट्रिंग | r/w |  |
 | default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | is_nullable | bool | r/w |  |
-| नाम | string | r/w |  |
+| नाम | स्ट्रिंग | r/w |  |
 | width | uint | r/w |  |
 
 
@@ -35,7 +35,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
  GdbFieldDescription(type) 
 ```
 
-GdbFieldDescription क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
+GdbFieldDescription क्लास का एक नया उदाहरण आरंभ करता है
 
 **Parameters:**
 

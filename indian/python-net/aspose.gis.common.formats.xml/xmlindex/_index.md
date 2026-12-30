@@ -14,8 +14,8 @@ url: /hi/python-net/aspose.gis.common.formats.xml/xmlindex/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| गिनती | इंट | r |  |
+| गणना | int | r |  |
 
 

@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.projections/projectionexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [ProjectionException()](#ProjectionException__1) | ProjectionException क्लास का एक नया उदाहरण प्रारंभ करता है |
 | [ProjectionException(message)](#ProjectionException_message_2) | ProjectionException क्लास का एक नया उदाहरण प्रारंभ करता है |
@@ -42,5 +42,5 @@ ProjectionException क्लास का एक नया उदाहरण �
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| संदेश | string |  |
+| संदेश | स्ट्रिंग |  |
 

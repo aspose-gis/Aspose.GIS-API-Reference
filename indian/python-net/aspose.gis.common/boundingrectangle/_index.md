@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common/boundingrectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [BoundingRectangle()](#BoundingRectangle__1) | BoundingRectangle क्लास का नया इंस्टेंस प्रारंभ करता है |
-| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | BoundingRectangle क्लास का नया इंस्टेंस प्रारंभ करता है |
+| [BoundingRectangle()](#BoundingRectangle__1) | BoundingRectangle क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | BoundingRectangle क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | क्षेत्रफल | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -33,9 +33,9 @@ url: /hi/python-net/aspose.gis.common/boundingrectangle/
 | y_max | double | r/w |  |
 | y_min | double | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [clone()](#clone__1) | वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है। |
+| [clone()](#clone__1) | वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है। |
 | [contains(c)](#contains_c_2) |    |
 | [contains(other)](#contains_other_3) |    |
 | [contains(x, y)](#contains_x_y_4) |    |
@@ -63,7 +63,7 @@ url: /hi/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle() 
 ```
 
-BoundingRectangle क्लास का नया इंस्टेंस प्रारंभ करता है
+BoundingRectangle क्लास का एक नया उदाहरण प्रारंभ करता है
 
 ### Constructor: BoundingRectangle(x_min, y_min, x_max, y_max) {#BoundingRectangle_x_min_y_min_x_max_y_max_2}
 
@@ -72,7 +72,7 @@ BoundingRectangle क्लास का नया इंस्टेंस प�
  BoundingRectangle(x_min, y_min, x_max, y_max) 
 ```
 
-BoundingRectangle क्लास का नया इंस्टेंस प्रारंभ करता है
+BoundingRectangle क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
@@ -90,7 +90,7 @@ BoundingRectangle क्लास का नया इंस्टेंस प�
  clone() 
 ```
 
-वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है।
+वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है।
 
 **Returns**
 

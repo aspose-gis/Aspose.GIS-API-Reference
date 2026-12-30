@@ -14,27 +14,27 @@ url: /hi/python-net/aspose.gis.common/circulararc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [CircularArc()](#CircularArc__1) | CircularArc क्लास का नया उदाहरण प्रारंभ करता है |
-| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | CircularArc क्लास का नया उदाहरण प्रारंभ करता है |
-| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | CircularArc क्लास का नया उदाहरण प्रारंभ करता है |
+| [CircularArc()](#CircularArc__1) | CircularArc क्लास की नई इंस्टेंस को प्रारंभ करता है |
+| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | CircularArc क्लास की नई इंस्टेंस को प्रारंभ करता है |
+| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | CircularArc क्लास की नई इंस्टेंस को प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | circle_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| is_circle | bool | r |  |
-| is_clockwise | bool | r |  |
-| is_line | bool | r |  |
-| is_minor | bool | r |  |
-| is_point | bool | r |  |
+| वृत्त_है | bool | r |  |
+| घड़ी_की_दिशा_में | bool | r |  |
+| रेखा_है | bool | r |  |
+| छोटा_है | bool | r |  |
+| बिंदु_है | bool | r |  |
 | लंबाई | double | r |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | त्रिज्या | double | r |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [equal(other)](#equal_other_1) |    |
 | [from_center(center, radius, start_angle_rad, end_angle_rad, clockwise)](#from_center_center_radius_start_angle_rad_end_angle_rad_clockwise_2) |    |
@@ -53,7 +53,7 @@ url: /hi/python-net/aspose.gis.common/circulararc/
  CircularArc() 
 ```
 
-CircularArc क्लास का नया उदाहरण प्रारंभ करता है
+CircularArc क्लास की नई इंस्टेंस को प्रारंभ करता है
 
 ### Constructor: CircularArc(start, mid, end) {#CircularArc_start_mid_end_2}
 
@@ -62,7 +62,7 @@ CircularArc क्लास का नया उदाहरण प्रार�
  CircularArc(start, mid, end) 
 ```
 
-CircularArc क्लास का नया उदाहरण प्रारंभ करता है
+CircularArc क्लास की नई इंस्टेंस को प्रारंभ करता है
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ CircularArc क्लास का नया उदाहरण प्रार�
  CircularArc(x0, y0, x1, y1, x2, y2) 
 ```
 
-CircularArc क्लास का नया उदाहरण प्रारंभ करता है
+CircularArc क्लास की नई इंस्टेंस को प्रारंभ करता है
 
 **Parameters:**
 

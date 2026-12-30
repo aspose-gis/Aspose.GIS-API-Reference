@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapLayerOptions()](#MapLayerOptions__1) | MapLayerOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
+| [MapLayerOptions()](#MapLayerOptions__1) | MapLayerOptions class का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | फ़ीचर्स का लेबलिंग। डिफ़ॉल्ट null है। |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | फ़ीचर की लेबलिंग। डिफ़ॉल्ट रूप से null। |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | वेक्टर लेयर। |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | लेयर स्पैशियल रेफ़रेंस के लिए मान निर्दिष्ट करता है। |
-| symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | वेक्टर सिंबलाइज़र। |
+| symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | वेक्टर सिम्बोलाइज़र। |
 
 
 ### Constructor: MapLayerOptions() {#MapLayerOptions__1}
@@ -33,5 +33,5 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
  MapLayerOptions() 
 ```
 
-MapLayerOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
+MapLayerOptions class का नया उदाहरण प्रारंभ करता है
 

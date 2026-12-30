@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.formats.pngw/pngwdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर रास्टर लेयर्स खोल सकता है। |
+| can_open_layers | bool | r | एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर रास्टर लेयर्स खोल सकता है या नहीं। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [open_layer(path)](#open_layer_path_1) | पढ़ने के लिए एक लेयर खोलता है। |
 | [open_layer(path)](#open_layer_path_2) | पढ़ने के लिए एक लेयर खोलता है। |
@@ -47,7 +47,7 @@ url: /hi/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 | प्रकार | विवरण |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) का। |
 
 
 ### Method: open_layer(path) {#open_layer_path_2}
@@ -63,13 +63,13 @@ url: /hi/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) का। |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_3}
@@ -92,7 +92,7 @@ url: /hi/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 | प्रकार | विवरण |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) का। |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_4}
@@ -108,13 +108,13 @@ url: /hi/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | एक उदाहरण [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) का। |
 
 

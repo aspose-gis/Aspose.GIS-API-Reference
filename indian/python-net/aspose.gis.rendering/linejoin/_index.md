@@ -5,7 +5,7 @@ weight: 450
 url: /hi/python-net/aspose.gis.rendering/linejoin/
 ---
 
-निर्धारित करता है कि लाइन सेगमेंट के अंतर्संबंधों पर लाइनों को कैसे रेंडर किया जाता है।
+निर्धारित करता है कि लाइन खंडों के प्रतिच्छेद पर लाइनों को कैसे रेंडर किया जाए।
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -18,4 +18,4 @@ url: /hi/python-net/aspose.gis.rendering/linejoin/
 | :- | :- |
 | BEVEL | विकर्ण कोना। |
 | MITER | तीखा कोना। |
-| ROUND | गोल कोना। |
+| ROUND | गोल किनारा। |

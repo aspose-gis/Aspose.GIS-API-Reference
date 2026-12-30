@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | KmlAbstractColorStyle क्लास का नया उदाहरण आरंभ करता है। |
+| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | KmlAbstractColorStyle क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | रंग | System.Drawing.Color | r/w | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | ग्राफिक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal. |
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
  KmlAbstractColorStyle() 
 ```
 
-KmlAbstractColorStyle क्लास का नया उदाहरण आरंभ करता है।
+KmlAbstractColorStyle क्लास का नया उदाहरण आरंभ करता है
 

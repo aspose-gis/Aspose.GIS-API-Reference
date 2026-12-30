@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis/attributesconverteractions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [AttributesConverterActions()](#AttributesConverterActions__1) | AttributesConverterActions क्लास की नई इंस्टेंस को प्रारंभ करता है। |
+| [AttributesConverterActions()](#AttributesConverterActions__1) | AttributesConverterActions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| बहिष्कृत | bool | r/w | गंतव्य लेयर से गुण को बहिष्कृत करने के लिए <see langword="true" /> सेट करता है। प्रारंभिक मान <see langword="false" /> है। |
+| बहिष्कृत करें | bool | r/w | गंतव्य लेयर से एट्रिब्यूट को बहिष्कृत करने के लिए <see langword="true" /> सेट करता है। प्रारंभिक मान <see langword="false" /> है। |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}
@@ -30,5 +30,5 @@ url: /hi/python-net/aspose.gis/attributesconverteractions/
  AttributesConverterActions() 
 ```
 
-AttributesConverterActions क्लास की नई इंस्टेंस को प्रारंभ करता है।
+AttributesConverterActions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
 

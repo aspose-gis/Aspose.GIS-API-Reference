@@ -16,18 +16,18 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MarkerPatternFill()](#MarkerPatternFill__1) | नए [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
-| [MarkerPatternFill(other)](#MarkerPatternFill_other_2) | नए [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [MarkerPatternFill()](#MarkerPatternFill__1) | एक नया उदाहरण प्रारंभ करता है [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास। |
+| [MarkerPatternFill(other)](#MarkerPatternFill_other_2) | एक नया उदाहरण प्रारंभ करता है [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | समांतर रेखा में मार्करों के लिए क्षैतिज ऑफ़सेट निर्दिष्ट करता है। |
+| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | सम संख्या वाली क्षैतिज रेखा में मार्करों के लिए क्षैतिज ऑफसेट निर्दिष्ट करता है। |
 | horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मार्करों के बीच क्षैतिज अंतराल निर्दिष्ट करता है। |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | भरण के लिए मार्कर सिम्बोलाइज़र निर्दिष्ट करता है। |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को छोड़ देता है जिस पर यह लागू किया गया है। |
-| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | समांतर लंबवत रेखा में मार्करों के लिए ऊर्ध्वाधर ऑफ़सेट निर्दिष्ट करता है। |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | यह [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को स्किप करता है जिस पर यह लागू किया गया है। |
+| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | सम संख्या वाली ऊर्ध्वाधर रेखा में मार्करों के लिए ऊर्ध्वाधर ऑफसेट निर्दिष्ट करता है। |
 | vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मार्करों के बीच ऊर्ध्वाधर अंतराल निर्दिष्ट करता है। |
 
 
@@ -38,7 +38,7 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
  MarkerPatternFill() 
 ```
 
-नए [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
+एक नया उदाहरण प्रारंभ करता है [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास।
 
 ### Constructor: MarkerPatternFill(other) {#MarkerPatternFill_other_2}
 
@@ -47,11 +47,11 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
  MarkerPatternFill(other) 
 ```
 
-नए [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
+एक नया उदाहरण प्रारंभ करता है [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) क्लास।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other | [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill) | डेटा कॉपी करने के लिए अन्य [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/)। |
+| other | [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill) | डेटा कॉपी करने के लिए अन्य [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) से। |
 

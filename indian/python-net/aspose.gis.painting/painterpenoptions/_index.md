@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.painting/painterpenoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PainterPenOptions()](#PainterPenOptions__1) | PainterPenOptions क्लास का नया उदाहरण आरंभ करता है |
+| [PainterPenOptions()](#PainterPenOptions__1) | PainterPenOptions क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
 | रंग | System.Drawing.Color | r/w |  |
@@ -36,5 +36,5 @@ url: /hi/python-net/aspose.gis.painting/painterpenoptions/
  PainterPenOptions() 
 ```
 
-PainterPenOptions क्लास का नया उदाहरण आरंभ करता है
+PainterPenOptions क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 

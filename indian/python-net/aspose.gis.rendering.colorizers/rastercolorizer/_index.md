@@ -14,8 +14,8 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/rastercolorizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर यह लागू किया जाता है। |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता है और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर इसे लागू किया जाता है। |
 
 

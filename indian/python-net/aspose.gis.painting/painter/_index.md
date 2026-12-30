@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.painting/painter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Painter(engine)](#Painter_engine_1) | Painter क्लास का नया उदाहरण आरंभ करता है |
+| [Painter(engine)](#Painter_engine_1) | Painter क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | फ़ॉन्ट | System.Drawing.Font | r/w |  |
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis.painting/painter/
 | rounded_width | double | r |  |
 | tranformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | draw_characters(path) |  |
 | draw_ellipse(center, rx, ry) |  |
@@ -55,7 +55,7 @@ url: /hi/python-net/aspose.gis.painting/painter/
  Painter(engine) 
 ```
 
-Painter क्लास का नया उदाहरण आरंभ करता है
+Painter क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
@@ -76,7 +76,7 @@ Painter क्लास का नया उदाहरण आरंभ कर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 | फ़ॉन्ट | System.Drawing.Font |  |
 
 **Returns**
@@ -99,7 +99,7 @@ Painter क्लास का नया उदाहरण आरंभ कर�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 | फ़ॉन्ट | System.Drawing.Font |  |
 
 **Returns**

@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MifTokenizer(path)](#MifTokenizer_path_1) | MifTokenizer क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [MifTokenizer(path)](#MifTokenizer_path_2) | MifTokenizer क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [MifTokenizer(path)](#MifTokenizer_path_1) | MifTokenizer क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [MifTokenizer(path)](#MifTokenizer_path_2) | MifTokenizer क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | एन्कोडिंग | System.Text.Encoding | r/w |  |
-| line_number | लॉन्ग | r |  |
-| स्थिति | लॉन्ग | r |  |
+| line_number | long | r |  |
+| स्थिति | long | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [peek_token()](#peek_token__1) |    |
 | [read_char(description)](#read_char_description_2) |    |
@@ -46,13 +46,13 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-MifTokenizer क्लास का एक नया उदाहरण प्रारंभ करता है
+MifTokenizer क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 ### Constructor: MifTokenizer(path) {#MifTokenizer_path_2}
 
@@ -61,7 +61,7 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
  MifTokenizer(path) 
 ```
 
-MifTokenizer क्लास का एक नया उदाहरण प्रारंभ करता है
+MifTokenizer क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
@@ -98,13 +98,13 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| विवरण | string |  |
+| विवरण | स्ट्रिंग |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| चर |  |
+| char |  |
 
 
 ### Method: read_double(description) {#read_double_description_3}
@@ -120,7 +120,7 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| विवरण | string |  |
+| विवरण | स्ट्रिंग |  |
 
 **Returns**
 
@@ -142,13 +142,13 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| विवरण | string |  |
+| विवरण | स्ट्रिंग |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_keyword(description) {#read_keyword_description_5}
@@ -164,13 +164,13 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| विवरण | string |  |
+| विवरण | स्ट्रिंग |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: read_string(description) {#read_string_description_6}
@@ -186,13 +186,13 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| विवरण | string |  |
+| विवरण | स्ट्रिंग |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: read_token() {#read_token__7}
@@ -225,7 +225,7 @@ MifTokenizer क्लास का एक नया उदाहरण प्�
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | expected_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) |  |
-| विवरण | string |  |
+| विवरण | स्ट्रिंग |  |
 
 **Returns**
 

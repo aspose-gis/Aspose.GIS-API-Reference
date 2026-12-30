@@ -1,5 +1,5 @@
 ---
-title: "MifTokenType एन्यूमरेशन"
+title: "MifTokenType एनेमरेशन"
 type: docs
 weight: 50
 url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/
@@ -21,6 +21,6 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | EOF |  |
 | कीवर्ड |  |
 | न्यूलाइन |  |
-| NUMBER |  |
+| संख्या |  |
 | खोलें |  |
 | STRING |  |

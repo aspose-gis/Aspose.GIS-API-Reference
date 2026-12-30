@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common/idsequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [IdSequence(prefix)](#IdSequence_prefix_1) | IdSequence क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [IdSequence(prefix)](#IdSequence_prefix_1) | IdSequence क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_next()](#get_next__1) |    |
 
@@ -30,13 +30,13 @@ url: /hi/python-net/aspose.gis.common/idsequence/
  IdSequence(prefix) 
 ```
 
-IdSequence क्लास का एक नया उदाहरण प्रारंभ करता है
+IdSequence क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| उपसर्ग | string |  |
+| प्रिफिक्स | स्ट्रिंग |  |
 
 ### Method: get_next() {#get_next__1}
 
@@ -51,6 +51,6 @@ IdSequence क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 

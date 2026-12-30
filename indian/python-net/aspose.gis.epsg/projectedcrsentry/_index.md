@@ -14,20 +14,20 @@ url: /hi/python-net/aspose.gis.epsg/projectedcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ProjectedCrsEntry क्लास का नया उदाहरण आरंभ करता है |
+| [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ProjectedCrsEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| axises_orientation | string | r |  |
-| geographic_crs_code | इंट | r |  |
-| नाम | string | r |  |
-| projection_method_code | इंट | r |  |
-| projection_parameters_value_code | इंट | r |  |
-| unit_code | इंट | r |  |
+| axises_orientation | स्ट्रिंग | r |  |
+| geographic_crs_code | int | r |  |
+| नाम | स्ट्रिंग | r |  |
+| projection_method_code | int | r |  |
+| projection_parameters_value_code | int | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)](#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1) |    |
 
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.epsg/projectedcrsentry/
  ProjectedCrsEntry() 
 ```
 
-ProjectedCrsEntry क्लास का नया उदाहरण आरंभ करता है
+ProjectedCrsEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Method: create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)  [static] {#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1}
 
@@ -54,12 +54,12 @@ ProjectedCrsEntry क्लास का नया उदाहरण आरं�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| geog_crs_code | इंट |  |
-| unit_code | इंट |  |
-| projection_method_code | इंट |  |
-| projection_parameters_value_code | इंट |  |
-| axises_orientation | string |  |
+| नाम | स्ट्रिंग |  |
+| geog_crs_code | int |  |
+| unit_code | int |  |
+| projection_method_code | int |  |
+| projection_parameters_value_code | int |  |
+| axises_orientation | स्ट्रिंग |  |
 
 **Returns**
 

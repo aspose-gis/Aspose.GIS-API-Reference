@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common/numberoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | EPSILON [static] | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clamp(value, min, max)](#clamp_value_min_max_1) |    |
 | [degrees_to_radians(degrees)](#degrees_to_radians_degrees_2) |    |
@@ -91,7 +91,7 @@ url: /hi/python-net/aspose.gis.common/numberoperations/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| डिग्री | इंट |  |
+| डिग्री | int |  |
 
 **Returns**
 
@@ -255,8 +255,8 @@ url: /hi/python-net/aspose.gis.common/numberoperations/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
-| टॉलरेंस | double |  |
+| देशांतर_रेडियन_में | double |  |
+| सहनशीलता | double |  |
 
 **Returns**
 

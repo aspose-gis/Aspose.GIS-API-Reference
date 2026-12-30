@@ -16,9 +16,9 @@ url: /hi/python-net/aspose.gis.formats.postgis/postgisdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | डेटा स्रोत [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) को कॉन्फ़िगर करने की प्रक्रिया की शुरुआत की अनुमति देता है ताकि इसके साथ आगे काम किया जा सके। |
+| [from_definition(table_name)](#from_definition_table_name_1) | डेटा स्रोत [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) को कॉन्फ़िगर करने की प्रक्रिया की शुरुआत की अनुमति देता है, जिससे आगे इसका उपयोग किया जा सके। |
 | [from_query(query)](#from_query_query_2) | कस्टम डेटाबेस क्वेरीज़ के लिए डेटा स्रोत को कॉन्फ़िगर करना। |
 
 
@@ -29,13 +29,13 @@ url: /hi/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-डेटा स्रोत [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) को कॉन्फ़िगर करने की प्रक्रिया की शुरुआत की अनुमति देता है ताकि इसके साथ आगे काम किया जा सके।
+डेटा स्रोत [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) को कॉन्फ़िगर करने की प्रक्रिया की शुरुआत की अनुमति देता है, जिससे आगे इसका उपयोग किया जा सके।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| table_name | string | डेटा निकालने के लिए डेटाबेस तालिका का नाम |
+| table_name | स्ट्रिंग | डेटाबेस तालिका का नाम जिससे डेटा निकाला जाएगा |
 
 **Returns**
 
@@ -57,7 +57,7 @@ url: /hi/python-net/aspose.gis.formats.postgis/postgisdriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| query | string | क्वेरी स्ट्रिंग। |
+| query | स्ट्रिंग | क्वेरी स्ट्रिंग। |
 
 **Returns**
 
