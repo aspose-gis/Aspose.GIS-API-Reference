@@ -14,8 +14,8 @@ url: /zh/python-net/aspose.gis.geometries/geometrydimension/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
-| LINE | 一维（线）。 |
-| POINT | 零维（点）。 |
+| 线 | 1 维（线）。 |
+| 点 | 0 维（点）。 |
 | 表面 | 二维（表面）。 |

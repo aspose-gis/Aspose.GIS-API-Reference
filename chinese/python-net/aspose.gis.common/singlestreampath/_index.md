@@ -16,16 +16,16 @@ url: /zh/python-net/aspose.gis.common/singlestreampath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | 初始化 SingleStreamPath 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | location | string | r |  |
-| separator | 字符 | r |  |
+| separator | char | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -49,7 +49,7 @@ url: /zh/python-net/aspose.gis.common/singlestreampath/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| 流 | _io.BufferedRandom |  |
 
 ### Method: combine(path) {#combine_path_1}
 
@@ -64,7 +64,7 @@ url: /zh/python-net/aspose.gis.common/singlestreampath/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 
 **Returns**
 
@@ -162,7 +162,7 @@ url: /zh/python-net/aspose.gis.common/singlestreampath/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 
 **Returns**
 

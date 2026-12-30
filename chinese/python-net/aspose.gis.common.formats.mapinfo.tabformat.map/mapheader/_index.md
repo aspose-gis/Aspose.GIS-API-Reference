@@ -14,36 +14,36 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [MapHeader()](#MapHeader__1) | 初始化 MapHeader 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | block_size | short | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| brushes_count | 整数 | r/w |  |
+| brushes_count | int | r/w |  |
 | coordinate_precision | byte | r/w |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
 | coordinate_system_to_distance_units | double | r/w |  |
 | distance_units_code | byte | r/w |  |
 | first_block_size | short | r |  |
-| first_garbage_block_position | 整数 | r/w |  |
-| first_index_block_position | 整数 | r/w |  |
-| first_tool_block_position | 整数 | r/w |  |
-| fonts_count | 整数 | r/w |  |
-| lines_count | 整数 | r/w |  |
+| first_garbage_block_position | int | r/w |  |
+| first_index_block_position | int | r/w |  |
+| first_tool_block_position | int | r/w |  |
+| fonts_count | int | r/w |  |
+| lines_count | int | r/w |  |
 | map_file_version | short | r/w |  |
-| maximal_coordinates_buffer_size | 整数 | r/w |  |
+| maximal_coordinates_buffer_size | int | r/w |  |
 | maximal_spatial_index_depth | byte | r/w |  |
 | objects_length_array_id | byte | r/w |  |
-| pens_count | 整数 | r/w |  |
-| points_count | 整数 | r/w |  |
+| pens_count | int | r/w |  |
+| points_count | int | r/w |  |
 | reflect_x_axis_coordinate | byte | r/w |  |
-| regions_count | 整数 | r/w |  |
-| symbols_count | 整数 | r/w |  |
-| texts_count | 整数 | r/w |  |
-| tool_blocks_count | 整数 | r/w |  |
+| regions_count | int | r/w |  |
+| symbols_count | int | r/w |  |
+| texts_count | int | r/w |  |
+| tool_blocks_count | int | r/w |  |
 | transform | [MapTransform](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform) | r/w |    |
 
 

@@ -14,13 +14,13 @@ url: /zh/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [KmlItemIcon()](#KmlItemIcon__1) | 初始化 KmlItemIcon 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| href | string | r/w | 指定资源位置为 URL。<br/>            默认值为 <see langword="null" />，表示 href 为空。 |
+| href | string | r/w | 指定资源位置为 URL。<br/>            默认值为 <see langword=\"null\" /> 表示 href 为无。 |
 | state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | 指定 NetworkLink 或 Folder 的当前状态。<br/>            默认值为 [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/)。 |
 | sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | 指定 NetworkLink 或 Folder 的附加状态。<br/>            默认值为 [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/)。 |
 

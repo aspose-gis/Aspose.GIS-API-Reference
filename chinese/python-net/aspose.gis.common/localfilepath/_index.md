@@ -16,16 +16,16 @@ url: /zh/python-net/aspose.gis.common/localfilepath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [LocalFilePath(path)](#LocalFilePath_path_1) | 初始化 LocalFilePath 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | location | string | r |  |
-| separator | 字符 | r |  |
+| separator | char | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [combine(filename)](#combine_filename_1) |    |
 | delete() |  |
@@ -49,7 +49,7 @@ url: /zh/python-net/aspose.gis.common/localfilepath/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string |  |
+| 路径 | string |  |
 
 ### Method: combine(filename) {#combine_filename_1}
 

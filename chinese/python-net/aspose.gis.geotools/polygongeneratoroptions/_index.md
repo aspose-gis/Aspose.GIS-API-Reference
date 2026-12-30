@@ -14,21 +14,21 @@ url: /zh/python-net/aspose.gis.geotools/polygongeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | 默认使用初始化字段创建实例。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 计数 | 整数 | r/w | 要创建的多边形数量。 |
-| maximum_polygon_points | 整数 | r/w | 生成的多边形的最大长度。 |
-| minimum_polygon_points | 整数 | r/w | 生成的多边形的最小长度。 |
+| 计数 | int | r/w | 要创建的多边形数量。 |
+| maximum_polygon_points | int | r/w | 生成多边形的最大长度。 |
+| minimum_polygon_points | int | r/w | 生成多边形的最小长度。 |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | 生成单元格中的放置模式。 |
-| 种子 | 整数 | r/w | 用于计算伪随机数序列的种子值的数字。 |
+| seed | int | r/w | 用于计算伪随机数序列的种子值的数字。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [clone()](#clone__1) | 克隆对象到另一个对象。 |
+| [clone()](#clone__1) | 将对象克隆到另一个对象。 |
 
 
 ### Constructor: PolygonGeneratorOptions() {#PolygonGeneratorOptions__1}
@@ -47,7 +47,7 @@ url: /zh/python-net/aspose.gis.geotools/polygongeneratoroptions/
  clone() 
 ```
 
-克隆对象到另一个对象。
+将对象克隆到另一个对象。
 
 **Returns**
 

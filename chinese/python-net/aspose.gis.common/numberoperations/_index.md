@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.common/numberoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | EPSILON [静态] | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [clamp(value, min, max)](#clamp_value_min_max_1) |    |
 | [degrees_to_radians(degrees)](#degrees_to_radians_degrees_2) |    |
@@ -45,7 +45,7 @@ url: /zh/python-net/aspose.gis.common/numberoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| value | double |  |
+| 值 | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -91,7 +91,7 @@ url: /zh/python-net/aspose.gis.common/numberoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| 度 | 整数 |  |
+| 度 | int |  |
 
 **Returns**
 
@@ -256,7 +256,7 @@ url: /zh/python-net/aspose.gis.common/numberoperations/
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
 | longitude_in_radians | double |  |
-| tolerance | double |  |
+| 容差 | double |  |
 
 **Returns**
 

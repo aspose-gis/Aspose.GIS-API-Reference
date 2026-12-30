@@ -14,10 +14,10 @@ url: /zh/python-net/aspose.gis/gisexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [GisException()](#GisException__1) | 初始化一个新的 [GisException](/psd/python-net/aspose.gis/gisexception/) 类实例。 |
-| [GisException(message)](#GisException_message_2) | 初始化一个新的 [GisException](/psd/python-net/aspose.gis/gisexception/) 类实例。 |
+| [GisException()](#GisException__1) | 初始化 [GisException](/psd/python-net/aspose.gis/gisexception/) 类的新实例。 |
+| [GisException(message)](#GisException_message_2) | 初始化 [GisException](/psd/python-net/aspose.gis/gisexception/) 类的新实例。 |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /zh/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-初始化一个新的 [GisException](/psd/python-net/aspose.gis/gisexception/) 类实例。
+初始化 [GisException](/psd/python-net/aspose.gis/gisexception/) 类的新实例。
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,7 +36,7 @@ url: /zh/python-net/aspose.gis/gisexception/
  GisException(message) 
 ```
 
-初始化一个新的 [GisException](/psd/python-net/aspose.gis/gisexception/) 类实例。
+初始化 [GisException](/psd/python-net/aspose.gis/gisexception/) 类的新实例。
 
 **Parameters:**
 

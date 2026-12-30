@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis/license/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [License()](#License__1) | 初始化此类的新实例。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | set_license(license_name) |  |
 | [set_license(stream)](#set_license_stream_1) | 为组件授权。 |
@@ -46,5 +46,5 @@ url: /zh/python-net/aspose.gis/license/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | 包含许可证的流。 |
+| 流 | _io.BufferedRandom | 包含许可证的流。 |
 

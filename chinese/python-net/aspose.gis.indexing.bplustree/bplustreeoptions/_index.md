@@ -14,15 +14,15 @@ url: /zh/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [BPlusTreeOptions()](#BPlusTreeOptions__1) | 初始化 BPlusTreeOptions 类的新实例 |
+| [BPlusTreeOptions()](#BPlusTreeOptions__1) | 初始化 BPlusTreeOptions 类的新实例。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| cache_size | 整数 | r/w |  |
-| dirty_nodes_capacity | 整数 | r/w |  |
-| max_values_per_node | 整数 | r/w |  |
+| cache_size | int | r/w |  |
+| dirty_nodes_capacity | int | r/w |  |
+| max_values_per_node | int | r/w |  |
 
 
 ### Constructor: BPlusTreeOptions() {#BPlusTreeOptions__1}
@@ -32,5 +32,5 @@ url: /zh/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
  BPlusTreeOptions() 
 ```
 
-初始化 BPlusTreeOptions 类的新实例
+初始化 BPlusTreeOptions 类的新实例。
 

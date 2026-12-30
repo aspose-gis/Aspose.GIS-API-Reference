@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.formats.xyztile/xyzconnection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [XyzConnection(url_template)](#XyzConnection_url_template_1) | 创建一个新的实例 [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/)。 |
+| [XyzConnection(url_template)](#XyzConnection_url_template_1) | 创建一个新的 [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) 实例。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | url | string | r | URL 模板。 |
 
@@ -30,7 +30,7 @@ url: /zh/python-net/aspose.gis.formats.xyztile/xyzconnection/
  XyzConnection(url_template) 
 ```
 
-创建一个新的实例 [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/)。
+创建一个新的 [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) 实例。
 
 **Parameters:**
 

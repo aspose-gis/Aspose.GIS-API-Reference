@@ -14,10 +14,10 @@ url: /zh/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
-| 贝塞尔 |  |
-| 圆弧 |  |
-| 椭圆弧 |  |
-| LINE |  |
-| 螺旋 |  |
+| BEZIER |  |
+| CIRCULAR_ARC |  |
+| ELLIPTIC_ARC |  |
+| 线 |  |
+| SPIRAL |  |

@@ -14,17 +14,17 @@ url: /zh/python-net/aspose.gis.labeling.line/symboltetragon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | 初始化 SymbolTetragon 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | 角度 | double | r |  |
-| symbol_index | 整数 | r |  |
+| symbol_index | int | r |  |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | translate(delta) |  |
 
@@ -47,5 +47,5 @@ url: /zh/python-net/aspose.gis.labeling.line/symboltetragon/
 | width | double |  |
 | 高度 | double |  |
 | 角度 | double |  |
-| symbol_index | 整数 |  |
+| symbol_index | int |  |
 

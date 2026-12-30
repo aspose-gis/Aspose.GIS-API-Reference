@@ -14,16 +14,16 @@ url: /zh/python-net/aspose.gis.common.formats.xml/xmlindex2/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [XmlIndex2(stream)](#XmlIndex2_stream_1) | 初始化 XmlIndex2 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 计数 | 整数 | r |  |
+| 计数 | int | r |  |
 | offsets_pos | System.Collections.Generic.IReadOnlyList<long> | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | build(root_name, split_name, symbol_to_replace_illegal) |  |
 | build(root_name, split_names, symbol_to_replace_illegal) |  |
@@ -42,5 +42,5 @@ url: /zh/python-net/aspose.gis.common.formats.xml/xmlindex2/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom |  |
+| 流 | _io.BufferedRandom |  |
 

@@ -14,7 +14,7 @@ url: /zh/python-net/aspose.gis.geometries/geometrytype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
 | CIRCULAR_STRING | 该几何对象是一个 [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/)。 |
 | COMPOUND_CURVE | 该几何对象是一个 [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/)。 |
@@ -22,7 +22,7 @@ url: /zh/python-net/aspose.gis.geometries/geometrytype/
 | GEOMETRY_COLLECTION | 该几何对象是一个 [IGeometryCollection](/psd/python-net/aspose.gis.geometries/igeometrycollection/)。 |
 | LINEAR_RING | 该几何对象是一个 [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/)。 |
 | LINE_STRING | 该几何对象是一个 [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)。 |
-| MIXED | 几何类型为混合。 |
+| 混合 | 几何类型为混合。 |
 | MULTI_CURVE | 该几何对象是一个 [IMultiCurve](/psd/python-net/aspose.gis.geometries/imulticurve/)。 |
 | MULTI_LINE_STRING | 该几何对象是一个 [IMultiLineString](/psd/python-net/aspose.gis.geometries/imultilinestring/)。 |
 | MULTI_POINT | 该几何对象是一个 [IMultiPoint](/psd/python-net/aspose.gis.geometries/imultipoint/)。 |

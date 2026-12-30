@@ -14,14 +14,14 @@ url: /zh/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [MapTilesOptions()](#MapTilesOptions__1) | 初始化 MapTilesOptions 类的新实例 |
+| [MapTilesOptions()](#MapTilesOptions__1) | 初始化 MapTilesOptions 类的新实例。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| level | 整数 | r/w | 加载瓦片的缩放级别。默认值为 3。 |
-| url | string | r/w | 文件的 URL 或路径。 |
+| level | int | r/w | 加载瓦片的缩放级别。默认值为 3。 |
+| url | string | r/w | 文件的 Url 或路径。 |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}
@@ -31,5 +31,5 @@ url: /zh/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
  MapTilesOptions() 
 ```
 
-初始化 MapTilesOptions 类的新实例
+初始化 MapTilesOptions 类的新实例。
 

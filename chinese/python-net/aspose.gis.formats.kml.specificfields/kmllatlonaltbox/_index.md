@@ -16,31 +16,31 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | 获取子节点。 |
-| 东 | double | r/w | ‘LatLonBox’ 节点的东侧。 |
+| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | 获取子项。 |
+| 东 | double | r/w | ‘LatLonBox’ 节点的东部。 |
 | max_altitude | Nullable<double> | r/w | ‘LatLonBox’ 节点的 MaxAltitude。 |
 | min_altitude | Nullable<double> | r/w | ‘LatLonBox’ 节点的 MinAltitude。 |
-| name_without_prefix | string | r | 获取不带前缀的名称。 |
+| name_without_prefix | string | r | 获取没有前缀的名称。 |
 | node_name | string | r/w | 获取或设置名称。 |
 | node_value | string | r/w | 获取或设置值。 |
-| 北 | double | r/w | ‘LatLonBox’ 节点的北侧。 |
+| 北 | double | r/w | ‘LatLonBox’ 节点的北部。 |
 | 前缀 | string | r | 获取前缀。 |
 | 旋转 | Nullable<double> | r/w | ‘LatLonBox’ 节点的 Rotation。 |
-| 南 | double | r/w | ‘LatLonBox’ 节点的南侧。 |
-| 西 | double | r/w | ‘LatLonBox’ 节点的西侧。 |
+| 南 | double | r/w | ‘LatLonBox’ 节点的南部。 |
+| 西 | double | r/w | ‘LatLonBox’ 节点的西部。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
-| [add_child(child)](#add_child_child_1) | 添加子节点。 |
-| [as_bool()](#as_bool__2) | 返回转换为布尔值的结果 |
-| [as_double()](#as_double__3) | 返回转换为 double 的结果。 |
+| [add_child(child)](#add_child_child_1) | 添加子项。 |
+| [as_bool()](#as_bool__2) | 返回转换为 bool 的值 |
+| [as_double()](#as_double__3) | 返回转换为 double 的值。 |
 | [as_int()](#as_int__4) | 返回转换为 int 的值。 |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | 按名称查找 XML 节点 |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | 按名称获取节点。请注意，此方法将返回找到的第一个 Node。<br/>            无论在何层级被找到都不影响。 |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | 按名称获取节点。请注意，此方法将返回第一个找到的节点。<br/>            无论在什么层级找到都无关紧要 |
 | [get_node_content()](#get_node_content__7) | 获取节点的内容。 |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | 获取所有具有指定名称的节点。<br/>            无论在何层级被找到都不影响。 |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | 获取所有具有指定名称的节点。 <br/>            无论在什么层级找到都无关紧要 |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -50,13 +50,13 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
  add_child(child) 
 ```
 
-添加子节点。
+添加子项。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| child | [NodeLink](/psd/python-net/aspose.gis/nodelink) | 子项。 |
+| child | [NodeLink](/psd/python-net/aspose.gis/nodelink) | 子节点。 |
 
 ### Method: as_bool() {#as_bool__2}
 
@@ -65,7 +65,7 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
  as_bool() 
 ```
 
-返回转换为布尔值的结果
+返回转换为 bool 的值
 
 **Returns**
 
@@ -81,7 +81,7 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
  as_double() 
 ```
 
-返回转换为 double 的结果。
+返回转换为 double 的值。
 
 **Returns**
 
@@ -103,7 +103,7 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 | 节点的整数值 |
+| int | 节点的整数值 |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -135,7 +135,7 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
  get_node_by_name(name) 
 ```
 
-按名称获取节点。请注意，此方法将返回找到的第一个 Node。<br/>            无论在何层级被找到都不影响。
+按名称获取节点。请注意，此方法将返回第一个找到的节点。<br/>            无论在什么层级找到都无关紧要
 
 **Parameters:**
 
@@ -173,13 +173,13 @@ url: /zh/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
  get_nodes_by_name(names) 
 ```
 
-获取所有具有指定名称的节点。<br/>            无论在何层级被找到都不影响。
+获取所有具有指定名称的节点。 <br/>            无论在什么层级找到都无关紧要
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| 名称 | string | 名称。 |
+| 名称 | string | 这些名称。 |
 
 **Returns**
 

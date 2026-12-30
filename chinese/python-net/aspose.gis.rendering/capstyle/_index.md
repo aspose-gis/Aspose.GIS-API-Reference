@@ -5,7 +5,7 @@ weight: 410
 url: /zh/python-net/aspose.gis.rendering/capstyle/
 ---
 
-指定线段在端点的渲染方式。
+指定线条在端点的渲染方式。
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -14,8 +14,8 @@ url: /zh/python-net/aspose.gis.rendering/capstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
-| BUTT | 锐利的方形边缘。 |
-| ROUND | 圆形边缘。 |
-| SQUARE | 略微拉长的方形边缘。 |
+| BUTT | 锐利的方形边缘. |
+| ROUND | 圆角边缘. |
+| SQUARE | 略微拉长的方形边缘. |

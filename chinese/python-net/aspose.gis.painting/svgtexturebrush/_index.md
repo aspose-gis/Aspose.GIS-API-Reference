@@ -16,15 +16,15 @@ url: /zh/python-net/aspose.gis.painting/svgtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | 初始化 SvgTextureBrush 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | url_pattern_id | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -57,6 +57,6 @@ url: /zh/python-net/aspose.gis.painting/svgtexturebrush/
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 

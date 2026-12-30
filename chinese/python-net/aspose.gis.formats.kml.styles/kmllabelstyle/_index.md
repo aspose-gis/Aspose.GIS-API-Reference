@@ -16,15 +16,15 @@ url: /zh/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [KmlLabelStyle()](#KmlLabelStyle__1) | 初始化 KmlLabelStyle 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | 颜色 | System.Drawing.Color | r/w | 指定图形元素的颜色。默认值为 . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | 指定图形元素的颜色模式。默认值：normal。 |
-| 比例 | double | r/w | 指定要应用于标签的比例因子。默认值为 '1'。 |
+| 比例 | double | r/w | 指定应用于标签的比例因子。默认值为 '1'。 |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

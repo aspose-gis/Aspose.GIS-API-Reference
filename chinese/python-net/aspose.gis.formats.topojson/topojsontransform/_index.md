@@ -14,11 +14,11 @@ url: /zh/python-net/aspose.gis.formats.topojson/topojsontransform/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | 创建 [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/) 的新实例。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | x_scale | double | r/w | 用于 X 坐标的比例。 |
 | x_translate | double | r/w | 用于 X 坐标的平移。 |

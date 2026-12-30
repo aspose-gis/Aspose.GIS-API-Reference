@@ -16,11 +16,11 @@ url: /zh/python-net/aspose.gis.formats.esriascii/esriasciidriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | can_open_layers | bool | r | 获取一个值，指示此驱动程序是否可以打开栅格图层。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [open_layer(path)](#open_layer_path_1) | 打开该图层进行读取。 |
 | [open_layer(path)](#open_layer_path_2) | 打开该图层进行读取。 |
@@ -43,7 +43,7 @@ url: /zh/python-net/aspose.gis.formats.esriascii/esriasciidriver/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 
 **Returns**
 
@@ -110,7 +110,7 @@ url: /zh/python-net/aspose.gis.formats.esriascii/esriasciidriver/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | options | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions) | 驱动程序特定的选项。 |
 
 **Returns**
@@ -156,7 +156,7 @@ url: /zh/python-net/aspose.gis.formats.esriascii/esriasciidriver/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 文件的路径。 |
+| 路径 | string | 文件的路径。 |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | 驱动程序特定的选项。 |
 
 **Returns**

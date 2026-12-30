@@ -14,18 +14,18 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [build_centerline(polygon)](#build_centerline_polygon_1) | 为多边形构建中心线图 |
 | [build_centerline(sites)](#build_centerline_sites_2) | 为点集合（站点）构建中心线图 |
-| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | 在需要时闭合环中的几何段。 |
+| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | 在环中关闭几何段（如有需要）。 |
 | [create_midpoints(geometry)](#create_midpoints_geometry_4) | 通过在每个段的中间添加新点来创建中点。 |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | 删除彼此过于接近的点。 |
 | [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | 从图层中提取几何集合 |
 | [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | 获取中心线长度 |
 | [get_centerline_length(sites)](#get_centerline_length_sites_8) | 获取中心线长度 |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | 为点集合（站点）构建"Voronoi"图 |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | 按类型将几何集合排序为四个集合（点、线、多边形和其他类型） |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | 为点集合（站点）构建 “Voronoi” 图 |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | 按类型对几何集合进行排序，分为四个集合（点、线、面和其他类型） |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | 删除位于同一段上的点。 |
 
 
@@ -42,13 +42,13 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | 中心线图的多边形 |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | 用于中心线图的多边形 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | 中心线边缘集合 |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | 中心线边缘的集合 |
 
 
 ### Method: build_centerline(sites)  [static] {#build_centerline_sites_2}
@@ -64,13 +64,13 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| 站点 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | 点集合（站点） |
+| 站点 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | 点（站点）的集合 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | 中心线边缘集合 |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | 中心线边缘的集合 |
 
 
 ### Method: close_linear_ring(geometry)  [static] {#close_linear_ring_geometry_3}
@@ -80,19 +80,19 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
  close_linear_ring(geometry) 
 ```
 
-在需要时闭合环中的几何段。
+在环中关闭几何段（如有需要）。
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 用于闭合的几何。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 用于闭合的几何体。 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 闭合后的几何。 |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 闭合后的几何体。 |
 
 
 ### Method: create_midpoints(geometry)  [static] {#create_midpoints_geometry_4}
@@ -108,7 +108,7 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 用于处理的几何。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 用于处理的几何体。 |
 
 **Returns**
 
@@ -175,7 +175,7 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | 中心线图的多边形 |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | 用于中心线图的多边形 |
 
 **Returns**
 
@@ -197,7 +197,7 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| 站点 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | 点集合（站点） |
+| 站点 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | 点（站点）的集合 |
 
 **Returns**
 
@@ -213,13 +213,13 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
  make_voronoi_graph(sites) 
 ```
 
-为点集合（站点）构建"Voronoi"图
+为点集合（站点）构建 “Voronoi” 图
 
 **Parameters:**
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| 站点 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPoint> | 点集合（站点） |
+| 站点 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPoint> | 点（站点）的集合 |
 
 **Returns**
 
@@ -235,7 +235,7 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
  order_geometry_collection(geometry) 
 ```
 
-按类型将几何集合排序为四个集合（点、线、多边形和其他类型）
+按类型对几何集合进行排序，分为四个集合（点、线、面和其他类型）
 
 **Parameters:**
 
@@ -247,7 +247,7 @@ url: /zh/python-net/aspose.gis.geotools/geometryoperations/
 
 | 类型 | 描述 |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 该集合包含四个子集合（点、线、多边形和其他类型） |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 该集合包含四个子集合（点、线、多边形和其他类型）。 |
 
 
 ### Method: simplify_segments(geometry, options)  [static] {#simplify_segments_geometry_options_11}

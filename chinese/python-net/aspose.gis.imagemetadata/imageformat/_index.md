@@ -14,7 +14,7 @@ url: /zh/python-net/aspose.gis.imagemetadata/imageformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **成员名称** | **Description** |
+| **成员名称** | **描述** |
 | :- | :- |
 | BMP | Bmp 图像格式 |
 | EMF | Emf 图像格式 |
@@ -23,6 +23,6 @@ url: /zh/python-net/aspose.gis.imagemetadata/imageformat/
 | ICON | Icon 图像格式 |
 | JPEG | Jpeg 图像格式 |
 | MEMORY_BMP | MemoryBmp 图像格式 |
-| PNG | Png 图像格式 |
-| TIFF | Tiff 图像格式 |
-| WMF | Wmf 图像格式 |
+| PNG | PNG 图像格式 |
+| TIFF | TIFF 图像格式 |
+| WMF | WMF 图像格式 |

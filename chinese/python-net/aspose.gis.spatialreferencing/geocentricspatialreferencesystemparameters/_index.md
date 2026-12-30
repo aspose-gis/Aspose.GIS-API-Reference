@@ -14,16 +14,16 @@ url: /zh/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesyst
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [GeocentricSpatialReferenceSystemParameters()](#GeocentricSpatialReferenceSystemParameters__1) | 初始化 GeocentricSpatialReferenceSystemParameters 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | axises_order | [GeocentricAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geocentricaxisesorder) | r/w | 轴的顺序。默认值为 [GeocentricAxisesOrder.XYZ](/psd/python-net/aspose.gis.spatialreferencing/geocentricaxisesorder/)。 |
-| datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | 地心 SRS 的基准面。默认值为 [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/)。 |
+| datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | 地心 SRS 的基准。默认值为 [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/)。 |
 | linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | 此 SRS 使用的单位。默认值为 [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/)。 |
-| 名称 | string | r/w | 地心 SRS 的名称。默认值为 "Unnamed"。 |
+| 名称 | string | r/w | 地心 SRS 的名称。默认值为 \"Unnamed\"。 |
 | prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | 此 SRS 的本初子午线。默认值为 [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/)。 |
 | x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | 描述 'X' 维度的地心 SRS 轴（指向本初子午线的轴）。 |
 | y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | 描述 'Y' 维度的地心 SRS 轴（在赤道平面上指向 X 轴左侧或右侧的轴）。<br/>            默认轴方向为 [AxisDirection.EAST](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/)。 |

@@ -16,16 +16,16 @@ url: /zh/python-net/aspose.gis/multistreampath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [MultiStreamPath(entry_file_name, file_names, streams)](#MultiStreamPath_entry_file_name_file_names_streams_1) | 初始化一个新的 [MultiStreamPath](/psd/python-net/aspose.gis/multistreampath/) 类实例。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| location | string | r | 获取此 <c>AbstractPath</c> 的位置的字符串表示形式。 |
+| location | string | r | 获取此 <c>AbstractPath</c> 位置的字符串表示。 |
 | separator | char | r | 获取用于分隔 [MultiStreamPath.location](/psd/python-net/aspose.gis/multistreampath/) 字符串中目录层级的分隔符字符。 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [combine(location)](#combine_location_1) | 将此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 与指定的路径组件组合。 |
 | delete() | 删除此路径指向的文件。 |
@@ -35,7 +35,7 @@ url: /zh/python-net/aspose.gis/multistreampath/
 | [get_file_name()](#get_file_name__5) | 返回此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 的文件名和扩展名。 |
 | [get_file_name_without_extension()](#get_file_name_without_extension__6) | 返回此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 不含扩展名的文件名。 |
 | [is_file()](#is_file__7) | 获取一个值，指示此路径是否指向可供读取的现有文件。 |
-| [list_directory()](#list_directory__8) | 如果它是目录，则返回位于此 <c>AbstractPath</c> 内的路径。 |
+| [list_directory()](#list_directory__8) | 如果这是目录，则返回位于此 <c>AbstractPath</c> 内的路径。 |
 | [open(access)](#open_access_9) | 抽象一组用于访问数据的打开流式多文件格式的路径。 |
 | [with_extension(new_extension)](#with_extension_new_extension_10) | 返回一个新的 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)，其文件扩展名已更改为指定值。 |
 
@@ -70,13 +70,13 @@ url: /zh/python-net/aspose.gis/multistreampath/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| location | string | 要追加到此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 的路径组件。 |
+| location | string | 要附加到此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 的路径组件。 |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 一个新的 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)，指向一个 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)，该位置是此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 与<br/>            参数的位置的组合。 |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 一个新的 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)，指向一个 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)，它是此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 与<br/>            参数的位置的组合。 |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -92,7 +92,7 @@ url: /zh/python-net/aspose.gis/multistreampath/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| path | string | 本地文件系统上的路径，例如 <c>\"C:\\\\file.shp\"</c> 或 <c>\"D:\\\\directory\\\\\"</c>。 |
+| 路径 | string | 本地文件系统上的路径，例如 <c>"C:\\file.shp"</c> 或 <c>"D:\\directory\\"</c>。 |
 
 **Returns**
 
@@ -136,7 +136,7 @@ url: /zh/python-net/aspose.gis/multistreampath/
 
 | 类型 | 描述 |
 | :- | :- |
-| string | 此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 的扩展名（包括句点 "."），如果该 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 没有扩展名，则为<br/>            空字符串。 |
+| string | 此 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 的扩展名（包括句点 "."），或者<br/>            如果该 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 没有扩展名，则返回空字符串。 |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -194,7 +194,7 @@ url: /zh/python-net/aspose.gis/multistreampath/
  list_directory() 
 ```
 
-如果它是目录，则返回位于此 <c>AbstractPath</c> 内的路径。
+如果这是目录，则返回位于此 <c>AbstractPath</c> 内的路径。
 
 **Returns**
 
@@ -244,6 +244,6 @@ url: /zh/python-net/aspose.gis/multistreampath/
 
 | 类型 | 描述 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 一个新的 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)，指向同一目录中的文件，但使用新的扩展名。 |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 一个新的 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)，指向同一目录下的文件，但使用新的扩展名。 |
 
 

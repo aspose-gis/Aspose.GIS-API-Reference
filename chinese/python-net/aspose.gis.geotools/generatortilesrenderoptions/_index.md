@@ -14,14 +14,14 @@ url: /zh/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | 初始化 GeneratorTilesRenderOptions 类的新实例 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | 背景颜色 |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | 根据要素几何的类型应用正确的符号化器 |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | 根据几何类型对要素几何应用正确的符号化器 |
 | tile_name_template | string | r/w | 瓦片名称模板 |
 | tile_size | double | r/w | 瓦片大小 |
 

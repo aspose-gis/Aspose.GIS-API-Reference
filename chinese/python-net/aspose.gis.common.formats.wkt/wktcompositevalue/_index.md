@@ -16,13 +16,13 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **描述** |
 | :- | :- | :- | :- |
-| 计数 | 整数 | r |  |
+| 计数 | int | r |  |
 | 名称 | string | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **描述** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_composite_value(index)](#get_composite_value_index_2) |    |
@@ -78,7 +78,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 
 **Returns**
 
@@ -100,7 +100,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 | expected_name | string |  |
 
 **Returns**
@@ -174,7 +174,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: get_double(index) {#get_double_index_7}
@@ -190,7 +190,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 
 **Returns**
 
@@ -212,7 +212,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: get_integer(index) {#get_integer_index_9}
@@ -228,13 +228,13 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: get_keyword(index) {#get_keyword_index_10}
@@ -250,7 +250,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 
 **Returns**
 
@@ -272,14 +272,14 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
-| default_value | 整数 |  |
+| 索引 | int |  |
+| default_value | int |  |
 
 **Returns**
 
 | 类型 | 描述 |
 | :- | :- |
-| 整数 |  |
+| int |  |
 
 
 ### Method: get_string(index) {#get_string_index_12}
@@ -295,7 +295,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 
 **Returns**
 
@@ -333,7 +333,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 | expected_name | string |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -357,7 +357,7 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
+| 索引 | int |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -403,8 +403,8 @@ url: /zh/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | 参数 | 类型 | 描述 |
 | :- | :- | :- |
-| index | 整数 |  |
-| output | float[] |  |
+| 索引 | int |  |
+| 输出 | float[] |  |
 
 **Returns**
 
