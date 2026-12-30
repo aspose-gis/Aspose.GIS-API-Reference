@@ -1,5 +1,5 @@
 ---
-title: "GdbTableException Sınıf"
+title: "GdbTableException Sınıfı"
 type: docs
 weight: 130
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GdbTableException()](#GdbTableException__1) | GdbTableException sınıfının yeni bir örneğini başlatır |
 | [GdbTableException(message)](#GdbTableException_message_2) | GdbTableException sınıfının yeni bir örneğini başlatır |
@@ -42,5 +42,5 @@ GdbTableException sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| mesaj | string |  |
+| mesaj | dize |  |
 

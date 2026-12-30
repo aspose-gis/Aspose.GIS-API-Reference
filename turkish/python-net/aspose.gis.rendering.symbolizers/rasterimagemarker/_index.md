@@ -16,25 +16,25 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RasterImageMarker(image_path)](#RasterImageMarker_image_path_1) | Yeni bir [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) sınıfı örneği başlatır. |
 | [RasterImageMarker(image_path)](#RasterImageMarker_image_path_2) | Yeni bir [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) sınıfı örneği başlatır. |
 | [RasterImageMarker(other)](#RasterImageMarker_other_3) | Yeni bir [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) sınıfı örneği başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | İşaretçinin yüksekliğini belirtir. |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | işaretçi şeklinin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Bir nokta konumundan şekil çapa noktasına yatay ofseti belirtir. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
-| opaklık | double | r/w | Katmanın opaklığı. Varsayılan değer 1.0. |
-| rotasyon | double | r/w | Sembolün merkez noktasına göre, ondalık derece cinsinden dönüşünü belirtir.<br/>            Pozitif değerler saat yönünde dönüşü, negatif değerler saat yönünün tersinde dönüşü gösterir. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | İşaretçi şeklinin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Nokta konumundan şekil tutma noktasına yatay offseti belirtir. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
+| opacity | double | r/w | Katmanın opaklığı. Varsayılan değer 1.0. |
+| dönme | double | r/w | Sembolün merkez noktasına göre döndürülmesini ondalık derece cinsinden belirtir.<br/>            Pozitif değerler saat yönünde döndürmeyi, negatif değerler saat yönünün tersine döndürmeyi gösterir. |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | İşaretçi şeklinin hangi tarafının nokta konumuyla dikey olarak hizalanacağını belirtir. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Bir nokta konumundan şekil çapa noktasına dikey ofseti belirtir. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Nokta konumundan şekil tutma noktasına dikey offseti belirtir. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | İşaretçinin genişliğini belirtir. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Bu örneği klonlar. |
 
@@ -52,7 +52,7 @@ Yeni bir [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/ra
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| image_path | string | Dosyanın yolu. |
+| image_path | dize | Dosyanın yolu. |
 
 ### Constructor: RasterImageMarker(image_path) {#RasterImageMarker_image_path_2}
 

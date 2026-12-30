@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MixedGeometrySymbolizer()](#MixedGeometrySymbolizer__1) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Katmandaki çizgi geometrileri için kullanılacak bir sembolleyiciyi belirtir. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
-| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Katmandaki nokta geometrileri için kullanılacak bir sembolleyiciyi belirtir. |
-| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Katmandaki çokgen geometrileri için kullanılacak bir sembolleyiciyi belirtir. |
+| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Katmandaki çizgi geometrileri için kullanılacak bir sembolist belirtir. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
+| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Katmandaki nokta geometrileri için kullanılacak bir sembolist belirtir. |
+| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Katmandaki çokgen geometrileri için kullanılacak bir sembolist belirtir. |
 
 
 ### Constructor: MixedGeometrySymbolizer() {#MixedGeometrySymbolizer__1}

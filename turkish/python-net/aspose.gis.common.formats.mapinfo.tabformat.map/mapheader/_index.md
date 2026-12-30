@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapHeader()](#MapHeader__1) | MapHeader sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | block_size | short | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
@@ -41,9 +41,9 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 | points_count | int | r/w |  |
 | reflect_x_axis_coordinate | byte | r/w |  |
 | regions_count | int | r/w |  |
-| semboller_sayısı | int | r/w |  |
-| metinler_sayısı | int | r/w |  |
-| araç_blokları_sayısı | int | r/w |  |
+| symbols_count | int | r/w |  |
+| texts_count | int | r/w |  |
+| tool_blocks_count | int | r/w |  |
 | transform | [MapTransform](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform) | r/w |    |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "Datum Sınıf"
+title: "Datum Sınıfı"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.common.formats.mapinfo/datum/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo/datum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Datum()](#Datum__1) | Datum sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | ellipsoid_id | byte | r/w |  |
 | has_datum_parameters | bool | r/w |  |

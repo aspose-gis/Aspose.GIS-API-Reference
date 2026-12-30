@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_reader(file_name)](#get_reader_file_name_1) | EXIF etiketleri için bir okuyucu örneği oluşturur |
 | [get_reader(stream)](#get_reader_stream_2) | EXIF etiketleri için bir okuyucu örneği oluşturur |
@@ -23,16 +23,16 @@ url: /tr/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [save(file_name, format)](#save_file_name_format_5) | Orijinal dosya değişiklikler için kilitli olduğundan yeni bir dosyaya kaydet |
 | [save(stream)](#save_stream_6) | Değişiklikleri ayrı bir akışa kaydetme |
 | [save(stream, format)](#save_stream_format_7) | Değişiklikleri ayrı bir akışa kaydetme |
-| [set_artist(artist)](#set_artist_artist_8) | EXIF Artist etiketini kaydetme, veriyi ekleyerek veya üzerine yazarak. |
+| [set_artist(artist)](#set_artist_artist_8) | EXIF Artist etiketini kaydetme, veriyi ekleme veya üzerine yazma. |
 | [set_description(description)](#set_description_description_9) | EXIF ImageDescription etiketini kaydeder, veriyi ekler veya üzerine yazar. |
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude ve GPSLongitude etiketlerini kaydeder, veriyi ekler veya üzerine yazar. |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | EXIF ImageWidth ve ImageHeight etiketlerini kaydeder, veriyi ekler veya üzerine yazar. |
 | [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | EXIF ModifyDate (DataTime) etiketini kaydeder, veriyi ekler veya üzerine yazar. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | EXIF Artist etiketini bulmaya çalışır, etiket bulunamazsa null döndürür |
-| [try_get_description(description)](#try_get_description_description_14) | EXIF ImageDescription etiketini bulmaya çalışır, etiket bulunamazsa null döndürür |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude ve GPSLongitude etiketlerini bulmaya çalışır, etiketler mevcut değilse null döndürür |
-| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | EXIF ImageWidth ve ImageHeight etiketlerini bulmaya çalışır, etiketler mevcut değilse null döndürür |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | EXIF ModifyDate (DataTime) etiketini bulmaya çalışır, etiket bulunamazsa varsayılan DataTime değerini döndürür |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | EXIF Artist etiketini bulmaya çalışır, etiket bulunamazsa null döndürür. |
+| [try_get_description(description)](#try_get_description_description_14) | EXIF ImageDescription etiketini bulmaya çalışır, etiket bulunamazsa null döndürür. |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude ve GPSLongitude etiket setini bulmaya çalışır, etiketler mevcut değilse null döndürür. |
+| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | EXIF ImageWidth ve ImageHeight etiket setini bulmaya çalışır, etiketler mevcut değilse null döndürür. |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | EXIF ModifyDate (DataTime) etiketini bulmaya çalışır, etiket bulunamazsa varsayılan DataTime değerini döndürür. |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -48,7 +48,7 @@ EXIF etiketleri için bir okuyucu örneği oluşturur
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| file_name | string | Görüntü dosyasının tam adı. |
+| file_name | dize | Görüntü dosyasının tam adı. |
 
 **Returns**
 
@@ -92,7 +92,7 @@ Desteklenen tüm EXIF etiketlerini çıkarır
 
 | Tür | Açıklama |
 | :- | :- |
-| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | Desteklenen etiket kümesini temsil eden ImageData |
+| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | Desteklenen etiket setini temsil eden ImageData |
 
 
 ### Method: save(file_name) {#save_file_name_4}
@@ -108,7 +108,7 @@ Orijinal dosya değişiklikler için kilitli olduğundan yeni bir dosyaya kaydet
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| file_name | string | Hedef dosyanın tam adı |
+| file_name | dize | Hedef dosyanın tam adı |
 
 ### Method: save(file_name, format) {#save_file_name_format_5}
 
@@ -123,7 +123,7 @@ Orijinal dosya değişiklikler için kilitli olduğundan yeni bir dosyaya kaydet
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| file_name | string | Hedef dosyanın tam adı |
+| file_name | dize | Hedef dosyanın tam adı |
 | format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Kaydetme formatını belirtir |
 
 ### Method: save(stream) {#save_stream_6}
@@ -164,13 +164,13 @@ Değişiklikleri ayrı bir akışa kaydetme
  set_artist(artist) 
 ```
 
-EXIF Artist etiketini kaydetme, veriyi ekleyerek veya üzerine yazarak.
+EXIF Artist etiketini kaydetme, veriyi ekleme veya üzerine yazma.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| sanatçı | string | Sanatçı. |
+| sanatçı | dize | Sanatçı. |
 
 ### Method: set_description(description) {#set_description_description_9}
 
@@ -185,7 +185,7 @@ EXIF ImageDescription etiketini kaydeder, veriyi ekler veya üzerine yazar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| açıklama | string | Açıklama. |
+| açıklama | dize | Açıklama. |
 
 ### Method: set_geo_location(latitude, longitude) {#set_geo_location_latitude_longitude_10}
 
@@ -216,7 +216,7 @@ EXIF ImageWidth ve ImageHeight etiketlerini kaydeder, veriyi ekler veya üzerine
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| genişlik | int | Genişlik. |
+| width | int | Genişlik. |
 | yükseklik | int | Yükseklik. |
 
 ### Method: set_modify_date(modify_date) {#set_modify_date_modify_date_12}
@@ -241,7 +241,7 @@ EXIF ModifyDate (DataTime) etiketini kaydeder, veriyi ekler veya üzerine yazar.
  try_get_artist(artist) 
 ```
 
-EXIF Artist etiketini bulmaya çalışır, etiket bulunamazsa null döndürür
+EXIF Artist etiketini bulmaya çalışır, etiket bulunamazsa null döndürür.
 
 **Parameters:**
 
@@ -263,7 +263,7 @@ EXIF Artist etiketini bulmaya çalışır, etiket bulunamazsa null döndürür
  try_get_description(description) 
 ```
 
-EXIF ImageDescription etiketini bulmaya çalışır, etiket bulunamazsa null döndürür
+EXIF ImageDescription etiketini bulmaya çalışır, etiket bulunamazsa null döndürür.
 
 **Parameters:**
 
@@ -285,7 +285,7 @@ EXIF ImageDescription etiketini bulmaya çalışır, etiket bulunamazsa null dö
  try_get_geo_location(geo_location) 
 ```
 
-EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude ve GPSLongitude etiketlerini bulmaya çalışır, etiketler mevcut değilse null döndürür
+EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude ve GPSLongitude etiket setini bulmaya çalışır, etiketler mevcut değilse null döndürür.
 
 **Parameters:**
 
@@ -307,7 +307,7 @@ EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude ve GPSLongitude etiketlerini b
  try_get_image_size(image_size) 
 ```
 
-EXIF ImageWidth ve ImageHeight etiketlerini bulmaya çalışır, etiketler mevcut değilse null döndürür
+EXIF ImageWidth ve ImageHeight etiket setini bulmaya çalışır, etiketler mevcut değilse null döndürür.
 
 **Parameters:**
 
@@ -329,7 +329,7 @@ EXIF ImageWidth ve ImageHeight etiketlerini bulmaya çalışır, etiketler mevcu
  try_get_modify_date(modify_date) 
 ```
 
-EXIF ModifyDate (DataTime) etiketini bulmaya çalışır, etiket bulunamazsa varsayılan DataTime değerini döndürür
+EXIF ModifyDate (DataTime) etiketini bulmaya çalışır, etiket bulunamazsa varsayılan DataTime değerini döndürür.
 
 **Parameters:**
 

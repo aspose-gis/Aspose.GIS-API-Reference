@@ -1,5 +1,5 @@
 ---
-title: "PainterPenOptions Sınıf"
+title: "PainterPenOptions Sınıfı"
 type: docs
 weight: 90
 url: /tr/python-net/aspose.gis.painting/painterpenoptions/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.painting/painterpenoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PainterPenOptions()](#PainterPenOptions__1) | PainterPenOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
 | renk | System.Drawing.Color | r/w |  |
@@ -26,7 +26,7 @@ url: /tr/python-net/aspose.gis.painting/painterpenoptions/
 | dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) | r/w |    |
-| genişlik | double | r/w |  |
+| width | double | r/w |  |
 
 
 ### Constructor: PainterPenOptions() {#PainterPenOptions__1}

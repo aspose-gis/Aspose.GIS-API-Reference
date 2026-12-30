@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.spatialreferencing/axis/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Axis(name, direction)](#Axis_name_direction_1) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Bu eksenin yönü. |
 | is_east_west_axis | bool | r | Eksen yönünün Doğu ya da Batı olup olmadığını algılar. |
 | is_north_south_axis | bool | r | Eksen yönünün Kuzey ya da Güney olup olmadığını algılar. |
 | is_other_axis | bool | r | Bu eksenin yönünün Diğer olup olmadığını algılar. |
 | is_up_down_axis | bool | r | Eksen yönünün Yukarı ya da Aşağı olup olmadığını algılar. |
-| ad | string | r | Bu eksenin adı. |
+| ad | dize | r | Bu eksenin adı. |
 
 
 ### Constructor: Axis(name, direction) {#Axis_name_direction_1}
@@ -41,6 +41,6 @@ Yeni bir örnek oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Eksenin adı. |
+| ad | dize | Eksenin adı. |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | Eksenin yönü. |
 

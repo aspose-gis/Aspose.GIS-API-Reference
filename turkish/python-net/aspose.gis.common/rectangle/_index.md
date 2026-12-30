@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.common/rectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Rectangle()](#Rectangle__1) | Rectangle sınıfının yeni bir örneğini başlatır |
 | [Rectangle(top_left, size)](#Rectangle_top_left_size_2) | Rectangle sınıfının yeni bir örneğini başlatır |
 | [Rectangle(x, y, width, height)](#Rectangle_x_y_width_height_3) | Rectangle sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| alan | double | r |  |
+| area | double | r |  |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | bottom_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -30,7 +30,7 @@ url: /tr/python-net/aspose.gis.common/rectangle/
 | size | [Size](/psd/python-net/aspose.gis.common/size) | r |    |
 | top_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | top_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| genişlik | double | r |  |
+| width | double | r |  |
 | x | double | r |  |
 | y | double | r |  |
 
@@ -75,6 +75,6 @@ Rectangle sınıfının yeni bir örneğini başlatır
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| genişlik | double |  |
+| width | double |  |
 | yükseklik | double |  |
 

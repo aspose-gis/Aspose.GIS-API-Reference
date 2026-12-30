@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.relationship.joins/joinoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [JoinOptions()](#JoinOptions__1) | Yeni bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | join_attribute_name | string | r/w | Birleştirilen katmanın, değeri [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) içinde kullanılacak bir öznitelik adını belirtir. |
 | join_attribute_names | list[str] | r/w | Birleştirilecek öznitelik adlarının bir listesini belirtir.<br/>            Eğer <see langword="null" /> veya boş ise, birleştirilen katmanın tüm öznitelikleri birleştirilecektir. |
-| joined_attributes_prefix | string | r/w | Birleştirilen öznitelik adları için bir ön ek dizesi belirtir. Varsayılan "joined_". |
+| joined_attributes_prefix | dize | r/w | Birleştirilen öznitelik adları için bir ön ek dizesi belirtir. Varsayılan "joined_". |
 | target_attribute_name | string | r/w | Ana katmanın, değeri [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) içinde kullanılacak bir öznitelik adını belirtir. |
 
 

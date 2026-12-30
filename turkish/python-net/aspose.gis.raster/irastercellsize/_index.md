@@ -1,5 +1,5 @@
 ---
-title: "IRasterCellSize Sınıfı"
+title: "IRasterCellSize Sınıf"
 type: docs
 weight: 20
 url: /tr/python-net/aspose.gis.raster/irastercellsize/
@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.raster/irastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | yükseklik | double | r | Hücre veya piksel yüksekliğini alır, her zaman pozitif. |
-| scale_x | double | r | Hücre veya piksel genişliğinin x bileşenini alır (x-ölçek). |
-| scale_y | double | r | Hücre veya piksel yüksekliğinin y bileşenini alır (y-ölçek), genellikle negatif. |
+| scale_x | double | r | Hücre veya piksel genişliğinin x bileşenini alır (x-scale). |
+| scale_y | double | r | Hücre veya piksel yüksekliğinin y bileşenini alır (y-scale), genellikle negatif. |
 | skew_x | double | r | Hücre veya piksel yüksekliğinin x bileşenini alır (x-skew). |
 | skew_y | double | r | Hücre veya piksel genişliğinin y bileşenini alır (y-skew). |
-| genişlik | double | r | Hücre veya piksel genişliğini alır, her zaman pozitif. |
+| width | double | r | Hücre veya piksel genişliğini alır, her zaman pozitif. |
 
 

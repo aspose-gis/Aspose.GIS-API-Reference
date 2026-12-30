@@ -1,5 +1,5 @@
 ---
-title: "ValuesFilterType Sıralaması"
+title: "ValuesFilterType Enum"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.indexing/valuesfiltertype/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.indexing/valuesfiltertype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| EŞİT |  |
-| BÜYÜK |  |
-| BÜYÜK_VE_EŞİT |  |
-| EŞİT_DEĞİL |  |
-| KÜÇÜK |  |
-| KÜÇÜK_VE_EŞİT |  |
+| EQUAL |  |
+| GREATER |  |
+| GREATER_OR_EQUAL |  |
+| NOT_EQUAL |  |
+| SMALLER |  |
+| SMALLER_OR_EQUAL |  |

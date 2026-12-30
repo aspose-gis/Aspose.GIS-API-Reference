@@ -14,38 +14,38 @@ url: /tr/python-net/aspose.gis/extent/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Extent()](#Extent__1) | Yeni bir örnek oluşturur. |
 | [Extent(srs)](#Extent_srs_2) | Yeni bir örnek oluşturur. |
 | [Extent(x_min, y_min, x_max, y_max, srs)](#Extent_x_min_y_min_x_max_y_max_srs_3) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Extent'in merkezi. |
 | yükseklik | double | r | Extent'in yüksekliği. |
 | is_valid | bool | r | Bu [Extent](/psd/python-net/aspose.gis/extent/) geçerli olup olmadığını belirler. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) bu extent ile ilişkilidir.<br/>            Eğer [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) bilinmiyorsa <see langword="null" /> olabilir.<br/>            Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem) yöntemini kullanın<br/>            farklı mekansal referans sistemleri arasında extent'i dönüştürmek için. |
-| genişlik | double | r | Extent'in genişliği. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) bu extent ile ilişkilidir.<br/>            Bilinmiyorsa <see langword=\"null\" /> olabilir, eğer [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) bilinmiyorsa.<br/>            Farklı mekansal referans sistemleri arasında extent'i dönüştürmek için Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            kullanın. |
+| width | double | r | Extent'in genişliği. |
 | x_max | double | r/w | X koordinatının maksimum değeri. |
 | x_min | double | r/w | X koordinatının minimum değeri. |
 | y_max | double | r/w | Y koordinatının maksimum değeri. |
 | y_min | double | r/w | Y koordinatının minimum değeri. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Bu örneği klonlar. |
-| [contains(extent)](#contains_extent_2) | Bu kapsamın argümanı içerip içermediğini belirler. |
-| [contains(geometry)](#contains_geometry_3) | Bu kapsamın argümanı içerip içermediğini belirler. |
-| [contains(x, y)](#contains_x_y_4) | Bu kapsamın, argümanlar tarafından tanımlanan bir koordinatı içerip içermediğini belirler. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Bu kapsamı içeren, belirtilen [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) içinde yeni bir kapsam döndürür. |
-| [grow(extent)](#grow_extent_6) | Bu kapsamı, argümanı içerecek şekilde genişletir. |
-| [grow(x, y)](#grow_x_y_7) | Bu kapsamı, belirtilen noktayı içerecek şekilde genişletir. |
-| [grow_x(value)](#grow_x_value_8) | Bu kapsamı X ekseni boyunca, belirtilen değeri içerecek şekilde genişletir. |
-| [grow_y(value)](#grow_y_value_9) | Bu kapsamı Y ekseni boyunca, belirtilen değeri içerecek şekilde genişletir. |
+| [contains(extent)](#contains_extent_2) | Bu extent'in argümanı içerip içermediğini belirler. |
+| [contains(geometry)](#contains_geometry_3) | Bu extent'in argümanı içerip içermediğini belirler. |
+| [contains(x, y)](#contains_x_y_4) | Bu extent'in argümanlarla tanımlanan bir koordinatı içerip içermediğini belirler. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Bu extent'i içeren belirtilen [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) içinde yeni bir extent döndürür. |
+| [grow(extent)](#grow_extent_6) | Bu extent'i argümanı kapsayacak şekilde genişletir. |
+| [grow(x, y)](#grow_x_y_7) | Bu kapsamı, belirtilen noktayı içerecek şekilde büyütür. |
+| [grow_x(value)](#grow_x_value_8) | Bu kapsamı X ekseni boyunca, belirtilen değeri içerecek şekilde büyütür. |
+| [grow_y(value)](#grow_y_value_9) | Bu kapsamı Y ekseni boyunca, belirtilen değeri içerecek şekilde büyütür. |
 | [intersects(extent)](#intersects_extent_10) | Bu kapsamın argümanla kesişip kesişmediğini belirler. |
 | [intersects(geometry)](#intersects_geometry_11) | Bu kapsamın argümanla kesişip kesişmediğini belirler. |
-| normalize() | Eğer [Extent.width](/psd/python-net/aspose.gis/extent/) negatif ise [Extent.x_min](/psd/python-net/aspose.gis/extent/) ile [Extent.x_max](/psd/python-net/aspose.gis/extent/) yer değiştirir ve<br/>            [Extent.height](/psd/python-net/aspose.gis/extent/) negatif ise [Extent.y_min](/psd/python-net/aspose.gis/extent/) ile [Extent.y_max](/psd/python-net/aspose.gis/extent/) yer değiştirir. |
+| normalize() | Eğer [Extent.width](/psd/python-net/aspose.gis/extent/) negatifse [Extent.x_min](/psd/python-net/aspose.gis/extent/) ile [Extent.x_max](/psd/python-net/aspose.gis/extent/) yer değiştirir ve<br/>            eğer [Extent.height](/psd/python-net/aspose.gis/extent/) negatifse [Extent.y_min](/psd/python-net/aspose.gis/extent/) ile [Extent.y_max](/psd/python-net/aspose.gis/extent/) yer değiştirir. |
 | [to_polygon()](#to_polygon__12) | Bu kapsamı onu temsil eden dikdörtgen bir çokgene dönüştürür. |
 
 
@@ -71,7 +71,7 @@ Yeni bir örnek oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkilidir.<br/>            SRS'nin bilinmediğini göstermek için <see langword="null" /> olabilir. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkili.<br/>            SRS'nin bilinmediğini göstermek için <see langword=\"null\" /> olabilir. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -90,7 +90,7 @@ Yeni bir örnek oluşturur.
 | y_min | double | Minimum Y değeri. |
 | x_max | double | Maximum X değeri. |
 | y_max | double | Maximum Y değeri. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkilidir.<br/>            SRS'nin bilinmediğini göstermek için <see langword="null" /> olabilir. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamla ilişkili.<br/>            SRS'nin bilinmediğini göstermek için <see langword=\"null\" /> olabilir. |
 
 ### Method: clone() {#clone__1}
 
@@ -115,7 +115,7 @@ Bu örneği klonlar.
  contains(extent) 
 ```
 
-Bu kapsamın argümanı içerip içermediğini belirler.
+Bu extent'in argümanı içerip içermediğini belirler.
 
 **Parameters:**
 
@@ -137,7 +137,7 @@ Bu kapsamın argümanı içerip içermediğini belirler.
  contains(geometry) 
 ```
 
-Bu kapsamın argümanı içerip içermediğini belirler.
+Bu extent'in argümanı içerip içermediğini belirler.
 
 **Parameters:**
 
@@ -159,7 +159,7 @@ Bu kapsamın argümanı içerip içermediğini belirler.
  contains(x, y) 
 ```
 
-Bu kapsamın, argümanlar tarafından tanımlanan bir koordinatı içerip içermediğini belirler.
+Bu extent'in argümanlarla tanımlanan bir koordinatı içerip içermediğini belirler.
 
 **Parameters:**
 
@@ -182,7 +182,7 @@ Bu kapsamın, argümanlar tarafından tanımlanan bir koordinatı içerip içerm
  get_transformed(target_srs) 
 ```
 
-Bu kapsamı içeren, belirtilen [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) içinde yeni bir kapsam döndürür.
+Bu extent'i içeren belirtilen [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) içinde yeni bir extent döndürür.
 
 **Parameters:**
 
@@ -204,7 +204,7 @@ Bu kapsamı içeren, belirtilen [SpatialReferenceSystem](/psd/python-net/aspose.
  grow(extent) 
 ```
 
-Bu kapsamı, argümanı içerecek şekilde genişletir.
+Bu extent'i argümanı kapsayacak şekilde genişletir.
 
 **Parameters:**
 
@@ -219,14 +219,14 @@ Bu kapsamı, argümanı içerecek şekilde genişletir.
  grow(x, y) 
 ```
 
-Bu kapsamı, belirtilen noktayı içerecek şekilde genişletir.
+Bu kapsamı, belirtilen noktayı içerecek şekilde büyütür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| x | double | Eklenecek X koordinatı. |
-| y | double | Eklenecek Y koordinatı. |
+| x | double | Dahil edilecek X koordinatı. |
+| y | double | Dahil edilecek Y koordinatı. |
 
 ### Method: grow_x(value) {#grow_x_value_8}
 
@@ -235,13 +235,13 @@ Bu kapsamı, belirtilen noktayı içerecek şekilde genişletir.
  grow_x(value) 
 ```
 
-Bu kapsamı X ekseni boyunca, belirtilen değeri içerecek şekilde genişletir.
+Bu kapsamı X ekseni boyunca, belirtilen değeri içerecek şekilde büyütür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Eklenecek değer. |
+| değer | double | Dahil edilecek değer. |
 
 ### Method: grow_y(value) {#grow_y_value_9}
 
@@ -250,13 +250,13 @@ Bu kapsamı X ekseni boyunca, belirtilen değeri içerecek şekilde genişletir.
  grow_y(value) 
 ```
 
-Bu kapsamı Y ekseni boyunca, belirtilen değeri içerecek şekilde genişletir.
+Bu kapsamı Y ekseni boyunca, belirtilen değeri içerecek şekilde büyütür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Eklenecek değer. |
+| değer | double | Dahil edilecek değer. |
 
 ### Method: intersects(extent) {#intersects_extent_10}
 
@@ -315,6 +315,6 @@ Bu kapsamı onu temsil eden dikdörtgen bir çokgene dönüştürür.
 
 | Tür | Açıklama |
 | :- | :- |
-| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Bu kapsamı temsil eden dikdörtgen bir [Polygon](/psd/python-net/aspose.gis.geometries/polygon/). Geçersiz kapsamlar için<br/>            boş bir poligon döndürülür. |
+| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Bu kapsamı temsil eden dikdörtgen bir [Polygon](/psd/python-net/aspose.gis.geometries/polygon/). Geçersiz kapsamlar için<br/>            boş bir çokgen döndürülür. |
 
 

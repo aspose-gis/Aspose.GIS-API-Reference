@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.io/byteorder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BIG_ENDIAN |  |
 | LITTLE_ENDIAN |  |

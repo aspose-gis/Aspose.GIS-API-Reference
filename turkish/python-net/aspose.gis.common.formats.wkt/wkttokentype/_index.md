@@ -1,5 +1,5 @@
 ---
-title: "WktTokenType Enum"
+title: "WktTokenType Enumerasyonu"
 type: docs
 weight: 110
 url: /tr/python-net/aspose.gis.common.formats.wkt/wkttokentype/
@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| KAPAT |  |
-| VİRGÜL |  |
+| CLOSE |  |
+| COMMA |  |
 | DATE_TIME |  |
 | EOF |  |
 | EQUALS |  |
-| INVALID |  |
-| ANAHTAR KELİME |  |
+| GEÇERSİZ |  |
+| KEYWORD |  |
 | SAYI |  |
 | AÇ |  |
 | SEMI_COLON |  |
-| DİZİ |  |
+| STRING |  |

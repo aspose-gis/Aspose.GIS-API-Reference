@@ -1,5 +1,5 @@
 ---
-title: "MapBlockTypes Sınıfı"
+title: "MapBlockTypes Sınıf"
 type: docs
 weight: 10
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktypes/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktype
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | COORDINATES [static] | short | r |  |
 | GARBAGE [static] | short | r |  |
@@ -22,6 +22,6 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktype
 | OBJECTS [static] | short | r |  |
 | RAW_BIN [static] | short | r |  |
 | SPATIAL_INDEX [static] | short | r |  |
-| TOOL [statik] | short | r |  |
+| TOOL [static] | short | r |  |
 
 

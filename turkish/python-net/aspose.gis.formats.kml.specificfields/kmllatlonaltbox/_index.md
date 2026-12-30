@@ -16,31 +16,31 @@ url: /tr/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Çocukları alır. |
 | doğu | double | r/w | 'LatLonBox' düğümünün doğusu. |
-| max_altitude | Nullable<double> | r/w | 'LatLonBox' düğümünün MaxAltitude değeri. |
-| min_altitude | Nullable<double> | r/w | 'LatLonBox' düğümünün MinAltitude değeri. |
-| name_without_prefix | string | r | Ön ek olmadan adı alır. |
-| node_name | string | r/w | Adı alır veya ayarlar. |
-| node_value | string | r/w | Değeri alır veya ayarlar. |
-| kuzey | double | r/w | 'LatLonBox' düğümünün kuzeyi. |
-| ön ek | string | r | Ön eki alır. |
-| rotasyon | Nullable<double> | r/w | 'LatLonBox' düğümünün Rotasyonu. |
-| güney | double | r/w | 'LatLonBox' düğümünün güneyi. |
-| batı | double | r/w | 'LatLonBox' düğümünün batısı. |
+| max_altitude | Nullable<double> | r/w | MaxAltitude, 'LatLonBox' düğümünün. |
+| min_altitude | Nullable<double> | r/w | MinAltitude, 'LatLonBox' düğümünün. |
+| name_without_prefix | dize | r | Ön ek olmadan ismi alır. |
+| node_name | dize | r/w | Adı alır veya ayarlar. |
+| node_value | dize | r/w | Değeri alır veya ayarlar. |
+| kuzey | double | r/w | North, 'LatLonBox' düğümünün. |
+| ön ek | dize | r | Ön eki alır. |
+| dönme | Nullable<double> | r/w | Rotation, 'LatLonBox' düğümünün. |
+| güney | double | r/w | South, 'LatLonBox' düğümünün. |
+| batı | double | r/w | West, 'LatLonBox' düğümünün. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Çocuğu ekler. |
 | [as_bool()](#as_bool__2) | Değeri bool tipine dönüştürerek döndürür |
 | [as_double()](#as_double__3) | Değeri double tipine dönüştürerek döndürür. |
-| [as_int()](#as_int__4) | Tam sayıya dönüştürülmüş değeri döndürür. |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | İsme göre XML düğümlerini bulur. |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Düğümü ada göre alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunursa bulunsun fark etmez |
+| [as_int()](#as_int__4) | Değeri int tipine dönüştürerek döndürür. |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | İsme göre XML düğümlerini bulur |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Adına göre düğümü alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunduğu önemli değildir. |
 | [get_node_content()](#get_node_content__7) | Düğümün içeriğini alır. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunursa bulunsun fark etmez |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunduğu önemli değildir. |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -97,7 +97,7 @@ Değeri double tipine dönüştürerek döndürür.
  as_int() 
 ```
 
-Tam sayıya dönüştürülmüş değeri döndürür.
+Değeri int tipine dönüştürerek döndürür.
 
 **Returns**
 
@@ -113,19 +113,19 @@ Tam sayıya dönüştürülmüş değeri döndürür.
  find_nodes_by_name(name) 
 ```
 
-İsme göre XML düğümlerini bulur.
+İsme göre XML düğümlerini bulur
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Düğümün adı |
+| ad | dize | Düğümün adı |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | İsme göre XML Düğümleri dizisi. |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | İsme göre XML Düğümlerinin Dizisi |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -135,13 +135,13 @@ Tam sayıya dönüştürülmüş değeri döndürür.
  get_node_by_name(name) 
 ```
 
-Düğümü ada göre alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunursa bulunsun fark etmez
+Adına göre düğümü alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunduğu önemli değildir.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Bulmak istediğiniz düğümün adı. |
+| ad | dize | Bulmak istediğiniz düğümün adı. |
 
 **Returns**
 
@@ -163,7 +163,7 @@ Düğümün içeriğini alır.
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Düğümün içeriği |
+| dize | Düğümün içeriği |
 
 
 ### Method: get_nodes_by_name(names) {#get_nodes_by_name_names_8}
@@ -173,13 +173,13 @@ Düğümün içeriğini alır.
  get_nodes_by_name(names) 
 ```
 
-Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunursa bulunsun fark etmez
+Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunduğu önemli değildir.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| adlar | string | İsimler. |
+| adlar | dize | Adlar. |
 
 **Returns**
 

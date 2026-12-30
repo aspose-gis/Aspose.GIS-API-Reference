@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.common/circulararc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [CircularArc()](#CircularArc__1) | CircularArc sınıfının yeni bir örneğini başlatır |
 | [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | CircularArc sınıfının yeni bir örneğini başlatır |
 | [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | CircularArc sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | circle_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -34,7 +34,7 @@ url: /tr/python-net/aspose.gis.common/circulararc/
 | yarıçap | double | r |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [equal(other)](#equal_other_1) |    |
 | [from_center(center, radius, start_angle_rad, end_angle_rad, clockwise)](#from_center_center_radius_start_angle_rad_end_angle_rad_clockwise_2) |    |
@@ -131,7 +131,7 @@ CircularArc sınıfının yeni bir örneğini başlatır
 | yarıçap | double |  |
 | start_angle_rad | double |  |
 | end_angle_rad | double |  |
-| saat yönünde | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ CircularArc sınıfının yeni bir örneğini başlatır
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| saat yönünde | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 

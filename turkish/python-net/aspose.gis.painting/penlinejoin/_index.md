@@ -1,5 +1,5 @@
 ---
-title: "PenLineJoin Sınıflaması"
+title: "PenLineJoin Sıralama"
 type: docs
 weight: 230
 url: /tr/python-net/aspose.gis.painting/penlinejoin/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.painting/penlinejoin/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BEVEL |  |
 | MITER |  |

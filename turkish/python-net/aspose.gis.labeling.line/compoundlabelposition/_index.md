@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.labeling.line/compoundlabelposition/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | CompoundLabelPosition sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | maliyet | double | r |  |

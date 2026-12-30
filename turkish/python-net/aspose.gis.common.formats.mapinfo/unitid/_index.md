@@ -1,5 +1,5 @@
 ---
-title: "UnitId Sınıflandırması"
+title: "UnitId Sıralaması"
 type: docs
 weight: 440
 url: /tr/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -14,21 +14,21 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo/unitid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| CENTIMETER |  |
-| CHAIN |  |
-| DEGREE |  |
-| EMPTY |  |
-| INCH |  |
+| SENTİMETRE |  |
+| ZİNCİR |  |
+| DERECE |  |
+| BOŞ |  |
+| İNÇ |  |
 | INTERNATIONAL_FOOT |  |
 | KILOMETRE |  |
 | BAĞLANTI |  |
 | METRE |  |
 | MIL |  |
-| MİLİMETRE |  |
+| MİLLİMETRE |  |
 | DENİZ_MİLİ |  |
-| ÇUBUK |  |
-| BİLİNMİYOR |  |
-| ABD_ÖLÇE_BUŞUĞU |  |
+| ROD |  |
+| UNKNOWN |  |
+| US_SURVEY_FOOT |  |
 | YARD |  |

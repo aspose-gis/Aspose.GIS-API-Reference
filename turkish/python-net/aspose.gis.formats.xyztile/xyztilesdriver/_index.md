@@ -16,13 +16,13 @@ url: /tr/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver sınıfının yeni bir örneğini başlatır |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver sınıfının yeni bir örneğini başlatır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [open_layer(connection)](#open_layer_connection_1) | Döşeme setini açar. |
+| [open_layer(connection)](#open_layer_connection_1) | Döşeme kümesini açar. |
 
 
 ### Constructor: XyzTilesDriver() {#XyzTilesDriver__1}
@@ -32,7 +32,7 @@ url: /tr/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-XyzTilesDriver sınıfının yeni bir örneğini başlatır
+XyzTilesDriver sınıfının yeni bir örneğini başlatır.
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -41,7 +41,7 @@ XyzTilesDriver sınıfının yeni bir örneğini başlatır
  open_layer(connection) 
 ```
 
-Döşeme setini açar.
+Döşeme kümesini açar.
 
 **Parameters:**
 

@@ -5,7 +5,7 @@ weight: 120
 url: /tr/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 
-Bir grafik öğesi için renk modunu belirtir
+Bir grafik öğesi için renk modunu belirtir.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -14,7 +14,7 @@ Bir grafik öğesi için renk modunu belirtir
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | NORMAL | Tek bir renk değeri belirtir. |
 | RANDOM | Rastgele bir renk değeri kullanılacağını belirtir. |

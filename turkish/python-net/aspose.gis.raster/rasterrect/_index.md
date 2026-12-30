@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.raster/rasterrect/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RasterRect(x, y, width, height)](#RasterRect_x_y_width_height_1) | Bir [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) örneği oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | yükseklik | int | r | Yüksekliği alır (satır sayısı). |
-| genişlik | int | r | Genişliği alır (sütun sayısı). |
+| width | int | r | Genişliği alır (sütun sayısı). |
 | x | int | r | Başlangıç sütununu alır (x-koordinatı). |
 | y | int | r | Başlangıç satırını alır (y-koordinatı). |
 
@@ -41,6 +41,6 @@ Bir [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) örneği oluştu
 | :- | :- | :- |
 | x | int | Üst sol köşenin x-koordinatı (başlangıç sütunu). Numaralandırma 0'dan başlar. |
 | y | int | Üst sol köşenin y-koordinatı (başlangıç satırı). Numaralandırma 0'dan başlar. |
-| genişlik | int | Genişlik değeri (sütun sayısı). |
+| width | int | Genişlik değeri (sütun sayısı). |
 | yükseklik | int | Yükseklik değeri (satır sayısı). |
 

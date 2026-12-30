@@ -5,7 +5,7 @@ weight: 500
 url: /tr/python-net/aspose.gis.rendering/strokestyle/
 ---
 
-Vuruş stilini belirtir.
+Bir çizgi stilini belirtir.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -14,12 +14,12 @@ Vuruş stilini belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | CUSTOM | Özel tire desenli çizgi. |
-| DASH | Bir tire çizgisi belirtir. |
-| DASH_DOT | Nokta ve tirelerin alternatif düzenini belirtir. |
-| DASH_DOT_DOT | Tire-nokta-nokta çizgisini belirtir. |
-| DOT | Noktalı bir çizgi belirtir. |
-| YOK | Çizgi çizilmemesi gerektiğini belirtir. |
-| SOLID | Düz bir çizgi belirtir. |
+| DASH | Bir tire çizgi tanımlar. |
+| DASH_DOT | Nokta ve tirelerin alternatif olarak tanımlanmasını belirtir. |
+| DASH_DOT_DOT | Kesik-nokta-nokta çizgisini belirtir. |
+| DOT | Noktalı bir çizgiyi belirtir. |
+| YOK | Hiçbir çizgi çizilmemesi gerektiğini belirtir. |
+| SOLID | Düz bir çizgiyi belirtir. |

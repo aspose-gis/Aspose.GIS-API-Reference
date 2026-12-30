@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapRasterOptions()](#MapRasterOptions__1) | MapRasterOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Bir katman uzamsal referansı için değer belirtir. |
-| pixel_per_column | int | r/w | Rasterin piksel cinsinden genişliği. |
-| pixel_per_row | int | r/w | Rasterin piksel cinsinden yüksekliği. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Bir katmanın uzamsal referansı için bir değer belirtir. |
+| pixel_per_column | int | r/w | Rasterın piksel cinsinden genişliği. |
+| pixel_per_row | int | r/w | Rasterın piksel cinsinden yüksekliği. |
 | raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | Raster katmanı. |
 
 

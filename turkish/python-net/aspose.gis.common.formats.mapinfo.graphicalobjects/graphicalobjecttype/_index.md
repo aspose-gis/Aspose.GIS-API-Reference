@@ -1,5 +1,5 @@
 ---
-title: "GraphicalObjectType Enum"
+title: "GraphicalObjectType Sınıflandırması"
 type: docs
 weight: 150
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | ARC |  |
 | ELLIPSE |  |

@@ -16,25 +16,25 @@ url: /tr/python-net/aspose.gis/dynamicfeature/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Özelliğin geometrisini alır veya ayarlar.<br/>            <see langword="null" /> olamaz, eksik geometriyi göstermek için [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) kullanın. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [copy_values(input_feature)](#copy_values_input_feature_1) | Başka bir özelliğin nitelik değerlerini kopyalar. |
-| [get_as_node()](#get_as_node__2) | Özelliği düğüm olarak alır. Bu, özel veri için faydalı olabilir |
-| [get_value(attribute_name)](#get_value_attribute_name_3) | Bir niteliğin değerini alır. |
-| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_4) | Bir niteliğin değerini alır, değer ayarlanmamışsa veya <c>null</c> ise [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) döner. |
-| [get_values(values, default_value)](#get_values_values_default_value_5) | Tüm niteliklerin değerlerini bir dizi olarak döndürür. |
-| [get_values(values_count, default_value)](#get_values_values_count_default_value_6) | Tüm niteliklerin değerlerini bir dizi olarak döndürür. |
-| [get_values_dump(default_value)](#get_values_dump_default_value_7) | Tüm özniteliklerin değerlerini bir dizi içinde döndürür.<br/>            Ek bellek tahsisinden kaçınmak için Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) metodunu kullanmayı düşünün. |
+| [copy_values(input_feature)](#copy_values_input_feature_1) | Başka bir özelliğin öznitelik değerlerini kopyalar. |
+| [get_as_node()](#get_as_node__2) | Özelliği düğüm olarak alır. Bu, özel veri için faydalı olabilir. |
+| [get_value(attribute_name)](#get_value_attribute_name_3) | Bir öznitelik değerini alır. |
+| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_4) | Bir öznitelik değerini alır, veya değer ayarlanmamış ya da <c>null</c> ise [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) döndürür. |
+| [get_values(values, default_value)](#get_values_values_default_value_5) | Tüm özniteliklerin değerlerini bir dizi olarak döndürür. |
+| [get_values(values_count, default_value)](#get_values_values_count_default_value_6) | Tüm özniteliklerin değerlerini bir dizi olarak döndürür. |
+| [get_values_dump(default_value)](#get_values_dump_default_value_7) | Tüm özniteliklerin değerlerini bir dizi içinde döndürür.<br/>            Ek bellek tahsisinden kaçınmak için Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) yöntemini kullanmayı düşünün. |
 | [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_8) | Öznitelik dizisinin değerlerini bir liste olarak alır. |
-| [is_value_null(attribute_name)](#is_value_null_attribute_name_9) | Belirtilen özelliğin açıkça <c>null</c> değerine ayarlanıp ayarlanmadığını belirler. |
-| [is_value_set(attribute_name)](#is_value_set_attribute_name_10) | Bu özellikte öznitelik değerinin ayarlanıp ayarlanmadığını denetler. |
-| [set_value(attribute_name, value)](#set_value_attribute_name_value_11) | Bir özniteliğin yeni değerini ayarlar. |
+| [is_value_null(attribute_name)](#is_value_null_attribute_name_9) | Belirtilen öznitelik açıkça <c>null</c> değerine ayarlanıp ayarlanmadığını belirler. |
+| [is_value_set(attribute_name)](#is_value_set_attribute_name_10) | Bu özellikte öznitelik değerinin ayarlanıp ayarlanmadığını kontrol eder. |
+| [set_value(attribute_name, value)](#set_value_attribute_name_value_11) | Bir öznitelik için yeni bir değer ayarlar. |
 | [set_value_null(attribute_name)](#set_value_null_attribute_name_12) | Öznitelik değerini <c>null</c> olarak ayarlar. |
-| [set_values(values)](#set_values_values_13) | Tüm öznitelikler için yeni değerler ayarlar.<br/>            Ayrıca, değerleri tek bir çağrıda ayarlamayı kolaylaştırmak için [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) metodunu kullanmayı düşünün. |
+| [set_values(values)](#set_values_values_13) | Tüm öznitelikler için yeni değerler ayarlar.<br/>            Ayrıca tek bir çağrıda değer ayarlamayı kolaylaştırmak için [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) yöntemini kullanmayı düşünün. |
 | [unset_value(attribute_name)](#unset_value_attribute_name_14) | Bu özelliğin öznitelik değerini kaldırır. |
 
 
@@ -45,7 +45,7 @@ url: /tr/python-net/aspose.gis/dynamicfeature/
  copy_values(input_feature) 
 ```
 
-Başka bir özelliğin nitelik değerlerini kopyalar.
+Başka bir özelliğin öznitelik değerlerini kopyalar.
 
 **Parameters:**
 
@@ -60,13 +60,13 @@ Başka bir özelliğin nitelik değerlerini kopyalar.
  get_as_node() 
 ```
 
-Özelliği düğüm olarak alır. Bu, özel veri için faydalı olabilir
+Özelliği düğüm olarak alır. Bu, özel veri için faydalı olabilir.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Özelliğe NodeLink |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Özelliğe olan NodeLink |
 
 
 ### Method: get_value(attribute_name) {#get_value_attribute_name_3}
@@ -76,19 +76,19 @@ Başka bir özelliğin nitelik değerlerini kopyalar.
  get_value(attribute_name) 
 ```
 
-Bir niteliğin değerini alır.
+Bir öznitelik değerini alır.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Öznitelik adı. |
+| attribute_name | dize | Öznitelik adı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| object | Öznitelik değeri. |
+| nesne | Öznitelik değeri. |
 
 
 ### Method: get_value_or_default(attribute_name, default_value) {#get_value_or_default_attribute_name_default_value_4}
@@ -98,20 +98,20 @@ Bir niteliğin değerini alır.
  get_value_or_default(attribute_name, default_value) 
 ```
 
-Bir niteliğin değerini alır, değer ayarlanmamışsa veya <c>null</c> ise [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) döner.
+Bir öznitelik değerini alır, veya değer ayarlanmamış ya da <c>null</c> ise [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) döndürür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Öznitelik adı. |
-| default_value | object | Öznitelik değeri eksikse döndürülecek değer. Varsayılan değer <see langword="null" />'dır. |
+| attribute_name | dize | Öznitelik adı. |
+| default_value | nesne | Öznitelik değeri eksikse döndürülecek değer. Varsayılan değer <see langword="null" />'dır. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| object | Öznitelik değeri. |
+| nesne | Öznitelik değeri. |
 
 
 ### Method: get_values(values, default_value) {#get_values_values_default_value_5}
@@ -121,14 +121,14 @@ Bir niteliğin değerini alır, değer ayarlanmamışsa veya <c>null</c> ise [Fe
  get_values(values, default_value) 
 ```
 
-Tüm niteliklerin değerlerini bir dizi olarak döndürür.
+Tüm özniteliklerin değerlerini bir dizi olarak döndürür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| değerler | object | Öznitelik değerlerinin kopyalanacağı dizi. |
-| default_value | object | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer <see langword="null" />'dır.<br/>            'unset' ve '<see langword="null" />' değerlerini ayırmak için '.Value' kullanılmasını düşünün. |
+| değerler | nesne | Öznitelik değerlerini kopyalamak için dizi. |
+| default_value | nesne | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer <see langword="null" />'dır.<br/>            'unset' ve '<see langword="null" />' değerlerini ayırmak için '.Value' kullanılmasını düşünün. |
 
 **Returns**
 
@@ -144,20 +144,20 @@ Tüm niteliklerin değerlerini bir dizi olarak döndürür.
  get_values(values_count, default_value) 
 ```
 
-Tüm niteliklerin değerlerini bir dizi olarak döndürür.
+Tüm özniteliklerin değerlerini bir dizi olarak döndürür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | values_count | int | Değer sayısı. |
-| default_value | object | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer <see langword="null" />'dır.<br/>            'unset' ve '<see langword="null" />' değerlerini ayırmak için '.Value' kullanılmasını düşünün. |
+| default_value | nesne | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer <see langword="null" />'dır.<br/>            'unset' ve '<see langword="null" />' değerlerini ayırmak için '.Value' kullanılmasını düşünün. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| object | Kopyalanan öznitelik sayısı. |
+| nesne | Kopyalanan öznitelik sayısı. |
 
 
 ### Method: get_values_dump(default_value) {#get_values_dump_default_value_7}
@@ -167,19 +167,19 @@ Tüm niteliklerin değerlerini bir dizi olarak döndürür.
  get_values_dump(default_value) 
 ```
 
-Tüm özniteliklerin değerlerini bir dizi içinde döndürür.<br/>            Ek bellek tahsisinden kaçınmak için Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) metodunu kullanmayı düşünün.
+Tüm özniteliklerin değerlerini bir dizi içinde döndürür.<br/>            Ek bellek tahsisinden kaçınmak için Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) yöntemini kullanmayı düşünün.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| default_value | object | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer <see langword="null" />'dır.<br/>            'unset' ve '<see langword="null" />' değerlerini ayırmak için '.Value' kullanılmasını düşünün. |
+| default_value | nesne | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer <see langword="null" />'dır.<br/>            'unset' ve '<see langword="null" />' değerlerini ayırmak için '.Value' kullanılmasını düşünün. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| object | Öznitelik değerlerinin kopyalanacağı yeni bir dizi. |
+| nesne | Öznitelik değerlerinin kopyalanacağı yeni bir dizi. |
 
 
 ### Method: get_values_list(attribute_name, separator, count) {#get_values_list_attribute_name_separator_count_8}
@@ -195,15 +195,15 @@ Tüm özniteliklerin değerlerini bir dizi içinde döndürür.<br/>            
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Öznitelik adı. |
-| separator | string | Dizinin öznitelik adı ve indeks değerini ayırmak için kullanılan bir dize. |
+| attribute_name | dize | Öznitelik adı. |
+| separator | dize | Dizinin öznitelik adı ve indeks değerini ayırmak için kullanılan bir dize. |
 | sayım | int | Döndürülecek değer sayısı (eksik değerler null olarak doldurulur) |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| object | Dizi indeks değerine göre farklı isimlere sahip özniteliklerin değer listesi. |
+| nesne | Dizi indeks değerine göre farklı isimlere sahip özniteliklerin değer listesi. |
 
 
 ### Method: is_value_null(attribute_name) {#is_value_null_attribute_name_9}
@@ -213,19 +213,19 @@ Tüm özniteliklerin değerlerini bir dizi içinde döndürür.<br/>            
  is_value_null(attribute_name) 
 ```
 
-Belirtilen özelliğin açıkça <c>null</c> değerine ayarlanıp ayarlanmadığını belirler.
+Belirtilen öznitelik açıkça <c>null</c> değerine ayarlanıp ayarlanmadığını belirler.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Öznitelik adı. |
+| attribute_name | dize | Öznitelik adı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| bool | <see langword="true" /> eğer öznitelik değeri <c>null</c>; aksi takdirde <see langword="false" />. |
+| bool | <see langword="true" /> eğer öznitelik değeri <c>null</c> ise; aksi takdirde <see langword="false" />. |
 
 
 ### Method: is_value_set(attribute_name) {#is_value_set_attribute_name_10}
@@ -235,19 +235,19 @@ Belirtilen özelliğin açıkça <c>null</c> değerine ayarlanıp ayarlanmadığ
  is_value_set(attribute_name) 
 ```
 
-Bu özellikte öznitelik değerinin ayarlanıp ayarlanmadığını denetler.
+Bu özellikte öznitelik değerinin ayarlanıp ayarlanmadığını kontrol eder.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Öznitelik adı. |
+| attribute_name | dize | Öznitelik adı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| bool | <see langword="true" /> eğer belirtilen öznitelik değeri ayarlanmışsa; aksi takdirde <see langword="false" />. |
+| bool | <see langword="true" /> eğer belirtilen öznitelik için değer ayarlanmışsa; aksi takdirde <see langword="false" />. |
 
 
 ### Method: set_value(attribute_name, value) {#set_value_attribute_name_value_11}
@@ -257,14 +257,14 @@ Bu özellikte öznitelik değerinin ayarlanıp ayarlanmadığını denetler.
  set_value(attribute_name, value) 
 ```
 
-Bir özniteliğin yeni değerini ayarlar.
+Bir öznitelik için yeni bir değer ayarlar.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Özniteliğin adı. |
-| value | object | Öznitelik değeri. |
+| attribute_name | dize | Özelliğin adı. |
+| değer | nesne | Öznitelik değeri. |
 
 ### Method: set_value_null(attribute_name) {#set_value_null_attribute_name_12}
 
@@ -279,7 +279,7 @@ Bir özniteliğin yeni değerini ayarlar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Özniteliğin adı. |
+| attribute_name | dize | Özelliğin adı. |
 
 ### Method: set_values(values) {#set_values_values_13}
 
@@ -288,13 +288,13 @@ Bir özniteliğin yeni değerini ayarlar.
  set_values(values) 
 ```
 
-Tüm öznitelikler için yeni değerler ayarlar.<br/>            Ayrıca, değerleri tek bir çağrıda ayarlamayı kolaylaştırmak için [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) metodunu kullanmayı düşünün.
+Tüm öznitelikler için yeni değerler ayarlar.<br/>            Ayrıca tek bir çağrıda değer ayarlamayı kolaylaştırmak için [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) yöntemini kullanmayı düşünün.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| değerler | object | Yeni değerlerin dizisi. |
+| değerler | nesne | Yeni değerlerin dizisi. |
 
 **Returns**
 
@@ -316,5 +316,5 @@ Bu özelliğin öznitelik değerini kaldırır.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| attribute_name | string | Öznitelik adı. |
+| attribute_name | dize | Öznitelik adı. |
 

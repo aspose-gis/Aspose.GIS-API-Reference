@@ -16,15 +16,15 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | KmlLineStyle sınıfının yeni bir örneğini başlatır |
+| [KmlLineStyle()](#KmlLineStyle__1) | KmlLineStyle sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | renk | System.Drawing.Color | r/w | Grafik öğesinin rengini belirtir. Varsayılan değer . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Grafik öğesinin renk kipini belirtir. Varsayılan Değer: normal. |
-| genişlik | double | r/w | Çizginin genişliği, piksel cinsinden. Varsayılan Değer '1'dir. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Grafik öğesinin renk modunu belirtir. Varsayılan Değer: normal. |
+| width | double | r/w | Çizginin genişliği, piksel cinsinden. Varsayılan Değer '1'dir. |
 
 
 ### Constructor: KmlLineStyle() {#KmlLineStyle__1}
@@ -34,5 +34,5 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-KmlLineStyle sınıfının yeni bir örneğini başlatır
+KmlLineStyle sınıfının yeni bir örneğini başlatır.
 

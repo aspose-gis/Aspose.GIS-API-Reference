@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BEZIER |  |
 | CIRCULAR_ARC |  |

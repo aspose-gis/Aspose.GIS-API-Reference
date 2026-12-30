@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | Yeni bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | r/w | Birleştirilen öznitelik adları için bir ön ek dizesi belirtir. Varsayılan "joined_". |
+| joined_attributes_prefix | dize | r/w | Birleştirilen öznitelik adları için bir ön ek dizesi belirtir. Varsayılan "joined_". |
 | yarıçap | double | r/w | Birleştirilen geometrinin aranacağı yarıçapı belirtir. |
 
 

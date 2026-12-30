@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis/attributesconverteractions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [AttributesConverterActions()](#AttributesConverterActions__1) | AttributesConverterActions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| hariç | bool | r/w | Özniteliği hedef katmandan hariç tutmak için <see langword="true" /> ayarlar. Başlangıç değeri <see langword="false" />'dir. |
+| hariç | bool | r/w | Özniteliği hedef katmandan hariç tutmak için <see langword="true" /> ayarlar. Başlangıç değeri <see langword="false" />'dır. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}

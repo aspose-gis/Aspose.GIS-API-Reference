@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.rendering/rastermapresampling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RasterMapResampling()](#RasterMapResampling__1) | RasterMapResampling sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| yükseklik | int | r/w | Harita üzerindeki raster yüksekliğini piksel ve sütun cinsinden belirtir.<br/>            Değer 0 olarak ayarlanırsa, yükseklik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
-| genişlik | int | r/w | Harita üzerindeki raster genişliğini piksel ve sütun cinsinden belirtir.<br/>            Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
+| yükseklik | int | r/w | Haritada raster yüksekliğini piksel ve sütun cinsinden belirtir.<br/>            Değer 0 olarak ayarlanırsa, yükseklik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
+| width | int | r/w | Haritada raster genişliğini piksel ve sütun cinsinden belirtir.<br/>            Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0"dır. |
 
 
 ### Constructor: RasterMapResampling() {#RasterMapResampling__1}

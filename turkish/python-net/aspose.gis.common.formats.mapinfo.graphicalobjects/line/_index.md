@@ -16,18 +16,18 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [Line()](#Line__1) | Line sınıfının yeni bir örneğini başlatır. |
+| [Line()](#Line__1) | Line sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | kalem | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -39,7 +39,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
  Line() 
 ```
 
-Line sınıfının yeni bir örneğini başlatır.
+Line sınıfının yeni bir örneğini başlatır
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

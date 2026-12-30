@@ -14,9 +14,9 @@ url: /tr/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [end_external_srs()](#end_external_srs__1) | Harici srs yapılandırmasını tamamlayın ve üst bağlamı döndürün. |
+| [end_external_srs()](#end_external_srs__1) | Harici srs'nin yapılandırmasını tamamlayın ve üst bağlamı döndürün. |
 | [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Ek olarak istenen mekansal referans sistemleri hakkında bilgi okumak için kullanılacak özel alan adlarını belirtir. |
 
 
@@ -27,7 +27,7 @@ url: /tr/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
  end_external_srs() 
 ```
 
-Harici srs yapılandırmasını tamamlayın ve üst bağlamı döndürün.
+Harici srs'nin yapılandırmasını tamamlayın ve üst bağlamı döndürün.
 
 **Returns**
 
@@ -49,8 +49,8 @@ Ek olarak istenen mekansal referans sistemleri hakkında bilgi okumak için kull
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| auth_srid_field | string | Mekansal referans kimliğini okumak için alan, varsayılan: auth_srid. |
-| sr_text_field | string | WKT ile temsil edilen mekansal koordinat sistemini okumak için alan, varsayılan: srtext. |
+| auth_srid_field | dize | Mekansal referans kimliğini okumak için alan, varsayılan: auth_srid. |
+| sr_text_field | dize | WKT ile temsil edilen mekansal koordinat sistemini okuma alanı, varsayılan: srtext. |
 
 **Returns**
 

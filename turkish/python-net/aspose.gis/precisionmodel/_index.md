@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis/precisionmodel/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Tam bir hassasiyet modeli döndürür.<br/>            Tam hassasiyet modeline göre, bir double değerindeki tüm basamaklar anlamlıdır. |
+| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Tam bir hassasiyet modeli döndürür.<br/>            Tam hassasiyet modeline göre bir double değerindeki tüm basamaklar anlamlıdır. |
 | is_exact | bool | r | Bu hassasiyet modelinin tam olup olmadığını gösteren bir değer alır. |
 | is_rounding | bool | r | Bu hassasiyet modelinin yuvarlama yapıp yapmadığını gösteren bir değer alır. |
 | significant_digits | int | r | Yuvarlama yapıyorsa, bir hassasiyet modelindeki anlamlı basamak sayısını alır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [rounding(significant_digits)](#rounding_significant_digits_1) | Yuvarlama hassasiyet modeli döndürür.<br/>            Yuvarlama hassasiyet modeline göre yalnızca sınırlı sayıda basamak anlamlıdır. |
+| [rounding(significant_digits)](#rounding_significant_digits_1) | Yuvarlama hassasiyeti modelini döndürür.<br/>            Yuvarlama hassasiyeti modeline göre yalnızca sınırlı sayıda basamak anlamlıdır. |
 
 
 ### Method: rounding(significant_digits)  [static] {#rounding_significant_digits_1}
@@ -33,7 +33,7 @@ url: /tr/python-net/aspose.gis/precisionmodel/
  rounding(significant_digits) 
 ```
 
-Yuvarlama hassasiyet modeli döndürür.<br/>            Yuvarlama hassasiyet modeline göre yalnızca sınırlı sayıda basamak anlamlıdır.
+Yuvarlama hassasiyeti modelini döndürür.<br/>            Yuvarlama hassasiyeti modeline göre yalnızca sınırlı sayıda basamak anlamlıdır.
 
 **Parameters:**
 
@@ -45,6 +45,6 @@ Yuvarlama hassasiyet modeli döndürür.<br/>            Yuvarlama hassasiyet mo
 
 | Tür | Açıklama |
 | :- | :- |
-| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Yuvarlama Hassasiyet modeli. |
+| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Yuvarlama Hassasiyeti modeli. |
 
 

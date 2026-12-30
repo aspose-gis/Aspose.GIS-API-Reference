@@ -14,8 +14,8 @@ Kimlikleri otomatik oluştur.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| GUID | Guid Id'leri Oluştur. |
-| YOK | Auto Id'leri Gizle. |
-| SAYI | Numara Id'lerini Artır. |
+| GUID | Guid Kimlikleri Oluştur. |
+| YOK | Otomatik Kimlikleri Gizle. |
+| SAYI | Numara Kimliklerini Artır. |

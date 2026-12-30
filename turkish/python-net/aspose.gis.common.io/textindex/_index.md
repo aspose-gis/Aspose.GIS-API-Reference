@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.common.io/textindex/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | TextIndex sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | end_of_stream | bool | r |  |
-| position | long | r/w |  |
+| konum | long | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [read_line()](#read_line__1) |    |
 
@@ -57,6 +57,6 @@ TextIndex sınıfının yeni bir örneğini başlatır
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 

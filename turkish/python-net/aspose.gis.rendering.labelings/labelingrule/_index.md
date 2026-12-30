@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.rendering.labelings/labelingrule/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | Bu kuralın "else-rule" olup olmadığını gösteren bir değer alır. |
 | is_filter_rule | bool | r | Bu kuralın "filter-rule" olup olmadığını gösteren bir değer alır. |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | Özelliğe uygulanacak etiketleme. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [create_else_rule(labeling)](#create_else_rule_labeling_1) | Filtre kuralı ile eşleşmediğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur. |
+| [create_else_rule(labeling)](#create_else_rule_labeling_1) | Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur. |
 
 
 ### Method: create_else_rule(labeling)  [static] {#create_else_rule_labeling_1}
@@ -32,7 +32,7 @@ url: /tr/python-net/aspose.gis.rendering.labelings/labelingrule/
  create_else_rule(labeling) 
 ```
 
-Filtre kuralı ile eşleşmediğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur.
+Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur.
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "RTree Sınıfı"
+title: "RTree Sınıf"
 type: docs
 weight: 10
 url: /tr/python-net/aspose.gis.indexing.rtree/rtree/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.indexing.rtree/rtree/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | is_new | bool | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | insert(data_extent, data_id) |  |
 | [nearest_candidate_to(point)](#nearest_candidate_to_point_1) |    |
@@ -64,7 +64,7 @@ url: /tr/python-net/aspose.gis.indexing.rtree/rtree/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| filename | string |  |
+| filename | dize |  |
 | options | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions) |  |
 
 **Returns**

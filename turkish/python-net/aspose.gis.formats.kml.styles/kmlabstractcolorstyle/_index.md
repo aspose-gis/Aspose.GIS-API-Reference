@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | KmlAbstractColorStyle sınıfının yeni bir örneğini başlatır |
+| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | KmlAbstractColorStyle sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | renk | System.Drawing.Color | r/w | Grafik öğesinin rengini belirtir. Varsayılan değer . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Grafik öğesinin renk kipini belirtir. Varsayılan Değer: normal. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Grafik öğesinin renk modunu belirtir. Varsayılan Değer: normal. |
 
 
 ### Constructor: KmlAbstractColorStyle() {#KmlAbstractColorStyle__1}
@@ -31,5 +31,5 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
  KmlAbstractColorStyle() 
 ```
 
-KmlAbstractColorStyle sınıfının yeni bir örneğini başlatır
+KmlAbstractColorStyle sınıfının yeni bir örneğini başlatır.
 

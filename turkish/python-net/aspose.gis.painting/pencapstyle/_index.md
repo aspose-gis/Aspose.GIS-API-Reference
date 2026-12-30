@@ -1,5 +1,5 @@
 ---
-title: "PenCapStyle Sınıflaması"
+title: "PenCapStyle Sıralama"
 type: docs
 weight: 220
 url: /tr/python-net/aspose.gis.painting/pencapstyle/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.painting/pencapstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BUTT |  |
 | ROUND |  |

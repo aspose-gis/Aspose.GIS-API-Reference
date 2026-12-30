@@ -14,22 +14,22 @@ url: /tr/python-net/aspose.gis/abstractpath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| konum | string | r | Bu <c>AbstractPath</c> konumunun dize temsili alınır. |
-| separator | char | r | Bir dizin seviyesini ayırmak için kullanılan ayırıcı karakteri alır [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) dizesi. |
+| location | dize | r | Bu <c>AbstractPath</c> konumunun dize temsilini alır. |
+| separator | char | r | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) dizesinin dizin seviyelerini ayırmak için kullanılan ayırıcı karakteri alır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [combine(location)](#combine_location_1) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesini belirtilen yol bileşenleriyle birleştirir. |
-| delete() | Bu yolun işaret ettiği dosyayı siler. |
+| delete() | Bu yolun işaret ettiği bir dosyayı siler. |
 | [from_local_path(path)](#from_local_path_path_2) | Yerel dosya sisteminde bir konumu temsil eden bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) oluşturur. |
 | [from_stream(stream)](#from_stream_stream_3) | Bir akıştan bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) oluşturur. |
-| [get_extension()](#get_extension__4) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) uzantısını döndürür. |
-| [get_file_name()](#get_file_name__5) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dosya adını ve uzantısını döndürür. |
-| [get_file_name_without_extension()](#get_file_name_without_extension__6) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dosya adını uzantısız olarak döndürür. |
-| [is_file()](#is_file__7) | Bu yolun okuma için açılabilecek mevcut bir dosyaya işaret edip etmediğini gösteren bir değer alınır. |
-| [list_directory()](#list_directory__8) | Bu <c>AbstractPath</c> bir dizinse, içinde bulunan yolları döndürür. |
+| [get_extension()](#get_extension__4) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin uzantısını döndürür. |
+| [get_file_name()](#get_file_name__5) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin dosya adını ve uzantısını döndürür. |
+| [get_file_name_without_extension()](#get_file_name_without_extension__6) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin uzantısız dosya adını döndürür. |
+| [is_file()](#is_file__7) | Bu yolun okuma için açılabilecek mevcut bir dosyayı işaret edip etmediğini gösteren bir değer alır. |
+| [list_directory()](#list_directory__8) | Bu bir dizinse, bu <c>AbstractPath</c> içinde bulunan yolları döndürür. |
 | [open(access)](#open_access_9) | Bu <c>AbstractPath</c>'i bir dosya olarak açar. |
 | [with_extension(new_extension)](#with_extension_new_extension_10) | Dosya uzantısı belirtilen değere değiştirilen yeni bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) döndürür. |
 
@@ -47,13 +47,13 @@ Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesini belirtilen
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| location | string | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesine eklemek için bir yol bileşeni. |
+| location | string | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesine eklenecek bir yol bileşeni. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Yeni bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) işaret eden bir [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) ki bu, bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) konumları ile<br/>            argümanın bir kombinasyonudur. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin konumlarının bir kombinasyonu olan bir [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) öğesine işaret eden yeni bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) ve<br/>            argüman. |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -69,7 +69,7 @@ Yerel dosya sisteminde bir konumu temsil eden bir [AbstractPath](/psd/python-net
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Yerel dosya sistemindeki bir yol, örneğin <c>"C:\\file.shp"</c> veya <c>"D:\\directory\\"</c>. |
+| yol | dize | Yerel dosya sistemindeki bir yol, örneğin <c>"C:\\file.shp"</c> veya <c>"D:\\directory\\"</c>. |
 
 **Returns**
 
@@ -91,13 +91,13 @@ Bir akıştan bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) oluş
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) oluşturmak için bir akış. <c>Aspose.GIS</c> akışı kapatmaz. |
+| stream | _io.BufferedRandom | Bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) oluşturmak için bir akış. <c>Aspose.GIS</c> akışı serbest bırakmaz. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Belirtilen akışı içeriği olarak kullanan bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) örneği. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Belirtilen akışı içeriği olarak içeren bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) örneği. |
 
 
 ### Method: get_extension() {#get_extension__4}
@@ -107,13 +107,13 @@ Bir akıştan bir [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) oluş
  get_extension() 
 ```
 
-Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) uzantısını döndürür.
+Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin uzantısını döndürür.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) uzantısı (nokta "." dahil) veya [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) uzantısı yoksa boş bir dize. |
+| string | Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin uzantısı (nokta "." dahil) veya<br/>            uzantısı olmayan [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) için boş bir dize. |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -123,13 +123,13 @@ Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) uzantısını dönd�
  get_file_name() 
 ```
 
-Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dosya adını ve uzantısını döndürür.
+Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin dosya adını ve uzantısını döndürür.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Bu [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) içindeki son [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) karakterinden sonraki karakterler. Eğer<br/>            son karakter [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) ise, boş bir dize döndürülür. Eğer [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) içinde [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) karakteri yoksa, [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) kendisi döndürülür. |
+| string | Bu [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) içindeki son [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) karakterinden sonraki karakterler. Eğer<br/>            son karakter [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) ise, boş bir dize döndürülür. Eğer [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) içinde [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) karakteri yoksa, [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) kendisi<br/>            döndürülür. |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -139,13 +139,13 @@ Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dosya adını ve uza
  get_file_name_without_extension() 
 ```
 
-Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dosya adını uzantısız olarak döndürür.
+Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) öğesinin uzantısız dosya adını döndürür.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| string | [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) tarafından döndürülen dize, son nokta ve ardından gelen tüm karakterler çıkarıldıktan sonra. |
+| string | [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) tarafından döndürülen dize, son nokta ve ondan sonraki tüm karakterler çıkarıldıktan sonra. |
 
 
 ### Method: is_file() {#is_file__7}
@@ -155,13 +155,13 @@ Bu [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dosya adını uzant�
  is_file() 
 ```
 
-Bu yolun okuma için açılabilecek mevcut bir dosyaya işaret edip etmediğini gösteren bir değer alınır.
+Bu yolun okuma için açılabilecek mevcut bir dosyayı işaret edip etmediğini gösteren bir değer alır.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| bool | Konum bir dosyaya işaret ediyorsa <see langword="true" />; aksi takdirde <see langword="false" />. |
+| bool | <see langword=\"true\" /> eğer konum bir dosyaya işaret ediyorsa; <see langword=\"false\" /> aksi takdirde. |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -171,7 +171,7 @@ Bu yolun okuma için açılabilecek mevcut bir dosyaya işaret edip etmediğini 
  list_directory() 
 ```
 
-Bu <c>AbstractPath</c> bir dizinse, içinde bulunan yolları döndürür.
+Bu bir dizinse, bu <c>AbstractPath</c> içinde bulunan yolları döndürür.
 
 **Returns**
 
@@ -193,13 +193,13 @@ Bu <c>AbstractPath</c>'i bir dosya olarak açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| erişim | System.IO.FileAccess | Bir akış üzerinde gerçekleştirilebilecek işlemlerin bir alt kümesini belirtir. |
+| erişim | System.IO.FileAccess | Bir akış üzerinde gerçekleştirilebilecek işlem alt kümesini belirtir. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| _io.BufferedRandom | Belirtilen FileAccess ile açılmış bir akış. |
+| _io.BufferedRandom | Belirtilen FileAccess ile açılan bir akış. |
 
 
 ### Method: with_extension(new_extension) {#with_extension_new_extension_10}
@@ -215,7 +215,7 @@ Dosya uzantısı belirtilen değere değiştirilen yeni bir [AbstractPath](/psd/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| new_extension | string | Yeni bir uzantı. |
+| yeni_uzantı | dize | Yeni bir uzantı. |
 
 **Returns**
 

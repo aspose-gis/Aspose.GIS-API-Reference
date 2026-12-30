@@ -1,5 +1,5 @@
 ---
-title: "Quadrant Enum"
+title: "Quadrant Sıralaması"
 type: docs
 weight: 1200
 url: /tr/python-net/aspose.gis.common/quadrant/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common/quadrant/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | NORTH_EAST |  |
 | NORTH_WEST |  |

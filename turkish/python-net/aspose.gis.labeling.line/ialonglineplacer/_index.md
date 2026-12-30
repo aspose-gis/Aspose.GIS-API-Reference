@@ -1,5 +1,5 @@
 ---
-title: "IAlongLinePlacer Sınıf"
+title: "IAlongLinePlacer Sınıfı"
 type: docs
 weight: 30
 url: /tr/python-net/aspose.gis.labeling.line/ialonglineplacer/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.labeling.line/ialonglineplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | accumulate_candidates(candidates, line) |  |
 

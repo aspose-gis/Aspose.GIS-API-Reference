@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis/dataset/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| can_create_layers | bool | r | Bu veri kümesinin vektör katmanları oluşturup oluşturamayacağını gösteren bir değeri alır. |
-| can_remove_layers | bool | r | Bu veri kümesinin vektör katmanlarını kaldırıp kaldıramayacağını gösteren bir değeri alır. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Bu veri kümesini örnekleyen [Dataset.driver](/psd/python-net/aspose.gis/dataset/) öğesini alır. |
-| layers_count | int | r | Bu veri kümesindeki katman sayısını alır. |
+| can_create_layers | bool | r | Bu veri kümesinin vektör katmanları oluşturup oluşturamayacağını gösteren bir değeri döndürür. |
+| can_remove_layers | bool | r | Bu veri kümesinin vektör katmanlarını kaldırıp kaldıramayacağını gösteren bir değeri döndürür. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Bu veri kümesini örnekleyen [Dataset.driver](/psd/python-net/aspose.gis/dataset/) öğesini döndürür. |
+| layers_count | int | r | Bu veri kümesindeki katman sayısını döndürür. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(path, driver)](#create_path_driver_1) | Bir veri kümesi oluşturur. |
 | [create(path, driver)](#create_path_driver_2) | Bir veri kümesi oluşturur. |
@@ -34,17 +34,17 @@ url: /tr/python-net/aspose.gis/dataset/
 | [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Yeni bir vektör katmanı oluşturur ve ekleme için açar. |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Belirtilen adla katmanı düzenleme için açar. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Belirtilen adla katmanı düzenleme için açar. |
-| [get_layer_name(index)](#get_layer_name_index_12) | Belirtilen indeksteki katmanın adını alır. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Geçerli veri kümesinin belirli bir ada sahip katmanı olup olmadığını denetler |
+| [get_layer_name(index)](#get_layer_name_index_12) | Belirtilen indeksteki katmanın adını döndürür. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Geçerli veri kümesinin belirli bir ada sahip bir katmanı olup olmadığını kontrol eder |
 | [open(path, driver)](#open_path_driver_14) | Veri kümesini açar. |
 | [open(path, driver)](#open_path_driver_15) | Veri kümesini açar. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Veri kümesini açar. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Veri kümesini açar. |
 | [open_layer(name, options)](#open_layer_name_options_18) | Belirtilen adla katmanı okuma için açar. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_19) | Belirtilen indeksteki katmanı okuma için açar. |
-| [remove_layer(name)](#remove_layer_name_20) | Belirtilen adla vektör katmanını kaldırır. |
+| [remove_layer(name)](#remove_layer_name_20) | Belirtilen ada sahip vektör katmanını kaldırır. |
 | [remove_layer_at(index)](#remove_layer_at_index_21) | Belirtilen indeksteki vektör katmanını kaldırır. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Veri kümesindeki katmanın adını değiştir |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Veri kümesindeki katmanı yeniden adlandır |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
@@ -60,7 +60,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 
 **Returns**
@@ -83,7 +83,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 
 **Returns**
@@ -106,7 +106,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
@@ -130,7 +130,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
@@ -170,7 +170,7 @@ Belirtilen adla yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Katmanın adı. |
+| ad | dize | Katmanın adı. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Açma seçenekleri. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Yeni katmanın uzamsal referans sistemi. |
 
@@ -194,7 +194,7 @@ Belirtilen adla yeni bir vektör katmanı oluşturur ve ekleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Katmanın adı. |
+| ad | dize | Katmanın adı. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Yeni katmanın uzamsal referans sistemi. |
 
 **Returns**
@@ -262,7 +262,7 @@ Belirtilen adla katmanı düzenleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Düzenlenecek katmanın adı. |
+| ad | dize | Düzenlenecek katmanın adı. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Açma seçenekleri. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Yeni geometriler için uzamsal referans sistemi. |
 
@@ -304,7 +304,7 @@ Belirtilen adla katmanı düzenleme için açar.
  get_layer_name(index) 
 ```
 
-Belirtilen indeksteki katmanın adını alır.
+Belirtilen indeksteki katmanın adını döndürür.
 
 **Parameters:**
 
@@ -316,7 +316,7 @@ Belirtilen indeksteki katmanın adını alır.
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Katmanın adı. |
+| dize | Katmanın adı. |
 
 
 ### Method: has_layer_with_name(name) {#has_layer_with_name_name_13}
@@ -326,19 +326,19 @@ Belirtilen indeksteki katmanın adını alır.
  has_layer_with_name(name) 
 ```
 
-Geçerli veri kümesinin belirli bir ada sahip katmanı olup olmadığını denetler
+Geçerli veri kümesinin belirli bir ada sahip bir katmanı olup olmadığını kontrol eder
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Katmanın adı |
+| ad | dize | Katmanın adı |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| bool | <see langword=\"true\" />, veri kümesinde bu ada sahip katman varsa; aksi takdirde, <see langword=\"false\" /> |
+| bool | <see langword="true" />, veri kümesinde bu ada sahip katman varsa; aksi takdirde <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -354,7 +354,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 
 **Returns**
@@ -377,7 +377,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 
 **Returns**
@@ -400,7 +400,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
@@ -424,7 +424,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Kullanılacak sürücü. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
@@ -448,7 +448,7 @@ Belirtilen adla katmanı okuma için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Açılacak katmanın adı. |
+| ad | dize | Açılacak katmanın adı. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Açma seçenekleri. |
 
 **Returns**
@@ -488,13 +488,13 @@ Belirtilen indeksteki katmanı okuma için açar.
  remove_layer(name) 
 ```
 
-Belirtilen adla vektör katmanını kaldırır.
+Belirtilen ada sahip vektör katmanını kaldırır.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Katmanın adı |
+| ad | dize | Katmanın adı |
 
 ### Method: remove_layer_at(index) {#remove_layer_at_index_21}
 
@@ -518,12 +518,12 @@ Belirtilen indeksteki vektör katmanını kaldırır.
  rename_layer(current_name, new_name) 
 ```
 
-Veri kümesindeki katmanın adını değiştir
+Veri kümesindeki katmanı yeniden adlandır
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| current_name | string | Katmanın mevcut adı |
-| new_name | string | Katman için yeni ad |
+| current_name | dize | Katmanın mevcut adı |
+| new_name | dize | Katman için yeni ad |
 

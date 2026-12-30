@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.labeling.line/lineplacercontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [LinePlacerContext()](#LinePlacerContext__1) | LinePlacerContext sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | candidates_limit | double | r/w |  |
 | label_height | double | r/w |  |

@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.formats.tiffw/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | TiffW rasteri için bir sürücü. |

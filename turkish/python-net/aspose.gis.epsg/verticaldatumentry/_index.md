@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.epsg/verticaldatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [VerticalDatumEntry()](#VerticalDatumEntry__1) | VerticalDatumEntry sınıfının yeni bir örneğini başlatır |
-| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | VerticalDatumEntry sınıfının yeni bir örneğini başlatır |
+| [VerticalDatumEntry()](#VerticalDatumEntry__1) | VerticalDatumEntry sınıfının yeni bir örneğini başlatır. |
+| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | VerticalDatumEntry sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| ad | string | r |  |
+| ad | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 
@@ -35,7 +35,7 @@ url: /tr/python-net/aspose.gis.epsg/verticaldatumentry/
  VerticalDatumEntry() 
 ```
 
-VerticalDatumEntry sınıfının yeni bir örneğini başlatır
+VerticalDatumEntry sınıfının yeni bir örneğini başlatır.
 
 ### Constructor: VerticalDatumEntry(name) {#VerticalDatumEntry_name_2}
 
@@ -44,13 +44,13 @@ VerticalDatumEntry sınıfının yeni bir örneğini başlatır
  VerticalDatumEntry(name) 
 ```
 
-VerticalDatumEntry sınıfının yeni bir örneğini başlatır
+VerticalDatumEntry sınıfının yeni bir örneğini başlatır.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 
 ### Method: create(name)  [static] {#create_name_1}
 
@@ -65,7 +65,7 @@ VerticalDatumEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 
 **Returns**
 

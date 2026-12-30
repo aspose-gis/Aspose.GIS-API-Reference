@@ -16,7 +16,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [open_dbf(path, encoding, columns)](#open_dbf_path_encoding_columns_1) |    |
 | [open_dbf(path, encoding, columns)](#open_dbf_path_encoding_columns_2) |    |
@@ -37,7 +37,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 | kodlama | System.Text.Encoding |  |
 | sütunlar | System.Collections.Generic.IReadOnlyList<Column> |  |
 
@@ -85,7 +85,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 | kodlama | System.Text.Encoding |  |
 | sütunlar | System.Collections.Generic.IReadOnlyList<Column> |  |
 

@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapLayerOptions()](#MapLayerOptions__1) | MapLayerOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Özelliklerin etiketlenmesi. Varsayılan değer null. |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Vektör katmanı. |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Bir katman uzamsal referansı için değer belirtir. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Bir katmanın uzamsal referansı için bir değer belirtir. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Vektör sembolleştirici. |
 
 

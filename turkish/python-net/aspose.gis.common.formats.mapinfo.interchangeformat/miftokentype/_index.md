@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| KAPAT |  |
-| VİRGÜL |  |
+| CLOSE |  |
+| COMMA |  |
 | EOF |  |
-| ANAHTAR KELİME |  |
-| YENİ SATIR |  |
+| KEYWORD |  |
+| NEWLINE |  |
 | SAYI |  |
 | AÇ |  |
-| DİZİ |  |
+| STRING |  |

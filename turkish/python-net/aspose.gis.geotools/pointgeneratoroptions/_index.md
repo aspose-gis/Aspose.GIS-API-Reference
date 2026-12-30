@@ -14,19 +14,19 @@ url: /tr/python-net/aspose.gis.geotools/pointgeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PointGeneratorOptions()](#PointGeneratorOptions__1) | Varsayılan seçenekleri kullanarak bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | sayım | int | r/w | Oluşturulacak nokta sayısı. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Oluşturulan hücrelerde yerleştirme modu. |
-| seed | int | r/w | Sahte rastgele sayı dizisi için seed değerini hesaplamakta kullanılan bir sayı. |
+| tohum | int | r/w | Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Nesneyi birbirine kopyala. |
+| [clone()](#clone__1) | Nesneyi birbirine klonla. |
 
 
 ### Constructor: PointGeneratorOptions() {#PointGeneratorOptions__1}
@@ -45,7 +45,7 @@ Varsayılan seçenekleri kullanarak bir örnek oluştur.
  clone() 
 ```
 
-Nesneyi birbirine kopyala.
+Nesneyi birbirine klonla.
 
 **Returns**
 

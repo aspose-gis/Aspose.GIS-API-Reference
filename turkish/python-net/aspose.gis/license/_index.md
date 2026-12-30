@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis/license/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [License()](#License__1) | Bu sınıfın yeni bir örneğini başlatır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | set_license(license_name) |  |
 | [set_license(stream)](#set_license_stream_1) | Bileşeni lisanslar. |

@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.formats.csv/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [CsvDriver](/psd/python-net/aspose.gis.formats.csv/csvdriver/) | CSV formatı için bir sürücü. |
 | [CsvOptions](/psd/python-net/aspose.gis.formats.csv/csvoptions/) | CSV formatı için sürücüye özgü seçenekler. |

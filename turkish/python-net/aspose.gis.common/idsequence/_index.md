@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common/idsequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [IdSequence(prefix)](#IdSequence_prefix_1) | IdSequence sınıfının yeni bir örneğini başlatır |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_next()](#get_next__1) |    |
 
@@ -36,7 +36,7 @@ IdSequence sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ön ek | string |  |
+| ön ek | dize |  |
 
 ### Method: get_next() {#get_next__1}
 
@@ -51,6 +51,6 @@ IdSequence sınıfının yeni bir örneğini başlatır
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 

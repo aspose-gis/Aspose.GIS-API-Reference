@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | GeographicSpatialReferenceSystemParameters sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Bu SRS'de kullanılacak birimler. Varsayılan [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Bu SRS'de kullanılacak birimler. Varsayılan [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/) dir. |
 | axises_order | [GeographicAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder) | r/w | Eksenlerin sırası. Varsayılan [GeographicAxisesOrder.LONGITUDE_LATITUDE](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder/) dir. |
 | datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | Coğrafi SRS'nin datum'u. Varsayılan [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/) dir. |
-| latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Enlemi tanımlayan eksen. Varsayılan, kuzey yönünde bir eksendir. |
-| longitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Boylamı tanımlayan eksen. Varsayılan, doğu yönünde bir eksendir. |
-| ad | string | r/w | Coğrafi SRS'nin adı. Varsayılan "Unnamed". |
+| latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Enlemi tanımlayan eksen. Varsayılan kuzey yönlü eksendir. |
+| longitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Boylamı tanımlayan eksen. Varsayılan doğu yönlü eksendir. |
+| ad | dize | r/w | Coğrafi SRS'nin adı. Varsayılan "Unnamed". |
 | prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Bu SRS'nin baş meridyeni. Varsayılan değer [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
 
 

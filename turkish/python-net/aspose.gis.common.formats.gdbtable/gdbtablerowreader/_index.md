@@ -1,5 +1,5 @@
 ---
-title: "GdbTableRowReader Sınıf"
+title: "GdbTableRowReader Sınıfı"
 type: docs
 weight: 160
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | field_description | [GdbFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription) | r |    |
 | has_field | bool | r |  |
@@ -22,7 +22,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 | row_id | int | r |  |
 | table | [GdbTableFile](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [read_binary()](#read_binary__1) |    |
 | [read_date_time()](#read_date_time__2) |    |
@@ -212,7 +212,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: read_xml() {#read_xml__12}
@@ -228,6 +228,6 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 

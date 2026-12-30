@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [QixTreeOptions()](#QixTreeOptions__1) | QixTreeOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | cache_size | int | r/w |  |
 

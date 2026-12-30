@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [DBaseException()](#DBaseException__1) | DBaseException sınıfının yeni bir örneğini başlatır |
 | [DBaseException(message)](#DBaseException_message_2) | DBaseException sınıfının yeni bir örneğini başlatır |
@@ -42,5 +42,5 @@ DBaseException sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| mesaj | string |  |
+| mesaj | dize |  |
 

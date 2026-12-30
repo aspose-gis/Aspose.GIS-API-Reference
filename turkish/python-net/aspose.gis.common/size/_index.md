@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.common/size/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Size()](#Size__1) | Size sınıfının yeni bir örneğini başlatır |
 | [Size(width, height)](#Size_width_height_2) | Size sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | yükseklik | double | r |  |
-| genişlik | double | r |  |
+| width | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [to_coordinate()](#to_coordinate__1) |    |
 
@@ -51,7 +51,7 @@ Size sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| genişlik | double |  |
+| width | double |  |
 | yükseklik | double |  |
 
 ### Method: to_coordinate() {#to_coordinate__1}

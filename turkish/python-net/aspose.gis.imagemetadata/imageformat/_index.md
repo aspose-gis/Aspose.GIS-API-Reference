@@ -14,7 +14,7 @@ Görüntünün dosya formatını belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BMP | Bmp görüntü formatı |
 | EMF | Emf görüntü formatı |

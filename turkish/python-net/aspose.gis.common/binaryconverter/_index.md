@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | big_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 | little_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_bytes(value)](#get_bytes_value_1) |    |
 | [get_bytes(value)](#get_bytes_value_2) |    |
@@ -57,7 +57,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | bool |  |
+| değer | bool |  |
 
 **Returns**
 
@@ -79,7 +79,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | short |  |
+| değer | short |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | int |  |
+| değer | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | long |  |
+| değer | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | char |  |
+| değer | char |  |
 
 **Returns**
 
@@ -167,7 +167,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | ushort |  |
+| değer | ushort |  |
 
 **Returns**
 
@@ -189,7 +189,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | uint |  |
+| değer | uint |  |
 
 **Returns**
 
@@ -211,7 +211,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | ulong |  |
+| değer | ulong |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | float |  |
+| değer | float |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double |  |
+| değer | double |  |
 
 **Returns**
 
@@ -277,7 +277,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -300,7 +300,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -323,7 +323,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -346,7 +346,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -369,7 +369,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -392,7 +392,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -415,7 +415,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 
 **Returns**
 
@@ -437,7 +437,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -460,7 +460,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -483,7 +483,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -506,7 +506,7 @@ url: /tr/python-net/aspose.gis.common/binaryconverter/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | byte |  |
+| değer | byte |  |
 | start_index | int |  |
 
 **Returns**

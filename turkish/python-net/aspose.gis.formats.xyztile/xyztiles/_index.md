@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.formats.xyztile/xyztiles/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [XyzTiles(connection)](#XyzTiles_connection_1) | Bir [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) örneği oluştur. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_tile(zoom, x, y)](#get_tile_zoom_x_y_1) | Belirtilen döşemeyi yükler. |
 | [get_tile(zoom, x, y, tile_size)](#get_tile_zoom_x_y_tile_size_2) | Belirtilen döşemeyi yükler. |
-| [get_tiles(zoom, extent)](#get_tiles_zoom_extent_3) | Döşemeleri mekansal sınırlama kutusu ve yakınlaştırma seviyesine göre yükler. |
-| [get_tiles(zoom, extent, tile_size)](#get_tiles_zoom_extent_tile_size_4) | Döşemeleri mekansal sınırlama kutusu ve yakınlaştırma seviyesine göre yükler. |
+| [get_tiles(zoom, extent)](#get_tiles_zoom_extent_3) | Döşemeleri mekânsal sınırlama kutusuna ve yakınlaştırma seviyesine göre yükler. |
+| [get_tiles(zoom, extent, tile_size)](#get_tiles_zoom_extent_tile_size_4) | Döşemeleri mekânsal sınırlama kutusuna ve yakınlaştırma seviyesine göre yükler. |
 
 
 ### Constructor: XyzTiles(connection) {#XyzTiles_connection_1}
@@ -56,7 +56,7 @@ Belirtilen döşemeyi yükler.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| zoom | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
+| yakınlaştırma | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
 | x | int | Bir döşemenin x-sütunu. |
 | y | int | Bir döşemenin y-satırı. |
 
@@ -80,7 +80,7 @@ Belirtilen döşemeyi yükler.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| zoom | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
+| yakınlaştırma | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
 | x | int | Bir döşemenin x-sütunu. |
 | y | int | Bir döşemenin y-satırı. |
 | tile_size | int | Döşemelerin boyutu, varsayılan olarak 256'dır (döşeme boyutu için standarttır). |
@@ -99,14 +99,14 @@ Belirtilen döşemeyi yükler.
  get_tiles(zoom, extent) 
 ```
 
-Döşemeleri mekansal sınırlama kutusu ve yakınlaştırma seviyesine göre yükler.
+Döşemeleri mekânsal sınırlama kutusuna ve yakınlaştırma seviyesine göre yükler.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| zoom | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Döşemeleri yüklemek için sınırlama kutusu. Eksikse Wgs84 mekansal referansı kullanılacaktır. |
+| yakınlaştırma | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Döşemeleri yüklemek için sınırlama kutusu. Wgs84 mekânsal referansı eksikse kullanılacaktır. |
 
 **Returns**
 
@@ -122,14 +122,14 @@ Döşemeleri mekansal sınırlama kutusu ve yakınlaştırma seviyesine göre y�
  get_tiles(zoom, extent, tile_size) 
 ```
 
-Döşemeleri mekansal sınırlama kutusu ve yakınlaştırma seviyesine göre yükler.
+Döşemeleri mekânsal sınırlama kutusuna ve yakınlaştırma seviyesine göre yükler.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| zoom | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Döşemeleri yüklemek için sınırlama kutusu. Eksikse Wgs84 mekansal referansı kullanılacaktır. |
+| yakınlaştırma | int | Döşemeleri yüklemek için yakınlaştırma seviyesi. En yüksek yakınlaştırma seviyesi 0'dır. Çoğu döşeme sağlayıcısının yaklaşık 22 maksimum yakınlaştırma seviyesi vardır. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Döşemeleri yüklemek için sınırlama kutusu. Wgs84 mekânsal referansı eksikse kullanılacaktır. |
 | tile_size | int | Döşemelerin boyutu, varsayılan olarak 256'dır (döşeme boyutu için standarttır). |
 
 **Returns**

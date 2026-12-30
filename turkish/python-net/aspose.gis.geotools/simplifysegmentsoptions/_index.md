@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur. |
-| [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Bir örnek kopyası oluştur [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
+| [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Örneğin bir kopyasını oluştur [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| mesafe | double | r/w | Kontrol için parametre, çizgi segmentine yakın nokta. Varsayılan değer 0'dır. |
+| mesafe | double | r/w | Parametre, noktanın çizgi segmentine yakın olup olmadığını kontrol eder. Varsayılan değer 0. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Nesnenin bir kopyasını oluştur. |
 
@@ -35,7 +35,7 @@ url: /tr/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 
@@ -44,7 +44,7 @@ Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
  SimplifySegmentsOptions(source) 
 ```
 
-Bir örnek kopyası oluştur [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/).
+Örneğin bir kopyasını oluştur [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/).
 
 **Parameters:**
 

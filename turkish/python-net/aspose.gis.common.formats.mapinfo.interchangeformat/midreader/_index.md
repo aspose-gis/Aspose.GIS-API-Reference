@@ -16,7 +16,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | MidReader sınıfının yeni bir örneğini başlatır |
 | [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | MidReader sınıfının yeni bir örneğini başlatır |
@@ -35,7 +35,7 @@ MidReader sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 | separator | char |  |
 | kodlama | System.Text.Encoding |  |
 

@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common/matrixtransformation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MatrixTransformation()](#MatrixTransformation__1) | MatrixTransformation sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | dx | double | r/w |  |
 | dy | double | r/w |  |
@@ -28,11 +28,11 @@ url: /tr/python-net/aspose.gis.common/matrixtransformation/
 | m12 | double | r/w |  |
 | m21 | double | r/w |  |
 | m22 | double | r/w |  |
-| rotasyon | double | r |  |
+| dönme | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [clone()](#clone__1) | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
 | lock_from_editing() |  |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |
@@ -59,7 +59,7 @@ MatrixTransformation sınıfının yeni bir örneğini başlatır
  clone() 
 ```
 
-Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur.
+Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur.
 
 **Returns**
 

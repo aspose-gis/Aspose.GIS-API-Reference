@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis/rasterdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | Bu sürücünün raster katmanlarını açıp açamayacağını gösteren bir değeri alır. |
+| can_open_layers | bool | r | Bu sürücünün raster katmanlarını açıp açabileceğini gösteren bir değer alır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [open_layer(path)](#open_layer_path_1) | Katmanı okuma için açar. |
 | [open_layer(path)](#open_layer_path_2) | Katmanı okuma için açar. |
@@ -41,7 +41,7 @@ Katmanı okuma için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 
 **Returns**
 
@@ -108,7 +108,7 @@ Katmanı okuma için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**

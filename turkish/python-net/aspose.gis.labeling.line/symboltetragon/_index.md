@@ -14,19 +14,19 @@ url: /tr/python-net/aspose.gis.labeling.line/symboltetragon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | SymbolTetragon sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | açı | double | r |  |
-| sembol_indeksi | int | r |  |
+| symbol_index | int | r |  |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| çevir(delta) |  |
+| translate(delta) |  |
 
 
 ### Constructor: SymbolTetragon(x, y, width, height, angle, symbol_index) {#SymbolTetragon_x_y_width_height_angle_symbol_index_1}
@@ -44,8 +44,8 @@ SymbolTetragon sınıfının yeni bir örneğini başlatır
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| genişlik | double |  |
+| width | double |  |
 | yükseklik | double |  |
 | açı | double |  |
-| sembol_indeksi | int |  |
+| symbol_index | int |  |
 

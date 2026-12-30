@@ -1,5 +1,5 @@
 ---
-title: "GeographicDatumEntry Sınıf"
+title: "GeographicDatumEntry Sınıfı"
 type: docs
 weight: 60
 url: /tr/python-net/aspose.gis.epsg/geographicdatumentry/
@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.epsg/geographicdatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GeographicDatumEntry()](#GeographicDatumEntry__1) | GeographicDatumEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | ellipsoid_code | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | prime_meridian_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, ellipsoid_code, prime_meridian_code)](#create_name_ellipsoid_code_prime_meridian_code_1) |    |
 
@@ -51,7 +51,7 @@ GeographicDatumEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | ellipsoid_code | int |  |
 | prime_meridian_code | int |  |
 

@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapInfoException()](#MapInfoException__1) | MapInfoException sınıfının yeni bir örneğini başlatır |
 | [MapInfoException(message)](#MapInfoException_message_2) | MapInfoException sınıfının yeni bir örneğini başlatır |
@@ -42,5 +42,5 @@ MapInfoException sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| mesaj | string |  |
+| mesaj | dize |  |
 

@@ -14,19 +14,19 @@ url: /tr/python-net/aspose.gis.spatialreferencing/identifier/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | Yeni bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| authority_name | string | r | Bir yetkilinin adı, [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) sağlayan. |
-| authority_unique_identifier | string | r | Bir nesneyi [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) içinde temsil etmenin benzersiz yolu. |
+| authority_name | string | r | Bir otoritenin adı, bir [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) sağlayan. |
+| authority_unique_identifier | string | r | Bir nesneyi bir [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) içinde temsil etmenin benzersiz yolu. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [epsg(epsg_code)](#epsg_epsg_code_1) | Kod <paramref name=\"epsgCode\" /> ile EPSG tanımlayıcısını temsil eden yeni Identifier oluşturur. |
-| [get_epsg_code()](#get_epsg_code__2) | Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa (ör. - yetki adı \"EPSG\" ve yetki benzersiz tanımlayıcısı tamsayıdır) -<br/>            onu döndür. Aksi takdirde -1 döndür. |
+| [epsg(epsg_code)](#epsg_epsg_code_1) | Kod <paramref name="epsgCode" /> ile EPSG tanımlayıcısını temsil eden yeni Identifier oluşturur. |
+| [get_epsg_code()](#get_epsg_code__2) | Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa (ör. - otorite adı "EPSG" ve otorite benzersiz tanımlayıcısı tamsayıdır) -<br/>            onu döndür. Aksi takdirde -1 döndür. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -52,7 +52,7 @@ Yeni bir örnek oluştur.
  epsg(epsg_code) 
 ```
 
-Kod <paramref name=\"epsgCode\" /> ile EPSG tanımlayıcısını temsil eden yeni Identifier oluşturur.
+Kod <paramref name="epsgCode" /> ile EPSG tanımlayıcısını temsil eden yeni Identifier oluşturur.
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ Kod <paramref name=\"epsgCode\" /> ile EPSG tanımlayıcısını temsil eden yen
 
 | Tür | Açıklama |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Yeni tanımlayıcı, [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" ve [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" /> ile birlikte.<br/>            Eğer <paramref name=\"epsgCode\" /> 0'dan küçükse - <see langword=\"null\" /> döndürülür; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Yeni tanımlayıcı, [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" ve [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" /> ile.<br/>            Eğer <paramref name="epsgCode" /> 0'dan küçükse - <see langword="null" /> döndür; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,12 +74,12 @@ Kod <paramref name=\"epsgCode\" /> ile EPSG tanımlayıcısını temsil eden yen
  get_epsg_code() 
 ```
 
-Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa (ör. - yetki adı \"EPSG\" ve yetki benzersiz tanımlayıcısı tamsayıdır) -<br/>            onu döndür. Aksi takdirde -1 döndür.
+Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa (ör. - otorite adı "EPSG" ve otorite benzersiz tanımlayıcısı tamsayıdır) -<br/>            onu döndür. Aksi takdirde -1 döndür.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| int | Bu nesne tarafından temsil edilen EPSG tanımlayıcısı. Bu nesne bir EPSG tanımlayıcısı temsil etmiyorsa - -1 döndürülür. |
+| int | Bu nesne tarafından temsil edilen EPSG tanımlayıcısı. Bu nesne bir EPSG tanımlayıcısını temsil etmiyorsa -1 döndür. |
 
 

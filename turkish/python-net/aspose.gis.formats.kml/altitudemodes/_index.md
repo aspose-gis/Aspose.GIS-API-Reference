@@ -1,5 +1,5 @@
 ---
-title: "AltitudeModes Enum"
+title: "AltitudeModes Sıralaması"
 type: docs
 weight: 230
 url: /tr/python-net/aspose.gis.formats.kml/altitudemodes/
@@ -14,9 +14,9 @@ KML geometrileri için irtifa modu.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| ABSOLUTE | Rakımı deniz seviyesinin üzerindeki metre cinsinden bir değer olarak yorumlar. |
-| CLAMP_TO_GROUND | Bir kamera için, bu ayar ayrıca kamerayı relativeToGround konumuna yerleştirir, <br/>            çünkü kamerayı tam olarak arazi yüksekliğine koymak, gözün araziye çarpması (ve görüntünün engellenmesi) anlamına gelir. |
-| YOK | Rakım modu olmadan. |
-| RELATIVE_TO_GROUND | Rakımı yerin üzerindeki metre cinsinden bir değer olarak yorumlar. |
+| ABSOLUTE | Yüksekliği deniz seviyesinin üzerindeki metre cinsinden bir değer olarak yorumlar. |
+| CLAMP_TO_GROUND | Bir kamera için, bu ayar ayrıca kamerayı relativeToGround konumuna yerleştirir, <br/>            çünkü kamerayı tam olarak arazi yüksekliğine koymak, gözün araziyle kesişmesi (ve görünümün engellenmesi) anlamına gelir. |
+| YOK | Yükseklik modu olmadan. |
+| RELATIVE_TO_GROUND | Yüksekliği yerin üzerindeki metre cinsinden bir değer olarak yorumlar. |

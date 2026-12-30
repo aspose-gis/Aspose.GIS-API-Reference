@@ -14,10 +14,10 @@ url: /tr/python-net/aspose.gis/geoconvert/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | Hesaplanan konumu belirtilen formatta bir dize olarak döndürür. |
-| [as_point_text(point, format)](#as_point_text_point_format_2) | Hesaplanan konumu belirtilen formatta bir dize olarak döndürür. |
+| [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | Belirtilen formatta hesaplanan konumu bir dize olarak döndürür. |
+| [as_point_text(point, format)](#as_point_text_point_format_2) | Belirtilen formatta hesaplanan konumu bir dize olarak döndürür. |
 | [parse_point_text(text)](#parse_point_text_text_3) | Koordinatları içeren dizeyi IPoint nesnesine dönüştürür. |
 | [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | Koordinatları içeren dizeyi IPoint nesnesine dönüştürür. Dönen değer, dönüşümün başarılı olup olmadığını gösterir. |
 
@@ -29,7 +29,7 @@ url: /tr/python-net/aspose.gis/geoconvert/
  as_point_text(latitude, longitude, format) 
 ```
 
-Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
+Belirtilen formatta hesaplanan konumu bir dize olarak döndürür.
 
 **Parameters:**
 
@@ -43,7 +43,7 @@ Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Konum dize olarak. |
+| dize | Konum dize olarak. |
 
 
 ### Method: as_point_text(point, format)  [static] {#as_point_text_point_format_2}
@@ -53,7 +53,7 @@ Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
  as_point_text(point, format) 
 ```
 
-Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
+Belirtilen formatta hesaplanan konumu bir dize olarak döndürür.
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Konum dize olarak. |
+| dize | Konum dize olarak. |
 
 
 ### Method: parse_point_text(text)  [static] {#parse_point_text_text_3}
@@ -82,7 +82,7 @@ Koordinatları içeren dizeyi IPoint nesnesine dönüştürür.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string | Dönüştürülecek koordinatları içeren bir dize.<br/>            Dize hem enlem hem de boylam koordinatlarını içermelidir.<br/>            Koordinatlar boşluk, virgül veya noktalı virgül ile ayrılmalıdır. |
+| text | dize | Dönüştürülecek koordinatları içeren bir dize.<br/>            Dize hem enlem hem de boylam koordinatlarını içermelidir.<br/>            Koordinatlar boşluk, virgül veya noktalı virgül ile ayrılmalıdır. |
 
 **Returns**
 
@@ -104,8 +104,8 @@ Koordinatları içeren dizeyi IPoint nesnesine dönüştürür. Dönen değer, d
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string | Dönüştürülecek koordinatları içeren bir dize.<br/>            Dize hem enlem hem de boylam koordinatlarını içermelidir.<br/>            Koordinatlar boşluk, virgül veya noktalı virgül ile ayrılmalıdır. |
-| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Bu yöntem döndüğünde, dönüşüm başarılıysa ayrıştırılmış koordinatlarla IPoint nesnesini, başarısızsa null değerini içerir. |
+| text | dize | Dönüştürülecek koordinatları içeren bir dize.<br/>            Dize hem enlem hem de boylam koordinatlarını içermelidir.<br/>            Koordinatlar boşluk, virgül veya noktalı virgül ile ayrılmalıdır. |
+| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Bu yöntem döndüğünde, dönüşüm başarılıysa ayrıştırılmış koordinatlarla IPoint nesnesini, dönüşüm başarısızsa null değerini içerir. |
 
 **Returns**
 

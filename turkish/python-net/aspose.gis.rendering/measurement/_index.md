@@ -14,25 +14,25 @@ url: /tr/python-net/aspose.gis.rendering/measurement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Measurement()](#Measurement__1) | Measurement sınıfının yeni bir örneğini başlatır |
 | [Measurement(value, unit)](#Measurement_value_unit_2) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Bir ölçü birimi. |
-| value | double | r | Ölçümün uzunluğunu gösteren bir sayı. |
+| değer | double | r | Ölçümün uzunluğunu belirten bir sayı. |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Sıfır uzunlukta bir ölçüm. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [inches(value)](#inches_value_1) | İnç cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
 | [map_units(value)](#map_units_value_2) | Haritaların Uzamsal Referans birimlerinde uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
 | [meters_on_earth(value)](#meters_on_earth_value_3) | Dünya üzerindeki metre cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
 | [millimeters(value)](#millimeters_value_4) | Milimetre cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
 | [pixels(value)](#pixels_value_5) | Piksel cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
-| [points(value)](#points_value_6) | Nokta cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
+| [points(value)](#points_value_6) | Punto cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür. |
 
 
 ### Constructor: Measurement() {#Measurement__1}
@@ -57,7 +57,7 @@ Yeni bir örnek oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Ölçümün uzunluğunu gösteren bir sayı. |
+| değer | double | Ölçümün uzunluğunu belirten bir sayı. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Bir ölçü birimi. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -73,13 +73,13 @@ Yeni bir örnek oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | İnç sayısı. |
+| değer | double | İnç sayısı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Yeni <c>Measurement</c> sınıfı örneği. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> sınıfının yeni örneği. |
 
 
 ### Method: map_units(value)  [static] {#map_units_value_2}
@@ -95,13 +95,13 @@ Haritaların Uzamsal Referans birimlerinde uzunluğu temsil eden yeni bir <c>Mea
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Birim sayısı. |
+| değer | double | Birim sayısı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Yeni <c>Measurement</c> sınıfı örneği. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> sınıfının yeni örneği. |
 
 
 ### Method: meters_on_earth(value)  [static] {#meters_on_earth_value_3}
@@ -117,13 +117,13 @@ Dünya üzerindeki metre cinsinden uzunluğu temsil eden yeni bir <c>Measurement
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Metre sayısı. |
+| değer | double | Metre sayısı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Yeni <c>Measurement</c> sınıfı örneği. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> sınıfının yeni örneği. |
 
 
 ### Method: millimeters(value)  [static] {#millimeters_value_4}
@@ -139,13 +139,13 @@ Milimetre cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği d
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Milimetre sayısı. |
+| değer | double | Milimetre sayısı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Yeni <c>Measurement</c> sınıfı örneği. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> sınıfının yeni örneği. |
 
 
 ### Method: pixels(value)  [static] {#pixels_value_5}
@@ -161,13 +161,13 @@ Piksel cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği dön
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Piksel sayısı. |
+| değer | double | Piksel sayısı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Yeni <c>Measurement</c> sınıfı örneği. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> sınıfının yeni örneği. |
 
 
 ### Method: points(value)  [static] {#points_value_6}
@@ -177,18 +177,18 @@ Piksel cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği dön
  points(value) 
 ```
 
-Nokta cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür.
+Punto cinsinden uzunluğu temsil eden yeni bir <c>Measurement</c> örneği döndürür.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double | Nokta sayısı. |
+| değer | double | Punto sayısı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Yeni <c>Measurement</c> sınıfı örneği. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> sınıfının yeni örneği. |
 
 

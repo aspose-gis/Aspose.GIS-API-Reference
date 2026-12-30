@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.formats.jpegw/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
-| [JpegWDriver](/psd/python-net/aspose.gis.formats.jpegw/jpegwdriver/) | JpegW raster için bir sürücü. |
+| [JpegWDriver](/psd/python-net/aspose.gis.formats.jpegw/jpegwdriver/) | JpegW rasteri için bir sürücü. |

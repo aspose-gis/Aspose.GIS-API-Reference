@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.epsg/unitentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [UnitEntry()](#UnitEntry__1) | UnitEntry sınıfının yeni bir örneğini başlatır |
 | [UnitEntry(name, factor)](#UnitEntry_name_factor_2) | UnitEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | faktör | double | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, factor)](#create_name_factor_1) |    |
 
@@ -51,7 +51,7 @@ UnitEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | faktör | double |  |
 
 ### Method: create(name, factor)  [static] {#create_name_factor_1}
@@ -67,7 +67,7 @@ UnitEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | faktör | double |  |
 
 **Returns**

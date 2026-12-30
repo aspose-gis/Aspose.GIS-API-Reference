@@ -16,13 +16,13 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | sayım | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_composite_value(index)](#get_composite_value_index_2) |    |
@@ -56,7 +56,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | dize |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | index | int |  |
-| expected_name | string |  |
+| expected_name | dize |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| other_names | string |  |
+| other_names | dize |  |
 
 **Returns**
 
@@ -145,8 +145,8 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| regular_name | string |  |
-| other_name | string |  |
+| regular_name | dize |  |
+| other_name | dize |  |
 
 **Returns**
 
@@ -168,7 +168,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value_name | string |  |
+| value_name | dize |  |
 
 **Returns**
 
@@ -256,7 +256,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: get_or_default_integer(index, default_value) {#get_or_default_integer_index_default_value_11}
@@ -301,7 +301,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: to_string() {#to_string__13}
@@ -317,7 +317,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: try_get_composite_value(index, expected_name, output) {#try_get_composite_value_index_expected_name_output_14}
@@ -334,7 +334,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | index | int |  |
-| expected_name | string |  |
+| expected_name | dize |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -380,7 +380,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value_name | string |  |
+| value_name | dize |  |
 | value | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -404,7 +404,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | index | int |  |
-| output | float[] |  |
+| çıktı | float[] |  |
 
 **Returns**
 

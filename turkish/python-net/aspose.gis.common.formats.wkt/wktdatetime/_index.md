@@ -1,5 +1,5 @@
 ---
-title: "WktDateTime Sınıfı"
+title: "WktDateTime Sınıf"
 type: docs
 weight: 20
 url: /tr/python-net/aspose.gis.common.formats.wkt/wktdatetime/
@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [WktDateTime(value)](#WktDateTime_value_1) | WktDateTime sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | string | r |  |
+| değer | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -45,7 +45,7 @@ WktDateTime sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | string |  |
+| değer | dize |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 
@@ -60,7 +60,7 @@ WktDateTime sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | dize |  |
 
 **Returns**
 
@@ -98,6 +98,6 @@ WktDateTime sınıfının yeni bir örneğini başlatır
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 

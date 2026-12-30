@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.raster/rasterstatistics/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| sayım | Nullable<double> | r | Özet istatistikleri için sayılan hücre veya piksel sayısı. |
-| max | Nullable<double> | r | Sayılan hücre veya piksel değerlerinin maksimum değeri. |
-| ortalama | Nullable<double> | r | Tüm sayılan hücre veya piksel değerlerinin aritmetik ortalaması. |
-| min | Nullable<double> | r | Sayılan hücre veya piksel değerlerinin minimum değeri. |
-| toplam | Nullable<double> | r | Tüm sayılan hücre veya piksel değerlerinin toplamı. |
+| sayım | Nullable<double> | r | Özet istatistikler için sayılan hücre veya piksel sayısı. |
+| max | Nullable<double> | r | Sayılan hücrelerin veya piksel değerlerinin maksimum değeri. |
+| ortalama | Nullable<double> | r | Sayılan tüm hücrelerin veya piksel değerlerinin aritmetik ortalaması. |
+| min | Nullable<double> | r | Sayılan hücrelerin veya piksel değerlerinin minimum değeri. |
+| toplam | Nullable<double> | r | Sayılmış tüm hücrelerin veya piksel değerlerinin toplamı. |
 
 

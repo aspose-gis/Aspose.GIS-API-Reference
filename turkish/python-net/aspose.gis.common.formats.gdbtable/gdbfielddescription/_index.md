@@ -1,5 +1,5 @@
 ---
-title: "GdbFieldDescription Sınıfı"
+title: "GdbFieldDescription Sınıf"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | GdbFieldDescription sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| alias | string | r/w |  |
-| default_value | object | r/w |  |
+| takma ad | dize | r/w |  |
+| default_value | nesne | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | is_nullable | bool | r/w |  |
-| ad | string | r/w |  |
-| genişlik | uint | r/w |  |
+| ad | dize | r/w |  |
+| width | uint | r/w |  |
 
 
 ### Constructor: GdbFieldDescription(type) {#GdbFieldDescription_type_1}

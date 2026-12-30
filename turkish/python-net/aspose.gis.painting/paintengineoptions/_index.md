@@ -14,20 +14,20 @@ url: /tr/python-net/aspose.gis.painting/paintengineoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PaintEngineOptions()](#PaintEngineOptions__1) | PaintEngineOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 | yükseklik | int | r/w |  |
 | çözünürlük | int | r/w |  |
-| genişlik | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [clone()](#clone__1) | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
 
 
 ### Constructor: PaintEngineOptions() {#PaintEngineOptions__1}
@@ -46,7 +46,7 @@ PaintEngineOptions sınıfının yeni bir örneğini başlatır
  clone() 
 ```
 
-Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur.
+Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur.
 
 **Returns**
 

@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.geotools.mapbuilder/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
-| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/) | Yüzey veya alan üzerinde geometri üretmek için seçenekler. |
+| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/) | Yüzey veya alanda geometriler üretmek için seçenekler. |
 | [MapLayersGenerator](/psd/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/) | Harita katmanları oluşturucu |

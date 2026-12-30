@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.formats.geopackage/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) | GeoPackage formatında özellik katmanları ve karo katmanlarından oluşan bir koleksiyonu temsil eder. |
 | [GeoPackageDriver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedriver/) | GPKG dosya formatı için bir sürücü. |

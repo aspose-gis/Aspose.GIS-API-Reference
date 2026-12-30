@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/markercluster/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MarkerCluster(distance)](#MarkerCluster_distance_1) | Yeni bir [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) sınıfı örneği başlatır. |
 | [MarkerCluster(other)](#MarkerCluster_other_2) | Yeni bir [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) sınıfı örneği başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Küme merkezindeki işaretçi sembolizörünü belirtir. |
-| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | İç içe kümelenmiş noktalar için işaretçi sembolizörünü belirtir. Varsayılan değer [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Küme merkezindeki işaretçi sembolizatörünü belirtir. |
+| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | İç içe kümelenmiş noktalar için işaretçi sembolizatörünü belirtir. Varsayılan değer [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/)'dır. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
 
 
 ### Constructor: MarkerCluster(distance) {#MarkerCluster_distance_1}

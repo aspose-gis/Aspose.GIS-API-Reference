@@ -1,5 +1,5 @@
 ---
-title: "MapTransform Sınıf"
+title: "MapTransform Sınıfı"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant)](#MapTransform_x_displacement_y_displacement_x_scale_y_scale_coordinates_origin_quadrant_1) | MapTransform sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | coordinates_origin_quadrant | [Quadrant](/psd/python-net/aspose.gis.common/quadrant) | r |    |
 | coordinates_origin_quadrant_byte | byte | r |  |
@@ -27,7 +27,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 | y_displacement | double | r |  |
 | y_scale | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [apply(ix, iy)](#apply_ix_iy_1) |    |
 | to_int_coordinate(coordinate, n_x, n_y) |  |

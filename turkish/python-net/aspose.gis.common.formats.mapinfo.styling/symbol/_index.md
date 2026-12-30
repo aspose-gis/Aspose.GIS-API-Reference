@@ -1,5 +1,5 @@
 ---
-title: "Symbol Sınıfı"
+title: "Sembol Sınıfı"
 type: docs
 weight: 40
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Symbol()](#Symbol__1) | Symbol sınıfının yeni bir örneğini başlatır |
 | [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Symbol sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | şekil | int | r |  |

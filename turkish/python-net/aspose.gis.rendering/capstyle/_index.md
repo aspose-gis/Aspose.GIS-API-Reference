@@ -5,7 +5,7 @@ weight: 410
 url: /tr/python-net/aspose.gis.rendering/capstyle/
 ---
 
-Çizgilerin uçlarında nasıl render edildiğini belirtir.
+Çizgilerin uçlarında nasıl renderlanacağını belirtir.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.rendering/capstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BUTT | Keskin kare kenar. |
 | ROUND | Yuvarlatılmış kenar. |

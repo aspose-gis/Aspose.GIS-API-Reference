@@ -14,8 +14,8 @@ url: /tr/python-net/aspose.gis.raster/irasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Her hücrede depolanan değerlerin türünü alır. |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Her hücrede depolanan değerlerin tipini alır. |
 
 

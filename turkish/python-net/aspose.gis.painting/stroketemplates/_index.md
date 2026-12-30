@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.painting/stroketemplates/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [StrokeTemplates()](#StrokeTemplates__1) | StrokeTemplates sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | DASH_DOT_DOT_MULTIPLIERS [static] | double | r |  |
 | DASH_DOT_MULTIPLIERS [static] | double | r |  |
 | DASH_MULTIPLIERS [static] | double | r |  |
 | DOT_MULTIPLIERS [static] | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [is_equal_pattern(multipliers, pattern)](#is_equal_pattern_multipliers_pattern_1) |    |
 

@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.rendering.formats.svg/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
-| [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | Bir [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) [Map](/psd/python-net/aspose.gis.rendering/map/) SVG dosyasına render eder. |
+| [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | Bir [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) [Map](/psd/python-net/aspose.gis.rendering/map/) öğesini SVG dosyasına render eder. |

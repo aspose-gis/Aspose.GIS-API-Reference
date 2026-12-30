@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.common/singlestreampath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | SingleStreamPath sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| konum | string | r |  |
+| location | dize | r |  |
 | separator | char | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -64,7 +64,7 @@ SingleStreamPath sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 
@@ -140,7 +140,7 @@ SingleStreamPath sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| new_extension | string |  |
+| yeni_uzantı | dize |  |
 
 **Returns**
 
@@ -162,7 +162,7 @@ SingleStreamPath sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 

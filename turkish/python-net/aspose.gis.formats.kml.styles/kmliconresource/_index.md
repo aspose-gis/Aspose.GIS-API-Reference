@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [KmlIconResource()](#KmlIconResource__1) | KmlIconResource sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| href | string | r/w | Kaynak konumunu bir URL olarak belirtir.<br/>            Varsayılan değer <see langword=\"null\" />, href'nin olmadığını gösterir. |
+| href | dize | r/w | Kaynak konumunu bir URL olarak belirtir.<br/>            Varsayılan değer <see langword=\"null\" /> anlamı href'in yok olmasıdır. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

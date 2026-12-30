@@ -1,5 +1,5 @@
 ---
-title: "NumberOperations Sınıfı"
+title: "NumberOperations Sınıf"
 type: docs
 weight: 740
 url: /tr/python-net/aspose.gis.common/numberoperations/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common/numberoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | EPSILON [statik] | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clamp(value, min, max)](#clamp_value_min_max_1) |    |
 | [degrees_to_radians(degrees)](#degrees_to_radians_degrees_2) |    |
@@ -45,7 +45,7 @@ url: /tr/python-net/aspose.gis.common/numberoperations/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double |  |
+| değer | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -69,7 +69,7 @@ url: /tr/python-net/aspose.gis.common/numberoperations/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| derece | double |  |
+| dereceler | double |  |
 
 **Returns**
 
@@ -91,7 +91,7 @@ url: /tr/python-net/aspose.gis.common/numberoperations/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| derece | int |  |
+| dereceler | int |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /tr/python-net/aspose.gis.common/numberoperations/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
+| boylam_radyan_cinsinden | double |  |
 | tolerans | double |  |
 
 **Returns**

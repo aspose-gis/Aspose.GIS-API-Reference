@@ -14,19 +14,19 @@ url: /tr/python-net/aspose.gis.raster/warpoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [WarpOptions()](#WarpOptions__1) | WarpOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| cell_height | double | r/w | Raster hücresinin yeni yüksekliğini (hedef coğrafi referans birimlerinde) belirtir.<br/>            Değer 0 olarak ayarlanırsa, [WarpOptions.cell_height](/psd/python-net/aspose.gis.raster/warpoptions/) otomatik olarak hesaplanır. Varsayılan değer "0" dır. |
-| cell_width | double | r/w | Raster hücresinin yeni genişliğini (hedef coğrafi referans birimlerinde) belirtir.<br/>            Değer 0 olarak ayarlanırsa, [WarpOptions.cell_width](/psd/python-net/aspose.gis.raster/warpoptions/) otomatik olarak hesaplanır. Varsayılan değer "0" dır. |
-| default_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Kaynak mekansal referans eksikse, bir değer belirtir. |
-| yükseklik | int | r/w | Çıktı raster yüksekliğini piksel ve sütun cinsinden belirtir.<br/>            Değer 0 olarak ayarlanırsa, yükseklik otomatik olarak hesaplanır. Varsayılan değer "0" dır. |
-| target_extent | [Extent](/psd/python-net/aspose.gis/extent) | r/w | Warp yapılacak raster katmanının sınırlarını belirtir.<br/>            <see langword="null" /> olarak ayarlanırsa, uzama rasterdaki tüm hücreleri kapsayacak şekilde warp sırasında hesaplanır. |
+| cell_height | double | r/w | Raster hücresinin yeni yüksekliğini (hedef coğrafi referans birimlerinde) belirtir.<br/>            Değer 0 olarak ayarlanırsa, [WarpOptions.cell_height](/psd/python-net/aspose.gis.raster/warpoptions/) otomatik olarak hesaplanır. Varsayılan değer "0". |
+| cell_width | double | r/w | Raster hücresinin yeni genişliğini (hedef coğrafi referans birimlerinde) belirtir.<br/>            Değer 0 olarak ayarlanırsa, [WarpOptions.cell_width](/psd/python-net/aspose.gis.raster/warpoptions/) otomatik olarak hesaplanır. Varsayılan değer "0". |
+| default_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Eksikse kaynak mekansal referans için bir değer belirtir. |
+| yükseklik | int | r/w | Çıktı raster yüksekliğini piksel ve sütun olarak belirtir.<br/>            Değer 0 olarak ayarlanırsa, yükseklik otomatik olarak hesaplanır. Varsayılan değer "0". |
+| target_extent | [Extent](/psd/python-net/aspose.gis/extent) | r/w | Warp edilecek raster katmanının sınırlarını belirtir.<br/>            <see langword="null" /> olarak ayarlanırsa, uzama warp sırasında rasterdeki tüm hücreleri kapsayacak şekilde hesaplanır. |
 | target_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Hedef mekansal referansı belirtir.<br/>            <see langword="null" /> olarak ayarlanırsa, varsayılan veya kaynak mekansal referans kullanılır. |
-| genişlik | int | r/w | Çıktı raster genişliğini piksel ve sütun cinsinden belirtir.<br/>            Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0" dır. |
+| width | int | r/w | Çıktı raster genişliğini piksel ve sütun olarak belirtir.<br/>            Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0". |
 
 
 ### Constructor: WarpOptions() {#WarpOptions__1}

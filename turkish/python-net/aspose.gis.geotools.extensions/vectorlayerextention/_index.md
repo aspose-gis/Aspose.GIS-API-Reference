@@ -14,9 +14,9 @@ url: /tr/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [add_features(layer, geometries)](#add_features_layer_geometries_1) | Genel liste kullanarak özellikleri ekle. |
+| [add_features(layer, geometries)](#add_features_layer_geometries_1) | Genel liste kullanarak Özellikler ekle. |
 | [read_geometries(layer)](#read_geometries_layer_2) | Katmandan yalnızca geometrileri oku. |
 
 
@@ -27,7 +27,7 @@ url: /tr/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
  add_features(layer, geometries) 
 ```
 
-Genel liste kullanarak özellikleri ekle.
+Genel liste kullanarak Özellikler ekle.
 
 **Parameters:**
 

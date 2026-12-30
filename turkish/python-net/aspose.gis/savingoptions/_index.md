@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis/savingoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SavingOptions()](#SavingOptions__1) | SavingOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Öznitelikler için özel bir dönüştürücü.<br/>            <see langword="null" /> değilse, kaynak katmanın her özniteliği için çağrılır ve gerekirse değiştirilmesi beklenir. |
 | driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Çıktı katmanı için sürücüye özgü seçenekler. |

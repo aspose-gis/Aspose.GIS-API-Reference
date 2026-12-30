@@ -16,15 +16,15 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [KmlLabelStyle()](#KmlLabelStyle__1) | KmlLabelStyle sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | renk | System.Drawing.Color | r/w | Grafik öğesinin rengini belirtir. Varsayılan değer . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Grafik öğesinin renk kipini belirtir. Varsayılan Değer: normal. |
-| ölçek | double | r/w | Etikete uygulanacak bir ölçek faktörünü belirtir. Varsayılan değer '1'. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Grafik öğesinin renk modunu belirtir. Varsayılan Değer: normal. |
+| ölçek | double | r/w | Etikete uygulanacak ölçek faktörünü belirtir. Varsayılan değer '1'. |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

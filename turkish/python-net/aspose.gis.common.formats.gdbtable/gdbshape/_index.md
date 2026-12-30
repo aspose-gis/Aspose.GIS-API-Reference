@@ -1,5 +1,5 @@
 ---
-title: "GdbShape Sınıf"
+title: "GdbShape Sınıfı"
 type: docs
 weight: 110
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbshape/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |

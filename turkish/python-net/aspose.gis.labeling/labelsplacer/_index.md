@@ -1,5 +1,5 @@
 ---
-title: "LabelsPlacer Sınıfı"
+title: "LabelsPlacer Sınıf"
 type: docs
 weight: 90
 url: /tr/python-net/aspose.gis.labeling/labelsplacer/
@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.labeling/labelsplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | LabelsPlacer sınıfının yeni bir örneğini başlatır |
 | [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | LabelsPlacer sınıfının yeni bir örneğini başlatır |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | add_label_to_place(label) |  |
 | add_label_to_place(text, style, positions) |  |

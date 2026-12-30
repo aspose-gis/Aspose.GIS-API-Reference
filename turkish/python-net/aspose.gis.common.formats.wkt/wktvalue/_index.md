@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktvalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -38,7 +38,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | dize |  |
 
 **Returns**
 
@@ -76,6 +76,6 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 

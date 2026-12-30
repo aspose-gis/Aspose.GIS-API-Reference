@@ -1,5 +1,5 @@
 ---
-title: "WktTokenizer Sınıfı"
+title: "WktTokenizer Sınıf"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [WktTokenizer(text)](#WktTokenizer_text_1) | WktTokenizer sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | current_token | [WktToken](/psd/python-net/aspose.gis.common.formats.wkt/wkttoken) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | extract_next_token() |  |
 
@@ -40,5 +40,5 @@ WktTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 

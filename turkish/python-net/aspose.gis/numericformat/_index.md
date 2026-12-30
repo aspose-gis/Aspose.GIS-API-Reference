@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis/numericformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Sayısal bir değerin<br/>            dizeye dönüştürülüp aynı sayısal değere geri ayrıştırılmasını sağlamaya çalışır. |
+| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Bir sayısal değerin bir dizeye dönüştürülmesini ve aynı sayısal değere geri ayrıştırılmasını sağlamaya çalışır.<br/>             |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | Bir sayıyı bilimsel gösterim olmadan sabit noktalı metne dönüştürür. |
-| [general(precision)](#general_precision_2) | Sayının türüne ve bir hassasiyet belirteci olup olmadığına bağlı olarak sabit noktalı veya bilimsel gösterimden daha kompakt olanına dönüştürür,<br/>            kullanılması önerilir. |
+| [general(precision)](#general_precision_2) | Bir sayıyı, sayının türüne ve bir hassasiyet belirteci olup olmamasına bağlı olarak, sabit noktalı veya bilimsel gösterimden daha kompakt olana dönüştürür.<br/>            Kullanılması önerilir. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -37,13 +37,13 @@ Bir sayıyı bilimsel gösterim olmadan sabit noktalı metne dönüştürür.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| significant_digits | int | Significant digits sayısı. Kullanılabilir en yüksek hassasiyet "308". |
+| significant_digits | int | Anlamlı basamak sayısı. Kullanılabilir maksimum hassasiyet "308"dır. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Yuvarlama Hassasiyeti Belirleyicisi. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Yuvarlama Hassasiyet Belirteci. |
 
 
 ### Method: general(precision)  [static] {#general_precision_2}
@@ -53,18 +53,18 @@ Bir sayıyı bilimsel gösterim olmadan sabit noktalı metne dönüştürür.
  general(precision) 
 ```
 
-Sayının türüne ve bir hassasiyet belirteci olup olmadığına bağlı olarak sabit noktalı veya bilimsel gösterimden daha kompakt olanına dönüştürür,<br/>            kullanılması önerilir.
+Bir sayıyı, sayının türüne ve bir hassasiyet belirteci olup olmamasına bağlı olarak, sabit noktalı veya bilimsel gösterimden daha kompakt olana dönüştürür.<br/>            Kullanılması önerilir.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| precision | int | Hassasiyet, sonuç dizesinde görünebilecek en fazla anlamlı basamak sayısını tanımlar.<br/>            Hassasiyet sıfır ise, "15" değeri kullanılır. Kullanılabilir en yüksek hassasiyet "17". |
+| hassasiyet | int | Hassasiyet, sonuç dizesinde görünebilecek maksimum anlamlı basamak sayısını tanımlar.<br/>            Hassasiyet sıfır ise, "15" değeri kullanılır. Kullanılabilir maksimum hassasiyet "17"dir. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Genel Biçim Belirleyicisi. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Genel Biçim Belirteci. |
 
 

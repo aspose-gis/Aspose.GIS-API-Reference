@@ -14,10 +14,10 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | CIRCLE | Daire şekli. |
-| CROSS | Çapraz şekli. |
+| CROSS | Çarpı şekli. |
 | SQUARE | Kare şekli. |
 | STAR | Yıldız şekli. |
 | TRIANGLE | Üçgen şekli. |

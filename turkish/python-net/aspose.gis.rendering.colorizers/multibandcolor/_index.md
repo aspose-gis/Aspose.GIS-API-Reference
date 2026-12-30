@@ -1,5 +1,5 @@
 ---
-title: "MultiBandColor Sınıf"
+title: "MultiBandColor Sınıfı"
 type: docs
 weight: 20
 url: /tr/python-net/aspose.gis.rendering.colorizers/multibandcolor/
@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | Yeni bir [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) sınıfının bir örneğini başlatır. |
+| [MultiBandColor()](#MultiBandColor__1) | Yeni bir [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) sınıfı örneği başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Rasterimiz için alfa bileşenini belirtir. |
 | blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Rasterimiz için mavi bileşenini belirtir. |
@@ -36,5 +36,5 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-Yeni bir [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) sınıfının bir örneğini başlatır.
+Yeni bir [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) sınıfı örneği başlatır.
 

@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GdbBezierSegment()](#GdbBezierSegment__1) | GdbBezierSegment sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |

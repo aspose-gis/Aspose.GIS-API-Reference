@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis/conversionoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [ConversionOptions()](#ConversionOptions__1) | ConversionOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Özellikler için özel bir dönüştürücü. Hedef özellikleri yeniden adlandırmamıza veya dışlamamıza izin verir.<br/>            Eğer <see langword="null" /> değilse, kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirilmesi beklenir. |
 | destination_driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Hedef katman için sürücüye özgü seçenekler. |

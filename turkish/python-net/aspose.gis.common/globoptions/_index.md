@@ -1,5 +1,5 @@
 ---
-title: "GlobOptions Sınıfı"
+title: "GlobOptions Sınıf"
 type: docs
 weight: 480
 url: /tr/python-net/aspose.gis.common/globoptions/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common/globoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GlobOptions()](#GlobOptions__1) | GlobOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | escape_char | char | r/w |  |
 | match_case | bool | r/w |  |

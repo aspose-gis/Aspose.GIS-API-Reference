@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.rendering.sld/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Styled Layer Descriptor dosyasının (Sld) içe aktarımı için seçenekler. |

@@ -1,5 +1,5 @@
 ---
-title: "BezierCurve Sınıfı"
+title: "BezierCurve Sınıf"
 type: docs
 weight: 40
 url: /tr/python-net/aspose.gis.common/beziercurve/
@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common/beziercurve/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | BezierCurve sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | c0 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | c3 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [coordinate_at(t)](#coordinate_at_t_1) |    |
 | linearize(coordinates, step_size_in_degree) |  |

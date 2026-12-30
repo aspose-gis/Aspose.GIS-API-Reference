@@ -16,12 +16,12 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapReader(path, encoding)](#MapReader_path_encoding_1) | MapReader sınıfının yeni bir örneğini başlatır |
 | [MapReader(path, encoding)](#MapReader_path_encoding_2) | MapReader sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
@@ -40,7 +40,7 @@ MapReader sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 | kodlama | System.Text.Encoding |  |
 
 ### Constructor: MapReader(path, encoding) {#MapReader_path_encoding_2}

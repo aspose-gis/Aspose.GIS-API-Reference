@@ -14,19 +14,19 @@ url: /tr/python-net/aspose.gis.geotools/geometryoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [build_centerline(polygon)](#build_centerline_polygon_1) | Poligon için merkez çizgi diyagramı oluştur |
 | [build_centerline(sites)](#build_centerline_sites_2) | Nokta (siteler) koleksiyonu için merkez çizgi diyagramı oluştur |
-| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Gerekirse halkalardaki geometrik segmentleri kapatır. |
-| [create_midpoints(geometry)](#create_midpoints_geometry_4) | Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur |
-| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Birbirine çok yakın olan noktaları sil |
+| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Gerektiğinde halkalardaki geometrik segmentleri kapatır. |
+| [create_midpoints(geometry)](#create_midpoints_geometry_4) | Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur. |
+| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Birbirine çok yakın olan noktaları sil. |
 | [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Katmandan geometri koleksiyonunu çıkar |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Merkez çizgi uzunluğunu al |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Merkez çizgi uzunluğunu al |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Merkez çizgi Uzunluğunu al |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Merkez çizgi Uzunluğunu al |
 | [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Nokta (siteler) koleksiyonu için "Voronoi" diyagramı oluştur |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Geometri koleksiyonunu tipe göre dört koleksiyona ayır (nokta, çizgi, poligon ve diğer tip). |
-| [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Aynı segment üzerinde bulunan noktaları sil |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Geometri koleksiyonunu tipe göre dört koleksiyona (nokta, çizgi, poligon ve diğer tip) sırala |
+| [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Aynı segment üzerinde bulunan noktaları sil. |
 
 
 ### Method: build_centerline(polygon)  [static] {#build_centerline_polygon_1}
@@ -80,7 +80,7 @@ Nokta (siteler) koleksiyonu için merkez çizgi diyagramı oluştur
  close_linear_ring(geometry) 
 ```
 
-Gerekirse halkalardaki geometrik segmentleri kapatır.
+Gerektiğinde halkalardaki geometrik segmentleri kapatır.
 
 **Parameters:**
 
@@ -102,7 +102,7 @@ Gerekirse halkalardaki geometrik segmentleri kapatır.
  create_midpoints(geometry) 
 ```
 
-Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur
+Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur.
 
 **Parameters:**
 
@@ -114,7 +114,7 @@ Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur
 
 | Tür | Açıklama |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | İşleme sonrasındaki geometri. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | İşleme sonrası geometri. |
 
 
 ### Method: delete_near_points(geometry, options)  [static] {#delete_near_points_geometry_options_5}
@@ -124,7 +124,7 @@ Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur
  delete_near_points(geometry, options) 
 ```
 
-Birbirine çok yakın olan noktaları sil
+Birbirine çok yakın olan noktaları sil.
 
 **Parameters:**
 
@@ -137,7 +137,7 @@ Birbirine çok yakın olan noktaları sil
 
 | Tür | Açıklama |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | En yakın nokta silindikten sonraki geometri. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | En yakın nokta silindikten sonra geometri. |
 
 
 ### Method: extract_geometry_collection(layer)  [static] {#extract_geometry_collection_layer_6}
@@ -159,7 +159,7 @@ Katmandan geometri koleksiyonunu çıkar
 
 | Tür | Açıklama |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Koleksiyon, girdi katmanının tüm geometrilerini içerir. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Koleksiyon, giriş katmanının tüm geometrilerini içerir |
 
 
 ### Method: get_centerline_length(polygon)  [static] {#get_centerline_length_polygon_7}
@@ -169,7 +169,7 @@ Katmandan geometri koleksiyonunu çıkar
  get_centerline_length(polygon) 
 ```
 
-Merkez çizgi uzunluğunu al
+Merkez çizgi Uzunluğunu al
 
 **Parameters:**
 
@@ -191,7 +191,7 @@ Merkez çizgi uzunluğunu al
  get_centerline_length(sites) 
 ```
 
-Merkez çizgi uzunluğunu al
+Merkez çizgi Uzunluğunu al
 
 **Parameters:**
 
@@ -225,7 +225,7 @@ Nokta (siteler) koleksiyonu için "Voronoi" diyagramı oluştur
 
 | Tür | Açıklama |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Voronoi diyagramının kenarları koleksiyonu |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Voronoi diyagramının kenar koleksiyonu |
 
 
 ### Method: order_geometry_collection(geometry)  [static] {#order_geometry_collection_geometry_10}
@@ -235,7 +235,7 @@ Nokta (siteler) koleksiyonu için "Voronoi" diyagramı oluştur
  order_geometry_collection(geometry) 
 ```
 
-Geometri koleksiyonunu tipe göre dört koleksiyona ayır (nokta, çizgi, poligon ve diğer tip).
+Geometri koleksiyonunu tipe göre dört koleksiyona (nokta, çizgi, poligon ve diğer tip) sırala
 
 **Parameters:**
 
@@ -247,7 +247,7 @@ Geometri koleksiyonunu tipe göre dört koleksiyona ayır (nokta, çizgi, poligo
 
 | Tür | Açıklama |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Koleksiyon, dört koleksiyon içerir (nokta, çizgi, çokgen ve diğer tip). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Koleksiyon, dört koleksiyon içerir (nokta, çizgi, çokgen ve diğer tip) |
 
 
 ### Method: simplify_segments(geometry, options)  [static] {#simplify_segments_geometry_options_11}
@@ -257,19 +257,19 @@ Geometri koleksiyonunu tipe göre dört koleksiyona ayır (nokta, çizgi, poligo
  simplify_segments(geometry, options) 
 ```
 
-Aynı segment üzerinde bulunan noktaları sil
+Aynı segment üzerinde bulunan noktaları sil.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Ekstra noktayı silmek için geometri. |
-| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Ekstra nokta silme seçenekleri. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Ekstra noktayı silmek için geometri |
+| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Ekstra noktayı silmek için seçenekler |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Ekstra nokta silindikten sonraki geometri. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Ekstra nokta silindikten sonraki geometri |
 
 

@@ -16,7 +16,7 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Bir <c>NullColorizer</c> örneği alır. |
 | null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Bu [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) hiçbir şey çizmez ve uygulandığı hücrelerin işlenmesini etkili bir şekilde atlar. |

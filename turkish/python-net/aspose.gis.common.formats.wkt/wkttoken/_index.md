@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wkttoken/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [WktToken()](#WktToken__1) | WktToken sınıfının yeni bir örneğini başlatır |
 | [WktToken(type, text, position)](#WktToken_type_text_position_2) | WktToken sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| position | int | r |  |
-| text | string | r |  |
+| konum | int | r |  |
+| text | dize | r |  |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [is_keyword_with_text(text)](#is_keyword_with_text_text_1) |    |
 
@@ -53,8 +53,8 @@ WktToken sınıfının yeni bir örneğini başlatır
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) |  |
-| text | string |  |
-| position | int |  |
+| text | dize |  |
+| konum | int |  |
 
 ### Method: is_keyword_with_text(text) {#is_keyword_with_text_text_1}
 
@@ -69,7 +69,7 @@ WktToken sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 
 **Returns**
 

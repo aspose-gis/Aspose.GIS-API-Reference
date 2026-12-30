@@ -1,5 +1,5 @@
 ---
-title: "EWkbFlags Enumerasyonu"
+title: "EWkbFlags Sıralaması"
 type: docs
 weight: 10
 url: /tr/python-net/aspose.gis.common.formats.wkb/ewkbflags/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkb/ewkbflags/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | M |  |
 | SRID |  |

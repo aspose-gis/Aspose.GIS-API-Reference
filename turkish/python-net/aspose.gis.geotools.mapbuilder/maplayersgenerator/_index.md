@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapLayersGenerator()](#MapLayersGenerator__1) | MapLayersGenerator sınıfının yeni bir örneğini başlatır |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_list_of_layers(options)](#get_list_of_layers_options_1) | Katmanların listesini al: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
-| [produce_map(options)](#produce_map_options_2) | Haritayı üret. |
+| [produce_map(options)](#produce_map_options_2) | Harita üret. |
 
 
 ### Constructor: MapLayersGenerator() {#MapLayersGenerator__1}
@@ -62,7 +62,7 @@ Katmanların listesini al: roadLayer, buildingLayer, parkLayer, parkRoadLayer, i
  produce_map(options) 
 ```
 
-Haritayı üret.
+Harita üret.
 
 **Parameters:**
 

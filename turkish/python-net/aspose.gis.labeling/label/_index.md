@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.labeling/label/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Label sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| öncelik | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
-| text | string | r |  |
+| text | dize | r |  |
 
 
 ### Constructor: Label(text, style, positions, priority) {#Label_text_style_positions_priority_1}
@@ -39,8 +39,8 @@ Label sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
-| positions | System.Collections.Generic.List<LabelPosition> |  |
-| öncelik | int |  |
+| konumlar | System.Collections.Generic.List<LabelPosition> |  |
+| priority | int |  |
 

@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Region()](#Region__1) | Region sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | fırça | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | merkez | Nullable<Coordinate> | r/w |  |
@@ -28,7 +28,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 | kalem | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | poligonlar | System.Collections.Generic.List<Polygon> | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

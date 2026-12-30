@@ -16,10 +16,10 @@ url: /tr/python-net/aspose.gis.rendering.formats.png/pngrenderer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [render(map, output_path)](#render_map_output_path_1) | Haritayı işler. |
-| [render(map, output_path)](#render_map_output_path_2) | Haritayı işler. |
+| [render(map, output_path)](#render_map_output_path_1) | Haritayı render eder. |
+| [render(map, output_path)](#render_map_output_path_2) | Haritayı render eder. |
 
 
 ### Method: render(map, output_path) {#render_map_output_path_1}
@@ -29,14 +29,14 @@ url: /tr/python-net/aspose.gis.rendering.formats.png/pngrenderer/
  render(map, output_path) 
 ```
 
-Haritayı işler.
+Haritayı render eder.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| map | [Map](/psd/python-net/aspose.gis.rendering/map) | İşlenecek harita. |
-| output_path | string | Çıktı dosyasının yolu. |
+| map | [Map](/psd/python-net/aspose.gis.rendering/map) | Render edilecek harita. |
+| output_path | dize | Çıktı dosyasının yolu. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
 
@@ -45,12 +45,12 @@ Haritayı işler.
  render(map, output_path) 
 ```
 
-Haritayı işler.
+Haritayı render eder.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| map | [Map](/psd/python-net/aspose.gis.rendering/map) | İşlenecek harita. |
+| map | [Map](/psd/python-net/aspose.gis.rendering/map) | Render edilecek harita. |
 | output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Çıktı dosyasının yolu. |
 

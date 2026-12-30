@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.painting/systemdrawingadapter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | string_format [statik] | System.Drawing.StringFormat | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [convert_brush(brush)](#convert_brush_brush_1) |    |
 | [convert_coordinate(coordinate)](#convert_coordinate_coordinate_2) |    |
@@ -222,7 +222,7 @@ url: /tr/python-net/aspose.gis.painting/systemdrawingadapter/
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | grafik | System.Drawing.Graphics |  |
-| text | string |  |
+| text | dize |  |
 | yazı tipi | System.Drawing.Font |  |
 
 **Returns**

@@ -1,11 +1,11 @@
 ---
-title: "LineLabelAlignment Sınıflandırması"
+title: "LineLabelAlignment Enum"
 type: docs
 weight: 100
 url: /tr/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 
-Etiketin çizgiye nasıl hizalanacağını belirtir.
+Etiketin çizgiyle nasıl hizalanacağını belirtir.
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 
@@ -14,8 +14,8 @@ Etiketin çizgiye nasıl hizalanacağını belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| EĞRİ | Etiket, çizginin şekline uyar. |
-| YATAY | Hizalama yok. Etiket yataydır. |
-| PARALEL | Etiket, çizgiye paraleldir. |
+| CURVED | Etiket, çizginin şeklini takip eder. |
+| HORIZONTAL | Hizalama yok. Etiket yataydır. |
+| PARALLEL | Etiket, çizgiye paraleldir. |

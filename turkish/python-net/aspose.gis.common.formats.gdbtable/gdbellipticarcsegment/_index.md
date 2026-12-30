@@ -1,5 +1,5 @@
 ---
-title: "GdbEllipticArcSegment Sınıf"
+title: "GdbEllipticArcSegment Sınıfı"
 type: docs
 weight: 60
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | GdbEllipticArcSegment sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | açı | double | r/w |  |
 | angle_delta | double | r/w |  |
@@ -35,7 +35,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 | is_minor | bool | r/w |  |
 | is_point | bool | r/w |  |
 | minor_major_ratio | double | r/w |  |
-| rotasyon | double | r/w |  |
+| dönme | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
 | semi_major_radius | double | r/w |  |
 | start_point_index | int | r/w |  |
