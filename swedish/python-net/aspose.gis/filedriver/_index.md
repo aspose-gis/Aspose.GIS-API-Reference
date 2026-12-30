@@ -1,5 +1,5 @@
 ---
-title: "FileDriver-klass"
+title: "FileDriver klass"
 type: docs
 weight: 880
 url: /sv/python-net/aspose.gis/filedriver/
@@ -47,7 +47,7 @@ url: /sv/python-net/aspose.gis/filedriver/
 | [open_layer(path)](#open_layer_path_20) | Öppnar lagret för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_21) | Öppnar lagret för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_22) | Öppnar lagret för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_23) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_23) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -557,7 +557,7 @@ Skapar lagret och öppnar det för tillägg.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 
@@ -569,6 +569,6 @@ Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | Booleskt värde, som indikerar om angivet rumsligt referenssystem stöds av drivrutinen.<br/>            <see langword="null" /> anses stödjas av alla drivrutiner. |
+| bool | Booleskt värde som indikerar om angivet rumsligt referenssystem stöds av drivrutinen.<br/>            <see langword="null" /> anses stödjas av alla drivrutiner. |
 
 

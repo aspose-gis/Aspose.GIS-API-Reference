@@ -20,7 +20,7 @@ url: /sv/python-net/aspose.gis.formats.xyztile/xyzconnection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| url | string | r | URL-mall. |
+| url | string | r | Url-mall. |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -36,5 +36,5 @@ Skapa en ny instans av [XyzConnection](/psd/python-net/aspose.gis.formats.xyztil
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| url_template | string | Mall för tile-server-URL. Denna mall innehåller platshållarna {z}, {x} och {y}. |
+| url_template | string | Tile-serverns URL-mall. Denna mall innehåller platshållarna {z}, {x} och {y}. |
 

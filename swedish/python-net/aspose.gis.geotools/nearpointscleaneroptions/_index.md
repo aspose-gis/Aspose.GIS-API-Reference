@@ -1,5 +1,5 @@
 ---
-title: "NearPointsCleanerOptions klass"
+title: "NearPointsCleanerOptions-klass"
 type: docs
 weight: 130
 url: /sv/python-net/aspose.gis.geotools/nearpointscleaneroptions/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| avstånd | double | läs/skriv | Parameter för att kontrollera om en punkt är nära en annan punkt. Standardvärdet är 0. |
+| avstånd | double | r/w | Parameter för att kontrollera om en punkt är nära en annan punkt. Standardvärdet är 0. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -65,6 +65,6 @@ Skapa en kopia av objektet.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Alternativklonen. |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Klonen av alternativen. |
 
 

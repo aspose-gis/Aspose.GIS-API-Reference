@@ -1,5 +1,5 @@
 ---
-title: "SvgGeometryOptions klass"
+title: "SvgGeometryOptions-klass"
 type: docs
 weight: 150
 url: /sv/python-net/aspose.gis.painting/svggeometryoptions/
@@ -20,7 +20,7 @@ url: /sv/python-net/aspose.gis.painting/svggeometryoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | läs/skriv |  |
+| background_color | System.Drawing.Color | r/w |  |
 
 
 ### Constructor: SvgGeometryOptions() {#SvgGeometryOptions__1}

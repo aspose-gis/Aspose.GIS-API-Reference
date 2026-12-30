@@ -49,7 +49,7 @@ url: /sv/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| utdata | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -72,7 +72,7 @@ url: /sv/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| utdata | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

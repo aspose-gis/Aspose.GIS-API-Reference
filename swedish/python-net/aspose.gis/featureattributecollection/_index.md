@@ -1,5 +1,5 @@
 ---
-title: "FeatureAttributeCollection klass"
+title: "FeatureAttributeCollection-klass"
 type: docs
 weight: 850
 url: /sv/python-net/aspose.gis/featureattributecollection/
@@ -24,7 +24,7 @@ url: /sv/python-net/aspose.gis/featureattributecollection/
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | Lägger till ett attribut i samlingen. |
-| [contains(name)](#contains_name_2) | Avgör om attributsamlingen innehåller ett attribut med det angivna namnet. |
+| [contains(name)](#contains_name_2) | Bestämmer om attributsamlingen innehåller ett attribut med det angivna namnet. |
 | [index_of(name)](#index_of_name_3) | Söker efter attributet och returnerar dess nollbaserade index. |
 | lock() | Låser denna attributsamling för att förhindra ytterligare ändringar. |
 | [remove(index)](#remove_index_4) | Tar bort attributet från samlingen. |
@@ -53,7 +53,7 @@ Lägger till ett attribut i samlingen.
  contains(name) 
 ```
 
-Avgör om attributsamlingen innehåller ett attribut med det angivna namnet.
+Bestämmer om attributsamlingen innehåller ett attribut med det angivna namnet.
 
 **Parameters:**
 

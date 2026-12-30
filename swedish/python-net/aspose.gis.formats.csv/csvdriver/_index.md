@@ -1,5 +1,5 @@
 ---
-title: "CsvDriver-klass"
+title: "CsvDriver klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.csv/csvdriver/
@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.formats.csv/csvdriver/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [CsvDriver()](#CsvDriver__1) | Initierar en ny instans av CsvDriver-klassen |
+| [CsvDriver()](#CsvDriver__1) | Initierar en ny instans av CsvDriver‑klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -56,7 +56,7 @@ url: /sv/python-net/aspose.gis.formats.csv/csvdriver/
 | [open_layer(path, options)](#open_layer_path_options_25) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_26) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_27) | Öppnar ett lager för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_28) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_28) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Constructor: CsvDriver() {#CsvDriver__1}
@@ -66,7 +66,7 @@ url: /sv/python-net/aspose.gis.formats.csv/csvdriver/
  CsvDriver() 
 ```
 
-Initierar en ny instans av CsvDriver-klassen
+Initierar en ny instans av CsvDriver‑klassen
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
 
@@ -691,7 +691,7 @@ Skapar lagret och öppnar det för tillägg.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "LineLabelAlignment uppräkning"
+title: "LineLabelAlignment-enumeration"
 type: docs
 weight: 100
 url: /sv/python-net/aspose.gis.rendering.labelings/linelabelalignment/
@@ -14,7 +14,7 @@ Specificerar hur etiketten är justerad med linjen.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CURVED | Etiketten följer linjens form. |
 | HORIZONTAL | Ingen justering. Etiketten är horisontell. |

@@ -1,5 +1,5 @@
 ---
-title: "SimpleLine-klass"
+title: "SimpleLine klass"
 type: docs
 weight: 120
 url: /sv/python-net/aspose.gis.rendering.symbolizers/simpleline/
@@ -24,13 +24,13 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/simpleline/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | Anger hur linjer renderas i sina ändar. |
-| färg | System.Drawing.Color | läs/skriv | Anger färg och transparens för linjen. |
-| dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger avståndet från början av en linje till starten av ett streckmönster. |
-| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | läs/skriv | Anger en matris av avstånd som specificerar längderna på alternerande streck och mellanslag<br/>            i streckade linjer. |
-| line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Bestämmer hur linjer renderas vid skärningspunkten av linjesegment. |
+| färg | System.Drawing.Color | r/w | Anger färgen och transparensen som ges till linjen. |
+| dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger avståndet från början av en linje till början av ett streckmönster. |
+| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Anger en array av avstånd som specificerar längderna på alternerande streck och mellanslag<br/>            i streckade linjer. |
+| line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Bestämmer hur linjer renderas vid korsning av linjesegment. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Den [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över rendering av en geometri som den tillämpas på. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger förskjutning från den ursprungliga linjen.<br/>            För ett positivt avstånd kommer förskjutningen att vara på vänster sida av indatalinjen (relativt linjeriktningen).<br/>            För ett negativt avstånd kommer den att vara på höger sida. |
-| style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Anger hur symbolens linjer ska ritas. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger förskjutning från den ursprungliga linjen.<br/>            För positivt avstånd kommer förskjutningen att vara på vänster sida av indatalinjen (relativt linjens riktning).<br/>            För ett negativt avstånd kommer den att vara på höger sida. |
+| style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Anger hur symbol‑linjerna ska ritas. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger linjens bredd. |
 ## **Methods**
 | **Name** | **Beskrivning** |
@@ -75,6 +75,6 @@ Klonar detta objekt.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | En klon av denna instans. |
+| [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | En klon av den här instansen. |
 
 

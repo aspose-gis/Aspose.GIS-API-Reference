@@ -16,6 +16,6 @@ url: /sv/python-net/aspose.gis.rendering/maplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| opacitet | double | läs/skriv | Opacitet för lagret. |
+| opacitet | double | r/w | Opacitet för lagret. |
 
 

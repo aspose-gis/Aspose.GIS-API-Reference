@@ -1,5 +1,5 @@
 ---
-title: "Drivrutinklass"
+title: "Driver-klass"
 type: docs
 weight: 620
 url: /sv/python-net/aspose.gis/driver/

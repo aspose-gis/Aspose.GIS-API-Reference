@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.labeling.line/parallellineplacer/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | Initierar en ny instans av ParallelLinePlacer-klassen |
+| [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | Initierar en ny instans av klassen ParallelLinePlacer |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /sv/python-net/aspose.gis.labeling.line/parallellineplacer/
  ParallelLinePlacer(context, is_parallel) 
 ```
 
-Initierar en ny instans av ParallelLinePlacer-klassen
+Initierar en ny instans av klassen ParallelLinePlacer
 
 **Parameters:**
 

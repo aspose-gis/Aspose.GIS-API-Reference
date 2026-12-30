@@ -1,5 +1,5 @@
 ---
-title: "BoundingBox-klass"
+title: "BoundingBox klass"
 type: docs
 weight: 90
 url: /sv/python-net/aspose.gis.common/boundingbox/
@@ -25,21 +25,21 @@ url: /sv/python-net/aspose.gis.common/boundingbox/
 | has_z | bool | r |  |
 | m_center | double | r |  |
 | m_length | double | r |  |
-| m_max | double | läs/skriv |  |
-| m_min | double | läs/skriv |  |
+| m_max | double | r/w |  |
+| m_min | double | r/w |  |
 | x_center | double | r |  |
 | x_length | double | r |  |
-| x_max | double | läs/skriv |  |
-| x_min | double | läs/skriv |  |
+| x_max | double | r/w |  |
+| x_min | double | r/w |  |
 | xy_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | y_center | double | r |  |
 | y_length | double | r |  |
-| y_max | double | läs/skriv |  |
-| y_min | double | läs/skriv |  |
+| y_max | double | r/w |  |
+| y_min | double | r/w |  |
 | z_center | double | r |  |
 | z_length | double | r |  |
-| z_max | double | läs/skriv |  |
-| z_min | double | läs/skriv |  |
+| z_max | double | r/w |  |
+| z_min | double | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

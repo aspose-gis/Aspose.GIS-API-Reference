@@ -1,5 +1,5 @@
 ---
-title: "BandColor-klass"
+title: "BandColor klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.rendering.colorizers/bandcolor/
@@ -16,13 +16,13 @@ url: /sv/python-net/aspose.gis.rendering.colorizers/bandcolor/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [BandColor()](#BandColor__1) | Initierar en ny instans av [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) klassen. |
+| [BandColor()](#BandColor__1) | Initierar en ny instans av [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) klass. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| band_index | int | läs/skriv | Anger bandets index. Numrering startar från 0. |
-| max | double | läs/skriv | Anger maxvärdet. |
-| min | double | läs/skriv | Anger minvärdet. |
+| band_index | int | r/w | Anger index för bandet. Numrering börjar från 0. |
+| max | double | r/w | Anger maxvärdet. |
+| min | double | r/w | Anger minvärdet. |
 
 
 ### Constructor: BandColor() {#BandColor__1}
@@ -32,5 +32,5 @@ url: /sv/python-net/aspose.gis.rendering.colorizers/bandcolor/
  BandColor() 
 ```
 
-Initierar en ny instans av [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) klassen.
+Initierar en ny instans av [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) klass.
 

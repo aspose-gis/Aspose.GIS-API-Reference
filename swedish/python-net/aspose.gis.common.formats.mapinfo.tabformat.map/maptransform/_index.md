@@ -1,5 +1,5 @@
 ---
-title: "MapTransform-klass"
+title: "MapTransform klass"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/
@@ -21,10 +21,10 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | coordinates_origin_quadrant | [Quadrant](/psd/python-net/aspose.gis.common/quadrant) | r |    |
-| koordinater_ursprung_kvadrant_byte | byte | r |  |
-| x_förskjutning | double | r |  |
+| coordinates_origin_quadrant_byte | byte | r |  |
+| x_displacement | double | r |  |
 | x_scale | double | r |  |
-| y_förskjutning | double | r |  |
+| y_displacement | double | r |  |
 | y_scale | double | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
@@ -46,8 +46,8 @@ Initierar en ny instans av MapTransform-klassen
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| x_förskjutning | double |  |
-| y_förskjutning | double |  |
+| x_displacement | double |  |
+| y_displacement | double |  |
 | x_scale | double |  |
 | y_scale | double |  |
 | coordinates_origin_quadrant | [Quadrant](/psd/python-net/aspose.gis.common/quadrant) |  |

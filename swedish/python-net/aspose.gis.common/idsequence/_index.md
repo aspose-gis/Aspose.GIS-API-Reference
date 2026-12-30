@@ -1,5 +1,5 @@
 ---
-title: "IdSequence Klass"
+title: "IdSequence klass"
 type: docs
 weight: 540
 url: /sv/python-net/aspose.gis.common/idsequence/

@@ -1,5 +1,5 @@
 ---
-title: "SingleStreamPath-klass"
+title: "SingleStreamPath klass"
 type: docs
 weight: 850
 url: /sv/python-net/aspose.gis.common/singlestreampath/

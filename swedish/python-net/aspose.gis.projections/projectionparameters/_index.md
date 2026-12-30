@@ -1,5 +1,5 @@
 ---
-title: "ProjectionParameters klass"
+title: "ProjectionParameters-klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.projections/projectionparameters/
@@ -20,18 +20,18 @@ url: /sv/python-net/aspose.gis.projections/projectionparameters/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| azimut | Nullable<double> | läs/skriv |  |
+| azimut | Nullable<double> | r/w |  |
 | ellipsoid_properties | [EllipsoidProperties](/psd/python-net/aspose.gis.projections/ellipsoidproperties) | r/w |    |
-| false_easting | double | läs/skriv |  |
-| false_northing | double | läs/skriv |  |
-| height_of_origin | double | läs/skriv |  |
-| latitude_of_first_standard_parallel | Nullable<double> | läs/skriv |  |
-| latitude_of_origin | double | läs/skriv |  |
-| latitude_of_pseudo_standard_parallel | Nullable<double> | läs/skriv |  |
-| latitude_of_second_standard_parallel | Nullable<double> | läs/skriv |  |
-| longitude_of_origin | double | läs/skriv |  |
-| rectified_grid_angle | Nullable<double> | läs/skriv |  |
-| scale_factor | Nullable<double> | läs/skriv |  |
+| false_easting | double | r/w |  |
+| false_northing | double | r/w |  |
+| height_of_origin | double | r/w |  |
+| latitude_of_first_standard_parallel | Nullable<double> | r/w |  |
+| latitude_of_origin | double | r/w |  |
+| latitude_of_pseudo_standard_parallel | Nullable<double> | r/w |  |
+| latitude_of_second_standard_parallel | Nullable<double> | r/w |  |
+| longitude_of_origin | double | r/w |  |
+| rectified_grid_angle | Nullable<double> | r/w |  |
+| scale_factor | Nullable<double> | r/w |  |
 
 
 ### Constructor: ProjectionParameters() {#ProjectionParameters__1}

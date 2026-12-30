@@ -13,5 +13,5 @@ url: /sv/python-net/aspose.gis.common.formats/
 | :- | :- |
 | [DelayedReadWriteStream](/psd/python-net/aspose.gis.common.formats/delayedreadwritestream/) |  |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |

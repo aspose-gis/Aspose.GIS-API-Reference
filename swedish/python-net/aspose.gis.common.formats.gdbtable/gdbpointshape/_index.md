@@ -18,17 +18,17 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GdbPointShape()](#GdbPointShape__1) | Initierar en ny instans av GdbPointShape-klassen |
+| [GdbPointShape()](#GdbPointShape__1) | Initierar en ny instans av GdbPointShape-klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | Nullable<double> | läs/skriv |  |
-| x | double | läs/skriv |  |
-| y | double | läs/skriv |  |
-| z | Nullable<double> | läs/skriv |  |
+| m | Nullable<double> | r/w |  |
+| x | double | r/w |  |
+| y | double | r/w |  |
+| z | Nullable<double> | r/w |  |
 
 
 ### Constructor: GdbPointShape() {#GdbPointShape__1}
@@ -38,5 +38,5 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
  GdbPointShape() 
 ```
 
-Initierar en ny instans av GdbPointShape-klassen
+Initierar en ny instans av GdbPointShape-klass
 

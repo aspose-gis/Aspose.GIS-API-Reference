@@ -44,7 +44,7 @@ url: /sv/python-net/aspose.gis/dataset/
 | [open_layer_at(index, options)](#open_layer_at_index_options_19) | Öppnar lagret vid angivet index för läsning. |
 | [remove_layer(name)](#remove_layer_name_20) | Tar bort vektorlager med angivet namn. |
 | [remove_layer_at(index)](#remove_layer_at_index_21) | Tar bort vektorlager vid angivet index. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Byt namn på lager i datasetet |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Byt namn på lager i dataset |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
@@ -170,9 +170,9 @@ Skapar ett nytt vektorlager med angivet namn och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Lagrets namn. |
+| namn | string | Namn på lagret. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -194,8 +194,8 @@ Skapar ett nytt vektorlager med angivet namn och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Lagrets namn. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| namn | string | Namn på lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -218,7 +218,7 @@ Skapar ett nytt vektorlager och öppnar det för tillägg.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -240,7 +240,7 @@ Skapar ett nytt vektorlager och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för det nya lagret. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för det nya lagret. |
 
 **Returns**
 
@@ -262,15 +262,15 @@ Skapar ett nytt vektorlager och öppnar det för tillägg.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namnet på lagret att redigera. |
+| namn | string | Namn på lagret att redigera. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för nya geometrier. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för nya geometrier. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för redigering. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för redigering. |
 
 
 ### Method: edit_layer_at(index, options, spatial_reference_system) {#edit_layer_at_index_options_spatial_reference_system_11}
@@ -288,13 +288,13 @@ Skapar ett nytt vektorlager och öppnar det för tillägg.
 | :- | :- | :- |
 | index | int | Index för lagret att redigera. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öppningsalternativ. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spatialt referenssystem för nya geometrier. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Rumsreferenssystem för nya geometrier. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för redigering. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för redigering. |
 
 
 ### Method: get_layer_name(index) {#get_layer_name_index_12}
@@ -316,7 +316,7 @@ Hämtar namnet på lagret vid angivet index.
 
 | Typ | Beskrivning |
 | :- | :- |
-| string | Lagrets namn. |
+| string | Namn på lagret. |
 
 
 ### Method: has_layer_with_name(name) {#has_layer_with_name_name_13}
@@ -338,7 +338,7 @@ Kontrollera om det aktuella datasetet har ett lager med specifikt namn
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | <see langword=\"true\" />, om datasetet har ett lager med detta namn; annars, <see langword=\"false\" /> |
+| bool | <see langword="true" />, om dataset har lager med detta namn; annars, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -455,7 +455,7 @@ Kontrollera om det aktuella datasetet har ett lager med specifikt namn
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för läsning. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för läsning. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_19}
@@ -478,7 +478,7 @@ Kontrollera om det aktuella datasetet har ett lager med specifikt namn
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnat för läsning. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret öppnades för läsning. |
 
 
 ### Method: remove_layer(name) {#remove_layer_name_20}
@@ -509,7 +509,7 @@ Tar bort vektorlager vid angivet index.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| index | int | Index för lagret |
+| index | int | Lagrets index |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_22}
 
@@ -518,7 +518,7 @@ Tar bort vektorlager vid angivet index.
  rename_layer(current_name, new_name) 
 ```
 
-Byt namn på lager i datasetet
+Byt namn på lager i dataset
 
 **Parameters:**
 

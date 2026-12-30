@@ -14,8 +14,8 @@ Varianten av Well-Known Text
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| EXTENDED_POST_GIS | Utökad Well-Known Text-variant designad av PostGIS som exporterar identifierare för Spatial Reference System (EPSG-kod). |
+| EXTENDED_POST_GIS | Utökad Well-Known Text-variant designad av PostGIS som exporterar Spatial Reference System-identifierare (EPSG-kod). |
 | ISO | Well-Known Text som följer ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" och<br/>            Simple Feature Access-specifikationen, version 1.2. |
 | SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Text som följer Simple Feature Access-specifikationen, version 1.1. |

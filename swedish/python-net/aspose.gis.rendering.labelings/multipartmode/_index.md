@@ -1,5 +1,5 @@
 ---
-title: "MultipartMode uppräkning"
+title: "MultipartMode-enumeration"
 type: docs
 weight: 110
 url: /sv/python-net/aspose.gis.rendering.labelings/multipartmode/
@@ -14,7 +14,7 @@ Specificerar hur etiketter renderas för objekt som innehåller multipart-geomet
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | ALL | Placera en etikett nära varje del av geometrin så länge det finns utrymme nära delen. |
 | ANY | Placera en etikett för hela geometrin. |

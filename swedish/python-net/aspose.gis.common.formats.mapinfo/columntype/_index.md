@@ -1,5 +1,5 @@
 ---
-title: "ColumnType enumeration"
+title: "ColumnType-enumeration"
 type: docs
 weight: 400
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/columntype/
@@ -14,15 +14,15 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/columntype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CHAR |  |
 | DATE |  |
 | DATE_TIME |  |
 | DECIMAL |  |
 | FLOAT |  |
-| HELTAL |  |
+| INTEGER |  |
 | LARGE_INTEGER |  |
 | LOGICAL |  |
 | SMALL_INTEGER |  |
-| TID |  |
+| TIME |  |

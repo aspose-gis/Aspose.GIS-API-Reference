@@ -1,5 +1,5 @@
 ---
-title: "GeographicSpatialReferenceSystemParameters-klass"
+title: "GeographicSpatialReferenceSystemParameters klass"
 type: docs
 weight: 90
 url: /sv/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/
@@ -16,17 +16,17 @@ url: /sv/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | Initierar en ny instans av GeographicSpatialReferenceSystemParameters-klassen |
+| [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | Initierar en ny instans av klassen GeographicSpatialReferenceSystemParameters |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Enheter som ska användas i detta SRS. Standard är [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| axises_order | [GeographicAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder) | r/w | Ordning på axlar. Standard är [GeographicAxisesOrder.LONGITUDE_LATITUDE](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder/). |
+| axises_order | [GeographicAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder) | r/w | Ordning av axlar. Standard är [GeographicAxisesOrder.LONGITUDE_LATITUDE](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder/). |
 | datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | Datum för geografiskt SRS. Standard är [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/). |
 | latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axel som beskriver latitud. Standard är en axel med norriktning. |
 | longitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axel som beskriver longitud. Standard är en axel med östlig riktning. |
-| namn | string | läs/skriv | Namn på geografiskt SRS. Standard är "Unnamed". |
-| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Primärmeridian för detta SRS. Standard är [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
+| namn | string | r/w | Namn på geografiskt SRS. Standard är "Unnamed". |
+| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Prime meridian för detta SRS. Standard är [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
 
 
 ### Constructor: GeographicSpatialReferenceSystemParameters() {#GeographicSpatialReferenceSystemParameters__1}
@@ -36,5 +36,5 @@ url: /sv/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
  GeographicSpatialReferenceSystemParameters() 
 ```
 
-Initierar en ny instans av GeographicSpatialReferenceSystemParameters-klassen
+Initierar en ny instans av klassen GeographicSpatialReferenceSystemParameters
 

@@ -1,5 +1,5 @@
 ---
-title: "GdbTableVersion uppräkning"
+title: "GdbTableVersion Uppräkning"
 type: docs
 weight: 210
 url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
@@ -14,7 +14,7 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | VERSION10 |  |
 | VERSION9 |  |

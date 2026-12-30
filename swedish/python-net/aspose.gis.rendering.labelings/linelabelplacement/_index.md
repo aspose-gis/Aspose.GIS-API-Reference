@@ -23,8 +23,8 @@ url: /sv/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Anger hur etiketten är justerad med den linjära vägen. Standard är [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
-| max_angle_delta | double | r/w | När den används med [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) anger den maximala vinkeln i grader mellan två<br/>            efterföljande tecken i en böjd etikett. Standard är 25. |
+| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Anger hur etiketten är placerad i förhållande till den linjära vägen. Standard är [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
+| max_angle_delta | double | r/w | När den används med [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) anger den maximala vinkeln i grader mellan två<br/>            på varandra följande tecken i en böjd etikett. Standard är 25. |
 | offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Förskjutningen från den linjära vägen.<br/>            Positiva värden förskjuter åt vänster om linjen, negativa åt höger. Standard är 0. |
 ## **Methods**
 | **Name** | **Beskrivning** |
@@ -69,6 +69,6 @@ Klonar detta objekt.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | En klon av denna instans. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | En klon av den här instansen. |
 
 

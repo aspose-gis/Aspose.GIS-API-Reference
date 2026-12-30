@@ -1,5 +1,5 @@
 ---
-title: "PenCapStyle enumeration"
+title: "PenCapStyle Uppräkning"
 type: docs
 weight: 220
 url: /sv/python-net/aspose.gis.painting/pencapstyle/
@@ -14,8 +14,8 @@ url: /sv/python-net/aspose.gis.painting/pencapstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BUTT |  |
 | ROUND |  |
-| SQUARE |  |
+| KVADRAT |  |

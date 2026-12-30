@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GeoPackageDriver()](#GeoPackageDriver__1) | Initierar en ny instans av GeoPackageDriver-klassen |
+| [GeoPackageDriver()](#GeoPackageDriver__1) | Initierar en ny instans av GeoPackageDriver-klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -52,7 +52,7 @@ url: /sv/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 | [open_layer(path)](#open_layer_path_21) | Öppnar lagret för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_22) | Öppnar lagret för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_23) | Öppnar lagret för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_24) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_24) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Constructor: GeoPackageDriver() {#GeoPackageDriver__1}
@@ -62,7 +62,7 @@ url: /sv/python-net/aspose.gis.formats.geopackage/geopackagedriver/
  GeoPackageDriver() 
 ```
 
-Initierar en ny instans av GeoPackageDriver-klassen
+Initierar en ny instans av GeoPackageDriver-klass
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
 
@@ -594,7 +594,7 @@ Skapar lagret och öppnar det för tillägg.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 
@@ -606,6 +606,6 @@ Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | Booleskt värde, som indikerar om angivet rumsligt referenssystem stöds av drivrutinen.<br/>            <see langword="null" /> anses stödjas av alla drivrutiner. |
+| bool | Booleskt värde som indikerar om angivet rumsligt referenssystem stöds av drivrutinen.<br/>            <see langword="null" /> anses stödjas av alla drivrutiner. |
 
 

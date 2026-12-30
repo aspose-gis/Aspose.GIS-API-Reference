@@ -5,7 +5,7 @@ weight: 50
 url: /sv/python-net/aspose.gis.imagemetadata/imageformat/
 ---
 
-Anger bildens filformat.
+Anger bildfilens format.
 
 **Module:** [aspose.gis.imagemetadata](/psd/python-net/aspose.gis.imagemetadata/)
 
@@ -14,7 +14,7 @@ Anger bildens filformat.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BMP | Bmp bildformat |
 | EMF | Emf bildformat |

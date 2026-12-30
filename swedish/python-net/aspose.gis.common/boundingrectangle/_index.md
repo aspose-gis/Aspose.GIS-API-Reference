@@ -21,17 +21,17 @@ url: /sv/python-net/aspose.gis.common/boundingrectangle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| yta | double | r |  |
+| area | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | has_values | bool | r |  |
 | höjd | double | r |  |
 | max_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| bredd | double | r |  |
-| x_max | double | läs/skriv |  |
-| x_min | double | läs/skriv |  |
-| y_max | double | läs/skriv |  |
-| y_min | double | läs/skriv |  |
+| width | double | r |  |
+| x_max | double | r/w |  |
+| x_min | double | r/w |  |
+| y_max | double | r/w |  |
+| y_min | double | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

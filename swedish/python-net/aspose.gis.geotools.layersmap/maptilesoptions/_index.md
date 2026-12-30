@@ -1,5 +1,5 @@
 ---
-title: "MapTilesOptions klass"
+title: "MapTilesOptions-klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
@@ -16,12 +16,12 @@ url: /sv/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MapTilesOptions()](#MapTilesOptions__1) | Initierar en ny instans av MapTilesOptions-klassen |
+| [MapTilesOptions()](#MapTilesOptions__1) | Initierar en ny instans av klassen MapTilesOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| level | int | läs/skriv | Zoomnivån för att ladda tiles. Standardvärdet är 3. |
-| url | string | läs/skriv | Url eller sökväg till en fil. |
+| level | int | r/w | Zoomnivån för att ladda kakel. Standardvärdet är 3. |
+| url | string | r/w | URL eller sökväg till en fil. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}
@@ -31,5 +31,5 @@ url: /sv/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
  MapTilesOptions() 
 ```
 
-Initierar en ny instans av MapTilesOptions-klassen
+Initierar en ny instans av klassen MapTilesOptions
 

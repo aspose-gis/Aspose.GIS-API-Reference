@@ -16,11 +16,11 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [KmlIconResource()](#KmlIconResource__1) | Initierar en ny instans av KmlIconResource klass |
+| [KmlIconResource()](#KmlIconResource__1) | Initierar en ny instans av KmlIconResource-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| href | string | läs/skriv | Anger resursens plats som en URL.<br/>            Standardvärdet är <see langword=\"null\" /> betyder att href är ingen. |
+| href | string | r/w | Anger resursens plats som en URL.<br/>            Standardvärdet är <see langword=\"null\" /> betyder att href är ingen. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}
@@ -30,5 +30,5 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmliconresource/
  KmlIconResource() 
 ```
 
-Initierar en ny instans av KmlIconResource klass
+Initierar en ny instans av KmlIconResource-klassen
 

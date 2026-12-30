@@ -1,5 +1,5 @@
 ---
-title: "CurvedLinePlacer Klass"
+title: "CurvedLinePlacer-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.labeling.line/curvedlineplacer/
@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.labeling.line/curvedlineplacer/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Initierar en ny instans av CurvedLinePlacer klass |
+| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Initierar en ny instans av klassen CurvedLinePlacer |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /sv/python-net/aspose.gis.labeling.line/curvedlineplacer/
  CurvedLinePlacer(context, label_widths) 
 ```
 
-Initierar en ny instans av CurvedLinePlacer klass
+Initierar en ny instans av klassen CurvedLinePlacer
 
 **Parameters:**
 

@@ -20,11 +20,11 @@ url: /sv/python-net/aspose.gis.geotools/stargeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| antal | int | läs/skriv | Antal polygoner att skapa. |
-| maximum_star_vertex | int | läs/skriv | Det maximala yttre hörnet på den genererade sidan. |
-| minimum_star_vertex | int | läs/skriv | Det minsta yttre hörnet på den genererade sidan. |
+| antal | int | r/w | Antal polygoner att skapa. |
+| maximum_star_vertex | int | r/w | Det maximala yttre hörnet för den genererade sidan. |
+| minimum_star_vertex | int | r/w | Det minsta yttre hörnet för den genererade sidan. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Placeringstillstånd i genererade celler. |
-| seed | int | läs/skriv | Ett tal som används för att beräkna frövärdet för en sekvens av pseudo‑slumpmässiga tal. |
+| seed | int | r/w | Ett tal som används för att beräkna seed‑värdet för en sekvens av pseudo‑slumpmässiga tal. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

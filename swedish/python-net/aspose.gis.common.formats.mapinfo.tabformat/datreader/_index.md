@@ -1,5 +1,5 @@
 ---
-title: "DatReader klass"
+title: "DatReader-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/

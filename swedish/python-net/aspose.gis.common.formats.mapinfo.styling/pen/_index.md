@@ -1,5 +1,5 @@
 ---
-title: "Pen Klass"
+title: "Pen-klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -23,7 +23,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | mönster | int | r |  |
-| bredd | int | r |  |
+| width | int | r |  |
 
 
 ### Constructor: Pen() {#Pen__1}
@@ -48,7 +48,7 @@ Initierar en ny instans av Pen-klassen
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| bredd | int |  |
+| width | int |  |
 | mönster | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
 

@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [add_features(layer, geometries)](#add_features_layer_geometries_1) | Lägg till Features med generisk lista. |
-| [read_geometries(layer)](#read_geometries_layer_2) | Läs endast geometrier från lagret. |
+| [add_features(layer, geometries)](#add_features_layer_geometries_1) | Lägg till funktioner med en generisk lista. |
+| [read_geometries(layer)](#read_geometries_layer_2) | Läs endast geometrier från lager. |
 
 
 ### Method: add_features(layer, geometries)  [static] {#add_features_layer_geometries_1}
@@ -27,14 +27,14 @@ url: /sv/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
  add_features(layer, geometries) 
 ```
 
-Lägg till Features med generisk lista.
+Lägg till funktioner med en generisk lista.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lagret att lägga till. |
-| geometries | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Inmatade geometrier. |
+| geometrier | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Inmatade geometrier. |
 
 ### Method: read_geometries(layer)  [static] {#read_geometries_layer_2}
 
@@ -43,7 +43,7 @@ Lägg till Features med generisk lista.
  read_geometries(layer) 
 ```
 
-Läs endast geometrier från lagret.
+Läs endast geometrier från lager.
 
 **Parameters:**
 

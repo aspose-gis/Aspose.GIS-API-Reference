@@ -11,4 +11,4 @@ url: /sv/python-net/aspose.gis.geotools.extensions/
 ## **Classes**
 | **Klass** | **Beskrivning** |
 | :- | :- |
-| [VectorLayerExtention](/psd/python-net/aspose.gis.geotools.extensions/vectorlayerextention/) | Vektorlagrets utökning. |
+| [VectorLayerExtention](/psd/python-net/aspose.gis.geotools.extensions/vectorlayerextention/) | Vektorlagrets förlängning. |

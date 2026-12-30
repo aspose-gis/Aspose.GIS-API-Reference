@@ -1,5 +1,5 @@
 ---
-title: "LabelsPlacer-klass"
+title: "LabelsPlacer klass"
 type: docs
 weight: 90
 url: /sv/python-net/aspose.gis.labeling/labelsplacer/

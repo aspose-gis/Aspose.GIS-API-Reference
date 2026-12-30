@@ -1,5 +1,5 @@
 ---
-title: "NumericFormat-klass"
+title: "NumericFormat klass"
 type: docs
 weight: 2870
 url: /sv/python-net/aspose.gis/numericformat/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis/numericformat/
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | Konverterar ett tal till en fastpunktstext utan vetenskaplig notation. |
-| [general(precision)](#general_precision_2) | Konverterar ett tal till den mest kompakta av antingen fastpunkt- eller vetenskaplig notation,<br/>            beroende på typ av tal och om en precision specificerare finns. Rekommenderas att använda. |
+| [general(precision)](#general_precision_2) | Konverterar ett tal till den mest kompakta av antingen fastpunkt- eller vetenskaplig notation,<br/>            beroende på talets typ och om en precision specificerare finns. Rekommenderas att använda. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -43,7 +43,7 @@ Konverterar ett tal till en fastpunktstext utan vetenskaplig notation.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Rundningsprecisionens specifikator. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Specificeraren för avrundningsprecisionen. |
 
 
 ### Method: general(precision)  [static] {#general_precision_2}
@@ -53,18 +53,18 @@ Konverterar ett tal till en fastpunktstext utan vetenskaplig notation.
  general(precision) 
 ```
 
-Konverterar ett tal till den mest kompakta av antingen fastpunkt- eller vetenskaplig notation,<br/>            beroende på typ av tal och om en precision specificerare finns. Rekommenderas att använda.
+Konverterar ett tal till den mest kompakta av antingen fastpunkt- eller vetenskaplig notation,<br/>            beroende på talets typ och om en precision specificerare finns. Rekommenderas att använda.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| precision | int | Precisionen definierar det maximala antalet signifikanta siffror som kan förekomma i resultatsträngen.<br/>            Om precisionen är noll används värdet "15". Den maximalt tillgängliga precisionen är "17". |
+| precision | int | Precisionen definierar det maximala antalet signifikanta siffror som kan förekomma i resultatssträngen.<br/>            Om precisionen är noll används värdet "15". Den maximalt tillgängliga precisionen är "17". |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Den allmänna formatets specifikator. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | General Format Specificeraren. |
 
 

@@ -17,6 +17,6 @@ url: /sv/python-net/aspose.gis.imagemetadata/imagesize/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | höjd | int | r | Bildens höjd |
-| bredd | int | r | Bildens bredd |
+| width | int | r | Bildens bredd |
 
 

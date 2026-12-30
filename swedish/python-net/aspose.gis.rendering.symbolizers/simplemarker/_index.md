@@ -1,5 +1,5 @@
 ---
-title: "SimpleMarker-klass"
+title: "SimpleMarker klass"
 type: docs
 weight: 130
 url: /sv/python-net/aspose.gis.rendering.symbolizers/simplemarker/
@@ -18,26 +18,26 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/simplemarker/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [SimpleMarker()](#SimpleMarker__1) | Initierar en ny instans av klassen [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/). |
-| [SimpleMarker(other)](#SimpleMarker_other_2) | Initierar en ny instans av klassen [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/). |
+| [SimpleMarker()](#SimpleMarker__1) | Initierar en ny instans av [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) klassen. |
+| [SimpleMarker(other)](#SimpleMarker_other_2) | Initierar en ny instans av [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) klassen. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| fill_color | System.Drawing.Color | läs/skriv | Anger färg och transparens för fyllning. |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | Anger vilken sida av en markörform som kommer att justeras horisontellt med punktens position. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger horisontell förskjutning från en punktposition till formens ankarpunkt. |
+| fill_color | System.Drawing.Color | r/w | Anger färgen och transparensen för fyllning. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | Anger vilken sida av en markörform som kommer att justeras horisontellt med punktens placering. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger horisontell förskjutning från en punktplacering till formens ankarnpunkt. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Den [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över rendering av en geometri som den tillämpas på. |
-| rotation | double | läs/skriv | Anger symbolens rotation kring dess mittpunkt, i decimalgrader.<br/>            Positiva värden indikerar rotation i medurs riktning, negativa värden indikerar moturs rotation. |
+| rotation | double | r/w | Anger rotationen av symbolen kring dess mittpunkt, i decimalgrader.<br/>            Positiva värden indikerar rotation i medurs riktning, negativa värden indikerar rotation moturs. |
 | shape_type | [MarkerShapeType](/psd/python-net/aspose.gis.rendering.symbolizers/markershapetype) | r/w | Anger markörens form. |
 | size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger markörens storlek. |
-| stroke_color | System.Drawing.Color | läs/skriv | Anger färg och transparens för linjen. |
-| stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger avståndet från början av en linje till starten av ett streckmönster. |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | läs/skriv | Anger en matris av avstånd som specificerar längderna på alternerande streck och mellanslag<br/>            i streckade linjer. |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Bestämmer hur linjer renderas vid skärningspunkten av linjesegment. |
-| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Anger hur symbolens linjer ska ritas. |
+| stroke_color | System.Drawing.Color | r/w | Anger färgen och transparensen som ges till linjen. |
+| stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger avståndet från början av en linje till början av ett streckmönster. |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Anger en array av avstånd som specificerar längderna på alternerande streck och mellanslag<br/>            i streckade linjer. |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Bestämmer hur linjer renderas vid korsning av linjesegment. |
+| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Anger hur symbol‑linjerna ska ritas. |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger linjens bredd. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Anger vilken sida av en markörform som ska justeras vertikalt med punktens position. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger vertikal förskjutning från en punktposition till formens ankarpunkt. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Anger vilken sida av en markörform som ska justeras vertikalt med punktens placering. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger vertikal förskjutning från en punktplacering till formens ankarnpunkt. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -51,7 +51,7 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/simplemarker/
  SimpleMarker() 
 ```
 
-Initierar en ny instans av klassen [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/).
+Initierar en ny instans av [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) klassen.
 
 ### Constructor: SimpleMarker(other) {#SimpleMarker_other_2}
 
@@ -60,7 +60,7 @@ Initierar en ny instans av klassen [SimpleMarker](/psd/python-net/aspose.gis.ren
  SimpleMarker(other) 
 ```
 
-Initierar en ny instans av klassen [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/).
+Initierar en ny instans av [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker/) klassen.
 
 **Parameters:**
 
@@ -81,6 +81,6 @@ Klonar detta objekt.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker) | En klon av denna instans. |
+| [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker) | En klon av den här instansen. |
 
 

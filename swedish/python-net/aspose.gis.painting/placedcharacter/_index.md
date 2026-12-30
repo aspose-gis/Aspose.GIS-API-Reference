@@ -16,13 +16,13 @@ url: /sv/python-net/aspose.gis.painting/placedcharacter/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [PlacedCharacter()](#PlacedCharacter__1) | Initierar en ny instans av PlacedCharacter-klassen |
+| [PlacedCharacter()](#PlacedCharacter__1) | Initierar en ny instans av PlacedCharacter-klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
-| rotera | double | läs/skriv |  |
-| symbol | char | läs/skriv |  |
+| rotera | double | r/w |  |
+| symbol | char | r/w |  |
 
 
 ### Constructor: PlacedCharacter() {#PlacedCharacter__1}
@@ -32,5 +32,5 @@ url: /sv/python-net/aspose.gis.painting/placedcharacter/
  PlacedCharacter() 
 ```
 
-Initierar en ny instans av PlacedCharacter-klassen
+Initierar en ny instans av PlacedCharacter-klass
 

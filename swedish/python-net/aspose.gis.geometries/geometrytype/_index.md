@@ -1,5 +1,5 @@
 ---
-title: "GeometryType-uppräkning"
+title: "GeometryType uppräkning"
 type: docs
 weight: 340
 url: /sv/python-net/aspose.gis.geometries/geometrytype/
@@ -14,7 +14,7 @@ Typen av en geometri i ett lager.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CIRCULAR_STRING | Geometrin är en [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
 | COMPOUND_CURVE | Geometrin är en [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |

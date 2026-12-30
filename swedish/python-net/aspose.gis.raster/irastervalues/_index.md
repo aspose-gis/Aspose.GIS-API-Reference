@@ -16,14 +16,14 @@ url: /sv/python-net/aspose.gis.raster/irastervalues/
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | Konverterar den angivna banddata till ett <see langword=\"bool\" /> värde. |
-| [as_byte(band_index)](#as_byte_band_index_2) | Konverterar den angivna banddata till ett <see langword=\"byte\" /> värde. |
-| [as_double(band_index)](#as_double_band_index_3) | Konverterar den angivna banddata till ett <see langword=\"double\" /> värde. |
-| [as_float(band_index)](#as_float_band_index_4) | Konverterar den angivna banddata till ett <see langword=\"float\" /> värde. |
-| [as_integer(band_index)](#as_integer_band_index_5) | Konverterar den angivna banddata till ett <see langword=\"int\" /> värde. |
-| [as_long(band_index)](#as_long_band_index_6) | Konverterar den angivna banddata till ett <see langword=\"long\" /> värde. |
-| [as_short(band_index)](#as_short_band_index_7) | Konverterar den angivna banddata till ett <see langword=\"short\" /> värde. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Kontrollerar om värdet representerar bakgrund eller 'no data' i det angivna bandet. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | Konverterar den angivna banddata till ett <see langword="bool" />-värde. |
+| [as_byte(band_index)](#as_byte_band_index_2) | Konverterar den angivna banddata till ett <see langword="byte" />-värde. |
+| [as_double(band_index)](#as_double_band_index_3) | Konverterar den angivna banddata till ett <see langword="double" />-värde. |
+| [as_float(band_index)](#as_float_band_index_4) | Konverterar den angivna banddata till ett <see langword="float" />-värde. |
+| [as_integer(band_index)](#as_integer_band_index_5) | Konverterar den angivna banddata till ett <see langword="int" />-värde. |
+| [as_long(band_index)](#as_long_band_index_6) | Konverterar den angivna banddata till ett <see langword="long" />-värde. |
+| [as_short(band_index)](#as_short_band_index_7) | Konverterar den angivna banddata till ett <see langword="short" />-värde. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Kontrollerar om värdet representerar bakgrund eller 'ingen data' i det angivna bandet. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Hämtar typ av värden. |
 | [is_null(band_index)](#is_null_band_index_10) | Kontrollerar om rastervärdet är satt i det angivna bandet. |
 
@@ -35,7 +35,7 @@ url: /sv/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"bool\" /> värde.
+Konverterar den angivna banddata till ett <see langword="bool" />-värde.
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Konverterar den angivna banddata till ett <see langword=\"bool\" /> värde.
  as_byte(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"byte\" /> värde.
+Konverterar den angivna banddata till ett <see langword="byte" />-värde.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Konverterar den angivna banddata till ett <see langword=\"byte\" /> värde.
  as_double(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"double\" /> värde.
+Konverterar den angivna banddata till ett <see langword="double" />-värde.
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ Konverterar den angivna banddata till ett <see langword=\"double\" /> värde.
  as_float(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"float\" /> värde.
+Konverterar den angivna banddata till ett <see langword="float" />-värde.
 
 **Parameters:**
 
@@ -113,7 +113,7 @@ Konverterar den angivna banddata till ett <see langword=\"float\" /> värde.
 
 | Typ | Beskrivning |
 | :- | :- |
-| flyttal | Det konverterade värdet. |
+| float | Det konverterade värdet. |
 
 
 ### Method: as_integer(band_index) {#as_integer_band_index_5}
@@ -123,7 +123,7 @@ Konverterar den angivna banddata till ett <see langword=\"float\" /> värde.
  as_integer(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"int\" /> värde.
+Konverterar den angivna banddata till ett <see langword="int" />-värde.
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ Konverterar den angivna banddata till ett <see langword=\"int\" /> värde.
  as_long(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"long\" /> värde.
+Konverterar den angivna banddata till ett <see langword="long" />-värde.
 
 **Parameters:**
 
@@ -167,7 +167,7 @@ Konverterar den angivna banddata till ett <see langword=\"long\" /> värde.
  as_short(band_index) 
 ```
 
-Konverterar den angivna banddata till ett <see langword=\"short\" /> värde.
+Konverterar den angivna banddata till ett <see langword="short" />-värde.
 
 **Parameters:**
 
@@ -189,7 +189,7 @@ Konverterar den angivna banddata till ett <see langword=\"short\" /> värde.
  equals_no_data(band_index) 
 ```
 
-Kontrollerar om värdet representerar bakgrund eller 'no data' i det angivna bandet.
+Kontrollerar om värdet representerar bakgrund eller 'ingen data' i det angivna bandet.
 
 **Parameters:**
 
@@ -201,7 +201,7 @@ Kontrollerar om värdet representerar bakgrund eller 'no data' i det angivna ban
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | Returnerar 'true' om det representerar bakgrund eller 'no data'. |
+| bool | Returnerar 'true' om det representerar bakgrund eller 'ingen data'. |
 
 
 ### Method: get_data_type(band_index) {#get_data_type_band_index_9}

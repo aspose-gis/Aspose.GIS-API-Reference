@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineState klass"
+title: "PaintEngineState-klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.painting/paintenginestate/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.painting/paintenginestate/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| teckensnitt | System.Drawing.Font | läs/skriv |  |
+| teckensnitt | System.Drawing.Font | r/w |  |
 | is_brush_dirty | bool | r |  |
 | is_dirty | bool | r |  |
 | is_font_dirty | bool | r |  |
@@ -33,7 +33,7 @@ url: /sv/python-net/aspose.gis.painting/paintenginestate/
 | **Name** | **Beskrivning** |
 | :- | :- |
 | rotate(cos, sin) |  |
-| rotate(grader) |  |
+| rotate(degrees) |  |
 | scale(x, y) |  |
 | translate(x, y) |  |
 

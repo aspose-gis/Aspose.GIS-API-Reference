@@ -22,6 +22,6 @@ url: /sv/python-net/aspose.gis.raster/
 | [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | Statistiken för vilket rasterlager som helst. |
 | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions/) | Alternativ för rasterförvrängning. |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes/) | Typerna av ett rasterband. |

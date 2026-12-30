@@ -19,22 +19,22 @@ url: /sv/python-net/aspose.gis.formats.kml.specificfields/kmlgroundoverlayinfo/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Hämtar barnen. |
-| draw_order | double | läs/skriv | DrawOrder för 'GroundOverlay'-noden. |
+| draw_order | double | r/w | DrawOrder för 'GroundOverlay'-noden. |
 | icon | [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo) | r/w | IconPath för 'GroundOverlay'-noden. |
 | lat_lon_box | [KmlLatLonBox](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox) | r/w | Specificerar objekt från Kml 'LatLonAltBox'-noden. |
-| namn | string | läs/skriv | Namn på Ground Overlay |
-| namn_utan_prefix | string | r | Hämtar namnet utan prefix. |
-| node_name | string | läs/skriv | Hämtar eller anger namnet. |
-| node_value | string | läs/skriv | Hämtar eller anger värdet. |
+| namn | string | r/w | Namn på Ground Overlay |
+| name_without_prefix | string | r | Hämtar namnet utan prefix. |
+| node_name | string | r/w | Hämtar eller anger namnet. |
+| node_value | string | r/w | Hämtar eller anger värdet. |
 | prefix | string | r | Hämtar prefixet. |
-| visibility | bool | läs/skriv | Synlighet för Ground Overlay |
+| visibility | bool | r/w | Synlighet för Ground Overlay |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Lägger till barnet. |
-| [as_bool()](#as_bool__2) | Returnerar värdet kastat till bool |
-| [as_double()](#as_double__3) | Returnerar värdet kastat till double. |
-| [as_int()](#as_int__4) | Returnerar värdet kastat till int. |
+| [as_bool()](#as_bool__2) | Returnerar värdet konverterat till bool. |
+| [as_double()](#as_double__3) | Returnerar värdet konverterat till double. |
+| [as_int()](#as_int__4) | Returnerar värdet konverterat till int. |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Hittar XML-noderna efter namn. |
 | [get_node_by_name(name)](#get_node_by_name_name_6) | Hämtar noden efter namn. Observera att den här metoden kommer att returnera den första hittade noden.<br/>            Det spelar ingen roll på vilken nivå den hittas |
 | [get_node_content()](#get_node_content__7) | Hämtar innehållet i noden. |
@@ -63,13 +63,13 @@ Lägger till barnet.
  as_bool() 
 ```
 
-Returnerar värdet kastat till bool
+Returnerar värdet konverterat till bool.
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| bool | Det booleska värdet för noden |
+| bool | Bool-värdet för noden |
 
 
 ### Method: as_double() {#as_double__3}
@@ -79,13 +79,13 @@ Returnerar värdet kastat till bool
  as_double() 
 ```
 
-Returnerar värdet kastat till double.
+Returnerar värdet konverterat till double.
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| double | Det double‑värdet för noden |
+| double | Double-värdet för noden |
 
 
 ### Method: as_int() {#as_int__4}
@@ -95,13 +95,13 @@ Returnerar värdet kastat till double.
  as_int() 
 ```
 
-Returnerar värdet kastat till int.
+Returnerar värdet konverterat till int.
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| int | Det int‑värdet för noden |
+| int | Int-värdet för noden |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -123,7 +123,7 @@ Hittar XML-noderna efter namn.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Array av XML-noder efter namn. |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Array av XML-noder efter namn |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -139,13 +139,13 @@ Hämtar noden efter namn. Observera att den här metoden kommer att returnera de
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namnet på den nod du vill hitta. |
+| namn | string | Namnet på noden du vill hitta. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Den hittade noden med NodeLink‑API |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Den hittade noden med NodeLink API |
 
 
 ### Method: get_node_content() {#get_node_content__7}

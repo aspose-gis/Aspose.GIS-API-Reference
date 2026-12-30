@@ -20,14 +20,14 @@ url: /sv/python-net/aspose.gis.common/matrixtransformation/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| dx | double | läs/skriv |  |
-| dy | double | läs/skriv |  |
+| dx | double | r/w |  |
+| dy | double | r/w |  |
 | is_editable | bool | r |  |
 | is_null | bool | r |  |
-| m11 | double | läs/skriv |  |
-| m12 | double | läs/skriv |  |
-| m21 | double | läs/skriv |  |
-| m22 | double | läs/skriv |  |
+| m11 | double | r/w |  |
+| m12 | double | r/w |  |
+| m21 | double | r/w |  |
+| m22 | double | r/w |  |
 | rotation | double | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
@@ -35,7 +35,7 @@ url: /sv/python-net/aspose.gis.common/matrixtransformation/
 | [clone()](#clone__1) | Skapar ett nytt objekt som är en kopia av den aktuella instansen. |
 | lock_from_editing() |  |
 | rotate(cos, sin) |  |
-| rotate(grader) |  |
+| rotate(degrees) |  |
 | scale(zoom_x, zoom_y) |  |
 | [transform(coordinate)](#transform_coordinate_2) |    |
 | [transform(x, y)](#transform_x_y_3) |    |

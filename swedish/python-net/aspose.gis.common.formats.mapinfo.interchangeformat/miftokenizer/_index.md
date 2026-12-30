@@ -1,5 +1,5 @@
 ---
-title: "MifTokenizer-klass"
+title: "MifTokenizer klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| kodning | System.Text.Encoding | läs/skriv |  |
+| kodning | System.Text.Encoding | r/w |  |
 | line_number | long | r |  |
 | position | long | r |  |
 ## **Methods**

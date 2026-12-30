@@ -20,7 +20,7 @@ url: /sv/python-net/aspose.gis.indexing.rtree/rtree/
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| infoga(data_extent, data_id) |  |
+| insert(data_extent, data_id) |  |
 | [nearest_candidate_to(point)](#nearest_candidate_to_point_1) |    |
 | [open(filename, options)](#open_filename_options_2) |    |
 | [open(path, max_values_per_node)](#open_path_max_values_per_node_3) |    |

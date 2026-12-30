@@ -21,6 +21,6 @@ url: /sv/python-net/aspose.gis.common.io/
 | [TextIndex](/psd/python-net/aspose.gis.common.io/textindex/) |  |
 | [XmlReplacedStreamReader](/psd/python-net/aspose.gis.common.io/xmlreplacedstreamreader/) |  |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder/) |  |

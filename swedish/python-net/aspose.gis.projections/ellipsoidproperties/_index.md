@@ -1,5 +1,5 @@
 ---
-title: "EllipsoidProperties klass"
+title: "EllipsoidProperties-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.projections/ellipsoidproperties/

@@ -1,5 +1,5 @@
 ---
-title: "JoinByGeometryOptions klass"
+title: "JoinByGeometryOptions-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
@@ -20,8 +20,8 @@ url: /sv/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | läs/skriv | Anger en prefixsträng för de sammanslagna attributens namn. Standard är \"joined_\". |
-| radie | double | läs/skriv | Anger en radie för att söka efter den sammanslagna geometrin. |
+| joined_attributes_prefix | string | r/w | Anger en prefixsträng för de sammanslagna attributens namn. Standard är "joined_". |
+| radie | double | r/w | Anger en radie för att söka efter den sammanslagna geometrin. |
 
 
 ### Constructor: JoinByGeometryOptions() {#JoinByGeometryOptions__1}

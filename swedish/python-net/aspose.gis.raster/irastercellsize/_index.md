@@ -16,11 +16,11 @@ url: /sv/python-net/aspose.gis.raster/irastercellsize/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| höjd | double | r | Hämtar cellens eller pixelns höjd, alltid positiv. |
-| scale_x | double | r | Hämtar x-komponenten av cellens eller pixelns bredd (x-skala). |
-| scale_y | double | r | Hämtar y-komponenten av cellens eller pixelns höjd (y-skala), vanligtvis negativ. |
-| skew_x | double | r | Hämtar x-komponenten av cellens eller pixelns höjd (x-skevning). |
-| skew_y | double | r | Hämtar y-komponenten av cellens eller pixelns bredd (y-skevning). |
-| bredd | double | r | Hämtar cellens eller pixelns bredd, alltid positiv. |
+| höjd | double | r | Hämtar cell- eller pixelhöjden, alltid positiv. |
+| scale_x | double | r | Hämtar x-komponenten av cell- eller pixelbredden (x-skala). |
+| scale_y | double | r | Hämtar y-komponenten av cell- eller pixelhöjden (y-skala), vanligtvis negativ. |
+| skew_x | double | r | Hämtar x-komponenten av cell- eller pixelhöjden (x-skew). |
+| skew_y | double | r | Hämtar y-komponenten av cell- eller pixelbredden (y-skew). |
+| width | double | r | Hämtar cell- eller pixelbredden, alltid positiv. |
 
 

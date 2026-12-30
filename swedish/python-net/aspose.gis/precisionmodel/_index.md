@@ -16,14 +16,14 @@ url: /sv/python-net/aspose.gis/precisionmodel/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Returnerar en exakt precisionsmodell.<br/>            Enligt exakt precisionsmodell är alla siffror i ett dubbelvärde signifikanta. |
-| is_exact | bool | r | Hämtar ett värde som indikerar om denna precisionsmodell är exakt. |
-| is_rounding | bool | r | Hämtar ett värde som indikerar om denna precisionsmodell avrundar. |
-| significant_digits | int | r | Hämtar antalet signifikanta siffror i en precisionsmodell om den avrundar. |
+| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Returnerar en exakt precisionmodell.<br/>            Enligt exakt precisionmodell är alla siffror i ett dubbelvärde signifikanta. |
+| is_exact | bool | r | Hämtar ett värde som indikerar om denna precisionmodell är exakt. |
+| is_rounding | bool | r | Hämtar ett värde som indikerar om denna precisionmodell avrundar. |
+| significant_digits | int | r | Hämtar antalet signifikanta siffror i en precisionmodell om den avrundar. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [rounding(significant_digits)](#rounding_significant_digits_1) | Returnerar en avrundningsprecisionsmodell.<br/>            Enligt avrundningsprecisionsmodellen är endast ett begränsat antal siffror signifikanta. |
+| [rounding(significant_digits)](#rounding_significant_digits_1) | Returnerar en avrundningsprecisionmodell.<br/>            Enligt avrundningsprecisionmodell är endast ett begränsat antal siffror signifikanta. |
 
 
 ### Method: rounding(significant_digits)  [static] {#rounding_significant_digits_1}
@@ -33,7 +33,7 @@ url: /sv/python-net/aspose.gis/precisionmodel/
  rounding(significant_digits) 
 ```
 
-Returnerar en avrundningsprecisionsmodell.<br/>            Enligt avrundningsprecisionsmodellen är endast ett begränsat antal siffror signifikanta.
+Returnerar en avrundningsprecisionmodell.<br/>            Enligt avrundningsprecisionmodell är endast ett begränsat antal siffror signifikanta.
 
 **Parameters:**
 
@@ -45,6 +45,6 @@ Returnerar en avrundningsprecisionsmodell.<br/>            Enligt avrundningspre
 
 | Typ | Beskrivning |
 | :- | :- |
-| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Avrundningsprecisionsmodell. |
+| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Avrundningsprecisionmodell. |
 
 

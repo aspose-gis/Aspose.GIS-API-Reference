@@ -1,5 +1,5 @@
 ---
-title: "MapInfoException-klass"
+title: "MapInfoException Klass"
 type: docs
 weight: 190
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MapInfoException()](#MapInfoException__1) | Initierar en ny instans av MapInfoException-klassen |
-| [MapInfoException(message)](#MapInfoException_message_2) | Initierar en ny instans av MapInfoException-klassen |
+| [MapInfoException()](#MapInfoException__1) | Initialiserar en ny instans av MapInfoException-klassen |
+| [MapInfoException(message)](#MapInfoException_message_2) | Initialiserar en ny instans av MapInfoException-klassen |
 
 
 ### Constructor: MapInfoException() {#MapInfoException__1}
@@ -27,7 +27,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
  MapInfoException() 
 ```
 
-Initierar en ny instans av MapInfoException-klassen
+Initialiserar en ny instans av MapInfoException-klassen
 
 ### Constructor: MapInfoException(message) {#MapInfoException_message_2}
 
@@ -36,7 +36,7 @@ Initierar en ny instans av MapInfoException-klassen
  MapInfoException(message) 
 ```
 
-Initierar en ny instans av MapInfoException-klassen
+Initialiserar en ny instans av MapInfoException-klassen
 
 **Parameters:**
 

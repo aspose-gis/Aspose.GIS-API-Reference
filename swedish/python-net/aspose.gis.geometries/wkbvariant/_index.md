@@ -1,5 +1,5 @@
 ---
-title: "WkbVariant Enumeration"
+title: "WkbVariant uppräkning"
 type: docs
 weight: 350
 url: /sv/python-net/aspose.gis.geometries/wkbvariant/
@@ -14,8 +14,8 @@ Varianten av Well-Known Binary
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | EXTENDED_POST_GIS | Utökad Well-Known Binary-variant designad av PostGIS som exporterar Spatial Reference System-identifierare (EPSG-kod). |
-| ISO | Well-Known Binary i enlighet med ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" och<br/>            Simple Feature Access-specifikationen, version 1.2. |
+| ISO | Well-Known Binary i enlighet med ISO-standarden "SQL Multimedia and application packages - Part 3: Spatial" and<br/>            Simple Feature Access-specifikationen, version 1.2. |
 | SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Binary i enlighet med Simple Feature Access-specifikationen, version 1.1. |

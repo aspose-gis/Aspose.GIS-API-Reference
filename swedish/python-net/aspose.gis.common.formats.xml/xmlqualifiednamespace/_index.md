@@ -1,5 +1,5 @@
 ---
-title: "XmlQualifiedNamespace klass"
+title: "XmlQualifiedNamespace-klass"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
@@ -20,8 +20,8 @@ url: /sv/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| prefix | string | läs/skriv |  |
-| uri | string | läs/skriv |  |
+| prefix | string | r/w |  |
+| uri | string | r/w |  |
 
 
 ### Constructor: XmlQualifiedNamespace() {#XmlQualifiedNamespace__1}

@@ -1,5 +1,5 @@
 ---
-title: "GeometryGenerator-klass"
+title: "GeometryGenerator klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
@@ -18,12 +18,12 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GeometryGenerator()](#GeometryGenerator__1) | Initierar en ny instans av klassen GeometryGenerator |
+| [GeometryGenerator()](#GeometryGenerator__1) | Initierar en ny instans av GeometryGenerator-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Den [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över rendering av en geometri som den tillämpas på. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Anger en symboliserare att tillämpa på den modifierade geometrin.<br/>            Standard är <see langword="NullVectorSymbolizer" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Anger en symboliserare att tillämpa på den modifierade geometrin.<br/>            Standard är <see langword=\"NullVectorSymbolizer\" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}
@@ -33,5 +33,5 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
  GeometryGenerator() 
 ```
 
-Initierar en ny instans av klassen GeometryGenerator
+Initierar en ny instans av GeometryGenerator-klassen
 

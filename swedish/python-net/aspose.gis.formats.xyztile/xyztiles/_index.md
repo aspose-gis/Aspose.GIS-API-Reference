@@ -1,5 +1,5 @@
 ---
-title: "XyzTiles-klass"
+title: "XyzTiles klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.formats.xyztile/xyztiles/
@@ -24,8 +24,8 @@ url: /sv/python-net/aspose.gis.formats.xyztile/xyztiles/
 | :- | :- |
 | [get_tile(zoom, x, y)](#get_tile_zoom_x_y_1) | Laddar den angivna tile. |
 | [get_tile(zoom, x, y, tile_size)](#get_tile_zoom_x_y_tile_size_2) | Laddar den angivna tile. |
-| [get_tiles(zoom, extent)](#get_tiles_zoom_extent_3) | Laddar tiles enligt den rumsliga avgränsningsrutan och zoomnivån. |
-| [get_tiles(zoom, extent, tile_size)](#get_tiles_zoom_extent_tile_size_4) | Laddar tiles enligt den rumsliga avgränsningsrutan och zoomnivån. |
+| [get_tiles(zoom, extent)](#get_tiles_zoom_extent_3) | Laddar tiles efter den rumsliga avgränsningsrutan och zoomnivån. |
+| [get_tiles(zoom, extent, tile_size)](#get_tiles_zoom_extent_tile_size_4) | Laddar tiles efter den rumsliga avgränsningsrutan och zoomnivån. |
 
 
 ### Constructor: XyzTiles(connection) {#XyzTiles_connection_1}
@@ -41,7 +41,7 @@ Skapa en instans av [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztil
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | En anslutning som innehåller webb‑alternativ. |
+| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | En anslutning som innehåller webbalternativ. |
 
 ### Method: get_tile(zoom, x, y) {#get_tile_zoom_x_y_1}
 
@@ -56,15 +56,15 @@ Laddar den angivna tile.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile‑leverantörer har cirka 22 maximala zoomnivåer. |
-| x | int | En x‑kolumn i en tile. |
-| y | int | En y‑rad i en tile. |
+| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile-leverantörer har cirka 22 maximala zoomnivåer. |
+| x | int | En x-kolumn för en tile. |
+| y | int | En y-rad för en tile. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Webb‑tile. |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Webb-tile. |
 
 
 ### Method: get_tile(zoom, x, y, tile_size) {#get_tile_zoom_x_y_tile_size_2}
@@ -80,16 +80,16 @@ Laddar den angivna tile.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile‑leverantörer har cirka 22 maximala zoomnivåer. |
-| x | int | En x‑kolumn i en tile. |
-| y | int | En y‑rad i en tile. |
-| tile_size | int | Storlek på tiles, som standard är 256 (det är standard för tile‑storlek). |
+| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile-leverantörer har cirka 22 maximala zoomnivåer. |
+| x | int | En x-kolumn för en tile. |
+| y | int | En y-rad för en tile. |
+| tile_size | int | Storlek på tiles, som standard är 256 (det är standard för tile-storlek). |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Webb‑tile. |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Webb-tile. |
 
 
 ### Method: get_tiles(zoom, extent) {#get_tiles_zoom_extent_3}
@@ -99,20 +99,20 @@ Laddar den angivna tile.
  get_tiles(zoom, extent) 
 ```
 
-Laddar tiles enligt den rumsliga avgränsningsrutan och zoomnivån.
+Laddar tiles efter den rumsliga avgränsningsrutan och zoomnivån.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile‑leverantörer har cirka 22 maximala zoomnivåer. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Avgränsningsrutan för att ladda tiles. Wgs84‑referensen kommer att användas om den saknas. |
+| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile-leverantörer har cirka 22 maximala zoomnivåer. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Avgränsningsrutan för att ladda tiles. Wgs84 rumslig referens kommer att användas om den saknas. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Webbplattorna. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Webb-tiles. |
 
 
 ### Method: get_tiles(zoom, extent, tile_size) {#get_tiles_zoom_extent_tile_size_4}
@@ -122,20 +122,20 @@ Laddar tiles enligt den rumsliga avgränsningsrutan och zoomnivån.
  get_tiles(zoom, extent, tile_size) 
 ```
 
-Laddar tiles enligt den rumsliga avgränsningsrutan och zoomnivån.
+Laddar tiles efter den rumsliga avgränsningsrutan och zoomnivån.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile‑leverantörer har cirka 22 maximala zoomnivåer. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Avgränsningsrutan för att ladda tiles. Wgs84‑referensen kommer att användas om den saknas. |
-| tile_size | int | Storlek på tiles, som standard är 256 (det är standard för tile‑storlek). |
+| zoom | int | Zoomnivån för att ladda tiles. Den högsta zoomnivån är 0. De flesta tile-leverantörer har cirka 22 maximala zoomnivåer. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Avgränsningsrutan för att ladda tiles. Wgs84 rumslig referens kommer att användas om den saknas. |
+| tile_size | int | Storlek på tiles, som standard är 256 (det är standard för tile-storlek). |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Webbplattorna. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Webb-tiles. |
 
 

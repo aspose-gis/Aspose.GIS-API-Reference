@@ -1,5 +1,5 @@
 ---
-title: "PenStyle enumeration"
+title: "PenStyle-uppräkning"
 type: docs
 weight: 240
 url: /sv/python-net/aspose.gis.painting/penstyle/
@@ -14,12 +14,12 @@ url: /sv/python-net/aspose.gis.painting/penstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| CUSTOM |  |
-| DASH |  |
-| DASH_DOT |  |
-| DASH_DOT_DOT |  |
-| DOT |  |
+| ANPASSAD |  |
+| STRECK |  |
+| STRECK_PUNKT |  |
+| STRECK_PUNKT_PUNKT |  |
+| PUNKT |  |
 | INGEN |  |
-| SOLID |  |
+| FAST |  |

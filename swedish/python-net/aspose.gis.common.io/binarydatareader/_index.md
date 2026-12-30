@@ -215,7 +215,7 @@ url: /sv/python-net/aspose.gis.common.io/binarydatareader/
 
 | Typ | Beskrivning |
 | :- | :- |
-| flyttal |  |
+| float |  |
 
 
 ### Method: read_u_int16() {#read_u_int16__11}

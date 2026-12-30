@@ -1,5 +1,5 @@
 ---
-title: "StrokeTemplates klass"
+title: "StrokeTemplates Klass"
 type: docs
 weight: 140
 url: /sv/python-net/aspose.gis.painting/stroketemplates/
@@ -20,10 +20,10 @@ url: /sv/python-net/aspose.gis.painting/stroketemplates/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| DASH_DOT_DOT_MULTIPLIERS [static] | double | r |  |
-| DASH_DOT_MULTIPLIERS [static] | double | r |  |
-| DASH_MULTIPLIERS [static] | double | r |  |
-| DOT_MULTIPLIERS [static] | double | r |  |
+| DASH_DOT_DOT_MULTIPLIERS [statisk] | double | r |  |
+| DASH_DOT_MULTIPLIERS [statisk] | double | r |  |
+| DASH_MULTIPLIERS [statisk] | double | r |  |
+| DOT_MULTIPLIERS [statisk] | double | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -53,7 +53,7 @@ Initierar en ny instans av StrokeTemplates-klassen
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | multiplikatorer | double |  |
-| mönster | flyttal |  |
+| mönster | float |  |
 
 **Returns**
 

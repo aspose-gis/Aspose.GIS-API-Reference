@@ -12,4 +12,4 @@ url: /sv/python-net/aspose.gis.formats.gpx/
 | **Klass** | **Beskrivning** |
 | :- | :- |
 | [GpxDriver](/psd/python-net/aspose.gis.formats.gpx/gpxdriver/) | En drivrutin för GPX-formatet. |
-| [GpxOptions](/psd/python-net/aspose.gis.formats.gpx/gpxoptions/) | Drivrutinsspecifika alternativ för GPX-format. |
+| [GpxOptions](/psd/python-net/aspose.gis.formats.gpx/gpxoptions/) | Drivrutinsspecifika alternativ för GPX-formatet. |

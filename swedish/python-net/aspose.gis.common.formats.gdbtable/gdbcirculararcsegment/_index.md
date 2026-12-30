@@ -18,19 +18,19 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | Initierar en ny instans av klassen GdbCircularArcSegment |
+| [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | Initierar en ny instans av GdbCircularArcSegment klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| coordinate_is_interior | bool | läs/skriv |  |
-| is_counter_clockwise | bool | läs/skriv |  |
-| is_empty | bool | läs/skriv |  |
-| is_line | bool | läs/skriv |  |
-| is_minor | bool | läs/skriv |  |
-| is_point | bool | läs/skriv |  |
+| coordinate_is_interior | bool | r/w |  |
+| is_counter_clockwise | bool | r/w |  |
+| is_empty | bool | r/w |  |
+| is_line | bool | r/w |  |
+| is_minor | bool | r/w |  |
+| is_point | bool | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | int | läs/skriv |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbCircularArcSegment() {#GdbCircularArcSegment__1}
@@ -40,5 +40,5 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
  GdbCircularArcSegment() 
 ```
 
-Initierar en ny instans av klassen GdbCircularArcSegment
+Initierar en ny instans av GdbCircularArcSegment klass
 

@@ -1,5 +1,5 @@
 ---
-title: "BmpWDriver Klass"
+title: "BmpWDriver-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.bmpw/bmpwdriver/

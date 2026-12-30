@@ -16,6 +16,6 @@ url: /sv/python-net/aspose.gis.projections/
 | [ProjectionException](/psd/python-net/aspose.gis.projections/projectionexception/) |  |
 | [ProjectionParameters](/psd/python-net/aspose.gis.projections/projectionparameters/) |  |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [ProjectionMethodIdentifier](/psd/python-net/aspose.gis.projections/projectionmethodidentifier/) |  |

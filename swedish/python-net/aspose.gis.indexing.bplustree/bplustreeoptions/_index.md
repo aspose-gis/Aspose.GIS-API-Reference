@@ -16,13 +16,13 @@ url: /sv/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [BPlusTreeOptions()](#BPlusTreeOptions__1) | Initierar en ny instans av BPlusTreeOptions-klassen |
+| [BPlusTreeOptions()](#BPlusTreeOptions__1) | Initierar en ny instans av klassen BPlusTreeOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| cache_size | int | läs/skriv |  |
-| dirty_nodes_capacity | int | läs/skriv |  |
-| max_values_per_node | int | läs/skriv |  |
+| cache_size | int | r/w |  |
+| dirty_nodes_capacity | int | r/w |  |
+| max_values_per_node | int | r/w |  |
 
 
 ### Constructor: BPlusTreeOptions() {#BPlusTreeOptions__1}
@@ -32,5 +32,5 @@ url: /sv/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
  BPlusTreeOptions() 
 ```
 
-Initierar en ny instans av BPlusTreeOptions-klassen
+Initierar en ny instans av klassen BPlusTreeOptions
 

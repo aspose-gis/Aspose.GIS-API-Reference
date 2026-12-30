@@ -1,5 +1,5 @@
 ---
-title: "PainterPen klass"
+title: "PainterPen-klass"
 type: docs
 weight: 80
 url: /sv/python-net/aspose.gis.painting/painterpen/
@@ -29,7 +29,7 @@ url: /sv/python-net/aspose.gis.painting/painterpen/
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r |    |
 | no_pen [static] | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r |    |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) | r |    |
-| bredd | double | r |  |
+| width | double | r |  |
 
 
 ### Constructor: PainterPen() {#PainterPen__1}
@@ -55,7 +55,7 @@ Initierar en ny instans av PainterPen-klassen
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | färg | System.Drawing.Color |  |
-| bredd | double |  |
+| width | double |  |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) |  |
 

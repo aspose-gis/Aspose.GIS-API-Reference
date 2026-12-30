@@ -1,5 +1,5 @@
 ---
-title: "BrushStyle enumeration"
+title: "BrushStyle Enumeration"
 type: docs
 weight: 210
 url: /sv/python-net/aspose.gis.painting/brushstyle/
@@ -14,7 +14,7 @@ url: /sv/python-net/aspose.gis.painting/brushstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BACKWARD_DIAGONAL_HATCH |  |
 | CROSS_HATCH |  |
@@ -22,5 +22,5 @@ url: /sv/python-net/aspose.gis.painting/brushstyle/
 | FORWARD_DIAGONAL_HATCH |  |
 | HORIZONTAL_HATCH |  |
 | INGEN |  |
-| SOLID |  |
+| FAST |  |
 | VERTICAL_HATCH |  |

@@ -18,8 +18,8 @@ url: /sv/python-net/aspose.gis.imagemetadata/imagedata/
 | :- | :- | :- | :- |
 | artist | string | r | EXIF-taggen Artist |
 | beskrivning | string | r | EXIF-taggen ImageDescription |
-| geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | EXIF-taggar GPSLatitude, GPSLongitude |
-| image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | EXIF-taggar ImageWidth och ImageHeight |
+| geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | EXIF-taggarna GPSLatitude, GPSLongitude |
+| image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | EXIF-taggarna ImageWidth och ImageHeight |
 | modify_date | datetime | r | EXIF-taggen ModifyDate (DataTime) |
 
 

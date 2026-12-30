@@ -24,7 +24,7 @@ url: /sv/python-net/aspose.gis.common.formats.dbase/dbasefield/
 | decimaler | int | r |  |
 | längd | int | r |  |
 | namn | string | r |  |
-| förskjutning | int | r |  |
+| offset | int | r |  |
 | typ | char | r |  |
 
 
@@ -54,5 +54,5 @@ Initierar en ny instans av DBaseField-klassen
 | typ | char |  |
 | längd | int |  |
 | decimaler | int |  |
-| förskjutning | int |  |
+| offset | int |  |
 

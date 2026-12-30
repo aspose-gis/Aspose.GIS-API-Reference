@@ -1,5 +1,5 @@
 ---
-title: "Datum klass"
+title: "Datum-klass"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/datum/
@@ -20,17 +20,17 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/datum/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| ellipsoid_id | byte | läs/skriv |  |
-| has_datum_parameters | bool | läs/skriv |  |
-| id | short | läs/skriv |  |
-| prime_meridian | double | läs/skriv |  |
-| rotation_x | double | läs/skriv |  |
-| rotation_y | double | läs/skriv |  |
-| rotation_z | double | läs/skriv |  |
-| skala | double | läs/skriv |  |
-| shift_x | double | läs/skriv |  |
-| shift_y | double | läs/skriv |  |
-| shift_z | double | läs/skriv |  |
+| ellipsoid_id | byte | r/w |  |
+| has_datum_parameters | bool | r/w |  |
+| id | short | r/w |  |
+| prime_meridian | double | r/w |  |
+| rotation_x | double | r/w |  |
+| rotation_y | double | r/w |  |
+| rotation_z | double | r/w |  |
+| skala | double | r/w |  |
+| shift_x | double | r/w |  |
+| shift_y | double | r/w |  |
+| shift_z | double | r/w |  |
 
 
 ### Constructor: Datum() {#Datum__1}

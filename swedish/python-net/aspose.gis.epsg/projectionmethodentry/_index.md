@@ -1,5 +1,5 @@
 ---
-title: "ProjectionMethodEntry Klass"
+title: "ProjectionMethodEntry klass"
 type: docs
 weight: 90
 url: /sv/python-net/aspose.gis.epsg/projectionmethodentry/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis.epsg/projectionmethodentry/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | Initierar en ny instans av ProjectionMethodEntry-klass |
-| [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | Initierar en ny instans av ProjectionMethodEntry-klass |
+| [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | Initierar en ny instans av klassen ProjectionMethodEntry |
+| [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | Initierar en ny instans av klassen ProjectionMethodEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /sv/python-net/aspose.gis.epsg/projectionmethodentry/
  ProjectionMethodEntry() 
 ```
 
-Initierar en ny instans av ProjectionMethodEntry-klass
+Initierar en ny instans av klassen ProjectionMethodEntry
 
 ### Constructor: ProjectionMethodEntry(name) {#ProjectionMethodEntry_name_2}
 
@@ -44,7 +44,7 @@ Initierar en ny instans av ProjectionMethodEntry-klass
  ProjectionMethodEntry(name) 
 ```
 
-Initierar en ny instans av ProjectionMethodEntry-klass
+Initierar en ny instans av klassen ProjectionMethodEntry
 
 **Parameters:**
 

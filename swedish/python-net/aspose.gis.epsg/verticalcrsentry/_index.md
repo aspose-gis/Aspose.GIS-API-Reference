@@ -1,5 +1,5 @@
 ---
-title: "VerticalCrsEntry Klass"
+title: "VerticalCrsEntry klass"
 type: docs
 weight: 130
 url: /sv/python-net/aspose.gis.epsg/verticalcrsentry/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.epsg/verticalcrsentry/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [VerticalCrsEntry()](#VerticalCrsEntry__1) | Initierar en ny instans av VerticalCrsEntry-klass |
+| [VerticalCrsEntry()](#VerticalCrsEntry__1) | Initierar en ny instans av klassen VerticalCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /sv/python-net/aspose.gis.epsg/verticalcrsentry/
  VerticalCrsEntry() 
 ```
 
-Initierar en ny instans av VerticalCrsEntry-klass
+Initierar en ny instans av klassen VerticalCrsEntry
 
 ### Method: create(name, unit_code, datum_code, up)  [static] {#create_name_unit_code_datum_code_up_1}
 

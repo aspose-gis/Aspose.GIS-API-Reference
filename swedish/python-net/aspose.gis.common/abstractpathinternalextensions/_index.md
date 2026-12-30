@@ -1,5 +1,5 @@
 ---
-title: "AbstractPathInternalExtensions-klass"
+title: "AbstractPathInternalExtensions klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.common/abstractpathinternalextensions/

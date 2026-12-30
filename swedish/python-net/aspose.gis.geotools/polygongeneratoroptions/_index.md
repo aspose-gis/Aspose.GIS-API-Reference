@@ -1,5 +1,5 @@
 ---
-title: "Klassen PolygonGeneratorOptions"
+title: "PolygonGeneratorOptions klass"
 type: docs
 weight: 150
 url: /sv/python-net/aspose.gis.geotools/polygongeneratoroptions/
@@ -20,11 +20,11 @@ url: /sv/python-net/aspose.gis.geotools/polygongeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| antal | int | läs/skriv | Antal polygoner att skapa. |
-| maximum_polygon_points | int | läs/skriv | Den maximala längden på den genererade polygonen. |
-| minimum_polygon_points | int | läs/skriv | Den minsta längden på den genererade polygonen. |
+| antal | int | r/w | Antal polygoner att skapa. |
+| maximum_polygon_points | int | r/w | Den maximala längden på den genererade polygonen. |
+| minimum_polygon_points | int | r/w | Den minsta längden på den genererade polygonen. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Placeringstillstånd i genererade celler. |
-| seed | int | läs/skriv | Ett tal som används för att beräkna frövärdet för en sekvens av pseudo‑slumpmässiga tal. |
+| seed | int | r/w | Ett tal som används för att beräkna seed‑värdet för en sekvens av pseudo‑slumpmässiga tal. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

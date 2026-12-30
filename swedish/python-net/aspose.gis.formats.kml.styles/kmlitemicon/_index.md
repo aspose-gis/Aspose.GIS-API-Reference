@@ -20,9 +20,9 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| href | string | läs/skriv | Anger resursplatsen som en URL.<br/>            Standardvärde är <see langword="null" /> betyder att href saknas. |
-| state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Anger det aktuella tillståndet för NetworkLink eller mapp.<br/>            Standardvärde är [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
-| sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Anger det ytterligare tillståndet för NetworkLink eller mapp.<br/>            Standardvärde är [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
+| href | string | r/w | Anger resursens plats som en URL.<br/>            Standardvärdet är <see langword=\"null\" /> betyder att href är ingen. |
+| state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Anger det aktuella tillståndet för NetworkLink eller mapp.<br/>            Standardvärdet är [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
+| sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Anger det ytterligare tillståndet för NetworkLink eller mapp.<br/>            Standardvärdet är [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 
 
 ### Constructor: KmlItemIcon() {#KmlItemIcon__1}

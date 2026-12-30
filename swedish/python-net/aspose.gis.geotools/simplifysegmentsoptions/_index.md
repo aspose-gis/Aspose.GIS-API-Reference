@@ -1,5 +1,5 @@
 ---
-title: "SimplifySegmentsOptions Klass"
+title: "SimplifySegmentsOptions klass"
 type: docs
 weight: 160
 url: /sv/python-net/aspose.gis.geotools/simplifysegmentsoptions/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| avstånd | double | läs/skriv | Parameter för kontroll är punkt nära linjesegmentet. Standardvärdet är 0. |
+| avstånd | double | r/w | Parameter för att kontrollera om en punkt är nära en linjesegment. Standardvärdet är 0. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -65,6 +65,6 @@ Skapa en kopia av objektet.
 
 | Typ | Beskrivning |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Alternativklonen. |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Klonen av alternativen. |
 
 

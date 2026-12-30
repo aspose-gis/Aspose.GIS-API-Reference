@@ -1,5 +1,5 @@
 ---
-title: "Region-klass"
+title: "Region klass"
 type: docs
 weight: 120
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
@@ -22,11 +22,11 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| pensel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | läs/skriv |  |
-| centrum | Nullable<Coordinate> | läs/skriv |  |
+| pensel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
+| centrum | Nullable<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | läs/skriv |  |
-| polygoner | System.Collections.Generic.List<Polygon> | läs/skriv |  |
+| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| polygoner | System.Collections.Generic.List<Polygon> | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

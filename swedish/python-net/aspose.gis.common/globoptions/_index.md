@@ -20,10 +20,10 @@ url: /sv/python-net/aspose.gis.common/globoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| escape_char | char | läs/skriv |  |
-| match_case | bool | läs/skriv |  |
-| single_char | char | läs/skriv |  |
-| wild_card | char | läs/skriv |  |
+| escape_char | char | r/w |  |
+| match_case | bool | r/w |  |
+| single_char | char | r/w |  |
+| wild_card | char | r/w |  |
 
 
 ### Constructor: GlobOptions() {#GlobOptions__1}

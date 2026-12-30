@@ -1,5 +1,5 @@
 ---
-title: "Punkt Class"
+title: "Point-klass"
 type: docs
 weight: 80
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
@@ -18,14 +18,14 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [Point()](#Point__1) | Initierar en ny instans av Punkt-klassen |
+| [Point()](#Point__1) | Initierar en ny instans av Point-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| symbol | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | läs/skriv |  |
-| symbol_id | byte | läs/skriv |  |
+| symbol | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | r/w |  |
+| symbol_id | byte | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -39,7 +39,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
  Point() 
 ```
 
-Initierar en ny instans av Punkt-klassen
+Initierar en ny instans av Point-klassen
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

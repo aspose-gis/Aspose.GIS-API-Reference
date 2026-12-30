@@ -16,16 +16,16 @@ url: /sv/python-net/aspose.gis.labeling.line/lineplacercontext/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [LinePlacerContext()](#LinePlacerContext__1) | Initierar en ny instans av LinePlacerContext-klassen |
+| [LinePlacerContext()](#LinePlacerContext__1) | Initierar en ny instans av klassen LinePlacerContext |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| candidates_limit | double | läs/skriv |  |
-| label_height | double | läs/skriv |  |
-| label_width | double | läs/skriv |  |
-| line_offset | double | läs/skriv |  |
-| max_angle_inside | double | läs/skriv |  |
-| max_angle_outside | double | läs/skriv |  |
+| candidates_limit | double | r/w |  |
+| label_height | double | r/w |  |
+| label_width | double | r/w |  |
+| line_offset | double | r/w |  |
+| max_angle_inside | double | r/w |  |
+| max_angle_outside | double | r/w |  |
 
 
 ### Constructor: LinePlacerContext() {#LinePlacerContext__1}
@@ -35,5 +35,5 @@ url: /sv/python-net/aspose.gis.labeling.line/lineplacercontext/
  LinePlacerContext() 
 ```
 
-Initierar en ny instans av LinePlacerContext-klassen
+Initierar en ny instans av klassen LinePlacerContext
 

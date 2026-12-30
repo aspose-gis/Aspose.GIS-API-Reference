@@ -1,5 +1,5 @@
 ---
-title: "CompoundCrsEntry Klass"
+title: "CompoundCrsEntry klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.epsg/compoundcrsentry/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.epsg/compoundcrsentry/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [CompoundCrsEntry()](#CompoundCrsEntry__1) | Initierar en ny instans av CompoundCrsEntry-klass |
+| [CompoundCrsEntry()](#CompoundCrsEntry__1) | Initierar en ny instans av klassen CompoundCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /sv/python-net/aspose.gis.epsg/compoundcrsentry/
  CompoundCrsEntry() 
 ```
 
-Initierar en ny instans av CompoundCrsEntry-klass
+Initierar en ny instans av klassen CompoundCrsEntry
 
 ### Method: create(name, horizontal_crs_code, vertical_crs_code)  [static] {#create_name_horizontal_crs_code_vertical_crs_code_1}
 

@@ -1,5 +1,5 @@
 ---
-title: "MultiBandColor-klass"
+title: "MultiBandColor klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.rendering.colorizers/multibandcolor/
@@ -18,15 +18,15 @@ url: /sv/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | Initierar en ny instans av [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) klassen. |
+| [MultiBandColor()](#MultiBandColor__1) | Initierar en ny instans av [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) klass. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger alfakomponenten för vår raster. |
-| blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger den blå komponenten för vår raster. |
-| green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger den gröna komponenten för vår raster. |
+| alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger alfakomponenten för vårt raster. |
+| blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger den blå komponenten för vårt raster. |
+| green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger den gröna komponenten för vårt raster. |
 | null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Den [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) ritar ingenting och hoppar effektivt över rendering av celler som den tillämpas på. |
-| red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger den röda komponenten för vår raster. |
+| red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Anger den röda komponenten för vårt raster. |
 
 
 ### Constructor: MultiBandColor() {#MultiBandColor__1}
@@ -36,5 +36,5 @@ url: /sv/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-Initierar en ny instans av [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) klassen.
+Initierar en ny instans av [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) klass.
 

@@ -1,5 +1,5 @@
 ---
-title: "QixTreeOptions klass"
+title: "QixTreeOptions-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
@@ -20,7 +20,7 @@ url: /sv/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| cache_size | int | läs/skriv |  |
+| cache_size | int | r/w |  |
 
 
 ### Constructor: QixTreeOptions() {#QixTreeOptions__1}

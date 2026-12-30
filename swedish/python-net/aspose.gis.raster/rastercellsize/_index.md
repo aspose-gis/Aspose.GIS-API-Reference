@@ -23,11 +23,11 @@ url: /sv/python-net/aspose.gis.raster/rastercellsize/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | höjd | double | r | Beräkna pixelhöjden. |
-| scale_x | double | läs/skriv | Hämtar eller anger x-komponenten av pixelbredden (x-skala). |
-| scale_y | double | läs/skriv | Hämtar eller anger y-komponenten av pixelhöjden (y-skala), vanligtvis negativ. |
-| skew_x | double | läs/skriv | Hämtar eller anger x-komponenten av pixelhöjden (x-skev). |
-| skew_y | double | läs/skriv | Hämtar eller anger y-komponenten av pixelbredden (y-skev). |
-| bredd | double | r | Beräkna pixelbredden. |
+| scale_x | double | r/w | Hämtar eller anger x-komponenten av pixelbredden (x-skala). |
+| scale_y | double | r/w | Hämtar eller anger y-komponenten av pixelhöjden (y-skala), vanligtvis negativ. |
+| skew_x | double | r/w | Hämtar eller anger x-komponenten av pixelhöjden (x-skevning). |
+| skew_y | double | r/w | Hämtar eller anger y-komponenten av pixelbredden (y-skevning). |
+| width | double | r | Beräkna pixelbredden. |
 
 
 ### Constructor: RasterCellSize() {#RasterCellSize__1}

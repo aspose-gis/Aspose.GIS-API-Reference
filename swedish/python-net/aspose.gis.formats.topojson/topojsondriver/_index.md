@@ -1,5 +1,5 @@
 ---
-title: "TopoJsonDriver-klass"
+title: "TopoJsonDriver klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.topojson/topojsondriver/
@@ -52,7 +52,7 @@ url: /sv/python-net/aspose.gis.formats.topojson/topojsondriver/
 | [open_layer(path, options)](#open_layer_path_options_25) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_26) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_27) | Öppnar ett lager för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_28) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_28) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -678,7 +678,7 @@ Skapar lagret och öppnar det för tillägg.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 

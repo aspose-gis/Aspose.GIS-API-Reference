@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLineSegment Klass"
+title: "MeasuredLineSegment klass"
 type: docs
 weight: 70
 url: /sv/python-net/aspose.gis.labeling.line/measuredlinesegment/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.labeling.line/measuredlinesegment/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Initierar en ny instans av MeasuredLineSegment klass |
+| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Initierar en ny instans av MeasuredLineSegment-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /sv/python-net/aspose.gis.labeling.line/measuredlinesegment/
  MeasuredLineSegment(measured_line, start_index, end_index) 
 ```
 
-Initierar en ny instans av MeasuredLineSegment klass
+Initierar en ny instans av MeasuredLineSegment-klassen
 
 **Parameters:**
 

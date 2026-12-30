@@ -1,5 +1,5 @@
 ---
-title: "Size-klass"
+title: "Size klass"
 type: docs
 weight: 860
 url: /sv/python-net/aspose.gis.common/size/
@@ -22,7 +22,7 @@ url: /sv/python-net/aspose.gis.common/size/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | höjd | double | r |  |
-| bredd | double | r |  |
+| width | double | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -51,7 +51,7 @@ Initierar en ny instans av Size-klassen
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| bredd | double |  |
+| width | double |  |
 | höjd | double |  |
 
 ### Method: to_coordinate() {#to_coordinate__1}

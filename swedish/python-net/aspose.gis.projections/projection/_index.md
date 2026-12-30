@@ -1,5 +1,5 @@
 ---
-title: "Projection Klass"
+title: "Projection-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.projections/projection/
@@ -57,8 +57,8 @@ url: /sv/python-net/aspose.gis.projections/projection/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| easting | double |  |
-| northing | double |  |
+| östkoordinat | double |  |
+| nordkoordinat | double |  |
 | longitud | float[] |  |
 | latitud | float[] |  |
 
@@ -84,8 +84,8 @@ url: /sv/python-net/aspose.gis.projections/projection/
 | :- | :- | :- |
 | longitud | double |  |
 | latitud | double |  |
-| easting | float[] |  |
-| northing | float[] |  |
+| östkoordinat | float[] |  |
+| nordkoordinat | float[] |  |
 
 **Returns**
 

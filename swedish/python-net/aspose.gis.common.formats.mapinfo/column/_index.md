@@ -1,5 +1,5 @@
 ---
-title: "Column-klass"
+title: "Column Klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/column/
@@ -16,14 +16,14 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/column/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [Column()](#Column__1) | Initierar en ny instans av Column-klassen |
+| [Column()](#Column__1) | Initialiserar en ny instans av Column-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
-| namn | string | läs/skriv |  |
-| precision | int | läs/skriv |  |
-| bredd | int | läs/skriv |  |
+| namn | string | r/w |  |
+| precision | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/column/
  Column() 
 ```
 
-Initierar en ny instans av Column-klassen
+Initialiserar en ny instans av Column-klassen
 
 ### Method: get_type(type_name)  [static] {#get_type_type_name_1}
 

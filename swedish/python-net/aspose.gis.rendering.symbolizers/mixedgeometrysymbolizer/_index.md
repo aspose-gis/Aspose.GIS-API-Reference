@@ -1,5 +1,5 @@
 ---
-title: "MixedGeometrySymbolizer-klass"
+title: "MixedGeometrySymbolizer klass"
 type: docs
 weight: 60
 url: /sv/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/

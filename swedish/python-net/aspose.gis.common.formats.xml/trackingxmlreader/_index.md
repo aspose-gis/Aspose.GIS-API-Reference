@@ -1,5 +1,5 @@
 ---
-title: "TrackingXmlReader klass"
+title: "TrackingXmlReader-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.common.formats.xml/trackingxmlreader/

@@ -18,7 +18,7 @@ url: /sv/python-net/aspose.gis.labeling.line/compoundlabelposition/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | Initierar en ny instans av CompoundLabelPosition-klass |
+| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | Initierar en ny instans av CompoundLabelPosition-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /sv/python-net/aspose.gis.labeling.line/compoundlabelposition/
  CompoundLabelPosition(parts, cost) 
 ```
 
-Initierar en ny instans av CompoundLabelPosition-klass
+Initierar en ny instans av CompoundLabelPosition-klassen
 
 **Parameters:**
 

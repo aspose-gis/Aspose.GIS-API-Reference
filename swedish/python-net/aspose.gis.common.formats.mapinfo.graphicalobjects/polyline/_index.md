@@ -1,5 +1,5 @@
 ---
-title: "Polyline klass"
+title: "Polyline-klass"
 type: docs
 weight: 100
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
@@ -23,9 +23,9 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| linjer | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | läs/skriv |  |
-| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | läs/skriv |  |
-| mjuk | bool | läs/skriv |  |
+| linjer | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| jämn | bool | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

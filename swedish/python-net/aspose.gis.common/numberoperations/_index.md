@@ -45,7 +45,7 @@ url: /sv/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double |  |
+| värde | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -113,7 +113,7 @@ url: /sv/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| en | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -137,7 +137,7 @@ url: /sv/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| en | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -161,7 +161,7 @@ url: /sv/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| en | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -207,7 +207,7 @@ url: /sv/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| en | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -231,7 +231,7 @@ url: /sv/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| en | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 

@@ -1,5 +1,5 @@
 ---
-title: "MapLayerOptions klass"
+title: "MapLayerOptions-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
@@ -20,10 +20,10 @@ url: /sv/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Märkning av funktionerna. Standardvärde är null. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Märkning av funktionerna. Standardvärdet är null. |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Vektorlager. |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Anger ett värde för ett lager rumslig referens. |
-| symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Vektor symboliserare. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Anger ett värde för ett lagers rumsliga referens. |
+| symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Vektor‑symboliserare. |
 
 
 ### Constructor: MapLayerOptions() {#MapLayerOptions__1}

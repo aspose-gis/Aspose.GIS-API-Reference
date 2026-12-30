@@ -20,12 +20,12 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| center_x | int | läs/skriv |  |
-| center_y | int | läs/skriv |  |
-| first_coordinate_block | int | läs/skriv |  |
-| identifierare | short | läs/skriv |  |
-| last_coordinate_block | int | läs/skriv |  |
-| used_bytes_count | short | läs/skriv |  |
+| center_x | int | r/w |  |
+| center_y | int | r/w |  |
+| first_coordinate_block | int | r/w |  |
+| identifierare | short | r/w |  |
+| last_coordinate_block | int | r/w |  |
+| used_bytes_count | short | r/w |  |
 
 
 ### Constructor: MapObjectsHeader() {#MapObjectsHeader__1}

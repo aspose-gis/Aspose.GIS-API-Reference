@@ -1,5 +1,5 @@
 ---
-title: "GisException-klass"
+title: "GisException klass"
 type: docs
 weight: 1380
 url: /sv/python-net/aspose.gis/gisexception/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis/gisexception/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [GisException()](#GisException__1) | Initierar en ny instans av klassen [GisException](/psd/python-net/aspose.gis/gisexception/). |
-| [GisException(message)](#GisException_message_2) | Initierar en ny instans av klassen [GisException](/psd/python-net/aspose.gis/gisexception/). |
+| [GisException()](#GisException__1) | Initierar en ny instans av [GisException](/psd/python-net/aspose.gis/gisexception/) klassen. |
+| [GisException(message)](#GisException_message_2) | Initierar en ny instans av [GisException](/psd/python-net/aspose.gis/gisexception/) klassen. |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /sv/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-Initierar en ny instans av klassen [GisException](/psd/python-net/aspose.gis/gisexception/).
+Initierar en ny instans av [GisException](/psd/python-net/aspose.gis/gisexception/) klassen.
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,7 +36,7 @@ Initierar en ny instans av klassen [GisException](/psd/python-net/aspose.gis/gis
  GisException(message) 
 ```
 
-Initierar en ny instans av klassen [GisException](/psd/python-net/aspose.gis/gisexception/).
+Initierar en ny instans av [GisException](/psd/python-net/aspose.gis/gisexception/) klassen.
 
 **Parameters:**
 

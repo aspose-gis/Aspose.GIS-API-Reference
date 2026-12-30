@@ -1,5 +1,5 @@
 ---
-title: "Label-klass"
+title: "Label klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.labeling/label/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.labeling/label/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| prioritet | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
 | text | string | r |  |
 
@@ -41,6 +41,6 @@ Initierar en ny instans av Label-klassen
 | :- | :- | :- |
 | text | string |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
-| positions | System.Collections.Generic.List<LabelPosition> |  |
-| prioritet | int |  |
+| positioner | System.Collections.Generic.List<LabelPosition> |  |
+| priority | int |  |
 

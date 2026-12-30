@@ -22,7 +22,7 @@ url: /sv/python-net/aspose.gis.epsg/projectionparametervalueentry/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| value | double | r |  |
+| värde | double | r |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -52,7 +52,7 @@ Initierar en ny instans av ProjectionParameterValueEntry-klassen
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| värde | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ Initierar en ny instans av ProjectionParameterValueEntry-klassen
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| värde | double |  |
 
 **Returns**
 

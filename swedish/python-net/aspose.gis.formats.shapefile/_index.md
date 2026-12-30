@@ -11,5 +11,5 @@ url: /sv/python-net/aspose.gis.formats.shapefile/
 ## **Classes**
 | **Klass** | **Beskrivning** |
 | :- | :- |
-| [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | En drivrutin för Shapefile‑formatet. |
-| [ShapefileOptions](/psd/python-net/aspose.gis.formats.shapefile/shapefileoptions/) | Drivrutinsspecifika alternativ för Shapefile‑format.<br/>            För närvarande tillhandahåller drivrutinen inga anpassningsbara alternativ. |
+| [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | En drivrutin för Shapefile-formatet. |
+| [ShapefileOptions](/psd/python-net/aspose.gis.formats.shapefile/shapefileoptions/) | Drivrutinsspecifika alternativ för Shapefile-format.<br/>            För närvarande erbjuder drivrutinen inga anpassningsbara alternativ. |

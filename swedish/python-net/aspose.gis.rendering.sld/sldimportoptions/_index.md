@@ -1,5 +1,5 @@
 ---
-title: "SldImportOptions klass"
+title: "SldImportOptions-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.rendering.sld/sldimportoptions/
@@ -16,11 +16,11 @@ url: /sv/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [SldImportOptions()](#SldImportOptions__1) | Initierar en ny instans av SldImportOptions-klassen |
+| [SldImportOptions()](#SldImportOptions__1) | Initierar en ny instans av SldImportOptions-klass |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | läs/skriv | Bestämmer om Aspose.GIS får ladda resurser från Internet.<br/>            Om den är satt till <see langword=\"false\" />, kommer scheman med absoluta URI:er som inte börjar med 'file://' inte att laddas.<br/>            Standard är <see langword=\"false\" />. |
+| load_internet_resources | bool | r/w | Bestämmer om Aspose.GIS får ladda källor från Internet.<br/>            Om den är satt till <see langword=\"false\" />, kommer scheman med absoluta URI:er som inte börjar med 'file://' inte att laddas.<br/>            Standard är <see langword=\"false\" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}
@@ -30,5 +30,5 @@ url: /sv/python-net/aspose.gis.rendering.sld/sldimportoptions/
  SldImportOptions() 
 ```
 
-Initierar en ny instans av SldImportOptions-klassen
+Initierar en ny instans av SldImportOptions-klass
 

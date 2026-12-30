@@ -17,22 +17,22 @@ url: /sv/python-net/aspose.gis/featuressequence/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Hämtar samlingen av anpassade attribut för funktioner i denna [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Hämtar det rumsliga referenssystemet för den här funktionssekvensen. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Hämtar det rumsliga referenssystemet för denna sekvens av funktioner. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [get_extent()](#get_extent__1) | Hämtar ett rumsligt omfång för detta lager. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Sparar objektssekvensen till lagret. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Sparar objektssekvensen till lagret. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Sparar objektssekvensen till lagret. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Sparar objektssekvensen till lagret. |
-| [split_to()](#split_to__6) | Dela upp objekt efter geometrityp. |
-| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Väljer objekt med attributvärde lika med det angivna värdet. |
-| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Väljer objekt med attributvärde större än det angivna värdet. |
-| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Väljer objekt med attributvärde större än eller lika med det angivna värdet. |
-| [where_intersects(extent)](#where_intersects_extent_10) | Filtrerar funktioner baserat på omfånget. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Sparar funktionssekvens till lager. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Sparar funktionssekvens till lager. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Sparar funktionssekvens till lager. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Sparar funktionssekvens till lager. |
+| [split_to()](#split_to__6) | Dela upp funktioner efter geometrityp. |
+| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Väljer funktioner med attributvärde lika med det angivna värdet. |
+| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Väljer funktioner med attributvärde större än det angivna värdet. |
+| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Väljer funktioner med attributvärde större än eller lika med det angivna värdet. |
+| [where_intersects(extent)](#where_intersects_extent_10) | Filtrerar funktioner baserat på utbredningen. |
 | [where_intersects(geometry)](#where_intersects_geometry_11) | Filtrerar funktioner baserat på den angivna geometrin. |
-| [where_intersects(sequence)](#where_intersects_sequence_12) | Filtrerar funktioner baserat på unionen av alla geometrier i den andra funktionssekvensen. |
+| [where_intersects(sequence)](#where_intersects_sequence_12) | Filtrerar funktioner baserat på föreningen av alla geometrier i en annan funktionssekvens. |
 | [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Väljer funktioner med attributvärde som inte är lika med det angivna värdet. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Väljer funktioner med attribut som inte är null. |
 | [where_null(attribute_name)](#where_null_attribute_name_15) | Väljer funktioner med attribut lika med null. |
@@ -65,14 +65,14 @@ Hämtar ett rumsligt omfång för detta lager.
  save_to(destination_path, destination_driver) 
 ```
 
-Sparar objektssekvensen till lagret.
+Sparar funktionssekvens till lager.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| destination_path | string | Sökväg till utdatalagret. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatalagret. |
+| destination_path | string | Sökväg till utdatlagret. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatlagret. |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_3}
 
@@ -81,14 +81,14 @@ Sparar objektssekvensen till lagret.
  save_to(destination_path, destination_driver) 
 ```
 
-Sparar objektssekvensen till lagret.
+Sparar funktionssekvens till lager.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till utdatalagret. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatalagret. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till utdatlagret. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatlagret. |
 
 ### Method: save_to(destination_path, destination_driver, options) {#save_to_destination_path_destination_driver_options_4}
 
@@ -97,15 +97,15 @@ Sparar objektssekvensen till lagret.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Sparar objektssekvensen till lagret.
+Sparar funktionssekvens till lager.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| destination_path | string | Sökväg till utdatalagret. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatalagret. |
-| options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Alternativ för sparningsproceduren. |
+| destination_path | string | Sökväg till utdatlagret. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatlagret. |
+| options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Alternativ för sparproceduren. |
 
 ### Method: save_to(destination_path, destination_driver, options) {#save_to_destination_path_destination_driver_options_5}
 
@@ -114,15 +114,15 @@ Sparar objektssekvensen till lagret.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Sparar objektssekvensen till lagret.
+Sparar funktionssekvens till lager.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till utdatalagret. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatalagret. |
-| options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Alternativ för sparningsproceduren. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Sökväg till utdatlagret. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Formatdrivrutinen för utdatlagret. |
+| options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Alternativ för sparproceduren. |
 
 ### Method: split_to() {#split_to__6}
 
@@ -131,13 +131,13 @@ Sparar objektssekvensen till lagret.
  split_to() 
 ```
 
-Dela upp objekt efter geometrityp.
+Dela upp funktioner efter geometrityp.
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Lager med samma geometrityp. |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Lager med samma typ av geometri. |
 
 
 ### Method: where_equal(attribute_name, value) {#where_equal_attribute_name_value_7}
@@ -147,20 +147,20 @@ Dela upp objekt efter geometrityp.
  where_equal(attribute_name, value) 
 ```
 
-Väljer objekt med attributvärde lika med det angivna värdet.
+Väljer funktioner med attributvärde lika med det angivna värdet.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
-| value | objekt | Värde att jämföra med. |
+| attribute_name | string | Attribut att filtrera efter. |
+| värde | object | Värde att jämföra med. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Objekt med attributvärde lika med det angivna värdet. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner med attributvärde lika med det angivna värdet. |
 
 
 ### Method: where_greater(attribute_name, value) {#where_greater_attribute_name_value_8}
@@ -170,20 +170,20 @@ Väljer objekt med attributvärde lika med det angivna värdet.
  where_greater(attribute_name, value) 
 ```
 
-Väljer objekt med attributvärde större än det angivna värdet.
+Väljer funktioner med attributvärde större än det angivna värdet.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
-| value | objekt | Värde att jämföra med. |
+| attribute_name | string | Attribut att filtrera efter. |
+| värde | object | Värde att jämföra med. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Objekt med attributvärde större än det angivna värdet. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner med attributvärde större än det angivna värdet. |
 
 
 ### Method: where_greater_or_equal(attribute_name, value) {#where_greater_or_equal_attribute_name_value_9}
@@ -193,20 +193,20 @@ Väljer objekt med attributvärde större än det angivna värdet.
  where_greater_or_equal(attribute_name, value) 
 ```
 
-Väljer objekt med attributvärde större än eller lika med det angivna värdet.
+Väljer funktioner med attributvärde större än eller lika med det angivna värdet.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
-| value | objekt | Värde att jämföra med. |
+| attribute_name | string | Attribut att filtrera efter. |
+| värde | object | Värde att jämföra med. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Objekt med attributvärde större än eller lika med det angivna värdet. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner med attributvärde större än eller lika med det angivna värdet. |
 
 
 ### Method: where_intersects(extent) {#where_intersects_extent_10}
@@ -216,7 +216,7 @@ Väljer objekt med attributvärde större än eller lika med det angivna värdet
  where_intersects(extent) 
 ```
 
-Filtrerar funktioner baserat på omfånget.
+Filtrerar funktioner baserat på utbredningen.
 
 **Parameters:**
 
@@ -260,7 +260,7 @@ Filtrerar funktioner baserat på den angivna geometrin.
  where_intersects(sequence) 
 ```
 
-Filtrerar funktioner baserat på unionen av alla geometrier i den andra funktionssekvensen.
+Filtrerar funktioner baserat på föreningen av alla geometrier i en annan funktionssekvens.
 
 **Parameters:**
 
@@ -272,7 +272,7 @@ Filtrerar funktioner baserat på unionen av alla geometrier i den andra funktion
 
 | Typ | Beskrivning |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner som skär med unionen av alla geometrier i den andra funktionernas sekvens. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner som skär med unionen av alla geometrier i sekvensen för andra funktioner. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -288,8 +288,8 @@ Väljer funktioner med attributvärde som inte är lika med det angivna värdet.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
-| value | objekt | Värde att jämföra med. |
+| attribute_name | string | Attribut att filtrera efter. |
+| värde | object | Värde att jämföra med. |
 
 **Returns**
 
@@ -311,13 +311,13 @@ Väljer funktioner med attribut som inte är null.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
+| attribute_name | string | Attribut att filtrera efter. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner med attributvärde som inte är lika med null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktioner med attributvärde som inte är null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_15}
@@ -333,7 +333,7 @@ Väljer funktioner med attribut lika med null.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
+| attribute_name | string | Attribut att filtrera efter. |
 
 **Returns**
 
@@ -355,7 +355,7 @@ Väljer funktioner med attribut satt.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
+| attribute_name | string | Attribut att filtrera efter. |
 
 **Returns**
 
@@ -377,8 +377,8 @@ Väljer funktioner med attributvärde mindre än det angivna värdet.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
-| value | objekt | Värde att jämföra med. |
+| attribute_name | string | Attribut att filtrera efter. |
+| värde | object | Värde att jämföra med. |
 
 **Returns**
 
@@ -400,8 +400,8 @@ Väljer funktioner med attributvärde mindre än eller lika med det angivna vär
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
-| value | objekt | Värde att jämföra med. |
+| attribute_name | string | Attribut att filtrera efter. |
+| värde | object | Värde att jämföra med. |
 
 **Returns**
 
@@ -423,7 +423,7 @@ Väljer funktioner där specificerat attribut inte är satt.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| attribute_name | string | Attribut att filtrera på. |
+| attribute_name | string | Attribut att filtrera efter. |
 
 **Returns**
 

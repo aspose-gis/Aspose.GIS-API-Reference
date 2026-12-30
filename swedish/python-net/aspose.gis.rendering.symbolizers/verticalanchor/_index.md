@@ -1,5 +1,5 @@
 ---
-title: "VerticalAnchor-uppräkning"
+title: "VerticalAnchor enumeration"
 type: docs
 weight: 180
 url: /sv/python-net/aspose.gis.rendering.symbolizers/verticalanchor/
@@ -14,8 +14,8 @@ Anger sidan som ska justeras vertikalt.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| BOTTOM | Anger att bottenkanterna ska justeras |
-| MITT | Anger att centra kommer att justeras. |
-| TOP | Anger att toppsidorna ska justeras |
+| BOTTOM | Anger att bottenkanter kommer att justeras |
+| CENTER | Anger att centra kommer att justeras. |
+| TOP | Anger att topkanter kommer att justeras. |

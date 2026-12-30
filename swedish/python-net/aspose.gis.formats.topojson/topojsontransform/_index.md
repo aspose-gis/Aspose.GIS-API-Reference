@@ -1,5 +1,5 @@
 ---
-title: "TopoJsonTransform klass"
+title: "TopoJsonTransform-klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.formats.topojson/topojsontransform/
@@ -16,14 +16,14 @@ url: /sv/python-net/aspose.gis.formats.topojson/topojsontransform/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Skapa ny instans av [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
+| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Skapa en ny instans av [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| x_scale | double | läs/skriv | Skala att tillämpa på X-koordinaten. |
-| x_translate | double | läs/skriv | Översättning att tillämpa på X-koordinaten. |
-| y_scale | double | läs/skriv | Skala att tillämpa på Y-koordinaten. |
-| y_translate | double | läs/skriv | Översättning att tillämpa på Y-koordinaten. |
+| x_scale | double | r/w | Skala som ska tillämpas på X-koordinaten. |
+| x_translate | double | r/w | Översättning som ska tillämpas på X-koordinaten. |
+| y_scale | double | r/w | Skala som ska tillämpas på Y-koordinaten. |
+| y_translate | double | r/w | Översättning som ska tillämpas på Y-koordinaten. |
 
 
 ### Constructor: TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) {#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1}
@@ -33,14 +33,14 @@ url: /sv/python-net/aspose.gis.formats.topojson/topojsontransform/
  TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) 
 ```
 
-Skapa ny instans av [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
+Skapa en ny instans av [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| x_translate | double | Översättning att tillämpa på X-koordinaten. |
-| y_translate | double | Översättning att tillämpa på Y-koordinaten. |
-| x_scale | double | Skala att tillämpa på X-koordinaten. |
-| y_scale | double | Skala att tillämpa på Y-koordinaten. |
+| x_translate | double | Översättning som ska tillämpas på X-koordinaten. |
+| y_translate | double | Översättning som ska tillämpas på Y-koordinaten. |
+| x_scale | double | Skala som ska tillämpas på X-koordinaten. |
+| y_scale | double | Skala som ska tillämpas på Y-koordinaten. |
 

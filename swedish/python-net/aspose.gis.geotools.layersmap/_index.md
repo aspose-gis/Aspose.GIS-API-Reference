@@ -15,8 +15,8 @@ url: /sv/python-net/aspose.gis.geotools.layersmap/
 | [MapLayerOptions](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions/) | Alternativ för vektorlager för att skapa kartor med [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
 | [MapOptions](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) | Kartalternativ för att skapa kartor med [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
 | [MapRasterOptions](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions/) | Alternativ för rasterlager för att skapa kartor med [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
-| [MapTilesOptions](/psd/python-net/aspose.gis.geotools.layersmap/maptilesoptions/) | Alternativ för tiles för att skapa kartor med [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
+| [MapTilesOptions](/psd/python-net/aspose.gis.geotools.layersmap/maptilesoptions/) | Kakelalternativ för att skapa kartor med [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
 ## **Enumerations**
-| **Enumeration** | **Beskrivning** |
+| **Uppräkning** | **Beskrivning** |
 | :- | :- |
 | [MapSizeModes](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) | Kartstorlekslägen för [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/). |

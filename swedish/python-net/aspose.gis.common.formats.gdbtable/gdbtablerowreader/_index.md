@@ -84,7 +84,7 @@ url: /sv/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 | Typ | Beskrivning |
 | :- | :- |
-| flyttal |  |
+| float |  |
 
 
 ### Method: read_float64() {#read_float64__4}

@@ -25,7 +25,7 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 | :- | :- | :- | :- |
 | horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger den horisontella förskjutningen för markörer i jämna horisontella rader. |
 | horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger det horisontella intervallet mellan markörer. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Anger markörsymbolizern för fyllning. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Anger markörsymbolisatorn för fyllning. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Den [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över rendering av en geometri som den tillämpas på. |
 | vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger den vertikala förskjutningen för markörer i jämna vertikala rader. |
 | vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Anger det vertikala intervallet mellan markörer. |

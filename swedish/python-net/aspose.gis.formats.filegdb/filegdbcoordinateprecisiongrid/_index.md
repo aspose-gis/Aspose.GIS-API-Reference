@@ -1,5 +1,5 @@
 ---
-title: "FileGdbCoordinatePrecisionGrid klass"
+title: "FileGdbCoordinatePrecisionGrid‑klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
@@ -20,13 +20,13 @@ url: /sv/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| m_origin | Nullable<double> | läs/skriv | Hämtar eller anger ursprunget för M-koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
-| m_scale | Nullable<double> | läs/skriv | Hämtar eller anger skalan för M-koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
-| x_origin | Nullable<double> | läs/skriv | Hämtar eller anger ursprunget för X-koordinaten. Om den sätts till <see langword=\"null\" /> används standardvärdet. |
-| xy_scale | Nullable<double> | läs/skriv | Hämtar eller anger skalan för X- och Y-koordinaterna. Om den sätts till <see langword=\"null\" /> används standardvärdet. |
-| y_origin | Nullable<double> | läs/skriv | Hämtar eller anger ursprunget för Y-koordinaten. Om den sätts till <see langword=\"null\" /> används standardvärdet. |
-| z_origin | Nullable<double> | läs/skriv | Hämtar eller anger ursprunget för Z-koordinaten. Om den sätts till <see langword=\"null\" /> används standardvärdet. |
-| z_scale | Nullable<double> | läs/skriv | Hämtar eller anger skalan för Z-koordinaten. Om den sätts till <see langword=\"null\" /> används standardvärdet. |
+| m_origin | Nullable<double> | r/w | Hämtar eller anger ursprunget för M‑koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
+| m_scale | Nullable<double> | r/w | Hämtar eller anger skalan för M‑koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
+| x_origin | Nullable<double> | r/w | Hämtar eller anger ursprunget för X‑koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
+| xy_scale | Nullable<double> | r/w | Hämtar eller anger skalan för X‑ och Y‑koordinaterna. Om den sätts till <see langword="null" /> används standardvärdet. |
+| y_origin | Nullable<double> | r/w | Hämtar eller anger ursprunget för Y‑koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
+| z_origin | Nullable<double> | r/w | Hämtar eller anger ursprunget för Z‑koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
+| z_scale | Nullable<double> | r/w | Hämtar eller anger skalan för Z‑koordinaten. Om den sätts till <see langword="null" /> används standardvärdet. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -56,12 +56,12 @@ Skapar en ny <c>FileGdbCoordinatePrecisionGrid</c> så att alla värden inom en 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | p1 | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Ett hörn av rektangeln. |
-| p2 | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Motsatt hörn av rektangeln. Måste ha samma dimensioner som <paramref name=\"p1\" />. |
+| p2 | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Motsatt hörn av rektangeln. Måste ha samma dimensioner som <paramref name="p1" />. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | Den <c>FileGdbCoordinatePrecisionGrid</c> så att alla värden inom en rektangel kan representeras.<br/>            Värden utanför rektangeln kan inte representeras, så alla koordinater som kommer att skrivas till FileGDB-lagret<br/>            måste ligga inom rektangeln. |
+| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | Den <c>FileGdbCoordinatePrecisionGrid</c> så att alla värden inom en rektangel kan representeras.<br/>            Värden utanför rektangeln kan inte representeras, så alla koordinater som ska skrivas till FileGDB‑lagret<br/>            måste ligga inom rektangeln. |
 
 

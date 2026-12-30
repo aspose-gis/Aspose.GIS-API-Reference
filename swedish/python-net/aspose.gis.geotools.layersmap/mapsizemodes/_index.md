@@ -1,5 +1,5 @@
 ---
-title: "MapSizeModes uppräkning"
+title: "MapSizeModes-enumeration"
 type: docs
 weight: 60
 url: /sv/python-net/aspose.gis.geotools.layersmap/mapsizemodes/
@@ -14,7 +14,7 @@ Kartstorlekslägen för [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.l
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | AUTO | Automatiska kartstorlekar. |
 | CUSTOM | Använd storlekar från alternativ [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) och [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |

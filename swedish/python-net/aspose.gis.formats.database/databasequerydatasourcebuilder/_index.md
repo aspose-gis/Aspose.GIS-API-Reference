@@ -20,7 +20,7 @@ url: /sv/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 | [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Konfigurera det resulterande lagret för att spåra ändringar och skapa en datakälla för att synkronisera de gjorda ändringarna. |
 | [build()](#build__3) | Metoden hämtar en implementation av [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 | [geometry_field(name)](#geometry_field_name_4) | Konfigurerar namnet på fältet från vilket geometrin kommer att extraheras. |
-| [srid_field(name)](#srid_field_name_5) | Konfigurering av namnet på frågefältet som kommer att innehålla identifieraren för det rumsliga referenssystemet (srid). |
+| [srid_field(name)](#srid_field_name_5) | Konfigurering av namnet på frågefältet som ska innehålla identifieraren för det rumsliga referenssystemet (srid). |
 | [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Gör det möjligt att konfigurera datakällan för att använda tredjepartsdata för rumsliga referenssystem, och kringgå de förinstallerade data i Aspose.GIS‑biblioteket. |
 
 
@@ -37,8 +37,8 @@ Konfigurerar namnet på fältet som kommer att innehålla information för funkt
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namn på frågefält för attribut. |
-| type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Datatyp som data från databasen ska konverteras till. |
+| namn | string | Namn på frågefält för attributet. |
+| type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Typ av data som data från databasen ska konverteras till. |
 
 **Returns**
 
@@ -61,9 +61,9 @@ Konfigurera det resulterande lagret för att spåra ändringar och skapa en data
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | table_name | string | Namnet på tabellen där ändringarna kommer att göras. |
-| identity_attribute | string | Ett attribut för ett objekt som kommer att behandlas som unikt identifierande objektet. |
-| overwrite_same_key | bool | Om denna flagga är satt till true, så kommer nyinlagda objekt med en unik identifierare som redan finns i lagret att skrivas över, och data kommer att läsas som uppdaterade om skillnader upptäcks. |
-| db_func | string | Funktion som kommer att tillhandahållas i SQL‑frågan för att omvandla binär data till geografisk datrepresentation av den aktuella databasen. |
+| identity_attribute | string | Ett attribut för en funktion som kommer att behandlas som unikt identifierande för funktionen. |
+| overwrite_same_key | bool | Om den här flaggan är satt till true, så kommer nyinlagda funktioner med ett unikt identifierare som redan finns i lagret att skriva över den aktuella, och data kommer att läsas som uppdaterade om skillnader hittas. |
+| db_func | string | Funktion som kommer att tillhandahållas i SQL‑frågan för att omvandla binär data till geografisk datarepresentation för den aktuella databasen. |
 
 **Returns**
 
@@ -85,7 +85,7 @@ Metoden hämtar en implementation av [IDatabaseDataSource](/psd/python-net/aspos
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | Implementation av [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
+| [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | Implementering av [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_4}
@@ -101,7 +101,7 @@ Konfigurerar namnet på fältet från vilket geometrin kommer att extraheras.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| namn | string | Namn på geometrifältet. |
+| namn | string | Namn på geometrifält. |
 
 **Returns**
 
@@ -117,7 +117,7 @@ Konfigurerar namnet på fältet från vilket geometrin kommer att extraheras.
  srid_field(name) 
 ```
 
-Konfigurering av namnet på frågefältet som kommer att innehålla identifieraren för det rumsliga referenssystemet (srid).
+Konfigurering av namnet på frågefältet som ska innehålla identifieraren för det rumsliga referenssystemet (srid).
 
 **Parameters:**
 

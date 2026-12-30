@@ -14,17 +14,17 @@ Typerna av ett rasterband.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BIT | 1-bit. Det är känt som bool. |
 | BYTE | 8-bit osignerat heltal. Det är känt som int. |
 | DOUBLE | 64-bit flyttal. Det är känt som float. |
 | FLOAT | 64-bit flyttal. float. Det är känt som float. |
-| HELTAL | 32-bit heltal. Det är känt som int. |
-| LÅNG | 64-bit heltal. Det är känt som int. |
+| INTEGER | 32-bit heltal. Det är känt som int. |
+| LONG | 64-bit heltal. Det är känt som int. |
 | RAW_BITS | Okänd bandtyp. Se Aspose.Gis.Raster.IRasterValues.AsRawBits för värden. |
-| SHORT | 16-bitars signerat heltal. Det är känt som int. |
-| S_BYTE | 8-bitars signerat heltal. Det är känt som int. |
-| U_INTEGER | 32-bitars osignerat heltal. Det är känt som int. |
-| U_LONG | 64-bitars osignerat heltal. Det är känt som . |
-| U_SHORT | 16-bitars osignerat heltal. Det är känt som int. |
+| SHORT | 16-bit signerat heltal. Det är känt som int. |
+| S_BYTE | 8-bit signerat heltal. Det är känt som int. |
+| U_INTEGER | 32-bit osignerat heltal. Det är känt som int. |
+| U_LONG | 64-bit osignerat heltal. Det är känt som . |
+| U_SHORT | 16-bit osignerat heltal. Det är känt som int. |

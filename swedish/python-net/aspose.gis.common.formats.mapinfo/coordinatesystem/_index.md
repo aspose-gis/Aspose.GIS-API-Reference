@@ -1,5 +1,5 @@
 ---
-title: "CoordinateSystem klass"
+title: "CoordinateSystem-klass"
 type: docs
 weight: 50
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
@@ -21,7 +21,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | datum | [Datum](/psd/python-net/aspose.gis.common.formats.mapinfo/datum) | r |    |
-| projection_id | byte | läs/skriv |  |
+| projection_id | byte | r/w |  |
 | projection_parameters | double | r |  |
 | unit_id | [UnitId](/psd/python-net/aspose.gis.common.formats.mapinfo/unitid) | r/w |    |
 

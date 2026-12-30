@@ -1,5 +1,5 @@
 ---
-title: "PlacedLabel-klass"
+title: "PlacedLabel klass"
 type: docs
 weight: 150
 url: /sv/python-net/aspose.gis.labeling/placedlabel/

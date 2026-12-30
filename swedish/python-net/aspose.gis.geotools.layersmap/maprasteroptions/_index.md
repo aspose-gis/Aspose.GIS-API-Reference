@@ -1,5 +1,5 @@
 ---
-title: "MapRasterOptions klass"
+title: "MapRasterOptions-klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
@@ -16,13 +16,13 @@ url: /sv/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MapRasterOptions()](#MapRasterOptions__1) | Initierar en ny instans av klassen MapRasterOptions |
+| [MapRasterOptions()](#MapRasterOptions__1) | Initierar en ny instans av MapRasterOptions-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Anger ett värde för ett lager rumslig referens. |
-| pixel_per_column | int | läs/skriv | Bredd på raster i pixlar. |
-| pixel_per_row | int | läs/skriv | Höjd på raster i pixlar. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Anger ett värde för ett lagers rumsliga referens. |
+| pixel_per_column | int | r/w | Bredd på raster i pixlar. |
+| pixel_per_row | int | r/w | Höjd på raster i pixlar. |
 | raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | Rasterlager. |
 
 
@@ -33,5 +33,5 @@ url: /sv/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
  MapRasterOptions() 
 ```
 
-Initierar en ny instans av klassen MapRasterOptions
+Initierar en ny instans av MapRasterOptions-klassen
 

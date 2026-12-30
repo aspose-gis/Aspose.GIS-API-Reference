@@ -1,5 +1,5 @@
 ---
-title: "MarkerShapeType-uppräkning"
+title: "MarkerShapeType enumeration"
 type: docs
 weight: 160
 url: /sv/python-net/aspose.gis.rendering.symbolizers/markershapetype/
@@ -14,11 +14,11 @@ En formtyp för markören.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | CIRCLE | Cirkelform. |
 | CROSS | Korsform. |
-| SQUARE | Fyrkantig form. |
-| STAR | Stjärnform. |
+| KVADRAT | Kvadratisk form. |
+| STJÄRNA | Stjärnform. |
 | TRIANGLE | Triangelform. |
 | X | 'X' bokstavsform. |

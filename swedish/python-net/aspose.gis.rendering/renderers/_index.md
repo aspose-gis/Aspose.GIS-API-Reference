@@ -1,5 +1,5 @@
 ---
-title: "Renderers klass"
+title: "Renderers-klass"
 type: docs
 weight: 280
 url: /sv/python-net/aspose.gis.rendering/renderers/

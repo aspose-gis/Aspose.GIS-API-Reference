@@ -75,7 +75,7 @@ Initierar en ny instans av Tetragon-klassen
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| bredd | double |  |
+| width | double |  |
 | höjd | double |  |
 | vinkel | double |  |
 

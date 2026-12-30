@@ -1,5 +1,5 @@
 ---
-title: "GeometryOperations Klass"
+title: "GeometryOperations klass"
 type: docs
 weight: 40
 url: /sv/python-net/aspose.gis.geotools/geometryoperations/
@@ -16,16 +16,16 @@ url: /sv/python-net/aspose.gis.geotools/geometryoperations/
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [build_centerline(polygon)](#build_centerline_polygon_1) | Bygg centrumlinjediagram för polygon. |
-| [build_centerline(sites)](#build_centerline_sites_2) | Bygg centrumlinjediagram för en samling punkter (platser). |
+| [build_centerline(polygon)](#build_centerline_polygon_1) | Bygg mittlinjediagram för polygon |
+| [build_centerline(sites)](#build_centerline_sites_2) | Bygg mittlinjediagram för en samling punkter (platser) |
 | [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Stänger geometriska segment i ringar om det behövs. |
-| [create_midpoints(geometry)](#create_midpoints_geometry_4) | Skapa mittpunkter genom att lägga till en ny punkt i mitten av varje segment. |
-| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Ta bort punkter som ligger för nära varandra. |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Extrahera geometrisamling från lager. |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Hämta centrumlinjens längd. |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Hämta centrumlinjens längd. |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Bygg "Voronoi"-diagram för en samling punkter (platser). |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Sortera geometrisamling efter typ till fyra samlingar (punkt, linje, polygon och annan typ). |
+| [create_midpoints(geometry)](#create_midpoints_geometry_4) | Skapa mittpunkter genom att lägga till en ny punkt i mitten på varje segment. |
+| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Ta bort punkter som är för nära varandra. |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Extrahera geometrisamling från lager |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Hämta mittlinjelängd |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Hämta mittlinjelängd |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Bygg "Voronoi"-diagram för en samling punkter (platser) |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ordna geometrisamling efter typ till fyra samlingar (punkt, linje, polygon och annan typ) |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Ta bort punkter som ligger på samma segment. |
 
 
@@ -36,19 +36,19 @@ url: /sv/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(polygon) 
 ```
 
-Bygg centrumlinjediagram för polygon.
+Bygg mittlinjediagram för polygon
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygon för centrumlinjediagram. |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygon för mittlinjediagram |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Samling av centrumlinjekanter. |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Samling av mittlinjekanter |
 
 
 ### Method: build_centerline(sites)  [static] {#build_centerline_sites_2}
@@ -58,19 +58,19 @@ Bygg centrumlinjediagram för polygon.
  build_centerline(sites) 
 ```
 
-Bygg centrumlinjediagram för en samling punkter (platser).
+Bygg mittlinjediagram för en samling punkter (platser)
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| platser | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | Samling av punkter (platser). |
+| platser | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | Samling av punkter (platser) |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Samling av centrumlinjekanter. |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Samling av mittlinjekanter |
 
 
 ### Method: close_linear_ring(geometry)  [static] {#close_linear_ring_geometry_3}
@@ -102,7 +102,7 @@ Stänger geometriska segment i ringar om det behövs.
  create_midpoints(geometry) 
 ```
 
-Skapa mittpunkter genom att lägga till en ny punkt i mitten av varje segment.
+Skapa mittpunkter genom att lägga till en ny punkt i mitten på varje segment.
 
 **Parameters:**
 
@@ -124,7 +124,7 @@ Skapa mittpunkter genom att lägga till en ny punkt i mitten av varje segment.
  delete_near_points(geometry, options) 
 ```
 
-Ta bort punkter som ligger för nära varandra.
+Ta bort punkter som är för nära varandra.
 
 **Parameters:**
 
@@ -147,19 +147,19 @@ Ta bort punkter som ligger för nära varandra.
  extract_geometry_collection(layer) 
 ```
 
-Extrahera geometrisamling från lager.
+Extrahera geometrisamling från lager
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ingångslager |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Indatalager |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Samlingen innehåller alla geometrier i ingångslagret |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Samlingen innehåller alla geometrier i indatalagret |
 
 
 ### Method: get_centerline_length(polygon)  [static] {#get_centerline_length_polygon_7}
@@ -169,19 +169,19 @@ Extrahera geometrisamling från lager.
  get_centerline_length(polygon) 
 ```
 
-Hämta centrumlinjens längd.
+Hämta mittlinjelängd
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygon för centrumlinjediagram. |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Polygon för mittlinjediagram |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| double | Längd på centrallinjens kanter |
+| double | Längd på mittlinjekanter |
 
 
 ### Method: get_centerline_length(sites)  [static] {#get_centerline_length_sites_8}
@@ -191,19 +191,19 @@ Hämta centrumlinjens längd.
  get_centerline_length(sites) 
 ```
 
-Hämta centrumlinjens längd.
+Hämta mittlinjelängd
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| platser | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | Samling av punkter (platser). |
+| platser | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | Samling av punkter (platser) |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| double | Längd på centrallinjens kanter |
+| double | Längd på mittlinjekanter |
 
 
 ### Method: make_voronoi_graph(sites)  [static] {#make_voronoi_graph_sites_9}
@@ -213,13 +213,13 @@ Hämta centrumlinjens längd.
  make_voronoi_graph(sites) 
 ```
 
-Bygg "Voronoi"-diagram för en samling punkter (platser).
+Bygg "Voronoi"-diagram för en samling punkter (platser)
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| platser | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPoint> | Samling av punkter (platser). |
+| platser | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPoint> | Samling av punkter (platser) |
 
 **Returns**
 
@@ -235,13 +235,13 @@ Bygg "Voronoi"-diagram för en samling punkter (platser).
  order_geometry_collection(geometry) 
 ```
 
-Sortera geometrisamling efter typ till fyra samlingar (punkt, linje, polygon och annan typ).
+Ordna geometrisamling efter typ till fyra samlingar (punkt, linje, polygon och annan typ)
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometri-samling för ordning |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometri samling för ordning |
 
 **Returns**
 

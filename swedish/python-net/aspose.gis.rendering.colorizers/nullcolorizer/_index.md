@@ -1,5 +1,5 @@
 ---
-title: "NullColorizer-klass"
+title: "NullColorizer klass"
 type: docs
 weight: 30
 url: /sv/python-net/aspose.gis.rendering.colorizers/nullcolorizer/

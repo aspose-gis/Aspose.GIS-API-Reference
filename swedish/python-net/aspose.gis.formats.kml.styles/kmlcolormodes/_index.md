@@ -1,5 +1,5 @@
 ---
-title: "KmlColorModes uppräkning"
+title: "KmlColorModes Enumeration"
 type: docs
 weight: 120
 url: /sv/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
@@ -14,7 +14,7 @@ Anger färgläget för ett grafiskt element.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
-| NORMAL | Anger ett enda färgvärde. |
+| NORMAL | Anger ett enskilt färgvärde. |
 | RANDOM | Anger att en slumpmässig färg ska användas. |

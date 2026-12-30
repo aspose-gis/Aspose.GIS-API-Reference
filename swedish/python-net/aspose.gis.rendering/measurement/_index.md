@@ -22,13 +22,13 @@ url: /sv/python-net/aspose.gis.rendering/measurement/
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | En enhet för mätning. |
-| value | double | r | Ett tal som anger längden på mätningen. |
+| värde | double | r | Ett tal som anger längden på mätningen. |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | En mätning med noll längd. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [inches(value)](#inches_value_1) | Returnerar en ny instans av <c>Measurement</c> som representerar längd i tum. |
-| [map_units(value)](#map_units_value_2) | Returnerar en ny instans av <c>Measurement</c> som representerar längd i kartors rumsliga referensenheter. |
+| [map_units(value)](#map_units_value_2) | Returnerar en ny instans av <c>Measurement</c> som representerar längd i kartors Spatial Reference‑enheter. |
 | [meters_on_earth(value)](#meters_on_earth_value_3) | Returnerar en ny instans av <c>Measurement</c> som representerar längd i meter på jorden. |
 | [millimeters(value)](#millimeters_value_4) | Returnerar en ny instans av <c>Measurement</c> som representerar längd i millimeter. |
 | [pixels(value)](#pixels_value_5) | Returnerar en ny instans av <c>Measurement</c> som representerar längd i pixlar. |
@@ -57,7 +57,7 @@ Skapar ny instans.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Ett tal som anger längden på mätningen. |
+| värde | double | Ett tal som anger längden på mätningen. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | En enhet för mätning. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -73,13 +73,13 @@ Returnerar en ny instans av <c>Measurement</c> som representerar längd i tum.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Antal tum. |
+| värde | double | Antal tum. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av <c>Measurement</c>-klassen. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av klassen <c>Measurement</c>. |
 
 
 ### Method: map_units(value)  [static] {#map_units_value_2}
@@ -89,19 +89,19 @@ Returnerar en ny instans av <c>Measurement</c> som representerar längd i tum.
  map_units(value) 
 ```
 
-Returnerar en ny instans av <c>Measurement</c> som representerar längd i kartors rumsliga referensenheter.
+Returnerar en ny instans av <c>Measurement</c> som representerar längd i kartors Spatial Reference‑enheter.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Antal enheter. |
+| värde | double | Antal enheter. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av <c>Measurement</c>-klassen. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av klassen <c>Measurement</c>. |
 
 
 ### Method: meters_on_earth(value)  [static] {#meters_on_earth_value_3}
@@ -117,13 +117,13 @@ Returnerar en ny instans av <c>Measurement</c> som representerar längd i meter 
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Antal meter. |
+| värde | double | Antal meter. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av <c>Measurement</c>-klassen. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av klassen <c>Measurement</c>. |
 
 
 ### Method: millimeters(value)  [static] {#millimeters_value_4}
@@ -139,13 +139,13 @@ Returnerar en ny instans av <c>Measurement</c> som representerar längd i millim
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Antal millimeter. |
+| värde | double | Antal millimeter. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av <c>Measurement</c>-klassen. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av klassen <c>Measurement</c>. |
 
 
 ### Method: pixels(value)  [static] {#pixels_value_5}
@@ -161,13 +161,13 @@ Returnerar en ny instans av <c>Measurement</c> som representerar längd i pixlar
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Antal pixlar. |
+| värde | double | Antal pixlar. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av <c>Measurement</c>-klassen. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av klassen <c>Measurement</c>. |
 
 
 ### Method: points(value)  [static] {#points_value_6}
@@ -183,12 +183,12 @@ Returnerar en ny instans av <c>Measurement</c> som representerar längd i punkte
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| value | double | Antal punkter. |
+| värde | double | Antal punkter. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av <c>Measurement</c>-klassen. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Ny instans av klassen <c>Measurement</c>. |
 
 

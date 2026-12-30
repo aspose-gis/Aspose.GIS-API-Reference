@@ -30,7 +30,7 @@ url: /sv/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [create_dataset(path, options)](#create_dataset_path_options_3) | Skapar ett dataset. |
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Skapar ett dataset. |
 | [create_layer()](#create_layer__5) | Skapar ett lager och öppnar det för att lägga till nya funktioner. |
-| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Skapar ett lager från en sekvens av features och öppnar det för att lägga till nya features. |
+| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Skapar ett lager från en sekvens av funktioner och öppnar det för att lägga till nya funktioner. |
 | [create_layer(path)](#create_layer_path_7) | Skapar lagret och öppnar det för tillägg. |
 | [create_layer(path)](#create_layer_path_8) | Skapar lagret och öppnar det för tillägg. |
 | [create_layer(path, options)](#create_layer_path_options_9) | Skapar lagret och öppnar det för tillägg. |
@@ -50,7 +50,7 @@ url: /sv/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [open_layer(path)](#open_layer_path_23) | Öppnar lagret för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_24) | Öppnar ett lager för läsning. |
 | [open_layer(path, options)](#open_layer_path_options_25) | Öppnar ett lager för läsning. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_26) | Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_26) | Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -166,13 +166,13 @@ Skapar ett lager och öppnar det för att lägga till nya funktioner.
  create_layer(features_sequence) 
 ```
 
-Skapar ett lager från en sekvens av features och öppnar det för att lägga till nya features.
+Skapar ett lager från en sekvens av funktioner och öppnar det för att lägga till nya funktioner.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Features-sekvens. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Funktionsekvens. |
 
 **Returns**
 
@@ -620,7 +620,7 @@ Skapar ett lager och öppnar det för att lägga till nya funktioner.
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-Avgör, om det angivna rumsliga referenssystemet stöds av drivrutinen.
+Avgör om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 **Parameters:**
 

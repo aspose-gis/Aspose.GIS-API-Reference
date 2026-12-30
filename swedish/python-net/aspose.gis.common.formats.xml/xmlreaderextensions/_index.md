@@ -1,5 +1,5 @@
 ---
-title: "XmlReaderExtensions klass"
+title: "XmlReaderExtensions-klass"
 type: docs
 weight: 80
 url: /sv/python-net/aspose.gis.common.formats.xml/xmlreaderextensions/

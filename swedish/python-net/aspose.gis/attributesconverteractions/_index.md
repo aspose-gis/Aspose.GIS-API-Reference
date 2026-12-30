@@ -20,7 +20,7 @@ url: /sv/python-net/aspose.gis/attributesconverteractions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| exkludera | bool | läs/skriv | Sätter <see langword="true" /> för att exkludera attributet från destinationslagret. Det initiala värdet är <see langword="false" />. |
+| exkludera | bool | r/w | Ställer in <see langword="true" /> för att exkludera attributet från destinationslagret. Det initiala värdet är <see langword="false" />. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}

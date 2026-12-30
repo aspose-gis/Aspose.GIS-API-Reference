@@ -1,5 +1,5 @@
 ---
-title: "RuleBasedSymbolizer-klass"
+title: "RuleBasedSymbolizer class"
 type: docs
 weight: 100
 url: /sv/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
@@ -27,7 +27,7 @@ url: /sv/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 | **Name** | **Beskrivning** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Lägger till en regel. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Lägger till en symboliserare som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Lägger till en symbolisator som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -61,11 +61,11 @@ Lägger till en regel.
  add_else_rule(symbolizer) 
 ```
 
-Lägger till en symboliserare som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
+Lägger till en symbolisator som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | En symboliserare. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | En symbolisator. |
 

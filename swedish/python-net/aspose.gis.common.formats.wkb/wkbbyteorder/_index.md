@@ -1,5 +1,5 @@
 ---
-title: "WkbByteOrder-enumeration"
+title: "WkbByteOrder-uppräkning"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/
@@ -14,7 +14,7 @@ url: /sv/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Medlemsnamn** | **Beskrivning** |
+| **Member name** | **Beskrivning** |
 | :- | :- |
 | BIG_ENDIAN |  |
 | LITTLE_ENDIAN |  |

@@ -16,14 +16,14 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [KmlBalloonStyle()](#KmlBalloonStyle__1) | Initierar en ny instans av KmlBalloonStyle klass |
+| [KmlBalloonStyle()](#KmlBalloonStyle__1) | Initierar en ny instans av KmlBalloonStyle-klassen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | läs/skriv | Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet är . |
+| background_color | System.Drawing.Color | r/w | Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet är . |
 | display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Styr om ballongen visas eller döljs. Standardvärdet är [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | läs/skriv | Anger texten som visas i ballongen. Standardvärdet är <see langword=\"null\" />. |
-| text_color | System.Drawing.Color | läs/skriv | Anger förgrundsfärgen för texten. Standardvärdet är . |
+| text | string | r/w | Anger texten som visas i ballongen. Standardvärdet är <see langword=\"null\" />. |
+| text_color | System.Drawing.Color | r/w | Anger förgrundsfärgen för texten. Standardvärdet är . |
 
 
 ### Constructor: KmlBalloonStyle() {#KmlBalloonStyle__1}
@@ -33,5 +33,5 @@ url: /sv/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
  KmlBalloonStyle() 
 ```
 
-Initierar en ny instans av KmlBalloonStyle klass
+Initierar en ny instans av KmlBalloonStyle-klassen
 

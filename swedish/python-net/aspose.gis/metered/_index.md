@@ -1,5 +1,5 @@
 ---
-title: "Metered Klass"
+title: "Metered klass"
 type: docs
 weight: 2640
 url: /sv/python-net/aspose.gis/metered/
@@ -16,8 +16,8 @@ url: /sv/python-net/aspose.gis/metered/
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [get_consumption_credit()](#get_consumption_credit__1) | Hämtar konsumtionskredit |
-| [get_consumption_quantity()](#get_consumption_quantity__2) | Hämtar konsumtionsfilstorlek |
+| [get_consumption_credit()](#get_consumption_credit__1) | Hämtar förbrukningskredit |
+| [get_consumption_quantity()](#get_consumption_quantity__2) | Hämtar förbrukningsfilens storlek |
 | reset_metered_key() | Tar bort tidigare konfigurerad licens |
 | [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Ställer in mätt offentlig och privat nyckel |
 
@@ -29,7 +29,7 @@ url: /sv/python-net/aspose.gis/metered/
  get_consumption_credit() 
 ```
 
-Hämtar konsumtionskredit
+Hämtar förbrukningskredit
 
 **Returns**
 
@@ -45,7 +45,7 @@ Hämtar konsumtionskredit
  get_consumption_quantity() 
 ```
 
-Hämtar konsumtionsfilstorlek
+Hämtar förbrukningsfilens storlek
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "Feature-klass"
+title: "Feature‑klass"
 type: docs
 weight: 830
 url: /sv/python-net/aspose.gis/feature/
@@ -16,23 +16,23 @@ url: /sv/python-net/aspose.gis/feature/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Hämtar eller anger geometri för feature.<br/>            Kan inte vara <see langword="null" />, använd [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) för att ange saknad geometri. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | r/w | Hämtar eller anger geometri för funktionen.<br/>            Kan inte vara <see langword="null" />, använd [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/) för att indikera saknad geometri. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [copy_values(input_feature)](#copy_values_input_feature_1) | Kopierar attributvärden från en annan feature. |
-| [get_value(attribute_name)](#get_value_attribute_name_2) | Hämtar värdet på ett attribut. |
-| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_3) | Hämtar värdet på ett attribut, eller [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) om värdet är odefinierat eller <c>null</c>. |
+| [copy_values(input_feature)](#copy_values_input_feature_1) | Kopierar attributvärden från ett annat feature. |
+| [get_value(attribute_name)](#get_value_attribute_name_2) | Hämtar värdet för ett attribut. |
+| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_3) | Hämtar värdet för ett attribut, eller [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) om värdet är odefinierat eller <c>null</c>. |
 | [get_values(values, default_value)](#get_values_values_default_value_4) | Returnerar värdena för alla attribut i en array. |
 | [get_values(values_count, default_value)](#get_values_values_count_default_value_5) | Returnerar värdena för alla attribut i en array. |
-| [get_values_dump(default_value)](#get_values_dump_default_value_6) | Returnerar värdena för alla attribut i en array.<br/>            Överväg att använda Aspose.Gis.Feature.GetValues(int,System.Object) för att undvika extra minnesallokering. |
-| [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_7) | Hämtar värdelistan. Icke-generisk motsvarighet till List T GetValuesList |
-| [is_value_null(attribute_name)](#is_value_null_attribute_name_8) | Bestämmer om det angivna attributet har uttryckligen satts till <c>null</c>-värde. |
-| [is_value_set(attribute_name)](#is_value_set_attribute_name_9) | Kontrollerar om attributvärdet är satt i detta objekt. |
-| [set_value(attribute_name, value)](#set_value_attribute_name_value_10) | Sätter värdet. Icke-generisk motsvarighet till void SetValue (string attributeName, T value) |
+| [get_values_dump(default_value)](#get_values_dump_default_value_6) | Returnerar värdena för alla attribut i en array.<br/>            Överväg att använda metoden Aspose.Gis.Feature.GetValues(int,System.Object) för att undvika extra minnesallokering. |
+| [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_7) | Hämtar värdelistan. Icke‑generisk analog till List T GetValuesList |
+| [is_value_null(attribute_name)](#is_value_null_attribute_name_8) | Avgör om det angivna attributet har satts explicit till <c>null</c>-värde. |
+| [is_value_set(attribute_name)](#is_value_set_attribute_name_9) | Kontrollerar om attributvärdet är satt i detta feature. |
+| [set_value(attribute_name, value)](#set_value_attribute_name_value_10) | Sätter värdet. Icke‑generisk analog till void SetValue (string attributeName, T value) |
 | [set_value_null(attribute_name)](#set_value_null_attribute_name_11) | Sätter attributets värde till <c>null</c>. |
-| [set_values(values)](#set_values_values_12) | Sätter nya värden för alla attribut.<br/>            Överväg också att använda metoden [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) för att effektivisera att sätta värden i ett enda anrop. |
-| [unset_value(attribute_name)](#unset_value_attribute_name_13) | Tar bort attributvärdet från detta objekt. |
+| [set_values(values)](#set_values_values_12) | Sätter nya värden för alla attribut.<br/>            Överväg även att använda metoden [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) för att effektivisera att sätta värden i ett enda anrop. |
+| [unset_value(attribute_name)](#unset_value_attribute_name_13) | Tar bort attributvärdet från detta feature. |
 
 
 ### Method: copy_values(input_feature) {#copy_values_input_feature_1}
@@ -42,13 +42,13 @@ url: /sv/python-net/aspose.gis/feature/
  copy_values(input_feature) 
 ```
 
-Kopierar attributvärden från en annan feature.
+Kopierar attributvärden från ett annat feature.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | Objektet att kopiera värden från. |
+| input_feature | [Feature](/psd/python-net/aspose.gis/feature) | Feature att kopiera värden från. |
 
 ### Method: get_value(attribute_name) {#get_value_attribute_name_2}
 
@@ -57,7 +57,7 @@ Kopierar attributvärden från en annan feature.
  get_value(attribute_name) 
 ```
 
-Hämtar värdet på ett attribut.
+Hämtar värdet för ett attribut.
 
 **Parameters:**
 
@@ -69,7 +69,7 @@ Hämtar värdet på ett attribut.
 
 | Typ | Beskrivning |
 | :- | :- |
-| objekt | Värdet på attributet. |
+| object | Värde för attributet. |
 
 
 ### Method: get_value_or_default(attribute_name, default_value) {#get_value_or_default_attribute_name_default_value_3}
@@ -79,20 +79,20 @@ Hämtar värdet på ett attribut.
  get_value_or_default(attribute_name, default_value) 
 ```
 
-Hämtar värdet på ett attribut, eller [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) om värdet är odefinierat eller <c>null</c>.
+Hämtar värdet för ett attribut, eller [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) om värdet är odefinierat eller <c>null</c>.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | attribute_name | string | Namnet på attributet. |
-| default_value | objekt | Värdet att returnera om attributvärdet saknas. Standardvärdet är <see langword="null" />. |
+| default_value | object | Värdet att returnera om attributvärdet saknas. Standardvärdet är <see langword="null" />. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| objekt | Värdet på attributet. |
+| object | Värde för attributet. |
 
 
 ### Method: get_values(values, default_value) {#get_values_values_default_value_4}
@@ -108,14 +108,14 @@ Returnerar värdena för alla attribut i en array.
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| värden | objekt |  |
-| default_value | objekt | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är <see langword="null" />.<br/>            Överväg att använda '.Value' för att skilja mellan 'ej satt' och '<see langword="null" />'-värden. |
+| värden | object |  |
+| default_value | object | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är <see langword="null" />.<br/>            Överväg att använda '.Value' för att skilja mellan 'ej satt' och '<see langword="null" />'-värden. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| int | Antalet kopierade attribut. |
+| int | Ett antal attribut kopierade. |
 
 
 ### Method: get_values(values_count, default_value) {#get_values_values_count_default_value_5}
@@ -132,13 +132,13 @@ Returnerar värdena för alla attribut i en array.
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | values_count | int | Antalet värden. |
-| default_value | objekt | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är <see langword="null" />.<br/>            Överväg att använda '.Value' för att skilja mellan 'ej satt' och '<see langword="null" />'-värden. |
+| default_value | object | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är <see langword="null" />.<br/>            Överväg att använda '.Value' för att skilja mellan 'ej satt' och '<see langword="null" />'-värden. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| objekt | Antalet kopierade attribut. |
+| object | Ett antal attribut kopierade. |
 
 
 ### Method: get_values_dump(default_value) {#get_values_dump_default_value_6}
@@ -148,19 +148,19 @@ Returnerar värdena för alla attribut i en array.
  get_values_dump(default_value) 
 ```
 
-Returnerar värdena för alla attribut i en array.<br/>            Överväg att använda Aspose.Gis.Feature.GetValues(int,System.Object) för att undvika extra minnesallokering.
+Returnerar värdena för alla attribut i en array.<br/>            Överväg att använda metoden Aspose.Gis.Feature.GetValues(int,System.Object) för att undvika extra minnesallokering.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| default_value | objekt | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är <see langword="null" />.<br/>            Överväg att använda '.Value' för att skilja mellan 'ej satt' och '<see langword="null" />'-värden. |
+| default_value | object | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är <see langword="null" />.<br/>            Överväg att använda '.Value' för att skilja mellan 'ej satt' och '<see langword="null" />'-värden. |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| objekt | En ny array att kopiera attributvärdena till. |
+| object | En ny array att kopiera attributvärdena till. |
 
 
 ### Method: get_values_list(attribute_name, separator, count) {#get_values_list_attribute_name_separator_count_7}
@@ -170,21 +170,21 @@ Returnerar värdena för alla attribut i en array.<br/>            Överväg att
  get_values_list(attribute_name, separator, count) 
 ```
 
-Hämtar värdelistan. Icke-generisk motsvarighet till List T GetValuesList
+Hämtar värdelistan. Icke‑generisk analog till List T GetValuesList
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | attribute_name | string | Namnet på attributet. |
-| separator | string | En sträng som används för att separera attributnamn och indexvärde i sekvensen. |
-| antal | int | Antal värden att returnera (saknade värden fylls med null) |
+| separator | string | En sträng som används för att separera attributnamn och indexvärde i en sekvens. |
+| antal | int | Antal värden att returnera (saknade värden fylls i som null) |
 
 **Returns**
 
 | Typ | Beskrivning |
 | :- | :- |
-| objekt | Lista med värden för attributen vars namn skiljer sig åt efter sekvensens indexvärde. |
+| object | Lista över värden för attributen vars namn skiljer sig åt efter sekvensens indexvärde. |
 
 
 ### Method: is_value_null(attribute_name) {#is_value_null_attribute_name_8}
@@ -194,7 +194,7 @@ Hämtar värdelistan. Icke-generisk motsvarighet till List T GetValuesList
  is_value_null(attribute_name) 
 ```
 
-Bestämmer om det angivna attributet har uttryckligen satts till <c>null</c>-värde.
+Avgör om det angivna attributet har satts explicit till <c>null</c>-värde.
 
 **Parameters:**
 
@@ -216,7 +216,7 @@ Bestämmer om det angivna attributet har uttryckligen satts till <c>null</c>-vä
  is_value_set(attribute_name) 
 ```
 
-Kontrollerar om attributvärdet är satt i detta objekt.
+Kontrollerar om attributvärdet är satt i detta feature.
 
 **Parameters:**
 
@@ -238,14 +238,14 @@ Kontrollerar om attributvärdet är satt i detta objekt.
  set_value(attribute_name, value) 
 ```
 
-Sätter värdet. Icke-generisk motsvarighet till void SetValue (string attributeName, T value)
+Sätter värdet. Icke‑generisk analog till void SetValue (string attributeName, T value)
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
 | attribute_name | string | Namnet på attributet. |
-| value | objekt | Värdet på attributet. |
+| värde | object | Värdet på attributet. |
 
 ### Method: set_value_null(attribute_name) {#set_value_null_attribute_name_11}
 
@@ -269,13 +269,13 @@ Sätter attributets värde till <c>null</c>.
  set_values(values) 
 ```
 
-Sätter nya värden för alla attribut.<br/>            Överväg också att använda metoden [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) för att effektivisera att sätta värden i ett enda anrop.
+Sätter nya värden för alla attribut.<br/>            Överväg även att använda metoden [Feature.copy_values(input_feature)](/psd/python-net/aspose.gis/feature/) för att effektivisera att sätta värden i ett enda anrop.
 
 **Parameters:**
 
 | Parameter | Typ | Beskrivning |
 | :- | :- | :- |
-| värden | objekt | Arrayen med nya värden. |
+| värden | object | Arrayen med nya värden. |
 
 **Returns**
 
@@ -291,7 +291,7 @@ Sätter nya värden för alla attribut.<br/>            Överväg också att anv
  unset_value(attribute_name) 
 ```
 
-Tar bort attributvärdet från detta objekt.
+Tar bort attributvärdet från detta feature.
 
 **Parameters:**
 

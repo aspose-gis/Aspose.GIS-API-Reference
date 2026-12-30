@@ -1,5 +1,5 @@
 ---
-title: "Klassen MapLayersGenerator"
+title: "MapLayersGenerator-klass"
 type: docs
 weight: 20
 url: /sv/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MapLayersGenerator()](#MapLayersGenerator__1) | Initierar en ny instans av klassen MapLayersGenerator |
+| [MapLayersGenerator()](#MapLayersGenerator__1) | Initierar en ny instans av MapLayersGenerator-klassen |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /sv/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
  MapLayersGenerator() 
 ```
 
-Initierar en ny instans av klassen MapLayersGenerator
+Initierar en ny instans av MapLayersGenerator-klassen
 
 ### Method: get_list_of_layers(options)  [static] {#get_list_of_layers_options_1}
 

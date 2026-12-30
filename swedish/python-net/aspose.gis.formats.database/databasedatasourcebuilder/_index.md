@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | Initierar en ny instans av DatabaseDataSourceBuilder‑klassen |
+| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | Initierar en ny instans av DatabaseDataSourceBuilder-klass |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |
@@ -30,7 +30,7 @@ url: /sv/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
  DatabaseDataSourceBuilder() 
 ```
 
-Initierar en ny instans av DatabaseDataSourceBuilder‑klassen
+Initierar en ny instans av DatabaseDataSourceBuilder-klass
 
 ### Method: from_query(query) {#from_query_query_1}
 

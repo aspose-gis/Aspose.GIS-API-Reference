@@ -1,5 +1,5 @@
 ---
-title: "WorldRasterDriver klass"
+title: "WorldRasterDriver-klass"
 type: docs
 weight: 10
 url: /sv/python-net/aspose.gis.formats.worldfile/worldrasterdriver/

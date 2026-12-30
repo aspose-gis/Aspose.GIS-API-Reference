@@ -1,5 +1,5 @@
 ---
-title: "Rectangle-klass"
+title: "Rectangle klass"
 type: docs
 weight: 110
 url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle/
@@ -22,11 +22,11 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| pensel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | läs/skriv |  |
+| pensel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | läs/skriv |  |
+| penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

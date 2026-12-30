@@ -1,5 +1,5 @@
 ---
-title: "MapInfoSizes-klass"
+title: "MapInfoSizes Klass"
 type: docs
 weight: 200
 url: /sv/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
@@ -16,7 +16,7 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 ## **Constructors**
 | **Name** | **Beskrivning** |
 | :- | :- |
-| [MapInfoSizes()](#MapInfoSizes__1) | Initierar en ny instans av MapInfoSizes-klassen |
+| [MapInfoSizes()](#MapInfoSizes__1) | Initierar en ny instans av klassen MapInfoSizes |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
@@ -36,5 +36,5 @@ url: /sv/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
  MapInfoSizes() 
 ```
 
-Initierar en ny instans av MapInfoSizes-klassen
+Initierar en ny instans av klassen MapInfoSizes
 

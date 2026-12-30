@@ -12,4 +12,4 @@ url: /sv/python-net/aspose.gis.formats.esrijson/
 | **Klass** | **Beskrivning** |
 | :- | :- |
 | [EsriJsonDriver](/psd/python-net/aspose.gis.formats.esrijson/esrijsondriver/) | En drivrutin för EsriJson-formatet. |
-| [EsriJsonOptions](/psd/python-net/aspose.gis.formats.esrijson/esrijsonoptions/) | Drivrutinsspecifika alternativ för EsriJson-format. |
+| [EsriJsonOptions](/psd/python-net/aspose.gis.formats.esrijson/esrijsonoptions/) | Drivrutinsspecifika alternativ för EsriJson-formatet. |

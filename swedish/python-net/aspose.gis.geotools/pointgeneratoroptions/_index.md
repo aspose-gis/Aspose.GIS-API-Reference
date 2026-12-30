@@ -1,5 +1,5 @@
 ---
-title: "Klassen PointGeneratorOptions"
+title: "PointGeneratorOptions klass"
 type: docs
 weight: 140
 url: /sv/python-net/aspose.gis.geotools/pointgeneratoroptions/
@@ -20,9 +20,9 @@ url: /sv/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beskrivning** |
 | :- | :- | :- | :- |
-| antal | int | läs/skriv | Antal punkter att skapa. |
+| antal | int | r/w | Antal punkter att skapa. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Placeringstillstånd i genererade celler. |
-| seed | int | läs/skriv | Ett tal som används för att beräkna frövärdet för en sekvens av pseudo‑slumpmässiga tal. |
+| seed | int | r/w | Ett tal som används för att beräkna seed‑värdet för en sekvens av pseudo‑slumpmässiga tal. |
 ## **Methods**
 | **Name** | **Beskrivning** |
 | :- | :- |

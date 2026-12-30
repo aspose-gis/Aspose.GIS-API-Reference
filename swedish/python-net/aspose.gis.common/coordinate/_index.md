@@ -1,5 +1,5 @@
 ---
-title: "Coordinate Klass"
+title: "Coordinate-klass"
 type: docs
 weight: 170
 url: /sv/python-net/aspose.gis.common/coordinate/
