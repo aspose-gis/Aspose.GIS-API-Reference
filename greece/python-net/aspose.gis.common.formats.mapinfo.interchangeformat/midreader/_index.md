@@ -18,8 +18,8 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MidReader |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MidReader |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MidReader |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης MidReader |
 
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_1}
@@ -29,7 +29,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
  MidReader(path, separator, encoding) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MidReader
+Αρχικοποιεί μια νέα παρουσία της κλάσης MidReader
 
 **Parameters:**
 
@@ -46,7 +46,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
  MidReader(path, separator, encoding) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MidReader
+Αρχικοποιεί μια νέα παρουσία της κλάσης MidReader
 
 **Parameters:**
 

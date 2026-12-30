@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [get_list_of_layers(options)](#get_list_of_layers_options_1) | Λάβετε τη λίστα των στρωμάτων: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| [get_list_of_layers(options)](#get_list_of_layers_options_1) | Λάβετε τη λίστα των επιπέδων: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
 | [produce_map(options)](#produce_map_options_2) | Δημιουργήστε χάρτη. |
 
 
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
  get_list_of_layers(options) 
 ```
 
-Λάβετε τη λίστα των στρωμάτων: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
+Λάβετε τη λίστα των επιπέδων: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
 
 **Parameters:**
 
@@ -52,7 +52,7 @@ url: /el/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| System.Collections.Generic.List<VectorLayer> | Η λίστα των στρωμάτων με τη δημιουργημένη γεωμετρία. |
+| System.Collections.Generic.List<VectorLayer> | Η λίστα των επιπέδων με τη δημιουργημένη γεωμετρία. |
 
 
 ### Method: produce_map(options)  [static] {#produce_map_options_2}

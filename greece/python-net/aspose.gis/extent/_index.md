@@ -24,8 +24,8 @@ url: /el/python-net/aspose.gis/extent/
 | :- | :- | :- | :- |
 | center | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | r | Κέντρο του extent. |
 | ύψος | double | r | Ύψος του extent. |
-| is_valid | bool | r | Καθορίζει αν αυτό το [Extent](/psd/python-net/aspose.gis/extent/) είναι έγκυρο. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) που σχετίζεται με αυτό το extent.<br/>            Μπορεί να είναι <see langword="null" /> εάν το [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) είναι άγνωστο.<br/>            Χρησιμοποιήστε Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            προκειμένου να μετασχηματίσετε το extent μεταξύ διαφορετικών συστημάτων αναφοράς χώρου. |
+| is_valid | bool | r | Καθορίζει εάν αυτό το [Extent](/psd/python-net/aspose.gis/extent/) είναι έγκυρο. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) σχετίζεται με αυτό το extent.<br/>            Μπορεί να είναι <see langword=\"null\" /> εάν [Extent.spatial_reference_system](/psd/python-net/aspose.gis/extent/) είναι άγνωστο.<br/>            Χρησιμοποιήστε Aspose.Gis.Extent.GetTransformed(Aspose.Gis.SpatialReferencing.SpatialReferenceSystem)<br/>            για να μετασχηματίσετε το extent μεταξύ διαφορετικών συστημάτων αναφοράς χώρου. |
 | width | double | r | Πλάτος του extent. |
 | x_max | double | r/w | Μέγιστη τιμή του συντεταγμένου X. |
 | x_min | double | r/w | Ελάχιστη τιμή του συντεταγμένου X. |
@@ -34,15 +34,15 @@ url: /el/python-net/aspose.gis/extent/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιεί αυτό το παράδειγμα. |
-| [contains(extent)](#contains_extent_2) | Καθορίζει εάν αυτό το εύρος περιέχει το όρισμα. |
-| [contains(geometry)](#contains_geometry_3) | Καθορίζει εάν αυτό το εύρος περιέχει το όρισμα. |
-| [contains(x, y)](#contains_x_y_4) | Καθορίζει εάν αυτό το εύρος περιέχει ένα συντεταγμένο που ορίζεται από τα ορίσματα. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Επιστρέφει νέο εύρος σε καθορισμένο [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) που περιέχει αυτό το εύρος. |
-| [grow(extent)](#grow_extent_6) | Μεγαλώνει αυτό το εύρος ώστε να περιλαμβάνει το όρισμα. |
-| [grow(x, y)](#grow_x_y_7) | Μεγαλώνει αυτό το εύρος ώστε να περιλαμβάνει το καθορισμένο σημείο. |
-| [grow_x(value)](#grow_x_value_8) | Μεγαλώνει αυτό το εύρος κατά τον άξονα X ώστε να περιλαμβάνει την καθορισμένη τιμή. |
-| [grow_y(value)](#grow_y_value_9) | Μεγαλώνει αυτό το εύρος κατά τον άξονα Y ώστε να περιλαμβάνει την καθορισμένη τιμή. |
+| [clone()](#clone__1) | Κλωνοποιεί αυτή την παρουσία. |
+| [contains(extent)](#contains_extent_2) | Καθορίζει εάν αυτό το extent περιέχει το όρισμα. |
+| [contains(geometry)](#contains_geometry_3) | Καθορίζει εάν αυτό το extent περιέχει το όρισμα. |
+| [contains(x, y)](#contains_x_y_4) | Καθορίζει εάν αυτό το extent περιέχει μια συντεταγμένη που ορίζεται από τα ορίσματα. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Επιστρέφει νέο extent σε καθορισμένο [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) που περιέχει αυτό το extent. |
+| [grow(extent)](#grow_extent_6) | Μεγαλώνει αυτό το extent ώστε να περιλαμβάνει το όρισμα. |
+| [grow(x, y)](#grow_x_y_7) | Αυξάνει αυτό το εύρος ώστε να περιλαμβάνει το καθορισμένο σημείο. |
+| [grow_x(value)](#grow_x_value_8) | Αυξάνει αυτό το εύρος κατά τον άξονα X ώστε να περιλαμβάνει την καθορισμένη τιμή. |
+| [grow_y(value)](#grow_y_value_9) | Αυξάνει αυτό το εύρος κατά τον άξονα Y ώστε να περιλαμβάνει την καθορισμένη τιμή. |
 | [intersects(extent)](#intersects_extent_10) | Καθορίζει εάν αυτό το εύρος τέμνει το όρισμα. |
 | [intersects(geometry)](#intersects_geometry_11) | Καθορίζει εάν αυτό το εύρος τέμνει το όρισμα. |
 | normalize() | Ανταλλάσσει [Extent.x_min](/psd/python-net/aspose.gis/extent/) με [Extent.x_max](/psd/python-net/aspose.gis/extent/) εάν το [Extent.width](/psd/python-net/aspose.gis/extent/) είναι αρνητικό και<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) με [Extent.y_max](/psd/python-net/aspose.gis/extent/) εάν το [Extent.height](/psd/python-net/aspose.gis/extent/) είναι αρνητικό. |
@@ -99,7 +99,7 @@ url: /el/python-net/aspose.gis/extent/
  clone() 
 ```
 
-Κλωνοποιεί αυτό το παράδειγμα.
+Κλωνοποιεί αυτή την παρουσία.
 
 **Returns**
 
@@ -115,7 +115,7 @@ url: /el/python-net/aspose.gis/extent/
  contains(extent) 
 ```
 
-Καθορίζει εάν αυτό το εύρος περιέχει το όρισμα.
+Καθορίζει εάν αυτό το extent περιέχει το όρισμα.
 
 **Parameters:**
 
@@ -137,13 +137,13 @@ url: /el/python-net/aspose.gis/extent/
  contains(geometry) 
 ```
 
-Καθορίζει εάν αυτό το εύρος περιέχει το όρισμα.
+Καθορίζει εάν αυτό το extent περιέχει το όρισμα.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Ένα γεωμετρικό σχήμα για δοκιμή περιεχομένου. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Γεωμετρία για δοκιμή περιεχομένου. |
 
 **Returns**
 
@@ -159,20 +159,20 @@ url: /el/python-net/aspose.gis/extent/
  contains(x, y) 
 ```
 
-Καθορίζει εάν αυτό το εύρος περιέχει ένα συντεταγμένο που ορίζεται από τα ορίσματα.
+Καθορίζει εάν αυτό το extent περιέχει μια συντεταγμένη που ορίζεται από τα ορίσματα.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| x | double | X του συντεταγμένου. |
-| y | double | Y του συντεταγμένου. |
+| x | double | X της συντεταγμένης. |
+| y | double | Y της συντεταγμένης. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Τιμή, που υποδεικνύει εάν το συντεταγμένο βρίσκεται εντός του πλαισίου. |
+| bool | Τιμή, που υποδεικνύει εάν η συντεταγμένη βρίσκεται μέσα στο πλαίσιο οριοθέτησης. |
 
 
 ### Method: get_transformed(target_srs) {#get_transformed_target_srs_5}
@@ -182,7 +182,7 @@ url: /el/python-net/aspose.gis/extent/
  get_transformed(target_srs) 
 ```
 
-Επιστρέφει νέο εύρος σε καθορισμένο [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) που περιέχει αυτό το εύρος.
+Επιστρέφει νέο extent σε καθορισμένο [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) που περιέχει αυτό το extent.
 
 **Parameters:**
 
@@ -194,7 +194,7 @@ url: /el/python-net/aspose.gis/extent/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Το αποτέλεσμα της μετατροπής αυτού του εύρους στο καθορισμένο SRS. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Το αποτέλεσμα του μετασχηματισμού αυτού του εύρους στο καθορισμένο SRS. |
 
 
 ### Method: grow(extent) {#grow_extent_6}
@@ -204,7 +204,7 @@ url: /el/python-net/aspose.gis/extent/
  grow(extent) 
 ```
 
-Μεγαλώνει αυτό το εύρος ώστε να περιλαμβάνει το όρισμα.
+Μεγαλώνει αυτό το extent ώστε να περιλαμβάνει το όρισμα.
 
 **Parameters:**
 
@@ -219,7 +219,7 @@ url: /el/python-net/aspose.gis/extent/
  grow(x, y) 
 ```
 
-Μεγαλώνει αυτό το εύρος ώστε να περιλαμβάνει το καθορισμένο σημείο.
+Αυξάνει αυτό το εύρος ώστε να περιλαμβάνει το καθορισμένο σημείο.
 
 **Parameters:**
 
@@ -235,7 +235,7 @@ url: /el/python-net/aspose.gis/extent/
  grow_x(value) 
 ```
 
-Μεγαλώνει αυτό το εύρος κατά τον άξονα X ώστε να περιλαμβάνει την καθορισμένη τιμή.
+Αυξάνει αυτό το εύρος κατά τον άξονα X ώστε να περιλαμβάνει την καθορισμένη τιμή.
 
 **Parameters:**
 
@@ -250,7 +250,7 @@ url: /el/python-net/aspose.gis/extent/
  grow_y(value) 
 ```
 
-Μεγαλώνει αυτό το εύρος κατά τον άξονα Y ώστε να περιλαμβάνει την καθορισμένη τιμή.
+Αυξάνει αυτό το εύρος κατά τον άξονα Y ώστε να περιλαμβάνει την καθορισμένη τιμή.
 
 **Parameters:**
 
@@ -277,7 +277,7 @@ url: /el/python-net/aspose.gis/extent/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Τιμή, η οποία υποδεικνύει αν αυτό το εύρος τέμνει το όρισμα. |
+| bool | Τιμή, που υποδεικνύει εάν αυτό το εύρος τέμνει το όρισμα. |
 
 
 ### Method: intersects(geometry) {#intersects_geometry_11}
@@ -293,13 +293,13 @@ url: /el/python-net/aspose.gis/extent/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Γεωμετρία για δοκιμή τομής |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Μια γεωμετρία για δοκιμή τομής |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Τιμή, η οποία υποδεικνύει αν αυτό το εύρος τέμνει το όρισμα. |
+| bool | Τιμή, που υποδεικνύει εάν αυτό το εύρος τέμνει το όρισμα. |
 
 
 ### Method: to_polygon() {#to_polygon__12}

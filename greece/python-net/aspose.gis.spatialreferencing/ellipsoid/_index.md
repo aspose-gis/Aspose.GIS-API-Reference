@@ -22,23 +22,23 @@ url: /el/python-net/aspose.gis.spatialreferencing/ellipsoid/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| airy [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ελλειψοειδές Airy. |
+| airy [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoid Airy. |
 | epsg_code | int | r | Εάν το αναγνωριστικό αυτού του αντικειμένου είναι αναγνωριστικό EPSG - επιστρέφει τον κωδικό του. Διαφορετικά - επιστρέφει -1. |
-| grs80 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ελλειψοειδές GRS 1980. |
+| grs80 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ellipsoid GRS 1980. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου. |
-| inverse_flattening | double | r | Αντίστροφη επίπεδωση του ελλειψοειδούς. 0 εάν αυτό είναι σφαίρα. |
-| is_sphere | bool | r | Ανιχνεύει εάν αυτό το ελλειψοειδές είναι σφαίρα. |
-| is_valid | bool | r | Ανιχνεύει εάν το ελλειψοειδές είναι έγκυρο: η μισή κύρια άξονας είναι μεγαλύτερη από 0 και η αντίστροφη επίπεδωση είναι θετική ή ίση με 0. |
+| inverse_flattening | double | r | Αντίστροφη επίπεδωση του ellipsoid. 0 εάν αυτό είναι σφαίρα. |
+| is_sphere | bool | r | Ανιχνεύει εάν αυτό το ellipsoid είναι σφαίρα. |
+| is_valid | bool | r | Ανιχνεύει εάν το ellipsoid είναι έγκυρο: ο ημικύριος άξονας του είναι μεγαλύτερος από 0 και η αντίστροφη επίπεδωση είναι θετική ή ίση με 0. |
 | όνομα | string | r | Όνομα αυτού του αντικειμένου. |
-| semi_major_axis | double | r | Μισή κύρια άξονας του ελλειψοειδούς. |
-| semi_minor_axis | double | r | Μισή δευτερεύουσα άξονας του ελλειψοειδούς. Ισούται με τη μισή κύρια άξονα εάν αυτό είναι σφαίρα. |
-| wgs72 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ελλειψοειδές WGS 72. |
-| wgs84 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Ελλειψοειδές WGS 84. |
+| semi_major_axis | double | r | Ημι-κύριος άξονας του ellipsoid. |
+| semi_minor_axis | double | r | Η semi minor axis του ελλειψοειδούς. Ισούται με τη semi major axis αν αυτό είναι σφαίρα. |
+| wgs72 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | WGS 72 Ellipsoid. |
+| wgs84 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | WGS 84 Ellipsoid. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [is_equivalent(ellipsoid1, ellipsoid2)](#is_equivalent_ellipsoid1_ellipsoid2_1) | Καθορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Εάν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν την ίδια μισή κύρια άξονα και αντίστροφη επίπεδωση. |
-| [is_equivalent(other)](#is_equivalent_other_2) | Καθορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Εάν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν την ίδια μισή κύρια άξονα και αντίστροφη επίπεδωση. |
+| [is_equivalent(ellipsoid1, ellipsoid2)](#is_equivalent_ellipsoid1_ellipsoid2_1) | Καθορίζει αν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Αν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν τον ίδιο semi major axis και inverse flattening. |
+| [is_equivalent(other)](#is_equivalent_other_2) | Καθορίζει αν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Αν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν τον ίδιο semi major axis και inverse flattening. |
 
 
 ### Constructor: Ellipsoid(name, semi_major_axis, inverse_flattening, identifier) {#Ellipsoid_name_semi_major_axis_inverse_flattening_identifier_1}
@@ -55,8 +55,8 @@ url: /el/python-net/aspose.gis.spatialreferencing/ellipsoid/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | όνομα | string | Όνομα του ελλειψοειδούς. |
-| semi_major_axis | double | Μισή κύρια άξονας του ελλειψοειδούς. |
-| inverse_flattening | double | Αντίστροφη επίπεδωση του ελλειψοειδούς. Πρέπει να είναι 0 για τη δημιουργία σφαιροειδούς. |
+| semi_major_axis | double | Ημι-κύριος άξονας του ellipsoid. |
+| inverse_flattening | double | Inverse flattening του ελλειψοειδούς. Θα πρέπει να είναι 0 για να δημιουργηθεί σφαίροειδος. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Αναγνωριστικό του ελλειψοειδούς. |
 
 ### Method: is_equivalent(ellipsoid1, ellipsoid2)  [static] {#is_equivalent_ellipsoid1_ellipsoid2_1}
@@ -66,7 +66,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/ellipsoid/
  is_equivalent(ellipsoid1, ellipsoid2) 
 ```
 
-Καθορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Εάν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν την ίδια μισή κύρια άξονα και αντίστροφη επίπεδωση.
+Καθορίζει αν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Αν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν τον ίδιο semi major axis και inverse flattening.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/ellipsoid/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Τιμή bool, που υποδεικνύει εάν δύο ελλειψοειδή είναι ισοδύναμα. |
+| bool | Τιμή bool, που υποδεικνύει αν δύο ελλειψοειδή είναι ισοδύναμα. |
 
 
 ### Method: is_equivalent(other) {#is_equivalent_other_2}
@@ -89,7 +89,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/ellipsoid/
  is_equivalent(other) 
 ```
 
-Καθορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Εάν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν την ίδια μισή κύρια άξονα και αντίστροφη επίπεδωση.
+Καθορίζει αν δύο ελλειψοειδή είναι ισοδύναμα.<br/>            Αν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν τον ίδιο semi major axis και inverse flattening.
 
 **Parameters:**
 
@@ -101,6 +101,6 @@ url: /el/python-net/aspose.gis.spatialreferencing/ellipsoid/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Τιμή bool, που υποδεικνύει εάν δύο ελλειψοειδή είναι ισοδύναμα. |
+| bool | Τιμή bool, που υποδεικνύει αν δύο ελλειψοειδή είναι ισοδύναμα. |
 
 

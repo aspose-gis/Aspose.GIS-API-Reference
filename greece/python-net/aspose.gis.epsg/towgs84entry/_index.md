@@ -1,5 +1,5 @@
 ---
-title: "ToWgs84Entry Κλάση"
+title: "Κλάση ToWgs84Entry"
 type: docs
 weight: 110
 url: /el/python-net/aspose.gis.epsg/towgs84entry/
@@ -26,7 +26,7 @@ url: /el/python-net/aspose.gis.epsg/towgs84entry/
 | rx | float | r |  |
 | ry | float | r |  |
 | rz | float | r |  |
-| κλίμακα | float | r |  |
+| scale | float | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -61,7 +61,7 @@ url: /el/python-net/aspose.gis.epsg/towgs84entry/
 | rx | float |  |
 | ry | float |  |
 | rz | float |  |
-| κλίμακα | float |  |
+| scale | float |  |
 
 **Returns**
 

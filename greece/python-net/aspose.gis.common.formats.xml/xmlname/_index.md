@@ -1,5 +1,5 @@
 ---
-title: "XmlName Κλάση"
+title: "Κλάση XmlName"
 type: docs
 weight: 50
 url: /el/python-net/aspose.gis.common.formats.xml/xmlname/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlname/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlName(local_name)](#XmlName_local_name_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XmlName |
+| [XmlName(local_name)](#XmlName_local_name_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης XmlName |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlname/
  XmlName(local_name) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XmlName
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης XmlName
 
 **Parameters:**
 

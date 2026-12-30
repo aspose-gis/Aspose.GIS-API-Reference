@@ -1,5 +1,5 @@
 ---
-title: "TabFileData Κλάση"
+title: "TabFileData Class"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/

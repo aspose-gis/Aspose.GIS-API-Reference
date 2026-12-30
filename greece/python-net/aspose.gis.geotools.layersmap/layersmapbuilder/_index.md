@@ -1,5 +1,5 @@
 ---
-title: "LayersMapBuilder Κλάση"
+title: "Κλάση LayersMapBuilder"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LayersMapBuilder()](#LayersMapBuilder__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LayersMapBuilder |
+| [LayersMapBuilder()](#LayersMapBuilder__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LayersMapBuilder |
 
 
 ### Constructor: LayersMapBuilder() {#LayersMapBuilder__1}
@@ -26,5 +26,5 @@ url: /el/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
  LayersMapBuilder() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LayersMapBuilder
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LayersMapBuilder
 

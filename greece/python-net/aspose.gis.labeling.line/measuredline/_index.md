@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.labeling.line/measuredline/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MeasuredLine(line)](#MeasuredLine_line_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MeasuredLine |
+| [MeasuredLine(line)](#MeasuredLine_line_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MeasuredLine |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.labeling.line/measuredline/
  MeasuredLine(line) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MeasuredLine
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MeasuredLine
 
 **Parameters:**
 

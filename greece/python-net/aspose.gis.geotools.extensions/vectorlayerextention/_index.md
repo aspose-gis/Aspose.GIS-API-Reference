@@ -17,7 +17,7 @@ url: /el/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 | **Name** | **Description** |
 | :- | :- |
 | [add_features(layer, geometries)](#add_features_layer_geometries_1) | Προσθήκη χαρακτηριστικών χρησιμοποιώντας γενική λίστα. |
-| [read_geometries(layer)](#read_geometries_layer_2) | Ανάγνωση μόνο γεωμετριών από το στρώμα. |
+| [read_geometries(layer)](#read_geometries_layer_2) | Ανάγνωση μόνο γεωμετριών από τη στρώση. |
 
 
 ### Method: add_features(layer, geometries)  [static] {#add_features_layer_geometries_1}
@@ -33,8 +33,8 @@ url: /el/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα για προσθήκη. |
-| geometries | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Γεωμετρίες εισόδου. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Η στρώση προς προσθήκη. |
+| geometries | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Είσοδος γεωμετρίων. |
 
 ### Method: read_geometries(layer)  [static] {#read_geometries_layer_2}
 
@@ -43,18 +43,18 @@ url: /el/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
  read_geometries(layer) 
 ```
 
-Ανάγνωση μόνο γεωμετριών από το στρώμα.
+Ανάγνωση μόνο γεωμετριών από τη στρώση.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το Layer για ανάγνωση. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το Στρώμα για ανάγνωση. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Τα features. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Τα χαρακτηριστικά. |
 
 

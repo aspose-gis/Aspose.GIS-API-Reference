@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.painting/svgoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SvgOptions()](#SvgOptions__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SvgOptions |
+| [SvgOptions()](#SvgOptions__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης SvgOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /el/python-net/aspose.gis.painting/svgoptions/
  SvgOptions() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SvgOptions
+Αρχικοποιεί μια νέα παρουσία της κλάσης SvgOptions
 

@@ -16,6 +16,6 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo/igraphcialobjectsfile/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
+| κοινός_τύπος_γραφικών_αντικειμένων | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 
 

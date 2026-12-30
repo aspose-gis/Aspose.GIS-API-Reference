@@ -5,7 +5,7 @@ weight: 210
 url: /el/python-net/aspose.gis.geotools/generatorplaces/
 ---
 
-Περιγράφει τις θέσεις αντικειμένων που χρησιμοποιούνται από το [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/).
+Περιγράφει τις θέσεις αντικειμένων που χρησιμοποιεί ο [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/).
 
 **Module:** [aspose.gis.geotools](/psd/python-net/aspose.gis.geotools/)
 
@@ -16,5 +16,5 @@ url: /el/python-net/aspose.gis.geotools/generatorplaces/
 ## **Members**
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
-| ΤΥΧΑΙΑ | Τοποθεσίες τυχαία. |
-| REGULAR | Τοποθεσίες στα κέντρα |
+| RANDOM | Θέσεις τυχαία. |
+| REGULAR | Θέσεις στα κέντρα |

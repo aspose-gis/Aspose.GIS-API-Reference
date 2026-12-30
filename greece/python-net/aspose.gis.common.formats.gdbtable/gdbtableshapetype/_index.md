@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
 | :- | :- |
 | MULTI_PATCH |  |
 | MULTI_POINT |  |
-| NONE |  |
+| ΚΑΝΕΝΑ |  |
 | POINT |  |
 | POLYGON |  |
 | POLYLINE |  |

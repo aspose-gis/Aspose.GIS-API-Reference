@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SldImportOptions()](#SldImportOptions__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης SldImportOptions |
+| [SldImportOptions()](#SldImportOptions__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης SldImportOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | Καθορίζει αν το Aspose.GIS επιτρέπεται να φορτώνει πηγές από το Διαδίκτυο.<br/>            Εάν οριστεί σε <see langword="false" />, τα σχήματα με απόλυτες URI που δεν ξεκινούν με 'file://' δεν θα φορτωθούν.<br/>            Η προεπιλογή είναι <see langword="false" />. |
+| load_internet_resources | bool | r/w | Καθορίζει εάν το Aspose.GIS επιτρέπεται να φορτώνει πηγές από το Διαδίκτυο.<br/>            Εάν οριστεί σε <see langword="false" />, τα σχήματα με απόλυτες URI που δεν ξεκινούν με 'file://' δεν θα φορτωθούν.<br/>            Η προεπιλογή είναι <see langword="false" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}
@@ -30,5 +30,5 @@ url: /el/python-net/aspose.gis.rendering.sld/sldimportoptions/
  SldImportOptions() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης SldImportOptions
+Αρχικοποιεί μια νέα παρουσία της κλάσης SldImportOptions
 

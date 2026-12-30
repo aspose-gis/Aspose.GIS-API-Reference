@@ -1,5 +1,5 @@
 ---
-title: "TrackingXmlReader Κλάση"
+title: "Κλάση TrackingXmlReader"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TrackingXmlReader |
+| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης TrackingXmlReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | file_offset | long | r |  |
-| line_number | int | r |  |
+| αριθμός_γραμμής | int | r |  |
 | line_position | int | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
  TrackingXmlReader(stream, dispose_stream) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TrackingXmlReader
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης TrackingXmlReader
 
 **Parameters:**
 

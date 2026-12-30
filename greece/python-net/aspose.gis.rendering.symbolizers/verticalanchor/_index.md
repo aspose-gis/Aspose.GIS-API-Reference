@@ -1,5 +1,5 @@
 ---
-title: "Απαρίθμηση VerticalAnchor"
+title: "VerticalAnchor Απαρίθμηση"
 type: docs
 weight: 180
 url: /el/python-net/aspose.gis.rendering.symbolizers/verticalanchor/

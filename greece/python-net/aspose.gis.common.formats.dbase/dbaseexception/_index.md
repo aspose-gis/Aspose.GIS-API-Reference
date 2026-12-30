@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [DBaseException()](#DBaseException__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseException |
-| [DBaseException(message)](#DBaseException_message_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseException |
+| [DBaseException()](#DBaseException__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseException |
+| [DBaseException(message)](#DBaseException_message_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseException |
 
 
 ### Constructor: DBaseException() {#DBaseException__1}
@@ -27,7 +27,7 @@ url: /el/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseException
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseException
 
 ### Constructor: DBaseException(message) {#DBaseException_message_2}
 
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException(message) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseException
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseException
 
 **Parameters:**
 

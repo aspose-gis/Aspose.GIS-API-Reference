@@ -1,5 +1,5 @@
 ---
-title: "Κλάση IAttributesConverter"
+title: "IAttributesConverter Κλάση"
 type: docs
 weight: 1470
 url: /el/python-net/aspose.gis/iattributesconverter/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis/iattributesconverter/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Προσαρμόζει ένα [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) όπως απαιτείται για το στρώμα-στόχο. |
+| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Προσαρμόζει ένα [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) όπως απαιτείται για το στρώμα προορισμού. |
 
 
 ### Method: modify_attribute(attribute, actions) {#modify_attribute_attribute_actions_1}
@@ -26,12 +26,12 @@ url: /el/python-net/aspose.gis/iattributesconverter/
  modify_attribute(attribute, actions) 
 ```
 
-Προσαρμόζει ένα [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) όπως απαιτείται για το στρώμα-στόχο.
+Προσαρμόζει ένα [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) όπως απαιτείται για το στρώμα προορισμού.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | Ένα αντίγραφο ενός χαρακτηριστικού του αρχικού στρώματος. |
-| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Καθορίζει προαιρετικές ενέργειες με τα χαρακτηριστικά του στρώματος προορισμού.<br/>            Για παράδειγμα, επιτρέπει την εξαίρεση του χαρακτηριστικού μας. |
+| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Καθορίζει προαιρετικές ενέργειες με τα χαρακτηριστικά του στρώματος προορισμού.<br/>            Για παράδειγμα, μας επιτρέπει να εξαιρέσουμε το χαρακτηριστικό μας. |
 

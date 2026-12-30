@@ -1,5 +1,5 @@
 ---
-title: "GeographicSpatialReferenceSystemParameters Κλάση"
+title: "GeographicSpatialReferenceSystemParameters Class"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GeographicSpatialReferenceSystemParameters |
+| [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GeographicSpatialReferenceSystemParameters |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,5 +36,5 @@ url: /el/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
  GeographicSpatialReferenceSystemParameters() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης GeographicSpatialReferenceSystemParameters
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GeographicSpatialReferenceSystemParameters
 

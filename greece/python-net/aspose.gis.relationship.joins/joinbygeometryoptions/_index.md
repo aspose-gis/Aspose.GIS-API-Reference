@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | Δημιουργεί ένα νέο αντικείμενο. |
+| [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | Δημιουργήστε μια νέα παρουσία. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /el/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
  JoinByGeometryOptions() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο.
+Δημιουργήστε μια νέα παρουσία.
 

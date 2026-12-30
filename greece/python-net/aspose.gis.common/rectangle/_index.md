@@ -16,13 +16,13 @@ url: /el/python-net/aspose.gis.common/rectangle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Rectangle()](#Rectangle__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle |
-| [Rectangle(top_left, size)](#Rectangle_top_left_size_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle |
-| [Rectangle(x, y, width, height)](#Rectangle_x_y_width_height_3) | Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle |
+| [Rectangle()](#Rectangle__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle |
+| [Rectangle(top_left, size)](#Rectangle_top_left_size_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle |
+| [Rectangle(x, y, width, height)](#Rectangle_x_y_width_height_3) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| area | double | r |  |
+| εμβαδόν | double | r |  |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | bottom_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.common/rectangle/
  Rectangle() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle
 
 ### Constructor: Rectangle(top_left, size) {#Rectangle_top_left_size_2}
 
@@ -51,7 +51,7 @@ url: /el/python-net/aspose.gis.common/rectangle/
  Rectangle(top_left, size) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle
 
 **Parameters:**
 
@@ -67,7 +67,7 @@ url: /el/python-net/aspose.gis.common/rectangle/
  Rectangle(x, y, width, height) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle
 
 **Parameters:**
 

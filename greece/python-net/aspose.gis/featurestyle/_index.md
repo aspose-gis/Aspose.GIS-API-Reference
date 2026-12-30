@@ -18,6 +18,6 @@ url: /el/python-net/aspose.gis/featurestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Λαμβάνει μια παρουσία του στυλ null. |
+| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Λαμβάνει ένα στιγμιότυπο του στυλ null. |
 
 

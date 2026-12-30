@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Labeling"
+title: "Labeling Class"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.rendering.labelings/labeling/
@@ -16,6 +16,6 @@ url: /el/python-net/aspose.gis.rendering.labelings/labeling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Λαμβάνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Παίρνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 
 

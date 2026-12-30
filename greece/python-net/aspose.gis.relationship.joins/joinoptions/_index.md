@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.relationship.joins/joinoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [JoinOptions()](#JoinOptions__1) | Δημιουργεί ένα νέο αντικείμενο. |
+| [JoinOptions()](#JoinOptions__1) | Δημιουργήστε μια νέα παρουσία. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | join_attribute_name | string | r/w | Καθορίζει ένα όνομα ιδιότητας του ενωμένου στρώματος του οποίου η τιμή θα χρησιμοποιηθεί στο [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/). |
-| join_attribute_names | list[str] | r/w | Καθορίζει μια λίστα ονομάτων ιδιοτήτων προς ένωση.<br/>            Εάν είναι <see langword="null" /> ή κενή, όλες οι ιδιότητες του ενωμένου στρώματος θα ενωθούν. |
+| join_attribute_names | list[str] | r/w | Καθορίζει μια λίστα από ονόματα ιδιοτήτων προς ένωση.<br/>            Εάν είναι <see langword="null" /> ή κενή, όλες οι ιδιότητες του ενωμένου στρώματος θα ενωθούν. |
 | joined_attributes_prefix | string | r/w | Καθορίζει μια συμβολοσειρά προθέματος για τα ονόματα των ενωμένων ιδιοτήτων. Η προεπιλογή είναι "joined_". |
 | target_attribute_name | string | r/w | Καθορίζει ένα όνομα ιδιότητας του κύριου στρώματος του οποίου η τιμή θα χρησιμοποιηθεί στο [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/). |
 
@@ -33,5 +33,5 @@ url: /el/python-net/aspose.gis.relationship.joins/joinoptions/
  JoinOptions() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο.
+Δημιουργήστε μια νέα παρουσία.
 

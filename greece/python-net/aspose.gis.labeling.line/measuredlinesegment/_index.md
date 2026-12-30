@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.labeling.line/measuredlinesegment/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MeasuredLineSegment |
+| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MeasuredLineSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /el/python-net/aspose.gis.labeling.line/measuredlinesegment/
  MeasuredLineSegment(measured_line, start_index, end_index) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MeasuredLineSegment
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MeasuredLineSegment
 
 **Parameters:**
 

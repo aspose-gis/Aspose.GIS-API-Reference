@@ -20,16 +20,16 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Σημείο στόχου της διαδρομής |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Σημείο στόχου του δρόμου |
 | is_move_only_road | bool | r/w | Βρείτε τη διαδρομή μόνο με δρόμο |
 | is_scale_fixed | bool | r | Η κλίμακα είναι σταθερή |
 | radius | double | r/w | Ακτίνα για αναζήτηση |
-| κλίμακα | int | r/w | Κλίμακα του χάρτη |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Αρχικό σημείο της διαδρομής |
+| scale | int | r/w | Κλίμακα του χάρτη |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Σημείο εκκίνησης του δρόμου |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο. |
+| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο μεταξύ τους. |
 
 
 ### Constructor: WayOptions(scale) {#WayOptions_scale_1}
@@ -45,7 +45,7 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| κλίμακα | int | η σταθερά κλίμακας |
+| scale | int | η σταθερή κλίμακα |
 
 ### Method: clone() {#clone__1}
 
@@ -54,12 +54,12 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
  clone() 
 ```
 
-Κλωνοποιήστε το αντικείμενο σε ένα άλλο.
+Κλωνοποιήστε το αντικείμενο μεταξύ τους.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Κλωνοποιήστε το αντικείμενο μεταξύ τους [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Αντιγράψτε το αντικείμενο σε ένα άλλο [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
 
 

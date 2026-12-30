@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapLayerOptions()](#MapLayerOptions__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MapLayerOptions |
+| [MapLayerOptions()](#MapLayerOptions__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapLayerOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Ετικετοποίηση των χαρακτηριστικών. Προεπιλογή είναι null. |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Διανυσματικό επίπεδο. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Διανυσματικό layer. |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Καθορίζει μια τιμή για τη χωρική αναφορά ενός στρώματος. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Διανυσματικός συμβολιστής. |
 
@@ -33,5 +33,5 @@ url: /el/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
  MapLayerOptions() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MapLayerOptions
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapLayerOptions
 

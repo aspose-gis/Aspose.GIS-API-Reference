@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common/globoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GlobOptions()](#GlobOptions__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GlobOptions |
+| [GlobOptions()](#GlobOptions__1) | Δημιουργεί μια νέα παρουσία της κλάσης GlobOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /el/python-net/aspose.gis.common/globoptions/
  GlobOptions() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GlobOptions
+Δημιουργεί μια νέα παρουσία της κλάσης GlobOptions
 

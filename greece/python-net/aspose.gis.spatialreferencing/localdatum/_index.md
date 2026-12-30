@@ -22,7 +22,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/localdatum/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| datum_type | int | r | Ακέραιος αριθμός, που υποδεικνύει τη μέθοδο μέτρησης που χρησιμοποιήθηκε. |
+| datum_type | int | r | Ένας ακέραιος αριθμός, που υποδεικνύει τη μέθοδο μέτρησης που χρησιμοποιήθηκε. |
 | epsg_code | int | r | Εάν το αναγνωριστικό αυτού του αντικειμένου είναι αναγνωριστικό EPSG - επιστρέφει τον κωδικό του. Διαφορετικά - επιστρέφει -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου. |
 | όνομα | string | r | Όνομα αυτού του αντικειμένου. |

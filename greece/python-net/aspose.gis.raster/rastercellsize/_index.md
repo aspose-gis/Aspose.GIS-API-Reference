@@ -1,5 +1,5 @@
 ---
-title: "RasterCellSize Κλάση"
+title: "Κλάση RasterCellSize"
 type: docs
 weight: 50
 url: /el/python-net/aspose.gis.raster/rastercellsize/
@@ -22,12 +22,12 @@ url: /el/python-net/aspose.gis.raster/rastercellsize/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ύψος | double | r | Υπολογίστε το ύψος pixel. |
-| scale_x | double | r/w | Λαμβάνει ή ορίζει το x-συστατικό του πλάτους pixel (x-κλίμακα). |
-| scale_y | double | r/w | Λαμβάνει ή ορίζει το y-συστατικό του ύψους pixel (y-κλίμακα), συνήθως αρνητικό. |
-| skew_x | double | r/w | Λαμβάνει ή ορίζει το x-συστατικό του ύψους pixel (x-skew). |
-| skew_y | double | r/w | Λαμβάνει ή ορίζει το y-συστατικό του πλάτους pixel (y-skew). |
-| width | double | r | Υπολογίστε το πλάτος pixel. |
+| ύψος | double | r | Υπολογίστε το ύψος του pixel. |
+| scale_x | double | r/w | Λαμβάνει ή ορίζει το στοιχείο x του πλάτους pixel (κλίμακα x). |
+| scale_y | double | r/w | Λαμβάνει ή ορίζει το στοιχείο y του ύψους pixel (κλίμακα y), συνήθως αρνητικό. |
+| skew_x | double | r/w | Λαμβάνει ή ορίζει το στοιχείο x του ύψους pixel (κλίση x). |
+| skew_y | double | r/w | Λαμβάνει ή ορίζει το στοιχείο y του πλάτους pixel (κλίση y). |
+| width | double | r | Υπολογίστε το πλάτος του pixel. |
 
 
 ### Constructor: RasterCellSize() {#RasterCellSize__1}

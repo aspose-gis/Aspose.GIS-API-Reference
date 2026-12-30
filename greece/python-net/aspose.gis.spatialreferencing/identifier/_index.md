@@ -21,7 +21,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/identifier/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | authority_name | string | r | Ένα όνομα αρχής, που έδωσε ένα [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
-| authority_unique_identifier | string | r | Ένας μοναδικός τρόπος για να αναπαραστήσετε ένα αντικείμενο εντός ενός [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
+| authority_unique_identifier | string | r | Ένας μοναδικός τρόπος για να αναπαραστήσετε ένα αντικείμενο μέσα σε ένα [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -58,13 +58,13 @@ url: /el/python-net/aspose.gis.spatialreferencing/identifier/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| epsg_code | int | Κωδικός EPSG. |
+| epsg_code | int | Κώδικας EPSG. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Νέο αναγνωριστικό με [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" και [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" />.<br/>            Εάν <paramref name=\"epsgCode\" /> είναι μικρότερο από 0 - επιστρέφει <see langword=\"null\" />; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Νέο αναγνωριστικό με [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" και [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            Εάν το <paramref name="epsgCode" /> είναι μικρότερο από 0 - επιστρέψτε <see langword="null" />; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -80,6 +80,6 @@ url: /el/python-net/aspose.gis.spatialreferencing/identifier/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| int | Αναγνωριστικό EPSG που αντιπροσωπεύεται από αυτό το αντικείμενο. Εάν αυτό το αντικείμενο δεν αντιπροσωπεύει αναγνωριστικό EPSG - επιστρέφει -1. |
+| int | Αναγνωριστικό EPSG που αντιπροσωπεύεται από αυτό το αντικείμενο. Εάν αυτό το αντικείμενο δεν αντιπροσωπεύει ένα αναγνωριστικό EPSG - επιστρέψτε -1. |
 
 

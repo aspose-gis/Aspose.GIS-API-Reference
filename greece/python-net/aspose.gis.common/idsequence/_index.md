@@ -1,5 +1,5 @@
 ---
-title: "Κλάση IdSequence"
+title: "IdSequence Κλάση"
 type: docs
 weight: 540
 url: /el/python-net/aspose.gis.common/idsequence/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common/idsequence/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [IdSequence(prefix)](#IdSequence_prefix_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης IdSequence |
+| [IdSequence(prefix)](#IdSequence_prefix_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης IdSequence |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -30,7 +30,7 @@ url: /el/python-net/aspose.gis.common/idsequence/
  IdSequence(prefix) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης IdSequence
+Αρχικοποιεί μια νέα παρουσία της κλάσης IdSequence
 
 **Parameters:**
 

@@ -21,7 +21,7 @@ url: /el/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| απόσταση | double | r/w | Παράμετρος για έλεγχο αν το σημείο είναι κοντά στο τμήμα γραμμής. Η προεπιλεγμένη τιμή είναι 0. |
+| απόσταση | double | r/w | Παράμετρος για έλεγχο αν το σημείο είναι κοντά σε τμήμα γραμμής. Η προεπιλεγμένη τιμή είναι 0. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -50,7 +50,7 @@ url: /el/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Το αρχικό αντικείμενο. |
+| source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Το αντικείμενο προέλευσης. |
 
 ### Method: clone() {#clone__1}
 
@@ -65,6 +65,6 @@ url: /el/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Το αντίγραφο των επιλογών. |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Το κλώνο των επιλογών. |
 
 

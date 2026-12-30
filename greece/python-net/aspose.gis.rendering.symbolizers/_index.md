@@ -12,10 +12,10 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/
 | **Class** | **Description** |
 | :- | :- |
 | [GeometryGenerator](/psd/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/) | Διακοσμήστε έναν συμβολιστή για να τροποποιήσετε τη γεωμετρία του χαρακτηριστικού πριν από την απόδοση. |
-| [LayeredSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/) | Ένας συμβολιστής που αποδίδει αρκετούς άλλους συμβολιστές. |
+| [LayeredSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/) | Ένας συμβολιστής που αποδίδει πολλούς άλλους συμβολιστές. |
 | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) | Συμβολιστής σύμπλεξης σημείων. |
 | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) | Συμβολιστής γραμμής σημείων. |
-| [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) | Συμβολιστής γεμίσματος μοτίβου σημείων. |
+| [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) | Συμβολιστής γεμίσματος προτύπου σημείων. |
 | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | Εφαρμόζει τον σωστό συμβολιστή σε μια γεωμετρία χαρακτηριστικού ανάλογα με τον τύπο της γεωμετρίας. |
 | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) | Ο <c>NullSymbolizer</c> δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
 | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) | Αυτός ο συμβολιστής αποδίδει μια παρεχόμενη ραστερική εικόνα. |

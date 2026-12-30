@@ -1,5 +1,5 @@
 ---
-title: "Κλάση IFeatureStyle"
+title: "IFeatureStyle Κλάση"
 type: docs
 weight: 1560
 url: /el/python-net/aspose.gis/ifeaturestyle/

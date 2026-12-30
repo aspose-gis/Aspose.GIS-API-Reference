@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineState Κλάση"
+title: "Κλάση PaintEngineState"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.painting/paintenginestate/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.painting/paintenginestate/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PaintEngineState()](#PaintEngineState__1) | Δημιουργεί μια νέα παρουσία της κλάσης PaintEngineState |
+| [PaintEngineState()](#PaintEngineState__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PaintEngineState |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -45,5 +45,5 @@ url: /el/python-net/aspose.gis.painting/paintenginestate/
  PaintEngineState() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης PaintEngineState
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PaintEngineState
 

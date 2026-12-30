@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Rectangle()](#Rectangle__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle |
+| [Rectangle()](#Rectangle__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle
  Rectangle() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Rectangle
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Rectangle
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

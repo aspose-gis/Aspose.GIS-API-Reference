@@ -16,10 +16,10 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| blocks_count | int | r |  |
-| last_row_id | int | r |  |
+| αριθμός_μπλοκ | int | r |  |
+| τελευταίο_αναγνωριστικό_γραμμής | int | r |  |
 | next_row_id | int | r |  |
-| number_of_offsets_in_block | int | r |  |
+| αριθμός_μετατοπίσεων_σε_μπλοκ | int | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -134,7 +134,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| block_number | int |  |
+| αριθμός_μπλοκ | int |  |
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "MatrixTransformation Κλάση"
+title: "Κλάση MatrixTransformation"
 type: docs
 weight: 670
 url: /el/python-net/aspose.gis.common/matrixtransformation/
@@ -16,14 +16,14 @@ url: /el/python-net/aspose.gis.common/matrixtransformation/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MatrixTransformation()](#MatrixTransformation__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MatrixTransformation |
+| [MatrixTransformation()](#MatrixTransformation__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MatrixTransformation |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dx | double | r/w |  |
 | dy | double | r/w |  |
-| is_editable | bool | r |  |
-| is_null | bool | r |  |
+| είναι_επεξεργάσιμο | bool | r |  |
+| είναι_μηδενικό | bool | r |  |
 | m11 | double | r/w |  |
 | m12 | double | r/w |  |
 | m21 | double | r/w |  |
@@ -32,7 +32,7 @@ url: /el/python-net/aspose.gis.common/matrixtransformation/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης. |
+| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος. |
 | lock_from_editing() |  |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |
@@ -50,7 +50,7 @@ url: /el/python-net/aspose.gis.common/matrixtransformation/
  MatrixTransformation() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MatrixTransformation
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MatrixTransformation
 
 ### Method: clone() {#clone__1}
 
@@ -59,7 +59,7 @@ url: /el/python-net/aspose.gis.common/matrixtransformation/
  clone() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης.
+Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος.
 
 **Returns**
 

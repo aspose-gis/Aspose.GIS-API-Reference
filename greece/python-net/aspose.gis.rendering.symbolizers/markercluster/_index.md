@@ -1,5 +1,5 @@
 ---
-title: "Κλάση MarkerCluster"
+title: "MarkerCluster Κλάση"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.rendering.symbolizers/markercluster/
@@ -23,9 +23,9 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/markercluster/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει τον συμβολιστή σημείου στο κέντρο του συγκρότηματος. |
-| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει τον συμβολιστή σημείου για ένθετα σημεία συγκροτήματος. Η προεπιλογή είναι [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει τον συμβολιστή σημείων στο κέντρο του συμπλέγματος. |
+| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει τον συμβολιστή σημείων για ένθετα σημεία συμπλέγματος. Η προεπιλογή είναι [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
 
 
 ### Constructor: MarkerCluster(distance) {#MarkerCluster_distance_1}
@@ -56,5 +56,5 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/markercluster/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | Το άλλο [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) για αντιγραφή δεδομένων από. |
+| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | Το άλλο [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) από το οποίο θα αντιγραφούν τα δεδομένα. |
 

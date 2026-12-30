@@ -20,15 +20,15 @@ url: /el/python-net/aspose.gis.geotools/stargeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r/w | Αριθμός πολυγώνων για δημιουργία. |
-| maximum_star_vertex | int | r/w | Η μέγιστη εξωτερική κορυφή της παραγόμενης πλευράς. |
-| minimum_star_vertex | int | r/w | Η ελάχιστη εξωτερική κορυφή της παραγόμενης πλευράς. |
+| αριθμός | int | r/w | Αριθμός πολυγώνων προς δημιουργία. |
+| maximum_star_vertex | int | r/w | Το μέγιστο εξωτερικό κορυφαίο σημείο της παραγόμενης πλευράς. |
+| minimum_star_vertex | int | r/w | Το ελάχιστο εξωτερικό κορυφαίο σημείο της παραγόμενης πλευράς. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Λειτουργία τοποθέτησης στα παραγόμενα κελιά. |
 | seed | int | r/w | Ένας αριθμός που χρησιμοποιείται για τον υπολογισμό της τιμής seed για μια ακολουθία ψευδο-τυχαίων αριθμών. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο. |
+| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο μεταξύ τους. |
 
 
 ### Constructor: StarGeneratorOptions() {#StarGeneratorOptions__1}
@@ -47,12 +47,12 @@ url: /el/python-net/aspose.gis.geotools/stargeneratoroptions/
  clone() 
 ```
 
-Κλωνοποιήστε το αντικείμενο σε ένα άλλο.
+Κλωνοποιήστε το αντικείμενο μεταξύ τους.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Κλωνοποίηση αντικειμένου μεταξύ τους [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
+| [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 
 

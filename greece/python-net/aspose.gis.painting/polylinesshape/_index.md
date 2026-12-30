@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.painting/polylinesshape/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PolylinesShape()](#PolylinesShape__1) | Δημιουργεί μια νέα παρουσία της κλάσης PolylinesShape |
+| [PolylinesShape()](#PolylinesShape__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της PolylinesShape κλάσης |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| πολυγραμμές | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
+| polylines | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -35,5 +35,5 @@ url: /el/python-net/aspose.gis.painting/polylinesshape/
  PolylinesShape() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης PolylinesShape
+Αρχικοποιεί ένα νέο στιγμιότυπο της PolylinesShape κλάσης
 

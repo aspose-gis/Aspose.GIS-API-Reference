@@ -113,9 +113,9 @@ url: /el/python-net/aspose.gis.common/numberoperations/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| a | double |  |
+| α | double |  |
 | b | double |  |
-| epsilon | double |  |
+| εψιλον | double |  |
 
 **Returns**
 
@@ -137,9 +137,9 @@ url: /el/python-net/aspose.gis.common/numberoperations/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| a | double |  |
+| α | double |  |
 | b | double |  |
-| epsilon | double |  |
+| εψιλον | double |  |
 
 **Returns**
 
@@ -161,9 +161,9 @@ url: /el/python-net/aspose.gis.common/numberoperations/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| a | double |  |
+| α | double |  |
 | b | double |  |
-| epsilon | double |  |
+| εψιλον | double |  |
 
 **Returns**
 
@@ -207,9 +207,9 @@ url: /el/python-net/aspose.gis.common/numberoperations/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| a | double |  |
+| α | double |  |
 | b | double |  |
-| epsilon | double |  |
+| εψιλον | double |  |
 
 **Returns**
 
@@ -231,9 +231,9 @@ url: /el/python-net/aspose.gis.common/numberoperations/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| a | double |  |
+| α | double |  |
 | b | double |  |
-| epsilon | double |  |
+| εψιλον | double |  |
 
 **Returns**
 
@@ -255,8 +255,8 @@ url: /el/python-net/aspose.gis.common/numberoperations/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
-| ανοχή | double |  |
+| γεωγραφικό_μήκος_σε_ακτίνια | double |  |
+| ανεχοχή | double |  |
 
 **Returns**
 

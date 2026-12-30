@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.labeling/labelsplacer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LabelsPlacer |
-| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LabelsPlacer |
+| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LabelsPlacer |
+| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LabelsPlacer |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -33,7 +33,7 @@ url: /el/python-net/aspose.gis.labeling/labelsplacer/
  LabelsPlacer(bounding_rectangle) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LabelsPlacer
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LabelsPlacer
 
 **Parameters:**
 
@@ -48,7 +48,7 @@ url: /el/python-net/aspose.gis.labeling/labelsplacer/
  LabelsPlacer(x_min, y_min, x_max, y_max) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LabelsPlacer
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LabelsPlacer
 
 **Parameters:**
 

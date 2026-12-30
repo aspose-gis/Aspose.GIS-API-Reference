@@ -1,5 +1,5 @@
 ---
-title: "PenStyle Απαρίθμηση"
+title: "Απαρίθμηση PenStyle"
 type: docs
 weight: 240
 url: /el/python-net/aspose.gis.painting/penstyle/
@@ -20,6 +20,6 @@ url: /el/python-net/aspose.gis.painting/penstyle/
 | DASH |  |
 | DASH_DOT |  |
 | DASH_DOT_DOT |  |
-| DOT |  |
-| NONE |  |
-| SOLID |  |
+| ΚΟΜΜΑ |  |
+| ΚΑΝΕΝΑ |  |
+| ΣΤΑΘΕΡΗ |  |

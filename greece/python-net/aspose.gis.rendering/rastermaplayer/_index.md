@@ -1,5 +1,5 @@
 ---
-title: "Κατηγορία RasterMapLayer"
+title: "RasterMapLayer Κλάση"
 type: docs
 weight: 250
 url: /el/python-net/aspose.gis.rendering/rastermaplayer/
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.rendering/rastermaplayer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Στρώμα raster. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer για χρήση στην απόδοση του στρώματος. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο colorizer. |
-| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά την απελευθέρωση του αντικειμένου [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); διαφορετικά, <see langword="false" />. |
+| layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Raster στρώμα. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer για χρήση στην απόδοση του στρώματος. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος colorizer. |
+| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά το αντικείμενο [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) να απελευθερωθεί· διαφορετικά, <see langword="false" />. |
 

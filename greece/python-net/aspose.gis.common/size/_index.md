@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common/size/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Size()](#Size__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Size |
-| [Size(width, height)](#Size_width_height_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Size |
+| [Size()](#Size__1) | Αρχικοποιεί μια νέα παρουσία της Size κλάσης |
+| [Size(width, height)](#Size_width_height_2) | Αρχικοποιεί μια νέα παρουσία της Size κλάσης |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.common/size/
  Size() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Size
+Αρχικοποιεί μια νέα παρουσία της Size κλάσης
 
 ### Constructor: Size(width, height) {#Size_width_height_2}
 
@@ -45,7 +45,7 @@ url: /el/python-net/aspose.gis.common/size/
  Size(width, height) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Size
+Αρχικοποιεί μια νέα παρουσία της Size κλάσης
 
 **Parameters:**
 

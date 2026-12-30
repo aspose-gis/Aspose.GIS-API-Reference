@@ -24,19 +24,19 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει το ύψος του marker. |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου. |
+| height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει το ύψος του δείκτη. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | Καθορίζει ποια πλευρά του σχήματος του δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου. |
 | horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την οριζόντια μετατόπιση από τη θέση ενός σημείου προς το σημείο αγκύρωσης του σχήματος. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
 | opacity | double | r/w | Διαφάνεια του επιπέδου. Η προεπιλεγμένη τιμή είναι 1.0. |
-| περιστροφή | double | r/w | Καθορίζει την περιστροφή του συμβόλου γύρω από το κεντρικό του σημείο, σε δεκαδικούς μοίρες.<br/>            Οι θετικές τιμές υποδεικνύουν περιστροφή προς τη φορά των δεικτών του ρολογιού, οι αρνητικές τιμές υποδεικνύουν περιστροφή αντίθετη προς τη φορά των δεικτών. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί κάθετα με τη θέση του σημείου. |
+| περιστροφή | double | r/w | Καθορίζει την περιστροφή του συμβόλου γύρω από το κεντρικό του σημείο, σε δεκαδικούς μοίρες.<br/>            Οι θετικές τιμές υποδεικνύουν περιστροφή στη δεξιόστροφη κατεύθυνση, οι αρνητικές τιμές υποδεικνύουν αντίστροφη περιστροφή. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Καθορίζει ποια πλευρά του σχήματος του δείκτη θα ευθυγραμμιστεί κάθετα με τη θέση του σημείου. |
 | vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την κάθετη μετατόπιση από τη θέση ενός σημείου προς το σημείο αγκύρωσης του σχήματος. |
-| width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει το πλάτος του marker. |
+| width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει το πλάτος του δείκτη. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιεί αυτό το παράδειγμα. |
+| [clone()](#clone__1) | Κλωνοποιεί αυτή την παρουσία. |
 
 
 ### Constructor: RasterImageMarker(image_path) {#RasterImageMarker_image_path_1}
@@ -91,7 +91,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
  clone() 
 ```
 
-Κλωνοποιεί αυτό το παράδειγμα.
+Κλωνοποιεί αυτή την παρουσία.
 
 **Returns**
 

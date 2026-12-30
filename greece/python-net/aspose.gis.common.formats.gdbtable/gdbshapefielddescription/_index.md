@@ -1,5 +1,5 @@
 ---
-title: "GdbShapeFieldDescription κλάση"
+title: "GdbShapeFieldDescription Κλάση"
 type: docs
 weight: 120
 url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
@@ -22,13 +22,13 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alias | string | r/w |  |
+| ψευδώνυμο | string | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| default_value | object | r/w |  |
+| default_value | αντικείμενο | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | has_m | bool | r/w |  |
 | has_z | bool | r/w |  |
-| is_nullable | bool | r/w |  |
+| είναι_μη_μηδενικό | bool | r/w |  |
 | m_origin | double | r/w |  |
 | m_scale | double | r/w |  |
 | m_tolerance | double | r/w |  |

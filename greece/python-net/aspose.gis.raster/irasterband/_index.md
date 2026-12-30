@@ -1,5 +1,5 @@
 ---
-title: "IRasterBand Κλάση"
+title: "Κλάση IRasterBand"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.raster/irasterband/

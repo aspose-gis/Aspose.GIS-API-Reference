@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.labeling/labelsindex/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LabelsIndex()](#LabelsIndex__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LabelsIndex |
+| [LabelsIndex()](#LabelsIndex__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LabelsIndex |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r |  |
+| αριθμός | int | r |  |
 | ετικέτες | System.Collections.Generic.IEnumerable<PlacedLabel> | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.labeling/labelsindex/
  LabelsIndex() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LabelsIndex
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LabelsIndex
 
 ### Method: has_intersections(position) {#has_intersections_position_1}
 

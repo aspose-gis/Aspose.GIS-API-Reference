@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Color"
+title: "Κλάση Χρώματος"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/color/
@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Color()](#Color__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Color |
-| [Color(r, g, b)](#Color_r_g_b_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης Color |
+| [Color()](#Color__1) | Δημιουργεί μια νέα παρουσία της κλάσης Color |
+| [Color(r, g, b)](#Color_r_g_b_2) | Δημιουργεί μια νέα παρουσία της κλάσης Color |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Color
+Δημιουργεί μια νέα παρουσία της κλάσης Color
 
 ### Constructor: Color(r, g, b) {#Color_r_g_b_2}
 
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color(r, g, b) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Color
+Δημιουργεί μια νέα παρουσία της κλάσης Color
 
 **Parameters:**
 

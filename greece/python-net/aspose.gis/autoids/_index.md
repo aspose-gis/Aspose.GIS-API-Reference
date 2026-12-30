@@ -17,5 +17,5 @@ url: /el/python-net/aspose.gis/autoids/
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
 | GUID | Δημιουργία Guid Ids. |
-| NONE | Απόκρυψη Auto Ids. |
+| ΚΑΝΕΝΑ | Απόκρυψη Auto Ids. |
 | ΑΡΙΘΜΟΣ | Αύξηση Number Ids. |

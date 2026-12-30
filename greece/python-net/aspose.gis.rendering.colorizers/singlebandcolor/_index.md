@@ -18,12 +18,12 @@ url: /el/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SingleBandColor()](#SingleBandColor__1) | Αρχικοποιεί ένα νέο αντικείμενο της [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) κλάσης. |
+| [SingleBandColor()](#SingleBandColor__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Καθορίζει το γκρι στοιχείο για το raster μας. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Ο [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση των κελιών στα οποία εφαρμόζεται. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Το [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση των κελιών στα οποία εφαρμόζεται. |
 
 
 ### Constructor: SingleBandColor() {#SingleBandColor__1}
@@ -33,5 +33,5 @@ url: /el/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
  SingleBandColor() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) κλάσης.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/).
 

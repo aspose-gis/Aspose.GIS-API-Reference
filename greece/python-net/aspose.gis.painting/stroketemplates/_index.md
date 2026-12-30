@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.painting/stroketemplates/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [StrokeTemplates()](#StrokeTemplates__1) | Δημιουργεί μια νέα παρουσία της κλάσης StrokeTemplates |
+| [StrokeTemplates()](#StrokeTemplates__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης StrokeTemplates |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /el/python-net/aspose.gis.painting/stroketemplates/
  StrokeTemplates() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης StrokeTemplates
+Αρχικοποιεί μια νέα παρουσία της κλάσης StrokeTemplates
 
 ### Method: is_equal_pattern(multipliers, pattern)  [static] {#is_equal_pattern_multipliers_pattern_1}
 

@@ -18,12 +18,12 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapReader(path, encoding)](#MapReader_path_encoding_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MapReader |
-| [MapReader(path, encoding)](#MapReader_path_encoding_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης MapReader |
+| [MapReader(path, encoding)](#MapReader_path_encoding_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapReader |
+| [MapReader(path, encoding)](#MapReader_path_encoding_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
+| κοινός_τύπος_γραφικών_αντικειμένων | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
 
 
@@ -34,7 +34,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
  MapReader(path, encoding) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MapReader
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapReader
 
 **Parameters:**
 
@@ -50,7 +50,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
  MapReader(path, encoding) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MapReader
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapReader
 
 **Parameters:**
 

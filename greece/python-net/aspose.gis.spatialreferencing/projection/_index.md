@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Projection"
+title: "Κλάση Προβολής"
 type: docs
 weight: 170
 url: /el/python-net/aspose.gis.spatialreferencing/projection/
@@ -23,13 +23,13 @@ url: /el/python-net/aspose.gis.spatialreferencing/projection/
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου. |
 | linear_parameters_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Μονάδα που χρησιμοποιείται για γραμμικές παραμέτρους. |
 | όνομα | string | r | Όνομα αυτού του αντικειμένου. |
-| parameters_names | System.Collections.Generic.IList<string> | r | Λαμβάνει μια επαναληπτική συλλογή ονομάτων παραμέτρων που δίνονται σε αυτήν την προβολή |
+| parameters_names | System.Collections.Generic.IList<string> | r | Λαμβάνει μια συλλογή επαναληπτικών ονομάτων παραμέτρων που δίνονται σε αυτήν την προβολή |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
 | [get_parameter_value(name, type)](#get_parameter_value_name_type_1) | Λαμβάνει την παράμετρο με το συγκεκριμένο όνομα αυτής της προβολής. |
 | [is_equivalent(other)](#is_equivalent_other_2) | Καθορίζει εάν δύο προβολές είναι ισοδύναμες. Οι ισοδύναμες προβολές αντιστοιχούν (longitude, latitude) σε (x, y) με τον<br/>            ίδιο τρόπο. |
-| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Λαμβάνει την παράμετρο με το συγκεκριμένο όνομα αυτής της προβολής. Εάν δεν υπάρχει τέτοια παράμετρος - επιστρέφει <see langword="null" />. |
+| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Λαμβάνει την παράμετρο με το συγκεκριμένο όνομα αυτής της προβολής. Εάν δεν υπάρχει τέτοια παράμετρος - επιστρέφει <see langword=\"null\" />. |
 
 
 ### Method: get_parameter_value(name, type) {#get_parameter_value_name_type_1}
@@ -45,4 +45,4 @@ url: /el/python-net/aspose.gis.spatialreferencing/projection/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| όνομα | string | Όνομα της παραμέτρου. |
+| όνομα | string | Όνομα παραμέτρου. |

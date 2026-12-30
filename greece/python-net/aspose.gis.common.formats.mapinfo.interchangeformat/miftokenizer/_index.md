@@ -1,5 +1,5 @@
 ---
-title: "Κλάση MifTokenizer"
+title: "MifTokenizer Κλάση"
 type: docs
 weight: 40
 url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/
@@ -16,13 +16,13 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MifTokenizer(path)](#MifTokenizer_path_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MifTokenizer |
-| [MifTokenizer(path)](#MifTokenizer_path_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MifTokenizer |
+| [MifTokenizer(path)](#MifTokenizer_path_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MifTokenizer |
+| [MifTokenizer(path)](#MifTokenizer_path_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης MifTokenizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | κωδικοποίηση | System.Text.Encoding | r/w |  |
-| line_number | long | r |  |
+| αριθμός_γραμμής | long | r |  |
 | θέση | long | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -46,7 +46,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MifTokenizer
+Αρχικοποιεί μια νέα παρουσία της κλάσης MifTokenizer
 
 **Parameters:**
 
@@ -61,7 +61,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MifTokenizer
+Αρχικοποιεί μια νέα παρουσία της κλάσης MifTokenizer
 
 **Parameters:**
 

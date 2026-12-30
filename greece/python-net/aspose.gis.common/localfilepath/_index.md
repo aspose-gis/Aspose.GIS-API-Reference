@@ -18,11 +18,11 @@ url: /el/python-net/aspose.gis.common/localfilepath/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LocalFilePath(path)](#LocalFilePath_path_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LocalFilePath |
+| [LocalFilePath(path)](#LocalFilePath_path_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LocalFilePath |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| τοποθεσία | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -43,7 +43,7 @@ url: /el/python-net/aspose.gis.common/localfilepath/
  LocalFilePath(path) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LocalFilePath
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LocalFilePath
 
 **Parameters:**
 

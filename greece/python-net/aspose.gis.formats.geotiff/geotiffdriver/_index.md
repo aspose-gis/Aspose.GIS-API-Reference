@@ -1,5 +1,5 @@
 ---
-title: "Κλάση GeoTiffDriver"
+title: "GeoTiffDriver Κλάση"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.geotiff/geotiffdriver/

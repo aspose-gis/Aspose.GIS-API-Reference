@@ -1,5 +1,5 @@
 ---
-title: "Κλάση LinePlacerContext"
+title: "LinePlacerContext Κλάση"
 type: docs
 weight: 50
 url: /el/python-net/aspose.gis.labeling.line/lineplacercontext/

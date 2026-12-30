@@ -11,5 +11,5 @@ url: /el/python-net/aspose.gis.raster.web/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Αφηρημένο μοντέλο πλακιδίων ιστού. |
-| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Παρέχει πρόσβαση σε πλακίδια ιστού. |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Αφηρημένο μοντέλο Web Tile. |
+| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Παρέχει πρόσβαση σε web tiles. |

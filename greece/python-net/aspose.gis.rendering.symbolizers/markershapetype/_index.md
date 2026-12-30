@@ -1,5 +1,5 @@
 ---
-title: "MarkerShapeType Απαρίθμηση"
+title: "Απαρίθμηση MarkerShapeType"
 type: docs
 weight: 160
 url: /el/python-net/aspose.gis.rendering.symbolizers/markershapetype/

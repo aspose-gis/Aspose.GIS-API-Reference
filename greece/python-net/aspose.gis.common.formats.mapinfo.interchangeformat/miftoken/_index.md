@@ -1,5 +1,5 @@
 ---
-title: "Κλάση MifToken"
+title: "MifToken Κλάση"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MifToken()](#MifToken__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MifToken |
+| [MifToken()](#MifToken__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MifToken |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -43,7 +43,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifToken() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MifToken
+Αρχικοποιεί μια νέα παρουσία της κλάσης MifToken
 
 ### Method: is_keyword(keyword) {#is_keyword_keyword_1}
 

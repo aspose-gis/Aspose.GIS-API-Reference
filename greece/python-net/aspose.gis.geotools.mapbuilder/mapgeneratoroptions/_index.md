@@ -25,7 +25,7 @@ url: /el/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο. |
+| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο μεταξύ τους. |
 
 
 ### Constructor: MapGeneratorOptions() {#MapGeneratorOptions__1}
@@ -44,12 +44,12 @@ url: /el/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
  clone() 
 ```
 
-Κλωνοποιήστε το αντικείμενο σε ένα άλλο.
+Κλωνοποιήστε το αντικείμενο μεταξύ τους.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
+| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | Κλωνοποιήστε το αντικείμενο μεταξύ τους [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
 
 

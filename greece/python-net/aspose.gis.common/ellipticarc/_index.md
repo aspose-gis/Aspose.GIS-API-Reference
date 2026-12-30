@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.common/ellipticarc/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [EllipticArc()](#EllipticArc__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης EllipticArc |
+| [EllipticArc()](#EllipticArc__1) | Δημιουργεί μια νέα παρουσία της κλάσης EllipticArc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| clockwise | bool | r |  |
+| δεξιόστροφα | bool | r |  |
 | ellipse | [Ellipse](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse) | r |    |
 | end_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | start_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -37,5 +37,5 @@ url: /el/python-net/aspose.gis.common/ellipticarc/
  EllipticArc() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης EllipticArc
+Δημιουργεί μια νέα παρουσία της κλάσης EllipticArc
 

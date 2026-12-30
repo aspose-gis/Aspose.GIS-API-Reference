@@ -1,5 +1,5 @@
 ---
-title: "PngWDriver Κλάση"
+title: "Κλάση PngWDriver"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.pngw/pngwdriver/

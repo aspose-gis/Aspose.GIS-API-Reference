@@ -1,5 +1,5 @@
 ---
-title: "Κλάση MultiBandColor"
+title: "MultiBandColor Κλάση"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.rendering.colorizers/multibandcolor/
@@ -18,14 +18,14 @@ url: /el/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/). |
+| [MultiBandColor()](#MultiBandColor__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Καθορίζει το στοιχείο άλφα για το raster μας. |
 | blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Καθορίζει το μπλε στοιχείο για το raster μας. |
 | green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Καθορίζει το πράσινο στοιχείο για το raster μας. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Ο [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση των κελιών στα οποία εφαρμόζεται. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Το [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση των κελιών στα οποία εφαρμόζεται. |
 | red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Καθορίζει το κόκκινο στοιχείο για το raster μας. |
 
 
@@ -36,5 +36,5 @@ url: /el/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/).
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/).
 

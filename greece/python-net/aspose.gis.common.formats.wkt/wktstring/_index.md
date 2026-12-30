@@ -1,5 +1,5 @@
 ---
-title: "Κλάση WktString"
+title: "WktString Κλάση"
 type: docs
 weight: 50
 url: /el/python-net/aspose.gis.common.formats.wkt/wktstring/
@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktstring/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktString(value)](#WktString_value_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktString |
+| [WktString(value)](#WktString_value_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης WktString |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktstring/
  WktString(value) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktString
+Αρχικοποιεί μια νέα παρουσία της κλάσης WktString
 
 **Parameters:**
 

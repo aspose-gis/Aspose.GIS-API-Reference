@@ -1,5 +1,5 @@
 ---
-title: "FeatureAttributeCollection Κλάση"
+title: "Κλάση FeatureAttributeCollection"
 type: docs
 weight: 850
 url: /el/python-net/aspose.gis/featureattributecollection/
@@ -65,7 +65,7 @@ url: /el/python-net/aspose.gis/featureattributecollection/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το συγκεκριμένο όνομα· διαφορετικά, <see langword="false" />. |
+| bool | <see langword=\"true\" /> εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το συγκεκριμένο όνομα· διαφορετικά, <see langword=\"false\" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}

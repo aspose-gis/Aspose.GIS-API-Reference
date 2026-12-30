@@ -1,5 +1,5 @@
 ---
-title: "Measurement Κλάση"
+title: "Κλάση Measurement"
 type: docs
 weight: 150
 url: /el/python-net/aspose.gis.rendering/measurement/
@@ -16,23 +16,23 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Measurement()](#Measurement__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Measurement |
+| [Measurement()](#Measurement__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Measurement |
 | [Measurement(value, unit)](#Measurement_value_unit_2) | Δημιουργεί νέο αντικείμενο. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Μια μονάδα μέτρησης. |
+| unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Μονάδα μέτρησης. |
 | value | double | r | Ένας αριθμός που υποδεικνύει το μήκος της μέτρησης. |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Μέτρηση μηδενικού μήκους. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [inches(value)](#inches_value_1) | Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε ίντσες. |
-| [map_units(value)](#map_units_value_2) | Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μονάδες Χωρικής Αναφοράς χάρτη. |
-| [meters_on_earth(value)](#meters_on_earth_value_3) | Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μέτρα στη Γη. |
-| [millimeters(value)](#millimeters_value_4) | Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε χιλιοστά. |
-| [pixels(value)](#pixels_value_5) | Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε εικονοστοιχεία. |
-| [points(value)](#points_value_6) | Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε σημεία. |
+| [inches(value)](#inches_value_1) | Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε ίντσες. |
+| [map_units(value)](#map_units_value_2) | Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μονάδες Χωρικής Αναφοράς χαρτών. |
+| [meters_on_earth(value)](#meters_on_earth_value_3) | Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μέτρα στη Γη. |
+| [millimeters(value)](#millimeters_value_4) | Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε χιλιοστά. |
+| [pixels(value)](#pixels_value_5) | Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε εικονοστοιχεία. |
+| [points(value)](#points_value_6) | Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε σημεία. |
 
 
 ### Constructor: Measurement() {#Measurement__1}
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  Measurement() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Measurement
+Αρχικοποιεί μια νέα παρουσία της κλάσης Measurement
 
 ### Constructor: Measurement(value, unit) {#Measurement_value_unit_2}
 
@@ -58,7 +58,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | value | double | Ένας αριθμός που υποδεικνύει το μήκος της μέτρησης. |
-| unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Μια μονάδα μέτρησης. |
+| unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Μονάδα μέτρησης. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
 
@@ -67,7 +67,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  inches(value) 
 ```
 
-Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε ίντσες.
+Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε ίντσες.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέο αντικείμενο της κλάσης <c>Measurement</c>. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέα παρουσία της κλάσης <c>Measurement</c>. |
 
 
 ### Method: map_units(value)  [static] {#map_units_value_2}
@@ -89,7 +89,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  map_units(value) 
 ```
 
-Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μονάδες Χωρικής Αναφοράς χάρτη.
+Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μονάδες Χωρικής Αναφοράς χαρτών.
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέο αντικείμενο της κλάσης <c>Measurement</c>. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέα παρουσία της κλάσης <c>Measurement</c>. |
 
 
 ### Method: meters_on_earth(value)  [static] {#meters_on_earth_value_3}
@@ -111,7 +111,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  meters_on_earth(value) 
 ```
 
-Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μέτρα στη Γη.
+Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε μέτρα στη Γη.
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέο αντικείμενο της κλάσης <c>Measurement</c>. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέα παρουσία της κλάσης <c>Measurement</c>. |
 
 
 ### Method: millimeters(value)  [static] {#millimeters_value_4}
@@ -133,7 +133,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  millimeters(value) 
 ```
 
-Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε χιλιοστά.
+Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε χιλιοστά.
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέο αντικείμενο της κλάσης <c>Measurement</c>. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέα παρουσία της κλάσης <c>Measurement</c>. |
 
 
 ### Method: pixels(value)  [static] {#pixels_value_5}
@@ -155,7 +155,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  pixels(value) 
 ```
 
-Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε εικονοστοιχεία.
+Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε εικονοστοιχεία.
 
 **Parameters:**
 
@@ -167,7 +167,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέο αντικείμενο της κλάσης <c>Measurement</c>. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέα παρουσία της κλάσης <c>Measurement</c>. |
 
 
 ### Method: points(value)  [static] {#points_value_6}
@@ -177,7 +177,7 @@ url: /el/python-net/aspose.gis.rendering/measurement/
  points(value) 
 ```
 
-Επιστρέφει ένα νέο αντικείμενο του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε σημεία.
+Επιστρέφει μια νέα παρουσία του <c>Measurement</c> που αντιπροσωπεύει το μήκος σε σημεία.
 
 **Parameters:**
 
@@ -189,6 +189,6 @@ url: /el/python-net/aspose.gis.rendering/measurement/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέο αντικείμενο της κλάσης <c>Measurement</c>. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Νέα παρουσία της κλάσης <c>Measurement</c>. |
 
 

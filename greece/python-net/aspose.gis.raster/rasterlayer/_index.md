@@ -1,5 +1,5 @@
 ---
-title: "RasterLayer Κλάση"
+title: "Κλάση RasterLayer"
 type: docs
 weight: 70
 url: /el/python-net/aspose.gis.raster/rasterlayer/
@@ -16,28 +16,28 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| band_count | int | r | Λαμβάνει τον αριθμό των ζωνών στο επίπεδο raster. |
+| band_count | int | r | Λαμβάνει τον αριθμό των ζωνών στο raster layer. |
 | bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Λαμβάνει τα όρια του raster. |
-| cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Λαμβάνει το μέγεθος του κελιού ή του pixel του raster. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Λαμβάνει το [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) που δημιούργησε αυτό το επίπεδο. |
-| ύψος | int | r | Λαμβάνει το ύψος του raster σε pixel. Επίσης είναι γνωστό ως αριθμός γραμμών. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Λαμβάνει τις τιμές που αντιπροσωπεύουν το φόντο ή το 'χωρίς δεδομένα' του raster. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Λαμβάνει ένα σύστημα αναφοράς χώρου του raster.<br/>            Μπορεί να είναι <see langword="null" /> αν είναι άγνωστο. |
+| cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Λαμβάνει το μέγεθος κελιού ή pixel του raster. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Λαμβάνει το [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) που δημιούργησε αυτό το στρώμα. |
+| ύψος | int | r | Λαμβάνει το ύψος του raster σε εικονοστοιχεία. Επίσης είναι γνωστό ως αριθμός γραμμών. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Λαμβάνει τις τιμές που αντιπροσωπεύουν το παρασκήνιο ή το «χωρίς δεδομένα» του raster. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Λαμβάνει ένα σύστημα χωρικής αναφοράς του raster.<br/>            Μπορεί να είναι <see langword=\"null\" /> αν είναι άγνωστο. |
 | upper_left_x | double | r | Λαμβάνει τη συντεταγμένη x της επάνω αριστερής γωνίας του raster. |
 | upper_left_y | double | r | Λαμβάνει τη συντεταγμένη y της επάνω αριστερής γωνίας του raster. |
-| width | int | r | Λαμβάνει το πλάτος του raster σε pixel. Επίσης είναι γνωστό ως αριθμός στηλών. |
+| width | int | r | Λαμβάνει το πλάτος του raster σε εικονοστοιχεία. Επίσης είναι γνωστό ως αριθμός στηλών. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | Κόβει το επίπεδο raster χρησιμοποιώντας μια μορφή σχήματος (και μάσκα ζώνης). |
-| [crop(masks)](#crop_masks_2) | Κόβει το επίπεδο raster χρησιμοποιώντας μάσκα ζώνης). |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | Κόβει το στρώμα raster χρησιμοποιώντας μια μορφή σχήματος (και μάσκα ζώνης). |
+| [crop(masks)](#crop_masks_2) | Κόβει το στρώμα raster χρησιμοποιώντας μια μάσκα ζώνης). |
 | [get_band(index)](#get_band_index_3) | Λαμβάνει μια ζώνη με το καθορισμένο δείκτη. |
-| [get_extent()](#get_extent__4) | Υπολογίζει το χωρικό εύρος αυτού του επιπέδου. |
+| [get_extent()](#get_extent__4) | Υπολογίζει το χωρικό εύρος αυτού του στρώματος. |
 | [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Μετατρέπει τη συγκεκριμένη στήλη και γραμμή σε χωρική συντεταγμένη. |
 | [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Υπολογίζει συνοπτικά στατιστικά που περιλαμβάνουν αριθμό, άθροισμα, μέσο, ελάχιστο, μέγιστο. |
-| [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Αναγνώνει τις τιμές στο καθορισμένο κελί. |
-| [get_values_dump(rect)](#get_values_dump_rect_8) | Αναγνώνει τις τιμές στο καθορισμένο μπλοκ ως μονοδιάστατο πίνακα. |
-| [warp(options)](#warp_options_9) | Παραμορφώνει το επίπεδο raster σε άλλο. |
+| [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Διαβάζει τις τιμές στο καθορισμένο κελί. |
+| [get_values_dump(rect)](#get_values_dump_rect_8) | Διαβάζει τις τιμές στο καθορισμένο μπλοκ ως μονοδιάστατο πίνακα. |
+| [warp(options)](#warp_options_9) | Παραμορφώνει το στρώμα raster σε άλλο. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -47,20 +47,20 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-Κόβει το επίπεδο raster χρησιμοποιώντας μια μορφή σχήματος (και μάσκα ζώνης).
+Κόβει το στρώμα raster χρησιμοποιώντας μια μορφή σχήματος (και μάσκα ζώνης).
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η γεωμετρία αντιπροσωπεύει τη μορφή σχήματος. |
-| μάσκες | double | Μάσκα για στρώση περικοπής |
+| μάσκες | double | Μάσκα για το στρώμα κοπής |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Το περικομμένο raster στρώμα. Εάν δεν βρεθούν τομές, επιστρέφει <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Το κομμένο στρώμα raster. Εάν δεν βρεθούν τομές, επιστρέφει <see langword=\"null\" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -70,19 +70,19 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
  crop(masks) 
 ```
 
-Κόβει το επίπεδο raster χρησιμοποιώντας μάσκα ζώνης).
+Κόβει το στρώμα raster χρησιμοποιώντας μια μάσκα ζώνης).
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| μάσκες | double | Μάσκα για στρώση περικοπής |
+| μάσκες | double | Μάσκα για το στρώμα κοπής |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Το περικομμένο raster στρώμα. Εάν δεν βρεθούν τομές, επιστρέφει <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Το κομμένο στρώμα raster. Εάν δεν βρεθούν τομές, επιστρέφει <see langword=\"null\" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -98,13 +98,13 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| index | int | Οι αριθμοί ζώνης ξεκινούν από 0 και η ζώνη θεωρείται 0 εάν δεν καθοριστεί. |
+| index | int | Οι αριθμοί ζωνών ξεκινούν από 0 και η ζώνη θεωρείται 0 αν δεν καθοριστεί. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Επιστρέφει βασικά μεταδεδομένα για μια raster ζώνη. |
+| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | Επιστρέφει βασικά μεταδεδομένα για μια ζώνη raster. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -114,13 +114,13 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
  get_extent() 
 ```
 
-Υπολογίζει το χωρικό εύρος αυτού του επιπέδου.
+Υπολογίζει το χωρικό εύρος αυτού του στρώματος.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Μια χωρική έκταση αυτού του επιπέδου. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ένα χωρικό εύρος αυτού του στρώματος. |
 
 
 ### Method: get_spatial_point(cell_x, cell_y) {#get_spatial_point_cell_x_cell_y_5}
@@ -137,13 +137,13 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | cell_x | int | Η τιμή για τη στήλη (συντεταγμένη x). Η αρίθμηση ξεκινά από 0. |
-| cell_y | int | Η τιμή για τη γραμμή (συντεταγμένη y). Η αρίθμηση ξεκινά από 0. |
+| cell_y | int | Η τιμή για τη σειρά (συντεταγμένη y). Η αρίθμηση ξεκινά από το 0. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Επιστρέφει τη συντεταγμένη x της πάνω αριστερής γωνίας δεδομένης μιας στήλης και γραμμής. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Επιστρέφει τη συντεταγμένη x του επάνω αριστερού γωνίου δεδομένης μιας στήλης και σειράς. |
 
 
 ### Method: get_statistics(band_index, exclude_nodata_value) {#get_statistics_band_index_exclude_nodata_value_6}
@@ -160,13 +160,13 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | band_index | int | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
-| exclude_nodata_value | bool | Επιτρέπει την εξαίρεση τιμών 'nodata'. Εάν το 'excludeNodataValue' οριστεί σε false, τότε όλα τα pixel λαμβάνονται υπόψη. |
+| exclude_nodata_value | bool | Επιτρέπει την εξαίρεση τιμών 'nodata'. Εάν το 'excludeNodataValue' οριστεί σε false, τότε θεωρούνται όλα τα pixel. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics) | Οι συνοπτικές στατιστικές. |
+| [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics) | Τα συνοπτικά στατιστικά. |
 
 
 ### Method: get_values(cell_x, cell_y) {#get_values_cell_x_cell_y_7}
@@ -176,14 +176,14 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
  get_values(cell_x, cell_y) 
 ```
 
-Αναγνώνει τις τιμές στο καθορισμένο κελί.
+Διαβάζει τις τιμές στο καθορισμένο κελί.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | cell_x | int | Η τιμή για τη στήλη (συντεταγμένη x). Η αρίθμηση ξεκινά από 0. |
-| cell_y | int | Η τιμή για τη γραμμή (συντεταγμένη y). Η αρίθμηση ξεκινά από 0. |
+| cell_y | int | Η τιμή για τη σειρά (συντεταγμένη y). Η αρίθμηση ξεκινά από το 0. |
 
 **Returns**
 
@@ -199,19 +199,19 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
  get_values_dump(rect) 
 ```
 
-Αναγνώνει τις τιμές στο καθορισμένο μπλοκ ως μονοδιάστατο πίνακα.
+Διαβάζει τις τιμές στο καθορισμένο μπλοκ ως μονοδιάστατο πίνακα.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | Μπλοκ κελιών raster από όπου διαβάζεται το dump. |
+| rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | Μπλοκ κελιών raster από όπου διαβάζεται η αποτύπωση. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IRasterValues[]](/psd/python-net/aspose.gis.raster/irastervalues) | Η dump τιμών. |
+| [IRasterValues[]](/psd/python-net/aspose.gis.raster/irastervalues) | Η αποτύπωση των τιμών. |
 
 
 ### Method: warp(options) {#warp_options_9}
@@ -221,7 +221,7 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
  warp(options) 
 ```
 
-Παραμορφώνει το επίπεδο raster σε άλλο.
+Παραμορφώνει το στρώμα raster σε άλλο.
 
 **Parameters:**
 
@@ -233,6 +233,6 @@ url: /el/python-net/aspose.gis.raster/rasterlayer/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Το warp raster στρώμα. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Το στρώμα warp raster. |
 
 

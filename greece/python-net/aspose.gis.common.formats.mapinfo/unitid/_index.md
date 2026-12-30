@@ -1,5 +1,5 @@
 ---
-title: "UnitId Απαρίθμηση"
+title: "Απαρίθμηση UnitId"
 type: docs
 weight: 440
 url: /el/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -16,19 +16,19 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo/unitid/
 ## **Members**
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
-| ΣΕΜΙ |  |
-| ΑΛΥΣΙΔΑ |  |
-| ΜΟΡΦΗ |  |
-| ΚΕΝΟ |  |
-| ΊΝΤΣ |  |
+| CENTIMETER |  |
+| CHAIN |  |
+| DEGREE |  |
+| EMPTY |  |
+| INCH |  |
 | INTERNATIONAL_FOOT |  |
-| ΚΙΛΟΜΕΤΡΟ |  |
-| ΣΥΝΔΕΣΜΟ |  |
-| ΜΕΤΡΟ |  |
-| ΜΑΪΛ |  |
-| ΜΙΛΙΜΕΤΡΟ |  |
-| ΝΑΥΤΙΚΟ_ΜΙΛΙ |  |
-| ΡΟΔ |  |
-| ΑΓΝΩΣΤΟ |  |
+| KILOMETER |  |
+| LINK |  |
+| METER |  |
+| MILE |  |
+| MILLIMETER |  |
+| NAUTICAL_MILE |  |
+| ROD |  |
+| UNKNOWN |  |
 | US_SURVEY_FOOT |  |
-| ΓΑΡΔΟ |  |
+| YARD |  |

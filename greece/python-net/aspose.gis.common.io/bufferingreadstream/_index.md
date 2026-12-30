@@ -1,5 +1,5 @@
 ---
-title: "BufferingReadStream Κλάση"
+title: "Κλάση BufferingReadStream"
 type: docs
 weight: 40
 url: /el/python-net/aspose.gis.common.io/bufferingreadstream/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.io/bufferingreadstream/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BufferingReadStream |
+| [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης BufferingReadStream |
 
 
 ### Constructor: BufferingReadStream(stream) {#BufferingReadStream_stream_1}
@@ -26,7 +26,7 @@ url: /el/python-net/aspose.gis.common.io/bufferingreadstream/
  BufferingReadStream(stream) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BufferingReadStream
+Αρχικοποιεί μια νέα παρουσία της κλάσης BufferingReadStream
 
 **Parameters:**
 

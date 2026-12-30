@@ -1,5 +1,5 @@
 ---
-title: "Κλάση TiffWDriver"
+title: "TiffWDriver Κλάση"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.tiffw/tiffwdriver/

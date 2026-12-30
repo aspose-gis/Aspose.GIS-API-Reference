@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbMultiPartShape()](#GdbMultiPartShape__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GdbMultiPartShape |
+| [GdbMultiPartShape()](#GdbMultiPartShape__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GdbMultiPartShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,5 +40,5 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
  GdbMultiPartShape() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης GdbMultiPartShape
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GdbMultiPartShape
 

@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | Δημιουργεί μια νέα παρουσία της κλάσης SystemDrawingTextureBrush |
+| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης SystemDrawingTextureBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.painting/systemdrawingtexturebrush/
  SystemDrawingTextureBrush(brush) 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης SystemDrawingTextureBrush
+Αρχικοποιεί μια νέα παρουσία της κλάσης SystemDrawingTextureBrush
 
 **Parameters:**
 

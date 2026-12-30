@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.painting/paintengineoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PaintEngineOptions()](#PaintEngineOptions__1) | Δημιουργεί μια νέα παρουσία της κλάσης PaintEngineOptions |
+| [PaintEngineOptions()](#PaintEngineOptions__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης PaintEngineOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -27,7 +27,7 @@ url: /el/python-net/aspose.gis.painting/paintengineoptions/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης. |
+| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος. |
 
 
 ### Constructor: PaintEngineOptions() {#PaintEngineOptions__1}
@@ -37,7 +37,7 @@ url: /el/python-net/aspose.gis.painting/paintengineoptions/
  PaintEngineOptions() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης PaintEngineOptions
+Αρχικοποιεί μια νέα παρουσία της κλάσης PaintEngineOptions
 
 ### Method: clone() {#clone__1}
 
@@ -46,7 +46,7 @@ url: /el/python-net/aspose.gis.painting/paintengineoptions/
  clone() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης.
+Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος.
 
 **Returns**
 

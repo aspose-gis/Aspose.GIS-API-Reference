@@ -16,14 +16,14 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GdbFieldDescription |
+| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbFieldDescription |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alias | string | r/w |  |
-| default_value | object | r/w |  |
+| ψευδώνυμο | string | r/w |  |
+| default_value | αντικείμενο | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
-| is_nullable | bool | r/w |  |
+| είναι_μη_μηδενικό | bool | r/w |  |
 | όνομα | string | r/w |  |
 | width | uint | r/w |  |
 
@@ -35,7 +35,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
  GdbFieldDescription(type) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης GdbFieldDescription
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbFieldDescription
 
 **Parameters:**
 

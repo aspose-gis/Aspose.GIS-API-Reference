@@ -1,5 +1,5 @@
 ---
-title: "BinaryDataReader Κλάση"
+title: "Κλάση BinaryDataReader"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.common.io/binarydatareader/

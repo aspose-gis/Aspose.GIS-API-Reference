@@ -1,5 +1,5 @@
 ---
-title: "Datum Κλάση"
+title: "Κλάση Datum"
 type: docs
 weight: 70
 url: /el/python-net/aspose.gis.common.formats.mapinfo/datum/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo/datum/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Datum()](#Datum__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Datum |
+| [Datum()](#Datum__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Datum |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -27,7 +27,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo/datum/
 | rotation_x | double | r/w |  |
 | rotation_y | double | r/w |  |
 | rotation_z | double | r/w |  |
-| κλίμακα | double | r/w |  |
+| scale | double | r/w |  |
 | shift_x | double | r/w |  |
 | shift_y | double | r/w |  |
 | shift_z | double | r/w |  |
@@ -40,5 +40,5 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo/datum/
  Datum() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Datum
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Datum
 

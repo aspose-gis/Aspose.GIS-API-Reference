@@ -1,5 +1,5 @@
 ---
-title: "Απαρίθμηση AttributeDataType"
+title: "AttributeDataType Απαρίθμηση"
 type: docs
 weight: 4420
 url: /el/python-net/aspose.gis/attributedatatype/
@@ -19,9 +19,9 @@ url: /el/python-net/aspose.gis/attributedatatype/
 | BOOLEAN | Τιμή Boolean (αληθής/ψευδής). |
 | DATE | Τιμή ημερομηνίας. |
 | DATE_TIME | Τιμή ημερομηνίας και ώρας. |
-| DOUBLE | Αριθμός πραγματικού με διπλή ακρίβεια. |
-| GUID | Ένας παγκοσμίως μοναδικός αναγνωριστής (GUID). |
-| INTEGER | ακέραιος 32-bit. |
-| LONG | ακέραιος 64-bit. |
+| DOUBLE | Αριθμός πραγματικού τύπου διπλής ακρίβειας. |
+| GUID | Γενικά μοναδικό αναγνωριστικό (GUID). |
+| INTEGER | Ακέραιος 32-bit. |
+| LONG | Ακέραιος 64-bit. |
 | STRING | Τιμή συμβολοσειράς. |
 | TIME | Τιμή χρόνου. |

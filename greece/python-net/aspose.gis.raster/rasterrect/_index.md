@@ -1,5 +1,5 @@
 ---
-title: "RasterRect Κλάση"
+title: "Κλάση RasterRect"
 type: docs
 weight: 80
 url: /el/python-net/aspose.gis.raster/rasterrect/

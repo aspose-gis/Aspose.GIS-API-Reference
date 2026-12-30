@@ -5,7 +5,7 @@ weight: 160
 url: /el/python-net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 
-Καθορίζει τις μονάδες ενός συστήματος συντεταγμένων εικόνας.
+Καθορίζει τις μονάδες για ένα σύστημα συντεταγμένων εικόνας.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -18,4 +18,4 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmlunits/
 | :- | :- |
 | FRACTION | Δείχνει ότι η τιμή x είναι ένα κλάσμα του εικονιδίου. |
 | INSET_PIXELS | Δείχνει την εσοχή από τη δεξιά άκρη του εικονιδίου. |
-| ΠΙΞΕΛ | Δείχνει την τιμή x σε pixel. |
+| ΠΙΞΕΛ | Δείχνει την τιμή x σε πίξελ. |

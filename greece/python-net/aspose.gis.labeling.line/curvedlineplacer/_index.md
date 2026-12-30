@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.labeling.line/curvedlineplacer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης CurvedLinePlacer |
+| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CurvedLinePlacer |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /el/python-net/aspose.gis.labeling.line/curvedlineplacer/
  CurvedLinePlacer(context, label_widths) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης CurvedLinePlacer
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CurvedLinePlacer
 
 **Parameters:**
 

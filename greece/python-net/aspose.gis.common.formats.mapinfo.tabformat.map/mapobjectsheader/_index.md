@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapObjectsHeader()](#MapObjectsHeader__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MapObjectsHeader |
+| [MapObjectsHeader()](#MapObjectsHeader__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapObjectsHeader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
  MapObjectsHeader() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MapObjectsHeader
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MapObjectsHeader
 

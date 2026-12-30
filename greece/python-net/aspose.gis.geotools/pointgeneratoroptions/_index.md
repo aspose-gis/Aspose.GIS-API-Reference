@@ -20,13 +20,13 @@ url: /el/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r/w | Αριθμός σημείων για δημιουργία. |
+| αριθμός | int | r/w | Αριθμός σημείων για δημιουργία. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Λειτουργία τοποθέτησης στα παραγόμενα κελιά. |
 | seed | int | r/w | Ένας αριθμός που χρησιμοποιείται για τον υπολογισμό της τιμής seed για μια ακολουθία ψευδο-τυχαίων αριθμών. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο. |
+| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο μεταξύ τους. |
 
 
 ### Constructor: PointGeneratorOptions() {#PointGeneratorOptions__1}
@@ -45,12 +45,12 @@ url: /el/python-net/aspose.gis.geotools/pointgeneratoroptions/
  clone() 
 ```
 
-Κλωνοποιήστε το αντικείμενο σε ένα άλλο.
+Κλωνοποιήστε το αντικείμενο μεταξύ τους.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Κλωνοποίηση αντικειμένου μεταξύ τους [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
+| [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
 
 

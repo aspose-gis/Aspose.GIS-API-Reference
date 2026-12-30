@@ -1,5 +1,5 @@
 ---
-title: "Κλάση EsriAsciiDriver"
+title: "EsriAsciiDriver Κλάση"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.esriascii/esriasciidriver/

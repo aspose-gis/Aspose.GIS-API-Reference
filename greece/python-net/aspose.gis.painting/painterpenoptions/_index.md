@@ -1,5 +1,5 @@
 ---
-title: "Κλάση PainterPenOptions"
+title: "PainterPenOptions Κλάση"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.painting/painterpenoptions/
@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.painting/painterpenoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PainterPenOptions()](#PainterPenOptions__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PainterPenOptions |
+| [PainterPenOptions()](#PainterPenOptions__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPenOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
-| χρώμα | System.Drawing.Color | r/w |  |
+| color | System.Drawing.Color | r/w |  |
 | dash_offset | Nullable<double> | r/w |  |
 | dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |
@@ -36,5 +36,5 @@ url: /el/python-net/aspose.gis.painting/painterpenoptions/
  PainterPenOptions() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PainterPenOptions
+Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPenOptions
 

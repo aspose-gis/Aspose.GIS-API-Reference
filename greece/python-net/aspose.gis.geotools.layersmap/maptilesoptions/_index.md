@@ -1,5 +1,5 @@
 ---
-title: "MapTilesOptions Κλάση"
+title: "MapTilesOptions Class"
 type: docs
 weight: 50
 url: /el/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| level | int | r/w | Το επίπεδο ζουμ για τη φόρτωση των πλακιδίων. Η προεπιλογή είναι 3. |
+| level | int | r/w | Το επίπεδο ζουμ για τη φόρτωση των πλακιδίων. Προεπιλογή είναι 3. |
 | url | string | r/w | Διεύθυνση URL ή διαδρομή σε αρχείο. |
 
 

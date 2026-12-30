@@ -1,5 +1,5 @@
 ---
-title: "BomStream Κλάση"
+title: "Κλάση BomStream"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.common.io/bomstream/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.io/bomstream/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BomStream(stream)](#BomStream_stream_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BomStream |
+| [BomStream(stream)](#BomStream_stream_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης BomStream |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -30,7 +30,7 @@ url: /el/python-net/aspose.gis.common.io/bomstream/
  BomStream(stream) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BomStream
+Αρχικοποιεί μια νέα παρουσία της κλάσης BomStream
 
 **Parameters:**
 

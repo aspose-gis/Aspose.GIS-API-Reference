@@ -1,5 +1,5 @@
 ---
-title: "Κλάση NullVectorSymbolizer"
+title: "NullVectorSymbolizer Κλάση"
 type: docs
 weight: 70
 url: /el/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| instance [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Λαμβάνει ένα στιγμιότυπο του <c>NullSymbolizer</c>. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| instance [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Λαμβάνει μια παρουσία του <c>NullSymbolizer</c>. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
 
 

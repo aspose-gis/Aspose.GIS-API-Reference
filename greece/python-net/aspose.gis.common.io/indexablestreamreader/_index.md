@@ -1,5 +1,5 @@
 ---
-title: "IndexableStreamReader Κλάση"
+title: "Κλάση IndexableStreamReader"
 type: docs
 weight: 60
 url: /el/python-net/aspose.gis.common.io/indexablestreamreader/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.io/indexablestreamreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης IndexableStreamReader |
+| [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης IndexableStreamReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /el/python-net/aspose.gis.common.io/indexablestreamreader/
  IndexableStreamReader(stream) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης IndexableStreamReader
+Αρχικοποιεί μια νέα παρουσία της κλάσης IndexableStreamReader
 
 **Parameters:**
 

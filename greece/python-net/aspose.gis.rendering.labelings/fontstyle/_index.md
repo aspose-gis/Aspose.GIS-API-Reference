@@ -1,5 +1,5 @@
 ---
-title: "FontStyle Απαρίθμηση"
+title: "Απαρίθμηση FontStyle"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.rendering.labelings/fontstyle/
@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.rendering.labelings/fontstyle/
 ## **Members**
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
-| BOLD | Bold κείμενο. |
-| ITALIC | Italic κείμενο. |
-| REGULAR | Regular κείμενο. |
-| STRIKEOUT | Κείμενο με μια γραμμή στη μέση. |
-| UNDERLINE | Underlined κείμενο. |
+| ΒΑΡΥ | Κείμενο με έντονη γραφή. |
+| ΠΛΑΓΙΑ | Κείμενο με πλάγια γραφή. |
+| REGULAR | Κανονικό κείμενο. |
+| ΔΙΑΓΡΑΜΜΙΣΜΑ | Κείμενο με γραμμή στη μέση. |
+| ΥΠΟΓΡΑΦΙΣΜΑ | Κείμενο με υπογράμμιση. |

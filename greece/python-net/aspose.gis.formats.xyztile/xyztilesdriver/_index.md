@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XyzTilesDriver. |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XyzTilesDriver |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /el/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XyzTilesDriver.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XyzTilesDriver
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -53,6 +53,6 @@ url: /el/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles) | Μία παρουσία του [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/). |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles) | Ένα αντικείμενο του [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/). |
 
 

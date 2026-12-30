@@ -1,5 +1,5 @@
 ---
-title: "ColumnType απαρίθμηση"
+title: "ColumnType Απαρίθμηση"
 type: docs
 weight: 400
 url: /el/python-net/aspose.gis.common.formats.mapinfo/columntype/

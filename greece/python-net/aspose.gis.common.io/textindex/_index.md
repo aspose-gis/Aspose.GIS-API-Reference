@@ -1,5 +1,5 @@
 ---
-title: "TextIndex Κλάση"
+title: "Κλάση TextIndex"
 type: docs
 weight: 80
 url: /el/python-net/aspose.gis.common.io/textindex/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.io/textindex/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TextIndex |
+| [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης TextIndex |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /el/python-net/aspose.gis.common.io/textindex/
  TextIndex(stream, buffer_size) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TextIndex
+Αρχικοποιεί μια νέα παρουσία της κλάσης TextIndex
 
 **Parameters:**
 

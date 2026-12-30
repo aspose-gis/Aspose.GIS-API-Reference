@@ -1,5 +1,5 @@
 ---
-title: "Κλάση IndexingException"
+title: "IndexingException Κλάση"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.indexing/indexingexception/

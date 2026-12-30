@@ -1,5 +1,5 @@
 ---
-title: "Κλάση PointLabelPlacement"
+title: "PointLabelPlacement Class"
 type: docs
 weight: 60
 url: /el/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
@@ -23,15 +23,15 @@ url: /el/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Καθορίζει ποια πλευρά μιας ετικέτας θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την οριζόντια μετατόπιση από τη θέση του σημείου έως το σημείο αγκύρωσης της ετικέτας. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Καθορίζει ποια πλευρά της ετικέτας θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την οριζόντια απόσταση από τη θέση ενός σημείου στο σημείο αγκύρωσης της ετικέτας. |
 | περιστροφή | double | r/w | Καθορίζει την περιστροφή της ετικέτας σε μοίρες. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Καθορίζει ποια πλευρά μιας ετικέτας θα ευθυγραμμιστεί κάθετα με τη θέση του σημείου. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την κάθετη μετατόπιση από τη θέση του σημείου έως το σημείο αγκύρωσης της ετικέτας. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Καθορίζει ποια πλευρά της ετικέτας θα ευθυγραμμιστεί κάθετα με τη θέση του σημείου. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την κάθετη απόσταση από τη θέση ενός σημείου στο σημείο αγκύρωσης της ετικέτας. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιεί αυτό το παράδειγμα. |
+| [clone()](#clone__1) | Κλωνοποιεί αυτή την παρουσία. |
 
 
 ### Constructor: PointLabelPlacement() {#PointLabelPlacement__1}
@@ -65,7 +65,7 @@ url: /el/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
  clone() 
 ```
 
-Κλωνοποιεί αυτό το παράδειγμα.
+Κλωνοποιεί αυτή την παρουσία.
 
 **Returns**
 

@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.rendering.labelings/labelplacement/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιεί αυτό το παράδειγμα. |
+| [clone()](#clone__1) | Κλωνοποιεί αυτή την παρουσία. |
 
 
 ### Method: clone() {#clone__1}
@@ -26,7 +26,7 @@ url: /el/python-net/aspose.gis.rendering.labelings/labelplacement/
  clone() 
 ```
 
-Κλωνοποιεί αυτό το παράδειγμα.
+Κλωνοποιεί αυτή την παρουσία.
 
 **Returns**
 

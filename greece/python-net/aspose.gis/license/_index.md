@@ -21,7 +21,7 @@ url: /el/python-net/aspose.gis/license/
 | **Name** | **Description** |
 | :- | :- |
 | set_license(license_name) |  |
-| [set_license(stream)](#set_license_stream_1) | Παρέχει άδεια στο στοιχείο. |
+| [set_license(stream)](#set_license_stream_1) | Δίνει άδεια στο component. |
 
 
 ### Constructor: License() {#License__1}
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis/license/
  set_license(stream) 
 ```
 
-Παρέχει άδεια στο στοιχείο.
+Δίνει άδεια στο component.
 
 **Parameters:**
 

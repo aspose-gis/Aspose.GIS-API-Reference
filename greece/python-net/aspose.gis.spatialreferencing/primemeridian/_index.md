@@ -1,5 +1,5 @@
 ---
-title: "Κλάση PrimeMeridian"
+title: "PrimeMeridian Κλάση"
 type: docs
 weight: 140
 url: /el/python-net/aspose.gis.spatialreferencing/primemeridian/

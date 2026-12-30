@@ -1,5 +1,5 @@
 ---
-title: "XyzConnection Κλάση"
+title: "Κλάση XyzConnection"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.xyztile/xyzconnection/
@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.formats.xyztile/xyzconnection/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XyzConnection(url_template)](#XyzConnection_url_template_1) | Δημιουργήστε μια νέα παρουσία του [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/). |
+| [XyzConnection(url_template)](#XyzConnection_url_template_1) | Δημιουργήστε ένα νέο αντικείμενο του [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| url | string | r | Url πρότυπο. |
+| url | string | r | Πρότυπο Url. |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -30,11 +30,11 @@ url: /el/python-net/aspose.gis.formats.xyztile/xyzconnection/
  XyzConnection(url_template) 
 ```
 
-Δημιουργήστε μια νέα παρουσία του [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/).
+Δημιουργήστε ένα νέο αντικείμενο του [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/).
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| url_template | string | Διακομιστής πλακιδίων URL πρότυπο. Αυτό το πρότυπο περιέχει {z}, {x} και {y} placeholders. |
+| url_template | string | Πρότυπο URL διακομιστή πλακιδίων. Αυτό το πρότυπο περιέχει τα σύμβολα {z}, {x} και {y}. |
 

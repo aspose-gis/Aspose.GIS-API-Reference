@@ -16,14 +16,14 @@ url: /el/python-net/aspose.gis/precisionmodel/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Επιστρέφει ένα ακριβές μοντέλο ακρίβειας.<br/>            Σύμφωνα με το ακριβές μοντέλο ακρίβειας, όλα τα ψηφία σε μια τιμή double είναι σημαντικά. |
+| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Επιστρέφει ένα ακριβές μοντέλο ακρίβειας.<br/>            Σύμφωνα με το ακριβές μοντέλο ακρίβειας όλα τα ψηφία σε μια τιμή double είναι σημαντικά. |
 | is_exact | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακρίβειας είναι ακριβές. |
 | is_rounding | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακρίβειας είναι στρογγυλοποιημένο. |
-| significant_digits | int | r | Λαμβάνει τον αριθμό των σημαντικών ψηφίων σε ένα μοντέλο ακρίβειας εάν είναι στρογγυλοποιημένο. |
+| significant_digits | int | r | Λαμβάνει έναν αριθμό σημαντικών ψηφίων σε ένα μοντέλο ακρίβειας εάν είναι στρογγυλοποιημένο. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [rounding(significant_digits)](#rounding_significant_digits_1) | Επιστρέφει ένα μοντέλο στρογγυλοποίησης ακρίβειας.<br/>            Σύμφωνα με το μοντέλο στρογγυλοποίησης ακρίβειας, μόνο ένας περιορισμένος αριθμός ψηφίων είναι σημαντικός. |
+| [rounding(significant_digits)](#rounding_significant_digits_1) | Επιστρέφει ένα μοντέλο ακρίβειας στρογγυλοποίησης.<br/>            Σύμφωνα με το μοντέλο ακρίβειας στρογγυλοποίησης, μόνο ένας περιορισμένος αριθμός ψηφίων είναι σημαντικός. |
 
 
 ### Method: rounding(significant_digits)  [static] {#rounding_significant_digits_1}
@@ -33,7 +33,7 @@ url: /el/python-net/aspose.gis/precisionmodel/
  rounding(significant_digits) 
 ```
 
-Επιστρέφει ένα μοντέλο στρογγυλοποίησης ακρίβειας.<br/>            Σύμφωνα με το μοντέλο στρογγυλοποίησης ακρίβειας, μόνο ένας περιορισμένος αριθμός ψηφίων είναι σημαντικός.
+Επιστρέφει ένα μοντέλο ακρίβειας στρογγυλοποίησης.<br/>            Σύμφωνα με το μοντέλο ακρίβειας στρογγυλοποίησης, μόνο ένας περιορισμένος αριθμός ψηφίων είναι σημαντικός.
 
 **Parameters:**
 
@@ -45,6 +45,6 @@ url: /el/python-net/aspose.gis/precisionmodel/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Μοντέλο στρογγυλοποίησης Precision. |
+| [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | Μοντέλο ακρίβειας στρογγυλοποίησης. |
 
 
