@@ -1,5 +1,5 @@
 ---
-title: "Clase GdbEllipticArcSegment"
+title: "GdbEllipticArcSegment Clase"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | Inicializa una nueva instancia de la clase GdbEllipticArcSegment |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | ángulo | double | r/w |  |
 | angle_delta | double | r/w |  |
@@ -31,9 +31,9 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 | is_complete | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| es_línea | bool | r/w |  |
+| es_menor | bool | r/w |  |
+| es_punto | bool | r/w |  |
 | minor_major_ratio | double | r/w |  |
 | rotación | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |

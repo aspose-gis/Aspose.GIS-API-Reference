@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.labeling/labelsindex/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [LabelsIndex()](#LabelsIndex__1) | Inicializa una nueva instancia de la clase LabelsIndex |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | conteo | int | r |  |
 | etiquetas | System.Collections.Generic.IEnumerable<PlacedLabel> | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | add_label(label) |  |
 | [has_intersections(position)](#has_intersections_position_1) |    |

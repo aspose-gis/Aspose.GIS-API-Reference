@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.labeling/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle/) |  |
 | [Label](/psd/python-net/aspose.gis.labeling/label/) |  |

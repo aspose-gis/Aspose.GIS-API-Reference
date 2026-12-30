@@ -1,5 +1,5 @@
 ---
-title: "IDatabaseDataSource Clase"
+title: "Clase IDatabaseDataSource"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.formats.database/idatabasedatasource/

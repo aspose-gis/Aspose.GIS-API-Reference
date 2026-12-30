@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.raster.web/webtile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cell_x | int | r | La columna X de una tesela. |
 | cell_y | int | r | La fila Y de una tesela. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Devuelve la secuencia de bytes de la imagen |
-| [as_path()](#as_path__2) | Presenta el contenido de la tesela como una URL o ruta a un archivo. |
-| [as_raster()](#as_raster__3) | Presenta el contenido del mosaico como una capa Raster. |
+| [as_path()](#as_path__2) | Presenta el contenido de la tesela como una Url o Ruta a un archivo. |
+| [as_raster()](#as_raster__3) | Presenta el contenido de la tesela como una capa Raster. |
 | [get_extent()](#get_extent__4) | Presenta una extensión espacial de esta capa. |
 
 
@@ -50,13 +50,13 @@ Devuelve la secuencia de bytes de la imagen
  as_path() 
 ```
 
-Presenta el contenido de la tesela como una URL o ruta a un archivo.
+Presenta el contenido de la tesela como una Url o Ruta a un archivo.
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| string | URL o ruta a un archivo |
+| string | Url o Ruta a un archivo |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Presenta el contenido de la tesela como una URL o ruta a un archivo.
  as_raster() 
 ```
 
-Presenta el contenido del mosaico como una capa Raster.
+Presenta el contenido de la tesela como una capa Raster.
 
 **Returns**
 

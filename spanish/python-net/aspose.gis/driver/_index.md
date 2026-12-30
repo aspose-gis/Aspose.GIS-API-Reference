@@ -1,5 +1,5 @@
 ---
-title: "Driver Class"
+title: "Clase de controlador"
 type: docs
 weight: 620
 url: /es/python-net/aspose.gis/driver/

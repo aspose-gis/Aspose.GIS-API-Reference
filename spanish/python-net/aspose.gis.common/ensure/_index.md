@@ -1,5 +1,5 @@
 ---
-title: "Ensure Clase"
+title: "Clase Ensure"
 type: docs
 weight: 290
 url: /es/python-net/aspose.gis.common/ensure/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common/ensure/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | in_range(arg, min, max_exclusive, parameter_name) |  |
 | in_range(arg, min, max_exclusive, parameter_name) |  |

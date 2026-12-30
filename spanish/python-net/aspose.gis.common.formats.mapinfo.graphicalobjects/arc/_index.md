@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Arc()](#Arc__1) | Inicializa una nueva instancia de la clase Arc |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | ellipse_coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | ellipse_coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
@@ -29,7 +29,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
 | pluma | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | start_angle | double | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

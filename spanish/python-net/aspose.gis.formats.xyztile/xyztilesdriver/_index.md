@@ -1,5 +1,5 @@
 ---
-title: "XyzTilesDriver Clase"
+title: "Clase XyzTilesDriver"
 type: docs
 weight: 30
 url: /es/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -16,13 +16,13 @@ url: /es/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [XyzTilesDriver()](#XyzTilesDriver__1) | Inicializa una nueva instancia de la clase XyzTilesDriver |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [open_layer(connection)](#open_layer_connection_1) | Abre el conjunto de mosaicos. |
+| [open_layer(connection)](#open_layer_connection_1) | Abre el conjunto de tiles. |
 
 
 ### Constructor: XyzTilesDriver() {#XyzTilesDriver__1}
@@ -41,7 +41,7 @@ Inicializa una nueva instancia de la clase XyzTilesDriver
  open_layer(connection) 
 ```
 
-Abre el conjunto de mosaicos.
+Abre el conjunto de tiles.
 
 **Parameters:**
 

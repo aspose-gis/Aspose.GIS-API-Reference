@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.rendering.labelings/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement/) | La colocación de etiquetas especifica cómo se colocan las etiquetas respecto a la geometría de la entidad. |
 | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | La clase raíz abstracta para etiquetados, clases que describen cómo colocar etiquetas en entidades. |
@@ -18,9 +18,9 @@ url: /es/python-net/aspose.gis.rendering.labelings/
 | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) | El [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) omite el etiquetado de una geometría a la que se aplica. |
 | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/) | La colocación de etiquetas en puntos coloca etiquetas cerca del centro de las geometrías. |
 | [RuleBasedLabeling](/psd/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/) | Aplica un etiquetado a la entidad según reglas definidas por el usuario. |
-| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) | Un etiquetado simple coloca una etiqueta en cada entidad. |
+| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) | Un etiquetado simple coloca la etiqueta en cada entidad. |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [FontStyle](/psd/python-net/aspose.gis.rendering.labelings/fontstyle/) | Especifica el estilo que se aplicará al texto. |
 | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) | Especifica cómo se alinea la etiqueta con la línea. |

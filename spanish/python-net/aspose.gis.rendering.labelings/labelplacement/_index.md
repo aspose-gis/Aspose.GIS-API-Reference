@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.rendering.labelings/labelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clona esta instancia. |
 
@@ -32,6 +32,6 @@ Clona esta instancia.
 
 | Tipo | Descripción |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una copia de esta instancia. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una clonación de esta instancia. |
 
 

@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.indexing/valuesfiltertype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | EQUAL |  |
 | GREATER |  |

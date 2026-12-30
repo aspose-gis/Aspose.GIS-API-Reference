@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Color()](#Color__1) | Inicializa una nueva instancia de la clase Color |
 | [Color(r, g, b)](#Color_r_g_b_2) | Inicializa una nueva instancia de la clase Color |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | azul | byte | r |  |
 | verde | byte | r |  |

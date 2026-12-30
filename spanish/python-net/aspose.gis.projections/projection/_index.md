@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.projections/projection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(projection_method_id, parameters)](#create_projection_method_id_parameters_1) |    |
 | [to_geographic(easting, northing, longitude, latitude)](#to_geographic_easting_northing_longitude_latitude_2) |    |
@@ -57,8 +57,8 @@ url: /es/python-net/aspose.gis.projections/projection/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| este | double |  |
-| norte | double |  |
+| coordenada este | double |  |
+| coordenada norte | double |  |
 | longitud | float[] |  |
 | latitud | float[] |  |
 
@@ -84,8 +84,8 @@ url: /es/python-net/aspose.gis.projections/projection/
 | :- | :- | :- |
 | longitud | double |  |
 | latitud | double |  |
-| este | float[] |  |
-| norte | float[] |  |
+| coordenada este | float[] |  |
+| coordenada norte | float[] |  |
 
 **Returns**
 

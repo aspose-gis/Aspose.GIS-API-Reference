@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.raster/rastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterCellSize()](#RasterCellSize__1) | Crea una instancia de [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | altura | double | r | Calcula la altura del píxel. |
 | scale_x | double | r/w | Obtiene o establece el componente x del ancho del píxel (escala x). |

@@ -1,5 +1,5 @@
 ---
-title: "Clase KmlNetworkLinkInfo"
+title: "KmlNetworkLinkInfo Clase"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
@@ -16,7 +16,7 @@ url: /es/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Obtiene los hijos. |
 | link | [LinkInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/linkinfo) | r/w |    |
@@ -26,13 +26,13 @@ url: /es/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
 | prefijo | string | r | Obtiene el prefijo. |
 | region | [KmlRegionInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo) | r/w |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Agrega el hijo. |
 | [as_bool()](#as_bool__2) | Devuelve el valor convertido a bool |
 | [as_double()](#as_double__3) | Devuelve el valor convertido a double. |
 | [as_int()](#as_int__4) | Devuelve el valor convertido a int. |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Encuentra los nodos XML por el nombre |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Busca los nodos XML por el nombre |
 | [get_node_by_name(name)](#get_node_by_name_name_6) | Obtiene el nodo por nombre. Tenga en cuenta que este método devolverá el primer Nodo encontrado.<br/>            No importa en qué nivel se encuentre. |
 | [get_node_content()](#get_node_content__7) | Obtiene el contenido del nodo. |
 | [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Obtiene todos los nodos con el nombre especificado. <br/>            No importa en qué nivel se encuentren. |
@@ -66,7 +66,7 @@ Devuelve el valor convertido a bool
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | El valor booleano del nodo |
+| bool | El valor bool del nodo |
 
 
 ### Method: as_double() {#as_double__3}
@@ -82,7 +82,7 @@ Devuelve el valor convertido a double.
 
 | Tipo | Descripción |
 | :- | :- |
-| double | El valor doble del nodo |
+| double | El valor double del nodo |
 
 
 ### Method: as_int() {#as_int__4}
@@ -98,7 +98,7 @@ Devuelve el valor convertido a int.
 
 | Tipo | Descripción |
 | :- | :- |
-| int | El valor entero del nodo |
+| int | El valor int del nodo |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -108,7 +108,7 @@ Devuelve el valor convertido a int.
  find_nodes_by_name(name) 
 ```
 
-Encuentra los nodos XML por el nombre
+Busca los nodos XML por el nombre
 
 **Parameters:**
 
@@ -136,7 +136,7 @@ Obtiene el nodo por nombre. Tenga en cuenta que este método devolverá el prime
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| nombre | string | El nombre del nodo que desea encontrar. |
+| nombre | string | El nombre del nodo que deseas encontrar. |
 
 **Returns**
 
@@ -180,6 +180,6 @@ Obtiene todos los nodos con el nombre especificado. <br/>            No importa 
 
 | Tipo | Descripción |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | La matriz de nodos encontrados. |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | El arreglo de nodos encontrados. |
 
 

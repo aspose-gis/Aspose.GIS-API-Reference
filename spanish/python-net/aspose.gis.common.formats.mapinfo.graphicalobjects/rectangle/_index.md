@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Rectangle()](#Rectangle__1) | Inicializa una nueva instancia de la clase Rectangle |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | pincel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
@@ -28,7 +28,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | pluma | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

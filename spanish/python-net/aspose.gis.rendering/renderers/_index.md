@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.rendering/renderers/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bmp [static] | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | r | Un renderizador que genera en formato BMP. |
 | jpeg [static] | [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | r | Un renderizador que genera en formato JPEG. |

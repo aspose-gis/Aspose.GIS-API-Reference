@@ -16,14 +16,14 @@ url: /es/python-net/aspose.gis.spatialreferencing/ellipsoid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Ellipsoid(name, semi_major_axis, inverse_flattening, identifier)](#Ellipsoid_name_semi_major_axis_inverse_flattening_identifier_1) | Crea un nuevo Ellipsoid. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | airy [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Elipsoide Airy. |
-| epsg_code | int | r | Si el identificador de este objeto es un identificador EPSG, devuelva su código. De lo contrario, devuelva -1. |
+| epsg_code | int | r | Si el identificador de este objeto es un identificador EPSG, devuelve su código. De lo contrario, devuelve -1. |
 | grs80 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Elipsoide GRS 1980. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identificador de este objeto identificable. |
 | inverse_flattening | double | r | Aplanamiento inverso del elipsoide. 0 si es una esfera. |
@@ -35,7 +35,7 @@ url: /es/python-net/aspose.gis.spatialreferencing/ellipsoid/
 | wgs72 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Elipsoide WGS 72. |
 | wgs84 [static] | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Elipsoide WGS 84. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_equivalent(ellipsoid1, ellipsoid2)](#is_equivalent_ellipsoid1_ellipsoid2_1) | Determina si dos elipsoides son equivalentes.<br/>            Si el elipsoide A es equivalente al elipsoide B, entonces tienen el mismo eje semi mayor y aplanamiento inverso. |
 | [is_equivalent(other)](#is_equivalent_other_2) | Determina si dos elipsoides son equivalentes.<br/>            Si el elipsoide A es equivalente al elipsoide B, entonces tienen el mismo eje semi mayor y aplanamiento inverso. |
@@ -79,7 +79,7 @@ Determina si dos elipsoides son equivalentes.<br/>            Si el elipsoide A 
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | valor bool, que indica si dos elipsoides son equivalentes. |
+| bool | Valor booleano, que indica si dos elipsoides son equivalentes. |
 
 
 ### Method: is_equivalent(other) {#is_equivalent_other_2}
@@ -101,6 +101,6 @@ Determina si dos elipsoides son equivalentes.<br/>            Si el elipsoide A 
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | valor bool, que indica si dos elipsoides son equivalentes. |
+| bool | Valor booleano, que indica si dos elipsoides son equivalentes. |
 
 

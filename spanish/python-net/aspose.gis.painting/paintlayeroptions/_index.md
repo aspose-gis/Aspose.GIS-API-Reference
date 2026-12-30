@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.painting/paintlayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
@@ -22,7 +22,7 @@ url: /es/python-net/aspose.gis.painting/paintlayeroptions/
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
 | [clone()](#clone__2) | Crea un nuevo objeto que es una copia de la instancia actual. |

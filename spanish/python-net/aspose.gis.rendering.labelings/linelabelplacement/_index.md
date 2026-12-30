@@ -16,18 +16,18 @@ url: /es/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [LineLabelPlacement()](#LineLabelPlacement__1) | Crea una nueva instancia. |
 | [LineLabelPlacement(other)](#LineLabelPlacement_other_2) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Especifica cómo se alinea la etiqueta con la ruta lineal. El valor predeterminado es [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
 | max_angle_delta | double | r/w | Cuando se usa con [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) establece el ángulo máximo en grados entre dos<br/>            caracteres subsecuentes en una etiqueta curvada. El valor predeterminado es 25. |
 | offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | El desplazamiento desde la ruta lineal.<br/>            Los valores positivos se desplazan a la izquierda de la línea, los negativos a la derecha. El valor predeterminado es 0. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clona esta instancia. |
 
@@ -69,6 +69,6 @@ Clona esta instancia.
 
 | Tipo | Descripción |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una copia de esta instancia. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una clonación de esta instancia. |
 
 

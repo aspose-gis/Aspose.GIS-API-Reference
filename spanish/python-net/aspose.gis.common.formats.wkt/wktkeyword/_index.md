@@ -1,5 +1,5 @@
 ---
-title: "WktKeyword Clase"
+title: "Clase WktKeyword"
 type: docs
 weight: 30
 url: /es/python-net/aspose.gis.common.formats.wkt/wktkeyword/
@@ -16,16 +16,16 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [WktKeyword(value)](#WktKeyword_value_1) | Inicializa una nueva instancia de la clase WktKeyword |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | string | r |  |
+| valor | string | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -45,7 +45,7 @@ Inicializa una nueva instancia de la clase WktKeyword
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| value | string |  |
+| valor | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

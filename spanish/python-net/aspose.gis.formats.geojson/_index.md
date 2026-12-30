@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.geojson/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [GeoJsonDriver](/psd/python-net/aspose.gis.formats.geojson/geojsondriver/) | Un controlador para el formato GeoJSON. |
 | [GeoJsonOptions](/psd/python-net/aspose.gis.formats.geojson/geojsonoptions/) | Opciones específicas del controlador para el formato GeoJSON. |

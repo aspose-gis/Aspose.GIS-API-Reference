@@ -16,7 +16,7 @@ url: /es/python-net/aspose.gis.formats.postgis/postgisdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [from_definition(table_name)](#from_definition_table_name_1) | Permite iniciar el proceso de configuración de la fuente de datos [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) para trabajar con ella. |
 | [from_query(query)](#from_query_query_2) | Configurando la fuente de datos para consultas de base de datos personalizadas. |

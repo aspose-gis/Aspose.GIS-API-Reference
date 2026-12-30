@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_features(layer, geometries)](#add_features_layer_geometries_1) | Agregar características usando una lista genérica. |
 | [read_geometries(layer)](#read_geometries_layer_2) | Leer solo geometrías de la capa. |
@@ -34,7 +34,7 @@ Agregar características usando una lista genérica.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La capa a agregar. |
-| geometries | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Geometrías de entrada. |
+| geometrías | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Geometrías de entrada. |
 
 ### Method: read_geometries(layer)  [static] {#read_geometries_layer_2}
 

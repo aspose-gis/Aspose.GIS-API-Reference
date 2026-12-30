@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.raster/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband/) | Contiene metadatos sobre una banda raster. |
 | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize/) | Describe el tamaño, la escala y la rotación de una celda raster en un mapa. |
@@ -19,9 +19,9 @@ url: /es/python-net/aspose.gis.raster/
 | [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) | Esta clase describe el contexto de valor cuando lee una banda raster. |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Representa una capa raster. |
 | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) | Bloque de celdas raster. |
-| [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | Las estadísticas para cualquier capa raster. |
+| [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | Las estadísticas de cualquier capa raster. |
 | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions/) | Opciones para la deformación raster. |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes/) | Los tipos de una banda raster. |

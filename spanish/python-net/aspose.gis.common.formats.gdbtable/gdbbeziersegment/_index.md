@@ -1,5 +1,5 @@
 ---
-title: "GdbBezierSegment Clase"
+title: "Clase GdbBezierSegment"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbBezierSegment()](#GdbBezierSegment__1) | Inicializa una nueva instancia de la clase GdbBezierSegment |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |

@@ -16,13 +16,13 @@ url: /es/python-net/aspose.gis.geometries/circularstring/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [CircularString()](#CircularString__1) | Inicializa una nueva instancia de la clase [CircularString](/psd/python-net/aspose.gis.geometries/circularstring/). |
 | [CircularString(collection)](#CircularString_collection_2) | Inicializa una nueva instancia de la clase [CircularString](/psd/python-net/aspose.gis.geometries/circularstring/). |
 | [CircularString(other)](#CircularString_other_3) | Inicializa una nueva instancia de la clase [CircularString](/psd/python-net/aspose.gis.geometries/circularstring/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | coordinate_dimension | int | r | Obtiene el número de dimensiones de coordenadas para este [Geometry](/psd/python-net/aspose.gis.geometries/geometry/). |
 | dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Obtiene la dimensión topológica de este [Geometry](/psd/python-net/aspose.gis.geometries/geometry/). |
@@ -31,15 +31,15 @@ url: /es/python-net/aspose.gis.geometries/circularstring/
 | has_curve_geometry | bool | r | Obtiene un valor que indica si esta geometría es o contiene geometría curva (no lineal). |
 | has_m | bool | r/w | Obtiene un valor que indica si esta instancia tiene coordenada M. |
 | has_z | bool | r/w | Obtiene un valor que indica si esta instancia tiene coordenada Z. |
-| está_cerrado | bool | r | Obtiene un valor que indica si una curva está cerrada. <br/>            Una curva está cerrada si su punto inicial es igual a su punto final. |
+| is_closed | bool | r | Obtiene un valor que indica si una curva está cerrada. <br/>            Una curva está cerrada si su punto de inicio es igual a su punto final. |
 | is_empty | bool | r | Obtiene un valor que indica si esta instancia está vacía. |
 | is_simple | bool | r | Obtiene un valor que indica si esta instancia es simple desde el punto de vista de SFA. |
 | is_valid | bool | r | Obtiene un valor que indica si esta instancia es válida. |
 | null [static] | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | r | Obtiene una instancia de geometría nula. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Obtiene el SpatialReferenceSystem de esta instancia.<br/>            Esta propiedad puede ser <see langword="null" />, si el SpatialReferenceSystem no está establecido.<br/>            Asignar un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia. |
-| start_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | Devuelve una copia del punto inicial de la curva. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Obtiene el SpatialReferenceSystem de esta instancia.<br/>            Esta propiedad puede ser <see langword=\"null\" />, si el SpatialReferenceSystem no está establecido.<br/>            Asignar un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia. |
+| start_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | Devuelve una copia del punto de inicio de la curva. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_point(point)](#add_point_point_1) | Añade un punto al final de la cadena circular. |
 | [add_point(x, y)](#add_point_x_y_2) | Añade un punto al final de la cadena circular. |
@@ -87,7 +87,7 @@ url: /es/python-net/aspose.gis.geometries/circularstring/
 | [to_editable()](#to_editable__42) | Obtiene una copia editable de esta geometría. |
 | [to_linear_geometry()](#to_linear_geometry__43) | Obtiene una versión aproximada o equivalente sin curvas de esta geometría usando la <c>tolerance</c> predeterminada. |
 | [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_44) | Obtiene una versión aproximada o equivalente sin curvas de esta geometría usando la <c>tolerance</c> especificada. |
-| [to_svg(extent)](#to_svg_extent_45) | Traduce esta geometría a la representación Svg. |
+| [to_svg(extent)](#to_svg_extent_45) | Traduce esta geometría a representación Svg. |
 | [touches(other)](#touches_other_46) | Determina si esta geometría y una geometría especificada se tocan. |
 | [union(other)](#union_other_47) | Une esta geometría y una geometría especificada. |
 | [union(other)](#union_other_48) | Une esta geometría y una geometría especificada. |
@@ -147,7 +147,7 @@ Añade un punto al final de la cadena circular.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | El punto a añadir. |
+| point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | El punto a agregar. |
 
 ### Method: add_point(x, y) {#add_point_x_y_2}
 
@@ -255,7 +255,7 @@ Exporta esta geometría a una representación de imagen.
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ancho del mapa. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Altura del mapa. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderizador a usar. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Un simbolizador a usar para el renderizado. Si <see langword="null" />, se usa el simbolizador predeterminado. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Un simbolizador a usar para renderizar. Si <see langword=\"null\" />, se usa el simbolizador predeterminado. |
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_8}
 
@@ -274,7 +274,7 @@ Exporta esta geometría a una representación de imagen.
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ancho del mapa. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Altura del mapa. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderizador a usar. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Un simbolizador a usar para el renderizado. Si <see langword="null" />, se usa el simbolizador predeterminado. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Un simbolizador a usar para renderizar. Si <see langword=\"null\" />, se usa el simbolizador predeterminado. |
 
 ### Method: as_image(width, height, renderer, symbolizer) {#as_image_width_height_renderer_symbolizer_9}
 
@@ -292,7 +292,7 @@ Exporta esta geometría a una representación de imagen.
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ancho del mapa. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Altura del mapa. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderizador a usar. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Un simbolizador a usar para el renderizado. Si <see langword="null" />, se usa el simbolizador predeterminado. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Un simbolizador a usar para renderizar. Si <see langword=\"null\" />, se usa el simbolizador predeterminado. |
 
 **Returns**
 
@@ -353,7 +353,7 @@ Traduce esta geometría a su representación Well-Known Text.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | Variante Well-Known Text a usar. |
-| format | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Formato de coordenadas para la conversión a cadena. Consulte el [NumericFormat](/psd/python-net/aspose.gis/numericformat/) para obtenerlo. |
+| format | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Formato de coordenadas para conversión a cadena. Consulte el [NumericFormat](/psd/python-net/aspose.gis/numericformat/) para obtenerlo. |
 
 **Returns**
 
@@ -397,7 +397,7 @@ Determina si esta geometría está cubierta por una geometría especificada.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword="true" /> si esta geometría está "spatially covered by" otra geometría. <see langword="false" /> de lo contrario. |
+| bool | <see langword=\"true\" /> si esta geometría está \"spatially covered by\" otra geometría. <see langword=\"false\" /> de lo contrario. |
 
 
 ### Method: covers(other) {#covers_other_15}
@@ -419,7 +419,7 @@ Determina si esta geometría cubre una geometría especificada.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword="true" /> si esta geometría "spatially covers" otra geometría. <see langword="false" /> de lo contrario. |
+| bool | <see langword=\"true\" /> si esta geometría \"spatially covers\" otra geometría. <see langword=\"false\" /> de lo contrario. |
 
 
 ### Method: crosses(other) {#crosses_other_16}
@@ -441,7 +441,7 @@ Determina si esta geometría y una geometría especificada se cruzan.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword="true" /> si esta geometría "spatially crosses" otra geometría. <see langword="false" /> de lo contrario. |
+| bool | <see langword=\"true\" /> si esta geometría \"spatially crosses\" otra geometría. <see langword=\"false\" /> de lo contrario. |
 
 
 ### Method: difference(other) {#difference_other_17}
@@ -463,7 +463,7 @@ Resta una geometría especificada de esta geometría.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la diferencia de esta geometría y un argumento. La geometría resultante contiene<br/>            conjunto de puntos que están presentes en esta geometría pero no en un argumento. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la diferencia de esta geometría y un argumento. La geometría resultante contiene<br/>            el conjunto de puntos que están presentes en esta geometría pero no en el argumento. |
 
 
 ### Method: disjoint(other) {#disjoint_other_18}
@@ -485,7 +485,7 @@ Determina si esta geometría está disjunta de una geometría especificada.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword=\"true\" /> si esta geometría está \"espacialmente disjunta\" de otra geometría. <see langword=\"false\" /> en caso contrario. |
+| bool | <see langword="true" /> si esta geometría está "espacialmente disjunta" de otra geometría. <see langword="false" /> de lo contrario. |
 
 
 ### Method: from_binary(wkb)  [static] {#from_binary_wkb_19}
@@ -524,7 +524,7 @@ Crea una geometría a partir de su representación Well-Known Binary.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | wkb | byte | Representación Well-Known Binary de una geometría. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema de Referencia Espacial que se asignará a la geometría. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema de referencia espacial que se asignará a la geometría. |
 
 **Returns**
 
@@ -569,7 +569,7 @@ Crea una geometría a partir de su representación Well-Known Text.
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | wkt | string | Representación Well-Known Text de una geometría. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema de Referencia Espacial que se asignará a la geometría. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema de referencia espacial que se asignará a la geometría. |
 
 **Returns**
 
@@ -607,14 +607,14 @@ Calcula una región de buffer alrededor de esta geometría.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| distance | double | El ancho de la región de buffer (en unidades de Spatial Reference). |
+| distancia | double | El ancho de la región de buffer (en unidades de referencia espacial). |
 | quadrant_segments | int | Número de segmentos utilizados para aproximar una curvatura de 90 grados.<br/>            Cuanto mayor sea este número, mejor será la aproximación de las curvas.<br/>            El valor predeterminado es 30. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa todos los puntos que están dentro de una distancia especificada de<br/>            esta geometría.<br/>            El tipo de resultado es o bien [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/), [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) o [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa todos los puntos que están dentro de una distancia especificada de<br/>            esta geometría.<br/>            El tipo de resultado es [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/), [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) o [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
 
 
 ### Method: get_centroid() {#get_centroid__25}
@@ -630,7 +630,7 @@ Calcula el centroide de esta geometría.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | El centroide de esta geometría. Si esta geometría está vacía se devuelve un punto vacío.<br/>            El centroide es igual al centroide de las geometrías de mayor dimensión en esta geometría<br/>            (p. ej., si la geometría contiene puntos y líneas, solo las líneas contribuyen al centroide). |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | El centroide de esta geometría. Si esta geometría está vacía se devuelve un punto vacío.<br/>            El centroide es igual al centroide de las geometrías de mayor dimensión en esta geometría<br/>            (p. ej., si la geometría contiene tanto puntos como líneas, solo las líneas contribuyen al centroide). |
 
 
 ### Method: get_convex_hull() {#get_convex_hull__26}
@@ -646,7 +646,7 @@ Calcula la envolvente convexa de esta geometría.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la envolvente convexa de esta geometría.<br/>            Si esta geometría no tiene puntos, el resultado es [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Si esta geometría tiene solo un punto, el resultado es ese punto.<br/>            Si esta geometría tiene solo dos puntos, el resultado es [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) con los puntos.<br/>            Si esta geometría tiene tres o más puntos, el resultado es [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) que representa una envolvente convexa<br/>            alrededor de todos los puntos de las geometrías. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la envolvente convexa de esta geometría.<br/>            Si esta geometría no tiene puntos, el resultado es [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Si esta geometría tiene solo un punto, el resultado es ese punto.<br/>            Si esta geometría tiene solo dos puntos, el resultado es [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) con los puntos.<br/>            Si esta geometría tiene tres o más puntos, el resultado es [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) que representa una envolvente convexa<br/>            alrededor de todos los puntos de la geometría. |
 
 
 ### Method: get_distance_to(other) {#get_distance_to_other_27}
@@ -668,7 +668,7 @@ Calcula la distancia mínima entre esta geometría y una geometría especificada
 
 | Tipo | Descripción |
 | :- | :- |
-| double | Si ambas geometrías no están [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - una distancia entre los puntos más cercanos de las geometrías.<br/>            Si al menos una geometría está vacía, se devuelve -1. |
+| double | Si ambas geometrías no son [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - una distancia entre los puntos más cercanos de las geometrías.<br/>            Si al menos una geometría está vacía se devuelve -1. |
 
 
 ### Method: get_extent() {#get_extent__28}
@@ -722,7 +722,7 @@ Construye una intersección entre esta geometría y una geometría especificada.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la intersección de esta geometría y un argumento. La geometría resultante contiene<br/>            conjunto de puntos que están presentes tanto en esta geometría como en un argumento. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la intersección de esta geometría y un argumento. La geometría resultante contiene<br/>            el conjunto de puntos que están presentes tanto en esta geometría como en el argumento. |
 
 
 ### Method: intersects(extent) {#intersects_extent_31}
@@ -788,7 +788,7 @@ Determina si esta geometría se superpone con una geometría especificada.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword=\"true\" /> si esta geometría \"se superpone espacialmente\" con otra geometría. <see langword=\"false\" /> de lo contrario. |
+| bool | <see langword=\"true\" /> si esta geometría \"se superpone espacialmente\" otra geometría. <see langword=\"false\" /> de lo contrario. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_34}
@@ -805,7 +805,7 @@ Determina si la matriz de intersección DE-9IM de esta geometría y una geometr�
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría. |
-| intersection_pattern_matrix | string | Un patrón con el que coincidir.<br/>            Debe ser una cadena con longitud igual a 9.<br/>            Cada carácter de la cadena representa la dimensión esperada de una intersección:<br/>            <ul><br/>            <li>carácter 0 - entre los interiores de las geometrías.</li><br/>            <li>carácter 1 - entre el interior de esta geometría y el límite de otra geometría.</li><br/>            <li>carácter 2 - entre el interior de esta geometría y el exterior de otra geometría.</li><br/>            <li>carácter 3 - entre el límite de esta geometría y el interior de otra geometría.</li><br/>            <li>carácter 4 - entre los límites de las geometrías.</li><br/>            <li>carácter 5 - entre el límite de esta geometría y el exterior de otra geometría.</li><br/>            <li>carácter 6 - entre el exterior de esta geometría y el interior de otra geometría.</li><br/>            <li>carácter 7 - entre el exterior de esta geometría y el límite de otra geometría.</li><br/>            <li>carácter 8 - entre los exteriores de las geometrías.</li><br/>            </ul><br/>            Los valores posibles de cada carácter son:<br/>            <ul><br/>            <li>* - cualquier valor;</li><br/>            <li>F - no hay intersección;</li><br/>            <li>T - cualquier intersección;</li><br/>            <li>0 - intersección de punto (p.ej., punto compartido);</li><br/>            <li>1 - intersección de línea (p.ej., segmento de línea compartido);</li><br/>            <li>2 - intersección de área (p.ej., parte compartida de polígono);</li><br/>            </ul><br/>            Por ejemplo, un patrón de intersección \"F0*******\" indica que no debe haber intersección entre los interiores de las geometrías y que la intersección entre los límites de las geometrías debe ser un punto.<br/>            Consulte la especificación OpenGIS Simple Features para más detalles sobre el patrón de la matriz de intersección. |
+| intersection_pattern_matrix | string | Un patrón con el que coincidir.<br/>            Esto debe ser una cadena con longitud igual a 9.<br/>            Cada carácter de la cadena representa la dimensión esperada de una intersección:<br/>            <ul><br/>            <li>carácter 0 - entre los interiores de las geometrías.</li><br/>            <li>carácter 1 - entre el interior de esta geometría y el límite de otra geometría.</li><br/>            <li>carácter 2 - entre el interior de esta geometría y el exterior de otra geometría.</li><br/>            <li>carácter 3 - entre el límite de esta geometría y el interior de otra geometría.</li><br/>            <li>carácter 4 - entre los límites de las geometrías.</li><br/>            <li>carácter 5 - entre el límite de esta geometría y el exterior de otra geometría.</li><br/>            <li>carácter 6 - entre el exterior de esta geometría y el interior de otra geometría.</li><br/>            <li>carácter 7 - entre el exterior de esta geometría y el límite de otra geometría.</li><br/>            <li>carácter 8 - entre los exteriores de las geometrías.</li><br/>            </ul><br/>            Los valores posibles de cada carácter son:<br/>            <ul><br/>            <li>* - cualquier valor;</li><br/>            <li>F - sin intersección;</li><br/>            <li>T - cualquier intersección;</li><br/>            <li>0 - intersección de punto (p.ej., punto compartido);</li><br/>            <li>1 - intersección de línea (p.ej., segmento de línea compartido);</li><br/>            <li>2 - intersección de área (p.ej., parte compartida de polígono);</li><br/>            </ul><br/>            Por ejemplo, un patrón de intersección \"F0*******\" significa que no debe haber intersección entre los interiores de las geometrías<br/>            y la intersección entre los límites de las geometrías debe ser un punto.<br/>            Consulte la especificación OpenGIS Simple Features para más detalles sobre el patrón de la matriz de intersección. |
 
 **Returns**
 
@@ -827,7 +827,7 @@ Obtiene los polígonos representados como líneas de esta geometría.
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que no contiene geometrías de tipo polígono. Se aplican las siguientes transformaciones:<br/>            <ul><br/>            <li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s se linealizan<br/>            (transformados en [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/>            <li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s se combinan en [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/>            </ul> |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que no tiene geometrías poligonales. Se aplican las siguientes transformaciones:<br/>            <ul><br/>            <li>Los [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) se linealizan<br/>            (transformados en [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/))</li><br/>            <li>Los [GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) se unen en [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)</li><br/>            </ul> |
 
 
 ### Method: round_m(digits) {#round_m_digits_36}
@@ -970,7 +970,7 @@ Obtiene una versión aproximada o equivalente sin curvas de esta geometría usan
 
 | Tipo | Descripción |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | Un [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) que aproxima o es equivalente a esta curva.<br/>            Esto es el equivalente de <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) con<br/>            tolerancia predeterminada <c>tolerance</c>. El valor predeterminado de <c>tolerance</c> depende de [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/>            de esta geometría:<br/>            <ul><br/>            <li> Para SRS proyectado la tolerancia es 0.001 metros (en unidades del SRS) </li><br/>            <li> Para SRS geográfico la tolerancia es <c>1e-5</c> grados (en unidades del SRS) </li><br/>            <li> Para SRS desconocido la tolerancia es <c>1e-5</c> </li><br/>            </ul><br/>            Para más detalles sobre qué transformaciones se aplican, consulte la especificación de <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float). |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | Una [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) que aproxima o es equivalente a esta curva.<br/>            Esta es la equivalente de <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) con<br/>            tolerancia predeterminada <c>tolerance</c>. El valor predeterminado de <c>tolerance</c> depende de [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/>            de esta geometría:<br/>            <ul><br/>            <li> Para SRS proyectado la tolerancia es 0.001 metros (en unidades del SRS) </li><br/>            <li> Para SRS geográfico la tolerancia es <c>1e-5</c> grados (en unidades del SRS) </li><br/>            <li> Para SRS desconocido la tolerancia es <c>1e-5</c> </li><br/>            </ul><br/>            Para más detalles sobre qué transformaciones se aplican, consulte <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) especificación. |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_44}
@@ -986,13 +986,13 @@ Obtiene una versión aproximada o equivalente sin curvas de esta geometría usan
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| tolerancia | double | La <c>tolerance</c> a usar. Se garantiza que el resultado esté a menos de <c>tolerance</c> de la<br/>             geometría curva, a menos que la cantidad de puntos necesarios para linealizar la geometría supere el máximo por cuadrante,<br/>             actualmente igual a 10000 puntos. |
+| tolerancia | double | La <c>tolerance</c> a usar. El resultado está garantizado a ser menor que <c>tolerance</c> de la geometría curvada, a menos que la cantidad de puntos necesarios para linearizar la geometría exceda el máximo por cuadrante, actualmente igual a 10000 puntos. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | Una [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) que aproxima o es equivalente a esta curva:<br/>             <ul><br/>             Si este objeto es [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) por sí mismo, el resultado es equivalente a este objeto<br/>             Si este objeto es [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) el resultado es la cadena circular linealizada con la <paramref name=\"tolerance\" /> especificada<br/>             Si este objeto es [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) - todas sus curvas se linealizan y luego se unen en [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | Una [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) que aproxima o es equivalente a esta curva:<br/>             <ul><br/>             Si este objeto es [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) en sí mismo, el resultado es equivalente a este objeto<br/>             Si este objeto es [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) el resultado es la cadena circular linealizada con la <paramref name=\"tolerance\" /> especificada<br/>             Si este objeto es [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) - todas las curvas de él se linealizan y luego se unen en una [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
 
 
 ### Method: to_svg(extent) {#to_svg_extent_45}
@@ -1002,7 +1002,7 @@ Obtiene una versión aproximada o equivalente sin curvas de esta geometría usan
  to_svg(extent) 
 ```
 
-Traduce esta geometría a la representación Svg.
+Traduce esta geometría a representación Svg.
 
 **Parameters:**
 
@@ -1036,7 +1036,7 @@ Determina si esta geometría y una geometría especificada se tocan.
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword=\"true\" /> si esta geometría \"toca espacialmente\" otra geometría. <see langword=\"false\" /> de lo contrario. |
+| bool | <see langword=\"true\" /> si esta geometría \"toca espacialmente\" a otra geometría. <see langword=\"false\" /> de lo contrario. |
 
 
 ### Method: union(other) {#union_other_47}
@@ -1052,13 +1052,13 @@ Une esta geometría y una geometría especificada.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría con la que unir. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría con la que unirse. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la unión de esta geometría y un argumento. La geometría resultante contiene<br/>            el conjunto de puntos que está presente en esta geometría o en el argumento. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la unión de esta geometría y un argumento. La geometría resultante contiene<br/>            el conjunto de puntos que están presentes en esta geometría o en el argumento. |
 
 
 ### Method: union(other) {#union_other_48}
@@ -1074,13 +1074,13 @@ Une esta geometría y una geometría especificada.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| other | [IGeometry[]](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría con la que unir. |
+| other | [IGeometry[]](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría con la que unirse. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la unión de esta geometría y un argumento. La geometría resultante contiene<br/>            el conjunto de puntos que está presente en esta geometría o en el argumento. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Una geometría que representa la unión de esta geometría y un argumento. La geometría resultante contiene<br/>            el conjunto de puntos que están presentes en esta geometría o en el argumento. |
 
 
 ### Method: within(extent) {#within_extent_49}

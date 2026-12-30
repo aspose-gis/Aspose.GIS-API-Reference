@@ -1,5 +1,5 @@
 ---
-title: "VerticalCrsEntry Clase"
+title: "Clase VerticalCrsEntry"
 type: docs
 weight: 130
 url: /es/python-net/aspose.gis.epsg/verticalcrsentry/
@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.epsg/verticalcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [VerticalCrsEntry()](#VerticalCrsEntry__1) | Inicializa una nueva instancia de la clase VerticalCrsEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| datum_code | int | r |  |
+| código_datum | int | r |  |
 | nombre | string | r |  |
-| unit_code | int | r |  |
+| código_unidad | int | r |  |
 | arriba | bool | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, unit_code, datum_code, up)](#create_name_unit_code_datum_code_up_1) |    |
 
@@ -53,8 +53,8 @@ Inicializa una nueva instancia de la clase VerticalCrsEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| unit_code | int |  |
-| datum_code | int |  |
+| código_unidad | int |  |
+| código_datum | int |  |
 | arriba | bool |  |
 
 **Returns**

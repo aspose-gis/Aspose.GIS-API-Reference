@@ -14,10 +14,10 @@ Especifica el estilo que se aplicará al texto.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| BOLD | Texto en negrita. |
-| ITALIC | Texto en cursiva. |
-| REGULAR | Texto regular. |
-| STRIKEOUT | Texto con una línea en el medio. |
-| UNDERLINE | Texto subrayado. |
+| NEGRITA | Texto en negrita. |
+| ITÁLICA | Texto itálico. |
+| REGULAR | Texto normal. |
+| TACHADO | Texto con una línea en el medio. |
+| SUBRAYADO | Texto subrayado. |

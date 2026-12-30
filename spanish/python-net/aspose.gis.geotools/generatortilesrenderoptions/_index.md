@@ -1,5 +1,5 @@
 ---
-title: "Clase GeneratorTilesRenderOptions"
+title: "GeneratorTilesRenderOptions Clase"
 type: docs
 weight: 20
 url: /es/python-net/aspose.gis.geotools/generatortilesrenderoptions/
@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | Inicializa una nueva instancia de la clase GeneratorTilesRenderOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Color de fondo |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Aplica el simbolizador correcto a la geometría de una entidad según su tipo de geometría |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Aplica el symbolizer correcto a una geometría de entidad según su tipo de geometría |
 | tile_name_template | string | r/w | Plantilla de nombre de mosaico |
 | tile_size | double | r/w | Tamaño del mosaico |
 

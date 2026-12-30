@@ -1,5 +1,5 @@
 ---
-title: "Clase MapInfoException"
+title: "MapInfoException Clase"
 type: docs
 weight: 190
 url: /es/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapInfoException()](#MapInfoException__1) | Inicializa una nueva instancia de la clase MapInfoException |
 | [MapInfoException(message)](#MapInfoException_message_2) | Inicializa una nueva instancia de la clase MapInfoException |

@@ -1,5 +1,5 @@
 ---
-title: "WktCompositeValue Clase"
+title: "Clase WktCompositeValue"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
@@ -16,13 +16,13 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | conteo | int | r |  |
 | nombre | string | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_composite_value(index)](#get_composite_value_index_2) |    |
@@ -78,7 +78,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -100,7 +100,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 | expected_name | string |  |
 
 **Returns**
@@ -190,7 +190,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -228,7 +228,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -250,7 +250,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -272,7 +272,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 | default_value | int |  |
 
 **Returns**
@@ -295,7 +295,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 
 **Returns**
 
@@ -333,7 +333,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 | expected_name | string |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -357,7 +357,7 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
+| index | int |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -403,8 +403,8 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int |  |
-| output | float[] |  |
+| index | int |  |
+| salida | float[] |  |
 
 **Returns**
 

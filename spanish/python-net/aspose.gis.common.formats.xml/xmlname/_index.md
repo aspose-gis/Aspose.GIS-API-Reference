@@ -14,15 +14,15 @@ url: /es/python-net/aspose.gis.common.formats.xml/xmlname/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [XmlName(local_name)](#XmlName_local_name_1) | Inicializa una nueva instancia de la clase XmlName |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | local_name | string | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [equals_name(name_of_local)](#equals_name_name_of_local_1) |    |
 

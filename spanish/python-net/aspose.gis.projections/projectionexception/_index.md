@@ -1,5 +1,5 @@
 ---
-title: "ProjectionException Clase"
+title: "Clase ProjectionException"
 type: docs
 weight: 30
 url: /es/python-net/aspose.gis.projections/projectionexception/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.projections/projectionexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectionException()](#ProjectionException__1) | Inicializa una nueva instancia de la clase ProjectionException |
 | [ProjectionException(message)](#ProjectionException_message_2) | Inicializa una nueva instancia de la clase ProjectionException |

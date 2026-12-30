@@ -1,5 +1,5 @@
 ---
-title: "Painter Clase"
+title: "Clase Painter"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.painting/painter/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.painting/painter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Painter(engine)](#Painter_engine_1) | Inicializa una nueva instancia de la clase Painter |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | fuente | System.Drawing.Font | r/w |  |
@@ -27,7 +27,7 @@ url: /es/python-net/aspose.gis.painting/painter/
 | rounded_width | double | r |  |
 | tranformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | draw_characters(path) |  |
 | draw_ellipse(center, rx, ry) |  |

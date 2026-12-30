@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.io/binarydatareader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | base_stream | _io.BufferedRandom | r |  |
 | is_little_endian | bool | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [big_endian(input, leave_open)](#big_endian_input_leave_open_1) |    |
 | [create(byte_order, input, leave_open)](#create_byte_order_input_leave_open_2) |    |
@@ -49,7 +49,7 @@ url: /es/python-net/aspose.gis.common.io/binarydatareader/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| entrada | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -73,7 +73,7 @@ url: /es/python-net/aspose.gis.common.io/binarydatareader/
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | byte_order | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder) |  |
-| input | _io.BufferedRandom |  |
+| entrada | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -96,7 +96,7 @@ url: /es/python-net/aspose.gis.common.io/binarydatareader/
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| entrada | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis/dataset/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_layers | bool | r | Obtiene un valor que indica si este conjunto de datos puede crear capas vectoriales. |
 | can_remove_layers | bool | r | Obtiene un valor que indica si este conjunto de datos puede eliminar capas vectoriales. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Obtiene el [Dataset.driver](/psd/python-net/aspose.gis/dataset/) que instanció este conjunto de datos. |
 | layers_count | int | r | Obtiene el número de capas en este conjunto de datos. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(path, driver)](#create_path_driver_1) | Crea un conjunto de datos. |
 | [create(path, driver)](#create_path_driver_2) | Crea un conjunto de datos. |
@@ -35,7 +35,7 @@ url: /es/python-net/aspose.gis/dataset/
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Abre la capa con el nombre especificado para editar. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Abre la capa con el nombre especificado para editar. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Obtiene el nombre de la capa en el índice especificado. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Comprueba si el conjunto de datos actual tiene una capa con un nombre específico |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Verifica si el conjunto de datos actual tiene una capa con un nombre específico |
 | [open(path, driver)](#open_path_driver_14) | Abre el conjunto de datos. |
 | [open(path, driver)](#open_path_driver_15) | Abre el conjunto de datos. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Abre el conjunto de datos. |
@@ -286,7 +286,7 @@ Abre la capa con el nombre especificado para editar.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa a editar. |
+| index | int | Índice de la capa a editar. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opciones de apertura. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema de referencia espacial para nuevas geometrías. |
 
@@ -310,7 +310,7 @@ Obtiene el nombre de la capa en el índice especificado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa. |
+| index | int | Índice de la capa. |
 
 **Returns**
 
@@ -326,7 +326,7 @@ Obtiene el nombre de la capa en el índice especificado.
  has_layer_with_name(name) 
 ```
 
-Comprueba si el conjunto de datos actual tiene una capa con un nombre específico
+Verifica si el conjunto de datos actual tiene una capa con un nombre específico
 
 **Parameters:**
 
@@ -338,7 +338,7 @@ Comprueba si el conjunto de datos actual tiene una capa con un nombre específic
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | <see langword=\"true\" />, si el conjunto de datos tiene una capa con este nombre; de lo contrario, <see langword=\"false\" /> |
+| bool | <see langword="true" />, si el conjunto de datos tiene una capa con este nombre; de lo contrario, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -471,7 +471,7 @@ Abre la capa en el índice especificado para lectura.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa a abrir. |
+| index | int | Índice de la capa a abrir. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opciones de apertura. |
 
 **Returns**
@@ -509,7 +509,7 @@ Elimina la capa vectorial en el índice especificado.
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| índice | int | Índice de la capa |
+| index | int | Índice de la capa |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_22}
 

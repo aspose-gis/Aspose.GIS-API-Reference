@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions Clase"
+title: "Clase SvgOptions"
 type: docs
 weight: 160
 url: /es/python-net/aspose.gis.painting/svgoptions/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.painting/svgoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SvgOptions()](#SvgOptions__1) | Inicializa una nueva instancia de la clase SvgOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 | altura | string | r/w |  |

@@ -16,16 +16,16 @@ url: /es/python-net/aspose.gis.common/singlestreampath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | Inicializa una nueva instancia de la clase SingleStreamPath |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ubicación | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -102,7 +102,7 @@ Inicializa una nueva instancia de la clase SingleStreamPath
 
 | Tipo | Descripción |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

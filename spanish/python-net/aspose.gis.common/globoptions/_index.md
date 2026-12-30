@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common/globoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GlobOptions()](#GlobOptions__1) | Inicializa una nueva instancia de la clase GlobOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | escape_char | char | r/w |  |
 | match_case | bool | r/w |  |

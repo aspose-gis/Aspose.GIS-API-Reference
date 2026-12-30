@@ -14,8 +14,8 @@ Generar IDs automáticamente.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| GUID | Generar identificadores Guid. |
-| NINGUNO | Ocultar Auto Ids. |
-| NÚMERO | Incrementar IDs numéricos. |
+| GUID | Generar Ids Guid. |
+| NINGUNO | Ocultar Ids Auto. |
+| NÚMERO | Incrementar Ids Numéricos. |

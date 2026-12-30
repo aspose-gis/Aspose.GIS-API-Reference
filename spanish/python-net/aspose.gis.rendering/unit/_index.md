@@ -14,11 +14,11 @@ Una unidad de medida.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| INCHES | Especifica pulgadas. Una pulgada equivale a 25,4 milímetros. |
-| MAP_UNITS | Especifica unidades de mapa específicas de la Referencia espacial. |
+| PULGADAS | Especifica pulgadas. Una pulgada equivale a 25,4 milímetros. |
+| MAP_UNITS | Especifica unidades de mapa específicas de la Referencia Espacial. |
 | METERS_ON_EARTH | Especifica una longitud en metros reales en la Tierra sin importar cuál es el [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/). |
-| MILLIMETERS | Especifica milímetros. |
-| PIXEL | Especifica píxeles. |
-| POINTS | Especifica puntos. Hay 72 puntos por pulgada. |
+| MILÍMETROS | Especifica milímetros. |
+| PÍXELS | Especifica píxeles. |
+| PUNTOS | Especifica puntos. Hay 72 puntos en una pulgada. |

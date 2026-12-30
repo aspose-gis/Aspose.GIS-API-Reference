@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis/iattributesconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Ajusta un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) según sea necesario para la capa objetivo. |
 
@@ -32,6 +32,6 @@ Ajusta un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) segú
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | Una copia de un atributo de la capa fuente. |
-| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Especifica acciones opcionales con los atributos de la capa de destino.<br/>            Por ejemplo, permite excluir nuestro atributo. |
+| attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | Una copia de un atributo de la capa origen. |
+| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Especifica acciones opcionales con los atributos de la capa de destino.<br/>            Por ejemplo, nos permite excluir nuestro atributo. |
 

@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MifTokenizer(path)](#MifTokenizer_path_1) | Inicializa una nueva instancia de la clase MifTokenizer |
 | [MifTokenizer(path)](#MifTokenizer_path_2) | Inicializa una nueva instancia de la clase MifTokenizer |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | codificación | System.Text.Encoding | r/w |  |
 | line_number | long | r |  |
 | posición | long | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [peek_token()](#peek_token__1) |    |
 | [read_char(description)](#read_char_description_2) |    |

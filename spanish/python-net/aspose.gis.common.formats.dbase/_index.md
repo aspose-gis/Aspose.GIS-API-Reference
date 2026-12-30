@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.common.formats.dbase/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [DBase](/psd/python-net/aspose.gis.common.formats.dbase/dbase/) |  |
 | [DBaseException](/psd/python-net/aspose.gis.common.formats.dbase/dbaseexception/) |  |

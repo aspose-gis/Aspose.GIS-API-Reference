@@ -1,5 +1,5 @@
 ---
-title: "CompoundCrsEntry Clase"
+title: "Clase CompoundCrsEntry"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.epsg/compoundcrsentry/
@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.epsg/compoundcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [CompoundCrsEntry()](#CompoundCrsEntry__1) | Inicializa una nueva instancia de la clase CompoundCrsEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| horizontal_crs_code | int | r |  |
+| código_crs_horizontal | int | r |  |
 | nombre | string | r |  |
-| vertical_crs_code | int | r |  |
+| código_crs_vertical | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, horizontal_crs_code, vertical_crs_code)](#create_name_horizontal_crs_code_vertical_crs_code_1) |    |
 
@@ -52,8 +52,8 @@ Inicializa una nueva instancia de la clase CompoundCrsEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| horizontal_crs_code | int |  |
-| vertical_crs_code | int |  |
+| código_crs_horizontal | int |  |
+| código_crs_vertical | int |  |
 
 **Returns**
 

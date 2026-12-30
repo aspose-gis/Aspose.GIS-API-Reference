@@ -16,18 +16,18 @@ url: /es/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeoPackageDriver()](#GeoPackageDriver__1) | Inicializa una nueva instancia de la clase GeoPackageDriver |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | Obtiene un valor que indica si este controlador puede crear conjuntos de datos. |
 | can_create_layers | bool | r | Obtiene un valor que indica si este controlador puede crear capas vectoriales. |
 | can_open_datasets | bool | r | Obtiene un valor que indica si este controlador puede abrir conjuntos de datos. |
 | can_open_layers | bool | r | Obtiene un valor que indica si este controlador puede abrir capas vectoriales. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | Crea un conjunto de datos. |
 | [create_dataset(path)](#create_dataset_path_2) | Crea un conjunto de datos. |
@@ -606,6 +606,6 @@ Determina si el sistema de referencia espacial especificado es compatible con el
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador.<br/>            <see langword="null" /> se considera compatible con cualquier controlador. |
+| bool | Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador.<br/>            <see langword=\"null\" /> se considera compatible con cualquier controlador. |
 
 

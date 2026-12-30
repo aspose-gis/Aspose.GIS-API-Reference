@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.gdal/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [GdalDriver](/psd/python-net/aspose.gis.formats.gdal/gdaldriver/) | Un controlador para el formato GDAL. |
 | [GdalOptions](/psd/python-net/aspose.gis.formats.gdal/gdaloptions/) | Opciones específicas del controlador para el formato GDAL. |

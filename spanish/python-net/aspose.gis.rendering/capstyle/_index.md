@@ -14,7 +14,7 @@ Especifica cómo se renderizan las líneas en sus extremos.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | BUTT | Borde cuadrado afilado. |
 | ROUND | Borde redondeado. |

@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RoundedRectangle()](#RoundedRectangle__1) | Inicializa una nueva instancia de la clase RoundedRectangle |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | pincel | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
@@ -30,7 +30,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 | x_radio | double | r/w |  |
 | y_radio | double | r/w |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

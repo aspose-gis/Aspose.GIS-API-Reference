@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.relationship.joins/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Opciones para la unión de capas. |
 | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Opciones para la unión de capas. |

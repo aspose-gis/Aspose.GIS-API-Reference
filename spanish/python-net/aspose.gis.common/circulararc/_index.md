@@ -1,5 +1,5 @@
 ---
-title: "CircularArc Clase"
+title: "Clase CircularArc"
 type: docs
 weight: 140
 url: /es/python-net/aspose.gis.common/circulararc/
@@ -14,27 +14,27 @@ url: /es/python-net/aspose.gis.common/circulararc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [CircularArc()](#CircularArc__1) | Inicializa una nueva instancia de la clase CircularArc |
 | [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | Inicializa una nueva instancia de la clase CircularArc |
 | [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | Inicializa una nueva instancia de la clase CircularArc |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | circle_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| is_circle | bool | r |  |
-| is_clockwise | bool | r |  |
-| is_line | bool | r |  |
-| is_minor | bool | r |  |
-| is_point | bool | r |  |
+| es_círculo | bool | r |  |
+| es_sentido_horario | bool | r |  |
+| es_línea | bool | r |  |
+| es_menor | bool | r |  |
+| es_punto | bool | r |  |
 | longitud | double | r |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | radio | double | r |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [equal(other)](#equal_other_1) |    |
 | [from_center(center, radius, start_angle_rad, end_angle_rad, clockwise)](#from_center_center_radius_start_angle_rad_end_angle_rad_clockwise_2) |    |

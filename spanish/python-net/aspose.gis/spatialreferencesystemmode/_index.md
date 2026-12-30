@@ -14,7 +14,7 @@ Especifica un modo de escritura del Sistema de Referencia Espacial (SRS) en la b
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | SETUP_TO_ZERO | Configura el SRID de una geometría a 'cero' si es un SRS desconocido para la base de datos. |
 | THROW_EXCEPTION | Lanza excepciones si es un SRS desconocido para la base de datos. |

@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.raster/irastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | altura | double | r | Obtiene la altura de la celda o píxel, siempre positiva. |
-| scale_x | double | r | Obtiene la componente x del ancho de la celda o píxel (escala x). |
-| scale_y | double | r | Obtiene la componente y de la altura de la celda o píxel (escala y), típicamente negativa. |
-| skew_x | double | r | Obtiene la componente x de la altura de la celda o píxel (sesgo x). |
-| skew_y | double | r | Obtiene la componente y del ancho de la celda o píxel (sesgo y). |
+| scale_x | double | r | Obtiene la componente x del ancho de la celda o píxel (x-scale). |
+| scale_y | double | r | Obtiene la componente y de la altura de la celda o píxel (y-scale), típicamente negativa. |
+| skew_x | double | r | Obtiene la componente x de la altura de la celda o píxel (x-skew). |
+| skew_y | double | r | Obtiene la componente y del ancho de la celda o píxel (y-skew). |
 | width | double | r | Obtiene el ancho de la celda o píxel, siempre positivo. |
 
 

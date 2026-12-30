@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis/nodelink/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Obtiene los hijos. |
 | node_name | string | r/w | Obtiene o establece el nombre. |
 | node_value | string | r/w | Obtiene o establece el valor. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Agrega el hijo. |
 | [as_bool()](#as_bool__2) | Devuelve el valor convertido a bool |
@@ -60,7 +60,7 @@ Devuelve el valor convertido a bool
 
 | Tipo | Descripción |
 | :- | :- |
-| bool | El valor booleano del nodo |
+| bool | El valor bool del nodo |
 
 
 ### Method: as_double() {#as_double__3}
@@ -76,7 +76,7 @@ Devuelve el valor convertido a double.
 
 | Tipo | Descripción |
 | :- | :- |
-| double | El valor doble del nodo |
+| double | El valor double del nodo |
 
 
 ### Method: as_int() {#as_int__4}
@@ -92,7 +92,7 @@ Devuelve el valor convertido a int.
 
 | Tipo | Descripción |
 | :- | :- |
-| int | El valor entero del nodo |
+| int | El valor int del nodo |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -114,7 +114,7 @@ Encuentra los nodos por el nombre
 
 | Tipo | Descripción |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Matriz de Nodos con formato por nombre |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Array de nodos de formato por nombre |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -130,7 +130,7 @@ Obtiene el nodo por nombre. Tenga en cuenta que este método devolverá el prime
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| nombre | string | El nombre del nodo que desea encontrar. |
+| nombre | string | El nombre del nodo que deseas encontrar. |
 
 **Returns**
 
@@ -174,6 +174,6 @@ Obtiene todos los nodos con el nombre especificado. <br/>            No importa 
 
 | Tipo | Descripción |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | La matriz de nodos encontrados. |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | El arreglo de nodos encontrados. |
 
 

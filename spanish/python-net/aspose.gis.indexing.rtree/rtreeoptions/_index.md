@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.indexing.rtree/rtreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [RTreeOptions()](#RTreeOptions__1) | Inicializa una nueva instancia de la clase RTreeOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cache_size | int | r/w |  |
 | dirty_nodes_capacity | int | r/w |  |

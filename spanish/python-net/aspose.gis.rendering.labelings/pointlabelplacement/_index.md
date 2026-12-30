@@ -16,12 +16,12 @@ url: /es/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PointLabelPlacement()](#PointLabelPlacement__1) | Crea una nueva instancia. |
 | [PointLabelPlacement(other)](#PointLabelPlacement_other_2) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Especifica qué lado de una etiqueta se alineará horizontalmente con la ubicación del punto. |
 | horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Especifica el desplazamiento horizontal desde la ubicación del punto hasta el punto de anclaje de la etiqueta. |
@@ -29,7 +29,7 @@ url: /es/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Especifica qué lado de una etiqueta se alineará verticalmente con la ubicación del punto. |
 | vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Especifica el desplazamiento vertical desde la ubicación del punto hasta el punto de anclaje de la etiqueta. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clona esta instancia. |
 
@@ -71,6 +71,6 @@ Clona esta instancia.
 
 | Tipo | Descripción |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una copia de esta instancia. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una clonación de esta instancia. |
 
 

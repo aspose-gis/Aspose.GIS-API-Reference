@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.labeling/labelsplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | Inicializa una nueva instancia de la clase LabelsPlacer |
 | [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | Inicializa una nueva instancia de la clase LabelsPlacer |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | add_label_to_place(label) |  |
 | add_label_to_place(text, style, positions) |  |

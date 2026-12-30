@@ -1,5 +1,5 @@
 ---
-title: "Clase GdbFieldDescription"
+title: "GdbFieldDescription Clase"
 type: docs
 weight: 70
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | Inicializa una nueva instancia de la clase GdbFieldDescription |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | alias | string | r/w |  |
-| default_value | object | r/w |  |
+| default_value | objeto | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | is_nullable | bool | r/w |  |
 | nombre | string | r/w |  |

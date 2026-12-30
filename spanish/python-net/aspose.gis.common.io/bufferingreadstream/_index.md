@@ -1,5 +1,5 @@
 ---
-title: "BufferingReadStream Clase"
+title: "Clase BufferingReadStream"
 type: docs
 weight: 40
 url: /es/python-net/aspose.gis.common.io/bufferingreadstream/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.io/bufferingreadstream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | Inicializa una nueva instancia de la clase BufferingReadStream |
 

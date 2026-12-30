@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.labeling/placedlabel/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Inicializa una nueva instancia de la clase PlacedLabel |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) | r |    |
 | position | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) | r |    |

@@ -1,5 +1,5 @@
 ---
-title: "MidReader Clase"
+title: "Clase MidReader"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/
@@ -16,7 +16,7 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | Inicializa una nueva instancia de la clase MidReader |
 | [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | Inicializa una nueva instancia de la clase MidReader |

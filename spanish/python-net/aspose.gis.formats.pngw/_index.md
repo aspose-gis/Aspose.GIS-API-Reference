@@ -9,6 +9,6 @@ url: /es/python-net/aspose.gis.formats.pngw/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [PngWDriver](/psd/python-net/aspose.gis.formats.pngw/pngwdriver/) | Un controlador para el ráster PngW. |

@@ -1,5 +1,5 @@
 ---
-title: "Clase GdbTableIndexFile"
+title: "GdbTableIndexFile Clase"
 type: docs
 weight: 150
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | blocks_count | int | r |  |
 | last_row_id | int | r |  |
 | next_row_id | int | r |  |
 | number_of_offsets_in_block | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [add(offset)](#add_offset_1) |    |
 | [create(path)](#create_path_2) |    |

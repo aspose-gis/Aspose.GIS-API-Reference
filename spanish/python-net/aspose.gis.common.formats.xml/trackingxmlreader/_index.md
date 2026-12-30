@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Inicializa una nueva instancia de la clase TrackingXmlReader |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | file_offset | long | r |  |
 | line_number | int | r |  |
 | line_position | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [has_line_info()](#has_line_info__1) |    |
 

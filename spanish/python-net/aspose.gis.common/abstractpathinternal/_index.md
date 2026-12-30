@@ -1,5 +1,5 @@
 ---
-title: "AbstractPathInternal Clase"
+title: "Clase AbstractPathInternal"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.common/abstractpathinternal/
@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common/abstractpathinternal/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ubicación | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -81,7 +81,7 @@ url: /es/python-net/aspose.gis.common/abstractpathinternal/
 
 | Tipo | Descripción |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

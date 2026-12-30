@@ -16,14 +16,14 @@ url: /es/python-net/aspose.gis.spatialreferencing/geographicdatum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeographicDatum(name, ellipsoid, to_wgs_84_parameters, identifier)](#GeographicDatum_name_ellipsoid_to_wgs_84_parameters_identifier_1) | Crea una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | r | Elipsoide, usado en este datum para aproximar la Tierra. |
-| epsg_code | int | r | Si el identificador de este objeto es un identificador EPSG, devuelva su código. De lo contrario, devuelva -1. |
+| epsg_code | int | r | Si el identificador de este objeto es un identificador EPSG, devuelve su código. De lo contrario, devuelve -1. |
 | etrs89 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Datum ETRS 89. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identificador de este objeto identificable. |
 | nad83 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Datum NAD 83. |
@@ -33,7 +33,7 @@ url: /es/python-net/aspose.gis.spatialreferencing/geographicdatum/
 | wgs72 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Datum WGS 72. |
 | wgs84 [static] | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Datum WGS 84. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_equivalent(datum1, datum2)](#is_equivalent_datum1_datum2_1) | Determina si dos datums son equivalentes.<br/>            Las mismas coordenadas de datums equivalentes coinciden con el mismo lugar en la Tierra.<br/>            Algunos parámetros de datums equivalentes pueden ser diferentes, por ejemplo [IdentifiableObject.name](/psd/python-net/aspose.gis.spatialreferencing/identifiableobject/). |
 | [is_equivalent(other)](#is_equivalent_other_2) | Determina si dos datums son equivalentes.<br/>            Las mismas coordenadas de datums equivalentes coinciden con el mismo lugar en la Tierra.<br/>            Algunos parámetros de datums equivalentes pueden ser diferentes, por ejemplo [IdentifiableObject.name](/psd/python-net/aspose.gis.spatialreferencing/identifiableobject/). |

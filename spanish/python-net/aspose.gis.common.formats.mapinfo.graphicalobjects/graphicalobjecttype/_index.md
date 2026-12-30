@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | ARC |  |
-| ELLIPSE |  |
-| GRAPHICAL_COLLECTION |  |
-| LINE |  |
-| MULTI_POINT |  |
+| ELIPSE |  |
+| COLECCIÓN_GRÁFICA |  |
+| LÍNEA |  |
+| MULTI_PUNTO |  |
 | NINGUNO |  |
-| POINT |  |
-| POLYLINE |  |
-| RECTANGLE |  |
-| REGION |  |
-| ROUNDED_RECTANGLE |  |
-| TEXT |  |
+| PUNTO |  |
+| POLILÍNEA |  |
+| RECTÁNGULO |  |
+| REGIÓN |  |
+| RECTÁNGULO_REDONDEADO |  |
+| TEXTO |  |

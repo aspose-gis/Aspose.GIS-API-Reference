@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis/attributesconverteractions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [AttributesConverterActions()](#AttributesConverterActions__1) | Inicializa una nueva instancia de la clase AttributesConverterActions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | excluir | bool | r/w | Establece <see langword="true" /> para excluir el atributo de la capa de destino. El valor inicial es <see langword="false" />. |
 

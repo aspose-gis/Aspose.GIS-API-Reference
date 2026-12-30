@@ -1,5 +1,5 @@
 ---
-title: "IDataRow Clase"
+title: "Clase IDataRow"
 type: docs
 weight: 110
 url: /es/python-net/aspose.gis.common.formats.mapinfo/idatarow/
@@ -14,12 +14,12 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | fields_count | int | r |  |
 | row_number | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_null(field_index)](#is_null_field_index_1) |    |
 | [read_character(field_index)](#read_character_field_index_2) |    |

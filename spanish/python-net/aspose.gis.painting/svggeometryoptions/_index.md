@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.painting/svggeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SvgGeometryOptions()](#SvgGeometryOptions__1) | Inicializa una nueva instancia de la clase SvgGeometryOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
 

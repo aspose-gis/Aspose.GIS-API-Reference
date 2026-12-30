@@ -14,19 +14,19 @@ url: /es/python-net/aspose.gis.spatialreferencing/identifier/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | Crear una nueva instancia. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | authority_name | string | r | Un nombre de autoridad, que proporcionó un [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 | authority_unique_identifier | string | r | Una forma única de representar un objeto dentro de un [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [epsg(epsg_code)](#epsg_epsg_code_1) | Crea un nuevo Identifier que representa un identificador EPSG con el código <paramref name="epsgCode" />. |
-| [get_epsg_code()](#get_epsg_code__2) | Si este objeto representa un identificador EPSG válido (p. ej., el nombre de autoridad es "EPSG" y el identificador único de autoridad es un entero) -<br/>            devuélvelo. De lo contrario, devuelve -1. |
+| [get_epsg_code()](#get_epsg_code__2) | Si este objeto representa un identificador EPSG válido (p. ej., el nombre de autoridad es "EPSG" y el identificador único de autoridad es un entero) -<br/>            devuélvalo. De lo contrario, devuelve -1. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -64,7 +64,7 @@ Crea un nuevo Identifier que representa un identificador EPSG con el código <pa
 
 | Tipo | Descripción |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Nuevo identificador con [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) \"EPSG\" y [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" />.<br/>            Si <paramref name=\"epsgCode\" /> es menor que 0 - devuelve <see langword=\"null\" />; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Nuevo identificador con [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" y [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            Si <paramref name="epsgCode" /> es menor que 0, devuelve <see langword="null" />; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,12 +74,12 @@ Crea un nuevo Identifier que representa un identificador EPSG con el código <pa
  get_epsg_code() 
 ```
 
-Si este objeto representa un identificador EPSG válido (p. ej., el nombre de autoridad es "EPSG" y el identificador único de autoridad es un entero) -<br/>            devuélvelo. De lo contrario, devuelve -1.
+Si este objeto representa un identificador EPSG válido (p. ej., el nombre de autoridad es "EPSG" y el identificador único de autoridad es un entero) -<br/>            devuélvalo. De lo contrario, devuelve -1.
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| int | Identificador EPSG representado por este objeto. Si este objeto no representa un identificador EPSG - devuelve -1. |
+| int | Identificador EPSG representado por este objeto. Si este objeto no representa un identificador EPSG, devuelve -1. |
 
 

@@ -14,7 +14,7 @@ Especifica cómo se renderizan las etiquetas para entidades que contienen geomet
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | ALL | Coloca una etiqueta cerca de cada parte de la geometría siempre que haya espacio cerca de la parte. |
 | ANY | Coloca una etiqueta para toda la geometría. |

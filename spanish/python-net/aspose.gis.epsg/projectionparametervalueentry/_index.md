@@ -14,17 +14,17 @@ url: /es/python-net/aspose.gis.epsg/projectionparametervalueentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | Inicializa una nueva instancia de la clase ProjectionParameterValueEntry |
 | [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | Inicializa una nueva instancia de la clase ProjectionParameterValueEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| value | double | r |  |
+| valor | double | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(parameter_code, value)](#create_parameter_code_value_1) |    |
 
@@ -52,7 +52,7 @@ Inicializa una nueva instancia de la clase ProjectionParameterValueEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| valor | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ Inicializa una nueva instancia de la clase ProjectionParameterValueEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| valor | double |  |
 
 **Returns**
 

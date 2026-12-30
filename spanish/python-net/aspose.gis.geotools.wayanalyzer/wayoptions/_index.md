@@ -14,20 +14,20 @@ url: /es/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [WayOptions(scale)](#WayOptions_scale_1) | Crear una instancia usando opciones predeterminadas |
+| [WayOptions(scale)](#WayOptions_scale_1) | Crear una instancia usando opciones predeterminadas. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Punto objetivo del camino |
-| is_move_only_road | bool | r/w | Encontrar el camino solo por carretera |
-| is_scale_fixed | bool | r | Es la escala constante |
-| radio | double | r/w | Radio para búsqueda |
+| is_move_only_road | bool | r/w | Encuentra el camino solo por carretera |
+| is_scale_fixed | bool | r | La escala es constante |
+| radio | double | r/w | Radio de búsqueda |
 | scale | int | r/w | Escala del mapa |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Punto de inicio del camino |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Clonar objeto a otro. |
 
@@ -39,13 +39,13 @@ url: /es/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
  WayOptions(scale) 
 ```
 
-Crear una instancia usando opciones predeterminadas
+Crear una instancia usando opciones predeterminadas.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| scale | int | la constante de escala |
+| scale | int | la escala constante |
 
 ### Method: clone() {#clone__1}
 

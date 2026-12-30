@@ -1,5 +1,5 @@
 ---
-title: "PolylinesShape Clase"
+title: "Clase PolylinesShape"
 type: docs
 weight: 120
 url: /es/python-net/aspose.gis.painting/polylinesshape/
@@ -14,15 +14,15 @@ url: /es/python-net/aspose.gis.painting/polylinesshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [PolylinesShape()](#PolylinesShape__1) | Inicializa una nueva instancia de la clase PolylinesShape |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | polilíneas | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | add_polyline(coordinates) |  |
 | add_rectangle(rectangle) |  |

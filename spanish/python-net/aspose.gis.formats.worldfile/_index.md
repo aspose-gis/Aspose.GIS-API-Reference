@@ -9,6 +9,6 @@ url: /es/python-net/aspose.gis.formats.worldfile/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | Un controlador para formatos raster con archivo world |

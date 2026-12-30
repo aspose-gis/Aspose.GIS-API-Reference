@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlCoordinate()](#KmlCoordinate__1) | Inicializa una nueva instancia de la clase KmlCoordinate |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | x | double | r/w | El componente X de un punto. El valor predeterminado es 0.5. |
 | x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Unidades en las que se especifica el valor X. El valor predeterminado es [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |

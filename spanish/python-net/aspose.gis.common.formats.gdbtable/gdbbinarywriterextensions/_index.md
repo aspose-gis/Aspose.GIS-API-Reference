@@ -1,5 +1,5 @@
 ---
-title: "Clase GdbBinaryWriterExtensions"
+title: "GdbBinaryWriterExtensions Clase"
 type: docs
 weight: 30
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbbinarywriterextensions/

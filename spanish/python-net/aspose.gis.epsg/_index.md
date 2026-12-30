@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.epsg/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [CompoundCrsEntry](/psd/python-net/aspose.gis.epsg/compoundcrsentry/) |  |
 | [EllipsoidEntry](/psd/python-net/aspose.gis.epsg/ellipsoidentry/) |  |

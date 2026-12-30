@@ -1,5 +1,5 @@
 ---
-title: "WktToken Clase"
+title: "Clase WktToken"
 type: docs
 weight: 60
 url: /es/python-net/aspose.gis.common.formats.wkt/wkttoken/
@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.common.formats.wkt/wkttoken/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [WktToken()](#WktToken__1) | Inicializa una nueva instancia de la clase WktToken |
 | [WktToken(type, text, position)](#WktToken_type_text_position_2) | Inicializa una nueva instancia de la clase WktToken |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | posición | int | r |  |
 | text | string | r |  |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) | r |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_keyword_with_text(text)](#is_keyword_with_text_text_1) |    |
 

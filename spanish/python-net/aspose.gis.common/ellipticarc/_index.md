@@ -14,18 +14,18 @@ url: /es/python-net/aspose.gis.common/ellipticarc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [EllipticArc()](#EllipticArc__1) | Inicializa una nueva instancia de la clase EllipticArc |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | en sentido horario | bool | r |  |
 | ellipse | [Ellipse](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse) | r |    |
 | end_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | start_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | linearize(coordinates, step_size_in_degree) |  |
 

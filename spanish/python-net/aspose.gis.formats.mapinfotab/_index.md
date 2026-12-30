@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.mapinfotab/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | Un controlador para el formato MapInfo Tab. |
 | [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | Opciones específicas del controlador para el formato MapInfo Tab. |

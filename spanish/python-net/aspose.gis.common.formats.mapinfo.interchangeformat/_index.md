@@ -9,13 +9,13 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [MidReader](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/) |  |
 | [MifReader](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreader/) |  |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/) |  |
 | [MifTokenizer](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/) |  |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/) |  |

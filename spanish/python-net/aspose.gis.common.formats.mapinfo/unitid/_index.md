@@ -1,5 +1,5 @@
 ---
-title: "UnitId Enumeración"
+title: "Enumeración UnitId"
 type: docs
 weight: 440
 url: /es/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -14,21 +14,21 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo/unitid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| CENTIMETER |  |
-| CHAIN |  |
-| DEGREE |  |
-| EMPTY |  |
-| INCH |  |
-| INTERNATIONAL_FOOT |  |
+| CENTÍMETRO |  |
+| CADENA |  |
+| GRADO |  |
+| VACÍO |  |
+| PULGADA |  |
+| PIE_INTERNACIONAL |  |
 | KILÓMETRO |  |
 | ENLACE |  |
 | METRO |  |
 | MILLA |  |
 | MILÍMETRO |  |
 | MILLA_NÁUTICA |  |
-| VARA |  |
+| ROD |  |
 | DESCONOCIDO |  |
-| PIE_DE_ENCUESTA_US |  |
+| US_SURVEY_FOOT |  |
 | YARDA |  |

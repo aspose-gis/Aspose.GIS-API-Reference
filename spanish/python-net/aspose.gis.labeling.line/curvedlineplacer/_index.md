@@ -1,5 +1,5 @@
 ---
-title: "CurvedLinePlacer Clase"
+title: "Clase CurvedLinePlacer"
 type: docs
 weight: 20
 url: /es/python-net/aspose.gis.labeling.line/curvedlineplacer/
@@ -16,11 +16,11 @@ url: /es/python-net/aspose.gis.labeling.line/curvedlineplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Inicializa una nueva instancia de la clase CurvedLinePlacer |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | accumulate_candidates(candidates, line) |  |
 

@@ -1,5 +1,5 @@
 ---
-title: "CoordinateSystem Clase"
+title: "Clase CoordinateSystem"
 type: docs
 weight: 50
 url: /es/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [CoordinateSystem()](#CoordinateSystem__1) | Inicializa una nueva instancia de la clase CoordinateSystem |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | datum | [Datum](/psd/python-net/aspose.gis.common.formats.mapinfo/datum) | r |    |
 | projection_id | byte | r/w |  |

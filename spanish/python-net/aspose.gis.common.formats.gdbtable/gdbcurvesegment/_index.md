@@ -1,5 +1,5 @@
 ---
-title: "Clase GdbCurveSegment"
+title: "GdbCurveSegment Clase"
 type: docs
 weight: 50
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegment/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
 | start_point_index | int | r/w |  |

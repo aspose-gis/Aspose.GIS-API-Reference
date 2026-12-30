@@ -14,15 +14,15 @@ Los tipos de una banda raster.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
 | BIT | 1-bit. Se conoce como bool. |
 | BYTE | Entero sin signo de 8 bits. Se conoce como int. |
-| DOUBLE | Flotante de 64 bits. Se conoce como float. |
-| FLOAT | Flotante de 64 bits. float. Se conoce como float. |
-| ENTERO | Entero de 32 bits. Se conoce como int. |
-| LARGO | Entero de 64 bits. Se conoce como int. |
-| RAW_BITS | Tipo de banda desconocido. Consulte Aspose.Gis.Raster.IRasterValues.AsRawBits para los valores. |
+| DOUBLE | Número de punto flotante de 64 bits. Se conoce como float. |
+| FLOAT | Float de 64 bits. float. Se conoce como float. |
+| INTEGER | Entero de 32 bits. Se conoce como int. |
+| LONG | Entero de 64 bits. Se conoce como int. |
+| RAW_BITS | Tipo de banda desconocido. Vea Aspose.Gis.Raster.IRasterValues.AsRawBits para los valores. |
 | SHORT | Entero con signo de 16 bits. Se conoce como int. |
 | S_BYTE | Entero con signo de 8 bits. Se conoce como int. |
 | U_INTEGER | Entero sin signo de 32 bits. Se conoce como int. |

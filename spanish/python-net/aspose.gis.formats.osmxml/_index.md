@@ -9,7 +9,7 @@ url: /es/python-net/aspose.gis.formats.osmxml/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [OsmXmlDriver](/psd/python-net/aspose.gis.formats.osmxml/osmxmldriver/) | Un controlador para el formato OSM XML. |
 | [OsmXmlOptions](/psd/python-net/aspose.gis.formats.osmxml/osmxmloptions/) | Opciones específicas del controlador para el formato OSM XML. |

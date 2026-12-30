@@ -1,5 +1,5 @@
 ---
-title: "DBaseException Clase"
+title: "Clase DBaseException"
 type: docs
 weight: 20
 url: /es/python-net/aspose.gis.common.formats.dbase/dbaseexception/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [DBaseException()](#DBaseException__1) | Inicializa una nueva instancia de la clase DBaseException |
 | [DBaseException(message)](#DBaseException_message_2) | Inicializa una nueva instancia de la clase DBaseException |

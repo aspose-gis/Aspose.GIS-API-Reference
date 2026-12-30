@@ -1,5 +1,5 @@
 ---
-title: "License Class"
+title: "Clase de licencia"
 type: docs
 weight: 2240
 url: /es/python-net/aspose.gis/license/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis/license/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [License()](#License__1) | Inicializa una nueva instancia de esta clase. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | set_license(license_name) |  |
 | [set_license(stream)](#set_license_stream_1) | Licencia el componente. |

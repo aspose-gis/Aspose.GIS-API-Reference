@@ -14,14 +14,14 @@ url: /es/python-net/aspose.gis/numericformat/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Convierte e intenta asegurar que un valor numérico que se convierte a<br/>            una cadena se analice de nuevo al mismo valor numérico. |
+| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Convierte y trata de asegurar que un valor numérico que se convierte a<br/>            una cadena sea analizado de nuevo al mismo valor numérico. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | Convierte un número a texto de punto fijo sin notación científica. |
-| [general(precision)](#general_precision_2) | Convierte un número al formato más compacto, ya sea de punto fijo o notación científica,<br/>            dependiendo del tipo del número y de si hay un especificador de precisión presente. Se recomienda su uso. |
+| [general(precision)](#general_precision_2) | Convierte un número al formato más compacto, ya sea de punto fijo o notación científica,<br/>            dependiendo del tipo de número y de si hay un especificador de precisión presente. Se recomienda su uso. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -53,13 +53,13 @@ Convierte un número a texto de punto fijo sin notación científica.
  general(precision) 
 ```
 
-Convierte un número al formato más compacto, ya sea de punto fijo o notación científica,<br/>            dependiendo del tipo del número y de si hay un especificador de precisión presente. Se recomienda su uso.
+Convierte un número al formato más compacto, ya sea de punto fijo o notación científica,<br/>            dependiendo del tipo de número y de si hay un especificador de precisión presente. Se recomienda su uso.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| precision | int | La precisión define el número máximo de dígitos significativos que pueden aparecer en la cadena de resultado.<br/>            Si la precisión es cero, se utiliza el valor "15". La precisión máxima disponible es "17". |
+| precisión | int | La precisión define el número máximo de dígitos significativos que pueden aparecer en la cadena resultante.<br/>            Si la precisión es cero, se utiliza el valor "15". La precisión máxima disponible es "17". |
 
 **Returns**
 

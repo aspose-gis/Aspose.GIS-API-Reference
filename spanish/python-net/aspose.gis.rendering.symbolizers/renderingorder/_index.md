@@ -14,7 +14,7 @@ Determina el orden de renderizado.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Nombre del miembro** | **Descripción** |
+| **Nombre del miembro** | **Description** |
 | :- | :- |
-| BY_FEATURES | Renderiza la entidad con todos los simbolizadores, luego procede a la siguiente entidad. |
-| BY_LAYERS | Renderiza todas las entidades con un simbolizador, luego continúa dibujando las entidades con el siguiente simbolizador. |
+| BY_FEATURES | Renderizar la característica con todos los simbolizadores, luego proceder a la siguiente característica. |
+| BY_LAYERS | Renderizar todas las características con un simbolizador, luego continuar dibujando las características con el siguiente simbolizador. |

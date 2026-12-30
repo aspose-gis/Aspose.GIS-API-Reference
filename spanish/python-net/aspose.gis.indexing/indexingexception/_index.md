@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.indexing/indexingexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [IndexingException()](#IndexingException__1) | Inicializa una nueva instancia de la clase IndexingException |
 | [IndexingException(message)](#IndexingException_message_2) | Inicializa una nueva instancia de la clase IndexingException |

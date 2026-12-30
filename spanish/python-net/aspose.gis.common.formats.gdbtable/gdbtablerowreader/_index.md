@@ -1,5 +1,5 @@
 ---
-title: "GdbTableRowReader Clase"
+title: "Clase GdbTableRowReader"
 type: docs
 weight: 160
 url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | field_description | [GdbFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription) | r |    |
 | has_field | bool | r |  |
@@ -22,7 +22,7 @@ url: /es/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 | row_id | int | r |  |
 | table | [GdbTableFile](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile) | r |    |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [read_binary()](#read_binary__1) |    |
 | [read_date_time()](#read_date_time__2) |    |

@@ -1,5 +1,5 @@
 ---
-title: "EllipsoidProperties Clase"
+title: "Clase EllipsoidProperties"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.projections/ellipsoidproperties/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.projections/ellipsoidproperties/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | Inicializa una nueva instancia de la clase EllipsoidProperties |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | first_eccentricity | double | r |  |
 | first_eccentricity_squared | double | r |  |

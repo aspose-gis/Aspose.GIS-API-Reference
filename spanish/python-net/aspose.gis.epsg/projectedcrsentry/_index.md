@@ -14,20 +14,20 @@ url: /es/python-net/aspose.gis.epsg/projectedcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | Inicializa una nueva instancia de la clase ProjectedCrsEntry |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | axises_orientation | string | r |  |
 | geographic_crs_code | int | r |  |
 | nombre | string | r |  |
 | projection_method_code | int | r |  |
-| projection_parameters_value_code | int | r |  |
-| unit_code | int | r |  |
+| código_valor_parámetros_proyección | int | r |  |
+| código_unidad | int | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)](#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1) |    |
 
@@ -55,10 +55,10 @@ Inicializa una nueva instancia de la clase ProjectedCrsEntry
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | nombre | string |  |
-| geog_crs_code | int |  |
-| unit_code | int |  |
+| código_crs_geog | int |  |
+| código_unidad | int |  |
 | projection_method_code | int |  |
-| projection_parameters_value_code | int |  |
+| código_valor_parámetros_proyección | int |  |
 | axises_orientation | string |  |
 
 **Returns**

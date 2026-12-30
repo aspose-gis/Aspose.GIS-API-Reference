@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeographicSpatialReferenceSystemParameters()](#GeographicSpatialReferenceSystemParameters__1) | Inicializa una nueva instancia de la clase GeographicSpatialReferenceSystemParameters |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unidades a usar en este SRS. Por defecto es [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
 | axises_order | [GeographicAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder) | r/w | Orden de ejes. Por defecto es [GeographicAxisesOrder.LONGITUDE_LATITUDE](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder/). |

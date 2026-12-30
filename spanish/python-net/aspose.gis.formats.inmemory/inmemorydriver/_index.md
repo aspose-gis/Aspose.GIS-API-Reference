@@ -16,21 +16,21 @@ url: /es/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | Obtiene un valor que indica si este controlador puede crear conjuntos de datos. |
 | can_create_layers | bool | r | Obtiene un valor que indica si este controlador puede crear capas vectoriales. |
 | can_open_datasets | bool | r | Obtiene un valor que indica si este controlador puede abrir conjuntos de datos. |
 | can_open_layers | bool | r | Obtiene un valor que indica si este controlador puede abrir capas vectoriales. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | Crea un conjunto de datos. |
 | [create_dataset(path)](#create_dataset_path_2) | Crea un conjunto de datos. |
 | [create_dataset(path, options)](#create_dataset_path_options_3) | Crea un conjunto de datos. |
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Crea un conjunto de datos. |
 | [create_layer()](#create_layer__5) | Crea una capa y la abre para agregar nuevas características. |
-| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Crea una capa a partir de una secuencia de entidades y la abre para agregar nuevas entidades. |
+| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Crea una capa a partir de la secuencia de características y la abre para agregar nuevas características. |
 | [create_layer(path)](#create_layer_path_7) | Crea la capa y la abre para añadir. |
 | [create_layer(path)](#create_layer_path_8) | Crea la capa y la abre para añadir. |
 | [create_layer(path, options)](#create_layer_path_options_9) | Crea la capa y la abre para añadir. |
@@ -166,13 +166,13 @@ Crea una capa y la abre para agregar nuevas características.
  create_layer(features_sequence) 
 ```
 
-Crea una capa a partir de una secuencia de entidades y la abre para agregar nuevas entidades.
+Crea una capa a partir de la secuencia de características y la abre para agregar nuevas características.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de entidades. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de características. |
 
 **Returns**
 

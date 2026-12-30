@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Crea una instancia con campos de inicialización por defecto. |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Crear una instancia con campos de inicialización por defecto. |
 | [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Crear copia de la instancia [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| distance | double | r/w | Parámetro para verificar si el punto está cerca del segmento de línea. El valor predeterminado es 0. |
+| distancia | double | r/w | Parámetro para verificar si el punto está cerca del segmento de línea. El valor predeterminado es 0. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Crear copia del objeto. |
 
@@ -35,7 +35,7 @@ url: /es/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-Crea una instancia con campos de inicialización por defecto.
+Crear una instancia con campos de inicialización por defecto.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 

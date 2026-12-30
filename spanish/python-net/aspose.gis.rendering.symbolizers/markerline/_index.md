@@ -16,15 +16,15 @@ url: /es/python-net/aspose.gis.rendering.symbolizers/markerline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [MarkerLine()](#MarkerLine__1) | Inicializa una nueva instancia de la clase [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/). |
 | [MarkerLine(other)](#MarkerLine_other_2) | Inicializa una nueva instancia de la clase [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Especifica el intervalo entre marcadores a lo largo de la línea. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Especifica el simbolizador de marcadores a lo largo de la línea. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Especifica el symbolizer del marcador a lo largo de la línea. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | El [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) no dibuja nada y omite efectivamente el renderizado de una geometría a la que se aplica. |
 | offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Especifica el desplazamiento desde la línea original.<br/>            Para una distancia positiva, el desplazamiento estará en el lado izquierdo de la línea de entrada (relativo a la dirección de la línea).<br/>            Para una distancia negativa, estará en el lado derecho. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Especifica el desplazamiento a lo largo de la línea para el primer marcador. |

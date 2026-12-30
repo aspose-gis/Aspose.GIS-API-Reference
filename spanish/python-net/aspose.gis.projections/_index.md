@@ -9,13 +9,13 @@ url: /es/python-net/aspose.gis.projections/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [EllipsoidProperties](/psd/python-net/aspose.gis.projections/ellipsoidproperties/) |  |
 | [Projection](/psd/python-net/aspose.gis.projections/projection/) |  |
 | [ProjectionException](/psd/python-net/aspose.gis.projections/projectionexception/) |  |
 | [ProjectionParameters](/psd/python-net/aspose.gis.projections/projectionparameters/) |  |
 ## **Enumerations**
-| **Enumeración** | **Descripción** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [ProjectionMethodIdentifier](/psd/python-net/aspose.gis.projections/projectionmethodidentifier/) |  |

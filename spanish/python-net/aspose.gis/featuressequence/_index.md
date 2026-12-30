@@ -14,29 +14,29 @@ url: /es/python-net/aspose.gis/featuressequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Obtiene la colección de atributos personalizados para las características en este [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtiene el sistema de referencia espacial de esta secuencia de características. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_extent()](#get_extent__1) | Obtiene la extensión espacial de esta capa. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Guarda la secuencia de características en la capa. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Guarda la secuencia de características en la capa. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Guarda la secuencia de características en la capa. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Guarda la secuencia de características en la capa. |
-| [split_to()](#split_to__6) | Divide las características por tipo de geometría. |
-| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Selecciona características cuyo valor de atributo sea igual al valor proporcionado. |
-| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Selecciona características cuyo valor de atributo sea mayor que el valor proporcionado. |
-| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Selecciona características cuyo valor de atributo sea mayor o igual al valor proporcionado. |
-| [where_intersects(extent)](#where_intersects_extent_10) | Filtra características según la extensión. |
-| [where_intersects(geometry)](#where_intersects_geometry_11) | Filtra características según la geometría proporcionada. |
-| [where_intersects(sequence)](#where_intersects_sequence_12) | Filtra características según la unión de todas las geometrías en la secuencia de otras características. |
-| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Selecciona características cuyo valor de atributo no es igual al valor proporcionado. |
-| [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Selecciona características cuyo atributo no es nulo. |
-| [where_null(attribute_name)](#where_null_attribute_name_15) | Selecciona características cuyo atributo es nulo. |
-| [where_set(attribute_name)](#where_set_attribute_name_16) | Selecciona características con atributo establecido. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Guarda la secuencia de entidades en la capa. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Guarda la secuencia de entidades en la capa. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Guarda la secuencia de entidades en la capa. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Guarda la secuencia de entidades en la capa. |
+| [split_to()](#split_to__6) | Dividir entidades por tipo de geometría. |
+| [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Selecciona entidades cuyo valor de atributo sea igual al valor proporcionado. |
+| [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Selecciona entidades cuyo valor de atributo sea mayor que el valor proporcionado. |
+| [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Selecciona entidades cuyo valor de atributo sea mayor o igual al valor proporcionado. |
+| [where_intersects(extent)](#where_intersects_extent_10) | Filtra entidades basándose en la extensión. |
+| [where_intersects(geometry)](#where_intersects_geometry_11) | Filtra entidades basándose en la geometría proporcionada. |
+| [where_intersects(sequence)](#where_intersects_sequence_12) | Filtra entidades basándose en la unión de todas las geometrías en otra secuencia de entidades. |
+| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Selecciona entidades cuyo valor de atributo no sea igual al valor proporcionado. |
+| [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Selecciona entidades cuyo atributo no sea nulo. |
+| [where_null(attribute_name)](#where_null_attribute_name_15) | Selecciona entidades cuyo atributo sea nulo. |
+| [where_set(attribute_name)](#where_set_attribute_name_16) | Selecciona características con el atributo establecido. |
 | [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Selecciona características cuyo valor de atributo es menor que el valor proporcionado. |
 | [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Selecciona características cuyo valor de atributo es menor o igual al valor proporcionado. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_19) | Selecciona características donde el atributo especificado no está establecido. |
@@ -65,7 +65,7 @@ Obtiene la extensión espacial de esta capa.
  save_to(destination_path, destination_driver) 
 ```
 
-Guarda la secuencia de características en la capa.
+Guarda la secuencia de entidades en la capa.
 
 **Parameters:**
 
@@ -81,7 +81,7 @@ Guarda la secuencia de características en la capa.
  save_to(destination_path, destination_driver) 
 ```
 
-Guarda la secuencia de características en la capa.
+Guarda la secuencia de entidades en la capa.
 
 **Parameters:**
 
@@ -97,7 +97,7 @@ Guarda la secuencia de características en la capa.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Guarda la secuencia de características en la capa.
+Guarda la secuencia de entidades en la capa.
 
 **Parameters:**
 
@@ -114,7 +114,7 @@ Guarda la secuencia de características en la capa.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Guarda la secuencia de características en la capa.
+Guarda la secuencia de entidades en la capa.
 
 **Parameters:**
 
@@ -131,7 +131,7 @@ Guarda la secuencia de características en la capa.
  split_to() 
 ```
 
-Divide las características por tipo de geometría.
+Dividir entidades por tipo de geometría.
 
 **Returns**
 
@@ -147,20 +147,20 @@ Divide las características por tipo de geometría.
  where_equal(attribute_name, value) 
 ```
 
-Selecciona características cuyo valor de atributo sea igual al valor proporcionado.
+Selecciona entidades cuyo valor de atributo sea igual al valor proporcionado.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | attribute_name | string | Atributo por el cual filtrar. |
-| value | object | Valor contra el cual comparar. |
+| valor | objeto | Valor contra el cual comparar. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características con valor de atributo igual al valor proporcionado. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades con valor de atributo igual al valor proporcionado. |
 
 
 ### Method: where_greater(attribute_name, value) {#where_greater_attribute_name_value_8}
@@ -170,20 +170,20 @@ Selecciona características cuyo valor de atributo sea igual al valor proporcion
  where_greater(attribute_name, value) 
 ```
 
-Selecciona características cuyo valor de atributo sea mayor que el valor proporcionado.
+Selecciona entidades cuyo valor de atributo sea mayor que el valor proporcionado.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | attribute_name | string | Atributo por el cual filtrar. |
-| value | object | Valor contra el cual comparar. |
+| valor | objeto | Valor contra el cual comparar. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características con valor de atributo mayor que el valor proporcionado. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades con valor de atributo mayor que el valor proporcionado. |
 
 
 ### Method: where_greater_or_equal(attribute_name, value) {#where_greater_or_equal_attribute_name_value_9}
@@ -193,20 +193,20 @@ Selecciona características cuyo valor de atributo sea mayor que el valor propor
  where_greater_or_equal(attribute_name, value) 
 ```
 
-Selecciona características cuyo valor de atributo sea mayor o igual al valor proporcionado.
+Selecciona entidades cuyo valor de atributo sea mayor o igual al valor proporcionado.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | attribute_name | string | Atributo por el cual filtrar. |
-| value | object | Valor contra el cual comparar. |
+| valor | objeto | Valor contra el cual comparar. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características con valor de atributo mayor o igual al valor proporcionado. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades con valor de atributo mayor o igual al valor proporcionado. |
 
 
 ### Method: where_intersects(extent) {#where_intersects_extent_10}
@@ -216,19 +216,19 @@ Selecciona características cuyo valor de atributo sea mayor o igual al valor pr
  where_intersects(extent) 
 ```
 
-Filtra características según la extensión.
+Filtra entidades basándose en la extensión.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filtrar extensión. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Extensión del filtro. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características que intersectan con la geometría proporcionada. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades que intersectan con la geometría proporcionada. |
 
 
 ### Method: where_intersects(geometry) {#where_intersects_geometry_11}
@@ -238,19 +238,19 @@ Filtra características según la extensión.
  where_intersects(geometry) 
 ```
 
-Filtra características según la geometría proporcionada.
+Filtra entidades basándose en la geometría proporcionada.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filtrar geometría. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometría del filtro. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características que intersectan con la geometría proporcionada. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades que intersectan con la geometría proporcionada. |
 
 
 ### Method: where_intersects(sequence) {#where_intersects_sequence_12}
@@ -260,19 +260,19 @@ Filtra características según la geometría proporcionada.
  where_intersects(sequence) 
 ```
 
-Filtra características según la unión de todas las geometrías en la secuencia de otras características.
+Filtra entidades basándose en la unión de todas las geometrías en otra secuencia de entidades.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de otras características. |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Secuencia de otras entidades. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características que intersectan con la unión de todas las geometrías en la secuencia de otras características. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades que intersectan con la unión de todas las geometrías en la secuencia de otras entidades. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -282,20 +282,20 @@ Filtra características según la unión de todas las geometrías en la secuenci
  where_not_equal(attribute_name, value) 
 ```
 
-Selecciona características cuyo valor de atributo no es igual al valor proporcionado.
+Selecciona entidades cuyo valor de atributo no sea igual al valor proporcionado.
 
 **Parameters:**
 
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | attribute_name | string | Atributo por el cual filtrar. |
-| value | object | Valor contra el cual comparar. |
+| valor | objeto | Valor contra el cual comparar. |
 
 **Returns**
 
 | Tipo | Descripción |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Características con valor de atributo distinto del valor proporcionado. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entidades con valor de atributo distinto al valor proporcionado. |
 
 
 ### Method: where_not_null(attribute_name) {#where_not_null_attribute_name_14}
@@ -305,7 +305,7 @@ Selecciona características cuyo valor de atributo no es igual al valor proporci
  where_not_null(attribute_name) 
 ```
 
-Selecciona características cuyo atributo no es nulo.
+Selecciona entidades cuyo atributo no sea nulo.
 
 **Parameters:**
 
@@ -327,7 +327,7 @@ Selecciona características cuyo atributo no es nulo.
  where_null(attribute_name) 
 ```
 
-Selecciona características cuyo atributo es nulo.
+Selecciona entidades cuyo atributo sea nulo.
 
 **Parameters:**
 
@@ -349,7 +349,7 @@ Selecciona características cuyo atributo es nulo.
  where_set(attribute_name) 
 ```
 
-Selecciona características con atributo establecido.
+Selecciona características con el atributo establecido.
 
 **Parameters:**
 
@@ -378,7 +378,7 @@ Selecciona características cuyo valor de atributo es menor que el valor proporc
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | attribute_name | string | Atributo por el cual filtrar. |
-| value | object | Valor contra el cual comparar. |
+| valor | objeto | Valor contra el cual comparar. |
 
 **Returns**
 
@@ -401,7 +401,7 @@ Selecciona características cuyo valor de atributo es menor o igual al valor pro
 | Parámetro | Tipo | Descripción |
 | :- | :- | :- |
 | attribute_name | string | Atributo por el cual filtrar. |
-| value | object | Valor contra el cual comparar. |
+| valor | objeto | Valor contra el cual comparar. |
 
 **Returns**
 

@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.raster/rasterstatistics/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | conteo | Nullable<double> | r | Número de celdas o píxeles contados para las estadísticas resumidas. |
 | max | Nullable<double> | r | Valor máximo de las celdas contadas o valores de píxeles. |

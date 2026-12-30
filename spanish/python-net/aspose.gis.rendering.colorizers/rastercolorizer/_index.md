@@ -14,7 +14,7 @@ url: /es/python-net/aspose.gis.rendering.colorizers/rastercolorizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | El [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) no dibuja nada y omite efectivamente el renderizado de las celdas a las que se aplica. |
 

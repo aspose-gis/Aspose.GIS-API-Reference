@@ -1,5 +1,5 @@
 ---
-title: "Clase NearPointsCleanerOptions"
+title: "NearPointsCleanerOptions Clase"
 type: docs
 weight: 130
 url: /es/python-net/aspose.gis.geotools/nearpointscleaneroptions/
@@ -14,16 +14,16 @@ url: /es/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Crea una instancia con campos de inicialización por defecto. |
-| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Crea una copia de la instancia [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Crear una instancia con campos de inicialización por defecto. |
+| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Crear copia de la instancia [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| distance | double | r/w | Parámetro para comprobar si un punto está cerca de otro punto. El valor predeterminado es 0. |
+| distancia | double | r/w | Parámetro para verificar si un punto está cerca de otro punto. El valor predeterminado es 0. |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | Crear copia del objeto. |
 
@@ -35,7 +35,7 @@ url: /es/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-Crea una instancia con campos de inicialización por defecto.
+Crear una instancia con campos de inicialización por defecto.
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 
@@ -44,7 +44,7 @@ Crea una instancia con campos de inicialización por defecto.
  NearPointsCleanerOptions(source) 
 ```
 
-Crea una copia de la instancia [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
+Crear copia de la instancia [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
 
 **Parameters:**
 

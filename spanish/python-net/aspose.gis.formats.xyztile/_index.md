@@ -9,8 +9,8 @@ url: /es/python-net/aspose.gis.formats.xyztile/
 
 
 ## **Classes**
-| **Clase** | **Descripción** |
+| **Class** | **Description** |
 | :- | :- |
 | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) | Una conexión para el formato XyzTiles. |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Un XyzTiles proporciona acceso a objetos [XyzTile](/psd/python-net/aspose.gis.formats.xyztile/xyztile/). |
-| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | Un controlador para los mapas web en mosaico XYZ. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Un XyzTiles proporciona acceso a objetos [XyzTile](/psd/python-net/aspose.gis.formats.xyztile/xyztile/) . |
+| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | Un controlador para los mapas web con teselas XYZ. |

@@ -1,5 +1,5 @@
 ---
-title: "Clase RTree"
+title: "RTree Clase"
 type: docs
 weight: 10
 url: /es/python-net/aspose.gis.indexing.rtree/rtree/
@@ -14,11 +14,11 @@ url: /es/python-net/aspose.gis.indexing.rtree/rtree/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | is_new | bool | r |  |
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | insert(data_extent, data_id) |  |
 | [nearest_candidate_to(point)](#nearest_candidate_to_point_1) |    |

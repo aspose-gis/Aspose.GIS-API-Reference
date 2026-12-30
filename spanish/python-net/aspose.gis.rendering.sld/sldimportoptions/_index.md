@@ -14,13 +14,13 @@ url: /es/python-net/aspose.gis.rendering.sld/sldimportoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
 | [SldImportOptions()](#SldImportOptions__1) | Inicializa una nueva instancia de la clase SldImportOptions |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Descripción** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | Determina si Aspose.GIS puede cargar fuentes desde Internet.<br/>            Si se establece en <see langword=\"false\" />, los esquemas con URIs absolutas que no comiencen con 'file://' no se cargarán.<br/>            El valor predeterminado es <see langword=\"false\" />. |
+| load_internet_resources | bool | r/w | Determina si Aspose.GIS tiene permiso para cargar fuentes desde Internet.<br/>            Si se establece en <see langword=\"false\" />, los esquemas con URIs absolutas que no comiencen con 'file://' no se cargarán.<br/>            El valor predeterminado es <see langword=\"false\" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}

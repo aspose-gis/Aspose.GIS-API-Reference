@@ -14,9 +14,9 @@ url: /es/python-net/aspose.gis/metered/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Descripción** |
+| **Name** | **Description** |
 | :- | :- |
-| [get_consumption_credit()](#get_consumption_credit__1) | Obtiene el crédito de consumo |
+| [get_consumption_credit()](#get_consumption_credit__1) | Obtiene crédito de consumo |
 | [get_consumption_quantity()](#get_consumption_quantity__2) | Obtiene el tamaño del archivo de consumo |
 | reset_metered_key() | Elimina la licencia configurada previamente |
 | [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Establece la clave pública y privada medida |
@@ -29,7 +29,7 @@ url: /es/python-net/aspose.gis/metered/
  get_consumption_credit() 
 ```
 
-Obtiene el crédito de consumo
+Obtiene crédito de consumo
 
 **Returns**
 
