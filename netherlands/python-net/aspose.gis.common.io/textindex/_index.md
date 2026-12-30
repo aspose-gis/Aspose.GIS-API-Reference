@@ -1,5 +1,5 @@
 ---
-title: "TextIndex Klasse"
+title: "TextIndex-klasse"
 type: docs
 weight: 80
 url: /nl/python-net/aspose.gis.common.io/textindex/

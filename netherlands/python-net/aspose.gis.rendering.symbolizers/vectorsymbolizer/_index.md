@@ -1,5 +1,5 @@
 ---
-title: "VectorSymbolizer Klasse"
+title: "VectorSymbolizer-klasse"
 type: docs
 weight: 140
 url: /nl/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/

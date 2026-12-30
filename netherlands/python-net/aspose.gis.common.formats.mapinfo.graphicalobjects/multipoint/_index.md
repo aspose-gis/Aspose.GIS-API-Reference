@@ -1,5 +1,5 @@
 ---
-title: "MultiPoint klasse"
+title: "MultiPoint Klasse"
 type: docs
 weight: 60
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/

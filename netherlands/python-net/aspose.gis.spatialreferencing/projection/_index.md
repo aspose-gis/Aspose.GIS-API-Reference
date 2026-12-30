@@ -23,13 +23,13 @@ url: /nl/python-net/aspose.gis.spatialreferencing/projection/
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifier van dit identificeerbare object. |
 | linear_parameters_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Eenheid die wordt gebruikt voor lineaire parameters. |
 | naam | string | r | Naam van dit object. |
-| parameters_names | System.Collections.Generic.IList<string> | r | Haalt een enumerabele collectie van namen van parameters op die aan deze projectie zijn gegeven. |
+| parameters_names | System.Collections.Generic.IList<string> | r | Haalt een doorzoekbare verzameling van namen van parameters op die aan deze projectie zijn gegeven |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [get_parameter_value(name, type)](#get_parameter_value_name_type_1) | Haalt parameter met opgegeven naam van deze projectie op. |
-| [is_equivalent(other)](#is_equivalent_other_2) | Bepaalt of twee projecties equivalent zijn. Equivalente projecties mappen (longitude, latitude) naar (x, y) in de<br/>            dezelfde manier. |
-| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Haalt parameter met opgegeven naam van deze projectie op. Als er geen dergelijke parameter bestaat - retourneert <see langword="null" />. |
+| [get_parameter_value(name, type)](#get_parameter_value_name_type_1) | Haalt de parameter met de opgegeven naam van deze projectie op. |
+| [is_equivalent(other)](#is_equivalent_other_2) | Bepaalt of twee projecties equivalent zijn. Equivalente projecties mappen (longitude, latitude) naar (x, y) op dezelfde manier.<br/>             |
+| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Haalt de parameter met de opgegeven naam van deze projectie op. Als er geen dergelijke parameter bestaat - retourneert <see langword="null" />. |
 
 
 ### Method: get_parameter_value(name, type) {#get_parameter_value_name_type_1}
@@ -39,7 +39,7 @@ url: /nl/python-net/aspose.gis.spatialreferencing/projection/
  get_parameter_value(name, type) 
 ```
 
-Haalt parameter met opgegeven naam van deze projectie op.
+Haalt de parameter met de opgegeven naam van deze projectie op.
 
 **Parameters:**
 

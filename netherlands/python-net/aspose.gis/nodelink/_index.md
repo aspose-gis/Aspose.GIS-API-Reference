@@ -23,13 +23,13 @@ url: /nl/python-net/aspose.gis/nodelink/
 | **Name** | **Beschrijving** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Voegt het kind toe. |
-| [as_bool()](#as_bool__2) | Retourneert de waarde omgezet naar bool |
-| [as_double()](#as_double__3) | Retourneert de waarde omgezet naar double. |
-| [as_int()](#as_int__4) | Retourneert de waarde gecast naar een int. |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Zoekt de knooppunten op naam |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Haalt het knooppunt op op naam. Let op, deze methode retourneert het eerst gevonden Node.<br/>            Het maakt niet uit op welk niveau het wordt gevonden |
+| [as_bool()](#as_bool__2) | Retourneert de waarde geconverteerd naar bool |
+| [as_double()](#as_double__3) | Retourneert de waarde geconverteerd naar double. |
+| [as_int()](#as_int__4) | Retourneert de waarde geconverteerd naar int. |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Vindt de knooppunten op naam |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Haalt het knooppunt op op naam. Let op, deze methode retourneert het eerst gevonden Node.<br/>            Het maakt niet uit op welk niveau het wordt gevonden. |
 | [get_node_content()](#get_node_content__7) | Haalt de inhoud van het knooppunt op. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Haalt alle knooppunten op met de opgegeven naam. <br/>            Het maakt niet uit op welk niveau ze worden gevonden |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Haalt alle knooppunten op met de opgegeven naam. <br/>            Het maakt niet uit op welk niveau ze worden gevonden. |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -54,7 +54,7 @@ Voegt het kind toe.
  as_bool() 
 ```
 
-Retourneert de waarde omgezet naar bool
+Retourneert de waarde geconverteerd naar bool
 
 **Returns**
 
@@ -70,7 +70,7 @@ Retourneert de waarde omgezet naar bool
  as_double() 
 ```
 
-Retourneert de waarde omgezet naar double.
+Retourneert de waarde geconverteerd naar double.
 
 **Returns**
 
@@ -86,7 +86,7 @@ Retourneert de waarde omgezet naar double.
  as_int() 
 ```
 
-Retourneert de waarde gecast naar een int.
+Retourneert de waarde geconverteerd naar int.
 
 **Returns**
 
@@ -102,7 +102,7 @@ Retourneert de waarde gecast naar een int.
  find_nodes_by_name(name) 
 ```
 
-Zoekt de knooppunten op naam
+Vindt de knooppunten op naam
 
 **Parameters:**
 
@@ -114,7 +114,7 @@ Zoekt de knooppunten op naam
 
 | Type | Beschrijving |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Array van Nodes op naam |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Array van knooppunten op naam |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -124,19 +124,19 @@ Zoekt de knooppunten op naam
  get_node_by_name(name) 
 ```
 
-Haalt het knooppunt op op naam. Let op, deze methode retourneert het eerst gevonden Node.<br/>            Het maakt niet uit op welk niveau het wordt gevonden
+Haalt het knooppunt op op naam. Let op, deze methode retourneert het eerst gevonden Node.<br/>            Het maakt niet uit op welk niveau het wordt gevonden.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| naam | string | De naam van het knooppunt dat u wilt vinden. |
+| naam | string | De naam van het knooppunt dat je wilt vinden. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Het gevonden knooppunt met de NodeLink API |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Het gevonden knooppunt met NodeLink API |
 
 
 ### Method: get_node_content() {#get_node_content__7}
@@ -162,7 +162,7 @@ Haalt de inhoud van het knooppunt op.
  get_nodes_by_name(names) 
 ```
 
-Haalt alle knooppunten op met de opgegeven naam. <br/>            Het maakt niet uit op welk niveau ze worden gevonden
+Haalt alle knooppunten op met de opgegeven naam. <br/>            Het maakt niet uit op welk niveau ze worden gevonden.
 
 **Parameters:**
 

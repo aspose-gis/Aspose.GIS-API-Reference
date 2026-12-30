@@ -221,7 +221,7 @@ url: /nl/python-net/aspose.gis.painting/systemdrawingadapter/
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| grafisch | System.Drawing.Graphics |  |
+| grafiek | System.Drawing.Graphics |  |
 | text | string |  |
 | lettertype | System.Drawing.Font |  |
 

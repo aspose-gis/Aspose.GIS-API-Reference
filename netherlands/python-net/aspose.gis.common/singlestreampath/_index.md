@@ -1,5 +1,5 @@
 ---
-title: "SingleStreamPath-klasse"
+title: "SingleStreamPath Klasse"
 type: docs
 weight: 850
 url: /nl/python-net/aspose.gis.common/singlestreampath/
@@ -18,11 +18,11 @@ url: /nl/python-net/aspose.gis.common/singlestreampath/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | Initialiseert een nieuwe instantie van de SingleStreamPath-klasse |
+| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | Initialiseert een nieuw exemplaar van de SingleStreamPath klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| locatie | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Beschrijving** |
@@ -43,7 +43,7 @@ url: /nl/python-net/aspose.gis.common/singlestreampath/
  SingleStreamPath(stream) 
 ```
 
-Initialiseert een nieuwe instantie van de SingleStreamPath-klasse
+Initialiseert een nieuw exemplaar van de SingleStreamPath klasse
 
 **Parameters:**
 

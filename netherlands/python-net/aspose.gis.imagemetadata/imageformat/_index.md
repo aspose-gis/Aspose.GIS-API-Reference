@@ -16,12 +16,12 @@ Specificeert het bestandsformaat van de afbeelding.
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| BMP | Bmp afbeeldingsformaat |
-| EMF | Emf afbeeldingsformaat |
-| EXIF | Exif afbeeldingsformaat |
-| GIF | Gif afbeeldingsformaat |
-| ICON | Icon afbeeldingsformaat |
-| JPEG | Jpeg afbeeldingsformaat |
+| BMP | Bmp beeldformaat |
+| EMF | Emf beeldformaat |
+| EXIF | Exif beeldformaat |
+| GIF | Gif beeldformaat |
+| ICON | Icon beeldformaat |
+| JPEG | Jpeg beeldformaat |
 | MEMORY_BMP | MemoryBmp-afbeeldingsformaat |
 | PNG | Png-afbeeldingsformaat |
 | TIFF | Tiff-afbeeldingsformaat |

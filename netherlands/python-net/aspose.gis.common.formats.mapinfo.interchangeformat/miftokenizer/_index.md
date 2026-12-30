@@ -1,5 +1,5 @@
 ---
-title: "MifTokenizer Klasse"
+title: "MifTokenizer klasse"
 type: docs
 weight: 40
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/
@@ -16,8 +16,8 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MifTokenizer(path)](#MifTokenizer_path_1) | Initialiseert een nieuwe instantie van de MifTokenizer klasse |
-| [MifTokenizer(path)](#MifTokenizer_path_2) | Initialiseert een nieuwe instantie van de MifTokenizer klasse |
+| [MifTokenizer(path)](#MifTokenizer_path_1) | Initialiseert een nieuw exemplaar van de MifTokenizer klasse |
+| [MifTokenizer(path)](#MifTokenizer_path_2) | Initialiseert een nieuw exemplaar van de MifTokenizer klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -46,7 +46,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-Initialiseert een nieuwe instantie van de MifTokenizer klasse
+Initialiseert een nieuw exemplaar van de MifTokenizer klasse
 
 **Parameters:**
 
@@ -61,7 +61,7 @@ Initialiseert een nieuwe instantie van de MifTokenizer klasse
  MifTokenizer(path) 
 ```
 
-Initialiseert een nieuwe instantie van de MifTokenizer klasse
+Initialiseert een nieuw exemplaar van de MifTokenizer klasse
 
 **Parameters:**
 

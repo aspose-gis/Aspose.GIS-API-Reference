@@ -16,14 +16,14 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MapObjectsHeader()](#MapObjectsHeader__1) | Initialiseert een nieuw exemplaar van de MapObjectsHeader-klasse |
+| [MapObjectsHeader()](#MapObjectsHeader__1) | Initialiseert een nieuw exemplaar van de MapObjectsHeader klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | center_x | int | r/w |  |
 | center_y | int | r/w |  |
 | first_coordinate_block | int | r/w |  |
-| identifier | short | r/w |  |
+| identificatie | short | r/w |  |
 | last_coordinate_block | int | r/w |  |
 | used_bytes_count | short | r/w |  |
 
@@ -35,5 +35,5 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
  MapObjectsHeader() 
 ```
 
-Initialiseert een nieuw exemplaar van de MapObjectsHeader-klasse
+Initialiseert een nieuw exemplaar van de MapObjectsHeader klasse
 

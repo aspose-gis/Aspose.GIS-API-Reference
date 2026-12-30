@@ -1,5 +1,5 @@
 ---
-title: "BursaWolfParameters klasse"
+title: "BursaWolfParameters Klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
@@ -16,8 +16,8 @@ url: /nl/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | Maakt een nieuwe instantie van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
-| [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | Maakt een nieuwe instantie van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | Maakt een nieuw exemplaar van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | Maakt een nieuw exemplaar van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /nl/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
  BursaWolfParameters(dx, dy, dz) 
 ```
 
-Maakt een nieuwe instantie van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
+Maakt een nieuw exemplaar van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
 
 **Parameters:**
 
@@ -56,7 +56,7 @@ Maakt een nieuwe instantie van [BursaWolfParameters](/psd/python-net/aspose.gis.
  BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale) 
 ```
 
-Maakt een nieuwe instantie van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
+Maakt een nieuw exemplaar van [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
 
 **Parameters:**
 

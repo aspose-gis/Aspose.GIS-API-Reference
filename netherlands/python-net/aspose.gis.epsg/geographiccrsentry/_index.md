@@ -23,7 +23,7 @@ url: /nl/python-net/aspose.gis.epsg/geographiccrsentry/
 | datum_code | int | r |  |
 | verouderd | bool | r |  |
 | naam | string | r |  |
-| drie_dimensionaal | bool | r |  |
+| drie_dimensioneel | bool | r |  |
 | to_wgs_84_entry_index | int | r |  |
 | unit_code | int | r |  |
 ## **Methods**
@@ -58,7 +58,7 @@ Initialiseert een nieuw exemplaar van de GeographicCrsEntry klasse
 | to_wgs_84_entry_index | int |  |
 | datum_code | int |  |
 | unit_code | int |  |
-| drie_dimensionaal | bool |  |
+| drie_dimensioneel | bool |  |
 | verouderd | bool |  |
 
 **Returns**

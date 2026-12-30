@@ -16,12 +16,12 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Initialiseert een nieuwe instantie van de KmlAbstractColorStyle-klasse |
+| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | Initialiseert een nieuwe instantie van de KmlAbstractColorStyle klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | kleur | System.Drawing.Color | r/w | Specificeert de kleur van het grafische element. Standaardwaarde . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleermodus van het grafische element. Standaardwaarde: normaal. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleurmodus van het grafische element. Standaardwaarde: normal. |
 
 
 ### Constructor: KmlAbstractColorStyle() {#KmlAbstractColorStyle__1}
@@ -31,5 +31,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
  KmlAbstractColorStyle() 
 ```
 
-Initialiseert een nieuwe instantie van de KmlAbstractColorStyle-klasse
+Initialiseert een nieuwe instantie van de KmlAbstractColorStyle klasse
 

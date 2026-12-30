@@ -18,14 +18,14 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlPolygonStyle()](#KmlPolygonStyle__1) | Initialiseert een nieuw exemplaar van de KmlPolygonStyle class |
+| [KmlPolygonStyle()](#KmlPolygonStyle__1) | Initialiseert een nieuw exemplaar van de KmlPolygonStyle klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | kleur | System.Drawing.Color | r/w | Specificeert de kleur van het grafische element. Standaardwaarde . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleermodus van het grafische element. Standaardwaarde: normaal. |
-| fill | bool | r/w | Specificeert of de veelhoek moet worden gevuld. Standaardwaarde is <see langword=\"true\" />. |
-| outline | bool | r/w | Specificeert of de veelhoek moet worden omlijnd. Standaardwaarde is <see langword=\"true\" />. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleurmodus van het grafische element. Standaardwaarde: normal. |
+| fill | bool | r/w | Specificeert of de polygoon moet worden gevuld. Standaardwaarde is <see langword="true" />. |
+| outline | bool | r/w | Specificeert of de polygoon een omtrek moet hebben. Standaardwaarde is <see langword="true" />. |
 
 
 ### Constructor: KmlPolygonStyle() {#KmlPolygonStyle__1}
@@ -35,5 +35,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
  KmlPolygonStyle() 
 ```
 
-Initialiseert een nieuw exemplaar van de KmlPolygonStyle class
+Initialiseert een nieuw exemplaar van de KmlPolygonStyle klasse
 

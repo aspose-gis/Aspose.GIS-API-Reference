@@ -16,9 +16,9 @@ url: /nl/python-net/aspose.gis/extent/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Extent()](#Extent__1) | Creëert een nieuw exemplaar. |
-| [Extent(srs)](#Extent_srs_2) | Creëert een nieuw exemplaar. |
-| [Extent(x_min, y_min, x_max, y_max, srs)](#Extent_x_min_y_min_x_max_y_max_srs_3) | Creëert een nieuw exemplaar. |
+| [Extent()](#Extent__1) | Maakt een nieuwe instantie aan. |
+| [Extent(srs)](#Extent_srs_2) | Maakt een nieuwe instantie aan. |
+| [Extent(x_min, y_min, x_max, y_max, srs)](#Extent_x_min_y_min_x_max_y_max_srs_3) | Maakt een nieuwe instantie aan. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -37,16 +37,16 @@ url: /nl/python-net/aspose.gis/extent/
 | [clone()](#clone__1) | Kloont deze instantie. |
 | [contains(extent)](#contains_extent_2) | Bepaalt of deze extent het argument bevat. |
 | [contains(geometry)](#contains_geometry_3) | Bepaalt of deze extent het argument bevat. |
-| [contains(x, y)](#contains_x_y_4) | Bepaalt of deze extent een coördinaat bevat dat door de argumenten is gedefinieerd. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Retourneert een nieuwe extent in de opgegeven [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) die deze extent bevat. |
+| [contains(x, y)](#contains_x_y_4) | Bepaalt of deze extent een coördinaat bevat die door de argumenten is gedefinieerd. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Retourneert een nieuwe extent in het opgegeven [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) die deze extent bevat. |
 | [grow(extent)](#grow_extent_6) | Vergroot deze extent zodat het argument wordt opgenomen. |
-| [grow(x, y)](#grow_x_y_7) | Vergroot deze extent zodat het opgegeven punt wordt opgenomen. |
-| [grow_x(value)](#grow_x_value_8) | Vergroot deze extent langs de X-as zodat de opgegeven waarde wordt opgenomen. |
-| [grow_y(value)](#grow_y_value_9) | Vergroot deze extent langs de Y-as zodat de opgegeven waarde wordt opgenomen. |
-| [intersects(extent)](#intersects_extent_10) | Bepaalt of deze extent intersecteert met het argument. |
-| [intersects(geometry)](#intersects_geometry_11) | Bepaalt of deze extent intersecteert met het argument. |
+| [grow(x, y)](#grow_x_y_7) | Vergroot dit gebied zodat het het opgegeven punt omvat. |
+| [grow_x(value)](#grow_x_value_8) | Vergroot dit gebied langs de X-as zodat het de opgegeven waarde omvat. |
+| [grow_y(value)](#grow_y_value_9) | Vergroot dit gebied langs de Y-as zodat het de opgegeven waarde omvat. |
+| [intersects(extent)](#intersects_extent_10) | Bepaalt of dit gebied intersecteert met het argument. |
+| [intersects(geometry)](#intersects_geometry_11) | Bepaalt of dit gebied intersecteert met het argument. |
 | normalize() | Wisselt [Extent.x_min](/psd/python-net/aspose.gis/extent/) met [Extent.x_max](/psd/python-net/aspose.gis/extent/) als [Extent.width](/psd/python-net/aspose.gis/extent/) negatief is en<br/>            [Extent.y_min](/psd/python-net/aspose.gis/extent/) met [Extent.y_max](/psd/python-net/aspose.gis/extent/) als [Extent.height](/psd/python-net/aspose.gis/extent/) negatief is. |
-| [to_polygon()](#to_polygon__12) | Converteert deze extent naar een rechthoekig polygoon dat het representeert. |
+| [to_polygon()](#to_polygon__12) | Converteert dit gebied naar een rechthoekig polygoon dat het vertegenwoordigt. |
 
 
 ### Constructor: Extent() {#Extent__1}
@@ -56,7 +56,7 @@ url: /nl/python-net/aspose.gis/extent/
  Extent() 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 ### Constructor: Extent(srs) {#Extent_srs_2}
 
@@ -65,13 +65,13 @@ Creëert een nieuw exemplaar.
  Extent(srs) 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) geassocieerd met deze extent.<br/>            Kan <see langword="null" /> zijn om aan te geven dat de SRS onbekend is. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) geassocieerd met dit gebied.<br/>            Kan <see langword=\"null\" /> zijn om aan te geven dat de SRS onbekend is. |
 
 ### Constructor: Extent(x_min, y_min, x_max, y_max, srs) {#Extent_x_min_y_min_x_max_y_max_srs_3}
 
@@ -80,7 +80,7 @@ Creëert een nieuw exemplaar.
  Extent(x_min, y_min, x_max, y_max, srs) 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 **Parameters:**
 
@@ -90,7 +90,7 @@ Creëert een nieuw exemplaar.
 | y_min | double | Minimum Y-waarde. |
 | x_max | double | Maximum X-waarde. |
 | y_max | double | Maximum Y-waarde. |
-| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) geassocieerd met deze extent.<br/>            Kan <see langword="null" /> zijn om aan te geven dat de SRS onbekend is. |
+| srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) geassocieerd met dit gebied.<br/>            Kan <see langword=\"null\" /> zijn om aan te geven dat de SRS onbekend is. |
 
 ### Method: clone() {#clone__1}
 
@@ -121,13 +121,13 @@ Bepaalt of deze extent het argument bevat.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Een andere extent. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Een ander gebied. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | Waarde die aangeeft of deze extent het argument bevat. |
+| bool | Waarde die aangeeft of dit gebied het argument bevat. |
 
 
 ### Method: contains(geometry) {#contains_geometry_3}
@@ -143,13 +143,13 @@ Bepaalt of deze extent het argument bevat.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Een geometrie om op containment te testen. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Een geometrie om op bevatten te testen. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | Waarde die aangeeft of deze extent het argument bevat. |
+| bool | Waarde die aangeeft of dit gebied het argument bevat. |
 
 
 ### Method: contains(x, y) {#contains_x_y_4}
@@ -159,20 +159,20 @@ Bepaalt of deze extent het argument bevat.
  contains(x, y) 
 ```
 
-Bepaalt of deze extent een coördinaat bevat dat door de argumenten is gedefinieerd.
+Bepaalt of deze extent een coördinaat bevat die door de argumenten is gedefinieerd.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| x | double | X van de coördinaat. |
-| y | double | Y van de coördinaat. |
+| x | double | X van het coördinaat. |
+| y | double | Y van het coördinaat. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | Waarde die aangeeft of de coördinaat zich binnen de omsluitende rechthoek bevindt. |
+| bool | Waarde die aangeeft of het coördinaat binnen het begrenzingsvak ligt. |
 
 
 ### Method: get_transformed(target_srs) {#get_transformed_target_srs_5}
@@ -182,7 +182,7 @@ Bepaalt of deze extent een coördinaat bevat dat door de argumenten is gedefinie
  get_transformed(target_srs) 
 ```
 
-Retourneert een nieuwe extent in de opgegeven [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) die deze extent bevat.
+Retourneert een nieuwe extent in het opgegeven [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) die deze extent bevat.
 
 **Parameters:**
 
@@ -194,7 +194,7 @@ Retourneert een nieuwe extent in de opgegeven [SpatialReferenceSystem](/psd/pyth
 
 | Type | Beschrijving |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Het resultaat van de transformatie van dit gebied naar het opgegeven SRS. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Het resultaat van het transformeren van dit gebied naar de opgegeven SRS. |
 
 
 ### Method: grow(extent) {#grow_extent_6}
@@ -210,7 +210,7 @@ Vergroot deze extent zodat het argument wordt opgenomen.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Andere omvang. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Ander gebied. |
 
 ### Method: grow(x, y) {#grow_x_y_7}
 
@@ -219,7 +219,7 @@ Vergroot deze extent zodat het argument wordt opgenomen.
  grow(x, y) 
 ```
 
-Vergroot deze extent zodat het opgegeven punt wordt opgenomen.
+Vergroot dit gebied zodat het het opgegeven punt omvat.
 
 **Parameters:**
 
@@ -235,7 +235,7 @@ Vergroot deze extent zodat het opgegeven punt wordt opgenomen.
  grow_x(value) 
 ```
 
-Vergroot deze extent langs de X-as zodat de opgegeven waarde wordt opgenomen.
+Vergroot dit gebied langs de X-as zodat het de opgegeven waarde omvat.
 
 **Parameters:**
 
@@ -250,7 +250,7 @@ Vergroot deze extent langs de X-as zodat de opgegeven waarde wordt opgenomen.
  grow_y(value) 
 ```
 
-Vergroot deze extent langs de Y-as zodat de opgegeven waarde wordt opgenomen.
+Vergroot dit gebied langs de Y-as zodat het de opgegeven waarde omvat.
 
 **Parameters:**
 
@@ -265,19 +265,19 @@ Vergroot deze extent langs de Y-as zodat de opgegeven waarde wordt opgenomen.
  intersects(extent) 
 ```
 
-Bepaalt of deze extent intersecteert met het argument.
+Bepaalt of dit gebied intersecteert met het argument.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Een andere extent. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Een ander gebied. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | Waarde die aangeeft of deze omvang intersecteert met het argument. |
+| bool | Waarde die aangeeft of dit gebied intersecteert met het argument. |
 
 
 ### Method: intersects(geometry) {#intersects_geometry_11}
@@ -287,19 +287,19 @@ Bepaalt of deze extent intersecteert met het argument.
  intersects(geometry) 
 ```
 
-Bepaalt of deze extent intersecteert met het argument.
+Bepaalt of dit gebied intersecteert met het argument.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Een geometrie om op intersectie te testen |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Een geometrie om intersectie te testen |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | Waarde die aangeeft of deze omvang intersecteert met het argument. |
+| bool | Waarde die aangeeft of dit gebied intersecteert met het argument. |
 
 
 ### Method: to_polygon() {#to_polygon__12}
@@ -309,12 +309,12 @@ Bepaalt of deze extent intersecteert met het argument.
  to_polygon() 
 ```
 
-Converteert deze extent naar een rechthoekig polygoon dat het representeert.
+Converteert dit gebied naar een rechthoekig polygoon dat het vertegenwoordigt.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Een rechthoekige [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) die deze omvang vertegenwoordigt. Voor ongeldige omvang<br/>            wordt een lege polygon geretourneerd. |
+| [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Een rechthoekige [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) die dit gebied weergeeft. Voor ongeldige gebieden<br/>            wordt een lege polygon geretourneerd. |
 
 

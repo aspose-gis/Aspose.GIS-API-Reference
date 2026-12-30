@@ -1,5 +1,5 @@
 ---
-title: "Point Klasse"
+title: "Point-klasse"
 type: docs
 weight: 80
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Point()](#Point__1) | Initialiseert een nieuw exemplaar van de Point klasse |
+| [Point()](#Point__1) | Initialiseert een nieuw exemplaar van de Point-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
  Point() 
 ```
 
-Initialiseert een nieuw exemplaar van de Point klasse
+Initialiseert een nieuw exemplaar van de Point-klasse
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

@@ -16,6 +16,6 @@ url: /nl/python-net/aspose.gis.raster/irasterband/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Haalt het type waarden op dat in elke cel is opgeslagen. |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Haalt het type op van waarden die in elke cel zijn opgeslagen. |
 
 

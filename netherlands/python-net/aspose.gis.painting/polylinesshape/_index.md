@@ -20,7 +20,7 @@ url: /nl/python-net/aspose.gis.painting/polylinesshape/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| polylijnen | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
+| polylines | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |

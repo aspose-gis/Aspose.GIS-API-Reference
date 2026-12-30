@@ -1,5 +1,5 @@
 ---
-title: "Ellipse klasse"
+title: "Ellipse Klasse"
 type: docs
 weight: 260
 url: /nl/python-net/aspose.gis.common/ellipse/

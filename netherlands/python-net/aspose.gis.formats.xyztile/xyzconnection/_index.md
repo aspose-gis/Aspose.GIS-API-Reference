@@ -20,7 +20,7 @@ url: /nl/python-net/aspose.gis.formats.xyztile/xyzconnection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| url | string | r | Url-sjabloon. |
+| url | string | r | Url‑sjabloon. |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -36,5 +36,5 @@ Maak een nieuw exemplaar van [XyzConnection](/psd/python-net/aspose.gis.formats.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| url_template | string | Tile server URL-sjabloon. Deze sjabloon bevat {z}, {x} en {y} plaatsaanduidingen. |
+| url_template | string | Sjabloon voor Tile-server-URL. Dit sjabloon bevat de placeholders {z}, {x} en {y}. |
 

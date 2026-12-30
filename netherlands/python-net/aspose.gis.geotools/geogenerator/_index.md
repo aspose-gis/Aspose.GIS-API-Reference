@@ -35,14 +35,14 @@ Maakt een nieuwe ILineString Enumerator met een opgegeven aantal willekeurige it
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (zie <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
-| options | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Opties voor het maken van lijnen (zie <see cref=\"T:Aspose.Gis.GeoTools.LineGeneratorOptions\">LineGeneratorOptions</see>) |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (see <see cref="T:Aspose.Gis.Extent">Extent</see>) |
+| options | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Opties voor lijncreatie (see <see cref="T:Aspose.Gis.GeoTools.LineGeneratorOptions">LineGeneratorOptions</see>) |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.ILineString> | Array van lijnen (zie enumeratie van <see cref=\"T:Aspose.Gis.Geometries.ILineString\">ILineString</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.ILineString> | Array van lijnen (see enumeration of <see cref="T:Aspose.Gis.Geometries.ILineString">ILineString</see>) |
 
 
 ### Method: produce_points(rect, options)  [static] {#produce_points_rect_options_2}
@@ -58,14 +58,14 @@ Maakt een array van punten die tot het opgegeven gebied behoren.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (zie <see cref=\"T:Aspose.Gis.Extent\">Extent</see>). |
-| options | [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Opties voor het maken van punten (zie <see cref=\"T:Aspose.Gis.GeoTools.PointGeneratorOptions\">PointGeneratorOptions</see>). |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (see <see cref="T:Aspose.Gis.Extent">Extent</see>). |
+| options | [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | Opties voor puntcreatie (see <see cref="T:Aspose.Gis.GeoTools.PointGeneratorOptions">PointGeneratorOptions</see>). |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Array van punten (zie enumeratie van <see cref=\"T:Aspose.Gis.Geometries.IGeometry\">IGeometry</see>). |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Array van punten (see enumeration of <see cref="T:Aspose.Gis.Geometries.IGeometry">IGeometry</see>). |
 
 
 ### Method: produce_polygons(rect, options)  [static] {#produce_polygons_rect_options_3}
@@ -81,14 +81,14 @@ Maakt een nieuwe IPolygon Enumerator met een opgegeven aantal willekeurige items
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (zie <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
-| options | [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Opties voor het maken van polygonen (zie <see cref=\"T:Aspose.Gis.GeoTools.PolygonGeneratorOptions\">PolygonGeneratorOptions</see>) |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (see <see cref="T:Aspose.Gis.Extent">Extent</see>) |
+| options | [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Opties voor polygooncreatie (see <see cref="T:Aspose.Gis.GeoTools.PolygonGeneratorOptions">PolygonGeneratorOptions</see>) |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array van polygonen (zie enumeratie van <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array van polygonen (see enumeration of <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
 
 
 ### Method: produce_stars(rect, options)  [static] {#produce_stars_rect_options_4}
@@ -104,13 +104,13 @@ Maakt een array van sterren, allemaal binnen een opgegeven extent.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (zie <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
-| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Opties voor het maken van polygonen (zie <see cref="T:Aspose.Gis.GeoTools.StarGeneratorOptions">StarGeneratorOptions</see>) |
+| rect | [Extent](/psd/python-net/aspose.gis/extent) | Gespecificeerd gebied (see <see cref="T:Aspose.Gis.Extent">Extent</see>) |
+| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Opties voor polygooncreatie (see <see cref="T:Aspose.Gis.GeoTools.StarGeneratorOptions">StarGeneratorOptions</see>) |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array van sterren (zie enumeratie van <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array van sterren (see enumeration of <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
 
 

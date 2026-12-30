@@ -21,10 +21,10 @@ url: /nl/python-net/aspose.gis.raster.web/webtile/
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [as_binary()](#as_binary__1) | Retourneert de byte-reeks van de afbeelding. |
-| [as_path()](#as_path__2) | Presenteert de tegelinhoud als een URL of pad naar een bestand. |
-| [as_raster()](#as_raster__3) | Presenteert de tegelinhoud als een Rasterlaag. |
-| [get_extent()](#get_extent__4) | Presenteert een ruimtelijke omvang van deze laag. |
+| [as_binary()](#as_binary__1) | Retourneert de byte-reeks van de afbeelding |
+| [as_path()](#as_path__2) | Presenteert de tegelinhoud als een Url of pad naar een bestand. |
+| [as_raster()](#as_raster__3) | Presenteert de tegelinhoud als een rasterlaag. |
+| [get_extent()](#get_extent__4) | Presenteert een ruimtelijk bereik van deze laag. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -34,7 +34,7 @@ url: /nl/python-net/aspose.gis.raster.web/webtile/
  as_binary() 
 ```
 
-Retourneert de byte-reeks van de afbeelding.
+Retourneert de byte-reeks van de afbeelding
 
 **Returns**
 
@@ -50,13 +50,13 @@ Retourneert de byte-reeks van de afbeelding.
  as_path() 
 ```
 
-Presenteert de tegelinhoud als een URL of pad naar een bestand.
+Presenteert de tegelinhoud als een Url of pad naar een bestand.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| string | Url of pad naar een bestand |
+| string | Url of Path to a file |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,13 +66,13 @@ Presenteert de tegelinhoud als een URL of pad naar een bestand.
  as_raster() 
 ```
 
-Presenteert de tegelinhoud als een Rasterlaag.
+Presenteert de tegelinhoud als een rasterlaag.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | De Raster. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Het raster. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -82,12 +82,12 @@ Presenteert de tegelinhoud als een Rasterlaag.
  get_extent() 
 ```
 
-Presenteert een ruimtelijke omvang van deze laag.
+Presenteert een ruimtelijk bereik van deze laag.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Een ruimtelijke omvang van deze laag. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Een ruimtelijke extent van deze laag. |
 
 

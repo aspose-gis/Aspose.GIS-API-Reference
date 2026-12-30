@@ -1,5 +1,5 @@
 ---
-title: "DatabaseEditableDataSourceBuilder Klasse"
+title: "DatabaseEditableDataSourceBuilder-klasse"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis.formats.database.dataediting/databaseeditabledatasourcebuilder/

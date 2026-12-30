@@ -56,7 +56,7 @@ url: /nl/python-net/aspose.gis.common/stringoperations/
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | text | string |  |
-| pattern | string |  |
+| patroon | string |  |
 | options | [GlobOptions](/psd/python-net/aspose.gis.common/globoptions) |  |
 
 **Returns**

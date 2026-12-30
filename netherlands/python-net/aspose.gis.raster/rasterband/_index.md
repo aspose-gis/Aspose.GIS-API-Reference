@@ -22,7 +22,7 @@ url: /nl/python-net/aspose.gis.raster/rasterband/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Haalt het type waarden op dat in elke cel is opgeslagen. |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Haalt het type op van waarden die in elke cel zijn opgeslagen. |
 
 
 ### Constructor: RasterBand(data_type) {#RasterBand_data_type_1}

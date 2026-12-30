@@ -28,23 +28,23 @@ url: /nl/python-net/aspose.gis/dataset/
 | [create(path, driver, options)](#create_path_driver_options_3) | Maakt een dataset aan. |
 | [create(path, driver, options)](#create_path_driver_options_4) | Maakt een dataset aan. |
 | [create_layer()](#create_layer__5) | Maakt een nieuwe vectorlaag aan en opent deze voor toevoegen. |
-| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Maakt een nieuwe vectorlaag met opgegeven naam aan en opent deze voor toevoegen. |
-| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Maakt een nieuwe vectorlaag met opgegeven naam aan en opent deze voor toevoegen. |
+| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Maakt een nieuwe vectorlaag met de opgegeven naam aan en opent deze voor toevoegen. |
+| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Maakt een nieuwe vectorlaag met de opgegeven naam aan en opent deze voor toevoegen. |
 | [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Maakt een nieuwe vectorlaag aan en opent deze voor toevoegen. |
 | [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Maakt een nieuwe vectorlaag aan en opent deze voor toevoegen. |
-| [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Opent de laag met opgegeven naam voor bewerken. |
-| [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Opent de laag met opgegeven naam voor bewerken. |
+| [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Opent de laag met de opgegeven naam voor bewerking. |
+| [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Opent de laag met de opgegeven naam voor bewerking. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Haalt de naam op van de laag op de opgegeven index. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Controleer of de huidige dataset een laag heeft met een specifieke naam. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Controleer of de huidige dataset een laag heeft met een specifieke naam |
 | [open(path, driver)](#open_path_driver_14) | Opent de dataset. |
 | [open(path, driver)](#open_path_driver_15) | Opent de dataset. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Opent de dataset. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Opent de dataset. |
-| [open_layer(name, options)](#open_layer_name_options_18) | Opent de laag met opgegeven naam voor lezen. |
+| [open_layer(name, options)](#open_layer_name_options_18) | Opent de laag met de opgegeven naam voor lezen. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_19) | Opent de laag op de opgegeven index voor lezen. |
-| [remove_layer(name)](#remove_layer_name_20) | Verwijdert de vectorlaag met opgegeven naam. |
+| [remove_layer(name)](#remove_layer_name_20) | Verwijdert de vectorlaag met de opgegeven naam. |
 | [remove_layer_at(index)](#remove_layer_at_index_21) | Verwijdert de vectorlaag op de opgegeven index. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Hernoem de laag in de dataset |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Hernoem laag in dataset |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
@@ -67,7 +67,7 @@ Maakt een dataset aan.
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_2}
@@ -90,7 +90,7 @@ Maakt een dataset aan.
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_3}
@@ -108,13 +108,13 @@ Maakt een dataset aan.
 | :- | :- | :- |
 | pad | string | Pad naar de dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Te gebruiken driver. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Driver-specifieke opties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_4}
@@ -132,13 +132,13 @@ Maakt een dataset aan.
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pad naar de dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Te gebruiken driver. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Driver-specifieke opties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -164,14 +164,14 @@ Maakt een nieuwe vectorlaag aan en opent deze voor toevoegen.
  create_layer(name, options, spatial_reference_system) 
 ```
 
-Maakt een nieuwe vectorlaag met opgegeven naam aan en opent deze voor toevoegen.
+Maakt een nieuwe vectorlaag met de opgegeven naam aan en opent deze voor toevoegen.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | naam | string | Naam van de laag. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openopties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openingsopties. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Ruimtelijk referentiesysteem van de nieuwe laag. |
 
 **Returns**
@@ -188,7 +188,7 @@ Maakt een nieuwe vectorlaag met opgegeven naam aan en opent deze voor toevoegen.
  create_layer(name, spatial_reference_system) 
 ```
 
-Maakt een nieuwe vectorlaag met opgegeven naam aan en opent deze voor toevoegen.
+Maakt een nieuwe vectorlaag met de opgegeven naam aan en opent deze voor toevoegen.
 
 **Parameters:**
 
@@ -217,7 +217,7 @@ Maakt een nieuwe vectorlaag aan en opent deze voor toevoegen.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openopties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openingsopties. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Ruimtelijk referentiesysteem van de nieuwe laag. |
 
 **Returns**
@@ -256,14 +256,14 @@ Maakt een nieuwe vectorlaag aan en opent deze voor toevoegen.
  edit_layer(name, options, spatial_reference_system) 
 ```
 
-Opent de laag met opgegeven naam voor bewerken.
+Opent de laag met de opgegeven naam voor bewerking.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | naam | string | Naam van de te bewerken laag. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openopties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openingsopties. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Ruimtelijk referentiesysteem voor nieuwe geometrieën. |
 
 **Returns**
@@ -280,14 +280,14 @@ Opent de laag met opgegeven naam voor bewerken.
  edit_layer_at(index, options, spatial_reference_system) 
 ```
 
-Opent de laag met opgegeven naam voor bewerken.
+Opent de laag met de opgegeven naam voor bewerking.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | index | int | Index van de te bewerken laag. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openopties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openingsopties. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Ruimtelijk referentiesysteem voor nieuwe geometrieën. |
 
 **Returns**
@@ -326,7 +326,7 @@ Haalt de naam op van de laag op de opgegeven index.
  has_layer_with_name(name) 
 ```
 
-Controleer of de huidige dataset een laag heeft met een specifieke naam.
+Controleer of de huidige dataset een laag heeft met een specifieke naam
 
 **Parameters:**
 
@@ -338,7 +338,7 @@ Controleer of de huidige dataset een laag heeft met een specifieke naam.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" />, als de dataset een laag heeft met deze naam; anders, <see langword="false" /> |
+| bool | <see langword=\"true\" />, als de dataset een laag met deze naam heeft; anders <see langword=\"false\" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -361,7 +361,7 @@ Opent de dataset.
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_15}
@@ -384,7 +384,7 @@ Opent de dataset.
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_16}
@@ -402,13 +402,13 @@ Opent de dataset.
 | :- | :- | :- |
 | pad | string | Pad naar de dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Te gebruiken driver. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Driver-specifieke opties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_17}
@@ -426,13 +426,13 @@ Opent de dataset.
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pad naar de dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Te gebruiken driver. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Driver-specifieke opties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Een exemplaar van [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Een instantie van [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_layer(name, options) {#open_layer_name_options_18}
@@ -442,14 +442,14 @@ Opent de dataset.
  open_layer(name, options) 
 ```
 
-Opent de laag met opgegeven naam voor lezen.
+Opent de laag met de opgegeven naam voor lezen.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | naam | string | Naam van de te openen laag. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openopties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openingsopties. |
 
 **Returns**
 
@@ -472,7 +472,7 @@ Opent de laag op de opgegeven index voor lezen.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | index | int | Index van de te openen laag. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openopties. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Openingsopties. |
 
 **Returns**
 
@@ -488,7 +488,7 @@ Opent de laag op de opgegeven index voor lezen.
  remove_layer(name) 
 ```
 
-Verwijdert de vectorlaag met opgegeven naam.
+Verwijdert de vectorlaag met de opgegeven naam.
 
 **Parameters:**
 
@@ -518,7 +518,7 @@ Verwijdert de vectorlaag op de opgegeven index.
  rename_layer(current_name, new_name) 
 ```
 
-Hernoem de laag in de dataset
+Hernoem laag in dataset
 
 **Parameters:**
 

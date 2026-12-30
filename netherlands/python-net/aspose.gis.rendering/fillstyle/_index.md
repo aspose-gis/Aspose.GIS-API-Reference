@@ -1,5 +1,5 @@
 ---
-title: "FillStyle Enumeratie"
+title: "FillStyle enumeratie"
 type: docs
 weight: 420
 url: /nl/python-net/aspose.gis.rendering/fillstyle/
@@ -22,5 +22,5 @@ Specificeert een vulpatroon.
 | FORWARD_DIAGONAL_HATCH | Een patroon van lijnen diagonaal van linksboven naar rechtsonder. |
 | HORIZONTAL_HATCH | Een patroon van horizontale lijnen. |
 | GEEN | Niet vullen. |
-| SOLID | Vaste vulling. |
+| SOLID | Effen vulling. |
 | VERTICAL_HATCH | Een patroon van verticale lijnen. |

@@ -1,5 +1,5 @@
 ---
-title: "MultiBandColor Klasse"
+title: "MultiBandColor-klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.rendering.colorizers/multibandcolor/

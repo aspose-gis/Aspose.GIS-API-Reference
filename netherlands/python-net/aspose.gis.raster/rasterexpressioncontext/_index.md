@@ -21,8 +21,8 @@ url: /nl/python-net/aspose.gis.raster/rasterexpressioncontext/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| cell_x | int | r | Haalt op of stelt kolomwaarde (x-coördinaat) in. Nummering begint bij 0. |
-| cell_y | int | r | Haalt op of stelt rijwaarde (y-coördinaat) in. Nummering begint bij 0. |
+| cell_x | int | r | Haalt op of stelt kolomwaarde in (x-coördinaat). Nummering begint bij 0. |
+| cell_y | int | r | Haalt op of stelt rijwaarde in (y-coördinaat). Nummering begint bij 0. |
 
 
 ### Constructor: RasterExpressionContext() {#RasterExpressionContext__1}

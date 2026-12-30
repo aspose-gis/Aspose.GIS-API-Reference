@@ -1,5 +1,5 @@
 ---
-title: "LineGeneratorOptions klasse"
+title: "LineGeneratorOptions Klasse"
 type: docs
 weight: 60
 url: /nl/python-net/aspose.gis.geotools/linegeneratoroptions/
@@ -16,13 +16,13 @@ url: /nl/python-net/aspose.gis.geotools/linegeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [LineGeneratorOptions()](#LineGeneratorOptions__1) | Maak een instantie met standaard init-velden aan. |
+| [LineGeneratorOptions()](#LineGeneratorOptions__1) | Maak een instantie met standaard geïnitialiseerde velden. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | aantal | int | r/w | Aantal lijnen om te maken. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Plaatsingsmodus in gegenereerde cellen. |
-| zaad | int | r/w | Een getal dat wordt gebruikt om de zaadwaarde te berekenen voor een reeks pseudo-willekeurige getallen. |
+| seed | int | r/w | Een getal dat wordt gebruikt om de seed-waarde te berekenen voor een reeks pseudo-willekeurige getallen. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /nl/python-net/aspose.gis.geotools/linegeneratoroptions/
  LineGeneratorOptions() 
 ```
 
-Maak een instantie met standaard init-velden aan.
+Maak een instantie met standaard geïnitialiseerde velden.
 
 ### Method: clone() {#clone__1}
 
@@ -51,6 +51,6 @@ Kloon object naar een ander.
 
 | Type | Beschrijving |
 | :- | :- |
-| [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Kloon object naar een ander [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
+| [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Kloon object naar elkaar [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
 
 

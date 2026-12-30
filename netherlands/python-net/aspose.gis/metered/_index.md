@@ -1,5 +1,5 @@
 ---
-title: "Metered Klasse"
+title: "Metered Class"
 type: docs
 weight: 2640
 url: /nl/python-net/aspose.gis/metered/
@@ -19,7 +19,7 @@ url: /nl/python-net/aspose.gis/metered/
 | [get_consumption_credit()](#get_consumption_credit__1) | Haalt verbruikskrediet op |
 | [get_consumption_quantity()](#get_consumption_quantity__2) | Haalt de bestandsgrootte van het verbruik op |
 | reset_metered_key() | Verwijdert eerder ingestelde licentie |
-| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Stelt metered public en private key in |
+| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Stelt de gemeten openbare en privé‑sleutel in |
 
 
 ### Method: get_consumption_credit()  [static] {#get_consumption_credit__1}
@@ -61,7 +61,7 @@ Haalt de bestandsgrootte van het verbruik op
  set_metered_key(public_key, private_key) 
 ```
 
-Stelt metered public en private key in
+Stelt de gemeten openbare en privé‑sleutel in
 
 **Parameters:**
 

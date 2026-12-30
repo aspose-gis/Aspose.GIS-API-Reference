@@ -26,7 +26,7 @@ url: /nl/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 | latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | As die de breedtegraad beschrijft. Standaard is een as met noordelijke richting. |
 | longitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | As die de lengtegraad beschrijft. Standaard is een as met oostelijke richting. |
 | naam | string | r/w | Naam van geografisch SRS. Standaard is "Unnamed". |
-| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Primaire meridiaan van dit SRS. Standaard is [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
+| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Hoofdmeridiaan van dit SRS. Standaard is [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
 
 
 ### Constructor: GeographicSpatialReferenceSystemParameters() {#GeographicSpatialReferenceSystemParameters__1}

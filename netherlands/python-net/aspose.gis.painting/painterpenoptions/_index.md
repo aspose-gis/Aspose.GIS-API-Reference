@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.painting/painterpenoptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [PainterPenOptions()](#PainterPenOptions__1) | Initialiseert een nieuw exemplaar van de PainterPenOptions klasse |
+| [PainterPenOptions()](#PainterPenOptions__1) | Initialiseert een nieuw exemplaar van de PainterPenOptions-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -36,5 +36,5 @@ url: /nl/python-net/aspose.gis.painting/painterpenoptions/
  PainterPenOptions() 
 ```
 
-Initialiseert een nieuw exemplaar van de PainterPenOptions klasse
+Initialiseert een nieuw exemplaar van de PainterPenOptions-klasse
 

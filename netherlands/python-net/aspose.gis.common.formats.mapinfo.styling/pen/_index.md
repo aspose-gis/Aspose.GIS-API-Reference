@@ -22,7 +22,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| pattern | int | r |  |
+| patroon | int | r |  |
 | width | int | r |  |
 
 
@@ -49,6 +49,6 @@ Initialiseert een nieuw exemplaar van de Pen-klasse
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | width | int |  |
-| pattern | int |  |
+| patroon | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
 

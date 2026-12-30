@@ -1,5 +1,5 @@
 ---
-title: "MifToken Klasse"
+title: "MifToken klasse"
 type: docs
 weight: 30
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MifToken()](#MifToken__1) | Initialiseert een nieuwe instantie van de MifToken klasse |
+| [MifToken()](#MifToken__1) | Initialiseert een nieuw exemplaar van de MifToken klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -43,7 +43,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifToken() 
 ```
 
-Initialiseert een nieuwe instantie van de MifToken klasse
+Initialiseert een nieuw exemplaar van de MifToken klasse
 
 ### Method: is_keyword(keyword) {#is_keyword_keyword_1}
 

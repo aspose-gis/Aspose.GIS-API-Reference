@@ -21,7 +21,7 @@ url: /nl/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | joined_attributes_prefix | string | r/w | Specificeert een voorvoegselreeks voor de namen van de gekoppelde attributen. Standaard is "joined_". |
-| radius | double | r/w | Specificeert een radius om te zoeken naar de gekoppelde geometrie. |
+| straal | double | r/w | Specificeert een radius om te zoeken naar de gekoppelde geometrie. |
 
 
 ### Constructor: JoinByGeometryOptions() {#JoinByGeometryOptions__1}

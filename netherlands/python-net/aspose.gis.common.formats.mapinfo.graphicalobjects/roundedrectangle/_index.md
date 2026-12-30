@@ -1,5 +1,5 @@
 ---
-title: "RoundedRectangle klasse"
+title: "RoundedRectangle Klasse"
 type: docs
 weight: 130
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedrectangle/

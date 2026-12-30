@@ -1,11 +1,11 @@
 ---
-title: "LineJoin Enumeratie"
+title: "LineJoin-enumeratie"
 type: docs
 weight: 450
 url: /nl/python-net/aspose.gis.rendering/linejoin/
 ---
 
-Bepaalt hoe lijnen worden gerenderd op kruispunten van lijnsegmenten.
+Bepaalt hoe lijnen worden gerenderd bij kruisingen van lijnsegmenten.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 

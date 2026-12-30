@@ -1,5 +1,5 @@
 ---
-title: "NullLabeling Klasse"
+title: "NullLabeling Class"
 type: docs
 weight: 50
 url: /nl/python-net/aspose.gis.rendering.labelings/nulllabeling/

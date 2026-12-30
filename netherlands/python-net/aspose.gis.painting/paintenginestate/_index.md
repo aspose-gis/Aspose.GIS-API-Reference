@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineState klasse"
+title: "PaintEngineState Klasse"
 type: docs
 weight: 30
 url: /nl/python-net/aspose.gis.painting/paintenginestate/

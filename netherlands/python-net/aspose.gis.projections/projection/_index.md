@@ -57,10 +57,10 @@ url: /nl/python-net/aspose.gis.projections/projection/
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| easting | double |  |
-| northing | double |  |
-| longitude | float[] |  |
-| latitude | float[] |  |
+| oostcoördinaat | double |  |
+| noordcoördinaat | double |  |
+| lengtegraad | float[] |  |
+| breedtegraad | float[] |  |
 
 **Returns**
 
@@ -82,10 +82,10 @@ url: /nl/python-net/aspose.gis.projections/projection/
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| longitude | double |  |
-| latitude | double |  |
-| easting | float[] |  |
-| northing | float[] |  |
+| lengtegraad | double |  |
+| breedtegraad | double |  |
+| oostcoördinaat | float[] |  |
+| noordcoördinaat | float[] |  |
 
 **Returns**
 

@@ -23,8 +23,8 @@ De typen van een rasterband.
 | INTEGER | 32-bit integer. Het staat bekend als int. |
 | LONG | 64-bit integer. Het staat bekend als int. |
 | RAW_BITS | Onbekend bandtype. Zie Aspose.Gis.Raster.IRasterValues.AsRawBits voor waarden. |
-| SHORT | 16-bits ondertekend geheel getal. Het staat bekend als int. |
-| S_BYTE | 8-bits ondertekend geheel getal. Het staat bekend als int. |
-| U_INTEGER | 32-bits onondertekend geheel getal. Het staat bekend als int. |
-| U_LONG | 64-bits onondertekend geheel getal. Het staat bekend als . |
-| U_SHORT | 16-bits onondertekend geheel getal. Het staat bekend als int. |
+| SHORT | 16-bit signed integer. Het staat bekend als int. |
+| S_BYTE | 8-bit signed integer. Het staat bekend als int. |
+| U_INTEGER | 32-bits unsigned integer. Het staat bekend als int. |
+| U_LONG | 64-bits unsigned integer. Het staat bekend als . |
+| U_SHORT | 16-bits unsigned integer. Het staat bekend als int. |

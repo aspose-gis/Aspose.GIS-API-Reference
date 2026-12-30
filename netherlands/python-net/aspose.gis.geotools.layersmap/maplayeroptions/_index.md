@@ -1,5 +1,5 @@
 ---
-title: "MapLayerOptions klasse"
+title: "MapLayerOptions Klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
@@ -20,9 +20,9 @@ url: /nl/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Labelen van de features. Standaard null. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Labelen van de objecten. Standaard is null. |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Vectorlaag. |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert een waarde voor een ruimtelijke referentie van een laag. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert een waarde voor een ruimtelijke referentie van de laag. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Vector-symbolizer. |
 
 

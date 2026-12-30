@@ -24,8 +24,8 @@ url: /nl/python-net/aspose.gis.formats.xyztile/xyztiles/
 | :- | :- |
 | [get_tile(zoom, x, y)](#get_tile_zoom_x_y_1) | Laadt de opgegeven tegel. |
 | [get_tile(zoom, x, y, tile_size)](#get_tile_zoom_x_y_tile_size_2) | Laadt de opgegeven tegel. |
-| [get_tiles(zoom, extent)](#get_tiles_zoom_extent_3) | Laadt tegels op basis van het ruimtelijke begrenzingsvak en zoomniveau. |
-| [get_tiles(zoom, extent, tile_size)](#get_tiles_zoom_extent_tile_size_4) | Laadt tegels op basis van het ruimtelijke begrenzingsvak en zoomniveau. |
+| [get_tiles(zoom, extent)](#get_tiles_zoom_extent_3) | Laadt tegels op basis van de ruimtelijke begrenzingsvak en zoomniveau. |
+| [get_tiles(zoom, extent, tile_size)](#get_tiles_zoom_extent_tile_size_4) | Laadt tegels op basis van de ruimtelijke begrenzingsvak en zoomniveau. |
 
 
 ### Constructor: XyzTiles(connection) {#XyzTiles_connection_1}
@@ -99,14 +99,14 @@ Laadt de opgegeven tegel.
  get_tiles(zoom, extent) 
 ```
 
-Laadt tegels op basis van het ruimtelijke begrenzingsvak en zoomniveau.
+Laadt tegels op basis van de ruimtelijke begrenzingsvak en zoomniveau.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | zoom | int | Het zoomniveau voor het laden van tegels. Het hoogste zoomniveau is 0. De meeste tegelproviders hebben ongeveer 22 maximale zoomniveaus. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Het begrenzingsvak om tegels te laden. De Wgs84‑ruimtelijke referentie wordt gebruikt als deze ontbreekt. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Het begrenzingsvak om tegels te laden. De Wgs84 ruimtelijke referentie wordt gebruikt als deze ontbreekt. |
 
 **Returns**
 
@@ -122,14 +122,14 @@ Laadt tegels op basis van het ruimtelijke begrenzingsvak en zoomniveau.
  get_tiles(zoom, extent, tile_size) 
 ```
 
-Laadt tegels op basis van het ruimtelijke begrenzingsvak en zoomniveau.
+Laadt tegels op basis van de ruimtelijke begrenzingsvak en zoomniveau.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | zoom | int | Het zoomniveau voor het laden van tegels. Het hoogste zoomniveau is 0. De meeste tegelproviders hebben ongeveer 22 maximale zoomniveaus. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Het begrenzingsvak om tegels te laden. De Wgs84‑ruimtelijke referentie wordt gebruikt als deze ontbreekt. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Het begrenzingsvak om tegels te laden. De Wgs84 ruimtelijke referentie wordt gebruikt als deze ontbreekt. |
 | tile_size | int | Grootte van tegels, standaard is 256 (dit is standaard voor tegelgroottes). |
 
 **Returns**

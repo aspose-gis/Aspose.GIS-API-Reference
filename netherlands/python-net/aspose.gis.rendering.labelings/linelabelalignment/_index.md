@@ -1,5 +1,5 @@
 ---
-title: "LineLabelAlignment Enumeratie"
+title: "LineLabelAlignment enumeratie"
 type: docs
 weight: 100
 url: /nl/python-net/aspose.gis.rendering.labelings/linelabelalignment/

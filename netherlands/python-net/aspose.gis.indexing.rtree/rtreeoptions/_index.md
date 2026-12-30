@@ -1,5 +1,5 @@
 ---
-title: "RTreeOptions klasse"
+title: "RTreeOptions Klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.indexing.rtree/rtreeoptions/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.indexing.rtree/rtreeoptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [RTreeOptions()](#RTreeOptions__1) | Initialiseert een nieuw exemplaar van de RTreeOptions klasse |
+| [RTreeOptions()](#RTreeOptions__1) | Initialiseert een nieuw exemplaar van de RTreeOptions-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -32,5 +32,5 @@ url: /nl/python-net/aspose.gis.indexing.rtree/rtreeoptions/
  RTreeOptions() 
 ```
 
-Initialiseert een nieuw exemplaar van de RTreeOptions klasse
+Initialiseert een nieuw exemplaar van de RTreeOptions-klasse
 

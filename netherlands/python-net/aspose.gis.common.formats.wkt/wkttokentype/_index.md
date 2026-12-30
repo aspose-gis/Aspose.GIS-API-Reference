@@ -16,13 +16,13 @@ url: /nl/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| Sluiten |  |
-| Komma |  |
+| CLOSE |  |
+| COMMA |  |
 | DATE_TIME |  |
 | EOF |  |
 | EQUALS |  |
-| Ongeldig |  |
-| Trefwoord |  |
+| ONGELDIG |  |
+| KEYWORD |  |
 | NUMBER |  |
 | OPENEN |  |
 | SEMI_COLON |  |

@@ -1,5 +1,5 @@
 ---
-title: "MixedGeometrySymbolizer-klasse"
+title: "MixedGeometrySymbolizer Klasse"
 type: docs
 weight: 60
 url: /nl/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
@@ -18,14 +18,14 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MixedGeometrySymbolizer()](#MixedGeometrySymbolizer__1) | Creëert een nieuw exemplaar. |
+| [MixedGeometrySymbolizer()](#MixedGeometrySymbolizer__1) | Maakt een nieuwe instantie aan. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer die moet worden gebruikt voor lijngeometrieën in de laag. |
+| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer om te gebruiken voor lijngeometrieën in de laag. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | De [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarop het wordt toegepast over. |
-| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer die moet worden gebruikt voor puntgeometrieën in de laag. |
-| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer die moet worden gebruikt voor polygoongeometrieën in de laag. |
+| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer om te gebruiken voor puntgeometrieën in de laag. |
+| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer om te gebruiken voor polygoongeometrieën in de laag. |
 
 
 ### Constructor: MixedGeometrySymbolizer() {#MixedGeometrySymbolizer__1}
@@ -35,5 +35,5 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
  MixedGeometrySymbolizer() 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 

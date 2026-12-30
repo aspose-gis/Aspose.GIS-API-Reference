@@ -16,5 +16,5 @@ url: /nl/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| VERSIE10 |  |
-| VERSIE9 |  |
+| VERSION10 |  |
+| VERSION9 |  |

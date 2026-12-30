@@ -18,12 +18,12 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | Initialiseert een nieuwe instantie van de KmlLineStyle-klasse |
+| [KmlLineStyle()](#KmlLineStyle__1) | Initialiseert een nieuwe instantie van de KmlLineStyle klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | kleur | System.Drawing.Color | r/w | Specificeert de kleur van het grafische element. Standaardwaarde . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleermodus van het grafische element. Standaardwaarde: normaal. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleurmodus van het grafische element. Standaardwaarde: normal. |
 | width | double | r/w | Breedte van de lijn, in pixels. Standaardwaarde is '1'. |
 
 
@@ -34,5 +34,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-Initialiseert een nieuwe instantie van de KmlLineStyle-klasse
+Initialiseert een nieuwe instantie van de KmlLineStyle klasse
 

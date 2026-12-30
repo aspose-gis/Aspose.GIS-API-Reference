@@ -16,11 +16,11 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlIconResource()](#KmlIconResource__1) | Initialiseert een nieuw exemplaar van de KmlIconResource class |
+| [KmlIconResource()](#KmlIconResource__1) | Initialiseert een nieuw exemplaar van de KmlIconResource klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| href | string | r/w | Specificeert de resource‑locatie als een URL.<br/>            Standaardwaarde is <see langword=\"null\" /> betekent dat de href geen waarde heeft. |
+| href | string | r/w | Specificeert de resourcelocatie als een URL.<br/>            Standaardwaarde is <see langword="null" /> betekent dat de href geen waarde heeft. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}
@@ -30,5 +30,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmliconresource/
  KmlIconResource() 
 ```
 
-Initialiseert een nieuw exemplaar van de KmlIconResource class
+Initialiseert een nieuw exemplaar van de KmlIconResource klasse
 

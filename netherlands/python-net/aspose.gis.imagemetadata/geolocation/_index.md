@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.imagemetadata/geolocation/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| latitude | double | r | Latitude van GeoLocation |
-| longitude | double | r | Longitude van GeoLocation |
+| breedtegraad | double | r | Breedtegraad van GeoLocation |
+| lengtegraad | double | r | Lengtegraad van GeoLocation |
 
 

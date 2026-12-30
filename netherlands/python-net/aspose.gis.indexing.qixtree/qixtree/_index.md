@@ -1,5 +1,5 @@
 ---
-title: "QixTree klasse"
+title: "QixTree Klasse"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis.indexing.qixtree/qixtree/

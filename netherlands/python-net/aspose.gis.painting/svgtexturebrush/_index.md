@@ -1,5 +1,5 @@
 ---
-title: "SvgTextureBrush Klasse"
+title: "SvgTextureBrush klasse"
 type: docs
 weight: 170
 url: /nl/python-net/aspose.gis.painting/svgtexturebrush/
@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.painting/svgtexturebrush/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Initialiseert een nieuw exemplaar van de SvgTextureBrush klasse |
+| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Initialiseert een nieuw exemplaar van de SvgTextureBrush-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /nl/python-net/aspose.gis.painting/svgtexturebrush/
  SvgTextureBrush(url_pattern_id) 
 ```
 
-Initialiseert een nieuw exemplaar van de SvgTextureBrush klasse
+Initialiseert een nieuw exemplaar van de SvgTextureBrush-klasse
 
 **Parameters:**
 

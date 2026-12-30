@@ -36,7 +36,7 @@ Initialiseert een nieuw exemplaar van de IdSequence klasse
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| prefix | string |  |
+| voorvoegsel | string |  |
 
 ### Method: get_next() {#get_next__1}
 

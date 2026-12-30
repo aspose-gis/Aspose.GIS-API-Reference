@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.formats.topojson/topojsontransform/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Maak een nieuw exemplaar van [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
+| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Maak een nieuwe instantie van [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /nl/python-net/aspose.gis.formats.topojson/topojsontransform/
  TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) 
 ```
 
-Maak een nieuw exemplaar van [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
+Maak een nieuwe instantie van [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
 
 **Parameters:**
 

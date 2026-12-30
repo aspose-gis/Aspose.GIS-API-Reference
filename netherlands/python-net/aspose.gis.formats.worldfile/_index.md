@@ -11,4 +11,4 @@ url: /nl/python-net/aspose.gis.formats.worldfile/
 ## **Classes**
 | **Klasse** | **Beschrijving** |
 | :- | :- |
-| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | Een driver voor rasterformaten met world file |
+| [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | Een driver voor rasterformaten met world‑bestand |

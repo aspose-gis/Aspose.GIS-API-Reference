@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions Klasse"
+title: "SvgOptions klasse"
 type: docs
 weight: 160
 url: /nl/python-net/aspose.gis.painting/svgoptions/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.painting/svgoptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [SvgOptions()](#SvgOptions__1) | Initialiseert een nieuw exemplaar van de SvgOptions klasse |
+| [SvgOptions()](#SvgOptions__1) | Initialiseert een nieuw exemplaar van de SvgOptions-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /nl/python-net/aspose.gis.painting/svgoptions/
  SvgOptions() 
 ```
 
-Initialiseert een nieuw exemplaar van de SvgOptions klasse
+Initialiseert een nieuw exemplaar van de SvgOptions-klasse
 

@@ -16,15 +16,15 @@ url: /nl/python-net/aspose.gis.geotools/polygongeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | Maak een instantie met standaard init-velden aan. |
+| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | Maak een instantie met standaard geïnitialiseerde velden. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | aantal | int | r/w | Aantal polygonen om te maken. |
-| maximum_polygon_points | int | r/w | De maximale lengte van de gegenereerde polygoon. |
-| minimum_polygon_points | int | r/w | De minimale lengte van de gegenereerde polygoon. |
+| maximum_polygon_points | int | r/w | De maximale lengte van de gegenereerde polygon. |
+| minimum_polygon_points | int | r/w | De minimale lengte van de gegenereerde polygon. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Plaatsingsmodus in gegenereerde cellen. |
-| zaad | int | r/w | Een getal dat wordt gebruikt om de zaadwaarde te berekenen voor een reeks pseudo-willekeurige getallen. |
+| seed | int | r/w | Een getal dat wordt gebruikt om de seed-waarde te berekenen voor een reeks pseudo-willekeurige getallen. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -38,7 +38,7 @@ url: /nl/python-net/aspose.gis.geotools/polygongeneratoroptions/
  PolygonGeneratorOptions() 
 ```
 
-Maak een instantie met standaard init-velden aan.
+Maak een instantie met standaard geïnitialiseerde velden.
 
 ### Method: clone() {#clone__1}
 

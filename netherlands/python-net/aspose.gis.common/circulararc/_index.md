@@ -31,7 +31,7 @@ url: /nl/python-net/aspose.gis.common/circulararc/
 | is_point | bool | r |  |
 | lengte | double | r |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| radius | double | r |  |
+| straal | double | r |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
 | **Name** | **Beschrijving** |
@@ -128,7 +128,7 @@ Initialiseert een nieuw exemplaar van de CircularArc klasse
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| radius | double |  |
+| straal | double |  |
 | start_angle_rad | double |  |
 | end_angle_rad | double |  |
 | met de klok mee | bool |  |

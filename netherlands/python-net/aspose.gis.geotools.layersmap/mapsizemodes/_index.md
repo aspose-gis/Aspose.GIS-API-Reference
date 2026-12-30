@@ -1,11 +1,11 @@
 ---
-title: "MapSizeModes enumeratie"
+title: "MapSizeModes Enumeratie"
 type: docs
 weight: 60
 url: /nl/python-net/aspose.gis.geotools.layersmap/mapsizemodes/
 ---
 
-Kaartgroottetermodi voor [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/).
+Kaartgrootte-modus voor [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/).
 
 **Module:** [aspose.gis.geotools.layersmap](/psd/python-net/aspose.gis.geotools.layersmap/)
 

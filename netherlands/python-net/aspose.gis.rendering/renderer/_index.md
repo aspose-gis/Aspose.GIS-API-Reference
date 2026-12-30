@@ -34,7 +34,7 @@ Rendert kaart.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | map | [Map](/psd/python-net/aspose.gis.rendering/map) | Kaart om te renderen. |
-| output_pad | string | Pad naar het uitvoerbestand. |
+| output_path | string | Pad naar het uitvoerbestand. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
 

@@ -1,5 +1,5 @@
 ---
-title: "Licentieklasse"
+title: "Licentie‑klasse"
 type: docs
 weight: 2240
 url: /nl/python-net/aspose.gis/license/

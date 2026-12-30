@@ -19,8 +19,8 @@ url: /nl/python-net/aspose.gis.raster/irastercellsize/
 | hoogte | double | r | Haalt de cel- of pixelhoogte op, altijd positief. |
 | scale_x | double | r | Haalt de x-component van de cel- of pixelbreedte op (x-schaal). |
 | scale_y | double | r | Haalt de y-component van de cel- of pixelhoogte op (y-schaal), meestal negatief. |
-| skew_x | double | r | Haalt de x-component van de cel- of pixelhoogte op (x-skew). |
-| skew_y | double | r | Haalt de y-component van de cel- of pixelbreedte op (y-skew). |
+| skew_x | double | r | Haalt de x-component van de cel- of pixelhoogte op (x-helling). |
+| skew_y | double | r | Haalt de y-component van de cel- of pixelbreedte op (y-helling). |
 | width | double | r | Haalt de cel- of pixelbreedte op, altijd positief. |
 
 

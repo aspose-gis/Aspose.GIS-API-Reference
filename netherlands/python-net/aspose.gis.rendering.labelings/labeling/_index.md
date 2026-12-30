@@ -1,5 +1,5 @@
 ---
-title: "Labeling-klasse"
+title: "Labeling Class"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.rendering.labelings/labeling/

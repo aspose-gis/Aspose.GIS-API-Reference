@@ -22,7 +22,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo/column/
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
 | naam | string | r/w |  |
-| precision | int | r/w |  |
+| precisie | int | r/w |  |
 | width | int | r/w |  |
 ## **Methods**
 | **Name** | **Beschrijving** |

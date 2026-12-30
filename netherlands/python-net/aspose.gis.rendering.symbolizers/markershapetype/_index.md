@@ -21,4 +21,4 @@ Een vormtype van de marker.
 | SQUARE | Vierkantvorm. |
 | STAR | Stervorm. |
 | TRIANGLE | Driehoekvorm. |
-| X | 'X' lettersvorm. |
+| X | 'X' lettervorm. |

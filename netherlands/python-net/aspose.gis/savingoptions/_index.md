@@ -20,7 +20,7 @@ url: /nl/python-net/aspose.gis/savingoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Een aangepaste converter voor attributen.<br/>            Indien niet <see langword="null" />, wordt deze aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat deze wordt aangepast indien nodig. |
+| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Een aangepaste converter voor attributen.<br/>            Als het niet <see langword=\"null\" /> is, wordt het aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat het indien nodig wordt gewijzigd. |
 | driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Driverspecifieke opties voor de uitvoerlaag. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Driverspecifieke opties voor de uitvoerlaag. |
 

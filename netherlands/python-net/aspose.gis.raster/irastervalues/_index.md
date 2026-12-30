@@ -16,14 +16,14 @@ url: /nl/python-net/aspose.gis.raster/irastervalues/
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | Converteert de opgegeven bandgegevens naar een <see langword="bool" /> waarde. |
-| [as_byte(band_index)](#as_byte_band_index_2) | Converteert de opgegeven bandgegevens naar een <see langword="byte" /> waarde. |
-| [as_double(band_index)](#as_double_band_index_3) | Converteert de opgegeven bandgegevens naar een <see langword="double" /> waarde. |
-| [as_float(band_index)](#as_float_band_index_4) | Converteert de opgegeven bandgegevens naar een <see langword="float" /> waarde. |
-| [as_integer(band_index)](#as_integer_band_index_5) | Converteert de opgegeven bandgegevens naar een <see langword="int" /> waarde. |
-| [as_long(band_index)](#as_long_band_index_6) | Converteert de opgegeven bandgegevens naar een <see langword="long" /> waarde. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | Converteert de gespecificeerde bandgegevens naar een <see langword="bool" /> waarde. |
+| [as_byte(band_index)](#as_byte_band_index_2) | Converteert de gespecificeerde bandgegevens naar een <see langword="byte" /> waarde. |
+| [as_double(band_index)](#as_double_band_index_3) | Converteert de gespecificeerde bandgegevens naar een <see langword="double" /> waarde. |
+| [as_float(band_index)](#as_float_band_index_4) | Converteert de gespecificeerde bandgegevens naar een <see langword="float" /> waarde. |
+| [as_integer(band_index)](#as_integer_band_index_5) | Converteert de gespecificeerde bandgegevens naar een <see langword="int" /> waarde. |
+| [as_long(band_index)](#as_long_band_index_6) | Converteert de gespecificeerde bandgegevens naar een <see langword="long" /> waarde. |
 | [as_short(band_index)](#as_short_band_index_7) | Converteert de opgegeven bandgegevens naar een <see langword="short" /> waarde. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Controleert of de waarde achtergrond of 'geen gegevens' vertegenwoordigt in de opgegeven band. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Controleert of de waarde de achtergrond of 'geen gegevens' in de opgegeven band vertegenwoordigt. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Haalt het type van waarden op. |
 | [is_null(band_index)](#is_null_band_index_10) | Controleert of de rasterwaarde is ingesteld in de opgegeven band. |
 
@@ -35,7 +35,7 @@ url: /nl/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-Converteert de opgegeven bandgegevens naar een <see langword="bool" /> waarde.
+Converteert de gespecificeerde bandgegevens naar een <see langword="bool" /> waarde.
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Converteert de opgegeven bandgegevens naar een <see langword="bool" /> waarde.
  as_byte(band_index) 
 ```
 
-Converteert de opgegeven bandgegevens naar een <see langword="byte" /> waarde.
+Converteert de gespecificeerde bandgegevens naar een <see langword="byte" /> waarde.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Converteert de opgegeven bandgegevens naar een <see langword="byte" /> waarde.
  as_double(band_index) 
 ```
 
-Converteert de opgegeven bandgegevens naar een <see langword="double" /> waarde.
+Converteert de gespecificeerde bandgegevens naar een <see langword="double" /> waarde.
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ Converteert de opgegeven bandgegevens naar een <see langword="double" /> waarde.
  as_float(band_index) 
 ```
 
-Converteert de opgegeven bandgegevens naar een <see langword="float" /> waarde.
+Converteert de gespecificeerde bandgegevens naar een <see langword="float" /> waarde.
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ Converteert de opgegeven bandgegevens naar een <see langword="float" /> waarde.
  as_integer(band_index) 
 ```
 
-Converteert de opgegeven bandgegevens naar een <see langword="int" /> waarde.
+Converteert de gespecificeerde bandgegevens naar een <see langword="int" /> waarde.
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ Converteert de opgegeven bandgegevens naar een <see langword="int" /> waarde.
  as_long(band_index) 
 ```
 
-Converteert de opgegeven bandgegevens naar een <see langword="long" /> waarde.
+Converteert de gespecificeerde bandgegevens naar een <see langword="long" /> waarde.
 
 **Parameters:**
 
@@ -189,7 +189,7 @@ Converteert de opgegeven bandgegevens naar een <see langword="short" /> waarde.
  equals_no_data(band_index) 
 ```
 
-Controleert of de waarde achtergrond of 'geen gegevens' vertegenwoordigt in de opgegeven band.
+Controleert of de waarde de achtergrond of 'geen gegevens' in de opgegeven band vertegenwoordigt.
 
 **Parameters:**
 
@@ -201,7 +201,7 @@ Controleert of de waarde achtergrond of 'geen gegevens' vertegenwoordigt in de o
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | Retourneert 'true' als het achtergrond of 'geen gegevens' vertegenwoordigt. |
+| bool | Retourneert 'true' als het de achtergrond of 'geen gegevens' vertegenwoordigt. |
 
 
 ### Method: get_data_type(band_index) {#get_data_type_band_index_9}

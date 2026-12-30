@@ -1,5 +1,5 @@
 ---
-title: "BoundingBox-klasse"
+title: "BoundingBox Klasse"
 type: docs
 weight: 90
 url: /nl/python-net/aspose.gis.common/boundingbox/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.common/boundingbox/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [BoundingBox()](#BoundingBox__1) | Initialiseert een nieuwe instantie van de BoundingBox-klasse |
+| [BoundingBox()](#BoundingBox__1) | Initialiseert een nieuw exemplaar van de BoundingBox klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -60,7 +60,7 @@ url: /nl/python-net/aspose.gis.common/boundingbox/
  BoundingBox() 
 ```
 
-Initialiseert een nieuwe instantie van de BoundingBox-klasse
+Initialiseert een nieuw exemplaar van de BoundingBox klasse
 
 ### Method: clone() {#clone__1}
 

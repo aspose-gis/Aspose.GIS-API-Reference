@@ -1,5 +1,5 @@
 ---
-title: "GeoConvert Klasse"
+title: "GeoConvert klasse"
 type: docs
 weight: 1140
 url: /nl/python-net/aspose.gis/geoconvert/
@@ -35,8 +35,8 @@ Retourneert de berekende positie als een tekenreeks in het opgegeven formaat.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| latitude | double | Positie breedtegraad. |
-| longitude | double | Positie lengtegraad. |
+| breedtegraad | double | Breedtegraad van de positie. |
+| lengtegraad | double | Lengtegraad van de positie. |
 | format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | Formaat van het resultaat. |
 
 **Returns**
@@ -82,7 +82,7 @@ Converteert de tekenreeks die coördinaten bevat naar een IPoint-object.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| text | string | Een tekenreeks die coördinaten bevat om te converteren.<br/>            De tekenreeks moet zowel breedtegraad als lengtegraad bevatten.<br/>            Coördinaten moeten gescheiden worden door witruimte, een komma of een puntkomma. |
+| text | string | Een tekenreeks die coördinaten bevat om te converteren.<br/>            De tekenreeks moet zowel de breedtegraad als de lengtegraad bevatten.<br/>            Coördinaten moeten gescheiden worden door witruimte, een komma of een puntkomma. |
 
 **Returns**
 
@@ -104,7 +104,7 @@ Converteert de tekenreeks die coördinaten bevat naar een IPoint-object. Een ret
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| text | string | Een tekenreeks die coördinaten bevat om te converteren.<br/>            De tekenreeks moet zowel breedtegraad als lengtegraad bevatten.<br/>            Coördinaten moeten gescheiden worden door witruimte, een komma of een puntkomma. |
+| text | string | Een tekenreeks die coördinaten bevat om te converteren.<br/>            De tekenreeks moet zowel de breedtegraad als de lengtegraad bevatten.<br/>            Coördinaten moeten gescheiden worden door witruimte, een komma of een puntkomma. |
 | point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Wanneer deze methode terugkeert, bevat het het IPoint-object met geparseerde coördinaten, als de conversie geslaagd is, of null als de conversie mislukt. |
 
 **Returns**

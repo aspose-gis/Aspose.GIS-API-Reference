@@ -1,5 +1,5 @@
 ---
-title: "MidReader Klasse"
+title: "MidReader klasse"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/

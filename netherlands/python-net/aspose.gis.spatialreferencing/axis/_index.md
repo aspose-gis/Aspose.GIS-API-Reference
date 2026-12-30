@@ -16,14 +16,14 @@ url: /nl/python-net/aspose.gis.spatialreferencing/axis/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Axis(name, direction)](#Axis_name_direction_1) | Creëert een nieuw exemplaar. |
+| [Axis(name, direction)](#Axis_name_direction_1) | Maakt een nieuwe instantie aan. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Richting van deze as. |
 | is_east_west_axis | bool | r | Detecteert of de richting van de as Oost of West is. |
 | is_north_south_axis | bool | r | Detecteert of de richting van de as Noord of Zuid is. |
-| is_other_axis | bool | r | Detecteert of de richting van deze as Anders is. |
+| is_other_axis | bool | r | Detecteert of deze asrichting Overig is. |
 | is_up_down_axis | bool | r | Detecteert of de richting van de as Omhoog of Omlaag is. |
 | naam | string | r | Naam van deze as. |
 
@@ -35,7 +35,7 @@ url: /nl/python-net/aspose.gis.spatialreferencing/axis/
  Axis(name, direction) 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 **Parameters:**
 

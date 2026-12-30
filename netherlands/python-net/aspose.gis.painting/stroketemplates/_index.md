@@ -1,5 +1,5 @@
 ---
-title: "StrokeTemplates klasse"
+title: "StrokeTemplates Klasse"
 type: docs
 weight: 140
 url: /nl/python-net/aspose.gis.painting/stroketemplates/
@@ -20,10 +20,10 @@ url: /nl/python-net/aspose.gis.painting/stroketemplates/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| DASH_DOT_DOT_MULTIPLIERS [static] | double | r |  |
-| DASH_DOT_MULTIPLIERS [static] | double | r |  |
-| DASH_MULTIPLIERS [static] | double | r |  |
-| DOT_MULTIPLIERS [static] | double | r |  |
+| DASH_DOT_DOT_MULTIPLIERS [statisch] | double | r |  |
+| DASH_DOT_MULTIPLIERS [statisch] | double | r |  |
+| DASH_MULTIPLIERS [statisch] | double | r |  |
+| DOT_MULTIPLIERS [statisch] | double | r |  |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -53,7 +53,7 @@ Initialiseert een nieuw exemplaar van de StrokeTemplates klasse
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | vermenigvuldigers | double |  |
-| pattern | float |  |
+| patroon | float |  |
 
 **Returns**
 

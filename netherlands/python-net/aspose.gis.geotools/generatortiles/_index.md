@@ -16,10 +16,10 @@ url: /nl/python-net/aspose.gis.geotools/generatortiles/
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [generate_tiles(layer, out_directory, zoom, extent, options)](#generate_tiles_layer_out_directory_zoom_extent_options_1) | Genereer tegels met zoom naar uitvoermap |
-| [generate_tiles(layer, out_directory, zoom, options)](#generate_tiles_layer_out_directory_zoom_options_2) | Genereer tegels met zoom naar uitvoermap |
-| [generate_tiles(layers, out_directory, zoom, extent, options)](#generate_tiles_layers_out_directory_zoom_extent_options_3) | Genereer tegels met zoom naar uitvoermap |
-| [generate_tiles(layers, out_directory, zoom, options)](#generate_tiles_layers_out_directory_zoom_options_4) | Genereer tegels met zoom naar uitvoermap |
+| [generate_tiles(layer, out_directory, zoom, extent, options)](#generate_tiles_layer_out_directory_zoom_extent_options_1) | Genereer tegels met zoom naar de uitvoermap |
+| [generate_tiles(layer, out_directory, zoom, options)](#generate_tiles_layer_out_directory_zoom_options_2) | Genereer tegels met zoom naar de uitvoermap |
+| [generate_tiles(layers, out_directory, zoom, extent, options)](#generate_tiles_layers_out_directory_zoom_extent_options_3) | Genereer tegels met zoom naar de uitvoermap |
+| [generate_tiles(layers, out_directory, zoom, options)](#generate_tiles_layers_out_directory_zoom_options_4) | Genereer tegels met zoom naar de uitvoermap |
 
 
 ### Method: generate_tiles(layer, out_directory, zoom, extent, options)  [static] {#generate_tiles_layer_out_directory_zoom_extent_options_1}
@@ -29,7 +29,7 @@ url: /nl/python-net/aspose.gis.geotools/generatortiles/
  generate_tiles(layer, out_directory, zoom, extent, options) 
 ```
 
-Genereer tegels met zoom naar uitvoermap
+Genereer tegels met zoom naar de uitvoermap
 
 **Parameters:**
 
@@ -38,7 +38,7 @@ Genereer tegels met zoom naar uitvoermap
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Uitvoermap |
 | zoom | int | Zoomniveau voor tegels |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | De begrenzingsvak om tegels te renderen |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Het begrenzingsvak om tegels te renderen |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Opties om tegels weer te geven |
 
 ### Method: generate_tiles(layer, out_directory, zoom, options)  [static] {#generate_tiles_layer_out_directory_zoom_options_2}
@@ -48,7 +48,7 @@ Genereer tegels met zoom naar uitvoermap
  generate_tiles(layer, out_directory, zoom, options) 
 ```
 
-Genereer tegels met zoom naar uitvoermap
+Genereer tegels met zoom naar de uitvoermap
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ Genereer tegels met zoom naar uitvoermap
  generate_tiles(layers, out_directory, zoom, extent, options) 
 ```
 
-Genereer tegels met zoom naar uitvoermap
+Genereer tegels met zoom naar de uitvoermap
 
 **Parameters:**
 
@@ -75,7 +75,7 @@ Genereer tegels met zoom naar uitvoermap
 | lagen | System.Collections.Generic.IEnumerable<VectorLayer> | Invoerlagen |
 | out_directory | string | Uitvoermap |
 | zoom | int | Zoomniveau voor tegels |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | De begrenzingsvak om tegels te renderen |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Het begrenzingsvak om tegels te renderen |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Opties om tegels weer te geven |
 
 ### Method: generate_tiles(layers, out_directory, zoom, options)  [static] {#generate_tiles_layers_out_directory_zoom_options_4}
@@ -85,7 +85,7 @@ Genereer tegels met zoom naar uitvoermap
  generate_tiles(layers, out_directory, zoom, options) 
 ```
 
-Genereer tegels met zoom naar uitvoermap
+Genereer tegels met zoom naar de uitvoermap
 
 **Parameters:**
 

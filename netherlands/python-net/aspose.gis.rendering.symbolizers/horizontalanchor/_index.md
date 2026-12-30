@@ -5,7 +5,7 @@ weight: 150
 url: /nl/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 
-Specificeert de zijde die horizontaal uitgelijnd moet worden.
+Specificeert de kant die horizontaal moet worden uitgelijnd.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 
@@ -16,6 +16,6 @@ Specificeert de zijde die horizontaal uitgelijnd moet worden.
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| CENTER | Specificeert dat centra uitgelijnd zullen worden. |
-| LEFT | Specificeert dat linker zijden uitgelijnd zullen worden. |
-| RIGHT | Specificeert dat rechter zijden uitgelijnd zullen worden. |
+| CENTER | Geeft aan dat centra worden uitgelijnd. |
+| LEFT | Geeft aan dat linkerzijdes worden uitgelijnd. |
+| RIGHT | Geeft aan dat rechterzijdes worden uitgelijnd. |

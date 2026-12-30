@@ -1,5 +1,5 @@
 ---
-title: "GraphicalCollection klasse"
+title: "GraphicalCollection Klasse"
 type: docs
 weight: 30
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalcollection/

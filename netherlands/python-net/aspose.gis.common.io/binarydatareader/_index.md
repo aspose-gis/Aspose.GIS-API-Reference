@@ -50,7 +50,7 @@ url: /nl/python-net/aspose.gis.common.io/binarydatareader/
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | invoer | _io.BufferedRandom |  |
-| open_laten | bool |  |
+| leave_open | bool |  |
 
 **Returns**
 
@@ -74,7 +74,7 @@ url: /nl/python-net/aspose.gis.common.io/binarydatareader/
 | :- | :- | :- |
 | byte_order | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder) |  |
 | invoer | _io.BufferedRandom |  |
-| open_laten | bool |  |
+| leave_open | bool |  |
 
 **Returns**
 
@@ -97,7 +97,7 @@ url: /nl/python-net/aspose.gis.common.io/binarydatareader/
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | invoer | _io.BufferedRandom |  |
-| open_laten | bool |  |
+| leave_open | bool |  |
 
 **Returns**
 

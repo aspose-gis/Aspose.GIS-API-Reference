@@ -1,5 +1,5 @@
 ---
-title: "BaseFeatureAttributeCollection-klasse"
+title: "BaseFeatureAttributeCollection klasse"
 type: docs
 weight: 90
 url: /nl/python-net/aspose.gis/basefeatureattributecollection/
@@ -17,14 +17,14 @@ url: /nl/python-net/aspose.gis/basefeatureattributecollection/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | count | int | r | Haalt het aantal attributen op in een [Feature](/psd/python-net/aspose.gis/feature/). |
-| is_locked | bool | r | Haalt een waarde op die aangeeft of deze attributencollectie vergrendeld is. |
+| is_locked | bool | r | Haalt een waarde op die aangeeft of deze attribuutcollectie vergrendeld is. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | Voegt een attribuut toe aan de collectie. |
-| [contains(name)](#contains_name_2) | Bepaalt of de attributencollectie een attribuut met de opgegeven naam bevat. |
+| [contains(name)](#contains_name_2) | Bepaalt of de attribuutcollectie een attribuut met de opgegeven naam bevat. |
 | [index_of(name)](#index_of_name_3) | Zoekt naar het attribuut en retourneert de nulgebaseerde index. |
-| lock() | Vergrendelt deze attributencollectie om verdere wijzigingen te voorkomen. |
+| lock() | Vergrendelt deze attribuutcollectie om verdere wijzigingen te voorkomen. |
 | [remove(index)](#remove_index_4) | Verwijdert het attribuut uit de collectie. |
 | [remove(name)](#remove_name_5) | Verwijdert het attribuut uit de collectie. |
 
@@ -51,7 +51,7 @@ Voegt een attribuut toe aan de collectie.
  contains(name) 
 ```
 
-Bepaalt of de attributencollectie een attribuut met de opgegeven naam bevat.
+Bepaalt of de attribuutcollectie een attribuut met de opgegeven naam bevat.
 
 **Parameters:**
 
@@ -63,7 +63,7 @@ Bepaalt of de attributencollectie een attribuut met de opgegeven naam bevat.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als de attributencollectie een attribuut met de opgegeven naam bevat; anders, <see langword="false" />. |
+| bool | <see langword="true" /> als de attribuutcollectie een attribuut met de opgegeven naam bevat; anders, <see langword="false" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}
@@ -85,7 +85,7 @@ Zoekt naar het attribuut en retourneert de nulgebaseerde index.
 
 | Type | Beschrijving |
 | :- | :- |
-| int | De nulgebaseerde index van het attribuut binnen de collectie, indien gevonden; anders –1. |
+| int | De nulgebaseerde index van het attribuut binnen de collectie, indien gevonden; anders, –1. |
 
 
 ### Method: remove(index) {#remove_index_4}
