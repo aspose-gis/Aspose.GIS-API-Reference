@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.painting/solidpainterbrush/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| colore | System.Drawing.Color | r |  |
+| color | System.Drawing.Color | r |  |
 | no_brush [static] | [SolidPainterBrush](/psd/python-net/aspose.gis.painting/solidpainterbrush) | r |    |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) | r |    |
 ## **Methods**
@@ -54,7 +54,7 @@ Inizializza una nuova istanza della classe SolidPainterBrush
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| colore | System.Drawing.Color |  |
+| color | System.Drawing.Color |  |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}

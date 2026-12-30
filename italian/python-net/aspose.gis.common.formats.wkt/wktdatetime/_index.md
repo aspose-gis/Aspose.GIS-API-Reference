@@ -1,5 +1,5 @@
 ---
-title: "Classe WktDateTime"
+title: "WktDateTime Classe"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.common.formats.wkt/wktdatetime/
@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| valore | string | r |  |
+| value | string | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -45,7 +45,7 @@ Inizializza una nuova istanza della classe WktDateTime
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | string |  |
+| value | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

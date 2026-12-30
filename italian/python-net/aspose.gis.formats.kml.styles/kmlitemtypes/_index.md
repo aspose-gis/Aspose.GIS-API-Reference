@@ -16,7 +16,7 @@ Specifica come un kml:Feature e i suoi contenuti devono essere visualizzati come
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| CHECK | La visibilità è legata alla casella di controllo dell'elemento |
-| CHECK_HIDE_CHILDREN | Utilizza una casella di controllo normale per la visibilità ma non visualizzare i figli dell'elemento nella vista elenco. |
-| CHECK_OFF_ONLY | Previene che tutti gli elementi vengano resi visibili contemporaneamente—cioè,<br/>            l'utente può disattivare tutto nel Container Group ma non può attivare tutto allo stesso tempo. |
+| CHECK | La visibilità è legata al checkbox dell'elemento |
+| CHECK_HIDE_CHILDREN | Usa un checkbox normale per la visibilità ma non visualizzare i figli dell'elemento nella visualizzazione lista. |
+| CHECK_OFF_ONLY | Previene che tutti gli elementi vengano resi visibili contemporaneamente — cioè,<br/>            l'utente può disattivare tutto nel Container Group ma non può attivare tutto allo stesso tempo. |
 | RADIO_FOLDER | Solo uno degli elementi deve essere visibile alla volta. |

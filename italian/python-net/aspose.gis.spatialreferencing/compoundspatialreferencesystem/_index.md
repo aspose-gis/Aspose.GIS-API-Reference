@@ -20,18 +20,18 @@ url: /it/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 | :- | :- | :- | :- |
 | as_compound | [CompoundSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem) | r | Restituisci questo. |
 | as_geocentric | [GeocentricSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem) | r | Restituisce questo SRS convertito in [GeocentricSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/).<br/>            Usa [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) per verificare se la conversione è possibile. |
-| as_geographic | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Restituisce la rappresentazione geografica di questo SRS. Se questo SRS composto rappresenta effettivamente un SRS geografico, il risultato sarà<br/> un SRS geografico tridimensionale (con dimensioni di longitudine, latitudine, altezza). Altrimenti verrà sollevata un'eccezione. |
-| as_local | [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | r | Restituisce questo SRS convertito in [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem/).<br/>            Usa [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) per scoprire se la conversione è possibile. |
-| as_projected | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Restituisce la rappresentazione proiettata di questo SRS. Se questo SRS composto rappresenta effettivamente un SRS proiettato, il risultato sarà<br/> un SRS proiettato tridimensionale (con dimensioni X, Y, altezza). Altrimenti verrà sollevata un'eccezione. |
-| as_vertical | [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem) | r | Restituisce questo SRS convertito in [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/).<br/>            Usa [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) per scoprire se la conversione è possibile. |
+| as_geographic | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Restituisce la rappresentazione geografica di questo SRS. Se questo SRS composto rappresenta effettivamente un SRS geografico, il risultato sarà<br/>            un SRS geografico tridimensionale (con le dimensioni longitudine, latitudine, altezza). Altrimenti verrà sollevata un'eccezione. |
+| as_local | [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem) | r | Restituisce questo SRS convertito in [LocalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/localspatialreferencesystem/).<br/>            Usa [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) per verificare se la conversione è possibile. |
+| as_projected | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Restituisce la rappresentazione proiettata di questo SRS. Se questo SRS composto rappresenta effettivamente un SRS proiettato, il risultato sarà<br/>            un SRS proiettato tridimensionale (con le dimensioni X, Y, altezza). Altrimenti verrà sollevata un'eccezione. |
+| as_vertical | [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem) | r | Restituisce questo SRS convertito in [VerticalSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/).<br/>            Usa [SpatialReferenceSystem.type](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) per verificare se la conversione è possibile. |
 | dimensions_count | int | r | Numero di dimensioni. Per un SRS composto questo è la somma del numero di dimensioni dei SRS sottostanti. |
 | epsg_code | int | r | Se l'identificatore di questo oggetto è un identificatore EPSG, restituisce il suo codice. Altrimenti restituisce -1. |
 | etrs89 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | ETRS 89 (EPSG:4258) sistema di riferimento spaziale. |
 | etrs_89_lambert_azimuthal_equal_area [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / ETRS Lambert Azimuthal Equal Area (EPSG:3035) sistema di riferimento spaziale. |
 | etrs_89_lambert_conformal_conic [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | ETRS 89 / Lambert Conformal Conic (EPSG:3034) sistema di riferimento spaziale. |
-| geographic_datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Restituisce il datum geografico di questo SRS.<br/>            Se sia [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) e [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) hanno un datum geografico - restituisce il datum geografico di head. |
+| geographic_datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r | Restituisce il datum geografico di questo SRS.<br/>            Se sia [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) sia [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) hanno un datum geografico - restituisce il datum geografico di head. |
 | has_geographic_datum | bool | r | I SRS composti hanno un datum geografico se uno qualsiasi dei SRS sottostanti ha un datum geografico. |
-| has_prime_meridian | bool | r | I SRS composti hanno il meridiano primario se uno qualsiasi dei SRS sottostanti ha il meridiano primario. |
+| has_prime_meridian | bool | r | I SRS composti hanno il meridiano principale se uno qualsiasi dei SRS sottostanti ha il meridiano principale. |
 | head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | r | Primo SRS sottostante. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identificatore di questo oggetto identificabile. |
 | is_compound | bool | r | Restituisce <see langword="true" />. |
@@ -43,10 +43,10 @@ url: /it/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem
 | osgb_36_british_national_grid [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | OSGB 36 / British National Grid (EPSG:27700) sistema di riferimento spaziale. |
 | prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Restituisce il meridiano primario di questo SRS.<br/>            Se sia [CompoundSpatialReferenceSystem.head](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) e [CompoundSpatialReferenceSystem.tail](/psd/python-net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/) hanno il meridiano primario - restituisce il meridiano primario di head. |
 | tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | r | Secondo SRS sottostante. |
-| type | [SpatialReferenceSystemType](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype) | r | Tipo di questo SRS composto. Può essere [SpatialReferenceSystemType.GEOGRAPHIC](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) se<br/>            questo SRS composto è una combinazione di SRS geografico e verticale, o [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) se<br/>            questo SRS composto è una combinazione di SRS proiettato e verticale. |
-| web_mercator [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Sistema di riferimento spaziale Web Mercator (EPSG:3857). |
-| wgs72 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Sistema di riferimento spaziale WGS 72 (EPSG:4322). |
-| wgs84 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | Sistema di riferimento spaziale WGS 84 (EPSG:4326). |
+| type | [SpatialReferenceSystemType](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype) | r | Tipo di questo Compound SRS. Può essere [SpatialReferenceSystemType.GEOGRAPHIC](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) se<br/>            questo Compound SRS è una combinazione di SRS geografico e verticale, o [SpatialReferenceSystemType.PROJECTED](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystemtype/) se<br/>            questo Compound SRS è una combinazione di SRS proiettato e verticale. |
+| web_mercator [static] | [ProjectedSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystem) | r | Web Mercator (EPSG:3857) sistema di riferimento spaziale. |
+| wgs72 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | WGS 72 (EPSG:4322) sistema di riferimento spaziale. |
+| wgs84 [static] | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r | WGS 84 (EPSG:4326) sistema di riferimento spaziale. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -84,8 +84,8 @@ Crea un SRS composto.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | nome | string | Nome del nuovo SRS. |
-| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | SRS principale del nuovo SRS. |
-| tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | SRS finale del nuovo SRS. |
+| head | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | SRS di testa del nuovo SRS. |
+| tail | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem) | SRS di coda del nuovo SRS. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identificatore, che verrà allegato al SRS. L'aggiunta di un Identificatore non modificherà gli altri parametri del SRS.<br/>            Spetta a te garantire la coerenza tra l'identificatore e i parametri del SRS. |
 
 **Returns**
@@ -201,7 +201,7 @@ Crea un Sistema di Riferimento Spaziale locale.
 | nome | string | Nome del Sistema di Riferimento Spaziale. |
 | datum | [LocalDatum](/psd/python-net/aspose.gis.spatialreferencing/localdatum) | Datum da utilizzare nel SRS. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Unità da utilizzare nel SRS. |
-| assi | System.Collections.Generic.ICollection<Axis> | Assi da utilizzare nel SRS. Deve essere non vuoto. |
+| assi | System.Collections.Generic.ICollection<Axis> | Assi da utilizzare nel SRS. Devono essere non vuoti |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identificatore, che verrà allegato al SRS. L'aggiunta di un Identificatore non modificherà gli altri parametri del SRS.<br/>            Spetta a te garantire la coerenza tra l'identificatore e i parametri del SRS. |
 
 **Returns**
@@ -269,10 +269,10 @@ Crea un SRS verticale.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del SRS. Se <see langword=\"null\" />. |
+| nome | string | Nome del SRS. Se <see langword="null" />. |
 | vertical_datum | [VerticalDatum](/psd/python-net/aspose.gis.spatialreferencing/verticaldatum) | Datum da utilizzare nel SRS. |
-| vertical_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Unità da utilizzare nel SRS. Se <see langword=\"null\" />, verrà utilizzato [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| vertical_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | Asse con direzione \"up\" o \"down\", da utilizzare nel SRS. Se <see langword=\"null\" />, verrà utilizzato l'asse con direzione up. |
+| vertical_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Unità da utilizzare nel SRS. Se <see langword="null" />, verrà usato [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| vertical_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | Asse con direzione "up" o "down", da utilizzare nel SRS. Se <see langword="null" />, verrà usato l'asse con direzione up. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identificatore, che verrà allegato al SRS. L'aggiunta di un Identificatore non modificherà gli altri parametri del SRS.<br/>            Spetta a te garantire la coerenza tra l'identificatore e i parametri del SRS. |
 
 **Returns**
@@ -339,7 +339,7 @@ Ottieni [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit/) della dimens
 
 | Tipo | Descrizione |
 | :- | :- |
-| [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Unità di dimensione. |
+| [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Unità della dimensione. |
 
 
 ### Method: is_equivalent(other) {#is_equivalent_other_13}
@@ -361,7 +361,7 @@ Rileva se questo SRS è equivalente a un altro SRS. [SpatialReferenceSystem.is_e
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | valore booleano, che indica se questo SRS è equivalente a un altro SRS. |
+| bool | Valore bool, che indica se questo SRS è equivalente a un altro SRS. |
 
 
 ### Method: is_equivalent(srs1, srs2)  [static] {#is_equivalent_srs1_srs2_14}
@@ -384,7 +384,7 @@ Determina se due SRS sono equivalenti.<br/>            Le stesse coordinate di S
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | valore booleano, che indica se due SRS sono equivalenti. |
+| bool | Valore bool, che indica se due SRS sono equivalenti. |
 
 
 ### Method: try_create_from_epsg(epsg, value)  [static] {#try_create_from_epsg_epsg_value_15}
@@ -407,7 +407,7 @@ Crea un sistema di riferimento spaziale basato sul codice EPSG specificato.
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | <see langword=\"true\" /> se il codice EPSG specificato è noto e il SRS è stato creato; <see langword=\"false\" /> altrimenti. |
+| bool | <see langword=\"true\" /> se il codice EPSG specificato è noto e l'SRS è stato creato; <see langword=\"false\" /> altrimenti. |
 
 
 ### Method: try_create_from_wkt(wkt, value)  [static] {#try_create_from_wkt_wkt_value_16}
@@ -430,7 +430,7 @@ Crea un nuovo <c>SpatialReferenceSystem</c> basato su una stringa WKT (Well-Know
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | <see langword=\"true\" /> se il SRS è stato creato con successo; <see langword=\"false\" /> altrimenti. |
+| bool | <see langword=\"true\" /> se l'SRS è stato creato con successo; <see langword=\"false\" /> altrimenti. |
 
 
 ### Method: try_create_transformation_to(target_srs, value) {#try_create_transformation_to_target_srs_value_17}
@@ -469,12 +469,12 @@ Determina se questo SRS è valido. Vedi <see cref=\"M:Aspose.Gis.SpatialReferenc
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| messaggio_errore | Stringa | Descrizione dell'invalidità (se il risultato è <see langword="false" />) |
+| error_message | Stringa | Descrizione dell'invalidità (se il risultato è <see langword=\"false\" />) |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | Se questo SRS è valido - <see langword="true" />, altrimenti - <see langword="false" />. |
+| bool | Se questo SRS è valido - <see langword=\"true\" />, altrimenti - <see langword=\"false\" />. |
 
 

@@ -25,7 +25,7 @@ url: /it/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [clone()](#clone__1) | Clona l'oggetto a un altro. |
+| [clone()](#clone__1) | Clona l'oggetto in un altro. |
 
 
 ### Constructor: MapGeneratorOptions() {#MapGeneratorOptions__1}
@@ -44,12 +44,12 @@ Crea un'istanza usando le opzioni predefinite.
  clone() 
 ```
 
-Clona l'oggetto a un altro.
+Clona l'oggetto in un altro.
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | Clona l'oggetto a un altro [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
+| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | Clona l'oggetto in un altro [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
 
 

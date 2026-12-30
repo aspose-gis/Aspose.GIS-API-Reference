@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine Classe"
+title: "Classe MeasuredLine"
 type: docs
 weight: 60
 url: /it/python-net/aspose.gis.labeling.line/measuredline/

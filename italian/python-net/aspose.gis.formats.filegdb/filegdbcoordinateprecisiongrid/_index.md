@@ -20,11 +20,11 @@ url: /it/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| m_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata M. Se impostato a <see langword="null" /> viene utilizzato il valore predefinito. |
-| m_scale | Nullable<double> | r/w | Ottiene o imposta la scala della coordinata M. Se impostato a <see langword="null" /> viene utilizzato il valore predefinito. |
-| x_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata X. Se impostato su <see langword="null" /> viene utilizzato il valore predefinito. |
-| xy_scale | Nullable<double> | r/w | Ottiene o imposta la scala delle coordinate X e Y. Se impostato su <see langword="null" /> viene utilizzato il valore predefinito. |
-| y_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata Y. Se impostato su <see langword="null" /> viene utilizzato il valore predefinito. |
+| m_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata M. Se impostato su <see langword=\"null\" /> viene utilizzato il valore predefinito. |
+| m_scale | Nullable<double> | r/w | Ottiene o imposta la scala della coordinata M. Se impostato su <see langword=\"null\" /> viene utilizzato il valore predefinito. |
+| x_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata X. Se impostato su <see langword=\"null\" /> viene utilizzato il valore predefinito. |
+| xy_scale | Nullable<double> | r/w | Ottiene o imposta la scala delle coordinate X e Y. Se impostato su <see langword=\"null\" /> viene utilizzato il valore predefinito. |
+| y_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata Y. Se impostato su <see langword=\"null\" /> viene utilizzato il valore predefinito. |
 | z_origin | Nullable<double> | r/w | Ottiene o imposta l'origine della coordinata Z. Se impostato su <see langword="null" /> viene utilizzato il valore predefinito. |
 | z_scale | Nullable<double> | r/w | Ottiene o imposta la scala della coordinata Z. Se impostato su <see langword="null" /> viene utilizzato il valore predefinito. |
 ## **Methods**
@@ -62,6 +62,6 @@ Crea un nuovo <c>FileGdbCoordinatePrecisionGrid</c> in modo che tutti i valori a
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | Il <c>FileGdbCoordinatePrecisionGrid</c> in modo che tutti i valori all'interno di un rettangolo siano rappresentabili.<br/>            I valori al di fuori del rettangolo non sono rappresentabili, quindi tutte le coordinate che saranno scritte nel layer FileGDB<br/>            devono trovarsi all'interno del rettangolo. |
+| [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid) | Il <c>FileGdbCoordinatePrecisionGrid</c> in modo che tutti i valori all'interno di un rettangolo siano rappresentabili.<br/>            I valori al di fuori del rettangolo non sono rappresentabili, quindi tutte le coordinate che verranno scritte nello strato FileGDB<br/>            devono trovarsi all'interno del rettangolo. |
 
 

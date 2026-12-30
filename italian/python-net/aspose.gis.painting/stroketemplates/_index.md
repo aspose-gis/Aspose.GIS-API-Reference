@@ -1,5 +1,5 @@
 ---
-title: "Classe StrokeTemplates"
+title: "StrokeTemplates Classe"
 type: docs
 weight: 140
 url: /it/python-net/aspose.gis.painting/stroketemplates/
@@ -53,7 +53,7 @@ Inizializza una nuova istanza della classe StrokeTemplates
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | moltiplicatori | double |  |
-| motivo | float |  |
+| modello | float |  |
 
 **Returns**
 

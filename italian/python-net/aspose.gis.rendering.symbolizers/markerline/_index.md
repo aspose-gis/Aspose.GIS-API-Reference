@@ -18,17 +18,17 @@ url: /it/python-net/aspose.gis.rendering.symbolizers/markerline/
 ## **Constructors**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [MarkerLine()](#MarkerLine__1) | Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) . |
-| [MarkerLine(other)](#MarkerLine_other_2) | Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) . |
+| [MarkerLine()](#MarkerLine__1) | Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/). |
+| [MarkerLine(other)](#MarkerLine_other_2) | Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'intervallo tra i marcatori lungo la linea. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specifica il simbolizzatore del marcatore lungo la linea. |
+| interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'intervallo tra i marker lungo la linea. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specifica il symbolizer del marker lungo la linea. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Il [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) non disegna nulla e salta efficacemente il rendering di una geometria a cui è applicato. |
 | offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica lo spostamento dalla linea originale.<br/>            Per una distanza positiva lo spostamento sarà sul lato sinistro della linea di input (relativo alla direzione della linea).<br/>            Per una distanza negativa sarà sul lato destro. |
-| offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica lo spostamento lungo la linea per il primo marcatore. |
-| rotate_markers | bool | r/w | Specifica se i marcatori devono essere ruotati lungo la linea. |
+| offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica lo spostamento lungo la linea per il primo marker. |
+| rotate_markers | bool | r/w | Specifica se i marker devono essere ruotati lungo la linea. |
 
 
 ### Constructor: MarkerLine() {#MarkerLine__1}
@@ -38,7 +38,7 @@ url: /it/python-net/aspose.gis.rendering.symbolizers/markerline/
  MarkerLine() 
 ```
 
-Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) .
+Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/).
 
 ### Constructor: MarkerLine(other) {#MarkerLine_other_2}
 
@@ -47,7 +47,7 @@ Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.g
  MarkerLine(other) 
 ```
 
-Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) .
+Inizializza una nuova istanza della classe [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/).
 
 **Parameters:**
 

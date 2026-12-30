@@ -1,5 +1,5 @@
 ---
-title: "Enumerazione GdbTableVersion"
+title: "GdbTableVersion Enumerazione"
 type: docs
 weight: 210
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
@@ -16,5 +16,5 @@ url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| VERSIONE10 |  |
-| VERSIONE9 |  |
+| VERSION10 |  |
+| VERSION9 |  |

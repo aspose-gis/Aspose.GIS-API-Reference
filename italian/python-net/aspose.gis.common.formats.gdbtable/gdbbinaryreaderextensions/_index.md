@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbBinaryReaderExtensions"
+title: "GdbBinaryReaderExtensions Classe"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbbinaryreaderextensions/

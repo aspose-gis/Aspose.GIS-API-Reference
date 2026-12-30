@@ -1,5 +1,5 @@
 ---
-title: "Classe ProjectionParameters"
+title: "ProjectionParameters Classe"
 type: docs
 weight: 40
 url: /it/python-net/aspose.gis.projections/projectionparameters/

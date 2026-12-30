@@ -1,5 +1,5 @@
 ---
-title: "Classe IdSequence"
+title: "IdSequence Classe"
 type: docs
 weight: 540
 url: /it/python-net/aspose.gis.common/idsequence/
@@ -36,7 +36,7 @@ Inizializza una nuova istanza della classe IdSequence
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| prefisso | string |  |
+| prefix | string |  |
 
 ### Method: get_next() {#get_next__1}
 

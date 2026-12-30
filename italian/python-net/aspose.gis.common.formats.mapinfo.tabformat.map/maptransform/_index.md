@@ -1,5 +1,5 @@
 ---
-title: "Classe MapTransform"
+title: "MapTransform Classe"
 type: docs
 weight: 70
 url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/
@@ -21,10 +21,10 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | coordinates_origin_quadrant | [Quadrant](/psd/python-net/aspose.gis.common/quadrant) | r |    |
-| coordinate_origine_quadrante_byte | byte | r |  |
-| spostamento_x | double | r |  |
+| coordinates_origin_quadrant_byte | byte | r |  |
+| x_displacement | double | r |  |
 | x_scale | double | r |  |
-| spostamento_y | double | r |  |
+| y_displacement | double | r |  |
 | y_scale | double | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
@@ -46,8 +46,8 @@ Inizializza una nuova istanza della classe MapTransform
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| spostamento_x | double |  |
-| spostamento_y | double |  |
+| x_displacement | double |  |
+| y_displacement | double |  |
 | x_scale | double |  |
 | y_scale | double |  |
 | coordinates_origin_quadrant | [Quadrant](/psd/python-net/aspose.gis.common/quadrant) |  |

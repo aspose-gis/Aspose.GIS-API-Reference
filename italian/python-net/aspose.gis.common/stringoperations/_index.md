@@ -1,5 +1,5 @@
 ---
-title: "Classe StringOperations"
+title: "StringOperations Classe"
 type: docs
 weight: 870
 url: /it/python-net/aspose.gis.common/stringoperations/
@@ -56,7 +56,7 @@ url: /it/python-net/aspose.gis.common/stringoperations/
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | text | string |  |
-| motivo | string |  |
+| modello | string |  |
 | options | [GlobOptions](/psd/python-net/aspose.gis.common/globoptions) |  |
 
 **Returns**

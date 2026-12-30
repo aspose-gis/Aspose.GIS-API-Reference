@@ -1,5 +1,5 @@
 ---
-title: "Classe WktTokenizer"
+title: "WktTokenizer Classe"
 type: docs
 weight: 70
 url: /it/python-net/aspose.gis.common.formats.wkt/wkttokenizer/

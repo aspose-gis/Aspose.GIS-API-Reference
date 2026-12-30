@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis.labeling/label/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| priorità | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
 | text | string | r |  |
 
@@ -42,5 +42,5 @@ Inizializza una nuova istanza della classe Label
 | text | string |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
 | positions | System.Collections.Generic.List<LabelPosition> |  |
-| priorità | int |  |
+| priority | int |  |
 

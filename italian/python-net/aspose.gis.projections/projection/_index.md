@@ -1,5 +1,5 @@
 ---
-title: "Projection Classe"
+title: "Classe Projection"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.projections/projection/

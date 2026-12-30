@@ -1,5 +1,5 @@
 ---
-title: "Classe NearPointsCleanerOptions"
+title: "NearPointsCleanerOptions Classe"
 type: docs
 weight: 130
 url: /it/python-net/aspose.gis.geotools/nearpointscleaneroptions/
@@ -65,6 +65,6 @@ Crea una copia dell'oggetto.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | La copia delle opzioni. |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Il clone delle opzioni. |
 
 

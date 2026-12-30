@@ -16,8 +16,8 @@ Specifica lo stile da applicare al testo.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| BOLD | Testo in grassetto. |
-| ITALIC | Testo in corsivo. |
+| GRASSETTO | Testo in grassetto. |
+| ITALICO | Testo in corsivo. |
 | REGULAR | Testo normale. |
-| STRIKEOUT | Testo con una linea al centro. |
-| UNDERLINE | Testo sottolineato. |
+| SBARRATO | Testo con una linea al centro. |
+| SOTTOLINEATO | Testo sottolineato. |

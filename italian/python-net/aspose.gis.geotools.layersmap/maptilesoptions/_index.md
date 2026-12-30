@@ -20,8 +20,8 @@ url: /it/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| level | int | r/w | Il livello di zoom per il caricamento delle tile. Il valore predefinito è 3. |
-| url | string | r/w | URL o percorso a un file. |
+| livello | int | r/w | Il livello di zoom per il caricamento delle tile. Il valore predefinito è 3. |
+| url | string | r/w | Url o percorso a un file. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}

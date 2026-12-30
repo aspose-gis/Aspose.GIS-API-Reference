@@ -1,5 +1,5 @@
 ---
-title: "Enumerazione SpatialReferenceSystemMode"
+title: "SpatialReferenceSystemMode Enumerazione"
 type: docs
 weight: 4930
 url: /it/python-net/aspose.gis/spatialreferencesystemmode/
@@ -16,6 +16,6 @@ Specifica una modalità di scrittura del Sistema di Riferimento Spaziale (SRS) n
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| SETUP_TO_ZERO | Imposta l'SRID di una geometria a 'zero' se è un SRS sconosciuto per il database. |
+| SETUP_TO_ZERO | Imposta il SRID di una geometria a 'zero' se è un SRS sconosciuto per il database. |
 | THROW_EXCEPTION | Genera eccezioni se è un SRS sconosciuto per il database. |
 | WRITE_IN_SYSTEM_TABLE | Scrivi le informazioni SRS nella tabella di sistema se è un SRS sconosciuto per il database. |

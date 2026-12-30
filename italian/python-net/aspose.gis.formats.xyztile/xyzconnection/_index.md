@@ -36,5 +36,5 @@ Crea una nuova istanza di [XyzConnection](/psd/python-net/aspose.gis.formats.xyz
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| url_template | string | Modello URL del server di tile. Questo modello contiene i segnaposto {z}, {x} e {y}. |
+| url_template | string | Modello di URL del server Tile. Questo modello contiene i segnaposto {z}, {x} e {y}. |
 

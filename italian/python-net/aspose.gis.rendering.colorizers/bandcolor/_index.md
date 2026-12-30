@@ -16,7 +16,7 @@ url: /it/python-net/aspose.gis.rendering.colorizers/bandcolor/
 ## **Constructors**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [BandColor()](#BandColor__1) | Inizializza una nuova istanza della classe [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) |
+| [BandColor()](#BandColor__1) | Inizializza una nuova istanza della classe [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
@@ -32,5 +32,5 @@ url: /it/python-net/aspose.gis.rendering.colorizers/bandcolor/
  BandColor() 
 ```
 
-Inizializza una nuova istanza della classe [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/)
+Inizializza una nuova istanza della classe [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/).
 

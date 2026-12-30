@@ -1,5 +1,5 @@
 ---
-title: "Classe PainterPen"
+title: "PainterPen Classe"
 type: docs
 weight: 80
 url: /it/python-net/aspose.gis.painting/painterpen/
@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.painting/painterpen/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
-| colore | System.Drawing.Color | r |  |
+| color | System.Drawing.Color | r |  |
 | dash_offset | double | r |  |
 | dash_pattern | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r |    |
@@ -54,7 +54,7 @@ Inizializza una nuova istanza della classe PainterPen
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| colore | System.Drawing.Color |  |
+| color | System.Drawing.Color |  |
 | width | double |  |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) |  |

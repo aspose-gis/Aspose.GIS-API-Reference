@@ -29,19 +29,19 @@ url: /it/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [create_dataset(path)](#create_dataset_path_2) | Crea un set di dati. |
 | [create_dataset(path, options)](#create_dataset_path_options_3) | Crea un set di dati. |
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Crea un set di dati. |
-| [create_layer()](#create_layer__5) | Crea un layer e lo apre per aggiungere nuove feature. |
-| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Crea un layer dalla sequenza di feature e lo apre per aggiungere nuove feature. |
+| [create_layer()](#create_layer__5) | Crea un livello e lo apre per aggiungere nuove funzionalità. |
+| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Crea un livello dalla sequenza di feature e lo apre per aggiungere nuove feature. |
 | [create_layer(path)](#create_layer_path_7) | Crea il livello e lo apre per l'aggiunta. |
 | [create_layer(path)](#create_layer_path_8) | Crea il livello e lo apre per l'aggiunta. |
 | [create_layer(path, options)](#create_layer_path_options_9) | Crea il livello e lo apre per l'aggiunta. |
 | [create_layer(path, options)](#create_layer_path_options_10) | Crea il livello e lo apre per l'aggiunta. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Crea un layer e lo apre per aggiungere nuove feature. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Crea un layer e lo apre per aggiungere nuove feature. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Crea un livello e lo apre per aggiungere nuove funzionalità. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Crea un livello e lo apre per aggiungere nuove funzionalità. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_13) | Crea il livello e lo apre per l'aggiunta. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | Crea il livello e lo apre per l'aggiunta. |
-| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_15) | Crea un layer e lo apre per aggiungere nuove feature. |
-| [edit_layer(path, options)](#edit_layer_path_options_16) | Apre un layer per la modifica. |
-| [edit_layer(path, options)](#edit_layer_path_options_17) | Apre un layer per la modifica. |
+| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_15) | Crea un livello e lo apre per aggiungere nuove funzionalità. |
+| [edit_layer(path, options)](#edit_layer_path_options_16) | Apre un livello per la modifica. |
+| [edit_layer(path, options)](#edit_layer_path_options_17) | Apre un livello per la modifica. |
 | [open_dataset(path)](#open_dataset_path_18) | Apre il dataset. |
 | [open_dataset(path)](#open_dataset_path_19) | Apre il dataset. |
 | [open_dataset(path, options)](#open_dataset_path_options_20) | Apre il dataset. |
@@ -66,7 +66,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 
 **Returns**
 
@@ -88,7 +88,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 
 **Returns**
 
@@ -110,7 +110,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -133,7 +133,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -150,7 +150,7 @@ Crea un set di dati.
  create_layer() 
 ```
 
-Crea un layer e lo apre per aggiungere nuove feature.
+Crea un livello e lo apre per aggiungere nuove funzionalità.
 
 **Returns**
 
@@ -166,7 +166,7 @@ Crea un layer e lo apre per aggiungere nuove feature.
  create_layer(features_sequence) 
 ```
 
-Crea un layer dalla sequenza di feature e lo apre per aggiungere nuove feature.
+Crea un livello dalla sequenza di feature e lo apre per aggiungere nuove feature.
 
 **Parameters:**
 
@@ -194,7 +194,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 
 **Returns**
 
@@ -238,7 +238,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -278,7 +278,7 @@ Crea il livello e lo apre per l'aggiunta.
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Crea un layer e lo apre per aggiungere nuove feature.
+Crea un livello e lo apre per aggiungere nuove funzionalità.
 
 **Parameters:**
 
@@ -302,13 +302,13 @@ Crea un layer e lo apre per aggiungere nuove feature.
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Crea un layer e lo apre per aggiungere nuove feature.
+Crea un livello e lo apre per aggiungere nuove funzionalità.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale. |
 
@@ -332,7 +332,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale. |
 
 **Returns**
@@ -372,7 +372,7 @@ Crea il livello e lo apre per l'aggiunta.
  create_layer(spatial_reference_system) 
 ```
 
-Crea un layer e lo apre per aggiungere nuove feature.
+Crea un livello e lo apre per aggiungere nuove funzionalità.
 
 **Parameters:**
 
@@ -394,13 +394,13 @@ Crea un layer e lo apre per aggiungere nuove feature.
  edit_layer(path, options) 
 ```
 
-Apre un layer per la modifica.
+Apre un livello per la modifica.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -417,7 +417,7 @@ Apre un layer per la modifica.
  edit_layer(path, options) 
 ```
 
-Apre un layer per la modifica.
+Apre un livello per la modifica.
 
 **Parameters:**
 
@@ -446,7 +446,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 
 **Returns**
 
@@ -468,7 +468,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 
 **Returns**
 
@@ -490,7 +490,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -513,7 +513,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -536,7 +536,7 @@ Apre il layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 
 **Returns**
 
@@ -603,7 +603,7 @@ Apre un layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**

@@ -65,6 +65,6 @@ Crea una copia dell'oggetto.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | La copia delle opzioni. |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Il clone delle opzioni. |
 
 

@@ -18,11 +18,11 @@ url: /it/python-net/aspose.gis.rendering.symbolizers/rule/
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | Restituisce un valore che indica se questa regola è "else-rule". |
 | is_filter_rule | bool | r | Restituisce un valore che indica se questa regola è "filter-rule". |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Simbolizzatore da applicare alla feature. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Symbolizer da applicare alla feature. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Crea una nuova regola che applica un simbolizzatore alla feature ogni volta che non corrisponde a nessuna regola di filtro. |
+| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Crea una nuova regola che applica un symbolizer alla feature ogni volta che non corrisponde a nessuna regola di filtro. |
 
 
 ### Method: create_else_rule(symbolizer)  [static] {#create_else_rule_symbolizer_1}
@@ -32,13 +32,13 @@ url: /it/python-net/aspose.gis.rendering.symbolizers/rule/
  create_else_rule(symbolizer) 
 ```
 
-Crea una nuova regola che applica un simbolizzatore alla feature ogni volta che non corrisponde a nessuna regola di filtro.
+Crea una nuova regola che applica un symbolizer alla feature ogni volta che non corrisponde a nessuna regola di filtro.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Simbolizzatore da applicare. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Symbolizer da applicare. |
 
 **Returns**
 

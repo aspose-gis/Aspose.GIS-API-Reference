@@ -1,5 +1,5 @@
 ---
-title: "KmlIconResource Classe"
+title: "Classe KmlIconResource"
 type: docs
 weight: 50
 url: /it/python-net/aspose.gis.formats.kml.styles/kmliconresource/
@@ -20,7 +20,7 @@ url: /it/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| href | string | r/w | Specifica la posizione della risorsa come URL.<br/>            Il valore predefinito è <see langword="null" /> indica che href è nullo. |
+| href | string | r/w | Specifica la posizione della risorsa come URL.<br/>            Il valore predefinito è <see langword=\"null\" /> significa che href è nullo. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

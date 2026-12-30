@@ -1,5 +1,5 @@
 ---
-title: "Pen Classe"
+title: "Classe Pen"
 type: docs
 weight: 30
 url: /it/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -22,7 +22,7 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| motivo | int | r |  |
+| modello | int | r |  |
 | width | int | r |  |
 
 
@@ -49,6 +49,6 @@ Inizializza una nuova istanza della classe Pen
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | width | int |  |
-| motivo | int |  |
+| modello | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
 

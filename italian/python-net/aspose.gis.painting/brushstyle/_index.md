@@ -1,5 +1,5 @@
 ---
-title: "Enumerazione BrushStyle"
+title: "BrushStyle Enumerazione"
 type: docs
 weight: 210
 url: /it/python-net/aspose.gis.painting/brushstyle/

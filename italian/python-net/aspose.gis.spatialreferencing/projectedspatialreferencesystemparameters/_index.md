@@ -20,14 +20,14 @@ url: /it/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Ordine degli assi. Predefinito è [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
-| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Base geographic SRS (SRS a cui viene applicata la proiezione).<br/>            È NECESSARIO impostare questa proprietà a un valore diverso da <see langword=\"null\" /> per creare un SRS valido,<br/>            questa proprietà non ha alcun valore predefinito. |
+| axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Ordine degli assi. Il valore predefinito è [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
+| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | SRS geografico di base (SRS a cui viene applicata la proiezione).<br/>            È NECESSARIO impostare questa proprietà a un valore diverso da <see langword="null" /> per creare un SRS valido,<br/>            questa proprietà non ha alcun valore predefinito. |
 | linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unità da utilizzare in questo SRS. Il valore predefinito è [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| nome | string | r/w | Nome del SRS proiettato. Il valore predefinito è \"Unnamed\". |
-| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Identificatore del metodo di proiezione. Non esiste un valore predefinito, è possibile impostare questo parametro a un valore diverso da <see langword=\"null\" />,<br/>            se si desidera associare un identificatore alla proiezione. Se lo si fa, spetta a voi garantire che l'identificatore sia coerente con il nome del metodo di proiezione<br/>            (il nome del metodo di proiezione non cambierà quando impostate questa proprietà). |
-| projection_method_name | string | r/w | Nome del metodo di proiezione. Non esiste un valore predefinito e devi impostare questo parametro su un valore diverso da <see langword="null" />, poiché<br/>            un SRS proiettato senza nome di proiezione è inutile. |
-| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse che descrive la dimensione X (orizzontale). Per impostazione predefinita è l'asse con direzione est. |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse che descrive la dimensione Y (verticale). Per impostazione predefinita è l'asse con direzione nord. |
+| nome | string | r/w | Nome del SRS proiettato. Il valore predefinito è "Unnamed". |
+| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Identificatore del metodo di proiezione. Non esiste un valore predefinito, è possibile impostare questo parametro a un valore diverso da <see langword="null" />,<br/>            se si desidera associare un identificatore alla proiezione. Se lo si fa, spetta a voi garantire che l'identificatore sia coerente con il nome del metodo di proiezione<br/>            (il nome del metodo di proiezione non cambierà quando impostate questa proprietà). |
+| projection_method_name | string | r/w | Nome del metodo di proiezione. Non esiste un valore predefinito e È NECESSARIO impostare questo parametro a un valore diverso da <see langword="null" /> poiché<br/>            un SRS proiettato senza nome di proiezione è inutile. |
+| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse che descrive la dimensione X (orizzontale). Il valore predefinito è l'asse con direzione est. |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse che descrive la dimensione Y (verticale). Il valore predefinito è l'asse con direzione nord. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -58,7 +58,7 @@ Aggiunge un parametro di proiezione a questo SRS. Se un parametro con lo stesso 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | parameter_name | string | Nome del parametro di proiezione. |
-| value | double | Valore del parametro. L'unità del valore deve essere in [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            o [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) di [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
+| value | double | Valore del parametro. L'unità del valore dovrebbe essere in [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            o [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) di [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
 
 ### Method: get_projection_parameter(parameter_name) {#get_projection_parameter_parameter_name_2}
 

@@ -1,5 +1,5 @@
 ---
-title: "ToWgs84Entry Classe"
+title: "Classe ToWgs84Entry"
 type: docs
 weight: 110
 url: /it/python-net/aspose.gis.epsg/towgs84entry/
@@ -26,7 +26,7 @@ url: /it/python-net/aspose.gis.epsg/towgs84entry/
 | rx | float | r |  |
 | ry | float | r |  |
 | rz | float | r |  |
-| scala | float | r |  |
+| scale | float | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -61,7 +61,7 @@ Inizializza una nuova istanza della classe ToWgs84Entry
 | rx | float |  |
 | ry | float |  |
 | rz | float |  |
-| scala | float |  |
+| scale | float |  |
 
 **Returns**
 

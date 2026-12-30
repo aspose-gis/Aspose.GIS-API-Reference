@@ -44,7 +44,7 @@ Inizializza una nuova istanza della classe MifReader
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 ### Constructor: MifReader(path) {#MifReader_path_2}
 

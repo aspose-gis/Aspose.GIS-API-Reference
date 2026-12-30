@@ -23,6 +23,6 @@ Specifica il formato file dell'immagine.
 | ICON | Formato immagine Icon |
 | JPEG | Formato immagine Jpeg |
 | MEMORY_BMP | Formato immagine MemoryBmp |
-| PNG | Formato immagine PNG |
-| TIFF | Formato immagine TIFF |
-| WMF | Formato immagine WMF |
+| PNG | Formato immagine Png |
+| TIFF | Formato immagine Tiff |
+| WMF | Formato immagine Wmf |

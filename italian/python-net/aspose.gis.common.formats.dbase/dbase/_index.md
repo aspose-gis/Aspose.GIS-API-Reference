@@ -1,5 +1,5 @@
 ---
-title: "Classe DBase"
+title: "DBase Classe"
 type: docs
 weight: 10
 url: /it/python-net/aspose.gis.common.formats.dbase/dbase/
@@ -83,7 +83,7 @@ url: /it/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
@@ -198,7 +198,7 @@ url: /it/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 | codifica | System.Text.Encoding |  |
 
 **Returns**

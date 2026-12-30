@@ -22,7 +22,7 @@ url: /it/python-net/aspose.gis.common/singlestreampath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| posizione | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
@@ -64,7 +64,7 @@ Inizializza una nuova istanza della classe SingleStreamPath
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 **Returns**
 
@@ -102,7 +102,7 @@ Inizializza una nuova istanza della classe SingleStreamPath
 
 | Tipo | Descrizione |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}
@@ -162,7 +162,7 @@ Inizializza una nuova istanza della classe SingleStreamPath
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 **Returns**
 

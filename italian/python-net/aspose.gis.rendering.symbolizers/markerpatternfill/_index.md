@@ -23,12 +23,12 @@ url: /it/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica lo spostamento orizzontale per i marker in una linea orizzontale pari. |
-| horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'intervallo orizzontale tra i marker. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specifica il simbolizzatore del marker per il riempimento. |
+| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'offset orizzontale per i marcatori nella riga orizzontale pari. |
+| horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'intervallo orizzontale tra i marcatori. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specifica il simbolizzatore del marcatore per il riempimento. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Il [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) non disegna nulla e salta efficacemente il rendering di una geometria a cui è applicato. |
-| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica lo spostamento verticale per i marker in una linea verticale pari. |
-| vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'intervallo verticale tra i marker. |
+| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'offset verticale per i marcatori nella riga verticale pari. |
+| vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specifica l'intervallo verticale tra i marcatori. |
 
 
 ### Constructor: MarkerPatternFill() {#MarkerPatternFill__1}

@@ -18,7 +18,7 @@ url: /it/python-net/aspose.gis.rendering.labelings/nulllabeling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Ottiene un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Ottiene un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Restituisce un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Restituisce un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 
 

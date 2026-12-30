@@ -1,5 +1,5 @@
 ---
-title: "Projection Classe"
+title: "Classe Projection"
 type: docs
 weight: 170
 url: /it/python-net/aspose.gis.spatialreferencing/projection/
@@ -23,13 +23,13 @@ url: /it/python-net/aspose.gis.spatialreferencing/projection/
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identificatore di questo oggetto identificabile. |
 | linear_parameters_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Unità utilizzata per i parametri lineari. |
 | nome | string | r | Nome di questo oggetto. |
-| parameters_names | System.Collections.Generic.IList<string> | r | Ottiene una collezione enumerabile dei nomi dei parametri forniti a questa proiezione |
+| parameters_names | System.Collections.Generic.IList<string> | r | Restituisce una collezione enumerabile dei nomi dei parametri forniti a questa proiezione |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [get_parameter_value(name, type)](#get_parameter_value_name_type_1) | Ottiene il parametro con il nome specificato di questa proiezione. |
-| [is_equivalent(other)](#is_equivalent_other_2) | Determina se due proiezioni sono equivalenti. Le proiezioni equivalenti mappano (longitude, latitude) a (x, y) nello stesso modo.<br/>             |
-| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Ottiene il parametro con il nome specificato di questa proiezione. Se non esiste tale parametro - restituisce <see langword="null" />. |
+| [get_parameter_value(name, type)](#get_parameter_value_name_type_1) | Restituisce il parametro con il nome specificato di questa proiezione. |
+| [is_equivalent(other)](#is_equivalent_other_2) | Determina se due proiezioni sono equivalenti. Le proiezioni equivalenti mappano (longitude, latitude) su (x, y) nel<br/>            stesso modo. |
+| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Restituisce il parametro con il nome specificato di questa proiezione. Se non esiste tale parametro - restituisce <see langword="null" />. |
 
 
 ### Method: get_parameter_value(name, type) {#get_parameter_value_name_type_1}
@@ -39,7 +39,7 @@ url: /it/python-net/aspose.gis.spatialreferencing/projection/
  get_parameter_value(name, type) 
 ```
 
-Ottiene il parametro con il nome specificato di questa proiezione.
+Restituisce il parametro con il nome specificato di questa proiezione.
 
 **Parameters:**
 

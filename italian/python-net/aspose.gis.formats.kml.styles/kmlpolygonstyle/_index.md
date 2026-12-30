@@ -1,5 +1,5 @@
 ---
-title: "KmlPolygonStyle Classe"
+title: "Classe KmlPolygonStyle"
 type: docs
 weight: 110
 url: /it/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
@@ -22,10 +22,10 @@ url: /it/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| colore | System.Drawing.Color | r/w | Specifica il colore dell'elemento grafico. Valore predefinito . |
+| color | System.Drawing.Color | r/w | Specifica il colore dell'elemento grafico. Valore predefinito . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specifica la modalità colore dell'elemento grafico. Valore predefinito: normal. |
-| fill | bool | r/w | Specifica se riempire il poligono. Il valore predefinito è <see langword="true" />. |
-| outline | bool | r/w | Specifica se tracciare il contorno del poligono. Il valore predefinito è <see langword="true" />. |
+| fill | bool | r/w | Specifica se riempire il poligono. Il valore predefinito è <see langword=\"true\" />. |
+| outline | bool | r/w | Specifica se tracciare il contorno del poligono. Il valore predefinito è <see langword=\"true\" />. |
 
 
 ### Constructor: KmlPolygonStyle() {#KmlPolygonStyle__1}

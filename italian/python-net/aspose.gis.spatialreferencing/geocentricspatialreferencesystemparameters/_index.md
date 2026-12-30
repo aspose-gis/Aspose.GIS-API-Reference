@@ -1,5 +1,5 @@
 ---
-title: "Classe GeocentricSpatialReferenceSystemParameters"
+title: "GeocentricSpatialReferenceSystemParameters Classe"
 type: docs
 weight: 60
 url: /it/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/
@@ -26,8 +26,8 @@ url: /it/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesyst
 | nome | string | r/w | Nome del SRS geocentrico. Predefinito è "Unnamed". |
 | prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Meridiano primario di questo SRS. Predefinito è [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
 | x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse del SRS geocentrico che descrive la dimensione 'X' (asse che punta al meridiano primario). |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse del SRS geocentrico che descrive la dimensione 'Y' (asse che punta a sinistra o a destra dell'asse X sul piano equatoriale).<br/>            Predefinito è l'asse con direzione [AxisDirection.EAST](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
-| z_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse del SRS geocentrico che descrive la dimensione 'Z' (asse che punta al polo nord o sud).<br/>            Predefinito è l'asse con direzione [AxisDirection.NORTH](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse del SRS geocentrico che descrive la dimensione 'Y' (asse che punta a sinistra o a destra dell'asse X sul piano equatoriale).<br/> Predefinito è l'asse con direzione [AxisDirection.EAST](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
+| z_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse del SRS geocentrico che descrive la dimensione 'Z' (asse che punta al polo nord o sud).<br/> Predefinito è l'asse con direzione [AxisDirection.NORTH](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
 
 
 ### Constructor: GeocentricSpatialReferenceSystemParameters() {#GeocentricSpatialReferenceSystemParameters__1}

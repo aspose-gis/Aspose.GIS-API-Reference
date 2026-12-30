@@ -1,5 +1,5 @@
 ---
-title: "Region Classe"
+title: "Classe Region"
 type: docs
 weight: 120
 url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | pennello | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
-| center | Nullable<Coordinate> | r/w |  |
+| centro | Nullable<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | poligoni | System.Collections.Generic.List<Polygon> | r/w |  |

@@ -15,7 +15,7 @@ url: /it/python-net/aspose.gis.geotools.layersmap/
 | [MapLayerOptions](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions/) | Opzioni del layer vettoriale per creare mappe usando [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
 | [MapOptions](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) | Opzioni della mappa per creare mappe usando [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
 | [MapRasterOptions](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions/) | Opzioni del layer raster per creare mappe usando [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
-| [MapTilesOptions](/psd/python-net/aspose.gis.geotools.layersmap/maptilesoptions/) | Opzioni delle tile per creare mappe usando [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
+| [MapTilesOptions](/psd/python-net/aspose.gis.geotools.layersmap/maptilesoptions/) | Opzioni delle tessere per creare mappe usando [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) |
 ## **Enumerations**
 | **Enumerazione** | **Descrizione** |
 | :- | :- |

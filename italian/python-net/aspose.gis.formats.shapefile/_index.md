@@ -12,4 +12,4 @@ url: /it/python-net/aspose.gis.formats.shapefile/
 | **Classe** | **Descrizione** |
 | :- | :- |
 | [ShapefileDriver](/psd/python-net/aspose.gis.formats.shapefile/shapefiledriver/) | Un driver per il formato Shapefile. |
-| [ShapefileOptions](/psd/python-net/aspose.gis.formats.shapefile/shapefileoptions/) | Opzioni specifiche del driver per il formato Shapefile.<br/>            Al momento, il driver non fornisce opzioni personalizzabili. |
+| [ShapefileOptions](/psd/python-net/aspose.gis.formats.shapefile/shapefileoptions/) | Opzioni specifiche del driver per il formato Shapefile.<br/>            Al momento, il driver non offre opzioni personalizzabili. |

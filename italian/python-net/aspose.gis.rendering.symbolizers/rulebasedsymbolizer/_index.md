@@ -27,7 +27,7 @@ url: /it/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 | **Name** | **Descrizione** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Aggiunge una regola. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Aggiunge un simbolizzatore che verrà applicato alle feature che non corrispondono a nessuna regola di filtraggio. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Aggiunge un simbolizzatore che sarà applicato alle feature che non corrispondono a nessuna regola di filtraggio. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -61,7 +61,7 @@ Aggiunge una regola.
  add_else_rule(symbolizer) 
 ```
 
-Aggiunge un simbolizzatore che verrà applicato alle feature che non corrispondono a nessuna regola di filtraggio.
+Aggiunge un simbolizzatore che sarà applicato alle feature che non corrispondono a nessuna regola di filtraggio.
 
 **Parameters:**
 

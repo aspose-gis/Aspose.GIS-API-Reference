@@ -16,19 +16,19 @@ url: /it/python-net/aspose.gis/abstractpath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| posizione | string | r | Restituisce una rappresentazione stringa della posizione di questo <c>AbstractPath</c>. |
+| location | string | r | Restituisce una rappresentazione stringa della posizione di questo <c>AbstractPath</c>. |
 | separator | char | r | Ottiene un carattere separatore usato per separare i livelli di directory della stringa [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
 | [combine(location)](#combine_location_1) | Combina questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) con i componenti di percorso specificati. |
 | delete() | Elimina un file a cui punta questo percorso. |
-| [from_local_path(path)](#from_local_path_path_2) | Crea un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) che rappresenta una posizione sul filesystem locale. |
+| [from_local_path(path)](#from_local_path_path_2) | Crea un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) che rappresenta una posizione nel file system locale. |
 | [from_stream(stream)](#from_stream_stream_3) | Crea un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) da uno stream. |
 | [get_extension()](#get_extension__4) | Restituisce l'estensione di questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 | [get_file_name()](#get_file_name__5) | Restituisce il nome file e l'estensione di questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 | [get_file_name_without_extension()](#get_file_name_without_extension__6) | Restituisce il nome file di questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) senza l'estensione. |
-| [is_file()](#is_file__7) | Restituisce un valore che indica se questo percorso punta a un file esistente che può essere aperto in lettura. |
+| [is_file()](#is_file__7) | Ottiene un valore che indica se questo percorso punta a un file esistente che può essere aperto in lettura. |
 | [list_directory()](#list_directory__8) | Restituisce i percorsi situati all'interno di questo <c>AbstractPath</c>, se è una directory. |
 | [open(access)](#open_access_9) | Apre questo <c>AbstractPath</c> come file. |
 | [with_extension(new_extension)](#with_extension_new_extension_10) | Restituisce un nuovo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) con l'estensione del file modificata al valore specificato. |
@@ -47,7 +47,7 @@ Combina questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) con i co
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| location | string | Una componente di percorso da aggiungere a questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
+| location | string | Un componente di percorso da aggiungere a questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 
 **Returns**
 
@@ -63,19 +63,19 @@ Combina questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) con i co
  from_local_path(path) 
 ```
 
-Crea un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) che rappresenta una posizione sul filesystem locale.
+Crea un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) che rappresenta una posizione nel file system locale.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Un percorso sul filesystem locale, ad esempio <c>"C:\\file.shp"</c> o <c>"D:\\directory\\"</c>. |
+| percorso | string | Un percorso nel file system locale, come <c>"C:\\file.shp"</c> o <c>"D:\\directory\\"</c>. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) che rappresenta la posizione definita dal <paramref name="path" />. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Un [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) che rappresenta la posizione definita dal <paramref name=\"path\" />. |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -113,7 +113,7 @@ Restituisce l'estensione di questo [AbstractPath](/psd/python-net/aspose.gis/abs
 
 | Tipo | Descrizione |
 | :- | :- |
-| string | L'estensione di questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (incluso il punto ".") o<br/>            una stringa vuota se il [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) non ha estensione. |
+| string | L'estensione di questo [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (incluso il punto ".") o<br/>            una stringa vuota se l'[AbstractPath](/psd/python-net/aspose.gis/abstractpath/) non ha estensione. |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -129,7 +129,7 @@ Restituisce il nome file e l'estensione di questo [AbstractPath](/psd/python-net
 
 | Tipo | Descrizione |
 | :- | :- |
-| string | I caratteri dopo l'ultimo carattere [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) nella [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). Se il<br/>            ultimo carattere è il carattere [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/), viene restituita una stringa vuota. Se non ci sono<br/>            caratteri [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) nella [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/), viene restituita la stessa [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
+| string | I caratteri dopo l'ultimo carattere [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) nel [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). Se l'ultimo carattere è il carattere [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/), viene restituita una stringa vuota. Se non ci sono caratteri [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) nel [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/), viene restituito lo stesso [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -155,13 +155,13 @@ Restituisce il nome file di questo [AbstractPath](/psd/python-net/aspose.gis/abs
  is_file() 
 ```
 
-Restituisce un valore che indica se questo percorso punta a un file esistente che può essere aperto in lettura.
+Ottiene un valore che indica se questo percorso punta a un file esistente che può essere aperto in lettura.
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | <see langword="true" /> se la posizione punta a un file; <see langword="false" /> altrimenti. |
+| bool | <see langword=\"true\" /> se la posizione punta a un file; <see langword=\"false\" /> altrimenti. |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -199,7 +199,7 @@ Apre questo <c>AbstractPath</c> come file.
 
 | Tipo | Descrizione |
 | :- | :- |
-| _io.BufferedRandom | Un flusso aperto con il FileAccess specificato. |
+| _io.BufferedRandom | Uno stream aperto con il FileAccess specificato. |
 
 
 ### Method: with_extension(new_extension) {#with_extension_new_extension_10}

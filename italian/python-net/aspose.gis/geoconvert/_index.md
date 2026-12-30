@@ -1,5 +1,5 @@
 ---
-title: "Classe GeoConvert"
+title: "GeoConvert Classe"
 type: docs
 weight: 1140
 url: /it/python-net/aspose.gis/geoconvert/
@@ -19,7 +19,7 @@ url: /it/python-net/aspose.gis/geoconvert/
 | [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | Restituisce la posizione calcolata come stringa nel formato specificato. |
 | [as_point_text(point, format)](#as_point_text_point_format_2) | Restituisce la posizione calcolata come stringa nel formato specificato. |
 | [parse_point_text(text)](#parse_point_text_text_3) | Converte la stringa che contiene le coordinate in un oggetto IPoint. |
-| [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | Converte la stringa che contiene le coordinate in un oggetto IPoint. Un valore di ritorno indica se la conversione è riuscita o meno. |
+| [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | Converte la stringa che contiene le coordinate in un oggetto IPoint. Un valore di ritorno indica se la conversione è riuscita o è fallita. |
 
 
 ### Method: as_point_text(latitude, longitude, format)  [static] {#as_point_text_latitude_longitude_format_1}
@@ -98,14 +98,14 @@ Converte la stringa che contiene le coordinate in un oggetto IPoint.
  try_parse_point_text(text, point) 
 ```
 
-Converte la stringa che contiene le coordinate in un oggetto IPoint. Un valore di ritorno indica se la conversione è riuscita o meno.
+Converte la stringa che contiene le coordinate in un oggetto IPoint. Un valore di ritorno indica se la conversione è riuscita o è fallita.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | text | string | Una stringa che contiene le coordinate da convertire.<br/>            La stringa deve contenere sia la latitudine che la longitudine.<br/>            Le coordinate devono essere separate da spazi, da una virgola o da un punto e virgola. |
-| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Al termine di questo metodo, contiene l'oggetto IPoint con le coordinate analizzate, se la conversione è riuscita, oppure null se la conversione è fallita. |
+| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Quando questo metodo termina, contiene l'oggetto IPoint con le coordinate analizzate, se la conversione è riuscita, oppure null se la conversione è fallita. |
 
 **Returns**
 

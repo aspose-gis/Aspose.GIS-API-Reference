@@ -37,7 +37,7 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 | codifica | System.Text.Encoding |  |
 | colonne | System.Collections.Generic.IReadOnlyList<Column> |  |
 
@@ -85,7 +85,7 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 | codifica | System.Text.Encoding |  |
 | colonne | System.Collections.Generic.IReadOnlyList<Column> |  |
 

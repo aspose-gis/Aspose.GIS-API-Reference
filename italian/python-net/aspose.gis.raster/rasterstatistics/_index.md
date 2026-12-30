@@ -17,9 +17,9 @@ url: /it/python-net/aspose.gis.raster/rasterstatistics/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | conteggio | Nullable<double> | r | Numero di celle o pixel conteggiati per le statistiche di riepilogo. |
-| max | Nullable<double> | r | Valore massimo delle celle o dei valori dei pixel conteggiati. |
-| media | Nullable<double> | r | Media aritmetica di tutte le celle o i valori dei pixel conteggiati. |
-| min | Nullable<double> | r | Valore minimo delle celle o dei valori dei pixel conteggiati. |
-| somma | Nullable<double> | r | Somma di tutte le celle o i valori dei pixel conteggiati. |
+| max | Nullable<double> | r | Valore massimo delle celle o dei valori pixel conteggiati. |
+| media | Nullable<double> | r | Media aritmetica di tutte le celle o i valori pixel conteggiati. |
+| min | Nullable<double> | r | Valore minimo delle celle o dei valori pixel conteggiati. |
+| somma | Nullable<double> | r | Somma di tutte le celle contate o dei valori dei pixel. |
 
 

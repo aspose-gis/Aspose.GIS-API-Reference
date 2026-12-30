@@ -23,10 +23,10 @@ url: /it/python-net/aspose.gis.common.formats.wkb/wkbtype/
 | LINE_STRING |  |
 | MULTI_CURVE |  |
 | MULTI_LINE_STRING |  |
-| MULTI_POINT |  |
+| MULTI_PUNTO |  |
 | MULTI_POLYGON |  |
 | MULTI_SURFACE |  |
-| POINT |  |
+| PUNTO |  |
 | POLYGON |  |
 | POLYHEDRAL_SURFACE |  |
 | TIN |  |

@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis.painting/paintenginestate/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| font | System.Drawing.Font | r/w |  |
+| carattere | System.Drawing.Font | r/w |  |
 | is_brush_dirty | bool | r |  |
 | is_dirty | bool | r |  |
 | is_font_dirty | bool | r |  |

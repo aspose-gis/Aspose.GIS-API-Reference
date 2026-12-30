@@ -16,17 +16,17 @@ url: /it/python-net/aspose.gis/basefeatureattributecollection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| count | int | r | Restituisce il numero di attributi in un [Feature](/psd/python-net/aspose.gis/feature/). |
-| is_locked | bool | r | Restituisce un valore che indica se questa raccolta di attributi è bloccata. |
+| count | int | r | Ottiene il numero di attributi in un [Feature](/psd/python-net/aspose.gis/feature/). |
+| is_locked | bool | r | Ottiene un valore che indica se questa collezione di attributi è bloccata. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [add(attribute)](#add_attribute_1) | Aggiunge un attributo alla raccolta. |
-| [contains(name)](#contains_name_2) | Determina se la raccolta di attributi contiene un attributo con il nome specificato. |
+| [add(attribute)](#add_attribute_1) | Aggiunge un attributo alla collezione. |
+| [contains(name)](#contains_name_2) | Determina se la collezione di attributi contiene un attributo con il nome specificato. |
 | [index_of(name)](#index_of_name_3) | Cerca l'attributo e restituisce il suo indice a base zero. |
-| lock() | Blocca questa raccolta di attributi per impedire ulteriori modifiche. |
-| [remove(index)](#remove_index_4) | Rimuove l'attributo dalla raccolta. |
-| [remove(name)](#remove_name_5) | Rimuove l'attributo dalla raccolta. |
+| lock() | Blocca questa collezione di attributi per impedire ulteriori modifiche. |
+| [remove(index)](#remove_index_4) | Rimuove l'attributo dalla collezione. |
+| [remove(name)](#remove_name_5) | Rimuove l'attributo dalla collezione. |
 
 
 ### Method: add(attribute) {#add_attribute_1}
@@ -36,7 +36,7 @@ url: /it/python-net/aspose.gis/basefeatureattributecollection/
  add(attribute) 
 ```
 
-Aggiunge un attributo alla raccolta.
+Aggiunge un attributo alla collezione.
 
 **Parameters:**
 
@@ -51,7 +51,7 @@ Aggiunge un attributo alla raccolta.
  contains(name) 
 ```
 
-Determina se la raccolta di attributi contiene un attributo con il nome specificato.
+Determina se la collezione di attributi contiene un attributo con il nome specificato.
 
 **Parameters:**
 
@@ -63,7 +63,7 @@ Determina se la raccolta di attributi contiene un attributo con il nome specific
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | <see langword="true" /> se la raccolta di attributi contiene un attributo con il nome specificato; altrimenti, <see langword="false" />. |
+| bool | <see langword=\"true\" /> se la collezione di attributi contiene un attributo con il nome specificato; altrimenti, <see langword=\"false\" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}
@@ -85,7 +85,7 @@ Cerca l'attributo e restituisce il suo indice a base zero.
 
 | Tipo | Descrizione |
 | :- | :- |
-| int | L'indice a base zero dell'attributo nella raccolta, se trovato; altrimenti, –1. |
+| int | L'indice a base zero dell'attributo nella collezione, se trovato; altrimenti, –1. |
 
 
 ### Method: remove(index) {#remove_index_4}
@@ -95,7 +95,7 @@ Cerca l'attributo e restituisce il suo indice a base zero.
  remove(index) 
 ```
 
-Rimuove l'attributo dalla raccolta.
+Rimuove l'attributo dalla collezione.
 
 **Parameters:**
 
@@ -110,7 +110,7 @@ Rimuove l'attributo dalla raccolta.
  remove(name) 
 ```
 
-Rimuove l'attributo dalla raccolta.
+Rimuove l'attributo dalla collezione.
 
 **Parameters:**
 

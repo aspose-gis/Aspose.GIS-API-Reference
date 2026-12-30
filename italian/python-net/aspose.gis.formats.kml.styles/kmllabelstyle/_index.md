@@ -22,9 +22,9 @@ url: /it/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| colore | System.Drawing.Color | r/w | Specifica il colore dell'elemento grafico. Valore predefinito . |
+| color | System.Drawing.Color | r/w | Specifica il colore dell'elemento grafico. Valore predefinito . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specifica la modalità colore dell'elemento grafico. Valore predefinito: normal. |
-| scala | double | r/w | Specifica un fattore di scala da applicare all'etichetta. Il valore predefinito è '1'. |
+| scale | double | r/w | Specifica un fattore di scala da applicare all'etichetta. Il valore predefinito è '1'. |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

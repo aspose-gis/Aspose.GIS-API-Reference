@@ -16,7 +16,7 @@ Modalità di altitudine per le geometrie KML.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| ABSOLUTE | Interpreta l'altitudine come valore in metri sopra il livello del mare. |
-| CLAMP_TO_GROUND | Per una fotocamera, questa impostazione posiziona anche la fotocamera relativeToGround, <br/>            poiché posizionare la fotocamera esattamente all'altezza del terreno significherebbe che <br/>            l'occhio intersecherebbe il terreno (e la visuale sarebbe bloccata). |
-| NESSUNO | Senza modalità di altitudine. |
-| RELATIVE_TO_GROUND | Interpreta l'altitudine come valore in metri sopra il terreno. |
+| ABSOLUTE | Interpreta l'altitudine come un valore in metri sul livello del mare. |
+| CLAMP_TO_GROUND | Per una camera, questa impostazione posiziona anche la camera relativeToGround, <br/>            poiché posizionare la camera esattamente all'altezza del terreno significherebbe che <br/>            l'occhio intersecherebbe il terreno (e la visuale sarebbe bloccata). |
+| NESSUNO | Senza modalità altitudine. |
+| RELATIVE_TO_GROUND | Interpreta l'altitudine come un valore in metri sopra il terreno. |

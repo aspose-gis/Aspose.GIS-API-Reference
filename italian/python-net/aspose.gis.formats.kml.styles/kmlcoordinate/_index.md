@@ -1,5 +1,5 @@
 ---
-title: "KmlCoordinate Classe"
+title: "Classe KmlCoordinate"
 type: docs
 weight: 30
 url: /it/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
@@ -20,9 +20,9 @@ url: /it/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| x | double | r/w | Il componente X di un punto. Il valore predefinito è 0,5. |
+| x | double | r/w | Il componente X di un punto. Il valore predefinito è 0.5. |
 | x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Unità in cui è specificato il valore X. Il valore predefinito è [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
-| y | double | r/w | Il componente Y di un punto. Il valore predefinito è 0,5. |
+| y | double | r/w | Il componente Y di un punto. Il valore predefinito è 0.5. |
 | y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Unità in cui è specificato il valore Y. Il valore predefinito è [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
 
 

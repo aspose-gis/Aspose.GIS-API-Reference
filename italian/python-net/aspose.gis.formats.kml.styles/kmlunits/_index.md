@@ -1,11 +1,11 @@
 ---
-title: "KmlUnits Enumerazione"
+title: "Enumerazione KmlUnits"
 type: docs
 weight: 160
 url: /it/python-net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 
-Specifica le unità di un sistema di coordinate immagine.
+Specifica le unità per un sistema di coordinate immagine.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 

@@ -1,5 +1,5 @@
 ---
-title: "RoundedRectangle Classe"
+title: "Classe RoundedRectangle"
 type: docs
 weight: 130
 url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedrectangle/
@@ -27,8 +27,8 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | penna | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| x_radius | double | r/w |  |
-| y_radius | double | r/w |  |
+| x_raggio | double | r/w |  |
+| y_raggio | double | r/w |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |

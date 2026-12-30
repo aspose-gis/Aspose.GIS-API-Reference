@@ -16,7 +16,7 @@ url: /it/python-net/aspose.gis.raster/
 | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues/) | Fornisce l'accesso ai valori delle bande raster. |
 | [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) | Contiene dati su una banda raster. |
 | [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) | Descrive le dimensioni, la scala e la rotazione di una cella raster su una mappa. |
-| [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) | Questa classe descrive il contesto di valore quando legge una banda raster. |
+| [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) | Questa classe descrive il contesto del valore quando legge una banda raster. |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Rappresenta un layer raster. |
 | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) | Blocco di celle raster. |
 | [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | Le statistiche per qualsiasi layer raster. |

@@ -16,7 +16,7 @@ url: /it/python-net/aspose.gis.common/abstractpathinternal/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| posizione | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
@@ -43,7 +43,7 @@ url: /it/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 **Returns**
 
@@ -81,7 +81,7 @@ url: /it/python-net/aspose.gis.common/abstractpathinternal/
 
 | Tipo | Descrizione |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}
@@ -141,7 +141,7 @@ url: /it/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 **Returns**
 

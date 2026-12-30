@@ -1,5 +1,5 @@
 ---
-title: "GraphicalObjectType Enumerazione"
+title: "Enumerazione GraphicalObjectType"
 type: docs
 weight: 150
 url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/
@@ -17,14 +17,14 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 | **Nome membro** | **Descrizione** |
 | :- | :- |
 | ARC |  |
-| ELLIPSE |  |
-| GRAPHICAL_COLLECTION |  |
-| LINE |  |
-| MULTI_POINT |  |
+| ELLISSE |  |
+| COLLEZIONE_GRAFICA |  |
+| LINEA |  |
+| MULTI_PUNTO |  |
 | NESSUNO |  |
-| POINT |  |
-| POLYLINE |  |
-| RECTANGLE |  |
-| REGION |  |
-| ROUNDED_RECTANGLE |  |
-| TEXT |  |
+| PUNTO |  |
+| POLILINEA |  |
+| RETTANGOLO |  |
+| REGIONE |  |
+| RETTANGOLO_ARROTONDATO |  |
+| TESTO |  |

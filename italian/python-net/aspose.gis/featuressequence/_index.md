@@ -17,15 +17,15 @@ url: /it/python-net/aspose.gis/featuressequence/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Ottiene la collezione di attributi personalizzati per le feature in questo [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Restituisce il sistema di riferimento spaziale di questa sequenza di feature. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Ottiene il sistema di riferimento spaziale di questa sequenza di feature. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [get_extent()](#get_extent__1) | Restituisce l'estensione spaziale di questo layer. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Salva la sequenza di feature nel layer. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Salva la sequenza di feature nel layer. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Salva la sequenza di feature nel layer. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Salva la sequenza di feature nel layer. |
+| [get_extent()](#get_extent__1) | Ottiene l'estensione spaziale di questo livello. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Salva la sequenza di feature nel livello. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Salva la sequenza di feature nel livello. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Salva la sequenza di feature nel livello. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | Salva la sequenza di feature nel livello. |
 | [split_to()](#split_to__6) | Dividi le feature per tipo di geometria. |
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Seleziona le feature con valore dell'attributo uguale al valore fornito. |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Seleziona le feature con valore dell'attributo maggiore del valore fornito. |
@@ -33,12 +33,12 @@ url: /it/python-net/aspose.gis/featuressequence/
 | [where_intersects(extent)](#where_intersects_extent_10) | Filtra le feature in base all'estensione. |
 | [where_intersects(geometry)](#where_intersects_geometry_11) | Filtra le feature in base alla geometria fornita. |
 | [where_intersects(sequence)](#where_intersects_sequence_12) | Filtra le feature in base all'unione di tutte le geometrie nella sequenza di altre feature. |
-| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Seleziona le feature il cui valore dell'attributo non è uguale al valore fornito. |
-| [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Seleziona le feature il cui attributo non è uguale a null. |
-| [where_null(attribute_name)](#where_null_attribute_name_15) | Seleziona le feature il cui attributo è uguale a null. |
-| [where_set(attribute_name)](#where_set_attribute_name_16) | Seleziona le feature con attributo impostato. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Seleziona le feature il cui valore dell'attributo è inferiore al valore fornito. |
-| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Seleziona le feature il cui valore dell'attributo è inferiore o uguale al valore fornito. |
+| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Seleziona le feature con valore dell'attributo diverso dal valore fornito. |
+| [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Seleziona le feature con attributo diverso da null. |
+| [where_null(attribute_name)](#where_null_attribute_name_15) | Seleziona le feature con attributo uguale a null. |
+| [where_set(attribute_name)](#where_set_attribute_name_16) | Seleziona le feature con l'attributo impostato. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Seleziona le feature con valore dell'attributo inferiore al valore fornito. |
+| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Seleziona le feature con valore dell'attributo inferiore o uguale al valore fornito. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_19) | Seleziona le feature dove l'attributo specificato non è impostato. |
 
 
@@ -49,7 +49,7 @@ url: /it/python-net/aspose.gis/featuressequence/
  get_extent() 
 ```
 
-Restituisce l'estensione spaziale di questo layer.
+Ottiene l'estensione spaziale di questo livello.
 
 **Returns**
 
@@ -65,14 +65,14 @@ Restituisce l'estensione spaziale di questo layer.
  save_to(destination_path, destination_driver) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | string | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | string | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_3}
 
@@ -81,14 +81,14 @@ Salva la sequenza di feature nel layer.
  save_to(destination_path, destination_driver) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 
 ### Method: save_to(destination_path, destination_driver, options) {#save_to_destination_path_destination_driver_options_4}
 
@@ -97,14 +97,14 @@ Salva la sequenza di feature nel layer.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | string | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | string | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 | options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Opzioni per la procedura di salvataggio. |
 
 ### Method: save_to(destination_path, destination_driver, options) {#save_to_destination_path_destination_driver_options_5}
@@ -114,14 +114,14 @@ Salva la sequenza di feature nel layer.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 | options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Opzioni per la procedura di salvataggio. |
 
 ### Method: split_to() {#split_to__6}
@@ -137,7 +137,7 @@ Dividi le feature per tipo di geometria.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Livelli con lo stesso tipo di geometria. |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Layer con lo stesso tipo di geometria. |
 
 
 ### Method: where_equal(attribute_name, value) {#where_equal_attribute_name_value_7}
@@ -154,13 +154,13 @@ Seleziona le feature con valore dell'attributo uguale al valore fornito.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo uguale al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo uguale al valore fornito. |
 
 
 ### Method: where_greater(attribute_name, value) {#where_greater_attribute_name_value_8}
@@ -177,13 +177,13 @@ Seleziona le feature con valore dell'attributo maggiore del valore fornito.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo maggiore del valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo maggiore del valore fornito. |
 
 
 ### Method: where_greater_or_equal(attribute_name, value) {#where_greater_or_equal_attribute_name_value_9}
@@ -200,13 +200,13 @@ Seleziona le feature con valore dell'attributo maggiore o uguale al valore forni
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo maggiore o uguale al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo maggiore o uguale al valore fornito. |
 
 
 ### Method: where_intersects(extent) {#where_intersects_extent_10}
@@ -222,13 +222,13 @@ Filtra le feature in base all'estensione.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filtra l'estensione. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Estensione del filtro. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Features che si intersecano con la geometria fornita. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che intersecano la geometria fornita. |
 
 
 ### Method: where_intersects(geometry) {#where_intersects_geometry_11}
@@ -244,13 +244,13 @@ Filtra le feature in base alla geometria fornita.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filtra la geometria. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometria del filtro. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Features che si intersecano con la geometria fornita. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che intersecano la geometria fornita. |
 
 
 ### Method: where_intersects(sequence) {#where_intersects_sequence_12}
@@ -272,7 +272,7 @@ Filtra le feature in base all'unione di tutte le geometrie nella sequenza di alt
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che si intersecano con l'unione di tutte le geometrie nella sequenza di altre feature. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che intersecano l'unione di tutte le geometrie nella sequenza di altre feature. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -282,14 +282,14 @@ Filtra le feature in base all'unione di tutte le geometrie nella sequenza di alt
  where_not_equal(attribute_name, value) 
 ```
 
-Seleziona le feature il cui valore dell'attributo non è uguale al valore fornito.
+Seleziona le feature con valore dell'attributo diverso dal valore fornito.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
@@ -305,7 +305,7 @@ Seleziona le feature il cui valore dell'attributo non è uguale al valore fornit
  where_not_null(attribute_name) 
 ```
 
-Seleziona le feature il cui attributo non è uguale a null.
+Seleziona le feature con attributo diverso da null.
 
 **Parameters:**
 
@@ -317,7 +317,7 @@ Seleziona le feature il cui attributo non è uguale a null.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo diverso da null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo diverso da null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_15}
@@ -327,7 +327,7 @@ Seleziona le feature il cui attributo non è uguale a null.
  where_null(attribute_name) 
 ```
 
-Seleziona le feature il cui attributo è uguale a null.
+Seleziona le feature con attributo uguale a null.
 
 **Parameters:**
 
@@ -339,7 +339,7 @@ Seleziona le feature il cui attributo è uguale a null.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo uguale a null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo uguale a null. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_16}
@@ -349,7 +349,7 @@ Seleziona le feature il cui attributo è uguale a null.
  where_set(attribute_name) 
 ```
 
-Seleziona le feature con attributo impostato.
+Seleziona le feature con l'attributo impostato.
 
 **Parameters:**
 
@@ -361,7 +361,7 @@ Seleziona le feature con attributo impostato.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo impostato. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo impostato. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_17}
@@ -371,20 +371,20 @@ Seleziona le feature con attributo impostato.
  where_smaller(attribute_name, value) 
 ```
 
-Seleziona le feature il cui valore dell'attributo è inferiore al valore fornito.
+Seleziona le feature con valore dell'attributo inferiore al valore fornito.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo inferiore al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo inferiore al valore fornito. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_18}
@@ -394,20 +394,20 @@ Seleziona le feature il cui valore dell'attributo è inferiore al valore fornito
  where_smaller_or_equal(attribute_name, value) 
 ```
 
-Seleziona le feature il cui valore dell'attributo è inferiore o uguale al valore fornito.
+Seleziona le feature con valore dell'attributo inferiore o uguale al valore fornito.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo inferiore o uguale al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo inferiore o uguale al valore fornito. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_19}
@@ -429,6 +429,6 @@ Seleziona le feature dove l'attributo specificato non è impostato.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo non impostato. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo non impostato. |
 
 

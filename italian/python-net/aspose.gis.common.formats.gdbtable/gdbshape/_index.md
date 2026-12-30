@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbShape"
+title: "GdbShape Classe"
 type: docs
 weight: 110
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbshape/

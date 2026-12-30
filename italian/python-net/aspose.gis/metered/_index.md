@@ -1,5 +1,5 @@
 ---
-title: "Metered Classe"
+title: "Classe Metered"
 type: docs
 weight: 2640
 url: /it/python-net/aspose.gis/metered/
@@ -35,7 +35,7 @@ Ottiene il credito di consumo
 
 | Tipo | Descrizione |
 | :- | :- |
-| decimale | quantità di consumo |
+| decimal | quantità di consumo |
 
 
 ### Method: get_consumption_quantity()  [static] {#get_consumption_quantity__2}
@@ -51,7 +51,7 @@ Ottiene la dimensione del file di consumo
 
 | Tipo | Descrizione |
 | :- | :- |
-| decimale | quantità di consumo |
+| decimal | quantità di consumo |
 
 
 ### Method: set_metered_key(public_key, private_key)  [static] {#set_metered_key_public_key_private_key_3}

@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbEllipticArcSegment"
+title: "GdbEllipticArcSegment Classe"
 type: docs
 weight: 60
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/

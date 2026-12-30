@@ -1,5 +1,5 @@
 ---
-title: "LabelPositionIntersector Classe"
+title: "Classe LabelPositionIntersector"
 type: docs
 weight: 70
 url: /it/python-net/aspose.gis.labeling/labelpositionintersector/

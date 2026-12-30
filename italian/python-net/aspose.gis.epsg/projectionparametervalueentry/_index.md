@@ -22,7 +22,7 @@ url: /it/python-net/aspose.gis.epsg/projectionparametervalueentry/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| valore | double | r |  |
+| value | double | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -52,7 +52,7 @@ Inizializza una nuova istanza della classe ProjectionParameterValueEntry
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | parameter_code | int |  |
-| valore | double |  |
+| value | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ Inizializza una nuova istanza della classe ProjectionParameterValueEntry
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | parameter_code | int |  |
-| valore | double |  |
+| value | double |  |
 
 **Returns**
 

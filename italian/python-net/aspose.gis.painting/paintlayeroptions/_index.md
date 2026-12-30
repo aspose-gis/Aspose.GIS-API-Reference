@@ -18,7 +18,7 @@ url: /it/python-net/aspose.gis.painting/paintlayeroptions/
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
-| opacità | double | r |  |
+| opacity | double | r |  |
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**

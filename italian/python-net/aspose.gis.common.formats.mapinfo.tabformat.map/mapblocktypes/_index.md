@@ -22,6 +22,6 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktype
 | OBJECTS [static] | short | r |  |
 | RAW_BIN [static] | short | r |  |
 | SPATIAL_INDEX [static] | short | r |  |
-| STRUMENTO [static] | short | r |  |
+| TOOL [static] | short | r |  |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "Classe BezierCurve"
+title: "BezierCurve Classe"
 type: docs
 weight: 40
 url: /it/python-net/aspose.gis.common/beziercurve/

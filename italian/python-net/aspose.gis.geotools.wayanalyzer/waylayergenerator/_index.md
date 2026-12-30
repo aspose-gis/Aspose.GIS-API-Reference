@@ -89,14 +89,14 @@ Trova il percorso dal punto di partenza all'obiettivo
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | il Punto di partenza |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | il Punto obiettivo |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | il punto di partenza |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | il punto di arrivo |
 | raggio | double | il raggio da cercare |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [LineString](/psd/python-net/aspose.gis.geometries/linestring/) | Il Percorso Trovato. |
+| [LineString](/psd/python-net/aspose.gis.geometries/linestring/) | Il percorso trovato. |
 
 

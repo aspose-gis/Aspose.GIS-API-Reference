@@ -1,5 +1,5 @@
 ---
-title: "Classe BursaWolfParameters"
+title: "BursaWolfParameters Classe"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
@@ -29,7 +29,7 @@ url: /it/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | rx | double | r | Rx in secondi. |
 | ry | double | r | Ry in secondi. |
 | rz | double | r | Rz in secondi. |
-| scala | double | r | Scala in parti per milione. |
+| scale | double | r | Scala in parti per milione. |
 
 
 ### Constructor: BursaWolfParameters(dx, dy, dz) {#BursaWolfParameters_dx_dy_dz_1}
@@ -68,5 +68,5 @@ Crea una nuova istanza di [BursaWolfParameters](/psd/python-net/aspose.gis.spati
 | rx | double | Rx in secondi. |
 | ry | double | Ry in secondi. |
 | rz | double | Rz in secondi. |
-| scala | double | Scala in parti per milione. |
+| scale | double | Scala in parti per milione. |
 

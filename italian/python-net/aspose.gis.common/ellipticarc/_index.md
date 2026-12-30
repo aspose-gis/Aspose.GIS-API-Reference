@@ -1,5 +1,5 @@
 ---
-title: "Classe EllipticArc"
+title: "EllipticArc Classe"
 type: docs
 weight: 280
 url: /it/python-net/aspose.gis.common/ellipticarc/
@@ -20,7 +20,7 @@ url: /it/python-net/aspose.gis.common/ellipticarc/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| orario | bool | r |  |
+| clockwise | bool | r |  |
 | ellipse | [Ellipse](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse) | r |    |
 | end_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | start_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |

@@ -16,6 +16,6 @@ url: /it/python-net/aspose.gis.rendering.colorizers/rastercolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Il [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui è applicato. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Il [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui viene applicato. |
 
 

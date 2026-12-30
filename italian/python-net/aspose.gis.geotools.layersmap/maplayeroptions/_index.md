@@ -20,8 +20,8 @@ url: /it/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Etichettatura delle feature. Predefinito a null. |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Livello vettoriale. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Etichettatura delle feature. Il valore predefinito è null. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | r/w | Layer vettoriale. |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specifica un valore per il riferimento spaziale di un layer. |
 | symbolyzer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Simbolizzatore vettoriale. |
 

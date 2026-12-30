@@ -23,8 +23,8 @@ url: /it/python-net/aspose.gis.raster.web/webtile/
 | :- | :- |
 | [as_binary()](#as_binary__1) | Restituisce la sequenza di byte dell'immagine |
 | [as_path()](#as_path__2) | Presenta il contenuto della tessera come URL o percorso a un file. |
-| [as_raster()](#as_raster__3) | Presenta il contenuto della tessera come un livello Raster. |
-| [get_extent()](#get_extent__4) | Presenta un'estensione spaziale di questo livello. |
+| [as_raster()](#as_raster__3) | Presenta il contenuto della tessera come layer Raster. |
+| [get_extent()](#get_extent__4) | Presenta un'estensione spaziale di questo layer. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -56,7 +56,7 @@ Presenta il contenuto della tessera come URL o percorso a un file.
 
 | Tipo | Descrizione |
 | :- | :- |
-| string | Url o percorso a un file |
+| string | URL o percorso a un file |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Presenta il contenuto della tessera come URL o percorso a un file.
  as_raster() 
 ```
 
-Presenta il contenuto della tessera come un livello Raster.
+Presenta il contenuto della tessera come layer Raster.
 
 **Returns**
 
@@ -82,7 +82,7 @@ Presenta il contenuto della tessera come un livello Raster.
  get_extent() 
 ```
 
-Presenta un'estensione spaziale di questo livello.
+Presenta un'estensione spaziale di questo layer.
 
 **Returns**
 

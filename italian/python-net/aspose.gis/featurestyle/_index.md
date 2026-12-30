@@ -1,5 +1,5 @@
 ---
-title: "FeatureStyle Classe"
+title: "Classe FeatureStyle"
 type: docs
 weight: 860
 url: /it/python-net/aspose.gis/featurestyle/
@@ -18,6 +18,6 @@ url: /it/python-net/aspose.gis/featurestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Ottiene un'istanza di stile nullo. |
+| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Ottiene un'istanza di stile null. |
 
 

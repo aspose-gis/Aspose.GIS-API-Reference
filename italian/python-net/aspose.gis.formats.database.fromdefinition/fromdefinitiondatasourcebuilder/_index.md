@@ -19,7 +19,7 @@ url: /it/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 | [add_attribute(name, type)](#add_attribute_name_type_1) | Configura il nome del campo che conterrà le informazioni per l'attributo della feature. |
 | [build()](#build__2) | Il metodo recupera un'implementazione di [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 | [geometry_field(name)](#geometry_field_name_3) | Configura il nome del campo da cui verrà estratta la geometria. |
-| [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Impostazione obbligatoria che consente di tracciare le modifiche. |
+| [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Impostazione obbligatoria che consente il tracciamento delle modifiche. |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -90,14 +90,14 @@ Configura il nome del campo da cui verrà estratta la geometria.
  identity_attribute(name, overwrite_same_key) 
 ```
 
-Impostazione obbligatoria che consente di tracciare le modifiche.
+Impostazione obbligatoria che consente il tracciamento delle modifiche.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | nome | string | Un attributo di una feature che sarà considerato come identificatore unico della feature. |
-| overwrite_same_key | bool | Se questo flag è impostato su true, allora le feature appena aggiunte con un identificatore unico uguale a quello già presente nel layer, <br/>            quella corrente verrà sovrascritta e i dati saranno letti come aggiornati se vengono trovate differenze.<br/>            Altrimenti, verrà sollevata l'eccezione. |
+| overwrite_same_key | bool | Se questo flag è impostato su true, allora le feature appena aggiunte con un identificatore unico uguale a quello già presente nel layer, <br/>            quella corrente verrà sovrascritta e i dati saranno letti come aggiornati se vengono trovate differenze.<br/>            Altrimenti, verrà sollevata un'eccezione. |
 
 **Returns**
 

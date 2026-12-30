@@ -1,5 +1,5 @@
 ---
-title: "Painter Classe"
+title: "Classe Painter"
 type: docs
 weight: 60
 url: /it/python-net/aspose.gis.painting/painter/
@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis.painting/painter/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| font | System.Drawing.Font | r/w |  |
+| carattere | System.Drawing.Font | r/w |  |
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r/w |    |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
@@ -77,7 +77,7 @@ Inizializza una nuova istanza della classe Painter
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | text | string |  |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 
@@ -100,7 +100,7 @@ Inizializza una nuova istanza della classe Painter
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | text | string |  |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 

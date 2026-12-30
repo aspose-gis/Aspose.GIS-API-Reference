@@ -1,5 +1,5 @@
 ---
-title: "Ellipse Classe"
+title: "Classe Ellipse"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/

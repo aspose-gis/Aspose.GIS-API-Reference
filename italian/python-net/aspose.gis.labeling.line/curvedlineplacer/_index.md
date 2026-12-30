@@ -1,5 +1,5 @@
 ---
-title: "CurvedLinePlacer Classe"
+title: "Classe CurvedLinePlacer"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.labeling.line/curvedlineplacer/

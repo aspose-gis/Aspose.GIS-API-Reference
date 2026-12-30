@@ -1,5 +1,5 @@
 ---
-title: "None Classe"
+title: "Classe None"
 type: docs
 weight: 70
 url: /it/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/none/

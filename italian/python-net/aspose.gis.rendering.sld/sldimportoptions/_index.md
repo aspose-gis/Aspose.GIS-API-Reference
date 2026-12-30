@@ -16,11 +16,11 @@ url: /it/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Constructors**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [SldImportOptions()](#SldImportOptions__1) | Inizializza una nuova istanza della classe SldImportOptions. |
+| [SldImportOptions()](#SldImportOptions__1) | Inizializza una nuova istanza della classe SldImportOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | Determina se Aspose.GIS può caricare risorse da Internet.<br/>            Se impostato su <see langword="false" />, gli schemi con URI assoluti che non iniziano con 'file://' non verranno caricati.<br/>            Il valore predefinito è <see langword="false" />. |
+| load_internet_resources | bool | r/w | Determina se Aspose.GIS è autorizzato a caricare risorse da Internet.<br/>            Se impostato su <see langword=\"false\" />, gli schemi con URI assoluti che non iniziano con 'file://' non verranno caricati.<br/>            Il valore predefinito è <see langword=\"false\" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}
@@ -30,5 +30,5 @@ url: /it/python-net/aspose.gis.rendering.sld/sldimportoptions/
  SldImportOptions() 
 ```
 
-Inizializza una nuova istanza della classe SldImportOptions.
+Inizializza una nuova istanza della classe SldImportOptions
 

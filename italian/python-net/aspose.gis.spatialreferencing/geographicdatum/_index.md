@@ -54,7 +54,7 @@ Crea una nuova istanza.
 | :- | :- | :- |
 | nome | string | Nome di questo datum. |
 | ellipsoid | [Ellipsoid](/psd/python-net/aspose.gis.spatialreferencing/ellipsoid) | Ellissoide di questo datum. Non può essere nullo. |
-| to_wgs_84_parameters | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | Parametri che possono essere forniti alla formula bursa wolf, per convertire le coordinate in questo datum in coordinate nel datum WGS84.<br/>            Se questo datum è vicino a WGS84 e non è necessaria alcuna trasformazione, passa i parametri bursa wolf con tutti i valori impostati a 0.<br/>            Se nullo, ToWgs84 sarà impostato ai parametri [BursaWolfParameters.is_null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| to_wgs_84_parameters | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | Parametri che possono essere forniti alla formula Bursa‑Wolf, per convertire le coordinate di questo datum in coordinate nel datum WGS84.<br/>            Se questo datum è vicino a WGS84 e non è necessaria alcuna trasformazione, passare i parametri Bursa‑Wolf con tutti i valori impostati a 0.<br/>            Se nullo, ToWgs84 verrà impostato sui parametri [BursaWolfParameters.is_null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Identificatore di questo datum. |
 
 ### Method: is_equivalent(datum1, datum2)  [static] {#is_equivalent_datum1_datum2_1}

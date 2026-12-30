@@ -1,5 +1,5 @@
 ---
-title: "Color Classe"
+title: "Classe Color"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.common.formats.mapinfo.styling/color/

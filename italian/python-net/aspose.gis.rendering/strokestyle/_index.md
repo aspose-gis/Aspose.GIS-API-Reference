@@ -16,10 +16,10 @@ Specifica uno stile di tratto.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| CUSTOM | Linea di modello dash personalizzata. |
-| DASH | Specifica una linea dash. |
-| DASH_DOT | Specifica punti e dash alternati. |
-| DASH_DOT_DOT | Specifica una linea dash-punto-punto. |
-| DOT | Specifica una linea puntinata. |
+| CUSTOM | Linea con modello di tratteggio personalizzato. |
+| DASH | Specifica una linea tratteggiata. |
+| DASH_DOT | Specifica punti e trattini alternati. |
+| DASH_DOT_DOT | Specifica una linea tratto-punto-punto. |
+| DOT | Specifica una linea tratteggiata. |
 | NESSUNO | Specifica che non deve essere disegnata alcuna linea. |
 | SOLID | Specifica una linea semplice. |
