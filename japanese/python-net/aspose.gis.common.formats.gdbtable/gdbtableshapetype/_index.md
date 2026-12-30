@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | MULTI_PATCH |  |
 | MULTI_POINT |  |

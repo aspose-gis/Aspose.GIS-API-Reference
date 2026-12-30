@@ -16,16 +16,16 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wktstring/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [WktString(value)](#WktString_value_1) | WktString クラスの新しいインスタンスを初期化します。 |
+| [WktString(value)](#WktString_value_1) | WktString クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 | 値 | string | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -39,7 +39,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wktstring/
  WktString(value) 
 ```
 
-WktString クラスの新しいインスタンスを初期化します。
+WktString クラスの新しいインスタンスを初期化します
 
 **Parameters:**
 

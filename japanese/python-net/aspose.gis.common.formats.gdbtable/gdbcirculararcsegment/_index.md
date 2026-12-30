@@ -16,21 +16,21 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | GdbCircularArcSegment クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| coordinate_is_interior | bool | 読み/書き |  |
-| is_counter_clockwise | bool | 読み/書き |  |
-| is_empty | bool | 読み/書き |  |
-| is_line | bool | 読み/書き |  |
-| is_minor | bool | 読み/書き |  |
-| is_point | bool | 読み/書き |  |
+| coordinate_is_interior | bool | r/w |  |
+| is_counter_clockwise | bool | r/w |  |
+| is_empty | bool | r/w |  |
+| is_line | bool | r/w |  |
+| is_minor | bool | r/w |  |
+| is_point | bool | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | int | 読み/書き |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbCircularArcSegment() {#GdbCircularArcSegment__1}

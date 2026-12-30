@@ -9,10 +9,10 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [DatReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/) |  |
 | [TabFileData](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/) |  |
 ## **Enumerations**
-| **列挙** | **説明** |
+| **Enumeration** | **Description** |
 | :- | :- |

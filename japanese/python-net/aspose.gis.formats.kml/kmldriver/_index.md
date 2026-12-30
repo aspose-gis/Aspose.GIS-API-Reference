@@ -16,14 +16,14 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | このドライバーがデータセットを作成できるかどうかを示す値を取得します。 |
-| can_create_layers | bool | r | このドライバーがベクターレイヤーを作成できるかどうかを示す値を取得します。 |
+| can_create_layers | bool | r | このドライバーがベクトルレイヤーを作成できるかどうかを示す値を取得します。 |
 | can_open_datasets | bool | r | このドライバーがデータセットを開くことができるかどうかを示す値を取得します。 |
-| can_open_layers | bool | r | このドライバーがベクターレイヤーを開くことができるかどうかを示す値を取得します。 |
+| can_open_layers | bool | r | このドライバーがベクトルレイヤーを開くことができるかどうかを示す値を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | データセットを作成します。 |
 | [create_dataset(path)](#create_dataset_path_2) | データセットを作成します。 |
@@ -31,13 +31,13 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 | [create_dataset(path, options)](#create_dataset_path_options_4) | データセットを作成します。 |
 | [create_layer(path)](#create_layer_path_5) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [create_layer(path)](#create_layer_path_6) | レイヤーを作成し、追加書き込みのために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_7) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_8) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_9) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_10) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_7) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_8) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_9) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_10) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_15) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [edit_layer(path, options)](#edit_layer_path_options_16) | レイヤーを編集用に開きます。 |
@@ -75,7 +75,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -97,7 +97,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -120,7 +120,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -143,7 +143,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_layer(path) {#create_layer_path_5}
@@ -165,7 +165,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path) {#create_layer_path_6}
@@ -187,7 +187,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_7}
@@ -197,7 +197,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -210,7 +210,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_8}
@@ -220,7 +220,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -233,7 +233,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_9}
@@ -243,7 +243,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -256,7 +256,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_10}
@@ -266,7 +266,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -279,7 +279,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_11}
@@ -289,7 +289,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -303,7 +303,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_12}
@@ -313,7 +313,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -327,7 +327,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_13}
@@ -337,7 +337,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -351,7 +351,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_14}
@@ -374,7 +374,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_15}
@@ -397,7 +397,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_16}
@@ -420,7 +420,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_17}
@@ -443,7 +443,7 @@ url: /ja/python-net/aspose.gis.formats.kml/kmldriver/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_as_kml_layer(path, options) {#open_as_kml_layer_path_options_18}
@@ -488,7 +488,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_20}
@@ -510,7 +510,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_21}
@@ -533,7 +533,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_22}
@@ -556,7 +556,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_layer(path) {#open_layer_path_23}
@@ -578,7 +578,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path) {#open_layer_path_24}
@@ -600,7 +600,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_25}
@@ -623,7 +623,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_26}
@@ -646,7 +646,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_27}
@@ -669,7 +669,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_28}
@@ -692,7 +692,7 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_29}
@@ -714,6 +714,6 @@ Kml レイヤーを読み取り用に開きます。
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 指定された空間参照系がドライバーでサポートされているかどうかを示すブール値。 |
+| bool | 指定された空間参照系がドライバーでサポートされているかを示すブール値。 |
 
 

@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapInfoException()](#MapInfoException__1) | MapInfoException クラスの新しいインスタンスを初期化します |
 | [MapInfoException(message)](#MapInfoException_message_2) | MapInfoException クラスの新しいインスタンスを初期化します |

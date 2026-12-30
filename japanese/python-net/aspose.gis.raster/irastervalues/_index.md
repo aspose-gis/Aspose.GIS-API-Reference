@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | 指定されたバンド データを <see langword="bool" /> 値に変換します。 |
-| [as_byte(band_index)](#as_byte_band_index_2) | 指定されたバンド データを <see langword="byte" /> 値に変換します。 |
-| [as_double(band_index)](#as_double_band_index_3) | 指定されたバンド データを <see langword="double" /> 値に変換します。 |
-| [as_float(band_index)](#as_float_band_index_4) | 指定されたバンド データを <see langword="float" /> 値に変換します。 |
-| [as_integer(band_index)](#as_integer_band_index_5) | 指定されたバンド データを <see langword="int" /> 値に変換します。 |
-| [as_long(band_index)](#as_long_band_index_6) | 指定されたバンド データを <see langword="long" /> 値に変換します。 |
-| [as_short(band_index)](#as_short_band_index_7) | 指定されたバンド データを <see langword="short" /> 値に変換します。 |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | 指定されたバンドで、その値が背景または「no data」を表すかどうかを確認します。 |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | 指定されたバンドデータを <see langword=\"bool\" /> 値に変換します。 |
+| [as_byte(band_index)](#as_byte_band_index_2) | 指定されたバンドデータを <see langword=\"byte\" /> 値に変換します。 |
+| [as_double(band_index)](#as_double_band_index_3) | 指定されたバンドデータを <see langword=\"double\" /> 値に変換します。 |
+| [as_float(band_index)](#as_float_band_index_4) | 指定されたバンドデータを <see langword=\"float\" /> 値に変換します。 |
+| [as_integer(band_index)](#as_integer_band_index_5) | 指定されたバンドデータを <see langword=\"int\" /> 値に変換します。 |
+| [as_long(band_index)](#as_long_band_index_6) | 指定されたバンドデータを <see langword=\"long\" /> 値に変換します。 |
+| [as_short(band_index)](#as_short_band_index_7) | 指定されたバンドデータを <see langword=\"short\" /> 値に変換します。 |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | 指定されたバンドで、値が背景または「no data」を表すかどうかをチェックします。 |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | 値の型を取得します。 |
-| [is_null(band_index)](#is_null_band_index_10) | 指定されたバンドでラスタ値が設定されているかどうかを確認します。 |
+| [is_null(band_index)](#is_null_band_index_10) | 指定されたバンドでラスタ値が設定されているかどうかをチェックします。 |
 
 
 ### Method: as_boolean(band_index) {#as_boolean_band_index_1}
@@ -35,13 +35,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-指定されたバンド データを <see langword="bool" /> 値に変換します。
+指定されたバンドデータを <see langword=\"bool\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -57,13 +57,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_byte(band_index) 
 ```
 
-指定されたバンド データを <see langword="byte" /> 値に変換します。
+指定されたバンドデータを <see langword=\"byte\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -79,13 +79,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_double(band_index) 
 ```
 
-指定されたバンド データを <see langword="double" /> 値に変換します。
+指定されたバンドデータを <see langword=\"double\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -101,13 +101,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_float(band_index) 
 ```
 
-指定されたバンド データを <see langword="float" /> 値に変換します。
+指定されたバンドデータを <see langword=\"float\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -123,13 +123,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_integer(band_index) 
 ```
 
-指定されたバンド データを <see langword="int" /> 値に変換します。
+指定されたバンドデータを <see langword=\"int\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -145,13 +145,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_long(band_index) 
 ```
 
-指定されたバンド データを <see langword="long" /> 値に変換します。
+指定されたバンドデータを <see langword=\"long\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -167,13 +167,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  as_short(band_index) 
 ```
 
-指定されたバンド データを <see langword="short" /> 値に変換します。
+指定されたバンドデータを <see langword=\"short\" /> 値に変換します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -189,13 +189,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  equals_no_data(band_index) 
 ```
 
-指定されたバンドで、その値が背景または「no data」を表すかどうかを確認します。
+指定されたバンドで、値が背景または「no data」を表すかどうかをチェックします。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -217,7 +217,7 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 
@@ -233,13 +233,13 @@ url: /ja/python-net/aspose.gis.raster/irastervalues/
  is_null(band_index) 
 ```
 
-指定されたバンドでラスタ値が設定されているかどうかを確認します。
+指定されたバンドでラスタ値が設定されているかどうかをチェックします。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| band_index | int | バンドのインデックス。番号は 0 から始まります。 |
+| band_index | int | バンドのインデックスです。番号は 0 から始まります。 |
 
 **Returns**
 

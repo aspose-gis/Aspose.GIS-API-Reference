@@ -16,15 +16,15 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlLabelStyle()](#KmlLabelStyle__1) | KmlLabelStyle クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 色 | System.Drawing.Color | 読み/書き | グラフィック要素の色を指定します。デフォルト値は .です。 |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | グラフィック要素のカラーモードを指定します。デフォルト値: normal。 |
-| スケール | double | 読み/書き | ラベルに適用されるスケール係数を指定します。デフォルト値は '1' です。 |
+| 色 | System.Drawing.Color | r/w | グラフィック要素の色を指定します。デフォルト値は . |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | グラフィック要素のカラーモードを指定します。デフォルト値: normal. |
+| スケール | double | r/w | ラベルに適用されるスケール係数を指定します。デフォルト値は '1' です。 |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

@@ -16,7 +16,7 @@ url: /ja/python-net/aspose.gis.rendering.labelings/nulllabeling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) のインスタンスを取得します。 |
 | null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) のインスタンスを取得します。 |

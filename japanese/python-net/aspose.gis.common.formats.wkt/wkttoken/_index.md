@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wkttoken/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [WktToken()](#WktToken__1) | WktToken クラスの新しいインスタンスを初期化します |
 | [WktToken(type, text, position)](#WktToken_type_text_position_2) | WktToken クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 位置 | int | r |  |
 | text | string | r |  |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) | r |    |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_keyword_with_text(text)](#is_keyword_with_text_text_1) |    |
 

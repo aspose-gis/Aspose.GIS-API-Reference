@@ -16,18 +16,18 @@ url: /ja/python-net/aspose.gis.formats.csv/csvdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [CsvDriver()](#CsvDriver__1) | CsvDriver クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | このドライバーがデータセットを作成できるかどうかを示す値を取得します。 |
-| can_create_layers | bool | r | このドライバーがベクターレイヤーを作成できるかどうかを示す値を取得します。 |
+| can_create_layers | bool | r | このドライバーがベクトルレイヤーを作成できるかどうかを示す値を取得します。 |
 | can_open_datasets | bool | r | このドライバーがデータセットを開くことができるかどうかを示す値を取得します。 |
-| can_open_layers | bool | r | このドライバーがベクターレイヤーを開くことができるかどうかを示す値を取得します。 |
+| can_open_layers | bool | r | このドライバーがベクトルレイヤーを開くことができるかどうかを示す値を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | データセットを作成します。 |
 | [create_dataset(path)](#create_dataset_path_2) | データセットを作成します。 |
@@ -35,13 +35,13 @@ url: /ja/python-net/aspose.gis.formats.csv/csvdriver/
 | [create_dataset(path, options)](#create_dataset_path_options_4) | データセットを作成します。 |
 | [create_layer(path)](#create_layer_path_5) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [create_layer(path)](#create_layer_path_6) | レイヤーを作成し、追加書き込みのために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_7) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_8) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_9) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options)](#create_layer_path_options_10) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | レイヤーを作成し、新しいフィーチャの追加のために開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_7) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_8) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_9) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options)](#create_layer_path_options_10) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | レイヤーを作成し、新しいフィーチャを追加できるように開きます。 |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_15) | レイヤーを作成し、追加書き込みのために開きます。 |
 | [edit_layer(path, options)](#edit_layer_path_options_16) | レイヤーを編集用に開きます。 |
@@ -87,7 +87,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -109,7 +109,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -132,7 +132,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -155,7 +155,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_layer(path) {#create_layer_path_5}
@@ -177,7 +177,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path) {#create_layer_path_6}
@@ -199,7 +199,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_7}
@@ -209,7 +209,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -222,7 +222,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_8}
@@ -232,7 +232,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -245,7 +245,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_9}
@@ -255,7 +255,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -268,7 +268,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_10}
@@ -278,7 +278,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -291,7 +291,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_11}
@@ -301,7 +301,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options, spatial_reference_system) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -315,7 +315,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_12}
@@ -325,7 +325,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options, spatial_reference_system) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -339,7 +339,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_13}
@@ -349,7 +349,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
  create_layer(path, options, spatial_reference_system) 
 ```
 
-レイヤーを作成し、新しいフィーチャの追加のために開きます。
+レイヤーを作成し、新しいフィーチャを追加できるように開きます。
 
 **Parameters:**
 
@@ -363,7 +363,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_14}
@@ -386,7 +386,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_15}
@@ -409,7 +409,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_16}
@@ -432,7 +432,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_17}
@@ -455,7 +455,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_18}
@@ -477,7 +477,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_19}
@@ -499,7 +499,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_20}
@@ -522,7 +522,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_21}
@@ -545,7 +545,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_layer(path) {#open_layer_path_22}
@@ -567,7 +567,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path) {#open_layer_path_23}
@@ -589,7 +589,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_24}
@@ -612,7 +612,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_25}
@@ -635,7 +635,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_26}
@@ -658,7 +658,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_27}
@@ -681,7 +681,7 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_28}
@@ -703,6 +703,6 @@ CsvDriver クラスの新しいインスタンスを初期化します
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 指定された空間参照系がドライバーでサポートされているかどうかを示すブール値。 |
+| bool | 指定された空間参照系がドライバーでサポートされているかを示すブール値。 |
 
 

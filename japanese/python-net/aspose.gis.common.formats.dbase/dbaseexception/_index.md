@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [DBaseException()](#DBaseException__1) | DBaseException クラスの新しいインスタンスを初期化します |
 | [DBaseException(message)](#DBaseException_message_2) | DBaseException クラスの新しいインスタンスを初期化します |

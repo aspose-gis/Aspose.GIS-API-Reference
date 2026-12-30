@@ -16,16 +16,16 @@ url: /ja/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | 新しいインスタンスを初期化します [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) クラス。 |
+| [MultiBandColor()](#MultiBandColor__1) | 新しい [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) クラスのインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | ラスタのアルファ成分を指定します。 |
 | blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | ラスタの青成分を指定します。 |
 | green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | ラスタの緑成分を指定します。 |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | この[NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) は何も描画せず、適用されたセルのレンダリングを実質的にスキップします。 |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | この [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) は何も描画せず、適用されたセルのレンダリングを実質的にスキップします。 |
 | red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | ラスタの赤成分を指定します。 |
 
 
@@ -36,5 +36,5 @@ url: /ja/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-新しいインスタンスを初期化します [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) クラス。
+新しい [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) クラスのインスタンスを初期化します。
 

@@ -16,19 +16,19 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/markerline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MarkerLine()](#MarkerLine__1) | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) クラスの新しいインスタンスを初期化します。 |
 | [MarkerLine(other)](#MarkerLine_other_2) | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | ラインに沿ったマーカー間の間隔を指定します。 |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | ラインに沿ったマーカーシンボライザを指定します。 |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリの描画を実質的にスキップします。 |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 元の線からのオフセットを指定します。<br/>            正の距離の場合、オフセットは入力線の左側（線の方向に対して）に配置されます。<br/>            負の距離の場合、右側に配置されます。 |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリのレンダリングを実質的にスキップします。 |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 元の線からのオフセットを指定します。<br/> 正の距離の場合、オフセットは入力線の左側に配置されます（線の方向に対して）。<br/> 負の距離の場合、右側に配置されます。 |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 最初のマーカーのためのラインに沿ったオフセットを指定します。 |
-| rotate_markers | bool | 読み/書き | マーカーをラインに沿って回転させるかどうかを指定します。 |
+| rotate_markers | bool | r/w | マーカーをラインに沿って回転させるかどうかを指定します。 |
 
 
 ### Constructor: MarkerLine() {#MarkerLine__1}
@@ -53,5 +53,5 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/markerline/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | データをコピーする対象となる別の [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/)。 |
+| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | データをコピーする他の [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/)。 |
 

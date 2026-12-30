@@ -14,19 +14,19 @@ url: /ja/python-net/aspose.gis/nodelink/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | 子要素を取得します。 |
-| node_name | string | 読み/書き | 名前を取得または設定します。 |
-| node_value | string | 読み/書き | 値を取得または設定します。 |
+| node_name | string | r/w | 名前を取得または設定します。 |
+| node_value | string | r/w | 値を取得または設定します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | 子要素を追加します。 |
-| [as_bool()](#as_bool__2) | bool にキャストした値を返します |
-| [as_double()](#as_double__3) | double にキャストした値を返します。 |
+| [as_bool()](#as_bool__2) | 値を bool にキャストして返します。 |
+| [as_double()](#as_double__3) | 値を double にキャストして返します。 |
 | [as_int()](#as_int__4) | int にキャストされた値を返します。 |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | 名前でノードを検索します。 |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | 名前でノードを検索します |
 | [get_node_by_name(name)](#get_node_by_name_name_6) | 名前でノードを取得します。注意してください、このメソッドは最初に見つかった Node を返します。<br/>            見つかるレベルは関係ありません |
 | [get_node_content()](#get_node_content__7) | ノードの内容を取得します。 |
 | [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | 指定された名前のすべてのノードを取得します。 <br/>            見つかるレベルは関係ありません |
@@ -54,7 +54,7 @@ url: /ja/python-net/aspose.gis/nodelink/
  as_bool() 
 ```
 
-bool にキャストした値を返します
+値を bool にキャストして返します。
 
 **Returns**
 
@@ -70,7 +70,7 @@ bool にキャストした値を返します
  as_double() 
 ```
 
-double にキャストした値を返します。
+値を double にキャストして返します。
 
 **Returns**
 
@@ -102,7 +102,7 @@ int にキャストされた値を返します。
  find_nodes_by_name(name) 
 ```
 
-名前でノードを検索します。
+名前でノードを検索します
 
 **Parameters:**
 
@@ -130,7 +130,7 @@ int にキャストされた値を返します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 名前 | string | 見つけたいノードの名前です。 |
+| 名前 | string | 検索したいノードの名前。 |
 
 **Returns**
 

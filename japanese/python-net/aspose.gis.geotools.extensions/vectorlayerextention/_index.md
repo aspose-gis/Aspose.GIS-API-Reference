@@ -14,10 +14,10 @@ url: /ja/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_features(layer, geometries)](#add_features_layer_geometries_1) | 汎用リストを使用してフィーチャを追加します。 |
-| [read_geometries(layer)](#read_geometries_layer_2) | レイヤーからジオメトリのみを読み取ります。 |
+| [read_geometries(layer)](#read_geometries_layer_2) | レイヤーからジオメトリを読み取り専用で取得します。 |
 
 
 ### Method: add_features(layer, geometries)  [static] {#add_features_layer_geometries_1}
@@ -43,7 +43,7 @@ url: /ja/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
  read_geometries(layer) 
 ```
 
-レイヤーからジオメトリのみを読み取ります。
+レイヤーからジオメトリを読み取り専用で取得します。
 
 **Parameters:**
 

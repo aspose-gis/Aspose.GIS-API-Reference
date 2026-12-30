@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo/) | KML フォーマットからの IconInfo ノード |
 | [KmlGroundOverlayInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlgroundoverlayinfo/) | Kml の 'GroundOverlay' ノードからオブジェクトを指定します。 |

@@ -1,5 +1,5 @@
 ---
-title: "KmlItemIconStates 列挙体"
+title: "KmlItemIconStates Enumeration"
 type: docs
 weight: 140
 url: /ja/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -14,10 +14,10 @@ kml:NetworkLink または kml:Folder の現在の状態を指定します。
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
-| CLOSED | 閉じたフォルダー。 |
-| ERROR | 取得時のエラー。 |
+| CLOSED | 閉じたフォルダーです。 |
+| ERROR | 取得時のエラーです。 |
 | FETCHING0 | 取得状態 0。 |
 | FETCHING1 | 取得状態 1。 |
 | FETCHING2 | 取得状態 2。 |

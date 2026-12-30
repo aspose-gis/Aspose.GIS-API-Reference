@@ -1,5 +1,5 @@
 ---
-title: "シンボルクラス"
+title: "Symbol クラス"
 type: docs
 weight: 40
 url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Symbol()](#Symbol__1) | Symbol クラスの新しいインスタンスを初期化します |
 | [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Symbol クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | 形状 | int | r |  |

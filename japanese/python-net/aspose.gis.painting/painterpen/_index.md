@@ -14,13 +14,13 @@ url: /ja/python-net/aspose.gis.painting/painterpen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [PainterPen()](#PainterPen__1) | PainterPen クラスの新しいインスタンスを初期化します |
 | [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | PainterPen クラスの新しいインスタンスを初期化します |
 | [PainterPen(options)](#PainterPen_options_3) | PainterPen クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
 | 色 | System.Drawing.Color | r |  |

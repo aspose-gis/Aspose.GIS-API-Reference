@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis/featuressequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | この[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)のフィーチャのカスタム属性コレクションを取得します。 |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | このフィーチャーシーケンスの空間参照系を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_extent()](#get_extent__1) | このレイヤーの空間範囲を取得します。 |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | フィーチャーシーケンスをレイヤーに保存します。 |
@@ -137,7 +137,7 @@ url: /ja/python-net/aspose.gis/featuressequence/
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | 同じジオメトリタイプを持つレイヤー。 |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | 同じジオメトリタイプのレイヤー。 |
 
 
 ### Method: where_equal(attribute_name, value) {#where_equal_attribute_name_value_7}
@@ -222,7 +222,7 @@ url: /ja/python-net/aspose.gis/featuressequence/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | フィルター範囲。 |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | フィルタ範囲。 |
 
 **Returns**
 
@@ -244,7 +244,7 @@ url: /ja/python-net/aspose.gis/featuressequence/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | ジオメトリをフィルタリング。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | ジオメトリをフィルタ。 |
 
 **Returns**
 
@@ -266,13 +266,13 @@ url: /ja/python-net/aspose.gis/featuressequence/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャのシーケンス。 |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャシーケンス。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャシーケンス内のすべてのジオメトリのユニオンと交差するフィーチャ。 |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 他のフィーチャシーケンス内のすべてのジオメトリの合成と交差するフィーチャ。 |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -361,7 +361,7 @@ url: /ja/python-net/aspose.gis/featuressequence/
 
 | 型 | 説明 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 属性値が設定されているフィーチャ。 |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 属性値が設定されたフィーチャ。 |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_17}

@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [WktTokenizer(text)](#WktTokenizer_text_1) | WktTokenizer クラスの新しいインスタンスを初期化します。 |
+| [WktTokenizer(text)](#WktTokenizer_text_1) | WktTokenizer クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | current_token | [WktToken](/psd/python-net/aspose.gis.common.formats.wkt/wkttoken) | r |    |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | extract_next_token() |  |
 
@@ -34,7 +34,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
  WktTokenizer(text) 
 ```
 
-WktTokenizer クラスの新しいインスタンスを初期化します。
+WktTokenizer クラスの新しいインスタンスを初期化します
 
 **Parameters:**
 

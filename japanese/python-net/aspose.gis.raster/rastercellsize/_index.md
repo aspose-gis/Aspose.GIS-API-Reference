@@ -16,17 +16,17 @@ url: /ja/python-net/aspose.gis.raster/rastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterCellSize()](#RasterCellSize__1) | [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) のインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 高さ | double | r | ピクセルの高さを計算します。 |
-| scale_x | double | 読み/書き | ピクセル幅（xスケール）のx成分を取得または設定します。 |
-| scale_y | double | 読み/書き | ピクセル高さ（yスケール）のy成分を取得または設定します。通常は負の値です。 |
-| skew_x | double | 読み/書き | ピクセル高さ（xスキュー）のx成分を取得または設定します。 |
-| skew_y | double | 読み/書き | ピクセル幅（yスキュー）のy成分を取得または設定します。 |
+| scale_x | double | r/w | ピクセル幅（xスケール）の x 成分を取得または設定します。 |
+| scale_y | double | r/w | ピクセル高さ（yスケール）の y 成分を取得または設定します。通常は負の値です。 |
+| skew_x | double | r/w | ピクセル高さ（xスキュー）の x 成分を取得または設定します。 |
+| skew_y | double | r/w | ピクセル幅（yスキュー）の y 成分を取得または設定します。 |
 | width | double | r | ピクセルの幅を計算します。 |
 
 

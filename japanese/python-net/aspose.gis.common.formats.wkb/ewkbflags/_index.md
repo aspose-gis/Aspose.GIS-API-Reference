@@ -1,5 +1,5 @@
 ---
-title: "EWkbFlags 列挙体"
+title: "EWkbFlags 列挙型"
 type: docs
 weight: 10
 url: /ja/python-net/aspose.gis.common.formats.wkb/ewkbflags/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkb/ewkbflags/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | M |  |
 | SRID |  |

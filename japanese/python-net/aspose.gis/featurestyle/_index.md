@@ -16,7 +16,7 @@ url: /ja/python-net/aspose.gis/featurestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | null スタイルのインスタンスを取得します。 |
 

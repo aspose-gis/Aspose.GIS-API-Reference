@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis/geoconvert/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | 指定された形式で計算された位置を文字列として返します。 |
 | [as_point_text(point, format)](#as_point_text_point_format_2) | 指定された形式で計算された位置を文字列として返します。 |
@@ -82,7 +82,7 @@ url: /ja/python-net/aspose.gis/geoconvert/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| text | string | 変換する座標を含む文字列。<br/>            文字列は緯度と経度の両方の座標を含んでいる必要があります。<br/>            座標は空白、カンマ、またはセミコロンで区切られるべきです。 |
+| text | string | 変換する座標を含む文字列。<br/>            文字列は緯度と経度の両方を含んでいる必要があります。<br/>            座標は空白、カンマ、またはセミコロンで区切られるべきです。 |
 
 **Returns**
 
@@ -104,7 +104,7 @@ url: /ja/python-net/aspose.gis/geoconvert/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| text | string | 変換する座標を含む文字列。<br/>            文字列は緯度と経度の両方の座標を含んでいる必要があります。<br/>            座標は空白、カンマ、またはセミコロンで区切られるべきです。 |
+| text | string | 変換する座標を含む文字列。<br/>            文字列は緯度と経度の両方を含んでいる必要があります。<br/>            座標は空白、カンマ、またはセミコロンで区切られるべきです。 |
 | point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | このメソッドが戻ると、変換が成功した場合は解析された座標を持つ IPoint オブジェクトが含まれ、失敗した場合は null が含まれます。 |
 
 **Returns**

@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.geojsonseq/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [GeoJsonSeqDriver](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqdriver/) | GeoJSON Seq フォーマットのドライバーです。 |
-| [GeoJsonSeqOptions](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqoptions/) | GeoJsonSeq 用のドライバー固有オプション。 |
+| [GeoJsonSeqDriver](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqdriver/) | GeoJSON Seq 形式のドライバーです。 |
+| [GeoJsonSeqOptions](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqoptions/) | GeoJsonSeq 用のドライバー固有オプションです。 |

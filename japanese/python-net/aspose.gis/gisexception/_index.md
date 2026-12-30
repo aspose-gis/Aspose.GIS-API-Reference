@@ -14,10 +14,10 @@ url: /ja/python-net/aspose.gis/gisexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [GisException()](#GisException__1) | 新しい [GisException](/psd/python-net/aspose.gis/gisexception/) クラスのインスタンスを初期化します。 |
-| [GisException(message)](#GisException_message_2) | 新しい [GisException](/psd/python-net/aspose.gis/gisexception/) クラスのインスタンスを初期化します。 |
+| [GisException()](#GisException__1) | 新しいインスタンスを初期化します [GisException](/psd/python-net/aspose.gis/gisexception/) クラス。 |
+| [GisException(message)](#GisException_message_2) | 新しいインスタンスを初期化します [GisException](/psd/python-net/aspose.gis/gisexception/) クラス。 |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /ja/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-新しい [GisException](/psd/python-net/aspose.gis/gisexception/) クラスのインスタンスを初期化します。
+新しいインスタンスを初期化します [GisException](/psd/python-net/aspose.gis/gisexception/) クラス。
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,7 +36,7 @@ url: /ja/python-net/aspose.gis/gisexception/
  GisException(message) 
 ```
 
-新しい [GisException](/psd/python-net/aspose.gis/gisexception/) クラスのインスタンスを初期化します。
+新しいインスタンスを初期化します [GisException](/psd/python-net/aspose.gis/gisexception/) クラス。
 
 **Parameters:**
 

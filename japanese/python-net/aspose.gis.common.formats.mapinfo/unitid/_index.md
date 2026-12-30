@@ -1,5 +1,5 @@
 ---
-title: "UnitId 列挙"
+title: "UnitId 列挙体"
 type: docs
 weight: 440
 url: /ja/python-net/aspose.gis.common.formats.mapinfo/unitid/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo/unitid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | CENTIMETER |  |
 | CHAIN |  |

@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.raster/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband/) | ラスターバンドに関するメタデータを含みます。 |
 | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize/) | マップ上のラスタセルのサイズ、スケール、回転を記述します。 |
@@ -22,6 +22,6 @@ url: /ja/python-net/aspose.gis.raster/
 | [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | 任意のラスターレイヤーの統計情報。 |
 | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions/) | ラスタのワーピングオプション。 |
 ## **Enumerations**
-| **列挙** | **説明** |
+| **Enumeration** | **Description** |
 | :- | :- |
 | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes/) | ラスターバンドのタイプ。 |

@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.projections/projectionexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectionException()](#ProjectionException__1) | ProjectionException クラスの新しいインスタンスを初期化します |
 | [ProjectionException(message)](#ProjectionException_message_2) | ProjectionException クラスの新しいインスタンスを初期化します |

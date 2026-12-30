@@ -14,23 +14,23 @@ url: /ja/python-net/aspose.gis.common/matrixtransformation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MatrixTransformation()](#MatrixTransformation__1) | MatrixTransformation クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dx | double | 読み/書き |  |
-| dy | double | 読み/書き |  |
-| 編集可能 | bool | r |  |
-| nullか | bool | r |  |
-| m11 | double | 読み/書き |  |
-| m12 | double | 読み/書き |  |
-| m21 | double | 読み/書き |  |
-| m22 | double | 読み/書き |  |
+| dx | double | r/w |  |
+| dy | double | r/w |  |
+| is_editable | bool | r |  |
+| is_null | bool | r |  |
+| m11 | double | r/w |  |
+| m12 | double | r/w |  |
+| m21 | double | r/w |  |
+| m22 | double | r/w |  |
 | 回転 | double | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | 現在のインスタンスのコピーである新しいオブジェクトを作成します。 |
 | lock_from_editing() |  |

@@ -16,11 +16,11 @@ url: /ja/python-net/aspose.gis.labeling.line/parallellineplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | ParallelLinePlacer クラスの新しいインスタンスを初期化します |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | accumulate_candidates(candidates, line) |  |
 

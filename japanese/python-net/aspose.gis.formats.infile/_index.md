@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.infile/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [InFileDriver](/psd/python-net/aspose.gis.formats.infile/infiledriver/) | データの操作とファイルへの一時保存用のドライバーです。 |
-| [InFileOptions](/psd/python-net/aspose.gis.formats.infile/infileoptions/) | InFile レイヤー固有のオプションです。 |
+| [InFileDriver](/psd/python-net/aspose.gis.formats.infile/infiledriver/) | データの操作とファイルへの一時保存用ドライバーです。 |
+| [InFileOptions](/psd/python-net/aspose.gis.formats.infile/infileoptions/) | InFile レイヤー用のドライバー固有オプションです。 |

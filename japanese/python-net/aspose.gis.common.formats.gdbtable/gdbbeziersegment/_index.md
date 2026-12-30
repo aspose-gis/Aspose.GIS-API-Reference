@@ -16,16 +16,16 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbBezierSegment()](#GdbBezierSegment__1) | GdbBezierSegment クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | int | 読み/書き |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbBezierSegment() {#GdbBezierSegment__1}

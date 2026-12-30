@@ -1,5 +1,5 @@
 ---
-title: "GdbCurveSegmentType 列挙体"
+title: "GdbCurveSegmentType 列挙型"
 type: docs
 weight: 180
 url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | BEZIER |  |
 | CIRCULAR_ARC |  |

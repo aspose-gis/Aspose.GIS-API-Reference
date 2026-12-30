@@ -16,18 +16,18 @@ url: /ja/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeoPackageDriver()](#GeoPackageDriver__1) | GeoPackageDriver クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | このドライバーがデータセットを作成できるかどうかを示す値を取得します。 |
-| can_create_layers | bool | r | このドライバーがベクターレイヤーを作成できるかどうかを示す値を取得します。 |
+| can_create_layers | bool | r | このドライバーがベクトルレイヤーを作成できるかどうかを示す値を取得します。 |
 | can_open_datasets | bool | r | このドライバーがデータセットを開くことができるかどうかを示す値を取得します。 |
-| can_open_layers | bool | r | このドライバーがベクターレイヤーを開くことができるかどうかを示す値を取得します。 |
+| can_open_layers | bool | r | このドライバーがベクトルレイヤーを開くことができるかどうかを示す値を取得します。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | データセットを作成します。 |
 | [create_dataset(path)](#create_dataset_path_2) | データセットを作成します。 |
@@ -83,7 +83,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -105,7 +105,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -128,7 +128,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -151,7 +151,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: create_layer(path) {#create_layer_path_5}
@@ -173,7 +173,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path) {#create_layer_path_6}
@@ -195,7 +195,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_7}
@@ -218,7 +218,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_8}
@@ -241,7 +241,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_9}
@@ -265,7 +265,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_10}
@@ -289,7 +289,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_11}
@@ -312,7 +312,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_12}
@@ -335,7 +335,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_13}
@@ -358,7 +358,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_14}
@@ -381,7 +381,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_15}
@@ -403,7 +403,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_16}
@@ -425,7 +425,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_17}
@@ -448,7 +448,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_18}
@@ -471,7 +471,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_19}
@@ -494,7 +494,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンス。 |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/) のインスタンスです。 |
 
 
 ### Method: open_layer(path) {#open_layer_path_20}
@@ -516,7 +516,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path) {#open_layer_path_21}
@@ -538,7 +538,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_22}
@@ -561,7 +561,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_23}
@@ -584,7 +584,7 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンス。 |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) のインスタンスです。 |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_24}
@@ -606,6 +606,6 @@ GeoPackageDriver クラスの新しいインスタンスを初期化します。
 
 | 型 | 説明 |
 | :- | :- |
-| bool | ブール値、指定された空間参照系がドライバーでサポートされているかどうかを示します。<br/>            <see langword=\"null\" /> は任意のドライバーでサポートされているとみなされます。 |
+| bool | ブール値。指定された空間参照系がドライバーでサポートされているかどうかを示します。<br/>            <see langword=\"null\" /> は任意のドライバーでサポートされているとみなされます。 |
 
 

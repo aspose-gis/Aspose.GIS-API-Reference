@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [build_centerline(polygon)](#build_centerline_polygon_1) | ポリゴンの中心線図を作成 |
-| [build_centerline(sites)](#build_centerline_sites_2) | ポイント（サイト）コレクションの中心線図を作成 |
+| [build_centerline(polygon)](#build_centerline_polygon_1) | ポリゴンのセンターライン図を作成する |
+| [build_centerline(sites)](#build_centerline_sites_2) | ポイント（サイト）のコレクションのセンターライン図を作成する |
 | [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | 必要に応じてリング内の幾何セグメントを閉じます。 |
-| [create_midpoints(geometry)](#create_midpoints_geometry_4) | 各セグメントの中間に新しい点を追加して中点を作成します。 |
+| [create_midpoints(geometry)](#create_midpoints_geometry_4) | 各セグメントの中央に新しい点を追加して中点を作成します。 |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | 互いに近すぎる点を削除します。 |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | レイヤーからジオメトリコレクションを抽出 |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | 中心線の長さを取得 |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | 中心線の長さを取得 |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | ポイント（サイト）コレクションの「Voronoi」図を作成 |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | レイヤーからジオメトリコレクションを抽出する |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | センターラインの長さを取得する |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | センターラインの長さを取得する |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | ポイント（サイト）のコレクションの「Voronoi」図を作成する |
 | [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | ジオメトリコレクションをタイプ別に並べ替えて、4つのコレクション（ポイント、ライン、ポリゴン、その他のタイプ）に分割します。 |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | 同じセグメント上にある点を削除します。 |
 
@@ -36,19 +36,19 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(polygon) 
 ```
 
-ポリゴンの中心線図を作成
+ポリゴンのセンターライン図を作成する
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | 中心線図のポリゴン |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | センターライン図用ポリゴン |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | 中心線エッジのコレクション |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | センターラインエッジのコレクション |
 
 
 ### Method: build_centerline(sites)  [static] {#build_centerline_sites_2}
@@ -58,7 +58,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(sites) 
 ```
 
-ポイント（サイト）コレクションの中心線図を作成
+ポイント（サイト）のコレクションのセンターライン図を作成する
 
 **Parameters:**
 
@@ -70,7 +70,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 
 | 型 | 説明 |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | 中心線エッジのコレクション |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | センターラインエッジのコレクション |
 
 
 ### Method: close_linear_ring(geometry)  [static] {#close_linear_ring_geometry_3}
@@ -92,7 +92,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 
 | 型 | 説明 |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 閉鎖後のジオメトリです。 |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 閉じた後のジオメトリです。 |
 
 
 ### Method: create_midpoints(geometry)  [static] {#create_midpoints_geometry_4}
@@ -102,7 +102,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  create_midpoints(geometry) 
 ```
 
-各セグメントの中間に新しい点を追加して中点を作成します。
+各セグメントの中央に新しい点を追加して中点を作成します。
 
 **Parameters:**
 
@@ -130,14 +130,14 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 最近傍点を削除するためのジオメトリ。 |
-| options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | 最近傍点を削除するオプション。 |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 最も近い点を削除するためのジオメトリ。 |
+| options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | 最も近い点を削除するためのオプション。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 最近傍点を削除した後のジオメトリ。 |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 最近接点削除後のジオメトリ。 |
 
 
 ### Method: extract_geometry_collection(layer)  [static] {#extract_geometry_collection_layer_6}
@@ -147,7 +147,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  extract_geometry_collection(layer) 
 ```
 
-レイヤーからジオメトリコレクションを抽出
+レイヤーからジオメトリコレクションを抽出する
 
 **Parameters:**
 
@@ -169,19 +169,19 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  get_centerline_length(polygon) 
 ```
 
-中心線の長さを取得
+センターラインの長さを取得する
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | 中心線図のポリゴン |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | センターライン図用ポリゴン |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| double | 中心線エッジの長さ |
+| double | 中心線エッジの長さ。 |
 
 
 ### Method: get_centerline_length(sites)  [static] {#get_centerline_length_sites_8}
@@ -191,7 +191,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  get_centerline_length(sites) 
 ```
 
-中心線の長さを取得
+センターラインの長さを取得する
 
 **Parameters:**
 
@@ -203,7 +203,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 
 | 型 | 説明 |
 | :- | :- |
-| double | 中心線エッジの長さ |
+| double | 中心線エッジの長さ。 |
 
 
 ### Method: make_voronoi_graph(sites)  [static] {#make_voronoi_graph_sites_9}
@@ -213,7 +213,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
  make_voronoi_graph(sites) 
 ```
 
-ポイント（サイト）コレクションの「Voronoi」図を作成
+ポイント（サイト）のコレクションの「Voronoi」図を作成する
 
 **Parameters:**
 
@@ -225,7 +225,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 
 | 型 | 説明 |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | ボロノイ図のエッジのコレクション |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | ボロノイ図のエッジコレクション。 |
 
 
 ### Method: order_geometry_collection(geometry)  [static] {#order_geometry_collection_geometry_10}
@@ -241,7 +241,7 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 順序のためのジオメトリコレクション |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 順序用ジオメトリコレクション。 |
 
 **Returns**
 
@@ -264,12 +264,12 @@ url: /ja/python-net/aspose.gis.geotools/geometryoperations/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 余分な点を削除するためのジオメトリ。 |
-| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 余分な点を削除するオプション。 |
+| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 余分な点を削除するためのオプション。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 余分な点を削除した後のジオメトリ。 |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 余分な点削除後のジオメトリ。 |
 
 

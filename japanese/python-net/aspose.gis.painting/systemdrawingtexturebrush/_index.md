@@ -16,15 +16,15 @@ url: /ja/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | SystemDrawingTextureBrush クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | ブラシ | System.Drawing.TextureBrush | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

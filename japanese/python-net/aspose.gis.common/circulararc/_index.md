@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.common/circulararc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [CircularArc()](#CircularArc__1) | CircularArc クラスの新しいインスタンスを初期化します |
 | [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | CircularArc クラスの新しいインスタンスを初期化します |
 | [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | CircularArc クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | circle_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| 円形 | bool | r |  |
+| is_circle | bool | r |  |
 | is_clockwise | bool | r |  |
 | is_line | bool | r |  |
 | is_minor | bool | r |  |
@@ -34,7 +34,7 @@ url: /ja/python-net/aspose.gis.common/circulararc/
 | 半径 | double | r |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [equal(other)](#equal_other_1) |    |
 | [from_center(center, radius, start_angle_rad, end_angle_rad, clockwise)](#from_center_center_radius_start_angle_rad_end_angle_rad_clockwise_2) |    |

@@ -14,9 +14,9 @@ url: /ja/python-net/aspose.gis.formats.database.dataediting/databaseeditabledata
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [build()](#build__1) | 構成してビルドします [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) |
+| [build()](#build__1) | 設定して構築します [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) |
 
 
 ### Method: build() {#build__1}
@@ -26,7 +26,7 @@ url: /ja/python-net/aspose.gis.formats.database.dataediting/databaseeditabledata
  build() 
 ```
 
-構成してビルドします [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/)
+設定して構築します [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/)
 
 **Returns**
 

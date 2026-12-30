@@ -16,14 +16,14 @@ url: /ja/python-net/aspose.gis.rendering/rastermaplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | 新しいインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | ラスタのセルを描画するために使用するカラーライザーです。 |
-| 不透明度 | double | 読み/書き | レイヤーの不透明度です。 |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | ラスタのセルを描画するために使用するカラーライザー。 |
+| opacity | double | r/w | レイヤーの不透明度。 |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | マップ上のレイヤーのワープオプションを指定します。 |
 
 
@@ -41,6 +41,6 @@ url: /ja/python-net/aspose.gis.rendering/rastermaplayer/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | ラスタレイヤー。 |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | レイヤーを描画するために使用するシンボライザーです。<see langword="null" /> の場合、デフォルトのカラーライザーが使用されます。 |
-| keep_open | bool | <see langword="true" /> は、[VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) オブジェクトが破棄された後もレイヤーを開いたままにします。そうでない場合は、<see langword="false" />。 |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | レイヤーを描画するために使用するシンボライザー。<see langword=\"null\" /> の場合、デフォルトのカラーライザーが使用されます。 |
+| keep_open | bool | <see langword=\"true\" /> は、[VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) オブジェクトが破棄された後もレイヤーを開いたままにします。そうでなければ、<see langword=\"false\" />。 |
 

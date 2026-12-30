@@ -14,24 +14,24 @@ url: /ja/python-net/aspose.gis.projections/projectionparameters/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [ProjectionParameters()](#ProjectionParameters__1) | ProjectionParameters クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 方位角 | Nullable<double> | 読み/書き |  |
+| 方位角 | Nullable<double> | r/w |  |
 | ellipsoid_properties | [EllipsoidProperties](/psd/python-net/aspose.gis.projections/ellipsoidproperties) | r/w |    |
-| false_easting | double | 読み/書き |  |
-| false_northing | double | 読み/書き |  |
-| height_of_origin | double | 読み/書き |  |
-| latitude_of_first_standard_parallel | Nullable<double> | 読み/書き |  |
-| latitude_of_origin | double | 読み/書き |  |
-| latitude_of_pseudo_standard_parallel | Nullable<double> | 読み/書き |  |
-| latitude_of_second_standard_parallel | Nullable<double> | 読み/書き |  |
-| longitude_of_origin | double | 読み/書き |  |
-| rectified_grid_angle | Nullable<double> | 読み/書き |  |
-| scale_factor | Nullable<double> | 読み/書き |  |
+| 偽東座標 | double | r/w |  |
+| 偽北座標 | double | r/w |  |
+| 原点の高さ | double | r/w |  |
+| 第一標準平行の緯度 | Nullable<double> | r/w |  |
+| 原点の緯度 | double | r/w |  |
+| 疑似標準平行の緯度 | Nullable<double> | r/w |  |
+| 第二標準平行の緯度 | Nullable<double> | r/w |  |
+| 原点の経度 | double | r/w |  |
+| 整形格子角 | Nullable<double> | r/w |  |
+| スケール係数 | Nullable<double> | r/w |  |
 
 
 ### Constructor: ProjectionParameters() {#ProjectionParameters__1}

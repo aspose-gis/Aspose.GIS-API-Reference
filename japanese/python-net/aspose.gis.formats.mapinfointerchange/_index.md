@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.mapinfointerchange/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [MapInfoInterchangeDriver](/psd/python-net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/) | MapInfo Interchange フォーマット用のドライバーです。 |
-| [MapInfoInterchangeOptions](/psd/python-net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/) | MapInfo Interchange フォーマット用のドライバー固有オプションです。 |
+| [MapInfoInterchangeOptions](/psd/python-net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/) | MapInfo Interchange フォーマットのドライバー固有オプションです。 |

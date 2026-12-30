@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapObjectsHeader()](#MapObjectsHeader__1) | MapObjectsHeader クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| center_x | int | 読み/書き |  |
-| center_y | int | 読み/書き |  |
-| first_coordinate_block | int | 読み/書き |  |
-| identifier | short | 読み/書き |  |
-| last_coordinate_block | int | 読み/書き |  |
-| used_bytes_count | short | 読み/書き |  |
+| center_x | int | r/w |  |
+| center_y | int | r/w |  |
+| first_coordinate_block | int | r/w |  |
+| 識別子 | short | r/w |  |
+| last_coordinate_block | int | r/w |  |
+| used_bytes_count | short | r/w |  |
 
 
 ### Constructor: MapObjectsHeader() {#MapObjectsHeader__1}

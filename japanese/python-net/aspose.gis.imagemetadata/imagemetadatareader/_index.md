@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_reader(file_name)](#get_reader_file_name_1) | EXIF タグ用のリーダーインスタンスを作成します |
 | [get_reader(stream)](#get_reader_stream_2) | EXIF タグ用のリーダーインスタンスを作成します |
@@ -23,7 +23,7 @@ url: /ja/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [save(file_name, format)](#save_file_name_format_5) | 元のファイルが変更ロックされているため、新しいファイルに保存します |
 | [save(stream)](#save_stream_6) | 変更を別のストリームに保存しています |
 | [save(stream, format)](#save_stream_format_7) | 変更を別のストリームに保存しています |
-| [set_artist(artist)](#set_artist_artist_8) | EXIF アーティストタグを保存し、データを追加または上書きします。 |
+| [set_artist(artist)](#set_artist_artist_8) | EXIF Artist タグを保存し、データを追加または上書きします。 |
 | [set_description(description)](#set_description_description_9) | EXIF ImageDescription タグを保存し、データを追加または上書きします。 |
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | EXIF GPSLatitudeRef、GPSLongitudeRef、GPSLatitude、GPSLongitude タグを保存し、データを追加または上書きします。 |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | EXIF ImageWidth と ImageHeight タグを保存し、データを追加または上書きします。 |
@@ -164,7 +164,7 @@ EXIF タグ用のリーダーインスタンスを作成します
  set_artist(artist) 
 ```
 
-EXIF アーティストタグを保存し、データを追加または上書きします。
+EXIF Artist タグを保存し、データを追加または上書きします。
 
 **Parameters:**
 
@@ -232,7 +232,7 @@ EXIF ModifyDate（DataTime）タグを保存し、データを追加または上
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| modify_date | datetime | 修正日。 |
+| modify_date | datetime | 変更日。 |
 
 ### Method: try_get_artist(artist) {#try_get_artist_artist_13}
 
@@ -253,7 +253,7 @@ EXIF タグ Artist を検索し、タグが見つからない場合は null を�
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 成功した場合は True |
+| bool | 成功した場合は true |
 
 
 ### Method: try_get_description(description) {#try_get_description_description_14}
@@ -275,7 +275,7 @@ EXIF タグ ImageDescription を検索し、タグが見つからない場合は
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 成功した場合は True |
+| bool | 成功した場合は true |
 
 
 ### Method: try_get_geo_location(geo_location) {#try_get_geo_location_geo_location_15}
@@ -297,7 +297,7 @@ EXIF のタグセット GPSLatitudeRef、GPSLongitudeRef、GPSLatitude、GPSLong
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 成功した場合は True |
+| bool | 成功した場合は true |
 
 
 ### Method: try_get_image_size(image_size) {#try_get_image_size_image_size_16}
@@ -319,7 +319,7 @@ EXIF のタグセット ImageWidth と ImageHeight を検索し、タグが存�
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 成功した場合は True |
+| bool | 成功した場合は true |
 
 
 ### Method: try_get_modify_date(modify_date) {#try_get_modify_date_modify_date_17}
@@ -335,12 +335,12 @@ EXIF タグ ModifyDate（DataTime）を検索し、タグが見つからない�
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| modify_date | datetime[] | 修正日。 |
+| modify_date | datetime[] | 変更日。 |
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| bool | 成功した場合は True |
+| bool | 成功した場合は true |
 
 

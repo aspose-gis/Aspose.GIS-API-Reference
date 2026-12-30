@@ -16,9 +16,9 @@ url: /ja/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | <c>NullColorizer</c> のインスタンスを取得します。 |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | この[NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) は何も描画せず、適用されたセルのレンダリングを実質的にスキップします。 |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | この [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) は何も描画せず、適用されたセルのレンダリングを実質的にスキップします。 |
 
 

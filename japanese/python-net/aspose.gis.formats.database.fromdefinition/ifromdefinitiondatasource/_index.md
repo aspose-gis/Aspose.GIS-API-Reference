@@ -14,9 +14,9 @@ url: /ja/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [get_empty_layer()](#get_empty_layer__1) | 空のレイヤーを作成できます。これはデータベースに新しいレコードを追加するだけの場合に便利です。<br/>            後でそのレイヤーを使用して新しく追加されたレコードを編集できます。 |
+| [get_empty_layer()](#get_empty_layer__1) | 空のレイヤーを作成できます。データベースに新しいレコードを追加するだけの場合に便利です。<br/>            後でそのレイヤーを使用して新しく追加されたレコードを編集できます。 |
 
 
 ### Method: get_empty_layer() {#get_empty_layer__1}
@@ -26,7 +26,7 @@ url: /ja/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
  get_empty_layer() 
 ```
 
-空のレイヤーを作成できます。これはデータベースに新しいレコードを追加するだけの場合に便利です。<br/>            後でそのレイヤーを使用して新しく追加されたレコードを編集できます。
+空のレイヤーを作成できます。データベースに新しいレコードを追加するだけの場合に便利です。<br/>            後でそのレイヤーを使用して新しく追加されたレコードを編集できます。
 
 **Returns**
 

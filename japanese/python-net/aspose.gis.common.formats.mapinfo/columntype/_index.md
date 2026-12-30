@@ -14,15 +14,15 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo/columntype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | CHAR |  |
 | DATE |  |
 | DATE_TIME |  |
 | DECIMAL |  |
 | FLOAT |  |
-| 整数 |  |
+| INTEGER |  |
 | LARGE_INTEGER |  |
 | LOGICAL |  |
 | SMALL_INTEGER |  |
-| 時間 |  |
+| TIME |  |

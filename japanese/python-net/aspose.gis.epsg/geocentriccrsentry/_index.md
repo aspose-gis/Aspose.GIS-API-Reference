@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.epsg/geocentriccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | GeocentricCrsEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| データム_コード | int | r |  |
+| datum_code | int | r |  |
 | 名前 | string | r |  |
-| 単位_コード | int | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, unit_code, datum_code)](#create_name_unit_code_datum_code_1) |    |
 
@@ -52,8 +52,8 @@ GeocentricCrsEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 単位_コード | int |  |
-| データム_コード | int |  |
+| unit_code | int |  |
+| datum_code | int |  |
 
 **Returns**
 

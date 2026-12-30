@@ -14,20 +14,20 @@ url: /ja/python-net/aspose.gis.epsg/geographiccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeographicCrsEntry()](#GeographicCrsEntry__1) | GeographicCrsEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| データム_コード | int | r |  |
+| datum_code | int | r |  |
 | 非推奨 | bool | r |  |
 | 名前 | string | r |  |
 | 三次元 | bool | r |  |
-| to_WGS_84_エントリ_インデックス | int | r |  |
-| 単位_コード | int | r |  |
+| to_wgs_84_entry_index | int | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)](#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1) |    |
 
@@ -55,9 +55,9 @@ GeographicCrsEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| to_WGS_84_エントリ_インデックス | int |  |
-| データム_コード | int |  |
-| 単位_コード | int |  |
+| to_wgs_84_entry_index | int |  |
+| datum_code | int |  |
+| unit_code | int |  |
 | 三次元 | bool |  |
 | 非推奨 | bool |  |
 

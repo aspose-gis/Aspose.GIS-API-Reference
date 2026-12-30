@@ -5,7 +5,7 @@ weight: 330
 url: /ja/python-net/aspose.gis.geometries/geometrydimension/
 ---
 
-1つの [Geometry](/psd/python-net/aspose.gis.geometries/geometry/) の位相次元です。
+[Geometry](/psd/python-net/aspose.gis.geometries/geometry/) の位相次元です。
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.geometries/geometrydimension/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | LINE | 1 次元（線）。 |
 | POINT | 0 次元（点）。 |

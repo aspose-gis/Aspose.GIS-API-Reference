@@ -16,18 +16,18 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | RuleBasedSymbolizer クラスの新しいインスタンスを初期化します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリの描画を実質的にスキップします。 |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) は何も描画せず、適用されたジオメトリのレンダリングを実質的にスキップします。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | ルールを追加します。 |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | フィルタリングルールに一致しないフィーチャに適用されるシンボライザーを追加します。 |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | フィルタリング ルールに一致しないフィーチャに適用されるシンボライザーを追加します。 |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -61,11 +61,11 @@ RuleBasedSymbolizer クラスの新しいインスタンスを初期化します
  add_else_rule(symbolizer) 
 ```
 
-フィルタリングルールに一致しないフィーチャに適用されるシンボライザーを追加します。
+フィルタリング ルールに一致しないフィーチャに適用されるシンボライザーを追加します。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | シンボライザーです。 |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | シンボライザー。 |
 

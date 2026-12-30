@@ -16,26 +16,26 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | 子要素を取得します。 |
-| 東 | double | 読み/書き | 'LatLonBox' ノードの東。 |
-| max_altitude | Nullable<double> | 読み/書き | 'LatLonBox' ノードの MaxAltitude。 |
-| min_altitude | Nullable<double> | 読み/書き | 'LatLonBox' ノードの MinAltitude。 |
+| 東 | double | r/w | 'LatLonBox' ノードの東側。 |
+| max_altitude | Nullable<double> | r/w | 'LatLonBox' ノードの MaxAltitude。 |
+| min_altitude | Nullable<double> | r/w | 'LatLonBox' ノードの MinAltitude。 |
 | name_without_prefix | string | r | プレフィックスなしの名前を取得します。 |
-| node_name | string | 読み/書き | 名前を取得または設定します。 |
-| node_value | string | 読み/書き | 値を取得または設定します。 |
-| 北 | double | 読み/書き | 'LatLonBox' ノードの北。 |
+| node_name | string | r/w | 名前を取得または設定します。 |
+| node_value | string | r/w | 値を取得または設定します。 |
+| 北 | double | r/w | 'LatLonBox' ノードの北側。 |
 | プレフィックス | string | r | プレフィックスを取得します。 |
-| 回転 | Nullable<double> | 読み/書き | 'LatLonBox' ノードの回転。 |
-| 南 | double | 読み/書き | 'LatLonBox' ノードの南。 |
-| 西 | double | 読み/書き | 'LatLonBox' ノードの西。 |
+| 回転 | Nullable<double> | r/w | 'LatLonBox' ノードの Rotation。 |
+| 南 | double | r/w | 'LatLonBox' ノードの南側。 |
+| 西 | double | r/w | 'LatLonBox' ノードの西側。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | 子要素を追加します。 |
-| [as_bool()](#as_bool__2) | bool にキャストした値を返します |
-| [as_double()](#as_double__3) | double にキャストした値を返します。 |
+| [as_bool()](#as_bool__2) | 値を bool にキャストして返します。 |
+| [as_double()](#as_double__3) | 値を double にキャストして返します。 |
 | [as_int()](#as_int__4) | int にキャストされた値を返します。 |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | 名前で XML ノードを検索します |
 | [get_node_by_name(name)](#get_node_by_name_name_6) | 名前でノードを取得します。注意してください、このメソッドは最初に見つかった Node を返します。<br/>            見つかるレベルは関係ありません |
@@ -65,7 +65,7 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox/
  as_bool() 
 ```
 
-bool にキャストした値を返します
+値を bool にキャストして返します。
 
 **Returns**
 
@@ -81,7 +81,7 @@ bool にキャストした値を返します
  as_double() 
 ```
 
-double にキャストした値を返します。
+値を double にキャストして返します。
 
 **Returns**
 
@@ -125,7 +125,7 @@ int にキャストされた値を返します。
 
 | 型 | 説明 |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | 名前で取得する XML ノードの配列 |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | 名前で取得した XML ノードの配列 |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -141,7 +141,7 @@ int にキャストされた値を返します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 名前 | string | 見つけたいノードの名前です。 |
+| 名前 | string | 検索したいノードの名前。 |
 
 **Returns**
 

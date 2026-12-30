@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.indexing.qixtree/qixtree/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [nearest_candidate_to(point)](#nearest_candidate_to_point_1) |    |
 | [open(path)](#open_path_2) |    |

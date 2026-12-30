@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.labeling/label/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Label クラスの新しいインスタンスを初期化します。 |
+| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Label クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
 | 優先度 | int | r |  |
@@ -33,7 +33,7 @@ url: /ja/python-net/aspose.gis.labeling/label/
  Label(text, style, positions, priority) 
 ```
 
-Label クラスの新しいインスタンスを初期化します。
+Label クラスの新しいインスタンスを初期化します
 
 **Parameters:**
 

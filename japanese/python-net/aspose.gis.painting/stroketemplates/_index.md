@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.painting/stroketemplates/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [StrokeTemplates()](#StrokeTemplates__1) | StrokeTemplates クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | DASH_DOT_DOT_MULTIPLIERS [static] | double | r |  |
 | DASH_DOT_MULTIPLIERS [static] | double | r |  |
 | DASH_MULTIPLIERS [static] | double | r |  |
 | DOT_MULTIPLIERS [static] | double | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [is_equal_pattern(multipliers, pattern)](#is_equal_pattern_multipliers_pattern_1) |    |
 

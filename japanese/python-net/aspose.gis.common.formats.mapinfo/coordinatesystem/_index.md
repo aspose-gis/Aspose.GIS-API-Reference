@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [CoordinateSystem()](#CoordinateSystem__1) | CoordinateSystem クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | datum | [Datum](/psd/python-net/aspose.gis.common.formats.mapinfo/datum) | r |    |
-| projection_id | byte | 読み/書き |  |
+| projection_id | byte | r/w |  |
 | projection_parameters | double | r |  |
 | unit_id | [UnitId](/psd/python-net/aspose.gis.common.formats.mapinfo/unitid) | r/w |    |
 

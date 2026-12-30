@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.epsg/geographicdatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GeographicDatumEntry()](#GeographicDatumEntry__1) | GeographicDatumEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 楕円体_コード | int | r |  |
+| ellipsoid_code | int | r |  |
 | 名前 | string | r |  |
-| 本初子午線_コード | int | r |  |
+| prime_meridian_code | int | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, ellipsoid_code, prime_meridian_code)](#create_name_ellipsoid_code_prime_meridian_code_1) |    |
 
@@ -52,8 +52,8 @@ GeographicDatumEntry クラスの新しいインスタンスを初期化しま�
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 楕円体_コード | int |  |
-| 本初子午線_コード | int |  |
+| ellipsoid_code | int |  |
+| prime_meridian_code | int |  |
 
 **Returns**
 

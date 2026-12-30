@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.epsg/primemeridianentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | PrimeMeridianEntry クラスの新しいインスタンスを初期化します |
 | [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | PrimeMeridianEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 経度_度数 | double | r |  |
+| longitude_in_degrees | double | r |  |
 | 名前 | string | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, longitude_in_degrees)](#create_name_longitude_in_degrees_1) |    |
 
@@ -52,7 +52,7 @@ PrimeMeridianEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 経度_度数 | double |  |
+| longitude_in_degrees | double |  |
 
 ### Method: create(name, longitude_in_degrees)  [static] {#create_name_longitude_in_degrees_1}
 
@@ -68,7 +68,7 @@ PrimeMeridianEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| 経度_度数 | double |  |
+| longitude_in_degrees | double |  |
 
 **Returns**
 

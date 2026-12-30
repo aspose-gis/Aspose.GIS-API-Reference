@@ -1,5 +1,5 @@
 ---
-title: "カラークラス"
+title: "Color クラス"
 type: docs
 weight: 20
 url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/color/
@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Color()](#Color__1) | Color クラスの新しいインスタンスを初期化します |
 | [Color(r, g, b)](#Color_r_g_b_2) | Color クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 青 | byte | r |  |
 | 緑 | byte | r |  |

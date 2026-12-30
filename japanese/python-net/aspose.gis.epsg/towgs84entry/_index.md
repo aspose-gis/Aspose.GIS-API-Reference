@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.epsg/towgs84entry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [ToWgs84Entry()](#ToWgs84Entry__1) | ToWgs84Entry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dx | float | r |  |
 | dy | float | r |  |
@@ -28,7 +28,7 @@ url: /ja/python-net/aspose.gis.epsg/towgs84entry/
 | rz | float | r |  |
 | スケール | float | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(dx, dy, dz, rx, ry, rz, scale)](#create_dx_dy_dz_rx_ry_rz_scale_1) |    |
 

@@ -14,16 +14,16 @@ url: /ja/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | デフォルトで初期フィールドを持つインスタンスを作成します。 |
 | [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | インスタンス [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) のコピーを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 距離 | double | 読み/書き | ポイントが別のポイントに近いかをチェックするパラメータです。デフォルト値は 0 です。 |
+| distance | double | r/w | ポイントが別のポイントに近いかをチェックするパラメータです。デフォルト値は 0 です。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | オブジェクトのコピーを作成します。 |
 
@@ -50,7 +50,7 @@ url: /ja/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| source | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | 元のオブジェクト。 |
+| source | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | 元のオブジェクトです。 |
 
 ### Method: clone() {#clone__1}
 
@@ -65,6 +65,6 @@ url: /ja/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 
 | 型 | 説明 |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | オプションのクローン。 |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | オプションのクローンです。 |
 
 

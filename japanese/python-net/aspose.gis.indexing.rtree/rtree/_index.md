@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.indexing.rtree/rtree/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| is_new | bool | r |  |
+| 新規かどうか | bool | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | insert(data_extent, data_id) |  |
 | [nearest_candidate_to(point)](#nearest_candidate_to_point_1) |    |
@@ -64,7 +64,7 @@ url: /ja/python-net/aspose.gis.indexing.rtree/rtree/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| filename | string |  |
+| ファイル名 | string |  |
 | options | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions) |  |
 
 **Returns**
@@ -88,7 +88,7 @@ url: /ja/python-net/aspose.gis.indexing.rtree/rtree/
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
-| max_values_per_node | int |  |
+| ノードあたりの最大値 | int |  |
 
 **Returns**
 
@@ -133,7 +133,7 @@ url: /ja/python-net/aspose.gis.indexing.rtree/rtree/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| max_values_per_node | int |  |
+| ノードあたりの最大値 | int |  |
 
 **Returns**
 

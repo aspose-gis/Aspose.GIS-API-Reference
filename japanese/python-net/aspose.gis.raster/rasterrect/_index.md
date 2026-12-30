@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.raster/rasterrect/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [RasterRect(x, y, width, height)](#RasterRect_x_y_width_height_1) | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) のインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | 高さ | int | r | 高さ（行数）を取得します。 |
 | width | int | r | 幅（列数）を取得します。 |
@@ -39,8 +39,8 @@ url: /ja/python-net/aspose.gis.raster/rasterrect/
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| x | int | 左上隅の x 座標（開始列）。番号は 0 から始まります。 |
-| y | int | 左上隅の y 座標（開始行）。番号は 0 から始まります。 |
+| x | int | 左上隅の x 座標（開始列）です。番号は 0 から始まります。 |
+| y | int | 左上隅の y 座標（開始行）です。番号は 0 から始まります。 |
 | width | int | 幅（列数）の値です。 |
 | 高さ | int | 高さ（行数）の値です。 |
 

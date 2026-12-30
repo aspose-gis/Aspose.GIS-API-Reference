@@ -16,18 +16,18 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [Polyline()](#Polyline__1) | Polyline クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| 線 | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | 読み/書き |  |
-| ペン | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | 読み/書き |  |
-| 滑らか | bool | 読み/書き |  |
+| 線 | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| ペン | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| 滑らか | bool | r/w |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

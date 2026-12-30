@@ -1,5 +1,5 @@
 ---
-title: "WkbType 列挙体"
+title: "WkbType 列挙型"
 type: docs
 weight: 30
 url: /ja/python-net/aspose.gis.common.formats.wkb/wkbtype/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.wkb/wkbtype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | CIRCULAR_STRING |  |
 | COMPOUND_CURVE |  |

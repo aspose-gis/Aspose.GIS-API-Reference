@@ -1,5 +1,5 @@
 ---
-title: "Quadrant 列挙"
+title: "Quadrant 列挙型"
 type: docs
 weight: 1200
 url: /ja/python-net/aspose.gis.common/quadrant/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common/quadrant/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | NORTH_EAST |  |
 | NORTH_WEST |  |

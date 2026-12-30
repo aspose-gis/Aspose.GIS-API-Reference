@@ -14,20 +14,20 @@ url: /ja/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [WayOptions(scale)](#WayOptions_scale_1) | デフォルトオプションを使用してインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | 経路のゴールポイント |
-| is_move_only_road | bool | 読み/書き | 道路のみで経路を見つける |
+| is_move_only_road | bool | r/w | 道路だけで経路を探す |
 | is_scale_fixed | bool | r | スケールは一定です |
-| 半径 | double | 読み/書き | 検索の半径 |
-| スケール | int | 読み/書き | 地図のスケール |
+| 半径 | double | r/w | 検索用半径 |
+| スケール | int | r/w | マップのスケール |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | 経路の開始点 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | オブジェクトを相互にクローンします。 |
 
@@ -60,6 +60,6 @@ url: /ja/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 
 | 型 | 説明 |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | オブジェクトを相互にクローンします [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/)。 |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | オブジェクトを相互にクローンする [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/)。 |
 
 

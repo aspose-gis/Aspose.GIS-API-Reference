@@ -1,5 +1,5 @@
 ---
-title: "GeneratorPlaces 列挙型"
+title: "GeneratorPlaces 列挙体"
 type: docs
 weight: 210
 url: /ja/python-net/aspose.gis.geotools/generatorplaces/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.geotools/generatorplaces/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | RANDOM | ランダムに配置。 |
 | REGULAR | 中心に配置 |

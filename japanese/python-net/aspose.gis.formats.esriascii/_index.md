@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.esriascii/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | Esri ASCII Grid のドライバーです。 |
+| [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | Esri ASCII Grid 用ドライバーです。 |
 | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions/) | EsriAscii 形式のドライバー固有オプション。 |

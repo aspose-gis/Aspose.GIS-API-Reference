@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats/delayedreadwritestream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(path, initial_access)](#create_path_initial_access_1) |    |
 

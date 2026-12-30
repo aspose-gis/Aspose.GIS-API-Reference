@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.rendering.symbolizers/renderingorder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | BY_FEATURES | すべてのシンボライザーでフィーチャを描画し、次のフィーチャへ進みます。 |
-| BY_LAYERS | シンボライザーごとにすべてのフィーチャを描画し、次のシンボライザーへ描画を進めます。 |
+| BY_LAYERS | シンボライザーで全てのフィーチャを描画し、次のシンボライザーへ進みます。 |

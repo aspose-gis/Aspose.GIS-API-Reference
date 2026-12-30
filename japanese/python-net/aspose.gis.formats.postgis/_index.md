@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.postgis/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [PostGisDriver](/psd/python-net/aspose.gis.formats.postgis/postgisdriver/) | PostGIS データベース用のドライバーです。 |
-| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | PostGis 形式のドライバー固有オプションです。<br/>            現在のところ、ドライバーはカスタマイズ可能なオプションを提供していません。 |
+| [PostGisOptions](/psd/python-net/aspose.gis.formats.postgis/postgisoptions/) | PostGis 形式のドライバー固有オプションです。<br/>            現時点では、ドライバーはカスタマイズ可能なオプションを提供していません。 |

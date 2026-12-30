@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.labeling.line/lineplacercontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [LinePlacerContext()](#LinePlacerContext__1) | LinePlacerContext クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| candidates_limit | double | 読み/書き |  |
-| label_height | double | 読み/書き |  |
-| label_width | double | 読み/書き |  |
-| line_offset | double | 読み/書き |  |
-| max_angle_inside | double | 読み/書き |  |
-| max_angle_outside | double | 読み/書き |  |
+| candidates_limit | double | r/w |  |
+| label_height | double | r/w |  |
+| label_width | double | r/w |  |
+| line_offset | double | r/w |  |
+| max_angle_inside | double | r/w |  |
+| max_angle_outside | double | r/w |  |
 
 
 ### Constructor: LinePlacerContext() {#LinePlacerContext__1}

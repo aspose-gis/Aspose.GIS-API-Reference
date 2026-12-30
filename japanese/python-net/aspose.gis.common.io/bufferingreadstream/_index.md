@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.io/bufferingreadstream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | BufferingReadStream クラスの新しいインスタンスを初期化します |
 

@@ -14,12 +14,12 @@ url: /ja/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | 新しい [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) のインスタンスを作成します。 |
 | [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | 新しい [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) のインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dx | double | r | Dx（メートル）。 |
 | dy | double | r | Dy（メートル）。 |

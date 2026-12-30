@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [DBaseOptions()](#DBaseOptions__1) | DBaseOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| is_trim_long_data | bool | 読み/書き |  |
-| write_code_page_file | bool | 読み/書き |  |
+| is_trim_long_data | bool | r/w |  |
+| write_code_page_file | bool | r/w |  |
 
 
 ### Constructor: DBaseOptions() {#DBaseOptions__1}

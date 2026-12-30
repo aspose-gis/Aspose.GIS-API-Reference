@@ -14,21 +14,21 @@ url: /ja/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid()](#FileGdbCoordinatePrecisionGrid__1) | FileGdbCoordinatePrecisionGrid クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| m_origin | Nullable<double> | 読み/書き | M 座標の原点を取得または設定します。<see langword=\"null\" /> に設定された場合、既定が使用されます。 |
-| m_scale | Nullable<double> | 読み/書き | M 座標のスケールを取得または設定します。<see langword=\"null\" /> に設定された場合、既定が使用されます。 |
-| x_origin | Nullable<double> | 読み/書き | X 座標の原点を取得または設定します。<see langword=\"null\" /> に設定した場合、既定が使用されます。 |
-| xy_scale | Nullable<double> | 読み/書き | X および Y 座標のスケールを取得または設定します。<see langword=\"null\" /> に設定した場合、既定が使用されます。 |
-| y_origin | Nullable<double> | 読み/書き | Y 座標の原点を取得または設定します。<see langword=\"null\" /> に設定した場合、既定が使用されます。 |
-| z_origin | Nullable<double> | 読み/書き | Z 座標の原点を取得または設定します。<see langword=\"null\" /> に設定した場合、既定が使用されます。 |
-| z_scale | Nullable<double> | 読み/書き | Z 座標のスケールを取得または設定します。<see langword=\"null\" /> に設定した場合、既定が使用されます。 |
+| m_origin | Nullable<double> | r/w | M 座標の原点を取得または設定します。<see langword="null" /> に設定された場合、既定値が使用されます。 |
+| m_scale | Nullable<double> | r/w | M 座標のスケールを取得または設定します。<see langword="null" /> に設定された場合、既定値が使用されます。 |
+| x_origin | Nullable<double> | r/w | X 座標の原点を取得または設定します。<see langword=\"null\" /> に設定した場合、デフォルトが使用されます。 |
+| xy_scale | Nullable<double> | r/w | X および Y 座標のスケールを取得または設定します。<see langword=\"null\" /> に設定した場合、デフォルトが使用されます。 |
+| y_origin | Nullable<double> | r/w | Y 座標の原点を取得または設定します。<see langword=\"null\" /> に設定した場合、デフォルトが使用されます。 |
+| z_origin | Nullable<double> | r/w | Z 座標の原点を取得または設定します。<see langword=\"null\" /> に設定した場合、デフォルトが使用されます。 |
+| z_scale | Nullable<double> | r/w | Z 座標のスケールを取得または設定します。<see langword=\"null\" /> に設定した場合、デフォルトが使用されます。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create_from_rectangle(p1, p2)](#create_from_rectangle_p1_p2_1) | <c>FileGdbCoordinatePrecisionGrid</c> を新規作成し、矩形内のすべての値が表現可能になるようにします。 |
 

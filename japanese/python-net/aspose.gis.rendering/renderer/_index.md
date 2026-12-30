@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.rendering/renderer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [render(map, output_path)](#render_map_output_path_1) | マップをレンダリングします。 |
 | [render(map, output_path)](#render_map_output_path_2) | マップをレンダリングします。 |

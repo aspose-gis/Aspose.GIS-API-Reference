@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.geotools.layersmap/mapsizemodes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | AUTO | 自動マップサイズ。 |
 | CUSTOM | オプションの [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) と [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) からサイズを使用します。 |

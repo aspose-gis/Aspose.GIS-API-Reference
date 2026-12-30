@@ -16,11 +16,11 @@ url: /ja/python-net/aspose.gis.raster/rasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [RasterBand(data_type)](#RasterBand_data_type_1) | [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) のインスタンスを作成します。 |
+| [RasterBand(data_type)](#RasterBand_data_type_1) | インスタンスを作成します [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/)。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | 各セルに格納されている値の型を取得します。 |
 
@@ -32,7 +32,7 @@ url: /ja/python-net/aspose.gis.raster/rasterband/
  RasterBand(data_type) 
 ```
 
-[RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) のインスタンスを作成します。
+インスタンスを作成します [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/)。
 
 **Parameters:**
 

@@ -14,17 +14,17 @@ url: /ja/python-net/aspose.gis.raster.web/webtile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| cell_x | int | r | タイルの X 列です。 |
-| cell_y | int | r | タイルの Y 行です。 |
+| cell_x | int | r | タイルの X 列。 |
+| cell_y | int | r | タイルの Y 行。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | 画像のバイトシーケンスを返します |
-| [as_path()](#as_path__2) | タイルのコンテンツを URL またはファイルへのパスとして提示します。 |
-| [as_raster()](#as_raster__3) | タイル コンテンツを Raster レイヤーとして提示します。 |
-| [get_extent()](#get_extent__4) | このレイヤーの空間範囲を提示します。 |
+| [as_path()](#as_path__2) | タイルの内容を Url またはファイルへのパスとして提示します。 |
+| [as_raster()](#as_raster__3) | タイルコンテンツをラスターレイヤーとして表示します。 |
+| [get_extent()](#get_extent__4) | このレイヤーの空間範囲を表示します。 |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -50,7 +50,7 @@ url: /ja/python-net/aspose.gis.raster.web/webtile/
  as_path() 
 ```
 
-タイルのコンテンツを URL またはファイルへのパスとして提示します。
+タイルの内容を Url またはファイルへのパスとして提示します。
 
 **Returns**
 
@@ -66,13 +66,13 @@ url: /ja/python-net/aspose.gis.raster.web/webtile/
  as_raster() 
 ```
 
-タイル コンテンツを Raster レイヤーとして提示します。
+タイルコンテンツをラスターレイヤーとして表示します。
 
 **Returns**
 
 | 型 | 説明 |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Raster。 |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | ラスタ。 |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -82,7 +82,7 @@ url: /ja/python-net/aspose.gis.raster.web/webtile/
  get_extent() 
 ```
 
-このレイヤーの空間範囲を提示します。
+このレイヤーの空間範囲を表示します。
 
 **Returns**
 

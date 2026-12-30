@@ -9,6 +9,6 @@ url: /ja/python-net/aspose.gis.formats.pngw/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [PngWDriver](/psd/python-net/aspose.gis.formats.pngw/pngwdriver/) | PngW ラスター用のドライバーです。 |
+| [PngWDriver](/psd/python-net/aspose.gis.formats.pngw/pngwdriver/) | PngW ラスタ用のドライバーです。 |

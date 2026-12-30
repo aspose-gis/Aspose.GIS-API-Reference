@@ -16,24 +16,24 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/kmlgroundoverlayinfo/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | 子要素を取得します。 |
-| draw_order | double | 読み/書き | DrawOrder の 'GroundOverlay' ノード。 |
-| icon | [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo) | r/w | IconPath の 'GroundOverlay' ノード。 |
+| draw_order | double | r/w | DrawOrder of 'GroundOverlay' node. |
+| icon | [IconInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/iconinfo) | r/w | IconPath of 'GroundOverlay' node. |
 | lat_lon_box | [KmlLatLonBox](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox) | r/w | Kml の 'LatLonAltBox' ノードからオブジェクトを指定します。 |
-| 名前 | string | 読み/書き | Ground Overlay の名前 |
+| 名前 | string | r/w | Ground Overlay の名前 |
 | name_without_prefix | string | r | プレフィックスなしの名前を取得します。 |
-| node_name | string | 読み/書き | 名前を取得または設定します。 |
-| node_value | string | 読み/書き | 値を取得または設定します。 |
+| node_name | string | r/w | 名前を取得または設定します。 |
+| node_value | string | r/w | 値を取得または設定します。 |
 | プレフィックス | string | r | プレフィックスを取得します。 |
-| visibility | bool | 読み/書き | Ground Overlay の可視性 |
+| visibility | bool | r/w | Ground Overlay の可視性 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | 子要素を追加します。 |
-| [as_bool()](#as_bool__2) | bool にキャストした値を返します |
-| [as_double()](#as_double__3) | double にキャストした値を返します。 |
+| [as_bool()](#as_bool__2) | 値を bool にキャストして返します。 |
+| [as_double()](#as_double__3) | 値を double にキャストして返します。 |
 | [as_int()](#as_int__4) | int にキャストされた値を返します。 |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | 名前で XML ノードを検索します |
 | [get_node_by_name(name)](#get_node_by_name_name_6) | 名前でノードを取得します。注意してください、このメソッドは最初に見つかった Node を返します。<br/>            見つかるレベルは関係ありません |
@@ -63,7 +63,7 @@ url: /ja/python-net/aspose.gis.formats.kml.specificfields/kmlgroundoverlayinfo/
  as_bool() 
 ```
 
-bool にキャストした値を返します
+値を bool にキャストして返します。
 
 **Returns**
 
@@ -79,7 +79,7 @@ bool にキャストした値を返します
  as_double() 
 ```
 
-double にキャストした値を返します。
+値を double にキャストして返します。
 
 **Returns**
 
@@ -123,7 +123,7 @@ int にキャストされた値を返します。
 
 | 型 | 説明 |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | 名前で取得する XML ノードの配列 |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | 名前で取得した XML ノードの配列 |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -139,7 +139,7 @@ int にキャストされた値を返します。
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| 名前 | string | 見つけたいノードの名前です。 |
+| 名前 | string | 検索したいノードの名前。 |
 
 **Returns**
 

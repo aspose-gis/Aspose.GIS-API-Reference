@@ -1,5 +1,5 @@
 ---
-title: "GdbTableVersion 列挙体"
+title: "GdbTableVersion 列挙型"
 type: docs
 weight: 210
 url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | VERSION10 |  |
 | VERSION9 |  |

@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapTilesOptions()](#MapTilesOptions__1) | MapTilesOptions クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| level | int | 読み/書き | タイルを読み込むためのズームレベルです。デフォルトは 3 です。 |
-| URL | string | 読み/書き | ファイルへの URL またはパス。 |
+| level | int | r/w | タイルを読み込むためのズームレベルです。デフォルトは 3 です。 |
+| url | string | r/w | ファイルへの URL またはパス。 |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}

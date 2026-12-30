@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.geotools.mapbuilder/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/) | 表面または領域上にジオメトリを生成するためのオプションです。 |
+| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/) | 表面またはエリア上にジオメトリを生成するオプションです。 |
 | [MapLayersGenerator](/psd/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/) | マップレイヤー ジェネレーター |

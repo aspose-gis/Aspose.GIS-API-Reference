@@ -16,19 +16,19 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbPointShape()](#GdbPointShape__1) | GdbPointShape クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | Nullable<double> | 読み/書き |  |
-| x | double | 読み/書き |  |
-| y | double | 読み/書き |  |
-| z | Nullable<double> | 読み/書き |  |
+| m | Nullable<double> | r/w |  |
+| x | double | r/w |  |
+| y | double | r/w |  |
+| z | Nullable<double> | r/w |  |
 
 
 ### Constructor: GdbPointShape() {#GdbPointShape__1}

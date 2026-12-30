@@ -14,16 +14,16 @@ url: /ja/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapGeneratorOptions()](#MapGeneratorOptions__1) | デフォルトオプションを使用してインスタンスを作成します。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 高さ | int | 読み/書き | マップの高さ（行数）。 |
-| width | int | 読み/書き | マップの幅（列数）。 |
+| 高さ | int | r/w | マップの高さ（行数）。 |
+| width | int | r/w | マップの幅（列数）。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | オブジェクトを相互にクローンします。 |
 

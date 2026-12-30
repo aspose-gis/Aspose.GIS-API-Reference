@@ -14,18 +14,18 @@ url: /ja/python-net/aspose.gis.epsg/ellipsoidentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [EllipsoidEntry()](#EllipsoidEntry__1) | EllipsoidEntry クラスの新しいインスタンスを初期化します |
 | [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | EllipsoidEntry クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| inverse_flattening | double | r |  |
+| 逆平坦率 | double | r |  |
 | 名前 | string | r |  |
-| semi_major_axis | double | r |  |
+| 長半径 | double | r |  |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [create(name, semi_major_axis, inverse_flattening)](#create_name_semi_major_axis_inverse_flattening_1) |    |
 
@@ -53,8 +53,8 @@ EllipsoidEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| semi_major_axis | double |  |
-| inverse_flattening | double |  |
+| 長半径 | double |  |
+| 逆平坦率 | double |  |
 
 ### Method: create(name, semi_major_axis, inverse_flattening)  [static] {#create_name_semi_major_axis_inverse_flattening_1}
 
@@ -70,8 +70,8 @@ EllipsoidEntry クラスの新しいインスタンスを初期化します
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
 | 名前 | string |  |
-| semi_major_axis | double |  |
-| inverse_flattening | double |  |
+| 長半径 | double |  |
+| 逆平坦率 | double |  |
 
 **Returns**
 

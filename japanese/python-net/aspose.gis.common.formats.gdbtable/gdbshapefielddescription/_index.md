@@ -16,33 +16,33 @@ url: /ja/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | GdbShapeFieldDescription クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alias | string | 読み/書き |  |
+| エイリアス | string | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| default_value | object | 読み/書き |  |
+| default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
-| has_m | bool | 読み/書き |  |
-| has_z | bool | 読み/書き |  |
-| is_nullable | bool | 読み/書き |  |
-| m_origin | double | 読み/書き |  |
-| m_scale | double | 読み/書き |  |
-| m_tolerance | double | 読み/書き |  |
-| 名前 | string | 読み/書き |  |
-| srs_wkt | string | 読み/書き |  |
+| has_m | bool | r/w |  |
+| has_z | bool | r/w |  |
+| is_nullable | bool | r/w |  |
+| m_origin | double | r/w |  |
+| m_scale | double | r/w |  |
+| m_tolerance | double | r/w |  |
+| 名前 | string | r/w |  |
+| srs_wkt | string | r/w |  |
 | unknown_srs_string [static] | string | r |  |
-| width | uint | 読み/書き |  |
-| x_origin | double | 読み/書き |  |
-| xy_scale | double | 読み/書き |  |
-| xy_tolerance | double | 読み/書き |  |
-| y_origin | double | 読み/書き |  |
-| z_origin | double | 読み/書き |  |
-| z_scale | double | 読み/書き |  |
-| z_tolerance | double | 読み/書き |  |
+| width | uint | r/w |  |
+| x_origin | double | r/w |  |
+| xy_scale | double | r/w |  |
+| xy_tolerance | double | r/w |  |
+| y_origin | double | r/w |  |
+| z_origin | double | r/w |  |
+| z_scale | double | r/w |  |
+| z_tolerance | double | r/w |  |
 
 
 ### Constructor: GdbShapeFieldDescription() {#GdbShapeFieldDescription__1}

@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.labeling/placedlabel/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
-| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | PlacedLabel クラスの新しいインスタンスを初期化します。 |
+| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | PlacedLabel クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) | r |    |
 | position | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) | r |    |
@@ -31,7 +31,7 @@ url: /ja/python-net/aspose.gis.labeling/placedlabel/
  PlacedLabel(label, position_index) 
 ```
 
-PlacedLabel クラスの新しいインスタンスを初期化します。
+PlacedLabel クラスの新しいインスタンスを初期化します
 
 **Parameters:**
 

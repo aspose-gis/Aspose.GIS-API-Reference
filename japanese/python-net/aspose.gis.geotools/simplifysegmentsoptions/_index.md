@@ -14,16 +14,16 @@ url: /ja/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | デフォルトで初期フィールドを持つインスタンスを作成します。 |
-| [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | インスタンスのコピーを作成 [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/)。 |
+| [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | インスタンスのコピーを作成します [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/)。 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 距離 | double | 読み/書き | ラインセグメントに近い点かどうかをチェックするパラメータです。デフォルト値は 0 です。 |
+| distance | double | r/w | 線分に近い点をチェックするパラメータです。デフォルト値は 0 です。 |
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [clone()](#clone__1) | オブジェクトのコピーを作成します。 |
 
@@ -44,13 +44,13 @@ url: /ja/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions(source) 
 ```
 
-インスタンスのコピーを作成 [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/)。
+インスタンスのコピーを作成します [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/)。
 
 **Parameters:**
 
 | パラメーター | 型 | 説明 |
 | :- | :- | :- |
-| source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 元のオブジェクト。 |
+| source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 元のオブジェクトです。 |
 
 ### Method: clone() {#clone__1}
 
@@ -65,6 +65,6 @@ url: /ja/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 | 型 | 説明 |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | オプションのクローン。 |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | オプションのクローンです。 |
 
 

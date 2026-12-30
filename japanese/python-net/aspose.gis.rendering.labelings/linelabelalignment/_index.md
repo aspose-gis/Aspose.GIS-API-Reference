@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **メンバー名** | **説明** |
+| **メンバー名** | **Description** |
 | :- | :- |
 | CURVED | ラベルは線の形状に沿って配置されます。 |
 | HORIZONTAL | 配置なし。ラベルは水平です。 |

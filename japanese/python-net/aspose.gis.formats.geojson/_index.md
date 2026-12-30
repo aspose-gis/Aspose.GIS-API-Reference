@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.geojson/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
-| [GeoJsonDriver](/psd/python-net/aspose.gis.formats.geojson/geojsondriver/) | GeoJSON フォーマットのドライバーです。 |
-| [GeoJsonOptions](/psd/python-net/aspose.gis.formats.geojson/geojsonoptions/) | GeoJSON フォーマット用のドライバー固有オプション。 |
+| [GeoJsonDriver](/psd/python-net/aspose.gis.formats.geojson/geojsondriver/) | GeoJSON 形式のドライバーです。 |
+| [GeoJsonOptions](/psd/python-net/aspose.gis.formats.geojson/geojsonoptions/) | GeoJSON 形式用のドライバー固有オプションです。 |

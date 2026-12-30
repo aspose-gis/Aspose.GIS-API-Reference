@@ -14,11 +14,11 @@ url: /ja/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [MapInfoSizes()](#MapInfoSizes__1) | MapInfoSizes クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | COMPRESSED_COORDINATE [static] | short | r |  |
 | COORDINATE_HEADER [static] | short | r |  |

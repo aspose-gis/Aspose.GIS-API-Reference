@@ -9,7 +9,7 @@ url: /ja/python-net/aspose.gis.formats.filegdb/
 
 
 ## **Classes**
-| **クラス** | **説明** |
+| **Class** | **Description** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | FileGDB レイヤー内の座標精度グリッドです。 |
 | [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | ESRI File Geodatabase 形式用のドライバーです。 |

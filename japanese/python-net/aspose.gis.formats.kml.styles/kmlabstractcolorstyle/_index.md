@@ -14,14 +14,14 @@ url: /ja/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | KmlAbstractColorStyle クラスの新しいインスタンスを初期化します |
 ## **Properties**
-| **Name** | **Type** | **Access** | **説明** |
+| **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| 色 | System.Drawing.Color | 読み/書き | グラフィック要素の色を指定します。デフォルト値は .です。 |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | グラフィック要素のカラーモードを指定します。デフォルト値: normal。 |
+| 色 | System.Drawing.Color | r/w | グラフィック要素の色を指定します。デフォルト値は . |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | グラフィック要素のカラーモードを指定します。デフォルト値: normal. |
 
 
 ### Constructor: KmlAbstractColorStyle() {#KmlAbstractColorStyle__1}

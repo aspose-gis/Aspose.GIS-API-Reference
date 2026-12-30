@@ -14,7 +14,7 @@ url: /ja/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **説明** |
+| **Name** | **Description** |
 | :- | :- |
 | [end_external_srs()](#end_external_srs__1) | 外部 SRS の構成を完了し、親コンテキストを返します。 |
 | [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | 追加で要求された空間参照系に関する情報を読み取るための特別なフィールド名を指定します。 |
