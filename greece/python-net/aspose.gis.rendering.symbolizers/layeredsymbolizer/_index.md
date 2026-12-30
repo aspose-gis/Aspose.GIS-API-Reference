@@ -23,12 +23,12 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | Καθορίζει τη σειρά απόδοσης.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απεικονίζει όλους τους συμβολιστές για το χαρακτηριστικό, μετά προχωρά στο επόμενο χαρακτηριστικό. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απεικονίζει όλα τα χαρακτηριστικά με τον συμβολιστή, μετά προχωρά στον επόμενο συμβολιστή. </li><br/>            </ul> |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | Καθορίζει τη σειρά απόδοσης.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απόδοση όλων των symbolizers για το χαρακτηριστικό, μετά προχωρήστε στο επόμενο χαρακτηριστικό. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απόδοση όλων των χαρακτηριστικών με το symbolizer, μετά προχωρήστε στο επόμενο symbolizer. </li><br/>            </ul> |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add(symbolizer)](#add_symbolizer_1) | Προσθέτει τον καθορισμένο συμβολιστή. |
+| [add(symbolizer)](#add_symbolizer_1) | Προσθέτει το καθορισμένο symbolizer. |
 
 
 ### Constructor: LayeredSymbolizer() {#LayeredSymbolizer__1}
@@ -53,7 +53,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | Καθορίζει τη σειρά απόδοσης.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απεικονίζει το χαρακτηριστικό με όλους τους συμβολιστές, μετά προχωρά στο επόμενο χαρακτηριστικό. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απεικονίζει όλα τα χαρακτηριστικά με έναν συμβολιστή, μετά προχωρά στη σχεδίαση χαρακτηριστικών προς τον επόμενο συμβολιστή. </li><br/>            </ul> |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | Καθορίζει τη σειρά απόδοσης.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απόδοση του χαρακτηριστικού με όλα τα symbolizers, μετά προχωρήστε στο επόμενο χαρακτηριστικό. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            απόδοση όλων των χαρακτηριστικών με ένα symbolizer, μετά προχωρήστε στη σχεδίαση των χαρακτηριστικών στο επόμενο symbolizer. </li><br/>            </ul> |
 
 ### Method: add(symbolizer) {#add_symbolizer_1}
 
@@ -62,11 +62,11 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
  add(symbolizer) 
 ```
 
-Προσθέτει τον καθορισμένο συμβολιστή.
+Προσθέτει το καθορισμένο symbolizer.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Ο συμβολιστής προς προσθήκη. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Το symbolizer για προσθήκη. |
 

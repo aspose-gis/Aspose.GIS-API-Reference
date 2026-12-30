@@ -1,5 +1,5 @@
 ---
-title: "WebTiles Κλάση"
+title: "WebTiles Class"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.raster.web/webtiles/

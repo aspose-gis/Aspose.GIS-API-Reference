@@ -63,7 +63,7 @@ url: /el/python-net/aspose.gis/basefeatureattributecollection/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το συγκεκριμένο όνομα· διαφορετικά, <see langword="false" />. |
+| bool | <see langword=\"true\" /> εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το συγκεκριμένο όνομα· διαφορετικά, <see langword=\"false\" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}

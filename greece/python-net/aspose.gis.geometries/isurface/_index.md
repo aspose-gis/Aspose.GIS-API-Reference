@@ -18,15 +18,15 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Λαμβάνει τη τοπολογική διάσταση αυτής της [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/).<br/>            Εάν η διάσταση είναι άγνωστη (π.χ. για μια κενή GEOMETRYCOLLECTION) επιστρέφεται το [GeometryDimension.POINT](/psd/python-net/aspose.gis.geometries/geometrydimension/). |
+| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Επιστρέφει τη τοπολογική διάσταση αυτού του [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/).<br/>            Εάν η διάσταση είναι άγνωστη (π.χ. για μια κενή GEOMETRYCOLLECTION) επιστρέφεται το [GeometryDimension.POINT](/psd/python-net/aspose.gis.geometries/geometrydimension/). |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype) | r | Λαμβάνει τον τύπο της γεωμετρίας. |
 | has_curve_geometry | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η γεωμετρία είναι ή περιέχει καμπύλη (μη γραμμική) γεωμετρία. |
 | has_m | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη M. |
 | has_z | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη Z. |
-| is_empty | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι κενή (αντιπροσωπεύει το κενό σύνολο σημείων). |
+| is_empty | bool | r | Επιστρέφει τιμή που υποδεικνύει εάν αυτή η παρουσία είναι κενή (αντιπροσωπεύει το κενό σύνολο σημείων). |
 | is_simple | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι απλή από την άποψη του SFA. |
 | is_valid | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Λαμβάνει το SpatialReferenceSystem αυτού του αντικειμένου.<br/>            Αυτή η ιδιότητα μπορεί να είναι <see langword="null" />, εάν το SpatialReferenceSystem είναι άγνωστο. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Επιστρέφει το SpatialReferenceSystem αυτής της παρουσίασης.<br/>            Αυτή η ιδιότητα μπορεί να είναι <see langword="null" />, εάν το SpatialReferenceSystem είναι άγνωστο. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -38,29 +38,29 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 | [as_text()](#as_text__6) | Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Text. |
 | [as_text(variant)](#as_text_variant_7) | Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Text. |
 | [as_text(variant, format)](#as_text_variant_format_8) | Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Text. |
-| [clone()](#clone__9) | Κλωνοποιεί αυτό το παράδειγμα. |
+| [clone()](#clone__9) | Κλωνοποιεί αυτή την παρουσία. |
 | [covered_by(other)](#covered_by_other_10) | Καθορίζει εάν αυτή η γεωμετρία καλύπτεται από μια καθορισμένη γεωμετρία. |
 | [covers(other)](#covers_other_11) | Καθορίζει εάν αυτή η γεωμετρία καλύπτει μια καθορισμένη γεωμετρία. |
-| [crosses(other)](#crosses_other_12) | Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασχίζουν. |
-| [difference(other)](#difference_other_13) | Αφαιρεί μια καθορισμένη γεωμετρία από αυτή τη γεωμετρία. |
-| [disjoint(other)](#disjoint_other_14) | Καθορίζει εάν αυτή η γεωμετρία είναι διακριτή από μια καθορισμένη γεωμετρία. |
-| [get_area()](#get_area__15) | Υπολογίζει το εμβαδόν αυτής της γεωμετρίας. |
+| [crosses(other)](#crosses_other_12) | Καθορίζει αν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασχίζουν. |
+| [difference(other)](#difference_other_13) | Αφαιρεί μια καθορισμένη γεωμετρία από αυτή την γεωμετρία. |
+| [disjoint(other)](#disjoint_other_14) | Καθορίζει αν αυτή η γεωμετρία είναι διαχωρισμένη από μια καθορισμένη γεωμετρία. |
+| [get_area()](#get_area__15) | Υπολογίζει την περιοχή αυτής της γεωμετρίας. |
 | [get_buffer(distance, quadrant_segments)](#get_buffer_distance_quadrant_segments_16) | Υπολογίζει μια περιοχή buffer γύρω από αυτή τη γεωμετρία. |
-| [get_centroid()](#get_centroid__17) | Υπολογίζει το κέντρο μάζας αυτής της γεωμετρίας. |
+| [get_centroid()](#get_centroid__17) | Υπολογίζει το κέντρο αυτής της γεωμετρίας. |
 | [get_convex_hull()](#get_convex_hull__18) | Υπολογίζει το κυρτό περίβλημα αυτής της γεωμετρίας. |
 | [get_distance_to(other)](#get_distance_to_other_19) | Υπολογίζει την ελάχιστη απόσταση μεταξύ αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας. |
-| [get_extent()](#get_extent__20) | Υπολογίζει και επιστρέφει το περιβάλλον όριο αυτής της γεωμετρίας. |
+| [get_extent()](#get_extent__20) | Υπολογίζει και επιστρέφει ένα περιβάλλον όριο αυτής της γεωμετρίας. |
 | [get_length()](#get_length__21) | Υπολογίζει το μήκος αυτής της γεωμετρίας. |
 | [get_point_on_surface()](#get_point_on_surface__22) | Βρίσκει ένα σημείο που είναι εγγυημένα πάνω σε αυτή την επιφάνεια. |
 | [intersection(other)](#intersection_other_23) | Δημιουργεί μια τομή μεταξύ αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας. |
-| [intersects(extent)](#intersects_extent_24) | Καθορίζει εάν αυτή η γεωμετρία τέμνει ένα καθορισμένο εύρος. |
-| [intersects(other)](#intersects_other_25) | Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία τέμνονται. |
-| [overlaps(other)](#overlaps_other_26) | Καθορίζει εάν αυτή η γεωμετρία επικαλύπτεται με μια καθορισμένη γεωμετρία. |
-| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_27) | Καθορίζει εάν ο πίνακας τομής DE-9IM αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας ταιριάζει με το παρεχόμενο μοτίβο. |
-| [replace_polygons_by_lines()](#replace_polygons_by_lines__28) | Λαμβάνει τα πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας. |
-| [spatially_contains(other)](#spatially_contains_other_29) | Καθορίζει εάν αυτή η γεωμετρία χωρικά περιέχει μια καθορισμένη γεωμετρία. |
-| [spatially_equals(other)](#spatially_equals_other_30) | Καθορίζει εάν αυτή η γεωμετρία είναι χωρικά ίση με μια καθορισμένη γεωμετρία. |
-| [sym_difference(other)](#sym_difference_other_31) | Δημιουργεί τη συμμετρική διαφορά μεταξύ αυτού του γεωμετρικού αντικειμένου και ενός καθορισμένου γεωμετρικού αντικειμένου. |
+| [intersects(extent)](#intersects_extent_24) | Καθορίζει αν αυτή η γεωμετρία τέμνει μια καθορισμένη έκταση. |
+| [intersects(other)](#intersects_other_25) | Καθορίζει αν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία τέμνονται. |
+| [overlaps(other)](#overlaps_other_26) | Καθορίζει αν αυτή η γεωμετρία επικαλύπτεται με μια καθορισμένη γεωμετρία. |
+| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_27) | Καθορίζει αν ο πίνακας τομής DE-9IM αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας ταιριάζει με το παρεχόμενο μοτίβο. |
+| [replace_polygons_by_lines()](#replace_polygons_by_lines__28) | Αποκτά πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας. |
+| [spatially_contains(other)](#spatially_contains_other_29) | Καθορίζει αν αυτή η γεωμετρία χωρικά περιέχει μια καθορισμένη γεωμετρία. |
+| [spatially_equals(other)](#spatially_equals_other_30) | Καθορίζει αν αυτή η γεωμετρία είναι χωρικά ίση με μια καθορισμένη γεωμετρία. |
+| [sym_difference(other)](#sym_difference_other_31) | Δημιουργεί μια συμμετρική διαφορά μεταξύ αυτού του γεωμετρικού αντικειμένου και ενός καθορισμένου γεωμετρικού αντικειμένου. |
 | [to_editable()](#to_editable__32) | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτού του γεωμετρικού αντικειμένου. |
 | [to_linear_geometry()](#to_linear_geometry__33) | Λαμβάνει μια προσεγγιστική ή ισοδύναμη μη-καμπυλική έκδοση αυτού του γεωμετρικού αντικειμένου χρησιμοποιώντας την προεπιλεγμένη <c>tolerance</c>. |
 | [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_34) | Λαμβάνει μια προσεγγιστική ή ισοδύναμη μη-καμπυλική έκδοση αυτού του γεωμετρικού αντικειμένου χρησιμοποιώντας την καθορισμένη <c>tolerance</c>. |
@@ -125,8 +125,8 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 | output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Διαδρομή προς την εικόνα εξόδου. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Πλάτος του χάρτη. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ύψος του χάρτη. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer προς χρήση. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ένας symbolizer προς χρήση για την απόδοση. Εάν <see langword=\"null\" />, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Απόδοση προς χρήση. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ένας συμβολιστής προς χρήση για την απόδοση. Εάν <see langword=\"null\" />, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_4}
 
@@ -144,8 +144,8 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 | output_path | string | Διαδρομή προς την εικόνα εξόδου. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Πλάτος του χάρτη. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ύψος του χάρτη. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer προς χρήση. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ένας symbolizer προς χρήση για την απόδοση. Εάν <see langword=\"null\" />, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Απόδοση προς χρήση. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ένας συμβολιστής προς χρήση για την απόδοση. Εάν <see langword=\"null\" />, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
 
 ### Method: as_image(width, height, renderer, symbolizer) {#as_image_width_height_renderer_symbolizer_5}
 
@@ -162,8 +162,8 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 | :- | :- | :- |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Πλάτος του χάρτη. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Ύψος του χάρτη. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer προς χρήση. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ένας symbolizer προς χρήση για την απόδοση. Εάν <see langword=\"null\" />, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Απόδοση προς χρήση. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ένας συμβολιστής προς χρήση για την απόδοση. Εάν <see langword=\"null\" />, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
 
 **Returns**
 
@@ -240,7 +240,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  clone() 
 ```
 
-Κλωνοποιεί αυτό το παράδειγμα.
+Κλωνοποιεί αυτή την παρουσία.
 
 **Returns**
 
@@ -300,7 +300,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  crosses(other) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασχίζουν.
+Καθορίζει αν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασχίζουν.
 
 **Parameters:**
 
@@ -322,13 +322,13 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  difference(other) 
 ```
 
-Αφαιρεί μια καθορισμένη γεωμετρία από αυτή τη γεωμετρία.
+Αφαιρεί μια καθορισμένη γεωμετρία από αυτή την γεωμετρία.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία για αφαίρεση. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία προς αφαίρεση. |
 
 **Returns**
 
@@ -344,7 +344,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  disjoint(other) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία είναι διακριτή από μια καθορισμένη γεωμετρία.
+Καθορίζει αν αυτή η γεωμετρία είναι διαχωρισμένη από μια καθορισμένη γεωμετρία.
 
 **Parameters:**
 
@@ -356,7 +356,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία είναι «χωρισμένη χωρικά» από άλλη γεωμετρία. <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτή η γεωμετρία είναι \"χωρικά διακριτή\" από άλλη γεωμετρία. <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: get_area() {#get_area__15}
@@ -366,7 +366,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  get_area() 
 ```
 
-Υπολογίζει το εμβαδόν αυτής της γεωμετρίας.
+Υπολογίζει την περιοχή αυτής της γεωμετρίας.
 
 **Returns**
 
@@ -405,13 +405,13 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  get_centroid() 
 ```
 
-Υπολογίζει το κέντρο μάζας αυτής της γεωμετρίας.
+Υπολογίζει το κέντρο αυτής της γεωμετρίας.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Το κέντρο μάζας (centroid) αυτής της γεωμετρίας. Εάν αυτή η γεωμετρία είναι κενή, επιστρέφεται ένα κενό σημείο.<br/>            Το κέντρο μάζας είναι ίσο με το κέντρο μάζας των γεωμετριών υψηλότερης διάστασης σε αυτή τη γεωμετρία<br/>            (π.χ. εάν η γεωμετρία περιέχει τόσο σημεία όσο και γραμμές, μόνο οι γραμμές συμβάλλουν στο κέντρο μάζας). |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Το κέντρο μάζας (centroid) αυτής της γεωμετρίας. Εάν αυτή η γεωμετρία είναι κενή, επιστρέφεται ένα κενό σημείο.<br/>            Το κέντρο μάζας είναι ίσο με το κέντρο μάζας των γεωμετριών υψηλότερης διάστασης σε αυτή τη γεωμετρία<br/>            (π.χ. εάν τόσο σημεία όσο και γραμμές περιέχονται στη γεωμετρία, μόνο οι γραμμές συνεισφέρουν στο κέντρο μάζας). |
 
 
 ### Method: get_convex_hull() {#get_convex_hull__18}
@@ -443,13 +443,13 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία για την εύρεση απόστασης προς αυτή. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία για την εύρεση απόστασης προς αυτή τη γεωμετρία. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| double | Εάν και οι δύο γεωμετρίες δεν είναι [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - μια απόσταση μεταξύ των πλησιέστερων σημείων των γεωμετριών.<br/>            Εάν τουλάχιστον μία γεωμετρία είναι κενή, επιστρέφεται -1. |
+| double | Εάν και οι δύο γεωμετρίες δεν είναι [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - η απόσταση μεταξύ των πλησιέστερων σημείων των γεωμετριών.<br/>            Εάν τουλάχιστον μία γεωμετρία είναι κενή, επιστρέφεται -1. |
 
 
 ### Method: get_extent() {#get_extent__20}
@@ -459,13 +459,13 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  get_extent() 
 ```
 
-Υπολογίζει και επιστρέφει το περιβάλλον όριο αυτής της γεωμετρίας.
+Υπολογίζει και επιστρέφει ένα περιβάλλον όριο αυτής της γεωμετρίας.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Ένα περιοριστικό εύρος (bounding extent) αυτής της γεωμετρίας. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ένα περιβάλλον εύρος αυτής της γεωμετρίας. |
 
 
 ### Method: get_length() {#get_length__21}
@@ -529,7 +529,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  intersects(extent) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία τέμνει ένα καθορισμένο εύρος.
+Καθορίζει αν αυτή η γεωμετρία τέμνει μια καθορισμένη έκταση.
 
 **Parameters:**
 
@@ -541,7 +541,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία τέμνει το εύρος· <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτή η γεωμετρία τέμνει το εύρος· <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: intersects(other) {#intersects_other_25}
@@ -551,7 +551,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  intersects(other) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία τέμνονται.
+Καθορίζει αν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία τέμνονται.
 
 **Parameters:**
 
@@ -563,7 +563,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία "spatially intersects" άλλη γεωμετρία. <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτή η γεωμετρία "χωρικά τέμνει" άλλη γεωμετρία. <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: overlaps(other) {#overlaps_other_26}
@@ -573,7 +573,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  overlaps(other) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία επικαλύπτεται με μια καθορισμένη γεωμετρία.
+Καθορίζει αν αυτή η γεωμετρία επικαλύπτεται με μια καθορισμένη γεωμετρία.
 
 **Parameters:**
 
@@ -585,7 +585,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία είναι "spatially overlaps" άλλη γεωμετρία. <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτή η γεωμετρία "χωρικά επικαλύπτεται" με άλλη γεωμετρία. <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_27}
@@ -595,20 +595,20 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  relate(other, intersection_pattern_matrix) 
 ```
 
-Καθορίζει εάν ο πίνακας τομής DE-9IM αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας ταιριάζει με το παρεχόμενο μοτίβο.
+Καθορίζει αν ο πίνακας τομής DE-9IM αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας ταιριάζει με το παρεχόμενο μοτίβο.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Ένα γεωμετρικό αντικείμενο. |
-| intersection_pattern_matrix | string | Ένα μοτίβο για αντιστοίχιση.<br/> Αυτό πρέπει να είναι μια συμβολοσειρά μήκους 9.<br/> Κάθε χαρακτήρας της συμβολοσειράς αντιπροσωπεύει την αναμενόμενη διάσταση μιας τομής:<br/> <ul><br/> <li>χαρακτήρας 0 - μεταξύ εσωτερικών των γεωμετριών.</li><br/> <li>χαρακτήρας 1 - μεταξύ εσωτερικού αυτής της γεωμετρίας και ορίου άλλης γεωμετρίας.</li><br/> <li>χαρακτήρας 2 - μεταξύ εσωτερικού αυτής της γεωμετρίας και εξωτερικού άλλης γεωμετρίας.</li><br/> <li>χαρακτήρας 3 - μεταξύ ορίου αυτής της γεωμετρίας και εσωτερικού άλλης γεωμετρίας.</li><br/> <li>χαρακτήρας 4 - μεταξύ ορίων των γεωμετρικών.</li><br/> <li>χαρακτήρας 5 - μεταξύ ορίου αυτής της γεωμετρίας και εξωτερικού άλλης γεωμετρίας.</li><br/> <li>χαρακτήρας 6 - μεταξύ εξωτερικού αυτής της γεωμετρίας και εσωτερικού άλλης γεωμετρίας.</li><br/> <li>χαρακτήρας 7 - μεταξύ εξωτερικού αυτής της γεωμετρίας και ορίου άλλης γεωμετρίας.</li><br/> <li>χαρακτήρας 8 - μεταξύ εξωτερικών των γεωμετρικών.</li><br/> </ul><br/> Οι πιθανές τιμές κάθε χαρακτήρα είναι:<br/> <ul><br/> <li>* - οποιαδήποτε τιμή;</li><br/> <li>F - καμία τομή;</li><br/> <li>T - οποιαδήποτε τομή;</li><br/> <li>0 - τομή σημείου (π.χ. κοινό σημείο);</li><br/> <li>1 - τομή γραμμής (π.χ. κοινό τμήμα γραμμής);</li><br/> <li>2 - τομή περιοχής (π.χ. κοινό τμήμα πολυγώνου);</li><br/> </ul><br/> Για παράδειγμα, ένα μοτίβο τομής "F0*******" σημαίνει ότι δεν πρέπει να υπάρχει τομή μεταξύ των εσωτερικών των γεωμετριών και η τομή μεταξύ των ορίων των γεωμετριών πρέπει να είναι σημείο.<br/> Δείτε την OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με το μοτίβο του πίνακα τομών. |
+| intersection_pattern_matrix | string | Ένα μοτίβο για αντιστοίχιση.<br/>            Αυτή πρέπει να είναι μια συμβολοσειρά μήκους 9.<br/>            Κάθε χαρακτήρας της συμβολοσειράς αντιπροσωπεύει την αναμενόμενη διάσταση μιας τομής:<br/>            <ul><br/>            <li>χαρακτήρας 0 - μεταξύ των εσωτερικών των γεωμετριών.</li><br/>            <li>χαρακτήρας 1 - μεταξύ του εσωτερικού αυτής της γεωμετρίας και του ορίου μιας άλλης γεωμετρίας.</li><br/>            <li>χαρακτήρας 2 - μεταξύ του εσωτερικού αυτής της γεωμετρίας και του εξωτερικού μιας άλλης γεωμετρίας.</li><br/>            <li>χαρακτήρας 3 - μεταξύ του ορίου αυτής της γεωμετρίας και του εσωτερικού μιας άλλης γεωμετρίας.</li><br/>            <li>χαρακτήρας 4 - μεταξύ των ορίων των γεωμετριών.</li><br/>            <li>χαρακτήρας 5 - μεταξύ του ορίου αυτής της γεωμετρίας και του εξωτερικού μιας άλλης γεωμετρίας.</li><br/>            <li>χαρακτήρας 6 - μεταξύ του εξωτερικού αυτής της γεωμετρίας και του εσωτερικού μιας άλλης γεωμετρίας.</li><br/>            <li>χαρακτήρας 7 - μεταξύ του εξωτερικού αυτής της γεωμετρίας και του ορίου μιας άλλης γεωμετρίας.</li><br/>            <li>χαρακτήρας 8 - μεταξύ των εξωτερικών των γεωμετριών.</li><br/>            </ul><br/>            Οι πιθανές τιμές για κάθε χαρακτήρα είναι:<br/>            <ul><br/>            <li>* - οποιαδήποτε τιμή;</li><br/>            <li>F - καμία τομή;</li><br/>            <li>T - οποιαδήποτε τομή;</li><br/>            <li>0 - τομή σημείου (π.χ. κοινό σημείο);</li><br/>            <li>1 - τομή γραμμής (π.χ. κοινό τμήμα γραμμής);</li><br/>            <li>2 - τομή περιοχής (π.χ. κοινό τμήμα πολυγώνου);</li><br/>            </ul><br/>            Για παράδειγμα, ένα μοτίβο τομής "F0*******" σημαίνει ότι δεν πρέπει να υπάρχει τομή μεταξύ των εσωτερικών των γεωμετριών<br/>            και η τομή μεταξύ των ορίων των γεωμετριών πρέπει να είναι σημείο.<br/>            Δείτε την προδιαγραφή OpenGIS Simple Features για περισσότερες λεπτομέρειες σχετικά με το μοτίβο του πίνακα τομών. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτός ο πίνακας τομών ταιριάζει με το μοτίβο· <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτός ο πίνακας τομών ταιριάζει με το μοτίβο· <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: replace_polygons_by_lines() {#replace_polygons_by_lines__28}
@@ -618,13 +618,13 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  replace_polygons_by_lines() 
 ```
 
-Λαμβάνει τα πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας.
+Αποκτά πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που δεν περιέχει γεωμετρίες πολυγώνου. Εφαρμόζονται οι ακόλουθες μετασχηματισμοί:<br/> <ul><br/> <li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s γραμμικοποιούνται<br/> (μετατρέπονται σε [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/> <li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s συνδέονται σε [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/> </ul> |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που δεν περιέχει γεωμετρίες πολυγώνων. Εφαρμόζονται οι ακόλουθοι μετασχηματισμοί:<br/>            <ul><br/>            <li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s γραμμικοποιούνται<br/>            (μετατρέπονται σε [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/>            <li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s ενώνονται σε [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/>            </ul> |
 
 
 ### Method: spatially_contains(other) {#spatially_contains_other_29}
@@ -634,7 +634,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  spatially_contains(other) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία χωρικά περιέχει μια καθορισμένη γεωμετρία.
+Καθορίζει αν αυτή η γεωμετρία χωρικά περιέχει μια καθορισμένη γεωμετρία.
 
 **Parameters:**
 
@@ -646,7 +646,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία "spatially contains" άλλη γεωμετρία. <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτή η γεωμετρία "χωρικά περιέχει" άλλη γεωμετρία. <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: spatially_equals(other) {#spatially_equals_other_30}
@@ -656,7 +656,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  spatially_equals(other) 
 ```
 
-Καθορίζει εάν αυτή η γεωμετρία είναι χωρικά ίση με μια καθορισμένη γεωμετρία.
+Καθορίζει αν αυτή η γεωμετρία είναι χωρικά ίση με μια καθορισμένη γεωμετρία.
 
 **Parameters:**
 
@@ -668,7 +668,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία "spatially equals" στην καθορισμένη γεωμετρία. <see langword="false" /> διαφορετικά. |
+| bool | <see langword=\"true\" /> εάν αυτή η γεωμετρία "χωρικά ισούται" με την καθορισμένη γεωμετρία. <see langword=\"false\" /> διαφορετικά. |
 
 
 ### Method: sym_difference(other) {#sym_difference_other_31}
@@ -678,19 +678,19 @@ url: /el/python-net/aspose.gis.geometries/isurface/
  sym_difference(other) 
 ```
 
-Δημιουργεί τη συμμετρική διαφορά μεταξύ αυτού του γεωμετρικού αντικειμένου και ενός καθορισμένου γεωμετρικού αντικειμένου.
+Δημιουργεί μια συμμετρική διαφορά μεταξύ αυτού του γεωμετρικού αντικειμένου και ενός καθορισμένου γεωμετρικού αντικειμένου.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία για τον υπολογισμό της συμμετρικής διαφοράς. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία με την οποία θα υπολογιστεί η συμμετρική διαφορά. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που αντιπροσωπεύει τη συμμετρική διαφορά αυτής της γεωμετρίας και ενός ορίσματος. Η γεωμετρία αποτελέσματος περιέχει<br/> σύνολο σημείων που εμφανίζονται σε μία από τις γεωμετρίες αλλά όχι και στις δύο. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που αντιπροσωπεύει τη συμμετρική διαφορά αυτής της γεωμετρίας και ενός ορίσματος. Η γεωμετρία αποτελέσματος περιέχει<br/>            σύνολο σημείων που εμφανίζονται σε μία από τις γεωμετρίες αλλά δεν εμφανίζονται και στις δύο. |
 
 
 ### Method: to_editable() {#to_editable__32}
@@ -722,7 +722,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Ένα [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) που προσεγγίζει ή είναι ισοδύναμη με αυτό το <c>ISurface</c>.<br/> Αυτό είναι το ισοδύναμο του <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float) με<br/> προεπιλεγμένο <c>tolerance</c>. Η προεπιλεγμένη τιμή του <c>tolerance</c> εξαρτάται από το [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/> αυτής της γεωμετρίας:<br/> <ul><br/> <li> Για προβλεπόμενο SRS η ανοχή είναι 0.001 μέτρα (σε μονάδες SRS) </li><br/> <li> Για γεωγραφικό SRS η ανοχή είναι <c>1e-5</c> μοίρες (σε μονάδες SRS) </li><br/> <li> Για άγνωστο SRS η ανοχή είναι <c>1e-5</c> </li><br/> </ul><br/> Για περισσότερες λεπτομέρειες σχετικά με τους μετασχηματισμούς που εφαρμόζονται, ανατρέξτε στην προδιαγραφή του <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float). |
+| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Ένα [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) που προσεγγίζει ή είναι ισοδύναμο με αυτό το <c>ISurface</c>.<br/>            Αυτό είναι το ισοδύναμο του <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float) με<br/>            προεπιλεγμένο <c>tolerance</c>. Η προεπιλεγμένη τιμή του <c>tolerance</c> εξαρτάται από το [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) του γεωμετρικού αυτού αντικειμένου:<br/>            <ul><br/>            <li> Για προβλεπόμενο SRS η ανοχή είναι 0.001 μέτρα (σε μονάδες SRS) </li><br/>            <li> Για γεωγραφικό SRS η ανοχή είναι <c>1e-5</c> μοίρες (σε μονάδες SRS) </li><br/>            <li> Για άγνωστο SRS η ανοχή είναι <c>1e-5</c> </li><br/>            </ul><br/>            Για περισσότερες λεπτομέρειες σχετικά με τις εφαρμοζόμενες μετασχηματίσεις, ανατρέξτε στην προδιαγραφή του <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float). |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_34}
@@ -738,13 +738,13 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| ανοχή | double | Η <c>tolerance</c> που θα χρησιμοποιηθεί. Το αποτέλεσμα εγγυάται ότι θα είναι μικρότερο από <c>tolerance</c> από την<br/> καμπυλωτή γεωμετρία, εκτός εάν ο αριθμός των σημείων που απαιτούνται για τη γραμμικοποίηση της γεωμετρίας υπερβεί το μέγιστο ανά τεταρτημόριο,<br/> το οποίο αυτή τη στιγμή είναι ίσο με 10000 σημεία. |
+| ανεχοχή | double | Η <c>tolerance</c> που θα χρησιμοποιηθεί. Το αποτέλεσμα εγγυάται ότι είναι μικρότερο από <c>tolerance</c> από την<br/>             καμπυλωτή γεωμετρία, εκτός εάν ο αριθμός των σημείων που απαιτούνται για την εξομάλυνση της γεωμετρίας υπερβαίνει το μέγιστο ανά τεταρτημόριο,<br/>             το οποίο αυτή τη στιγμή είναι ίσο με 10.000 σημεία. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Ένα [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) που προσεγγίζει ή είναι ισοδύναμο με αυτό το <c>ISurface</c>:<br/> <ul><br/> <li> Εάν αυτό το αντικείμενο είναι [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) αυτό καθαυτό, το αποτέλεσμα είναι ισοδύναμο με αυτό το αντικείμενο</li><br/> <li> Εάν αυτό το αντικείμενο δεν είναι [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/), γραμμικοποιείται και δημιουργείται ένα [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/)</li><br/> </ul> |
+| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Ένα [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) που προσεγγίζει ή είναι ισοδύναμο με αυτό το <c>ISurface</c>:<br/>             <ul><br/>             Εάν αυτό το αντικείμενο είναι το ίδιο [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) το αποτέλεσμα είναι ισοδύναμο με αυτό το αντικείμενο<br/>             Εάν αυτό το αντικείμενο δεν είναι [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) εξομαλύνεται και δημιουργείται ένα [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/)<br/>            </ul> |
 
 
 ### Method: touches(other) {#touches_other_35}
@@ -788,7 +788,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που αντιπροσωπεύει την ένωση αυτής της γεωμετρίας και ενός ορίσματος. Η γεωμετρία αποτελέσματος περιέχει<br/> σύνολο σημείων που εμφανίζονται σε αυτή τη γεωμετρία ή σε ένα όρισμα. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που αντιπροσωπεύει την ένωση αυτής της γεωμετρίας με ένα όρισμα. Η γεωμετρία αποτελέσματος περιέχει<br/>            σύνολο σημείων που εμφανίζονται σε αυτή τη γεωμετρία ή στο όρισμα. |
 
 
 ### Method: union(other) {#union_other_37}
@@ -810,7 +810,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που αντιπροσωπεύει την ένωση αυτής της γεωμετρίας και ενός ορίσματος. Η γεωμετρία αποτελέσματος περιέχει<br/> σύνολο σημείων που εμφανίζονται σε αυτή τη γεωμετρία ή σε ένα όρισμα. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Μια γεωμετρία που αντιπροσωπεύει την ένωση αυτής της γεωμετρίας με ένα όρισμα. Η γεωμετρία αποτελέσματος περιέχει<br/>            σύνολο σημείων που εμφανίζονται σε αυτή τη γεωμετρία ή στο όρισμα. |
 
 
 ### Method: within(extent) {#within_extent_38}
@@ -832,7 +832,7 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία βρίσκεται εντός της έκτασης· <see langword="false" /> διαφορετικά. |
+| bool | <see langword="true" /> εάν αυτή η γεωμετρία βρίσκεται εντός έκτασης· <see langword="false" /> διαφορετικά. |
 
 
 ### Method: within(other) {#within_other_39}
@@ -854,6 +854,6 @@ url: /el/python-net/aspose.gis.geometries/isurface/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword="true" /> εάν αυτή η γεωμετρία "spatially within" άλλη γεωμετρία. <see langword="false" /> διαφορετικά. |
+| bool | <see langword="true" /> εάν αυτή η γεωμετρία είναι "spatially within" άλλη γεωμετρία. <see langword="false" /> διαφορετικά. |
 
 

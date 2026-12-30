@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.painting/svgtexturebrush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SvgTextureBrush |
+| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης SvgTextureBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.painting/svgtexturebrush/
  SvgTextureBrush(url_pattern_id) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SvgTextureBrush
+Αρχικοποιεί μια νέα παρουσία της κλάσης SvgTextureBrush
 
 **Parameters:**
 

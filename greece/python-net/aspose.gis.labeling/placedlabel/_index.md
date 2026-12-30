@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.labeling/placedlabel/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης PlacedLabel |
+| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης PlacedLabel |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,7 +31,7 @@ url: /el/python-net/aspose.gis.labeling/placedlabel/
  PlacedLabel(label, position_index) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης PlacedLabel
+Αρχικοποιεί μια νέα παρουσία της κλάσης PlacedLabel
 
 **Parameters:**
 

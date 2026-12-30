@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Coordinate"
+title: "Coordinate Κλάση"
 type: docs
 weight: 170
 url: /el/python-net/aspose.gis.common/coordinate/
@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common/coordinate/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Coordinate()](#Coordinate__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Coordinate |
-| [Coordinate(x, y)](#Coordinate_x_y_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Coordinate |
+| [Coordinate()](#Coordinate__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Coordinate |
+| [Coordinate(x, y)](#Coordinate_x_y_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης Coordinate |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.common/coordinate/
  Coordinate() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Coordinate
+Αρχικοποιεί μια νέα παρουσία της κλάσης Coordinate
 
 ### Constructor: Coordinate(x, y) {#Coordinate_x_y_2}
 
@@ -49,7 +49,7 @@ url: /el/python-net/aspose.gis.common/coordinate/
  Coordinate(x, y) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Coordinate
+Αρχικοποιεί μια νέα παρουσία της κλάσης Coordinate
 
 **Parameters:**
 

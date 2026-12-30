@@ -18,26 +18,26 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [VectorMapLayer(features_sequence)](#VectorMapLayer_features_sequence_1) | Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή. |
-| [VectorMapLayer(features_sequence, symbolizer)](#VectorMapLayer_features_sequence_symbolizer_2) | Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή. |
-| [VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system)](#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3) | Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή. |
-| [VectorMapLayer(layer, keep_open)](#VectorMapLayer_layer_keep_open_4) | Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή. |
+| [VectorMapLayer(features_sequence)](#VectorMapLayer_features_sequence_1) | Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer. |
+| [VectorMapLayer(features_sequence, symbolizer)](#VectorMapLayer_features_sequence_symbolizer_2) | Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer. |
+| [VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system)](#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3) | Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer. |
+| [VectorMapLayer(layer, keep_open)](#VectorMapLayer_layer_keep_open_4) | Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer. |
 | [VectorMapLayer(layer, symbolizer, keep_open)](#VectorMapLayer_layer_symbolizer_keep_open_5) | Δημιουργεί νέο αντικείμενο. |
 | [VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open)](#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6) | Δημιουργεί νέο αντικείμενο. |
 | [VectorMapLayer(layer, symbolizer, labeling, keep_open)](#VectorMapLayer_layer_symbolizer_labeling_keep_open_7) | Δημιουργεί νέο αντικείμενο. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | Η ακολουθία χαρακτηριστικών που αντιπροσωπεύεται από αυτό το <c>VectorMapLayer</c>. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Καθορίζει επιλογές παραμόρφωσης του επιπέδου χάρτη. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | Η ακολουθία χαρακτηριστικών που αναπαρίσταται από αυτό το <c>VectorMapLayer</c>. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Καθορίζει τις επιλογές warp του map layer. |
 | opacity | double | r/w | Διαφάνεια του στρώματος. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Συμβολιστής για χρήση στην απόδοση των χαρακτηριστικών του επιπέδου. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Symbolizer για χρήση στην απόδοση των χαρακτηριστικών του layer. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
 | [import_sld(path, options)](#import_sld_path_options_1) | Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στη συγκεκριμένη διαδρομή. |
 | [import_sld(path, options)](#import_sld_path_options_2) | Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στη συγκεκριμένη διαδρομή. |
-| [import_sld_from_string(sld, options)](#import_sld_from_string_sld_options_3) | Εισάγει στυλ από το καθορισμένο κείμενο Styled Layer Descriptor. |
+| [import_sld_from_string(sld, options)](#import_sld_from_string_sld_options_3) | Εισάγει στυλ από το καθορισμένο συμβολοσειρά Styled Layer Descriptor. |
 
 
 ### Constructor: VectorMapLayer(features_sequence) {#VectorMapLayer_features_sequence_1}
@@ -47,7 +47,7 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
  VectorMapLayer(features_sequence) 
 ```
 
-Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή.
+Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer.
 
 **Parameters:**
 
@@ -62,14 +62,14 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
  VectorMapLayer(features_sequence, symbolizer) 
 ```
 
-Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή.
+Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Σειρά χαρακτηριστικών. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Συμβολιστής για χρήση στην απόδοση του επιπέδου. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος συμβολιστής. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer για χρήση στην απόδοση του layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος symbolizer. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) {#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3}
 
@@ -78,15 +78,15 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
  VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) 
 ```
 
-Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή.
+Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Σειρά χαρακτηριστικών. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Συμβολιστής για χρήση στην απόδοση του επιπέδου. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος συμβολιστής. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Ετικετοποίηση για χρήση στην επισήμανση χαρακτηριστικών στο επίπεδο. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer για χρήση στην απόδοση του layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος symbolizer. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Η ετικετοθέτηση που θα χρησιμοποιηθεί για την επισήμανση χαρακτηριστικών στο layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 | default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Καθορίζει μια τιμή για μια πηγή χωρικής αναφοράς (layer\sequence) εάν λείπει. Θα χρησιμοποιηθεί το προεπιλεγμένο null. |
 
 ### Constructor: VectorMapLayer(layer, keep_open) {#VectorMapLayer_layer_keep_open_4}
@@ -96,14 +96,14 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
  VectorMapLayer(layer, keep_open) 
 ```
 
-Δημιουργεί νέα παρουσία με προεπιλεγμένο συμβολιστή.
+Δημιουργεί νέο στιγμιότυπο με προεπιλεγμένο symbolizer.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό επίπεδο. |
-| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά την απελευθέρωση του αντικειμένου [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); διαφορετικά, <see langword="false" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό layer. |
+| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά το αντικείμενο [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) να απελευθερωθεί· διαφορετικά, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, keep_open) {#VectorMapLayer_layer_symbolizer_keep_open_5}
 
@@ -118,9 +118,9 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό επίπεδο. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Συμβολιστής για χρήση στην απόδοση του επιπέδου. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος συμβολιστής. |
-| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά την απελευθέρωση του αντικειμένου [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); διαφορετικά, <see langword="false" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό layer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer για χρήση στην απόδοση του layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος symbolizer. |
+| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά το αντικείμενο [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) να απελευθερωθεί· διαφορετικά, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6}
 
@@ -135,11 +135,11 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό επίπεδο. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Συμβολιστής για χρήση στην απόδοση του επιπέδου. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος συμβολιστής. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Ετικετοποίηση για χρήση στην επισήμανση χαρακτηριστικών στο επίπεδο. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό layer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer για χρήση στην απόδοση του layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος symbolizer. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Η ετικετοθέτηση που θα χρησιμοποιηθεί για την επισήμανση χαρακτηριστικών στο layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 | default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Καθορίζει μια τιμή για μια πηγή χωρικής αναφοράς (layer\sequence) εάν λείπει. Θα χρησιμοποιηθεί το προεπιλεγμένο null. |
-| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά την απελευθέρωση του αντικειμένου [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); διαφορετικά, <see langword="false" />. |
+| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά το αντικείμενο [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) να απελευθερωθεί· διαφορετικά, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_keep_open_7}
 
@@ -154,10 +154,10 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό επίπεδο. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Συμβολιστής για χρήση στην απόδοση του επιπέδου. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος συμβολιστής. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Ετικετοποίηση για χρήση στην επισήμανση χαρακτηριστικών στο επίπεδο. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά την απελευθέρωση του αντικειμένου [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); διαφορετικά, <see langword="false" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Διανυσματικό layer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer για χρήση στην απόδοση του layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί ο προεπιλεγμένος symbolizer. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Η ετικετοθέτηση που θα χρησιμοποιηθεί για την επισήμανση χαρακτηριστικών στο layer. Εάν <see langword="null" />, θα χρησιμοποιηθεί το προεπιλεγμένο [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| keep_open | bool | <see langword="true" /> για να αφήσετε το στρώμα ανοιχτό μετά το αντικείμενο [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) να απελευθερωθεί· διαφορετικά, <see langword="false" />. |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_1}
 
@@ -198,12 +198,12 @@ url: /el/python-net/aspose.gis.rendering/vectormaplayer/
  import_sld_from_string(sld, options) 
 ```
 
-Εισάγει στυλ από το καθορισμένο κείμενο Styled Layer Descriptor.
+Εισάγει στυλ από το καθορισμένο συμβολοσειρά Styled Layer Descriptor.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| sld | string | Περιγραφέας Στυλιζαρισμένου Στρώματος. |
+| sld | string | Styled Layer Descriptor. |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Επιλογές εισαγωγής. |
 

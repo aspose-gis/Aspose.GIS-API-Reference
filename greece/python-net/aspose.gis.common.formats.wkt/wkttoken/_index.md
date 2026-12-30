@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wkttoken/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktToken()](#WktToken__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktToken |
-| [WktToken(type, text, position)](#WktToken_type_text_position_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktToken |
+| [WktToken()](#WktToken__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktToken |
+| [WktToken(type, text, position)](#WktToken_type_text_position_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktToken |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wkttoken/
  WktToken() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktToken
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktToken
 
 ### Constructor: WktToken(type, text, position) {#WktToken_type_text_position_2}
 
@@ -46,7 +46,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wkttoken/
  WktToken(type, text, position) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktToken
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktToken
 
 **Parameters:**
 

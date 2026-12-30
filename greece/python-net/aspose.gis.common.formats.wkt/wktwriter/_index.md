@@ -1,5 +1,5 @@
 ---
-title: "Κλάση WktWriter"
+title: "WktWriter Κλάση"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.common.formats.wkt/wktwriter/

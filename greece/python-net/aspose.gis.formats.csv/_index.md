@@ -12,4 +12,4 @@ url: /el/python-net/aspose.gis.formats.csv/
 | **Class** | **Description** |
 | :- | :- |
 | [CsvDriver](/psd/python-net/aspose.gis.formats.csv/csvdriver/) | Ένας οδηγός για τη μορφή CSV. |
-| [CsvOptions](/psd/python-net/aspose.gis.formats.csv/csvoptions/) | Επιλογές ειδικές για τον οδηγό της μορφής CSV. |
+| [CsvOptions](/psd/python-net/aspose.gis.formats.csv/csvoptions/) | Επιλογές ειδικές για τη μορφή CSV. |

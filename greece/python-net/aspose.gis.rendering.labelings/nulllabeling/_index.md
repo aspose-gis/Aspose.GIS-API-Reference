@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.rendering.labelings/nulllabeling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Λαμβάνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Λαμβάνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Παίρνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Παίρνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 
 

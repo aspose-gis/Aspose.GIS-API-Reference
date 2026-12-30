@@ -18,11 +18,11 @@ url: /el/python-net/aspose.gis.common/singlestreampath/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SingleStreamPath |
+| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | Αρχικοποιεί μια νέα παρουσία της SingleStreamPath κλάσης |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| τοποθεσία | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -43,7 +43,7 @@ url: /el/python-net/aspose.gis.common/singlestreampath/
  SingleStreamPath(stream) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SingleStreamPath
+Αρχικοποιεί μια νέα παρουσία της SingleStreamPath κλάσης
 
 **Parameters:**
 

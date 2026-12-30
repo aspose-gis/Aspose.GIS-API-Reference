@@ -1,5 +1,5 @@
 ---
-title: "UnitEntry Κλάση"
+title: "Κλάση UnitEntry"
 type: docs
 weight: 120
 url: /el/python-net/aspose.gis.epsg/unitentry/
@@ -21,7 +21,7 @@ url: /el/python-net/aspose.gis.epsg/unitentry/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| παράγοντας | double | r |  |
+| συντελεστής | double | r |  |
 | όνομα | string | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -52,7 +52,7 @@ url: /el/python-net/aspose.gis.epsg/unitentry/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | όνομα | string |  |
-| παράγοντας | double |  |
+| συντελεστής | double |  |
 
 ### Method: create(name, factor)  [static] {#create_name_factor_1}
 
@@ -68,7 +68,7 @@ url: /el/python-net/aspose.gis.epsg/unitentry/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | όνομα | string |  |
-| παράγοντας | double |  |
+| συντελεστής | double |  |
 
 **Returns**
 

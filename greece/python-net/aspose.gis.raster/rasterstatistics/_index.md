@@ -1,5 +1,5 @@
 ---
-title: "RasterStatistics Κλάση"
+title: "Κλάση RasterStatistics"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.raster/rasterstatistics/
@@ -16,10 +16,10 @@ url: /el/python-net/aspose.gis.raster/rasterstatistics/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | Nullable<double> | r | Αριθμός κελιών ή εικονοστοιχείων που μετρήθηκαν για τα συνοπτικά στατιστικά. |
-| max | Nullable<double> | r | Μέγιστη τιμή των μετρημένων κελιών ή τιμών εικονοστοιχείων. |
-| μέσος | Nullable<double> | r | Αριθμητικός μέσος όλων των μετρημένων κελιών ή τιμών εικονοστοιχείων. |
-| min | Nullable<double> | r | Ελάχιστη τιμή των μετρημένων κελιών ή τιμών εικονοστοιχείων. |
-| άθροισμα | Nullable<double> | r | Άθροισμα όλων των μετρημένων κελιών ή τιμών εικονοστοιχείων. |
+| αριθμός | Nullable<double> | r | Αριθμός κελιών ή pixel που μετρήθηκαν για τα συνοπτικά στατιστικά. |
+| max | Nullable<double> | r | Μέγιστη τιμή των μετρημένων κελιών ή τιμών pixel. |
+| mean | Nullable<double> | r | Αριθμητικός μέσος όλων των μετρημένων κελιών ή τιμών pixel. |
+| min | Nullable<double> | r | Ελάχιστη τιμή των μετρημένων κελιών ή τιμών pixel. |
+| sum | Nullable<double> | r | Άθροισμα όλων των μετρημένων κελιών ή τιμών pixel. |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "Κλάση DynamicFeature"
+title: "DynamicFeature Κλάση"
 type: docs
 weight: 650
 url: /el/python-net/aspose.gis/dynamicfeature/
@@ -22,18 +22,18 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [copy_values(input_feature)](#copy_values_input_feature_1) | Αντιγράφει τις τιμές των χαρακτηριστικών από ένα άλλο χαρακτηριστικό. |
+| [copy_values(input_feature)](#copy_values_input_feature_1) | Αντιγράφει τις τιμές των ιδιοτήτων από ένα άλλο χαρακτηριστικό. |
 | [get_as_node()](#get_as_node__2) | Αποκτά το χαρακτηριστικό ως κόμβο. Αυτό μπορεί να είναι χρήσιμο για τα προσαρμοσμένα δεδομένα |
-| [get_value(attribute_name)](#get_value_attribute_name_3) | Λαμβάνει την τιμή ενός χαρακτηριστικού. |
-| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_4) | Λαμβάνει την τιμή ενός χαρακτηριστικού, ή [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) εάν η τιμή δεν έχει οριστεί ή είναι <c>null</c>. |
-| [get_values(values, default_value)](#get_values_values_default_value_5) | Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα. |
-| [get_values(values_count, default_value)](#get_values_values_count_default_value_6) | Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα. |
-| [get_values_dump(default_value)](#get_values_dump_default_value_7) | Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα.<br/>            Σκεφτείτε να χρησιμοποιήσετε τη μέθοδο Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) για να αποφύγετε πρόσθετη κατανομή μνήμης. |
+| [get_value(attribute_name)](#get_value_attribute_name_3) | Λαμβάνει την τιμή μιας ιδιότητας. |
+| [get_value_or_default(attribute_name, default_value)](#get_value_or_default_attribute_name_default_value_4) | Λαμβάνει την τιμή μιας ιδιότητας, ή [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) εάν η τιμή δεν έχει οριστεί ή <c>null</c>. |
+| [get_values(values, default_value)](#get_values_values_default_value_5) | Επιστρέφει τις τιμές για όλες τις ιδιότητες σε έναν πίνακα. |
+| [get_values(values_count, default_value)](#get_values_values_count_default_value_6) | Επιστρέφει τις τιμές για όλες τις ιδιότητες σε έναν πίνακα. |
+| [get_values_dump(default_value)](#get_values_dump_default_value_7) | Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα.<br/>            Σκεφτείτε να χρησιμοποιήσετε τη μέθοδο Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) για να αποφύγετε επιπλέον κατανομή μνήμης. |
 | [get_values_list(attribute_name, separator, count)](#get_values_list_attribute_name_separator_count_8) | Αποκτά τις τιμές μιας ακολουθίας χαρακτηριστικών ως λίστα. |
-| [is_value_null(attribute_name)](#is_value_null_attribute_name_9) | Καθορίζει εάν το καθορισμένο χαρακτηριστικό έχει οριστεί ρητά σε τιμή <c>null</c>. |
-| [is_value_set(attribute_name)](#is_value_set_attribute_name_10) | Ελέγχει εάν η τιμή του χαρακτηριστικού έχει οριστεί σε αυτό το χαρακτηριστικό. |
+| [is_value_null(attribute_name)](#is_value_null_attribute_name_9) | Καθορίζει εάν η καθορισμένη ιδιότητα έχει οριστεί ρητά σε τιμή <c>null</c>. |
+| [is_value_set(attribute_name)](#is_value_set_attribute_name_10) | Ελέγχει εάν η τιμή της ιδιότητας έχει οριστεί σε αυτό το χαρακτηριστικό. |
 | [set_value(attribute_name, value)](#set_value_attribute_name_value_11) | Ορίζει μια νέα τιμή ενός χαρακτηριστικού. |
-| [set_value_null(attribute_name)](#set_value_null_attribute_name_12) | Ορίζει την τιμή του χαρακτηριστικού σε <c>null</c>. |
+| [set_value_null(attribute_name)](#set_value_null_attribute_name_12) | Ορίζει την τιμή της ιδιότητας σε <c>null</c>. |
 | [set_values(values)](#set_values_values_13) | Ορίζει νέες τιμές για όλα τα χαρακτηριστικά.<br/>            Επίσης, σκεφτείτε να χρησιμοποιήσετε τη μέθοδο [DynamicFeature.copy_values(input_feature)](/psd/python-net/aspose.gis/dynamicfeature/) για να απλοποιήσετε τον ορισμό τιμών σε μία κλήση. |
 | [unset_value(attribute_name)](#unset_value_attribute_name_14) | Αφαιρεί την τιμή του χαρακτηριστικού από αυτό το χαρακτηριστικό. |
 
@@ -45,7 +45,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  copy_values(input_feature) 
 ```
 
-Αντιγράφει τις τιμές των χαρακτηριστικών από ένα άλλο χαρακτηριστικό.
+Αντιγράφει τις τιμές των ιδιοτήτων από ένα άλλο χαρακτηριστικό.
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Ο NodeLink στο χαρακτηριστικό |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Το NodeLink στο χαρακτηριστικό |
 
 
 ### Method: get_value(attribute_name) {#get_value_attribute_name_3}
@@ -76,7 +76,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  get_value(attribute_name) 
 ```
 
-Λαμβάνει την τιμή ενός χαρακτηριστικού.
+Λαμβάνει την τιμή μιας ιδιότητας.
 
 **Parameters:**
 
@@ -88,7 +88,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| object | Τιμή του χαρακτηριστικού. |
+| αντικείμενο | Τιμή του χαρακτηριστικού. |
 
 
 ### Method: get_value_or_default(attribute_name, default_value) {#get_value_or_default_attribute_name_default_value_4}
@@ -98,20 +98,20 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  get_value_or_default(attribute_name, default_value) 
 ```
 
-Λαμβάνει την τιμή ενός χαρακτηριστικού, ή [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) εάν η τιμή δεν έχει οριστεί ή είναι <c>null</c>.
+Λαμβάνει την τιμή μιας ιδιότητας, ή [FeatureAttribute.default_value](/psd/python-net/aspose.gis/featureattribute/) εάν η τιμή δεν έχει οριστεί ή <c>null</c>.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | attribute_name | string | Όνομα του χαρακτηριστικού. |
-| default_value | object | Η τιμή που θα επιστραφεί εάν λείπει η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword=\"null\" />. |
+| default_value | αντικείμενο | Η τιμή που θα επιστραφεί εάν λείπει η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword="null" />. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| object | Τιμή του χαρακτηριστικού. |
+| αντικείμενο | Τιμή του χαρακτηριστικού. |
 
 
 ### Method: get_values(values, default_value) {#get_values_values_default_value_5}
@@ -121,14 +121,14 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  get_values(values, default_value) 
 ```
 
-Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα.
+Επιστρέφει τις τιμές για όλες τις ιδιότητες σε έναν πίνακα.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| values | object | Ο πίνακας στον οποίο θα αντιγράψετε τις τιμές των χαρακτηριστικών. |
-| default_value | object | Η τιμή που θα επιστραφεί εάν λείπει (μη ορισμένη) η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword=\"null\" />.<br/>            Σκεφτείτε να χρησιμοποιήσετε το '.Value' για να διαχωρίσετε τις τιμές 'μη ορισμένη' και '<see langword=\"null\" />'. |
+| values | αντικείμενο | Ο πίνακας στον οποίο θα αντιγράψετε τις τιμές των χαρακτηριστικών. |
+| default_value | αντικείμενο | Η τιμή που θα επιστραφεί εάν λείπει (δεν έχει οριστεί) η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword="null" />.<br/>            Σκεφτείτε να χρησιμοποιήσετε '.Value' για το διαχωρισμό των τιμών 'unset' και '<see langword="null" />'. |
 
 **Returns**
 
@@ -144,20 +144,20 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  get_values(values_count, default_value) 
 ```
 
-Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα.
+Επιστρέφει τις τιμές για όλες τις ιδιότητες σε έναν πίνακα.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | values_count | int | Ο αριθμός των τιμών. |
-| default_value | object | Η τιμή που θα επιστραφεί εάν λείπει (μη ορισμένη) η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword=\"null\" />.<br/>            Σκεφτείτε να χρησιμοποιήσετε το '.Value' για να διαχωρίσετε τις τιμές 'μη ορισμένη' και '<see langword=\"null\" />'. |
+| default_value | αντικείμενο | Η τιμή που θα επιστραφεί εάν λείπει (δεν έχει οριστεί) η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword="null" />.<br/>            Σκεφτείτε να χρησιμοποιήσετε '.Value' για το διαχωρισμό των τιμών 'unset' και '<see langword="null" />'. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| object | Αριθμός αντιγραμμένων χαρακτηριστικών. |
+| αντικείμενο | Αριθμός αντιγραμμένων χαρακτηριστικών. |
 
 
 ### Method: get_values_dump(default_value) {#get_values_dump_default_value_7}
@@ -167,19 +167,19 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  get_values_dump(default_value) 
 ```
 
-Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα.<br/>            Σκεφτείτε να χρησιμοποιήσετε τη μέθοδο Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) για να αποφύγετε πρόσθετη κατανομή μνήμης.
+Επιστρέφει τις τιμές για όλα τα χαρακτηριστικά σε έναν πίνακα.<br/>            Σκεφτείτε να χρησιμοποιήσετε τη μέθοδο Aspose.Gis.DynamicFeature.GetValues(System.Object,System.Object) για να αποφύγετε επιπλέον κατανομή μνήμης.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| default_value | object | Η τιμή που θα επιστραφεί εάν λείπει (μη ορισμένη) η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword=\"null\" />.<br/>            Σκεφτείτε να χρησιμοποιήσετε το '.Value' για να διαχωρίσετε τις τιμές 'μη ορισμένη' και '<see langword=\"null\" />'. |
+| default_value | αντικείμενο | Η τιμή που θα επιστραφεί εάν λείπει (δεν έχει οριστεί) η τιμή του χαρακτηριστικού. Η προεπιλεγμένη τιμή είναι <see langword="null" />.<br/>            Σκεφτείτε να χρησιμοποιήσετε '.Value' για το διαχωρισμό των τιμών 'unset' και '<see langword="null" />'. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| object | Ένας νέος πίνακας στον οποίο θα αντιγραφούν οι τιμές των χαρακτηριστικών. |
+| αντικείμενο | Ένας νέος πίνακας στον οποίο θα αντιγραφούν οι τιμές των χαρακτηριστικών. |
 
 
 ### Method: get_values_list(attribute_name, separator, count) {#get_values_list_attribute_name_separator_count_8}
@@ -196,14 +196,14 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | attribute_name | string | Όνομα του χαρακτηριστικού. |
-| separator | string | Μια συμβολοσειρά που χρησιμοποιείται για το διαχωρισμό του ονόματος του χαρακτηριστικού και της τιμής του δείκτη της ακολουθίας. |
-| count | int | Αριθμός τιμών που θα επιστραφούν (η ελλιπής τιμή συμπληρώνεται ως null) |
+| separator | string | Μια συμβολοσειρά που χρησιμοποιείται για το διαχωρισμό του ονόματος του χαρακτηριστικού και της τιμής δείκτη της ακολουθίας. |
+| αριθμός | int | Αριθμός τιμών που θα επιστραφούν (η ελλιπής τιμή γεμίζεται ως null) |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| object | Λίστα τιμών των χαρακτηριστικών των οποίων τα ονόματα διαφέρουν ανάλογα με την τιμή του δείκτη ακολουθίας. |
+| αντικείμενο | Λίστα τιμών των χαρακτηριστικών των οποίων τα ονόματα διαφέρουν ανάλογα με την τιμή δείκτη της ακολουθίας. |
 
 
 ### Method: is_value_null(attribute_name) {#is_value_null_attribute_name_9}
@@ -213,7 +213,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  is_value_null(attribute_name) 
 ```
 
-Καθορίζει εάν το καθορισμένο χαρακτηριστικό έχει οριστεί ρητά σε τιμή <c>null</c>.
+Καθορίζει εάν η καθορισμένη ιδιότητα έχει οριστεί ρητά σε τιμή <c>null</c>.
 
 **Parameters:**
 
@@ -225,7 +225,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword=\"true\" /> εάν η τιμή του χαρακτηριστικού είναι <c>null</c>; διαφορετικά, <see langword=\"false\" />. |
+| bool | <see langword="true" /> εάν η τιμή του χαρακτηριστικού είναι <c>null</c>; διαφορετικά, <see langword="false" />. |
 
 
 ### Method: is_value_set(attribute_name) {#is_value_set_attribute_name_10}
@@ -235,7 +235,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  is_value_set(attribute_name) 
 ```
 
-Ελέγχει εάν η τιμή του χαρακτηριστικού έχει οριστεί σε αυτό το χαρακτηριστικό.
+Ελέγχει εάν η τιμή της ιδιότητας έχει οριστεί σε αυτό το χαρακτηριστικό.
 
 **Parameters:**
 
@@ -247,7 +247,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | <see langword=\"true\" /> εάν η τιμή για το καθορισμένο χαρακτηριστικό έχει οριστεί; διαφορετικά, <see langword=\"false\" />. |
+| bool | <see langword="true" /> εάν η τιμή για το καθορισμένο χαρακτηριστικό είναι ορισμένη· διαφορετικά, <see langword="false" />. |
 
 
 ### Method: set_value(attribute_name, value) {#set_value_attribute_name_value_11}
@@ -264,7 +264,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | attribute_name | string | Το όνομα του χαρακτηριστικού. |
-| value | object | Η τιμή του χαρακτηριστικού. |
+| value | αντικείμενο | Η τιμή του χαρακτηριστικού. |
 
 ### Method: set_value_null(attribute_name) {#set_value_null_attribute_name_12}
 
@@ -273,7 +273,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
  set_value_null(attribute_name) 
 ```
 
-Ορίζει την τιμή του χαρακτηριστικού σε <c>null</c>.
+Ορίζει την τιμή της ιδιότητας σε <c>null</c>.
 
 **Parameters:**
 
@@ -294,7 +294,7 @@ url: /el/python-net/aspose.gis/dynamicfeature/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| values | object | Ο πίνακας των νέων τιμών. |
+| values | αντικείμενο | Ο πίνακας των νέων τιμών. |
 
 **Returns**
 

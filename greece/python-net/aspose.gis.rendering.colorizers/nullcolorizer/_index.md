@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Λαμβάνει ένα αντικείμενο του <c>NullColorizer</c>. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Ο [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση των κελιών στα οποία εφαρμόζεται. |
+| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Λαμβάνει μια παρουσία του <c>NullColorizer</c>. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Το [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση των κελιών στα οποία εφαρμόζεται. |
 
 

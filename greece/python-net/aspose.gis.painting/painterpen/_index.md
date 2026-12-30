@@ -16,14 +16,14 @@ url: /el/python-net/aspose.gis.painting/painterpen/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PainterPen()](#PainterPen__1) | Δημιουργεί μια νέα παρουσία της κλάσης PainterPen |
-| [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | Δημιουργεί μια νέα παρουσία της κλάσης PainterPen |
-| [PainterPen(options)](#PainterPen_options_3) | Δημιουργεί μια νέα παρουσία της κλάσης PainterPen |
+| [PainterPen()](#PainterPen__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPen |
+| [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPen |
+| [PainterPen(options)](#PainterPen_options_3) | Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
-| χρώμα | System.Drawing.Color | r |  |
+| color | System.Drawing.Color | r |  |
 | dash_offset | double | r |  |
 | dash_pattern | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r |    |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.painting/painterpen/
  PainterPen() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης PainterPen
+Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPen
 
 ### Constructor: PainterPen(color, width, style, line_join) {#PainterPen_color_width_style_line_join_2}
 
@@ -48,13 +48,13 @@ url: /el/python-net/aspose.gis.painting/painterpen/
  PainterPen(color, width, style, line_join) 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης PainterPen
+Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPen
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| χρώμα | System.Drawing.Color |  |
+| color | System.Drawing.Color |  |
 | width | double |  |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) |  |
@@ -66,7 +66,7 @@ url: /el/python-net/aspose.gis.painting/painterpen/
  PainterPen(options) 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης PainterPen
+Αρχικοποιεί μια νέα παρουσία της κλάσης PainterPen
 
 **Parameters:**
 

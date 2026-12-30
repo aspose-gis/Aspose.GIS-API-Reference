@@ -17,7 +17,7 @@ url: /el/python-net/aspose.gis.raster/
 | [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) | Περιέχει δεδομένα σχετικά με μια ζώνη raster. |
 | [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) | Περιγράφει το μέγεθος, την κλίμακα και την περιστροφή ενός κελιού raster σε χάρτη. |
 | [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) | Αυτή η κλάση περιγράφει το πλαίσιο τιμής όταν διαβάζει μια ζώνη raster. |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Αναπαριστά ένα επίπεδο raster. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Αντιπροσωπεύει ένα επίπεδο raster. |
 | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect/) | Μπλοκ κελιών raster. |
 | [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics/) | Τα στατιστικά για οποιοδήποτε επίπεδο raster. |
 | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions/) | Επιλογές για παραμόρφωση raster. |

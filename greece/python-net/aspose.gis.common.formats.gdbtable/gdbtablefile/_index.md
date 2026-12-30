@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r |  |
+| αριθμός | int | r |  |
 | πεδία | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
 | gdb_table_version | [GdbTableVersion](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion) | r |    |
 | is_dirty | bool | r |  |

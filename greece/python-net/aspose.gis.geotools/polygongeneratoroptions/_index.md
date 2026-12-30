@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis.geotools/polygongeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r/w | Αριθμός πολυγώνων για δημιουργία. |
+| αριθμός | int | r/w | Αριθμός πολυγώνων προς δημιουργία. |
 | maximum_polygon_points | int | r/w | Το μέγιστο μήκος του παραγόμενου πολυγώνου. |
 | minimum_polygon_points | int | r/w | Το ελάχιστο μήκος του παραγόμενου πολυγώνου. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Λειτουργία τοποθέτησης στα παραγόμενα κελιά. |
@@ -28,7 +28,7 @@ url: /el/python-net/aspose.gis.geotools/polygongeneratoroptions/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο. |
+| [clone()](#clone__1) | Κλωνοποιήστε το αντικείμενο μεταξύ τους. |
 
 
 ### Constructor: PolygonGeneratorOptions() {#PolygonGeneratorOptions__1}
@@ -47,12 +47,12 @@ url: /el/python-net/aspose.gis.geotools/polygongeneratoroptions/
  clone() 
 ```
 
-Κλωνοποιήστε το αντικείμενο σε ένα άλλο.
+Κλωνοποιήστε το αντικείμενο μεταξύ τους.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Κλωνοποίηση αντικειμένου μεταξύ τους [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
+| [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | Κλωνοποιήστε το αντικείμενο σε ένα άλλο [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 
 

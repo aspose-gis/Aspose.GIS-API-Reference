@@ -22,10 +22,10 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες γραμμής στο επίπεδο. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
-| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες σημείου στο επίπεδο. |
-| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες πολυγώνου στο επίπεδο. |
+| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες γραμμής στο στρώμα. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες σημείου στο στρώμα. |
+| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες πολυγώνου στο στρώμα. |
 
 
 ### Constructor: MixedGeometrySymbolizer() {#MixedGeometrySymbolizer__1}

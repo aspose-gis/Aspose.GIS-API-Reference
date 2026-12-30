@@ -12,4 +12,4 @@ url: /el/python-net/aspose.gis.formats.esriascii/
 | **Class** | **Description** |
 | :- | :- |
 | [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | Ένας οδηγός για το Esri ASCII Grid. |
-| [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions/) | Επιλογές ειδικές για τον οδηγό μορφής EsriAscii. |
+| [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions/) | Επιλογές ειδικές για τον οδηγό της μορφής EsriAscii. |

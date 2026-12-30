@@ -17,14 +17,14 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
 | ARC |  |
-| ΣΥΛΛΟΓΗ |  |
+| COLLECTION |  |
 | CUSTOM_POINT |  |
 | ELLIPSE |  |
 | FONT_POINT |  |
 | LINE |  |
 | MULTI_POINT |  |
 | MULTI_POLYLINE |  |
-| NONE |  |
+| ΚΑΝΕΝΑ |  |
 | POINT |  |
 | POLYLINE |  |
 | RECTANGLE |  |

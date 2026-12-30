@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common/beziercurve/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BezierCurve |
+| [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | Δημιουργεί μια νέα παρουσία της κλάσης BezierCurve |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -38,7 +38,7 @@ url: /el/python-net/aspose.gis.common/beziercurve/
  BezierCurve(c0, c1, c2, c3) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BezierCurve
+Δημιουργεί μια νέα παρουσία της κλάσης BezierCurve
 
 **Parameters:**
 

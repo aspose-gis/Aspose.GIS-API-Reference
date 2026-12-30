@@ -16,9 +16,9 @@ url: /el/python-net/aspose.gis.geotools/geogenerator/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Δημιουργεί έναν νέο ILineString Enumerator με δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους. |
+| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Δημιουργεί έναν νέο ILineString Enumerator με έναν δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους. |
 | [produce_points(rect, options)](#produce_points_rect_options_2) | Δημιουργεί έναν πίνακα σημείων που ανήκουν στην καθορισμένη περιοχή. |
-| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Δημιουργεί έναν νέο IPolygon Enumerator με δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους. |
+| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Δημιουργεί έναν νέο IPolygon Enumerator με έναν δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους. |
 | [produce_stars(rect, options)](#produce_stars_rect_options_4) | Δημιουργεί έναν πίνακα αστεριών, όλα εντός ενός δεδομένου εύρους. |
 
 
@@ -29,7 +29,7 @@ url: /el/python-net/aspose.gis.geotools/geogenerator/
  produce_lines(rect, options) 
 ```
 
-Δημιουργεί έναν νέο ILineString Enumerator με δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους.
+Δημιουργεί έναν νέο ILineString Enumerator με έναν δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους.
 
 **Parameters:**
 
@@ -75,7 +75,7 @@ url: /el/python-net/aspose.gis.geotools/geogenerator/
  produce_polygons(rect, options) 
 ```
 
-Δημιουργεί έναν νέο IPolygon Enumerator με δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους.
+Δημιουργεί έναν νέο IPolygon Enumerator με έναν δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους.
 
 **Parameters:**
 
@@ -88,7 +88,7 @@ url: /el/python-net/aspose.gis.geotools/geogenerator/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Πίνακας πολυγώνων (δείτε την απαρίθμηση του <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Πίνακας πολυγώνων (see enumeration of <see cref=\"T:Aspose.Gis.Geometries.IPolygon\">IPolygon</see>) |
 
 
 ### Method: produce_stars(rect, options)  [static] {#produce_stars_rect_options_4}
@@ -105,12 +105,12 @@ url: /el/python-net/aspose.gis.geotools/geogenerator/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | rect | [Extent](/psd/python-net/aspose.gis/extent) | Καθορισμένη περιοχή (see <see cref=\"T:Aspose.Gis.Extent\">Extent</see>) |
-| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Επιλογές δημιουργίας πολυγώνου (δείτε <see cref="T:Aspose.Gis.GeoTools.StarGeneratorOptions">StarGeneratorOptions</see>) |
+| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Επιλογές δημιουργίας πολυγώνου (see <see cref=\"T:Aspose.Gis.GeoTools.StarGeneratorOptions\">StarGeneratorOptions</see>) |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Πίνακας αστεριών (δείτε την απαρίθμηση του <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Πίνακας αστεριών (see enumeration of <see cref=\"T:Aspose.Gis.Geometries.IPolygon\">IPolygon</see>) |
 
 

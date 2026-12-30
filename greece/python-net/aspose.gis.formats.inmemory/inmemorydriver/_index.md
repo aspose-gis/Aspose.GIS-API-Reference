@@ -30,7 +30,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [create_dataset(path, options)](#create_dataset_path_options_3) | Δημιουργεί ένα σύνολο δεδομένων. |
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Δημιουργεί ένα σύνολο δεδομένων. |
 | [create_layer()](#create_layer__5) | Δημιουργεί ένα στρώμα και το ανοίγει για την προσθήκη νέων χαρακτηριστικών. |
-| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Δημιουργεί ένα στρώμα από τη σειρά χαρακτηριστικών και το ανοίγει για προσθήκη νέων χαρακτηριστικών. |
+| [create_layer(features_sequence)](#create_layer_features_sequence_6) | Δημιουργεί ένα επίπεδο από τη σειρά χαρακτηριστικών και το ανοίγει για προσθήκη νέων χαρακτηριστικών. |
 | [create_layer(path)](#create_layer_path_7) | Δημιουργεί το στρώμα και το ανοίγει για προσθήκη. |
 | [create_layer(path)](#create_layer_path_8) | Δημιουργεί το στρώμα και το ανοίγει για προσθήκη. |
 | [create_layer(path, options)](#create_layer_path_options_9) | Δημιουργεί το στρώμα και το ανοίγει για προσθήκη. |
@@ -72,7 +72,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -94,7 +94,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -117,7 +117,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -140,7 +140,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -156,7 +156,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(features_sequence) {#create_layer_features_sequence_6}
@@ -166,7 +166,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
  create_layer(features_sequence) 
 ```
 
-Δημιουργεί ένα στρώμα από τη σειρά χαρακτηριστικών και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα επίπεδο από τη σειρά χαρακτηριστικών και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 **Parameters:**
 
@@ -178,7 +178,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path) {#create_layer_path_7}
@@ -200,7 +200,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path) {#create_layer_path_8}
@@ -222,7 +222,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_9}
@@ -245,7 +245,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_10}
@@ -268,7 +268,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_11}
@@ -292,7 +292,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_12}
@@ -316,7 +316,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_13}
@@ -339,7 +339,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_14}
@@ -362,7 +362,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_15}
@@ -384,7 +384,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_16}
@@ -407,7 +407,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_17}
@@ -430,7 +430,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_18}
@@ -452,7 +452,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_19}
@@ -474,7 +474,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_20}
@@ -497,7 +497,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_21}
@@ -520,7 +520,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_layer(path) {#open_layer_path_22}
@@ -542,7 +542,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_layer(path) {#open_layer_path_23}
@@ -564,7 +564,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_24}
@@ -587,7 +587,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_25}
@@ -610,7 +610,7 @@ url: /el/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μια παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Μία παρουσία του [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_26}

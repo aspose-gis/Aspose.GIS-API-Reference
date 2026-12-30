@@ -1,5 +1,5 @@
 ---
-title: "Κλάση WktTokenizer"
+title: "WktTokenizer Κλάση"
 type: docs
 weight: 70
 url: /el/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktTokenizer(text)](#WktTokenizer_text_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktTokenizer |
+| [WktTokenizer(text)](#WktTokenizer_text_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης WktTokenizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
  WktTokenizer(text) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktTokenizer
+Αρχικοποιεί μια νέα παρουσία της κλάσης WktTokenizer
 
 **Parameters:**
 

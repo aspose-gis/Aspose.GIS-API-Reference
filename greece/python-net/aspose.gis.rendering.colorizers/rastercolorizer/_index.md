@@ -16,6 +16,6 @@ url: /el/python-net/aspose.gis.rendering.colorizers/rastercolorizer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Ο [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση των κελιών στα οποία εφαρμόζεται. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Το [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση των κελιών στα οποία εφαρμόζεται. |
 
 

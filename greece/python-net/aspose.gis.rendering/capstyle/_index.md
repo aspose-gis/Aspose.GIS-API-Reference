@@ -1,5 +1,5 @@
 ---
-title: "CapStyle Απαρίθμηση"
+title: "Απαρίθμηση CapStyle"
 type: docs
 weight: 410
 url: /el/python-net/aspose.gis.rendering/capstyle/
@@ -17,5 +17,5 @@ url: /el/python-net/aspose.gis.rendering/capstyle/
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
 | BUTT | Οξύ τετράγωνο άκρο. |
-| ROUND | Στρογγυλεμένο άκρο. |
-| SQUARE | Ελαφρώς παρατεταμένο τετράγωνο άκρο. |
+| ROUND | Στρογγυλεμένη άκρη. |
+| SQUARE | Ελαφρώς παρατεταμένη τετράγωνη άκρη. |

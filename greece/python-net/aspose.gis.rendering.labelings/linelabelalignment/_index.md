@@ -1,5 +1,5 @@
 ---
-title: "Απαρίθμηση LineLabelAlignment"
+title: "LineLabelAlignment Απαρίθμηση"
 type: docs
 weight: 100
 url: /el/python-net/aspose.gis.rendering.labelings/linelabelalignment/
@@ -16,6 +16,6 @@ url: /el/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 ## **Members**
 | **Όνομα μέλους** | **Description** |
 | :- | :- |
-| Καμπυλωτό | Η ετικέτα ακολουθεί το σχήμα της γραμμής. |
-| Οριζόντια | Καμία στοίχιση. Η ετικέτα είναι οριζόντια. |
-| Παράλληλη | Η ετικέτα είναι παράλληλη στη γραμμή. |
+| CURVED | Η ετικέτα ακολουθεί το σχήμα της γραμμής. |
+| HORIZONTAL | Καμία στοίχιση. Η ετικέτα είναι οριζόντια. |
+| PARALLEL | Η ετικέτα είναι παράλληλη προς τη γραμμή. |

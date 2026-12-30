@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis/attributesconverteractions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| εξαίρεση | bool | r/w | Ορίζει το <see langword="true" /> για να εξαιρέσει το χαρακτηριστικό από το στρώμα προορισμού. Η αρχική τιμή είναι <see langword="false" />. |
+| εξαίρεση | bool | r/w | Ορίζει <see langword=\"true\" /> για να εξαιρέσει το χαρακτηριστικό από το στρώμα προορισμού. Η αρχική τιμή είναι <see langword=\"false\" />. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}

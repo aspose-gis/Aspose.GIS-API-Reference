@@ -17,7 +17,7 @@ url: /el/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 | **Name** | **Description** |
 | :- | :- |
 | [end_external_srs()](#end_external_srs__1) | Ολοκληρώστε τη διαμόρφωση του εξωτερικού srs και επιστρέψτε το γονικό πλαίσιο. |
-| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Καθορίζει ειδικά ονόματα πεδίων από τα οποία διαβάζονται πληροφορίες σχετικά με επιπλέον αιτούμενα συστήματα αναφοράς χώρου. |
+| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Καθορίζει ειδικά ονόματα πεδίων από τα οποία διαβάζονται πληροφορίες για τα επιπλέον αιτούμενα συστήματα αναφοράς χώρου. |
 
 
 ### Method: end_external_srs() {#end_external_srs__1}
@@ -43,14 +43,14 @@ url: /el/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
  external_srs_fields(auth_srid_field, sr_text_field) 
 ```
 
-Καθορίζει ειδικά ονόματα πεδίων από τα οποία διαβάζονται πληροφορίες σχετικά με επιπλέον αιτούμενα συστήματα αναφοράς χώρου.
+Καθορίζει ειδικά ονόματα πεδίων από τα οποία διαβάζονται πληροφορίες για τα επιπλέον αιτούμενα συστήματα αναφοράς χώρου.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| auth_srid_field | string | Πεδίο για ανάγνωση του αναγνωριστικού αναφοράς χώρου, προεπιλογή: auth_srid. |
-| sr_text_field | string | Πεδίο για ανάγνωση του συστήματος συντεταγμένων χώρου που αναπαρίσταται από WKT, προεπιλογή: srtext. |
+| auth_srid_field | string | Πεδίο για την ανάγνωση του αναγνωριστικού αναφοράς χώρου, προεπιλογή: auth_srid. |
+| sr_text_field | string | Πεδίο για την ανάγνωση του χωρικού συστήματος συντεταγμένων που αναπαρίσταται από WKT, προεπιλογή: srtext. |
 
 **Returns**
 

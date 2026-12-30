@@ -12,8 +12,8 @@ url: /el/python-net/aspose.gis.geotools/
 | **Class** | **Description** |
 | :- | :- |
 | [GeneratorTiles](/psd/python-net/aspose.gis.geotools/generatortiles/) | Γεννήτρια πλακιδίων |
-| [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions/) | Επιλογές για απόδοση πλακιδίων |
-| [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) | Γεννήτρια τυχαίων σημείων, γραμμών και πολυγώνων σε δοσμένα επίπεδα. |
+| [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions/) | Επιλογές για την απόδοση πλακιδίων |
+| [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) | Γεννήτρια τυχαίων σημείων, γραμμών και πολυγώνων σε δεδομένα επίπεδα. |
 | [GeometryOperations](/psd/python-net/aspose.gis.geotools/geometryoperations/) | Η κλάση λειτουργιών γεωμετρίας παρέχει πρόσθετους αλγόριθμους γεωεπεξεργασίας για γεωμετρίες. |
 | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/) | Επιλογές για την παραγωγή γραμμών στην επιφάνεια ή στην περιοχή. |
 | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) | Επιλογές για τη διαγραφή σημείων που είναι πολύ κοντά μεταξύ τους. |
@@ -24,4 +24,4 @@ url: /el/python-net/aspose.gis.geotools/
 ## **Enumerations**
 | **Enumeration** | **Description** |
 | :- | :- |
-| [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces/) | Περιγράφει τις θέσεις αντικειμένων που χρησιμοποιούνται από το [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/). |
+| [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces/) | Περιγράφει τις θέσεις αντικειμένων που χρησιμοποιεί ο [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/). |

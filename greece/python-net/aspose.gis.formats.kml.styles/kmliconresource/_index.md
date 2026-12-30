@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | r/w | Καθορίζει τη θέση του πόρου ως URL.<br/>            Η προεπιλεγμένη τιμή είναι <see langword=\"null\" /> σημαίνει ότι το href είναι κενό. |
+| href | string | r/w | Καθορίζει τη θέση του πόρου ως URL.<br/>            Η προεπιλεγμένη τιμή είναι <see langword="null" /> σημαίνει ότι το href είναι κενό. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}

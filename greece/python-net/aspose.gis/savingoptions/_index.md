@@ -1,5 +1,5 @@
 ---
-title: "Κλάση SavingOptions"
+title: "SavingOptions Κλάση"
 type: docs
 weight: 3590
 url: /el/python-net/aspose.gis/savingoptions/
@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis/savingoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά.<br/>            Εάν δεν είναι <see langword="null" />, καλείται για κάθε χαρακτηριστικό του αρχικού στρώματος και αναμένεται να το αλλάξει εάν είναι απαραίτητο. |
+| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά.<br/>            Εάν δεν είναι <see langword=\"null\" />, καλείται για κάθε χαρακτηριστικό του αρχικού στρώματος και αναμένεται να το αλλάξει αν χρειάζεται. |
 | driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Επιλογές ειδικές για τον οδηγό για το στρώμα εξόδου. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Επιλογές ειδικές για τον οδηγό για το στρώμα εξόδου. |
 

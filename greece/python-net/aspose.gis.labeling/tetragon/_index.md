@@ -16,9 +16,9 @@ url: /el/python-net/aspose.gis.labeling/tetragon/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Tetragon()](#Tetragon__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Tetragon |
-| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Tetragon |
-| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Tetragon |
+| [Tetragon()](#Tetragon__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Tetragon |
+| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Tetragon |
+| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Tetragon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.labeling/tetragon/
  Tetragon() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Tetragon
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Tetragon
 
 ### Constructor: Tetragon(rectangle, angle) {#Tetragon_rectangle_angle_2}
 
@@ -51,7 +51,7 @@ url: /el/python-net/aspose.gis.labeling/tetragon/
  Tetragon(rectangle, angle) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Tetragon
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Tetragon
 
 **Parameters:**
 
@@ -67,7 +67,7 @@ url: /el/python-net/aspose.gis.labeling/tetragon/
  Tetragon(x, y, width, height, angle) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Tetragon
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Tetragon
 
 **Parameters:**
 

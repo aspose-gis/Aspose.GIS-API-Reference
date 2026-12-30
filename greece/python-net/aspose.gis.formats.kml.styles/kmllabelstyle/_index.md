@@ -1,5 +1,5 @@
 ---
-title: "Κλάση KmlLabelStyle"
+title: "KmlLabelStyle Κλάση"
 type: docs
 weight: 80
 url: /el/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
@@ -22,9 +22,9 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| χρώμα | System.Drawing.Color | r/w | Καθορίζει το χρώμα του γραφικού στοιχείου. Προεπιλεγμένη τιμή . |
+| color | System.Drawing.Color | r/w | Καθορίζει το χρώμα του γραφικού στοιχείου. Προεπιλεγμένη τιμή . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Καθορίζει τη λειτουργία χρώματος του γραφικού στοιχείου. Προεπιλεγμένη τιμή: normal. |
-| κλίμακα | double | r/w | Καθορίζει έναν συντελεστή κλίμακας που θα εφαρμοστεί στην ετικέτα. Η προεπιλεγμένη τιμή είναι '1'. |
+| scale | double | r/w | Καθορίζει έναν συντελεστή κλίμακας που θα εφαρμοστεί στην ετικέτα. Η προεπιλεγμένη τιμή είναι '1'. |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

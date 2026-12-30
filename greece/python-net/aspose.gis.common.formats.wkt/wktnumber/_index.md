@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktnumber/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktNumber(value)](#WktNumber_value_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktNumber |
+| [WktNumber(value)](#WktNumber_value_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktNumber |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktnumber/
  WktNumber(value) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktNumber
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktNumber
 
 **Parameters:**
 

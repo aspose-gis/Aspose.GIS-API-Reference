@@ -16,10 +16,10 @@ url: /el/python-net/aspose.gis/metered/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [get_consumption_credit()](#get_consumption_credit__1) | Λαμβάνει πίστωση κατανάλωσης |
-| [get_consumption_quantity()](#get_consumption_quantity__2) | Λαμβάνει μέγεθος αρχείου κατανάλωσης |
+| [get_consumption_credit()](#get_consumption_credit__1) | Λαμβάνει την πίστωση κατανάλωσης |
+| [get_consumption_quantity()](#get_consumption_quantity__2) | Λαμβάνει το μέγεθος αρχείου κατανάλωσης |
 | reset_metered_key() | Αφαιρεί την προηγουμένως ρυθμισμένη άδεια |
-| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί |
+| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Ορίζει το μετρικό δημόσιο και ιδιωτικό κλειδί |
 
 
 ### Method: get_consumption_credit()  [static] {#get_consumption_credit__1}
@@ -29,13 +29,13 @@ url: /el/python-net/aspose.gis/metered/
  get_consumption_credit() 
 ```
 
-Λαμβάνει πίστωση κατανάλωσης
+Λαμβάνει την πίστωση κατανάλωσης
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| δεκαδικός | ποσότητα κατανάλωσης |
+| decimal | ποσότητα κατανάλωσης |
 
 
 ### Method: get_consumption_quantity()  [static] {#get_consumption_quantity__2}
@@ -45,13 +45,13 @@ url: /el/python-net/aspose.gis/metered/
  get_consumption_quantity() 
 ```
 
-Λαμβάνει μέγεθος αρχείου κατανάλωσης
+Λαμβάνει το μέγεθος αρχείου κατανάλωσης
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| δεκαδικός | ποσότητα κατανάλωσης |
+| decimal | ποσότητα κατανάλωσης |
 
 
 ### Method: set_metered_key(public_key, private_key)  [static] {#set_metered_key_public_key_private_key_3}
@@ -61,7 +61,7 @@ url: /el/python-net/aspose.gis/metered/
  set_metered_key(public_key, private_key) 
 ```
 
-Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί
+Ορίζει το μετρικό δημόσιο και ιδιωτικό κλειδί
 
 **Parameters:**
 

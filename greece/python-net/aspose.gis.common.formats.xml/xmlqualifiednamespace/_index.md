@@ -1,5 +1,5 @@
 ---
-title: "XmlQualifiedNamespace Κλάση"
+title: "Κλάση XmlQualifiedNamespace"
 type: docs
 weight: 70
 url: /el/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XmlQualifiedNamespace |
+| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης XmlQualifiedNamespace |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
  XmlQualifiedNamespace() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XmlQualifiedNamespace
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης XmlQualifiedNamespace
 

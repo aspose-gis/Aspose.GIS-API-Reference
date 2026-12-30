@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Arc()](#Arc__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Arc |
+| [Arc()](#Arc__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Arc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -41,7 +41,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
  Arc() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Arc
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Arc
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

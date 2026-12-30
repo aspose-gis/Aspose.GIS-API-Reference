@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.raster/irastercellsize/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| ύψος | double | r | Επιστρέφει το ύψος του κελιού ή του pixel, πάντα θετικό. |
-| scale_x | double | r | Επιστρέφει το x-συστατικό του πλάτους του κελιού ή του pixel (x-scale). |
-| scale_y | double | r | Επιστρέφει το y-συστατικό του ύψους του κελιού ή του pixel (y-scale), συνήθως αρνητικό. |
-| skew_x | double | r | Επιστρέφει το x-συστατικό του ύψους του κελιού ή του pixel (x-skew). |
-| skew_y | double | r | Επιστρέφει το y-συστατικό του πλάτους του κελιού ή του pixel (y-skew). |
-| width | double | r | Επιστρέφει το πλάτος του κελιού ή του pixel, πάντα θετικό. |
+| ύψος | double | r | Λαμβάνει το ύψος του κελιού ή του pixel, πάντα θετικό. |
+| scale_x | double | r | Λαμβάνει το στοιχείο x του πλάτους του κελιού ή του pixel (x-scale). |
+| scale_y | double | r | Λαμβάνει το στοιχείο y του ύψους του κελιού ή του pixel (y-scale), συνήθως αρνητικό. |
+| skew_x | double | r | Λαμβάνει το στοιχείο x του ύψους του κελιού ή του pixel (x-skew). |
+| skew_y | double | r | Λαμβάνει το στοιχείο y του πλάτους του κελιού ή του pixel (y-skew). |
+| width | double | r | Λαμβάνει το πλάτος του κελιού ή του pixel, πάντα θετικό. |
 
 

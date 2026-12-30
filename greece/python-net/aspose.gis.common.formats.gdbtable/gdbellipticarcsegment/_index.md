@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbEllipticArcSegment |
+| [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GdbEllipticArcSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,9 +31,9 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 | is_complete | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| είναι_γραμμή | bool | r/w |  |
+| είναι_δευτερεύον | bool | r/w |  |
+| είναι_σημείο | bool | r/w |  |
 | minor_major_ratio | double | r/w |  |
 | περιστροφή | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
@@ -48,5 +48,5 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
  GdbEllipticArcSegment() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbEllipticArcSegment
+Αρχικοποιεί μια νέα παρουσία της κλάσης GdbEllipticArcSegment
 

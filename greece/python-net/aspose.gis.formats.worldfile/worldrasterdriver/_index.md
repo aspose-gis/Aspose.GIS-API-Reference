@@ -1,5 +1,5 @@
 ---
-title: "WorldRasterDriver Κλάση"
+title: "Κλάση WorldRasterDriver"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.worldfile/worldrasterdriver/

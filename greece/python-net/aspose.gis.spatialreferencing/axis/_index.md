@@ -21,10 +21,10 @@ url: /el/python-net/aspose.gis.spatialreferencing/axis/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Κατεύθυνση αυτού του άξονα. |
-| is_east_west_axis | bool | r | Εντοπίζει εάν η κατεύθυνση του άξονα είναι Ανατολή ή Δύση. |
-| is_north_south_axis | bool | r | Εντοπίζει εάν η κατεύθυνση του άξονα είναι Βορράς ή Νότος. |
-| is_other_axis | bool | r | Εντοπίζει εάν η κατεύθυνση αυτού του άξονα είναι Άλλη. |
-| is_up_down_axis | bool | r | Εντοπίζει εάν η κατεύθυνση του άξονα είναι Πάνω ή Κάτω. |
+| is_east_west_axis | bool | r | Ανιχνεύει αν η κατεύθυνση του άξονα είναι Ανατολή ή Δύση. |
+| is_north_south_axis | bool | r | Ανιχνεύει αν η κατεύθυνση του άξονα είναι Βορράς ή Νότος. |
+| is_other_axis | bool | r | Ανιχνεύει αν η κατεύθυνση αυτού του άξονα είναι Άλλη. |
+| is_up_down_axis | bool | r | Ανιχνεύει αν η κατεύθυνση του άξονα είναι Πάνω ή Κάτω. |
 | όνομα | string | r | Όνομα αυτού του άξονα. |
 
 

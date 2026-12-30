@@ -12,4 +12,4 @@ url: /el/python-net/aspose.gis.formats.mapinfotab/
 | **Class** | **Description** |
 | :- | :- |
 | [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | Ένας οδηγός για τη μορφή MapInfo Tab. |
-| [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | Επιλογές ειδικές για τον οδηγό της μορφής MapInfo Tab. |
+| [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | Επιλογές ειδικές για τη μορφή MapInfo Tab. |

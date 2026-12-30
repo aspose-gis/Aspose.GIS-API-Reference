@@ -1,5 +1,5 @@
 ---
-title: "XmlIndex2 Κλάση"
+title: "Κλάση XmlIndex2"
 type: docs
 weight: 40
 url: /el/python-net/aspose.gis.common.formats.xml/xmlindex2/
@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlindex2/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlIndex2(stream)](#XmlIndex2_stream_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XmlIndex2 |
+| [XmlIndex2(stream)](#XmlIndex2_stream_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης XmlIndex2 |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r |  |
+| αριθμός | int | r |  |
 | offsets_pos | System.Collections.Generic.IReadOnlyList<long> | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlindex2/
  XmlIndex2(stream) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης XmlIndex2
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης XmlIndex2
 
 **Parameters:**
 

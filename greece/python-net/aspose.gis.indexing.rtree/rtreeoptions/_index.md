@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.indexing.rtree/rtreeoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RTreeOptions()](#RTreeOptions__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης RTreeOptions |
+| [RTreeOptions()](#RTreeOptions__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης RTreeOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -32,5 +32,5 @@ url: /el/python-net/aspose.gis.indexing.rtree/rtreeoptions/
  RTreeOptions() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης RTreeOptions
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης RTreeOptions
 

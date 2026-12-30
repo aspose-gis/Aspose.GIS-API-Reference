@@ -1,5 +1,5 @@
 ---
-title: "Κλάση StraightenSegments"
+title: "StraightenSegments Κλάση"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.labeling.line/straightensegments/

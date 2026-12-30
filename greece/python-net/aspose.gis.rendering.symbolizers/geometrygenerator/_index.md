@@ -1,5 +1,5 @@
 ---
-title: "GeometryGenerator Κλάση"
+title: "Κλάση GeometryGenerator"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
@@ -18,12 +18,12 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeometryGenerator()](#GeometryGenerator__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GeometryGenerator |
+| [GeometryGenerator()](#GeometryGenerator__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GeometryGenerator. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή που θα εφαρμοστεί στη τροποποιημένη γεωμετρία.<br/>            Η προεπιλογή είναι <see langword=\"NullVectorSymbolizer\" />. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Καθορίζει έναν συμβολιστή για εφαρμογή στη τροποποιημένη γεωμετρία.<br/>            Η προεπιλογή είναι <see langword="NullVectorSymbolizer" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}
@@ -33,5 +33,5 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
  GeometryGenerator() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GeometryGenerator
+Αρχικοποιεί μια νέα παρουσία της κλάσης GeometryGenerator.
 

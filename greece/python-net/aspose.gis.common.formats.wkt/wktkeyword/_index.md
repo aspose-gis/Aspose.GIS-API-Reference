@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktKeyword(value)](#WktKeyword_value_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktKeyword |
+| [WktKeyword(value)](#WktKeyword_value_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktKeyword |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktkeyword/
  WktKeyword(value) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktKeyword
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktKeyword
 
 **Parameters:**
 

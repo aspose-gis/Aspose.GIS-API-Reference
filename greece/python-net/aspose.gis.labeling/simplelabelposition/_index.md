@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.labeling/simplelabelposition/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης SimpleLabelPosition |
+| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SimpleLabelPosition |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.labeling/simplelabelposition/
  SimpleLabelPosition(rectangle, rotation, cost) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης SimpleLabelPosition
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SimpleLabelPosition
 
 **Parameters:**
 

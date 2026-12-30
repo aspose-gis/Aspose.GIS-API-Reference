@@ -1,5 +1,5 @@
 ---
-title: "SvgGeometryOptions Κλάση"
+title: "Κλάση SvgGeometryOptions"
 type: docs
 weight: 150
 url: /el/python-net/aspose.gis.painting/svggeometryoptions/
@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.painting/svggeometryoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SvgGeometryOptions()](#SvgGeometryOptions__1) | Δημιουργεί μια νέα παρουσία της κλάσης SvgGeometryOptions |
+| [SvgGeometryOptions()](#SvgGeometryOptions__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SvgGeometryOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -30,5 +30,5 @@ url: /el/python-net/aspose.gis.painting/svggeometryoptions/
  SvgGeometryOptions() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης SvgGeometryOptions
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης SvgGeometryOptions
 

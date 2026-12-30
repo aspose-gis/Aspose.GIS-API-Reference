@@ -23,9 +23,9 @@ url: /el/python-net/aspose.gis.raster/irastervalues/
 | [as_integer(band_index)](#as_integer_band_index_5) | Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή <see langword="int" />. |
 | [as_long(band_index)](#as_long_band_index_6) | Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή <see langword="long" />. |
 | [as_short(band_index)](#as_short_band_index_7) | Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή <see langword="short" />. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Ελέγχει εάν η τιμή αντιπροσωπεύει φόντο ή 'χωρίς δεδομένα' στην καθορισμένη ζώνη. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Ελέγχει εάν η τιμή αντιπροσωπεύει φόντο ή 'no data' στην καθορισμένη ζώνη. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Λαμβάνει τον τύπο των τιμών. |
-| [is_null(band_index)](#is_null_band_index_10) | Ελέγχει εάν η τιμή raster έχει οριστεί στην καθορισμένη ζώνη. |
+| [is_null(band_index)](#is_null_band_index_10) | Ελέγχει εάν η τιμή του raster έχει οριστεί στην καθορισμένη ζώνη. |
 
 
 ### Method: as_boolean(band_index) {#as_boolean_band_index_1}
@@ -189,7 +189,7 @@ url: /el/python-net/aspose.gis.raster/irastervalues/
  equals_no_data(band_index) 
 ```
 
-Ελέγχει εάν η τιμή αντιπροσωπεύει φόντο ή 'χωρίς δεδομένα' στην καθορισμένη ζώνη.
+Ελέγχει εάν η τιμή αντιπροσωπεύει φόντο ή 'no data' στην καθορισμένη ζώνη.
 
 **Parameters:**
 
@@ -201,7 +201,7 @@ url: /el/python-net/aspose.gis.raster/irastervalues/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Επιστρέφει 'true' εάν αντιπροσωπεύει φόντο ή 'χωρίς δεδομένα'. |
+| bool | Επιστρέφει 'true' εάν αντιπροσωπεύει φόντο ή 'no data'. |
 
 
 ### Method: get_data_type(band_index) {#get_data_type_band_index_9}
@@ -233,7 +233,7 @@ url: /el/python-net/aspose.gis.raster/irastervalues/
  is_null(band_index) 
 ```
 
-Ελέγχει εάν η τιμή raster έχει οριστεί στην καθορισμένη ζώνη.
+Ελέγχει εάν η τιμή του raster έχει οριστεί στην καθορισμένη ζώνη.
 
 **Parameters:**
 

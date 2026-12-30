@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.painting/painter/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Painter(engine)](#Painter_engine_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Painter |
+| [Painter(engine)](#Painter_engine_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Painter |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -55,7 +55,7 @@ url: /el/python-net/aspose.gis.painting/painter/
  Painter(engine) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Painter
+Αρχικοποιεί μια νέα παρουσία της κλάσης Painter
 
 **Parameters:**
 

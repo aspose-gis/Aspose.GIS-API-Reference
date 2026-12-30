@@ -11,5 +11,5 @@ url: /el/python-net/aspose.gis.relationship.joins/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Επιλογές για τη σύνδεση επιπέδων. |
-| [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Επιλογές για τη σύνδεση επιπέδων. |
+| [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Επιλογές για τη συγχώνευση επιπέδων. |
+| [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Επιλογές για τη συγχώνευση επιπέδων. |

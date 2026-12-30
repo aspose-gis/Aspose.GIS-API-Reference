@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesyst
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeocentricSpatialReferenceSystemParameters()](#GeocentricSpatialReferenceSystemParameters__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GeocentricSpatialReferenceSystemParameters |
+| [GeocentricSpatialReferenceSystemParameters()](#GeocentricSpatialReferenceSystemParameters__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GeocentricSpatialReferenceSystemParameters |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -25,9 +25,9 @@ url: /el/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesyst
 | linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Προεπιλογή είναι [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
 | όνομα | string | r/w | Όνομα του γεωκεντρικού SRS. Προεπιλογή είναι "Unnamed". |
 | prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Πρωτεύων μεσημβρινός αυτού του SRS. Προεπιλογή είναι [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
-| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Άξονας του γεωκεντρικού SRS που περιγράφει τη διάσταση 'X' (άξονας που δείχνει προς τον πρωτεύοντα μεσημβρινό). |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Άξονας του γεωκεντρικού SRS που περιγράφει τη διάσταση 'Y' (άξονας που δείχνει προς τα αριστερά ή δεξιά του άξονα X στο ισημερινό επίπεδο).<br/>            Προεπιλογή είναι ο άξονας με κατεύθυνση [AxisDirection.EAST](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
-| z_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Άξονας του γεωκεντρικού SRS που περιγράφει τη διάσταση 'Z' (άξονας που δείχνει προς το βόρειο ή νότιο πόλο).<br/>            Προεπιλογή είναι ο άξονας με κατεύθυνση [AxisDirection.NORTH](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
+| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Άξονας του γεωκεντρικού SRS που περιγράφει τη διάσταση 'X' (άξονας που δείχνει προς τον πρωτεύον μεσημβρινό). |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Άξονας του γεωκεντρικού SRS που περιγράφει τη διάσταση 'Y' (άξονας που δείχνει προς τα αριστερά ή προς τα δεξιά του άξονα X στο ισημερινό επίπεδο).<br/>            Προεπιλογή είναι άξονας με κατεύθυνση [AxisDirection.EAST](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
+| z_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Άξονας του γεωκεντρικού SRS που περιγράφει τη διάσταση 'Z' (άξονας που δείχνει προς το βόρειο ή το νότιο πόλο).<br/>            Προεπιλογή είναι άξονας με κατεύθυνση [AxisDirection.NORTH](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
 
 
 ### Constructor: GeocentricSpatialReferenceSystemParameters() {#GeocentricSpatialReferenceSystemParameters__1}
@@ -37,5 +37,5 @@ url: /el/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesyst
  GeocentricSpatialReferenceSystemParameters() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GeocentricSpatialReferenceSystemParameters
+Αρχικοποιεί μια νέα παρουσία της κλάσης GeocentricSpatialReferenceSystemParameters
 

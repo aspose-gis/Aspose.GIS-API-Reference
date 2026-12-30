@@ -18,12 +18,12 @@ url: /el/python-net/aspose.gis.painting/solidpainterbrush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SolidPainterBrush()](#SolidPainterBrush__1) | Δημιουργεί μια νέα παρουσία της κλάσης SolidPainterBrush |
-| [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | Δημιουργεί μια νέα παρουσία της κλάσης SolidPainterBrush |
+| [SolidPainterBrush()](#SolidPainterBrush__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης SolidPainterBrush |
+| [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης SolidPainterBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| χρώμα | System.Drawing.Color | r |  |
+| color | System.Drawing.Color | r |  |
 | no_brush [static] | [SolidPainterBrush](/psd/python-net/aspose.gis.painting/solidpainterbrush) | r |    |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) | r |    |
 ## **Methods**
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.painting/solidpainterbrush/
  SolidPainterBrush() 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης SolidPainterBrush
+Αρχικοποιεί μια νέα παρουσία της κλάσης SolidPainterBrush
 
 ### Constructor: SolidPainterBrush(color, style) {#SolidPainterBrush_color_style_2}
 
@@ -48,13 +48,13 @@ url: /el/python-net/aspose.gis.painting/solidpainterbrush/
  SolidPainterBrush(color, style) 
 ```
 
-Δημιουργεί μια νέα παρουσία της κλάσης SolidPainterBrush
+Αρχικοποιεί μια νέα παρουσία της κλάσης SolidPainterBrush
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| χρώμα | System.Drawing.Color |  |
+| color | System.Drawing.Color |  |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}

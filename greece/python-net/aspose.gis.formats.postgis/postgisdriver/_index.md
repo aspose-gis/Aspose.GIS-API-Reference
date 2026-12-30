@@ -18,8 +18,8 @@ url: /el/python-net/aspose.gis.formats.postgis/postgisdriver/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | Επιτρέπει την έναρξη της διαδικασίας ρύθμισης της πηγής δεδομένων [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) για περαιτέρω εργασία με αυτήν. |
-| [from_query(query)](#from_query_query_2) | Ρύθμιση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων. |
+| [from_definition(table_name)](#from_definition_table_name_1) | Επιτρέπει την έναρξη της διαδικασίας διαμόρφωσης της πηγής δεδομένων [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) για περαιτέρω εργασία με αυτήν. |
+| [from_query(query)](#from_query_query_2) | Διαμόρφωση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων. |
 
 
 ### Method: from_definition(table_name) {#from_definition_table_name_1}
@@ -29,7 +29,7 @@ url: /el/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-Επιτρέπει την έναρξη της διαδικασίας ρύθμισης της πηγής δεδομένων [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) για περαιτέρω εργασία με αυτήν.
+Επιτρέπει την έναρξη της διαδικασίας διαμόρφωσης της πηγής δεδομένων [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) για περαιτέρω εργασία με αυτήν.
 
 **Parameters:**
 
@@ -51,7 +51,7 @@ url: /el/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_query(query) 
 ```
 
-Ρύθμιση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων.
+Διαμόρφωση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων.
 
 **Parameters:**
 

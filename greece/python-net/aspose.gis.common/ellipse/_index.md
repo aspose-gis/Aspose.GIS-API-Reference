@@ -16,14 +16,14 @@ url: /el/python-net/aspose.gis.common/ellipse/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Ellipse |
+| [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Ellipse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | περιστροφή | double | r |  |
-| x_ακτίνα | double | r |  |
-| y_ακτίνα | double | r |  |
+| x_radius | double | r |  |
+| y_radius | double | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -40,15 +40,15 @@ url: /el/python-net/aspose.gis.common/ellipse/
  Ellipse(center, x_radius, y_radius, rotation) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Ellipse
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Ellipse
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| x_ακτίνα | double |  |
-| y_ακτίνα | double |  |
+| x_radius | double |  |
+| y_radius | double |  |
 | περιστροφή | double |  |
 
 ### Method: get_angle(coordinate) {#get_angle_coordinate_1}
@@ -88,7 +88,7 @@ url: /el/python-net/aspose.gis.common/ellipse/
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| clockwise | bool |  |
+| δεξιόστροφα | bool |  |
 
 **Returns**
 

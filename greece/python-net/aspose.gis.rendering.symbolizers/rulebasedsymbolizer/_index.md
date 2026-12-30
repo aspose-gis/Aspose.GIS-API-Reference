@@ -1,5 +1,5 @@
 ---
-title: "Κλάση RuleBasedSymbolizer"
+title: "RuleBasedSymbolizer Κλάση"
 type: docs
 weight: 100
 url: /el/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
@@ -18,11 +18,11 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης RuleBasedSymbolizer |
+| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης RuleBasedSymbolizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  RuleBasedSymbolizer() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης RuleBasedSymbolizer
+Αρχικοποιεί μια νέα παρουσία της κλάσης RuleBasedSymbolizer
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -52,7 +52,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Κανόνας προς προσθήκη. |
+| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Κανόνας για προσθήκη. |
 
 ### Method: add_else_rule(symbolizer) {#add_else_rule_symbolizer_2}
 

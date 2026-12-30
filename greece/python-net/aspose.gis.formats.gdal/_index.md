@@ -12,4 +12,4 @@ url: /el/python-net/aspose.gis.formats.gdal/
 | **Class** | **Description** |
 | :- | :- |
 | [GdalDriver](/psd/python-net/aspose.gis.formats.gdal/gdaldriver/) | Ένας οδηγός για τη μορφή GDAL. |
-| [GdalOptions](/psd/python-net/aspose.gis.formats.gdal/gdaloptions/) | Επιλογές ειδικές για τον οδηγό για τη μορφή GDAL. |
+| [GdalOptions](/psd/python-net/aspose.gis.formats.gdal/gdaloptions/) | Επιλογές ειδικές για τον οδηγό της μορφής GDAL. |

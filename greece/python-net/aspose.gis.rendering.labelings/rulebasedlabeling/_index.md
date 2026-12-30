@@ -18,16 +18,16 @@ url: /el/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RuleBasedLabeling()](#RuleBasedLabeling__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RuleBasedLabeling |
+| [RuleBasedLabeling()](#RuleBasedLabeling__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RuleBasedLabeling. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Λαμβάνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Παίρνει ένα αντικείμενο του [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Προσθέτει έναν κανόνα. |
-| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Προσθέτει μια ετικετοποίηση που θα εφαρμοστεί σε χαρακτηριστικά που δεν ταιριάζουν με κανέναν κανόνα φιλτραρίσματος. |
+| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Προσθέτει μια σήμανση που θα εφαρμοστεί σε χαρακτηριστικά που δεν ταιριάζουν με κανόνα φιλτραρίσματος. |
 
 
 ### Constructor: RuleBasedLabeling() {#RuleBasedLabeling__1}
@@ -37,7 +37,7 @@ url: /el/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  RuleBasedLabeling() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RuleBasedLabeling
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RuleBasedLabeling.
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -52,7 +52,7 @@ url: /el/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| rule | [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | Κανόνας προς προσθήκη. |
+| rule | [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | Κανόνας για προσθήκη. |
 
 ### Method: add_else_rule(labeling) {#add_else_rule_labeling_2}
 
@@ -61,11 +61,11 @@ url: /el/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  add_else_rule(labeling) 
 ```
 
-Προσθέτει μια ετικετοποίηση που θα εφαρμοστεί σε χαρακτηριστικά που δεν ταιριάζουν με κανέναν κανόνα φιλτραρίσματος.
+Προσθέτει μια σήμανση που θα εφαρμοστεί σε χαρακτηριστικά που δεν ταιριάζουν με κανόνα φιλτραρίσματος.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | Μια ετικετοποίηση. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | Μια σήμανση. |
 

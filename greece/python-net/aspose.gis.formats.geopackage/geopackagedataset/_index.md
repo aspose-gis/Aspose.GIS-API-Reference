@@ -1,5 +1,5 @@
 ---
-title: "GeoPackageDataset Κλάση"
+title: "Κλάση GeoPackageDataset"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
@@ -22,11 +22,11 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| can_create_layers | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά επίπεδα. |
-| can_remove_layers | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά επίπεδα. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Λαμβάνει το [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) που δημιούργησε αυτό το σύνολο δεδομένων. |
-| layers_count | int | r | Λαμβάνει τον αριθμό των επιπέδων σε αυτό το σύνολο δεδομένων. |
-| tile_layers_count | int | r | Λαμβάνει τον αριθμό των tile layers σε αυτό το σύνολο δεδομένων. |
+| can_create_layers | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά στρώματα. |
+| can_remove_layers | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά στρώματα. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Αποκτά το [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) που δημιούργησε αυτό το σύνολο δεδομένων. |
+| layers_count | int | r | Λαμβάνει τον αριθμό των στρωμάτων σε αυτό το σύνολο δεδομένων. |
+| tile_layers_count | int | r | Αποκτά τον αριθμό των στρωμάτων πλακιδίων σε αυτό το σύνολο δεδομένων. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -41,9 +41,9 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Δημιουργεί ένα νέο διανυσματικό στρώμα και το ανοίγει για προσθήκη. |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Αυτή η μέθοδος βρίσκεται ακόμη σε ανάπτυξη. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Αυτή η μέθοδος βρίσκεται ακόμη σε ανάπτυξη. |
-| [get_layer_name(index)](#get_layer_name_index_12) | Λαμβάνει το όνομα του στρώματος στον καθορισμένο δείκτη. |
-| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Λαμβάνει το όνομα του tile layer στον καθορισμένο δείκτη. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Ελέγχει αν το τρέχον σύνολο δεδομένων έχει στρώμα με συγκεκριμένο όνομα. |
+| [get_layer_name(index)](#get_layer_name_index_12) | Λαμβάνει το όνομα του στρώματος στο καθορισμένο δείκτη. |
+| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Αποκτά το όνομα του στρώματος πλακιδίων στον καθορισμένο δείκτη. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Ελέγχει αν το τρέχον σύνολο δεδομένων έχει στρώμα με συγκεκριμένο όνομα |
 | [open(path, driver)](#open_path_driver_15) | Ανοίγει το σύνολο δεδομένων. |
 | [open(path, driver)](#open_path_driver_16) | Ανοίγει το σύνολο δεδομένων. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Ανοίγει το σύνολο δεδομένων. |
@@ -52,8 +52,8 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [open_layer(name, options)](#open_layer_name_options_20) | Ανοίγει το στρώμα με το καθορισμένο όνομα για ανάγνωση. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_21) | Ανοίγει το στρώμα στον καθορισμένο δείκτη για ανάγνωση. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_22) | Ανοίγει το στρώμα στον καθορισμένο δείκτη για ανάγνωση. |
-| [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Ανοίγει το tile layer με το καθορισμένο όνομα για ανάγνωση. |
-| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Ανοίγει το tile layer στον καθορισμένο δείκτη για ανάγνωση. |
+| [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Ανοίγει το στρώμα πλακιδίων με το καθορισμένο όνομα για ανάγνωση. |
+| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Ανοίγει το στρώμα πλακιδίων στον καθορισμένο δείκτη για ανάγνωση. |
 | [remove_layer(name)](#remove_layer_name_25) | Αφαιρεί το διανυσματικό στρώμα με το καθορισμένο όνομα. |
 | [remove_layer_at(index)](#remove_layer_at_index_26) | Αφαιρεί το διανυσματικό στρώμα στον καθορισμένο δείκτη. |
 | [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | Μετονομασία στρώματος στο σύνολο δεδομένων |
@@ -95,7 +95,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_2}
@@ -118,7 +118,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_3}
@@ -142,7 +142,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_4}
@@ -166,7 +166,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -182,7 +182,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιγμένο για εγγραφή. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιχτό για εγγραφή. |
 
 
 ### Method: create_layer(name, options, spatial_reference_system) {#create_layer_name_options_spatial_reference_system_6}
@@ -200,13 +200,13 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | :- | :- | :- |
 | όνομα | string | Όνομα του στρώματος. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Επιλογές ανοίγματος. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα αναφοράς χώρου του νέου στρώματος. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα χωρικής αναφοράς του νέου στρώματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιγμένο για εγγραφή. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιχτό για εγγραφή. |
 
 
 ### Method: create_layer(name, spatial_reference_system) {#create_layer_name_spatial_reference_system_7}
@@ -223,13 +223,13 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | όνομα | string | Όνομα του στρώματος. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα αναφοράς χώρου του νέου στρώματος. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα χωρικής αναφοράς του νέου στρώματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιγμένο για εγγραφή. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιχτό για εγγραφή. |
 
 
 ### Method: create_layer(options, spatial_reference_system) {#create_layer_options_spatial_reference_system_8}
@@ -246,13 +246,13 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Επιλογές ανοίγματος. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα αναφοράς χώρου του νέου στρώματος. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα χωρικής αναφοράς του νέου στρώματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιγμένο για εγγραφή. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιχτό για εγγραφή. |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_9}
@@ -268,13 +268,13 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα αναφοράς χώρου του νέου στρώματος. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα χωρικής αναφοράς του νέου στρώματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιγμένο για εγγραφή. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ένα [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) ανοιχτό για εγγραφή. |
 
 
 ### Method: edit_layer(name, options, spatial_reference_system) {#edit_layer_name_options_spatial_reference_system_10}
@@ -290,9 +290,9 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| όνομα | string | Όνομα του στρώματος για επεξεργασία. |
+| όνομα | string | Όνομα του στρώματος προς επεξεργασία. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Επιλογές ανοίγματος. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα αναφοράς χώρου για νέες γεωμετρίες. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα χωρικής αναφοράς για νέες γεωμετρίες. |
 
 **Returns**
 
@@ -314,9 +314,9 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| index | int | Δείκτης του στρώματος για επεξεργασία. |
+| index | int | Δείκτης του στρώματος προς επεξεργασία. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Επιλογές ανοίγματος. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα αναφοράς χώρου για νέες γεωμετρίες. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Σύστημα χωρικής αναφοράς για νέες γεωμετρίες. |
 
 **Returns**
 
@@ -332,7 +332,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  get_layer_name(index) 
 ```
 
-Λαμβάνει το όνομα του στρώματος στον καθορισμένο δείκτη.
+Λαμβάνει το όνομα του στρώματος στο καθορισμένο δείκτη.
 
 **Parameters:**
 
@@ -354,7 +354,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  get_tile_layer_name(index) 
 ```
 
-Λαμβάνει το όνομα του tile layer στον καθορισμένο δείκτη.
+Αποκτά το όνομα του στρώματος πλακιδίων στον καθορισμένο δείκτη.
 
 **Parameters:**
 
@@ -376,7 +376,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  has_layer_with_name(name) 
 ```
 
-Ελέγχει αν το τρέχον σύνολο δεδομένων έχει στρώμα με συγκεκριμένο όνομα.
+Ελέγχει αν το τρέχον σύνολο δεδομένων έχει στρώμα με συγκεκριμένο όνομα
 
 **Parameters:**
 
@@ -411,7 +411,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_16}
@@ -434,7 +434,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_17}
@@ -458,7 +458,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_18}
@@ -482,7 +482,7 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | Μια παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | Μία παρουσία του [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, options)  [static] {#open_path_options_19}
@@ -521,14 +521,14 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| όνομα | string | Όνομα του στρώματος για άνοιγμα. |
+| όνομα | string | Όνομα του στρώματος προς άνοιγμα. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Επιλογές ανοίγματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα ανοιγμένο για ανάγνωση. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα ανοιχτό για ανάγνωση. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_21}
@@ -544,14 +544,14 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| index | int | Δείκτης του στρώματος για άνοιγμα. |
+| index | int | Δείκτης του στρώματος προς άνοιγμα. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Επιλογές ανοίγματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα ανοιγμένο για ανάγνωση. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα ανοιχτό για ανάγνωση. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_22}
@@ -567,14 +567,14 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| index | int | Δείκτης του στρώματος για άνοιγμα. |
+| index | int | Δείκτης του στρώματος προς άνοιγμα. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Επιλογές ανοίγματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα ανοιγμένο για ανάγνωση. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Το στρώμα ανοιχτό για ανάγνωση. |
 
 
 ### Method: open_tile_layer(name, options) {#open_tile_layer_name_options_23}
@@ -584,20 +584,20 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open_tile_layer(name, options) 
 ```
 
-Ανοίγει το tile layer με το καθορισμένο όνομα για ανάγνωση.
+Ανοίγει το στρώμα πλακιδίων με το καθορισμένο όνομα για ανάγνωση.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| όνομα | string | Όνομα του στρώματος για άνοιγμα. |
+| όνομα | string | Όνομα του στρώματος προς άνοιγμα. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Επιλογές ανοίγματος. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Το tile layer άνοιξε για ανάγνωση. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Το στρώμα πλακιδίων ανοίχτηκε για ανάγνωση. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}
@@ -607,13 +607,13 @@ url: /el/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open_tile_layer_at(index, options) 
 ```
 
-Ανοίγει το tile layer στον καθορισμένο δείκτη για ανάγνωση.
+Ανοίγει το στρώμα πλακιδίων στον καθορισμένο δείκτη για ανάγνωση.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| index | int | Δείκτης του στρώματος για άνοιγμα. |
+| index | int | Δείκτης του στρώματος προς άνοιγμα. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Επιλογές ανοίγματος. |
 
 **Returns**

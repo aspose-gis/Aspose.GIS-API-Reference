@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Projection"
+title: "Κλάση Προβολής"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.projections/projection/
@@ -57,8 +57,8 @@ url: /el/python-net/aspose.gis.projections/projection/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| ανατολική συντεταγμένη | double |  |
-| βόρεια συντεταγμένη | double |  |
+| ανατολική | double |  |
+| βόρεια | double |  |
 | γεωγραφικό μήκος | float[] |  |
 | γεωγραφικό πλάτος | float[] |  |
 
@@ -84,8 +84,8 @@ url: /el/python-net/aspose.gis.projections/projection/
 | :- | :- | :- |
 | γεωγραφικό μήκος | double |  |
 | γεωγραφικό πλάτος | double |  |
-| ανατολική συντεταγμένη | float[] |  |
-| βόρεια συντεταγμένη | float[] |  |
+| ανατολική | float[] |  |
+| βόρεια | float[] |  |
 
 **Returns**
 

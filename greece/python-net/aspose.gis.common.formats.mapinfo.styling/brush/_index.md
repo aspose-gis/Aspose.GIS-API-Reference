@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Brush"
+title: "Κλάση Πινέλου"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Brush()](#Brush__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Brush |
-| [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης Brush |
+| [Brush()](#Brush__1) | Δημιουργεί μια νέα παρουσία της κλάσης Brush |
+| [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Δημιουργεί μια νέα παρουσία της κλάσης Brush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| χρώμα_φόντου | Nullable<Color> | r |  |
+| back_color | Nullable<Color> | r |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | μοτίβο | int | r |  |
 
@@ -33,7 +33,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
  Brush() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Brush
+Δημιουργεί μια νέα παρουσία της κλάσης Brush
 
 ### Constructor: Brush(pattern, fore_color, back_color) {#Brush_pattern_fore_color_back_color_2}
 
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
  Brush(pattern, fore_color, back_color) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Brush
+Δημιουργεί μια νέα παρουσία της κλάσης Brush
 
 **Parameters:**
 
@@ -50,5 +50,5 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 | :- | :- | :- |
 | μοτίβο | int |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| χρώμα_φόντου | Nullable<Color> |  |
+| back_color | Nullable<Color> |  |
 

@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GraphicalCollection()](#GraphicalCollection__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GraphicalCollection |
+| [GraphicalCollection()](#GraphicalCollection__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GraphicalCollection |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
  GraphicalCollection() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης GraphicalCollection
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GraphicalCollection
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

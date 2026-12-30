@@ -18,14 +18,14 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Text()](#Text__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Text |
+| [Text()](#Text__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Text |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| text_συμβολοσειρά | string | r/w |  |
+| text_string | string | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
  Text() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Text
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Text
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbCircularArcSegment |
+| [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GdbCircularArcSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -26,9 +26,9 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 | coordinate_is_interior | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| είναι_γραμμή | bool | r/w |  |
+| είναι_δευτερεύον | bool | r/w |  |
+| είναι_σημείο | bool | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
 | start_point_index | int | r/w |  |
 
@@ -40,5 +40,5 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
  GdbCircularArcSegment() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbCircularArcSegment
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GdbCircularArcSegment
 

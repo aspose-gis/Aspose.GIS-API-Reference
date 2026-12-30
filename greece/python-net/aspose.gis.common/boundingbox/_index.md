@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common/boundingbox/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BoundingBox()](#BoundingBox__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης BoundingBox |
+| [BoundingBox()](#BoundingBox__1) | Αρχικοποιεί μια νέα παρουσία της BoundingBox κλάσης |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -44,7 +44,7 @@ url: /el/python-net/aspose.gis.common/boundingbox/
 | **Name** | **Description** |
 | :- | :- |
 | clear() |  |
-| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης. |
+| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος. |
 | grow(other, has_z, has_m) |  |
 | grow_m(m) |  |
 | grow_x(x) |  |
@@ -60,7 +60,7 @@ url: /el/python-net/aspose.gis.common/boundingbox/
  BoundingBox() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης BoundingBox
+Αρχικοποιεί μια νέα παρουσία της BoundingBox κλάσης
 
 ### Method: clone() {#clone__1}
 
@@ -69,7 +69,7 @@ url: /el/python-net/aspose.gis.common/boundingbox/
  clone() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης.
+Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος.
 
 **Returns**
 

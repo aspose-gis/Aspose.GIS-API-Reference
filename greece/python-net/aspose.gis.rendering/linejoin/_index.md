@@ -5,7 +5,7 @@ weight: 450
 url: /el/python-net/aspose.gis.rendering/linejoin/
 ---
 
-Καθορίζει πώς αποδίδονται οι γραμμές στις τομές των τμημάτων γραμμής.
+Καθορίζει πώς αποδίδονται οι γραμμές στις διασταυρώσεις τμημάτων γραμμής.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -18,4 +18,4 @@ url: /el/python-net/aspose.gis.rendering/linejoin/
 | :- | :- |
 | BEVEL | Διαγώνια γωνία. |
 | MITER | Οξεία γωνία. |
-| ROUND | Στρογγυλεμένη γωνία. |
+| ROUND | Rounded corner. |

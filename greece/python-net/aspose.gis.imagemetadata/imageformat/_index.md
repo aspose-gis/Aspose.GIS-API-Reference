@@ -22,7 +22,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imageformat/
 | GIF | Gif μορφή εικόνας |
 | ICON | Icon μορφή εικόνας |
 | JPEG | Jpeg μορφή εικόνας |
-| MEMORY_BMP | μορφή εικόνας MemoryBmp |
+| MEMORY_BMP | MemoryBmp μορφή εικόνας |
 | PNG | μορφή εικόνας Png |
 | TIFF | μορφή εικόνας Tiff |
 | WMF | μορφή εικόνας Wmf |

@@ -56,8 +56,8 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 | x | int | το x του μπλοκ |
 | y | int | το y του μπλοκ |
 | size_x | int | το sizeX του μπλοκ |
-| size_y | int | το sizeY του μπλοκ |
-| velocity | double | η ταχύτητα του μπλοκ |
+| size_y | int | το sizeY του block |
+| velocity | double | η ταχύτητα του block |
 
 ### Method: add_road(start_point, end_point, velocity) {#add_road_start_point_end_point_velocity_2}
 
@@ -72,8 +72,8 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το αρχικό σημείο. |
-| end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το τελικό σημείο. |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το σημείο εκκίνησης. |
+| end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το σημείο λήξης. |
 | velocity | double | η ταχύτητα. |
 
 ### Method: find_the_way(start_point, goal_point, radius) {#find_the_way_start_point_goal_point_radius_3}
@@ -89,7 +89,7 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το αρχικό Σημείο |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το σημείο εκκίνησης |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | το σημείο στόχου |
 | radius | double | η ακτίνα για αναζήτηση |
 
@@ -97,6 +97,6 @@ url: /el/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [LineString](/psd/python-net/aspose.gis.geometries/linestring/) | Η Βρεθείσα Διαδρομή. |
+| [LineString](/psd/python-net/aspose.gis.geometries/linestring/) | Ο Βρεθείς Δρόμος. |
 
 

@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.io/outputbuffer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης OutputBuffer |
+| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης OutputBuffer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.io/outputbuffer/
  OutputBuffer(initial_size) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης OutputBuffer
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης OutputBuffer
 
 **Parameters:**
 

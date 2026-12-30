@@ -1,5 +1,5 @@
 ---
-title: "Κλάση KmlLatLonBox"
+title: "KmlLatLonBox Κλάση"
 type: docs
 weight: 40
 url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
@@ -18,18 +18,18 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Λαμβάνει τα παιδιά. |
+| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Αποκτά τα παιδιά. |
 | ανατολικά | double | r/w | Ανατολικά του κόμβου 'LatLonBox'. |
 | max_altitude | Nullable<double> | r/w | MaxAltitude του κόμβου 'LatLonBox'. |
 | min_altitude | Nullable<double> | r/w | MinAltitude του κόμβου 'LatLonBox'. |
 | name_without_prefix | string | r | Λαμβάνει το όνομα χωρίς πρόθεμα. |
-| node_name | string | r/w | Λαμβάνει ή ορίζει το όνομα. |
-| node_value | string | r/w | Λαμβάνει ή ορίζει την τιμή. |
-| βόρεια | double | r/w | Βόρεια του κόμβου 'LatLonBox'. |
+| node_name | string | r/w | Αποκτά ή ορίζει το όνομα. |
+| node_value | string | r/w | Αποκτά ή ορίζει την τιμή. |
+| north | double | r/w | Βόρεια του κόμβου 'LatLonBox'. |
 | πρόθεμα | string | r | Λαμβάνει το πρόθεμα. |
 | περιστροφή | Nullable<double> | r/w | Περιστροφή του κόμβου 'LatLonBox'. |
-| νότια | double | r/w | Νότια του κόμβου 'LatLonBox'. |
-| δυτικά | double | r/w | Δυτικά του κόμβου 'LatLonBox'. |
+| south | double | r/w | Νότια του κόμβου 'LatLonBox'. |
+| west | double | r/w | Δυτικά του κόμβου 'LatLonBox'. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -37,10 +37,10 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 | [as_bool()](#as_bool__2) | Επιστρέφει την τιμή μετατρεπόμενη σε bool |
 | [as_double()](#as_double__3) | Επιστρέφει την τιμή μετατρεπόμενη σε double. |
 | [as_int()](#as_int__4) | Επιστρέφει την τιμή μετατρεπόμενη σε int. |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Βρίσκει τους κόμβους XML με το όνομα |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Λαμβάνει τον κόμβο με βάση το όνομα. Παρακαλώ σημειώστε ότι αυτή η μέθοδος θα επιστρέψει τον πρώτο βρεθέντα Node.<br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθεί |
-| [get_node_content()](#get_node_content__7) | Λαμβάνει το περιεχόμενο του κόμβου. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Λαμβάνει όλους τους κόμβους με το καθορισμένο όνομα. <br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθούν |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Βρίσκει τα XML nodes με το όνομα |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Αποκτά τον κόμβο με το όνομα. Παρακαλώ σημειώστε, αυτή η μέθοδος θα επιστρέψει τον πρώτο βρεθέντα Node.<br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθεί. |
+| [get_node_content()](#get_node_content__7) | Αποκτά το περιεχόμενο του κόμβου. |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Αποκτά όλους τους κόμβους με το καθορισμένο όνομα. <br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθούν. |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -71,7 +71,7 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| bool | Η λογική τιμή (bool) του κόμβου |
+| bool | Η τιμή bool του κόμβου |
 
 
 ### Method: as_double() {#as_double__3}
@@ -113,7 +113,7 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  find_nodes_by_name(name) 
 ```
 
-Βρίσκει τους κόμβους XML με το όνομα
+Βρίσκει τα XML nodes με το όνομα
 
 **Parameters:**
 
@@ -125,7 +125,7 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Πίνακας κόμβων XML κατά όνομα |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Πίνακας XML Nodes κατά όνομα |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -135,7 +135,7 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  get_node_by_name(name) 
 ```
 
-Λαμβάνει τον κόμβο με βάση το όνομα. Παρακαλώ σημειώστε ότι αυτή η μέθοδος θα επιστρέψει τον πρώτο βρεθέντα Node.<br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθεί
+Αποκτά τον κόμβο με το όνομα. Παρακαλώ σημειώστε, αυτή η μέθοδος θα επιστρέψει τον πρώτο βρεθέντα Node.<br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθεί.
 
 **Parameters:**
 
@@ -157,7 +157,7 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  get_node_content() 
 ```
 
-Λαμβάνει το περιεχόμενο του κόμβου.
+Αποκτά το περιεχόμενο του κόμβου.
 
 **Returns**
 
@@ -173,7 +173,7 @@ url: /el/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  get_nodes_by_name(names) 
 ```
 
-Λαμβάνει όλους τους κόμβους με το καθορισμένο όνομα. <br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθούν
+Αποκτά όλους τους κόμβους με το καθορισμένο όνομα. <br/>            Δεν έχει σημασία σε ποιο επίπεδο θα βρεθούν.
 
 **Parameters:**
 

@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktDateTime(value)](#WktDateTime_value_1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktDateTime |
+| [WktDateTime(value)](#WktDateTime_value_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης WktDateTime |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktdatetime/
  WktDateTime(value) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktDateTime
+Αρχικοποιεί μια νέα παρουσία της κλάσης WktDateTime
 
 **Parameters:**
 

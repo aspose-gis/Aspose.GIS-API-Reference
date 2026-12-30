@@ -16,11 +16,11 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlItemIcon()](#KmlItemIcon__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης KmlItemIcon |
+| [KmlItemIcon()](#KmlItemIcon__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης KmlItemIcon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | r/w | Καθορίζει τη θέση του πόρου ως URL.<br/>            Η προεπιλεγμένη τιμή είναι <see langword=\"null\" /> σημαίνει ότι το href δεν υπάρχει. |
+| href | string | r/w | Καθορίζει τη θέση του πόρου ως URL.<br/>            Η προεπιλεγμένη τιμή είναι <see langword="null" /> σημαίνει ότι το href δεν υπάρχει. |
 | state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Καθορίζει την τρέχουσα κατάσταση του NetworkLink ή του Folder.<br/>            Η προεπιλεγμένη τιμή είναι [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 | sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Καθορίζει την πρόσθετη κατάσταση του NetworkLink ή του Folder.<br/>            Η προεπιλεγμένη τιμή είναι [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 
@@ -32,5 +32,5 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
  KmlItemIcon() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης KmlItemIcon
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης KmlItemIcon
 

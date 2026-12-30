@@ -20,7 +20,7 @@ url: /el/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [from_query(query)](#from_query_query_1) | Ρύθμιση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων. |
+| [from_query(query)](#from_query_query_1) | Διαμόρφωση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων. |
 
 
 ### Constructor: DatabaseDataSourceBuilder() {#DatabaseDataSourceBuilder__1}
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
  from_query(query) 
 ```
 
-Ρύθμιση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων.
+Διαμόρφωση της πηγής δεδομένων για προσαρμοσμένα ερωτήματα βάσης δεδομένων.
 
 **Parameters:**
 

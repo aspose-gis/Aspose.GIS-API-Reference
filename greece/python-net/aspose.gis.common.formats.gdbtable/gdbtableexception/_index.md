@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbTableException()](#GdbTableException__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbTableException |
-| [GdbTableException(message)](#GdbTableException_message_2) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbTableException |
+| [GdbTableException()](#GdbTableException__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης GdbTableException |
+| [GdbTableException(message)](#GdbTableException_message_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης GdbTableException |
 
 
 ### Constructor: GdbTableException() {#GdbTableException__1}
@@ -27,7 +27,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
  GdbTableException() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbTableException
+Αρχικοποιεί μια νέα παρουσία της κλάσης GdbTableException
 
 ### Constructor: GdbTableException(message) {#GdbTableException_message_2}
 
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
  GdbTableException(message) 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GdbTableException
+Αρχικοποιεί μια νέα παρουσία της κλάσης GdbTableException
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Renderer"
+title: "Renderer Κλάση"
 type: docs
 weight: 270
 url: /el/python-net/aspose.gis.rendering/renderer/

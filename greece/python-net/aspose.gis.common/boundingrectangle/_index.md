@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.common/boundingrectangle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BoundingRectangle()](#BoundingRectangle__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BoundingRectangle |
-| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BoundingRectangle |
+| [BoundingRectangle()](#BoundingRectangle__1) | Δημιουργεί μια νέα παρουσία της κλάσης BoundingRectangle |
+| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | Δημιουργεί μια νέα παρουσία της κλάσης BoundingRectangle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| area | double | r |  |
+| εμβαδόν | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | has_values | bool | r |  |
 | ύψος | double | r |  |
@@ -35,7 +35,7 @@ url: /el/python-net/aspose.gis.common/boundingrectangle/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης. |
+| [clone()](#clone__1) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος. |
 | [contains(c)](#contains_c_2) |    |
 | [contains(other)](#contains_other_3) |    |
 | [contains(x, y)](#contains_x_y_4) |    |
@@ -63,7 +63,7 @@ url: /el/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle() 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BoundingRectangle
+Δημιουργεί μια νέα παρουσία της κλάσης BoundingRectangle
 
 ### Constructor: BoundingRectangle(x_min, y_min, x_max, y_max) {#BoundingRectangle_x_min_y_min_x_max_y_max_2}
 
@@ -72,7 +72,7 @@ url: /el/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle(x_min, y_min, x_max, y_max) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BoundingRectangle
+Δημιουργεί μια νέα παρουσία της κλάσης BoundingRectangle
 
 **Parameters:**
 
@@ -90,7 +90,7 @@ url: /el/python-net/aspose.gis.common/boundingrectangle/
  clone() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης.
+Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος.
 
 **Returns**
 

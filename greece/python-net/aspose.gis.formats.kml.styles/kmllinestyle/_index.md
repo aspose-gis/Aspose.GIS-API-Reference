@@ -18,13 +18,13 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης KmlLineStyle |
+| [KmlLineStyle()](#KmlLineStyle__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης KmlLineStyle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| χρώμα | System.Drawing.Color | r/w | Καθορίζει το χρώμα του γραφικού στοιχείου. Προεπιλεγμένη τιμή . |
+| color | System.Drawing.Color | r/w | Καθορίζει το χρώμα του γραφικού στοιχείου. Προεπιλεγμένη τιμή . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Καθορίζει τη λειτουργία χρώματος του γραφικού στοιχείου. Προεπιλεγμένη τιμή: normal. |
-| width | double | r/w | Πλάτος της γραμμής, σε pixel. Η προεπιλεγμένη τιμή είναι '1'. |
+| width | double | r/w | Πλάτος της γραμμής, σε πίξελ. Η προεπιλεγμένη τιμή είναι '1'. |
 
 
 ### Constructor: KmlLineStyle() {#KmlLineStyle__1}
@@ -34,5 +34,5 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης KmlLineStyle
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης KmlLineStyle
 

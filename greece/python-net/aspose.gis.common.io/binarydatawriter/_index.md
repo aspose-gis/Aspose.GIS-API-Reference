@@ -49,7 +49,7 @@ url: /el/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| έξοδος | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -72,7 +72,7 @@ url: /el/python-net/aspose.gis.common.io/binarydatawriter/
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| έξοδος | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

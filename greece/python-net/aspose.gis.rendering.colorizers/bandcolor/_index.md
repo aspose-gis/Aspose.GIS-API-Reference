@@ -20,9 +20,9 @@ url: /el/python-net/aspose.gis.rendering.colorizers/bandcolor/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| band_index | int | r/w | Καθορίζει το δείκτη της ζώνης. Η αρίθμηση ξεκινά από το 0. |
+| band_index | int | r/w | Καθορίζει τον δείκτη της ζώνης. Η αρίθμηση ξεκινά από το 0. |
 | max | double | r/w | Καθορίζει τη μέγιστη τιμή. |
-| min | double | r/w | Καθορίζει τη ελάχιστη τιμή. |
+| min | double | r/w | Καθορίζει την ελάχιστη τιμή. |
 
 
 ### Constructor: BandColor() {#BandColor__1}

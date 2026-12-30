@@ -1,5 +1,5 @@
 ---
-title: "Κλάση Pen"
+title: "Κλάση Στυλό"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Pen()](#Pen__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Pen |
-| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης Pen |
+| [Pen()](#Pen__1) | Δημιουργεί μια νέα παρουσία της κλάσης Pen |
+| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Δημιουργεί μια νέα παρουσία της κλάσης Pen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Pen
+Δημιουργεί μια νέα παρουσία της κλάσης Pen
 
 ### Constructor: Pen(width, pattern, color) {#Pen_width_pattern_color_2}
 
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen(width, pattern, color) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Pen
+Δημιουργεί μια νέα παρουσία της κλάσης Pen
 
 **Parameters:**
 

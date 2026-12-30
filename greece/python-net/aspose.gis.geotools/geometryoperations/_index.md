@@ -16,17 +16,17 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [build_centerline(polygon)](#build_centerline_polygon_1) | Δημιουργήστε διάγραμμα κεντρικής γραμμής για πολύγωνο |
-| [build_centerline(sites)](#build_centerline_sites_2) | Δημιουργήστε διάγραμμα κεντρικής γραμμής για συλλογή σημείων (τοποθεσίες) |
-| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Κλείνει γεωμετρικά τμήματα σε δακτυλίους εάν χρειάζεται. |
-| [create_midpoints(geometry)](#create_midpoints_geometry_4) | Δημιουργήστε μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση σε κάθε τμήμα. |
-| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Διαγράψτε σημεία που είναι πολύ κοντά μεταξύ τους. |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Εξάγετε τη συλλογή γεωμετρίας από το στρώμα |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Λάβετε το μήκος της κεντρικής γραμμής |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Λάβετε το μήκος της κεντρικής γραμμής |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Δημιουργήστε διάγραμμα "Voronoi" για συλλογή σημείων (τοποθεσίες) |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ταξινομήστε τη συλλογή γεωμετρίας κατά τύπο σε τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλου τύπου) |
-| [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Διαγράψτε σημεία που βρίσκονται στο ίδιο τμήμα. |
+| [build_centerline(polygon)](#build_centerline_polygon_1) | Δημιουργία διαγράμματος κεντρικής γραμμής για πολύγωνο |
+| [build_centerline(sites)](#build_centerline_sites_2) | Δημιουργία διαγράμματος κεντρικής γραμμής για συλλογή σημείων (τοποθεσίες) |
+| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Κλείνει γεωμετρικά τμήματα σε δακτυλίους αν χρειάζεται. |
+| [create_midpoints(geometry)](#create_midpoints_geometry_4) | Δημιουργεί μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση σε κάθε τμήμα. |
+| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Διαγράφει σημεία που είναι πολύ κοντά μεταξύ τους. |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Εξάγει συλλογή γεωμετρίας από το στρώμα |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Λήψη μήκους κεντρικής γραμμής |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Λήψη μήκους κεντρικής γραμμής |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Δημιουργία διαγράμματος "Voronoi" για συλλογή σημείων (τοποθεσίες) |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ταξινόμηση συλλογής γεωμετρίας κατά τύπο σε τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλου τύπου) |
+| [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Διαγράφει σημεία που βρίσκονται στο ίδιο τμήμα. |
 
 
 ### Method: build_centerline(polygon)  [static] {#build_centerline_polygon_1}
@@ -36,7 +36,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(polygon) 
 ```
 
-Δημιουργήστε διάγραμμα κεντρικής γραμμής για πολύγωνο
+Δημιουργία διαγράμματος κεντρικής γραμμής για πολύγωνο
 
 **Parameters:**
 
@@ -58,7 +58,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(sites) 
 ```
 
-Δημιουργήστε διάγραμμα κεντρικής γραμμής για συλλογή σημείων (τοποθεσίες)
+Δημιουργία διαγράμματος κεντρικής γραμμής για συλλογή σημείων (τοποθεσίες)
 
 **Parameters:**
 
@@ -80,7 +80,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  close_linear_ring(geometry) 
 ```
 
-Κλείνει γεωμετρικά τμήματα σε δακτυλίους εάν χρειάζεται.
+Κλείνει γεωμετρικά τμήματα σε δακτυλίους αν χρειάζεται.
 
 **Parameters:**
 
@@ -102,7 +102,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  create_midpoints(geometry) 
 ```
 
-Δημιουργήστε μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση σε κάθε τμήμα.
+Δημιουργεί μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση σε κάθε τμήμα.
 
 **Parameters:**
 
@@ -124,20 +124,20 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  delete_near_points(geometry, options) 
 ```
 
-Διαγράψτε σημεία που είναι πολύ κοντά μεταξύ τους.
+Διαγράφει σημεία που είναι πολύ κοντά μεταξύ τους.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Γεωμετρία για διαγραφή των πλησιέστερων σημείων. |
-| options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Επιλογές για διαγραφή των πλησιέστερων σημείων. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Γεωμετρία για διαγραφή των κοντινότερων σημείων. |
+| options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Επιλογές για διαγραφή των κοντινότερων σημείων. |
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η γεωμετρία μετά τη διαγραφή του πλησιέστερου σημείου. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η γεωμετρία μετά τη διαγραφή του κοντινότερου σημείου. |
 
 
 ### Method: extract_geometry_collection(layer)  [static] {#extract_geometry_collection_layer_6}
@@ -147,7 +147,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  extract_geometry_collection(layer) 
 ```
 
-Εξάγετε τη συλλογή γεωμετρίας από το στρώμα
+Εξάγει συλλογή γεωμετρίας από το στρώμα
 
 **Parameters:**
 
@@ -159,7 +159,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η συλλογή περιέχει όλες τις γεωμετρίες του στρώματος εισόδου |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η συλλογή περιέχει όλες τις γεωμετρίες του επιπέδου εισόδου |
 
 
 ### Method: get_centerline_length(polygon)  [static] {#get_centerline_length_polygon_7}
@@ -169,7 +169,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  get_centerline_length(polygon) 
 ```
 
-Λάβετε το μήκος της κεντρικής γραμμής
+Λήψη μήκους κεντρικής γραμμής
 
 **Parameters:**
 
@@ -181,7 +181,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| double | Μήκος των ακμών κεντρικής γραμμής |
+| double | Μήκος των ακμών του κεντρικού γραμμικού |
 
 
 ### Method: get_centerline_length(sites)  [static] {#get_centerline_length_sites_8}
@@ -191,7 +191,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  get_centerline_length(sites) 
 ```
 
-Λάβετε το μήκος της κεντρικής γραμμής
+Λήψη μήκους κεντρικής γραμμής
 
 **Parameters:**
 
@@ -203,7 +203,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| double | Μήκος των ακμών κεντρικής γραμμής |
+| double | Μήκος των ακμών του κεντρικού γραμμικού |
 
 
 ### Method: make_voronoi_graph(sites)  [static] {#make_voronoi_graph_sites_9}
@@ -213,7 +213,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  make_voronoi_graph(sites) 
 ```
 
-Δημιουργήστε διάγραμμα "Voronoi" για συλλογή σημείων (τοποθεσίες)
+Δημιουργία διαγράμματος "Voronoi" για συλλογή σημείων (τοποθεσίες)
 
 **Parameters:**
 
@@ -235,13 +235,13 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  order_geometry_collection(geometry) 
 ```
 
-Ταξινομήστε τη συλλογή γεωμετρίας κατά τύπο σε τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλου τύπου)
+Ταξινόμηση συλλογής γεωμετρίας κατά τύπο σε τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλου τύπου)
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Συλλογή γεωμετριών για σειρά |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Συλλογή γεωμετρίας για ταξινόμηση |
 
 **Returns**
 
@@ -257,7 +257,7 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
  simplify_segments(geometry, options) 
 ```
 
-Διαγράψτε σημεία που βρίσκονται στο ίδιο τμήμα.
+Διαγράφει σημεία που βρίσκονται στο ίδιο τμήμα.
 
 **Parameters:**
 
@@ -270,6 +270,6 @@ url: /el/python-net/aspose.gis.geotools/geometryoperations/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η γεωμετρία μετά τη διαγραφή επιπλέον σημείου |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Η γεωμετρία μετά τη διαγραφή του επιπλέον σημείου |
 
 

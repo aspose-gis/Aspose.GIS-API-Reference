@@ -22,7 +22,7 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Καθορίζει το χρώμα φόντου του γραφικού στοιχείου. Η προεπιλεγμένη τιμή είναι . |
 | display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Ελέγχει αν το μπαλόνι εμφανίζεται ή κρύβεται. Η προεπιλεγμένη τιμή είναι [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | r/w | Καθορίζει το κείμενο που εμφανίζεται στο μπαλόνι. Η προεπιλεγμένη τιμή είναι <see langword=\"null\" />. |
+| text | string | r/w | Καθορίζει το κείμενο που εμφανίζεται στο μπαλόνι. Η προεπιλεγμένη τιμή είναι <see langword="null" />. |
 | text_color | System.Drawing.Color | r/w | Καθορίζει το χρώμα προσκηνίου του κειμένου. Η προεπιλεγμένη τιμή είναι . |
 
 

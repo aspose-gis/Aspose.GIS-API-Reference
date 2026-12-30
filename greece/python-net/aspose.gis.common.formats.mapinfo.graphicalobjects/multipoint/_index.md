@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MultiPoint()](#MultiPoint__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης MultiPoint |
+| [MultiPoint()](#MultiPoint__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MultiPoint |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -38,7 +38,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
  MultiPoint() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης MultiPoint
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MultiPoint
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

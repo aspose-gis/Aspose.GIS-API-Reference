@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Polygon()](#Polygon__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Polygon |
+| [Polygon()](#Polygon__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Polygon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
  Polygon() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Polygon
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Polygon
 

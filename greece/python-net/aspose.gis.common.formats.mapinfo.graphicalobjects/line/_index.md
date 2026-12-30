@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Line()](#Line__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Line |
+| [Line()](#Line__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Line |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
  Line() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Line
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Line
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RoundedRectangle()](#RoundedRectangle__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης RoundedRectangle |
+| [RoundedRectangle()](#RoundedRectangle__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RoundedRectangle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -27,8 +27,8 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | πέννα | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| x_ακτίνα | double | r/w |  |
-| y_ακτίνα | double | r/w |  |
+| x_radius | double | r/w |  |
+| y_radius | double | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -42,7 +42,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
  RoundedRectangle() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης RoundedRectangle
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RoundedRectangle
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

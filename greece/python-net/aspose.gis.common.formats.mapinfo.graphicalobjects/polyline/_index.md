@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Polyline()](#Polyline__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Polyline |
+| [Polyline()](#Polyline__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Polyline |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
  Polyline() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Polyline
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Polyline
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

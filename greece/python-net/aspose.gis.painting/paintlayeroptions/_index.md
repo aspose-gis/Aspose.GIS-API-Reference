@@ -25,7 +25,7 @@ url: /el/python-net/aspose.gis.painting/paintlayeroptions/
 | **Name** | **Description** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
-| [clone()](#clone__2) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης. |
+| [clone()](#clone__2) | Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος. |
 | [nearly_equal(other)](#nearly_equal_other_3) |    |
 | [with_opacity(new_opacity)](#with_opacity_new_opacity_4) |    |
 | [with_scale(new_scale_x, new_scale_y)](#with_scale_new_scale_x_new_scale_y_5) |    |
@@ -54,7 +54,7 @@ url: /el/python-net/aspose.gis.painting/paintlayeroptions/
  clone() 
 ```
 
-Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο της τρέχουσας εμφάνισης.
+Δημιουργεί ένα νέο αντικείμενο που είναι αντίγραφο του τρέχοντος παραδείγματος.
 
 **Returns**
 

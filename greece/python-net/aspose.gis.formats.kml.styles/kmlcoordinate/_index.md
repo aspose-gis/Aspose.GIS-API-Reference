@@ -16,13 +16,13 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlCoordinate()](#KmlCoordinate__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης KmlCoordinate |
+| [KmlCoordinate()](#KmlCoordinate__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης KmlCoordinate |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| x | double | r/w | Το συστατικό X ενός σημείου. Η προεπιλεγμένη τιμή είναι 0.5. |
+| x | double | r/w | Το στοιχείο X ενός σημείου. Η προεπιλεγμένη τιμή είναι 0.5. |
 | x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Μονάδες στις οποίες καθορίζεται η τιμή X. Η προεπιλεγμένη τιμή είναι [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
-| y | double | r/w | Το συστατικό Y ενός σημείου. Η προεπιλεγμένη τιμή είναι 0.5. |
+| y | double | r/w | Το στοιχείο Y ενός σημείου. Η προεπιλεγμένη τιμή είναι 0.5. |
 | y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Μονάδες στις οποίες καθορίζεται η τιμή Y. Η προεπιλεγμένη τιμή είναι [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
 
 
@@ -33,5 +33,5 @@ url: /el/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
  KmlCoordinate() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης KmlCoordinate
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης KmlCoordinate
 

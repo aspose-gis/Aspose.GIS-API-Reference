@@ -1,5 +1,5 @@
 ---
-title: "Κλάση RasterExpressionContext"
+title: "RasterExpressionContext Κλάση"
 type: docs
 weight: 60
 url: /el/python-net/aspose.gis.raster/rasterexpressioncontext/
@@ -17,12 +17,12 @@ url: /el/python-net/aspose.gis.raster/rasterexpressioncontext/
 | **Name** | **Description** |
 | :- | :- |
 | [RasterExpressionContext()](#RasterExpressionContext__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RasterExpressionContext |
-| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | Δημιουργήστε ένα αντικείμενο της [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
+| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | Δημιουργήστε ένα αντικείμενο του [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| cell_x | int | r | Λαμβάνει ή ορίζει την τιμή στήλης (συντεταγμένη x). Η αρίθμηση ξεκινά από 0. |
-| cell_y | int | r | Λαμβάνει ή ορίζει την τιμή γραμμής (συντεταγμένη y). Η αρίθμηση ξεκινά από 0. |
+| cell_x | int | r | Λαμβάνει ή ορίζει την τιμή της στήλης (συντεταγμένη x). Η αρίθμηση ξεκινά από το 0. |
+| cell_y | int | r | Λαμβάνει ή ορίζει την τιμή της γραμμής (συντεταγμένη y). Η αρίθμηση ξεκινά από το 0. |
 
 
 ### Constructor: RasterExpressionContext() {#RasterExpressionContext__1}
@@ -41,7 +41,7 @@ url: /el/python-net/aspose.gis.raster/rasterexpressioncontext/
  RasterExpressionContext(cell_x, cell_y) 
 ```
 
-Δημιουργήστε ένα αντικείμενο της [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/)
+Δημιουργήστε ένα αντικείμενο του [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/)
 
 **Parameters:**
 

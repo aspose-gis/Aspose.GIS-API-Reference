@@ -11,4 +11,4 @@ url: /el/python-net/aspose.gis.formats.tiffw/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | Μια μονάδα οδήγησης για το raster TiffW. |
+| [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | Ένας οδηγός για το raster TiffW. |

@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Ellipse()](#Ellipse__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Ellipse |
+| [Ellipse()](#Ellipse__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Ellipse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/
  Ellipse() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Ellipse
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Ellipse
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

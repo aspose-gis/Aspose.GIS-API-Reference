@@ -1,5 +1,5 @@
 ---
-title: "WebTile Κλάση"
+title: "WebTile Class"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.raster.web/webtile/
@@ -17,12 +17,12 @@ url: /el/python-net/aspose.gis.raster.web/webtile/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cell_x | int | r | Η στήλη X ενός πλακιδίου. |
-| cell_y | int | r | Η γραμμή Y ενός πλακιδίου. |
+| cell_y | int | r | Η σειρά Y ενός πλακιδίου. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Επιστρέφει τη σειρά byte της εικόνας |
-| [as_path()](#as_path__2) | Παρουσιάζει το περιεχόμενο του πλακιδίου ως URL ή διαδρομή προς ένα αρχείο. |
+| [as_path()](#as_path__2) | Παρουσιάζει το περιεχόμενο του πλακιδίου ως Url ή Διαδρομή σε αρχείο. |
 | [as_raster()](#as_raster__3) | Παρουσιάζει το περιεχόμενο του πλακιδίου ως στρώση Raster. |
 | [get_extent()](#get_extent__4) | Παρουσιάζει το χωρικό εύρος αυτού του στρώματος. |
 
@@ -40,7 +40,7 @@ url: /el/python-net/aspose.gis.raster.web/webtile/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| byte | Ακολουθία byte |
+| byte | Σειρά byte |
 
 
 ### Method: as_path() {#as_path__2}
@@ -50,13 +50,13 @@ url: /el/python-net/aspose.gis.raster.web/webtile/
  as_path() 
 ```
 
-Παρουσιάζει το περιεχόμενο του πλακιδίου ως URL ή διαδρομή προς ένα αρχείο.
+Παρουσιάζει το περιεχόμενο του πλακιδίου ως Url ή Διαδρομή σε αρχείο.
 
 **Returns**
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| string | Url ή Διαδρομή σε αρχείο |
+| string | Url ή Path σε αρχείο |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -88,6 +88,6 @@ url: /el/python-net/aspose.gis.raster.web/webtile/
 
 | Τύπος | Περιγραφή |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Μια χωρική έκταση αυτού του επιπέδου. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ένα χωρικό εύρος αυτού του στρώματος. |
 
 

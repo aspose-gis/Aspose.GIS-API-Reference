@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add_attribute(name, type)](#add_attribute_name_type_1) | Ρυθμίζει το όνομα του πεδίου που θα περιέχει πληροφορίες για το χαρακτηριστικό του στοιχείου. |
+| [add_attribute(name, type)](#add_attribute_name_type_1) | Ρυθμίζει το όνομα του πεδίου που θα περιέχει πληροφορίες για το χαρακτηριστικό του feature. |
 | [build()](#build__2) | Η μέθοδος ανακτά μια υλοποίηση του [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 | [geometry_field(name)](#geometry_field_name_3) | Ρυθμίζει το όνομα του πεδίου από το οποίο θα εξαχθεί η γεωμετρία. |
 | [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Υποχρεωτική ρύθμιση που επιτρέπει την παρακολούθηση αλλαγών. |
@@ -29,13 +29,13 @@ url: /el/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
  add_attribute(name, type) 
 ```
 
-Ρυθμίζει το όνομα του πεδίου που θα περιέχει πληροφορίες για το χαρακτηριστικό του στοιχείου.
+Ρυθμίζει το όνομα του πεδίου που θα περιέχει πληροφορίες για το χαρακτηριστικό του feature.
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| όνομα | string | Όνομα του πεδίου βάσης δεδομένων για το χαρακτηριστικό. |
+| όνομα | string | Όνομα του πεδίου της βάσης δεδομένων για το χαρακτηριστικό. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Τύπος δεδομένων στον οποίο πρέπει να μετατραπούν τα δεδομένα από τη βάση δεδομένων. |
 
 **Returns**
@@ -96,8 +96,8 @@ url: /el/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| όνομα | string | Ένα χαρακτηριστικό ενός στοιχείου που θα θεωρείται ως μοναδική ταυτοποίηση του στοιχείου. |
-| overwrite_same_key | bool | Εάν αυτή η σημαία οριστεί σε true, τότε τα πρόσφατα προστιθέμενα στοιχεία με μοναδικό αναγνωριστικό το ίδιο με αυτό που υπάρχει ήδη στο επίπεδο, <br/>            το τρέχον θα αντικατασταθεί, και τα δεδομένα θα θεωρηθούν ενημερωμένα εάν βρεθούν διαφορές.<br/>            Διαφορετικά, θα ριχτεί μια εξαίρεση. |
+| όνομα | string | Ένα χαρακτηριστικό ενός feature που θα θεωρείται ως μοναδική ταυτοποίηση του feature. |
+| overwrite_same_key | bool | Εάν αυτή η σημαία οριστεί σε true, τότε τα νεοπροστέθηκαν features με μοναδικό αναγνωριστικό το ίδιο με αυτό που υπάρχει ήδη στο στρώμα, <br/>            το τρέχον θα αντικατασταθεί, και τα δεδομένα θα διαβαστούν ως ενημερωμένα εάν βρεθούν διαφορές.<br/>            Διαφορετικά, θα προκληθεί εξαίρεση. |
 
 **Returns**
 

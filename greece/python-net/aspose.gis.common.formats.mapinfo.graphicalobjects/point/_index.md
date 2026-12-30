@@ -18,7 +18,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Point()](#Point__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Point |
+| [Point()](#Point__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Point |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /el/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
  Point() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Point
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Point
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

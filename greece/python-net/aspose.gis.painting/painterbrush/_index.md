@@ -1,5 +1,5 @@
 ---
-title: "Κλάση PainterBrush"
+title: "PainterBrush Κλάση"
 type: docs
 weight: 70
 url: /el/python-net/aspose.gis.painting/painterbrush/

@@ -12,5 +12,5 @@ url: /el/python-net/aspose.gis.formats.filegdb/
 | **Class** | **Description** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | Ένα πλέγμα ακρίβειας συντεταγμένων μέσα σε ένα επίπεδο FileGDB. |
-| [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | Μια μονάδα οδήγησης για τη μορφή ESRI File Geodatabase. |
-| [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions/) | Επιλογές ειδικές για τον οδηγό για τη μορφή FileGDB. |
+| [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | Ένας οδηγός για τη μορφή ESRI File Geodatabase. |
+| [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions/) | Επιλογές οδηγού για τη μορφή FileGDB. |

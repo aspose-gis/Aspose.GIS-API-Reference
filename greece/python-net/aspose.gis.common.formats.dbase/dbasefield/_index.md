@@ -16,8 +16,8 @@ url: /el/python-net/aspose.gis.common.formats.dbase/dbasefield/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [DBaseField()](#DBaseField__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseField |
-| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseField |
+| [DBaseField()](#DBaseField__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseField |
+| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseField |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /el/python-net/aspose.gis.common.formats.dbase/dbasefield/
  DBaseField() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseField
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseField
 
 ### Constructor: DBaseField(name, type, length, decimals, offset) {#DBaseField_name_type_length_decimals_offset_2}
 
@@ -44,7 +44,7 @@ url: /el/python-net/aspose.gis.common.formats.dbase/dbasefield/
  DBaseField(name, type, length, decimals, offset) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης DBaseField
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης DBaseField
 
 **Parameters:**
 

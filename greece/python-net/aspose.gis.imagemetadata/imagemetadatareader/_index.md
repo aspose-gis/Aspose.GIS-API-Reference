@@ -21,18 +21,18 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [read_data()](#read_data__3) | Εξάγει όλες τις υποστηριζόμενες ετικέτες EXIF |
 | [save(file_name)](#save_file_name_4) | Αποθηκεύει σε νέο αρχείο επειδή το αρχικό είναι κλειδωμένο για αλλαγές |
 | [save(file_name, format)](#save_file_name_format_5) | Αποθηκεύει σε νέο αρχείο επειδή το αρχικό είναι κλειδωμένο για αλλαγές |
-| [save(stream)](#save_stream_6) | Αποθήκευση αλλαγών σε ξεχωριστή ροή |
-| [save(stream, format)](#save_stream_format_7) | Αποθήκευση αλλαγών σε ξεχωριστή ροή |
-| [set_artist(artist)](#set_artist_artist_8) | Αποθήκευση της ετικέτας EXIF Artist, προσθήκη ή αντικατάσταση των δεδομένων. |
+| [save(stream)](#save_stream_6) | Αποθήκευση αλλαγών σε ξεχωριστό stream |
+| [save(stream, format)](#save_stream_format_7) | Αποθήκευση αλλαγών σε ξεχωριστό stream |
+| [set_artist(artist)](#set_artist_artist_8) | Αποθήκευση της ετικέτας EXIF Artist, προσθέτοντας ή αντικαθιστώντας τα δεδομένα. |
 | [set_description(description)](#set_description_description_9) | Αποθήκευση της ετικέτας EXIF ImageDescription, προσθήκη ή αντικατάσταση των δεδομένων. |
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Αποθήκευση των ετικετών EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude και GPSLongitude, προσθήκη ή αντικατάσταση των δεδομένων. |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | Αποθήκευση των ετικετών EXIF ImageWidth και ImageHeight, προσθήκη ή αντικατάσταση των δεδομένων. |
 | [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Αποθήκευση της ετικέτας EXIF ModifyDate (DataTime), προσθήκη ή αντικατάσταση των δεδομένων. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | Προσπαθεί να βρει την ετικέτα EXIF Artist, εάν η ετικέτα δεν βρεθεί επιστρέφει null |
-| [try_get_description(description)](#try_get_description_description_14) | Προσπαθεί να βρει την ετικέτα EXIF ImageDescription, εάν η ετικέτα δεν βρεθεί επιστρέφει null |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Προσπαθεί να βρει το σύνολο ετικετών EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, εάν οι ετικέτες δεν εμφανιστούν επιστρέφει null |
-| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Προσπαθεί να βρει το σύνολο ετικετών EXIF ImageWidth και ImageHeight, εάν οι ετικέτες δεν εμφανιστούν επιστρέφει null |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Προσπαθεί να βρει την ετικέτα EXIF ModifyDate (DataTime), εάν η ετικέτα δεν βρεθεί επιστρέφει την προεπιλεγμένη τιμή DataTime |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | Προσπαθεί να βρει την ετικέτα EXIF Artist· εάν η ετικέτα δεν βρεθεί, επιστρέφει null. |
+| [try_get_description(description)](#try_get_description_description_14) | Προσπαθεί να βρει την ετικέτα EXIF ImageDescription· εάν η ετικέτα δεν βρεθεί, επιστρέφει null. |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Προσπαθεί να βρει το σύνολο ετικετών EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude· εάν οι ετικέτες δεν υπάρχουν, επιστρέφει null. |
+| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Προσπαθεί να βρει το σύνολο ετικετών EXIF ImageWidth και ImageHeight· εάν οι ετικέτες δεν υπάρχουν, επιστρέφει null. |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Προσπαθεί να βρει την ετικέτα EXIF ModifyDate (DataTime)· εάν η ετικέτα δεν βρεθεί, επιστρέφει την προεπιλεγμένη τιμή DataTime. |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -133,7 +133,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  save(stream) 
 ```
 
-Αποθήκευση αλλαγών σε ξεχωριστή ροή
+Αποθήκευση αλλαγών σε ξεχωριστό stream
 
 **Parameters:**
 
@@ -148,7 +148,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  save(stream, format) 
 ```
 
-Αποθήκευση αλλαγών σε ξεχωριστή ροή
+Αποθήκευση αλλαγών σε ξεχωριστό stream
 
 **Parameters:**
 
@@ -164,7 +164,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  set_artist(artist) 
 ```
 
-Αποθήκευση της ετικέτας EXIF Artist, προσθήκη ή αντικατάσταση των δεδομένων.
+Αποθήκευση της ετικέτας EXIF Artist, προσθέτοντας ή αντικαθιστώντας τα δεδομένα.
 
 **Parameters:**
 
@@ -241,7 +241,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_artist(artist) 
 ```
 
-Προσπαθεί να βρει την ετικέτα EXIF Artist, εάν η ετικέτα δεν βρεθεί επιστρέφει null
+Προσπαθεί να βρει την ετικέτα EXIF Artist· εάν η ετικέτα δεν βρεθεί, επιστρέφει null.
 
 **Parameters:**
 
@@ -263,7 +263,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_description(description) 
 ```
 
-Προσπαθεί να βρει την ετικέτα EXIF ImageDescription, εάν η ετικέτα δεν βρεθεί επιστρέφει null
+Προσπαθεί να βρει την ετικέτα EXIF ImageDescription· εάν η ετικέτα δεν βρεθεί, επιστρέφει null.
 
 **Parameters:**
 
@@ -285,7 +285,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_geo_location(geo_location) 
 ```
 
-Προσπαθεί να βρει το σύνολο ετικετών EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, εάν οι ετικέτες δεν εμφανιστούν επιστρέφει null
+Προσπαθεί να βρει το σύνολο ετικετών EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude· εάν οι ετικέτες δεν υπάρχουν, επιστρέφει null.
 
 **Parameters:**
 
@@ -307,7 +307,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_image_size(image_size) 
 ```
 
-Προσπαθεί να βρει το σύνολο ετικετών EXIF ImageWidth και ImageHeight, εάν οι ετικέτες δεν εμφανιστούν επιστρέφει null
+Προσπαθεί να βρει το σύνολο ετικετών EXIF ImageWidth και ImageHeight· εάν οι ετικέτες δεν υπάρχουν, επιστρέφει null.
 
 **Parameters:**
 
@@ -329,7 +329,7 @@ url: /el/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_modify_date(modify_date) 
 ```
 
-Προσπαθεί να βρει την ετικέτα EXIF ModifyDate (DataTime), εάν η ετικέτα δεν βρεθεί επιστρέφει την προεπιλεγμένη τιμή DataTime
+Προσπαθεί να βρει την ετικέτα EXIF ModifyDate (DataTime)· εάν η ετικέτα δεν βρεθεί, επιστρέφει την προεπιλεγμένη τιμή DataTime.
 
 **Parameters:**
 

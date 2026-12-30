@@ -19,25 +19,25 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/simplefill/
 | **Name** | **Description** |
 | :- | :- |
 | [SimpleFill()](#SimpleFill__1) | Δημιουργεί νέο αντικείμενο. |
-| [SimpleFill(other)](#SimpleFill_other_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/). |
+| [SimpleFill(other)](#SimpleFill_other_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| fill_color | System.Drawing.Color | r/w | Καθορίζει το χρώμα και τη διαφάνεια για τη γέμιση. |
-| fill_style | [FillStyle](/psd/python-net/aspose.gis.rendering/fillstyle) | r/w | Καθορίζει το στυλ γεμίσματος. |
+| fill_color | System.Drawing.Color | r/w | Καθορίζει το χρώμα και τη διαφάνεια για το γέμισμα. |
+| fill_style | [FillStyle](/psd/python-net/aspose.gis.rendering/fillstyle) | r/w | Καθορίζει το στυλ γέμισματος. |
 | horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την οριζόντια μετατόπιση από τη θέση ενός σημείου προς το αποδιδόμενο σχήμα. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Το [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Η [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
 | stroke_color | System.Drawing.Color | r/w | Καθορίζει το χρώμα και τη διαφάνεια που δίνονται στη γραμμή. |
-| stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του μοτίβου παύλας. |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Καθορίζει έναν πίνακα αποστάσεων που καθορίζει τα μήκη των εναλλασσόμενων παύλων και κενών<br/>            σε γραμμές με παύλες. |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής. |
-| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Καθορίζει πώς πρέπει να σχεδιαστούν οι γραμμές του συμβόλου. |
+| stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την έναρξη του μοτίβου παύλων. |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Καθορίζει έναν πίνακα αποστάσεων που ορίζει τα μήκη εναλλασσόμενων παύλων και κενών<br/>            σε γραμμές με παύλες. |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση τμημάτων γραμμής. |
+| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Καθορίζει πώς πρέπει να σχεδιαστούν οι γραμμές συμβόλου. |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει το πλάτος της γραμμής. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την κάθετη μετατόπιση από τη θέση ενός πολυγώνου προς το αποδοθέν σχήμα. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Καθορίζει την κάθετη μετατόπιση από τη θέση ενός πολυγώνου προς το αποδιδόμενο σχήμα. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | Κλωνοποιεί αυτό το παράδειγμα. |
+| [clone()](#clone__1) | Κλωνοποιεί αυτή την παρουσία. |
 
 
 ### Constructor: SimpleFill() {#SimpleFill__1}
@@ -56,7 +56,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/simplefill/
  SimpleFill(other) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/).
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/).
 
 **Parameters:**
 
@@ -71,7 +71,7 @@ url: /el/python-net/aspose.gis.rendering.symbolizers/simplefill/
  clone() 
 ```
 
-Κλωνοποιεί αυτό το παράδειγμα.
+Κλωνοποιεί αυτή την παρουσία.
 
 **Returns**
 

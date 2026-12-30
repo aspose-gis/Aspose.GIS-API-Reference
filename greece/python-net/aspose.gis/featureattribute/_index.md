@@ -1,5 +1,5 @@
 ---
-title: "FeatureAttribute Κλάση"
+title: "Κλάση FeatureAttribute"
 type: docs
 weight: 840
 url: /el/python-net/aspose.gis/featureattribute/
@@ -16,15 +16,15 @@ url: /el/python-net/aspose.gis/featureattribute/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [FeatureAttribute(name, data_type)](#FeatureAttribute_name_data_type_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/). |
-| [FeatureAttribute(name, data_type, can_be_null)](#FeatureAttribute_name_data_type_can_be_null_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/). |
+| [FeatureAttribute(name, data_type)](#FeatureAttribute_name_data_type_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/). |
+| [FeatureAttribute(name, data_type, can_be_null)](#FeatureAttribute_name_data_type_can_be_null_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | can_be_null | bool | r/w | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία μπορεί να είναι null. |
 | can_be_unset | bool | r/w | Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν η τιμή για αυτό το χαρακτηριστικό μπορεί να παραλειφθεί. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Λαμβάνει τον τύπο δεδομένων του χαρακτηριστικού. |
-| default_value | object | r/w | Λαμβάνει ή ορίζει μια τιμή για το χαρακτηριστικό, η οποία υποδεικνύει ελλιπή δεδομένα. |
+| default_value | αντικείμενο | r/w | Λαμβάνει ή ορίζει μια τιμή για το χαρακτηριστικό, που υποδεικνύει ελλιπή δεδομένα. |
 | has_custom_default_value | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν η προ-ορισμένη προεπιλεγμένη τιμή για αυτό το χαρακτηριστικό αντικαταστάθηκε με προσαρμοσμένη τιμή. |
 | is_locked | bool | r | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το χαρακτηριστικό είναι κλειδωμένο. |
 | όνομα | string | r/w | Λαμβάνει το όνομα του χαρακτηριστικού. |
@@ -44,7 +44,7 @@ url: /el/python-net/aspose.gis/featureattribute/
  FeatureAttribute(name, data_type) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/).
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/).
 
 **Parameters:**
 
@@ -60,7 +60,7 @@ url: /el/python-net/aspose.gis/featureattribute/
  FeatureAttribute(name, data_type, can_be_null) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/).
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/).
 
 **Parameters:**
 
@@ -68,5 +68,5 @@ url: /el/python-net/aspose.gis/featureattribute/
 | :- | :- | :- |
 | όνομα | string | Το όνομα του χαρακτηριστικού. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Ο τύπος δεδομένων του χαρακτηριστικού. |
-| can_be_null | bool | <see langword="true" /> εάν αυτή η παρουσία μπορεί να είναι null; διαφορετικά, <see langword="false" />. |
+| can_be_null | bool | <see langword="true" /> εάν αυτή η παρουσία μπορεί να είναι null· διαφορετικά, <see langword="false" />. |
 

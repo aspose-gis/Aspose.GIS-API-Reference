@@ -1,5 +1,5 @@
 ---
-title: "GdbMultiPointShape κλάση"
+title: "GdbMultiPointShape Κλάση"
 type: docs
 weight: 90
 url: /el/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/

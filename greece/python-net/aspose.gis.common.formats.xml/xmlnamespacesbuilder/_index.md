@@ -1,5 +1,5 @@
 ---
-title: "XmlNamespacesBuilder Κλάση"
+title: "Κλάση XmlNamespacesBuilder"
 type: docs
 weight: 60
 url: /el/python-net/aspose.gis.common.formats.xml/xmlnamespacesbuilder/

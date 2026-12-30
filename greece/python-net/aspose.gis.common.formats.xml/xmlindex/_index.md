@@ -1,5 +1,5 @@
 ---
-title: "XmlIndex Κλάση"
+title: "Κλάση XmlIndex"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.common.formats.xml/xmlindex/
@@ -16,6 +16,6 @@ url: /el/python-net/aspose.gis.common.formats.xml/xmlindex/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| count | int | r |  |
+| αριθμός | int | r |  |
 
 

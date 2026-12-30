@@ -1,5 +1,5 @@
 ---
-title: "CircularArc Κλάση"
+title: "Κλάση CircularArc"
 type: docs
 weight: 140
 url: /el/python-net/aspose.gis.common/circulararc/
@@ -16,19 +16,19 @@ url: /el/python-net/aspose.gis.common/circulararc/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [CircularArc()](#CircularArc__1) | Αρχικοποιεί μια νέα παρουσία της κλάσης CircularArc |
-| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | Αρχικοποιεί μια νέα παρουσία της κλάσης CircularArc |
-| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | Αρχικοποιεί μια νέα παρουσία της κλάσης CircularArc |
+| [CircularArc()](#CircularArc__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CircularArc |
+| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CircularArc |
+| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CircularArc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | circle_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| is_circle | bool | r |  |
-| is_clockwise | bool | r |  |
-| is_line | bool | r |  |
-| is_minor | bool | r |  |
-| is_point | bool | r |  |
+| είναι_κύκλος | bool | r |  |
+| είναι_δεξιόστροφα | bool | r |  |
+| είναι_γραμμή | bool | r |  |
+| είναι_δευτερεύον | bool | r |  |
+| είναι_σημείο | bool | r |  |
 | μήκος | double | r |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | radius | double | r |  |
@@ -53,7 +53,7 @@ url: /el/python-net/aspose.gis.common/circulararc/
  CircularArc() 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης CircularArc
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CircularArc
 
 ### Constructor: CircularArc(start, mid, end) {#CircularArc_start_mid_end_2}
 
@@ -62,7 +62,7 @@ url: /el/python-net/aspose.gis.common/circulararc/
  CircularArc(start, mid, end) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης CircularArc
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CircularArc
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ url: /el/python-net/aspose.gis.common/circulararc/
  CircularArc(x0, y0, x1, y1, x2, y2) 
 ```
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης CircularArc
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης CircularArc
 
 **Parameters:**
 
@@ -131,7 +131,7 @@ url: /el/python-net/aspose.gis.common/circulararc/
 | radius | double |  |
 | start_angle_rad | double |  |
 | end_angle_rad | double |  |
-| clockwise | bool |  |
+| δεξιόστροφα | bool |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ url: /el/python-net/aspose.gis.common/circulararc/
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| clockwise | bool |  |
+| δεξιόστροφα | bool |  |
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "BPlusTreeOptions Κλάση"
+title: "BPlusTreeOptions Class"
 type: docs
 weight: 10
 url: /el/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/

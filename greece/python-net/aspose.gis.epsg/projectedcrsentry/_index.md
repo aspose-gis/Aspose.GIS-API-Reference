@@ -1,5 +1,5 @@
 ---
-title: "ProjectedCrsEntry Κλάση"
+title: "Κλάση ProjectedCrsEntry"
 type: docs
 weight: 80
 url: /el/python-net/aspose.gis.epsg/projectedcrsentry/

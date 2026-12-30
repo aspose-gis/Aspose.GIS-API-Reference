@@ -1,5 +1,5 @@
 ---
-title: "Κλάση BursaWolfParameters"
+title: "BursaWolfParameters Κλάση"
 type: docs
 weight: 20
 url: /el/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
@@ -29,7 +29,7 @@ url: /el/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | rx | double | r | Rx σε δευτερόλεπτα. |
 | ry | double | r | Ry σε δευτερόλεπτα. |
 | rz | double | r | Rz σε δευτερόλεπτα. |
-| κλίμακα | double | r | Κλίμακα σε μέρη ανά εκατομμύριο. |
+| scale | double | r | Κλίμακα σε μέρη ανά εκατομμύριο. |
 
 
 ### Constructor: BursaWolfParameters(dx, dy, dz) {#BursaWolfParameters_dx_dy_dz_1}
@@ -68,5 +68,5 @@ url: /el/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | rx | double | Rx σε δευτερόλεπτα. |
 | ry | double | Ry σε δευτερόλεπτα. |
 | rz | double | Rz σε δευτερόλεπτα. |
-| κλίμακα | double | Κλίμακα σε μέρη ανά εκατομμύριο. |
+| scale | double | Κλίμακα σε μέρη ανά εκατομμύριο. |
 

@@ -16,12 +16,12 @@ url: /el/python-net/aspose.gis.labeling/label/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Label |
+| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | Αρχικοποιεί μια νέα παρουσία της κλάσης Label |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| προτεραιότητα | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
 | text | string | r |  |
 
@@ -33,7 +33,7 @@ url: /el/python-net/aspose.gis.labeling/label/
  Label(text, style, positions, priority) 
 ```
 
-Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Label
+Αρχικοποιεί μια νέα παρουσία της κλάσης Label
 
 **Parameters:**
 
@@ -42,5 +42,5 @@ url: /el/python-net/aspose.gis.labeling/label/
 | text | string |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
 | θέσεις | System.Collections.Generic.List<LabelPosition> |  |
-| προτεραιότητα | int |  |
+| priority | int |  |
 

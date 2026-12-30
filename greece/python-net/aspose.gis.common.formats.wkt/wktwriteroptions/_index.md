@@ -16,7 +16,7 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktWriterOptions()](#WktWriterOptions__1) | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktWriterOptions |
+| [WktWriterOptions()](#WktWriterOptions__1) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktWriterOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -32,5 +32,5 @@ url: /el/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
  WktWriterOptions() 
 ```
 
-Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WktWriterOptions
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης WktWriterOptions
 

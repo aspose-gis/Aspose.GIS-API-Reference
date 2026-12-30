@@ -1,5 +1,5 @@
 ---
-title: "TopoJsonTransform Κλάση"
+title: "Κλάση TopoJsonTransform"
 type: docs
 weight: 30
 url: /el/python-net/aspose.gis.formats.topojson/topojsontransform/
@@ -16,14 +16,14 @@ url: /el/python-net/aspose.gis.formats.topojson/topojsontransform/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Δημιουργήστε νέο αντικείμενο του [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
+| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Δημιουργήστε νέο στιγμιότυπο του [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| x_scale | double | r/w | Κλίμακα που θα εφαρμοστεί στη συντεταγμένη X. |
-| x_translate | double | r/w | Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη X. |
-| y_scale | double | r/w | Κλίμακα που θα εφαρμοστεί στη συντεταγμένη Y. |
-| y_translate | double | r/w | Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη Y. |
+| x_scale | double | r/w | Κλίμακα που εφαρμόζεται στη συντεταγμένη X. |
+| x_translate | double | r/w | Μετατόπιση που εφαρμόζεται στη συντεταγμένη X. |
+| y_scale | double | r/w | Κλίμακα που εφαρμόζεται στη συντεταγμένη Y. |
+| y_translate | double | r/w | Μετατόπιση που εφαρμόζεται στη συντεταγμένη Y. |
 
 
 ### Constructor: TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) {#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1}
@@ -33,14 +33,14 @@ url: /el/python-net/aspose.gis.formats.topojson/topojsontransform/
  TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) 
 ```
 
-Δημιουργήστε νέο αντικείμενο του [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
+Δημιουργήστε νέο στιγμιότυπο του [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
 
 **Parameters:**
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | :- | :- | :- |
-| x_translate | double | Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη X. |
-| y_translate | double | Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη Y. |
-| x_scale | double | Κλίμακα που θα εφαρμοστεί στη συντεταγμένη X. |
-| y_scale | double | Κλίμακα που θα εφαρμοστεί στη συντεταγμένη Y. |
+| x_translate | double | Μετατόπιση που εφαρμόζεται στη συντεταγμένη X. |
+| y_translate | double | Μετατόπιση που εφαρμόζεται στη συντεταγμένη Y. |
+| x_scale | double | Κλίμακα που εφαρμόζεται στη συντεταγμένη X. |
+| y_scale | double | Κλίμακα που εφαρμόζεται στη συντεταγμένη Y. |
 
