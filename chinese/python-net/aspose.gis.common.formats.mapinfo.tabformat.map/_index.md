@@ -9,7 +9,7 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **类** | **描述** |
 | :- | :- |
 | [MapBlockTypes](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktypes/) |  |
 | [MapCoordinatesSection](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinatessection/) |  |
@@ -19,6 +19,6 @@ url: /zh/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/
 | [MapReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/) |  |
 | [MapTransform](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **枚举** | **描述** |
 | :- | :- |
 | [MapObjectTypeCodes](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttypecodes/) |  |

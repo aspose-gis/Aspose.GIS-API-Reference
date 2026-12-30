@@ -9,7 +9,7 @@ url: /zh/python-net/aspose.gis.indexing.qixtree/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **类** | **描述** |
 | :- | :- |
 | [QixTree](/psd/python-net/aspose.gis.indexing.qixtree/qixtree/) |  |
 | [QixTreeOptions](/psd/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/) |  |

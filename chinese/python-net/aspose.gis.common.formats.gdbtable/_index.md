@@ -9,7 +9,7 @@ url: /zh/python-net/aspose.gis.common.formats.gdbtable/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **类** | **描述** |
 | :- | :- |
 | [GdbBezierSegment](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/) |  |
 | [GdbBinaryReaderExtensions](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbbinaryreaderextensions/) |  |
@@ -29,7 +29,7 @@ url: /zh/python-net/aspose.gis.common.formats.gdbtable/
 | [GdbTableRowReader](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/) |  |
 | [GdbTableRowWriter](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowwriter/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **枚举** | **描述** |
 | :- | :- |
 | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/) |  |
 | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/) |  |

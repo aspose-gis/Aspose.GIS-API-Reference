@@ -9,7 +9,7 @@ url: /zh/python-net/aspose.gis.common.formats.xml/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **类** | **描述** |
 | :- | :- |
 | [PurifyingXmlReader](/psd/python-net/aspose.gis.common.formats.xml/purifyingxmlreader/) |  |
 | [TrackingXmlReader](/psd/python-net/aspose.gis.common.formats.xml/trackingxmlreader/) |  |
