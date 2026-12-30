@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlname/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlName(local_name)](#XmlName_local_name_1) | ينشئ مثيلاً جديداً لفئة XmlName |
+| [XmlName(local_name)](#XmlName_local_name_1) | يُنشئ مثلاً جديداً من فئة XmlName |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -34,11 +34,11 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlname/
  XmlName(local_name) 
 ```
 
-ينشئ مثيلاً جديداً لفئة XmlName
+يُنشئ مثلاً جديداً من فئة XmlName
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | local_name | string |  |
 
@@ -53,13 +53,13 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlname/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | name_of_local | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

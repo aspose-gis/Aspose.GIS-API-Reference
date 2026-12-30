@@ -1,5 +1,5 @@
 ---
-title: "فئة GraphicalObject"
+title: "GraphicalObject فئة"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobject/
@@ -34,7 +34,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

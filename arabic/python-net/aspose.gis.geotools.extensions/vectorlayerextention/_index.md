@@ -17,7 +17,7 @@ url: /ar/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 | **Name** | **Description** |
 | :- | :- |
 | [add_features(layer, geometries)](#add_features_layer_geometries_1) | إضافة ميزات باستخدام قائمة عامة. |
-| [read_geometries(layer)](#read_geometries_layer_2) | قراءة الأشكال فقط من الطبقة. |
+| [read_geometries(layer)](#read_geometries_layer_2) | قراءة الأشكال الهندسية فقط من الطبقة. |
 
 
 ### Method: add_features(layer, geometries)  [static] {#add_features_layer_geometries_1}
@@ -31,10 +31,10 @@ url: /ar/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | الطبقة المراد إضافتها. |
-| الأشكال | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | الأشكال المدخلة. |
+| الأشكال الهندسية | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | الأشكال الهندسية المدخلة. |
 
 ### Method: read_geometries(layer)  [static] {#read_geometries_layer_2}
 
@@ -43,17 +43,17 @@ url: /ar/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
  read_geometries(layer) 
 ```
 
-قراءة الأشكال فقط من الطبقة.
+قراءة الأشكال الهندسية فقط من الطبقة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | الـ Layer للقراءة. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | الطبقة المراد قراءتها. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | الميزات. |
 

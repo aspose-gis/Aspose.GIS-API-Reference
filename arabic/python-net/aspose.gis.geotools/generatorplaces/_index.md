@@ -5,7 +5,7 @@ weight: 210
 url: /ar/python-net/aspose.gis.geotools/generatorplaces/
 ---
 
-يصف أماكن الكائن المستخدمة بواسطة [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/).
+يصف مواقع الكائنات التي يستخدمها [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/).
 
 **Module:** [aspose.gis.geotools](/psd/python-net/aspose.gis.geotools/)
 
@@ -16,5 +16,5 @@ url: /ar/python-net/aspose.gis.geotools/generatorplaces/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| RANDOM | الأماكن عشوائياً. |
-| REGULAR | الأماكن في المراكز |
+| RANDOM | أماكن عشوائية. |
+| REGULAR | أماكن في المراكز |

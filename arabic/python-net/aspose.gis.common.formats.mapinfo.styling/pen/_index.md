@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Pen()](#Pen__1) | يُهيئ نسخة جديدة من فئة Pen |
-| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | يُهيئ نسخة جديدة من فئة Pen |
+| [Pen()](#Pen__1) | ينشئ مثالا جديدا من فئة Pen |
+| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | ينشئ مثالا جديدا من فئة Pen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen() 
 ```
 
-يُهيئ نسخة جديدة من فئة Pen
+ينشئ مثالا جديدا من فئة Pen
 
 ### Constructor: Pen(width, pattern, color) {#Pen_width_pattern_color_2}
 
@@ -42,11 +42,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen(width, pattern, color) 
 ```
 
-يُهيئ نسخة جديدة من فئة Pen
+ينشئ مثالا جديدا من فئة Pen
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | width | int |  |
 | النمط | int |  |

@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.labeling/tetragon/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Tetragon()](#Tetragon__1) | يُنشئ مثلاً جديداً من الفئة Tetragon |
-| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | يُنشئ مثلاً جديداً من الفئة Tetragon |
-| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | يُنشئ مثلاً جديداً من الفئة Tetragon |
+| [Tetragon()](#Tetragon__1) | ينشئ مثيلاً جديدًا لفئة Tetragon |
+| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | ينشئ مثيلاً جديدًا لفئة Tetragon |
+| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | ينشئ مثيلاً جديدًا لفئة Tetragon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| زاوية | double | r |  |
+| الزاوية | double | r |  |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | c0 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
@@ -42,7 +42,7 @@ url: /ar/python-net/aspose.gis.labeling/tetragon/
  Tetragon() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة Tetragon
+ينشئ مثيلاً جديدًا لفئة Tetragon
 
 ### Constructor: Tetragon(rectangle, angle) {#Tetragon_rectangle_angle_2}
 
@@ -51,14 +51,14 @@ url: /ar/python-net/aspose.gis.labeling/tetragon/
  Tetragon(rectangle, angle) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة Tetragon
+ينشئ مثيلاً جديدًا لفئة Tetragon
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | rectangle | [Rectangle](/psd/python-net/aspose.gis.common/rectangle/) |  |
-| زاوية | double |  |
+| الزاوية | double |  |
 
 ### Constructor: Tetragon(x, y, width, height, angle) {#Tetragon_x_y_width_height_angle_3}
 
@@ -67,17 +67,17 @@ url: /ar/python-net/aspose.gis.labeling/tetragon/
  Tetragon(x, y, width, height, angle) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة Tetragon
+ينشئ مثيلاً جديدًا لفئة Tetragon
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
 | width | double |  |
 | الارتفاع | double |  |
-| زاوية | double |  |
+| الزاوية | double |  |
 
 ### Method: intersects(tetragon) {#intersects_tetragon_1}
 
@@ -90,13 +90,13 @@ url: /ar/python-net/aspose.gis.labeling/tetragon/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -112,13 +112,13 @@ url: /ar/python-net/aspose.gis.labeling/tetragon/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | delta | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) |  |
 

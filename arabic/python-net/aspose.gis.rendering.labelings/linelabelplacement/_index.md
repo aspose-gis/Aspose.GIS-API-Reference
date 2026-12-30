@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LineLabelPlacement()](#LineLabelPlacement__1) | ينشئ مثلاً جديداً. |
-| [LineLabelPlacement(other)](#LineLabelPlacement_other_2) | ينشئ مثلاً جديداً. |
+| [LineLabelPlacement()](#LineLabelPlacement__1) | إنشاء نسخة جديدة. |
+| [LineLabelPlacement(other)](#LineLabelPlacement_other_2) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | يحدد كيف يتم محاذاة التسمية مع المسار الخطي. القيمة الافتراضية هي [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
+| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | يحدد كيفية محاذاة التسمية مع المسار الخطي. القيمة الافتراضية هي [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
 | max_angle_delta | double | r/w | عند الاستخدام مع [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) يحدد الحد الأقصى للزاوية بالدرجات بين حرفين<br/>            متتاليين في تسمية منحنية. القيمة الافتراضية هي 25. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | الإزاحة من المسار الخطي.<br/>            القيم الموجبة تُزاح إلى يسار الخط، والقيم السالبة إلى اليمين. القيمة الافتراضية هي 0. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | الإزاحة من المسار الخطي.<br/>            القيم الموجبة تُزاح إلى يسار الخط، والسالبة إلى اليمين. القيمة الافتراضية هي 0. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.rendering.labelings/linelabelplacement/
  LineLabelPlacement() 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 ### Constructor: LineLabelPlacement(other) {#LineLabelPlacement_other_2}
 
@@ -48,11 +48,11 @@ url: /ar/python-net/aspose.gis.rendering.labelings/linelabelplacement/
  LineLabelPlacement(other) 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement) | الآخر [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement/) لنسخ البيانات منه. |
 
@@ -67,8 +67,8 @@ url: /ar/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | نسخة من هذا المثيل. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | نسخة متماثلة من هذه النسخة. |
 
 

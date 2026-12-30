@@ -1,5 +1,5 @@
 ---
-title: "BomStream فئة"
+title: "الفئة BomStream"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.common.io/bomstream/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.io/bomstream/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BomStream(stream)](#BomStream_stream_1) | يقوم بإنشاء نسخة جديدة من فئة BomStream |
+| [BomStream(stream)](#BomStream_stream_1) | يُنشئ مثيلًا جديدًا من الفئة BomStream |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -30,11 +30,11 @@ url: /ar/python-net/aspose.gis.common.io/bomstream/
  BomStream(stream) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة BomStream
+يُنشئ مثيلًا جديدًا من الفئة BomStream
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 

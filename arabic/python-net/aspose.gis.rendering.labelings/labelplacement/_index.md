@@ -30,8 +30,8 @@ url: /ar/python-net/aspose.gis.rendering.labelings/labelplacement/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | نسخة من هذا المثيل. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | نسخة متماثلة من هذه النسخة. |
 
 

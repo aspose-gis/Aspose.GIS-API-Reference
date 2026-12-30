@@ -1,5 +1,5 @@
 ---
-title: "SystemDrawingTextureBrush فئة"
+title: "فئة SystemDrawingTextureBrush"
 type: docs
 weight: 200
 url: /ar/python-net/aspose.gis.painting/systemdrawingtexturebrush/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | تهيئة نسخة جديدة من فئة SystemDrawingTextureBrush |
+| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | يُنشئ مثلاً جديداً من فئة SystemDrawingTextureBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingtexturebrush/
  SystemDrawingTextureBrush(brush) 
 ```
 
-تهيئة نسخة جديدة من فئة SystemDrawingTextureBrush
+يُنشئ مثلاً جديداً من فئة SystemDrawingTextureBrush
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | فرشاة | System.Drawing.TextureBrush |  |
 
@@ -55,7 +55,7 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

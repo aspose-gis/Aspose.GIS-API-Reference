@@ -1,11 +1,11 @@
 ---
-title: "تعداد AutoIds"
+title: "AutoIds تعداد"
 type: docs
 weight: 4430
 url: /ar/python-net/aspose.gis/autoids/
 ---
 
-إنشاء معرفات تلقائيًا.
+إنشاء معرّفات تلقائيًا.
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 
@@ -16,6 +16,6 @@ url: /ar/python-net/aspose.gis/autoids/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| GUID | إنشاء معرفات Guid. |
-| بدون | إخفاء Auto Ids. |
-| الرقم | زيادة معرفات الرقم. |
+| GUID | إنشاء معرفات GUID. |
+| NONE | إخفاء المعرفات التلقائية. |
+| NUMBER | زيادة معرفات الرقم. |

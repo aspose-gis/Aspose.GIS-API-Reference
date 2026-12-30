@@ -1,5 +1,5 @@
 ---
-title: "MapInfoException فئة"
+title: "فئة MapInfoException"
 type: docs
 weight: 190
 url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapInfoException()](#MapInfoException__1) | يُنشئ مثلاً جديداً من الفئة MapInfoException |
-| [MapInfoException(message)](#MapInfoException_message_2) | يُنشئ مثلاً جديداً من الفئة MapInfoException |
+| [MapInfoException()](#MapInfoException__1) | ينشئ مثيلاً جديداً لفئة MapInfoException |
+| [MapInfoException(message)](#MapInfoException_message_2) | ينشئ مثيلاً جديداً لفئة MapInfoException |
 
 
 ### Constructor: MapInfoException() {#MapInfoException__1}
@@ -27,7 +27,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
  MapInfoException() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة MapInfoException
+ينشئ مثيلاً جديداً لفئة MapInfoException
 
 ### Constructor: MapInfoException(message) {#MapInfoException_message_2}
 
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
  MapInfoException(message) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة MapInfoException
+ينشئ مثيلاً جديداً لفئة MapInfoException
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الرسالة | string |  |
 

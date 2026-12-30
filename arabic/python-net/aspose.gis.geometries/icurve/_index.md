@@ -18,29 +18,29 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | يحصل على البُعد الطوبولوجي لهذا [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/).<br/>            إذا كان البُعد غير معروف (مثال: لمجموعة GEOMETRYCOLLECTION فارغة) يتم إرجاع [GeometryDimension.POINT](/psd/python-net/aspose.gis.geometries/geometrydimension/) . |
-| end_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | يرجع نسخة من نقطة النهاية للمنحنى. |
+| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | يحصل على البُعد الطوبولوجي لهذا [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/).<br/>            إذا كان البُعد غير معروف (مثلاً لمجموعة GEOMETRYCOLLECTION فارغة) يتم إرجاع [GeometryDimension.POINT](/psd/python-net/aspose.gis.geometries/geometrydimension/). |
+| end_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | يعيد نسخة من نقطة النهاية للمنحنى. |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype) | r | يحصل على نوع الهندسة. |
 | has_curve_geometry | bool | r | يحصل على قيمة تشير إلى ما إذا كانت هذه الهندسة أو تحتوي على هندسة منحنية (غير خطية). |
-| has_m | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا الكائن يحتوي على إحداثية M. |
-| has_z | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا الكائن يحتوي على إحداثية Z. |
-| is_closed | bool | r | يحصل على قيمة تشير إلى ما إذا كان المنحنى مغلقاً.<br/> يكون المنحنى مغلقاً إذا كانت نقطة البداية مساوية لنقطة النهاية. |
-| is_empty | bool | r | يحصل على قيمة تشير إلى ما إذا كانت هذه الحالة فارغة (تمثل مجموعة النقاط الفارغة). |
+| has_m | bool | r | يحصل على قيمة تشير إلى ما إذا كان لهذا الكائن إحداثية M. |
+| has_z | bool | r | يحصل على قيمة تشير إلى ما إذا كان لهذا الكائن إحداثية Z. |
+| is_closed | bool | r | يحصل على قيمة تشير إلى ما إذا كان المنحنى مغلقًا.<br/>            يكون المنحنى مغلقًا إذا كانت نقطة البداية مساوية لنقطة النهاية. |
+| is_empty | bool | r | يحصل على قيمة تشير إلى ما إذا كانت هذه العينة فارغة (تمثل مجموعة نقاط فارغة). |
 | is_simple | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا الكائن بسيطًا من منظور SFA. |
 | is_valid | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا الكائن صالحًا. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | يحصل على SpatialReferenceSystem لهذه الحالة.<br/>            يمكن أن تكون هذه الخاصية <see langword="null" /> إذا كان SpatialReferenceSystem غير معروف. |
-| start_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | يرجع نسخة من نقطة البداية للمنحنى. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | يحصل على SpatialReferenceSystem لهذه العينة.<br/>            يمكن أن تكون هذه الخاصية <see langword=\"null\" /> إذا كان SpatialReferenceSystem غير معروف. |
+| start_point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | r | يعيد نسخة من نقطة البداية للمنحنى. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [as_binary()](#as_binary__1) | يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف. |
-| [as_binary(variant)](#as_binary_variant_2) | يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف. |
+| [as_binary()](#as_binary__1) | يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف (Well-Known Binary). |
+| [as_binary(variant)](#as_binary_variant_2) | يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف (Well-Known Binary). |
 | [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_3) | يصدّر هذه الهندسة إلى تمثيل صورة. |
 | [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_4) | يصدّر هذه الهندسة إلى تمثيل صورة. |
 | [as_image(width, height, renderer, symbolizer)](#as_image_width_height_renderer_symbolizer_5) | يصدّر هذه الهندسة إلى تمثيل صورة. |
-| [as_text()](#as_text__6) | يحوّل هذه الهندسة إلى تمثيلها النصي المعروف. |
-| [as_text(variant)](#as_text_variant_7) | يحوّل هذه الهندسة إلى تمثيلها النصي المعروف. |
-| [as_text(variant, format)](#as_text_variant_format_8) | يحوّل هذه الهندسة إلى تمثيلها النصي المعروف. |
+| [as_text()](#as_text__6) | يحوّل هذه الهندسة إلى تمثيلها النصي المعروف (Well-Known Text). |
+| [as_text(variant)](#as_text_variant_7) | يحوّل هذه الهندسة إلى تمثيلها النصي المعروف (Well-Known Text). |
+| [as_text(variant, format)](#as_text_variant_format_8) | يحوّل هذه الهندسة إلى تمثيلها النصي المعروف (Well-Known Text). |
 | [clone()](#clone__9) | ينسخ هذا الكائن. |
 | [covered_by(other)](#covered_by_other_10) | يحدد ما إذا كانت هذه الهندسة مغطاة بواسطة هندسة محددة. |
 | [covers(other)](#covers_other_11) | يحدد ما إذا كانت هذه الهندسة تغطي هندسة محددة. |
@@ -48,7 +48,7 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 | [difference(other)](#difference_other_13) | يطرح هندسة محددة من هذه الهندسة. |
 | [disjoint(other)](#disjoint_other_14) | يحدد ما إذا كانت هذه الهندسة منفصلة عن هندسة محددة. |
 | [get_area()](#get_area__15) | يحسب مساحة هذه الهندسة. |
-| [get_buffer(distance, quadrant_segments)](#get_buffer_distance_quadrant_segments_16) | يحسب منطقة عازلة حول هذه الهندسة. |
+| [get_buffer(distance, quadrant_segments)](#get_buffer_distance_quadrant_segments_16) | يحسب منطقة العازلة حول هذه الهندسة. |
 | [get_centroid()](#get_centroid__17) | يحسب مركز الثقل لهذه الهندسة. |
 | [get_convex_hull()](#get_convex_hull__18) | يحسب الغلاف المحدب لهذه الهندسة. |
 | [get_distance_to(other)](#get_distance_to_other_19) | يحسب الحد الأدنى للمسافة بين هذه الهندسة وهندسة محددة. |
@@ -58,15 +58,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 | [intersects(extent)](#intersects_extent_23) | يحدد ما إذا كانت هذه الهندسة تتقاطع مع نطاق محدد. |
 | [intersects(other)](#intersects_other_24) | يحدد ما إذا كانت هذه الهندسة وهندسة محددة تتقاطع. |
 | [overlaps(other)](#overlaps_other_25) | يحدد ما إذا كانت هذه الهندسة تتداخل مع هندسة محددة. |
-| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_26) | يحدد ما إذا كانت مصفوفة تقاطع DE-9IM لهذه الهندسة وهندسة محددة تطابق النمط المقدم. |
+| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_26) | يحدد ما إذا كانت مصفوفة التقاطع DE-9IM لهذه الهندسة وهندسة محددة تتطابق مع النمط المقدم. |
 | [replace_polygons_by_lines()](#replace_polygons_by_lines__27) | يحصل على المضلعات الممثلة كخطوط لهذه الهندسة. |
 | [spatially_contains(other)](#spatially_contains_other_28) | يحدد ما إذا كانت هذه الهندسة تحتوي مكانيًا على هندسة محددة. |
-| [spatially_equals(other)](#spatially_equals_other_29) | يحدد ما إذا كانت هذه الهندسة مساوية مكانيًا لهندسة محددة. |
+| [spatially_equals(other)](#spatially_equals_other_29) | يحدد ما إذا كانت هذه الهندسة مكانيًا مساوية لهندسة محددة. |
 | [sym_difference(other)](#sym_difference_other_30) | يبني فرقًا متماثلًا بين هذه الهندسة وهندسة محددة. |
 | [to_editable()](#to_editable__31) | يحصل على نسخة قابلة للتحرير من هذه الهندسة. |
 | [to_linear_geometry()](#to_linear_geometry__32) | يحصل على نسخة تقريبية أو مكافئة غير منحنية من هذه الهندسة باستخدام <c>tolerance</c> الافتراضية. |
 | [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_33) | يحصل على نسخة تقريبية أو مكافئة غير منحنية من هذه الهندسة باستخدام <c>tolerance</c> المحددة. |
-| [touches(other)](#touches_other_34) | يحدد ما إذا كانت هذه الهندسة وهندسة محددة تلامسان. |
+| [touches(other)](#touches_other_34) | يحدد ما إذا كانت هذه الهندسة وهندسة محددة تلامس بعضها. |
 | [union(other)](#union_other_35) | يوحد هذه الهندسة وهندسة محددة. |
 | [union(other)](#union_other_36) | يوحد هذه الهندسة وهندسة محددة. |
 | [within(extent)](#within_extent_37) | يحدد ما إذا كانت هذه الهندسة داخل نطاق محدد. |
@@ -80,11 +80,11 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  as_binary() 
 ```
 
-يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف.
+يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف (Well-Known Binary).
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte | تمثيل Well-Known Binary لهذه الهندسة. |
 
@@ -96,17 +96,17 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  as_binary(variant) 
 ```
 
-يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف.
+يحوّل هذه الهندسة إلى تمثيلها الثنائي المعروف (Well-Known Binary).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | variant | [WkbVariant](/psd/python-net/aspose.gis.geometries/wkbvariant) | متغيّر Well-Known Binary للاستخدام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte | تمثيل Well-Known Binary لهذه الهندسة. |
 
@@ -122,13 +122,13 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى صورة الإخراج. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | عرض الخريطة. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | ارتفاع الخريطة. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | المُصيّر للاستخدام. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | مُرمّز للاستخدام في التصيير. إذا كان <see langword="null" />, يُستخدم المُرمّز الافتراضي. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | المُعالج للاستخدام. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | مُرمّز للاستخدام في التصيير. إذا كان <see langword=\"null\" />, يُستخدم المُرمّز الافتراضي. |
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_4}
 
@@ -141,13 +141,13 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | output_path | string | المسار إلى صورة الإخراج. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | عرض الخريطة. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | ارتفاع الخريطة. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | المُصيّر للاستخدام. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | مُرمّز للاستخدام في التصيير. إذا كان <see langword="null" />, يُستخدم المُرمّز الافتراضي. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | المُعالج للاستخدام. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | مُرمّز للاستخدام في التصيير. إذا كان <see langword=\"null\" />, يُستخدم المُرمّز الافتراضي. |
 
 ### Method: as_image(width, height, renderer, symbolizer) {#as_image_width_height_renderer_symbolizer_5}
 
@@ -160,16 +160,16 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | عرض الخريطة. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | ارتفاع الخريطة. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | المُصيّر للاستخدام. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | مُرمّز للاستخدام في التصيير. إذا كان <see langword="null" />, يُستخدم المُرمّز الافتراضي. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | المُعالج للاستخدام. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | مُرمّز للاستخدام في التصيير. إذا كان <see langword=\"null\" />, يُستخدم المُرمّز الافتراضي. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | _io.BufferedRandom | الصورة كتيار |
 
@@ -181,11 +181,11 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  as_text() 
 ```
 
-يحوّل هذه الهندسة إلى تمثيلها النصي المعروف.
+يحوّل هذه الهندسة إلى تمثيلها النصي المعروف (Well-Known Text).
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string | تمثيل Well-Known Text لهذه الهندسة. |
 
@@ -197,17 +197,17 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  as_text(variant) 
 ```
 
-يحوّل هذه الهندسة إلى تمثيلها النصي المعروف.
+يحوّل هذه الهندسة إلى تمثيلها النصي المعروف (Well-Known Text).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | متغيّر Well-Known Text للاستخدام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string | تمثيل Well-Known Text لهذه الهندسة. |
 
@@ -219,18 +219,18 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  as_text(variant, format) 
 ```
 
-يحوّل هذه الهندسة إلى تمثيلها النصي المعروف.
+يحوّل هذه الهندسة إلى تمثيلها النصي المعروف (Well-Known Text).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | متغيّر Well-Known Text للاستخدام. |
 | format | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | تنسيق الإحداثيات للتحويل إلى سلسلة. راجع [NumericFormat](/psd/python-net/aspose.gis/numericformat/) للحصول عليه. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string | تمثيل Well-Known Text لهذه الهندسة. |
 
@@ -246,9 +246,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Geometry](/psd/python-net/aspose.gis.geometries/geometry) | نسخة متماثلة من هذه الحالة |
+| [Geometry](/psd/python-net/aspose.gis.geometries/geometry) | النسخة المستنسخة من هذه الحالة |
 
 
 ### Method: covered_by(other) {#covered_by_other_10}
@@ -262,15 +262,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"مغطاة مكانيًا بواسطة\" هندسة أخرى. <see langword=\"false\" /> خلاف ذلك. |
+| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"مغطاة مكانيًا بواسطة\" هندسة أخرى. <see langword=\"false\" /> غير ذلك. |
 
 
 ### Method: covers(other) {#covers_other_11}
@@ -284,15 +284,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"تغطي مكانيًا\" هندسة أخرى. <see langword=\"false\" /> خلاف ذلك. |
+| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"تغطي مكانيًا\" هندسة أخرى. <see langword=\"false\" /> غير ذلك. |
 
 
 ### Method: crosses(other) {#crosses_other_12}
@@ -306,15 +306,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"تتقاطع مكانيًا\" مع هندسة أخرى. <see langword=\"false\" /> خلاف ذلك. |
+| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"تعبر مكانيًا\" هندسة أخرى. <see langword=\"false\" /> غير ذلك. |
 
 
 ### Method: difference(other) {#difference_other_13}
@@ -328,15 +328,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة للطرح. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل الفرق بين هذه الهندسة ومعامل. الهندسة الناتجة تحتوي على<br/>            مجموعة نقاط موجودة في هذه الهندسة ولكنها غير موجودة في المعامل. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل الفرق بين هذه الهندسة وحجة. الهندسة الناتجة تحتوي على<br/>            مجموعة نقاط موجودة في هذه الهندسة ولكن غير موجودة في الحجة. |
 
 
 ### Method: disjoint(other) {#disjoint_other_14}
@@ -350,15 +350,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كانت هذه الهندسة \"متباعدة مكانيًا\" عن هندسة أخرى. <see langword=\"false\" /> خلاف ذلك. |
+| bool | <see langword="true" /> إذا كانت هذه الهندسة متباعدة مكانيًا عن هندسة أخرى. <see langword="false" /> خلاف ذلك. |
 
 
 ### Method: get_area() {#get_area__15}
@@ -372,9 +372,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| double | مساحة هذه الهندسة.<br/>            مجموع مساحات عناصر هذه الهندسة إذا كانت هذه الهندسة [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
+| double | مساحة هذه الهندسة.<br/>            مجموع مساحات عناصر هذه الهندسة إذا كانت الهندسة عبارة عن [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
 
 
 ### Method: get_buffer(distance, quadrant_segments) {#get_buffer_distance_quadrant_segments_16}
@@ -384,20 +384,20 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  get_buffer(distance, quadrant_segments) 
 ```
 
-يحسب منطقة عازلة حول هذه الهندسة.
+يحسب منطقة العازلة حول هذه الهندسة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| distance | double | عرض منطقة التخزين المؤقت (بوحدات الإشارة المكانية). |
-| quadrant_segments | int | عدد المقاطع المستخدمة لتقريب انحناء 90 درجة.<br/>            كلما كان هذا العدد أكبر، كلما كان التقريب للمنحنيات أفضل.<br/>            القيمة الافتراضية هي 30. |
+| المسافة | double | عرض منطقة التخزين المؤقت (بوحدات الإشارة المكانية). |
+| quadrant_segments | int | عدد القطاعات المستخدمة لتقريب انحناء 90 درجة.<br/>            كلما كان هذا العدد أكبر، كان تقريب المنحنيات أفضل.<br/>            القيمة الافتراضية هي 30. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل جميع النقاط التي تقع ضمن مسافة محددة من<br/>            هذه الهندسة.<br/>            نوع النتيجة إما [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/)، [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) أو [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل جميع النقاط التي تقع ضمن مسافة محددة من<br/>            هذه الهندسة.<br/>            نوع النتيجة إما [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/)، أو [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) أو [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
 
 
 ### Method: get_centroid() {#get_centroid__17}
@@ -411,9 +411,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | مركز الثقل لهذه الهندسة. إذا كانت هذه الهندسة فارغة تُرجع نقطة فارغة.<br/>            مركز الثقل يساوي مركز الثقل لأعلى أبعاد الهندسات في هذه الهندسة<br/>            (مثلاً إذا كانت النقاط والخطوط موجودة في الهندسة، فإن الخطوط فقط تساهم في مركز الثقل). |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | مركز الثقل لهذه الهندسة. إذا كانت هذه الهندسة فارغة يتم إرجاع نقطة فارغة.<br/>            مركز الثقل يساوي مركز الثقل لأعلى أبعاد الهندسات في هذه الهندسة<br/>            (مثال: إذا كانت الهندسة تحتوي على نقاط وخطوط، فإن الخطوط فقط تساهم في مركز الثقل). |
 
 
 ### Method: get_convex_hull() {#get_convex_hull__18}
@@ -427,9 +427,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل الغلاف المحدب لهذه الهندسة.<br/>            إذا لم تحتوي هذه الهندسة على نقاط فإن النتيجة هي [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            إذا كان لهذه الهندسة نقطة واحدة فقط فإن النتيجة هي تلك النقطة.<br/>            إذا كان لهذه الهندسة نقطتين فقط فإن النتيجة هي [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) مع النقاط.<br/>            إذا كان لهذه الهندسة ثلاث نقاط أو أكثر فإن النتيجة هي [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) الذي يمثل غلافًا محدبًا<br/>            حول جميع نقاط الهندسات. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل الغلاف المحدب لهذه الهندسة.<br/>            إذا لم تحتوي هذه الهندسة على نقاط فإن النتيجة هي [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            إذا كانت هذه الهندسة تحتوي على نقطة واحدة فقط فإن النتيجة هي تلك النقطة.<br/>            إذا كانت هذه الهندسة تحتوي على نقطتين فقط فإن النتيجة هي [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) مع النقطتين.<br/>            إذا كانت هذه الهندسة تحتوي على ثلاث نقاط أو أكثر فإن النتيجة هي [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) الذي يمثل غلافًا محدبًا حول جميع نقاط الهندسات. |
 
 
 ### Method: get_distance_to(other) {#get_distance_to_other_19}
@@ -443,15 +443,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة لإيجاد المسافة إليها. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| double | إذا لم تكن كلتا الأشكال الهندسية غير [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - تكون المسافة بين أقرب نقطتين من الأشكال.<br/>            إذا كان هناك شكل هندسي واحد على الأقل فارغًا يتم إرجاع -1. |
+| double | إذا لم تكن كلتا الشكلين غير [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - تكون المسافة بين أقرب نقطتين من الشكلين.<br/>            إذا كان أحد الشكلين على الأقل فارغًا يتم إرجاع -1. |
 
 
 ### Method: get_extent() {#get_extent__20}
@@ -465,9 +465,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | امتداد حدودي لهذه الهندسة. |
+| [Extent](/psd/python-net/aspose.gis/extent) | نطاق حدودي لهذه الهندسة. |
 
 
 ### Method: get_length() {#get_length__21}
@@ -481,9 +481,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| double | طول هذه الهندسة.<br/>            المحيط إذا كانت هذه [Polygon](/psd/python-net/aspose.gis.geometries/polygon/).<br/>            مجموع أطوال عناصر هذه الهندسة إذا كانت هذه الهندسة [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
+| double | طول هذه الهندسة.<br/>            المحيط إذا كانت هذه الهندسة [Polygon](/psd/python-net/aspose.gis.geometries/polygon/).<br/>            مجموع أطوال عناصر هذه الهندسة إذا كانت الهندسة عبارة عن [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/). |
 
 
 ### Method: intersection(other) {#intersection_other_22}
@@ -497,15 +497,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة لحساب التقاطع معها. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل تقاطع هذه الهندسة ومعامل. الهندسة الناتجة تحتوي على<br/>            مجموعة نقاط موجودة في كل من هذه الهندسة والمعامل. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة تمثل تقاطع هذه الهندسة مع حجة. الهندسة الناتجة تحتوي على<br/>            مجموعة نقاط موجودة في كل من هذه الهندسة والحجة. |
 
 
 ### Method: intersects(extent) {#intersects_extent_23}
@@ -519,15 +519,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | الامتداد. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | النطاق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي يتقاطع مع النطاق؛ <see langword=\"false\" /> وإلا. |
+| bool | <see langword="true" /> إذا كانت هذه الهندسة تتقاطع مع النطاق؛ <see langword="false" /> خلاف ذلك. |
 
 
 ### Method: intersects(other) {#intersects_other_24}
@@ -541,15 +541,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"spatially intersects\" شكلًا هندسيًا آخر. <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل \"يتقاطع مكانيًا\" مع شكل آخر. <see langword=\"false\" /> وإلا. |
 
 
 ### Method: overlaps(other) {#overlaps_other_25}
@@ -563,15 +563,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"spatially overlaps\" شكلًا هندسيًا آخر. <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل \"يتداخل مكانيًا\" مع شكل آخر. <see langword=\"false\" /> وإلا. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_26}
@@ -581,18 +581,18 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  relate(other, intersection_pattern_matrix) 
 ```
 
-يحدد ما إذا كانت مصفوفة تقاطع DE-9IM لهذه الهندسة وهندسة محددة تطابق النمط المقدم.
+يحدد ما إذا كانت مصفوفة التقاطع DE-9IM لهذه الهندسة وهندسة محددة تتطابق مع النمط المقدم.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
-| intersection_pattern_matrix | string | نمط للمطابقة معه.<br/> يجب أن تكون هذه سلسلة بطول يساوي 9.<br/> كل حرف من السلسلة يمثل البعد المتوقع للتقاطع:<br/> <ul><br/> <li>الحرف 0 - بين داخل الأشكال الهندسية.</li><br/> <li>الحرف 1 - بين داخل هذا الشكل الهندسي وحدود شكل هندسي آخر.</li><br/> <li>الحرف 2 - بين داخل هذا الشكل الهندسي وخارج شكل هندسي آخر.</li><br/> <li>الحرف 3 - بين حدود هذا الشكل الهندسي وداخل شكل هندسي آخر.</li><br/> <li>الحرف 4 - بين حدود الأشكال الهندسية.</li><br/> <li>الحرف 5 - بين حدود هذا الشكل الهندسي وخارج شكل هندسي آخر.</li><br/> <li>الحرف 6 - بين خارج هذا الشكل الهندسي وداخل شكل هندسي آخر.</li><br/> <li>الحرف 7 - بين خارج هذا الشكل الهندسي وحدود شكل هندسي آخر.</li><br/> <li>الحرف 8 - بين خارج الأشكال الهندسية.</li><br/> </ul><br/> القيم الممكنة لكل حرف هي:<br/> <ul><br/> <li>* - أي قيمة؛</li><br/> <li>F - لا تقاطع؛</li><br/> <li>T - أي تقاطع؛</li><br/> <li>0 - تقاطع نقطة (مثال: نقطة مشتركة);</li><br/> <li>1 - تقاطع خط (مثال: جزء خط مشترك);</li><br/> <li>2 - تقاطع مساحة (مثال: جزء مشترك من مضلع);</li><br/> </ul><br/> على سبيل المثال، نمط التقاطع \"F0*******\" يعني أنه لا يجب أن يكون هناك تقاطع بين داخل الأشكال الهندسية<br/> ويجب أن يكون تقاطع حدود الأشكال الهندسية نقطة.<br/> راجع مواصفة OpenGIS Simple Features لمزيد من التفاصيل حول نمط مصفوفة التقاطع. |
+| intersection_pattern_matrix | string | نمط للمطابقة معه.<br/>            يجب أن تكون هذه سلسلة بطول يساوي 9.<br/>            كل حرف من السلسلة يمثل البُعد المتوقع للتقاطع:<br/>            <ul><br/>            <li>الحرف 0 - بين داخل الأشكال.</li><br/>            <li>الحرف 1 - بين داخل هذا الشكل وحدود شكل آخر.</li><br/>            <li>الحرف 2 - بين داخل هذا الشكل وخارج شكل آخر.</li><br/>            <li>الحرف 3 - بين حدود هذا الشكل وداخل شكل آخر.</li><br/>            <li>الحرف 4 - بين حدود الأشكال.</li><br/>            <li>الحرف 5 - بين حدود هذا الشكل وخارج شكل آخر.</li><br/>            <li>الحرف 6 - بين خارج هذا الشكل وداخل شكل آخر.</li><br/>            <li>الحرف 7 - بين خارج هذا الشكل وحدود شكل آخر.</li><br/>            <li>الحرف 8 - بين خارج الأشكال.</li><br/>            </ul><br/>            القيم الممكنة لكل حرف هي:<br/>            <ul><br/>            <li>* - أي قيمة؛</li><br/>            <li>F - لا تقاطع؛</li><br/>            <li>T - أي تقاطع؛</li><br/>            <li>0 - تقاطع نقطة (مثال: نقطة مشتركة)؛</li><br/>            <li>1 - تقاطع خط (مثال: مقطع خط مشترك)؛</li><br/>            <li>2 - تقاطع مساحة (مثال: جزء مشترك من مضلع)؛</li><br/>            </ul><br/>            على سبيل المثال، نمط التقاطع \"F0*******\" يعني أنه لا يجب أن يكون هناك تقاطع بين داخل الأشكال<br/>            ويجب أن يكون تقاطع حدود الأشكال نقطة.<br/>            راجع مواصفة OpenGIS Simple Features لمزيد من التفاصيل حول نمط مصفوفة التقاطع. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | <see langword=\"true\" /> إذا كانت مصفوفة التقاطع هذه تطابق النمط؛ <see langword=\"false\" /> وإلا. |
 
@@ -608,9 +608,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي لا يحتوي على أشكال مضلع. يتم تطبيق التحويلات التالية:<br/> <ul><br/> <li> يتم تحويل [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s إلى خطية<br/> (تحويل إلى [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/> <li> يتم دمج [GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s في [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/> </ul> |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل لا يحتوي على أشكال مضلع. يتم تطبيق التحويلات التالية:<br/>            <ul><br/>            <li> يتم تحويل [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s إلى خطية<br/>            (تحويل إلى [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s)</li><br/>            <li> يتم دمج [GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s في [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s</li><br/>            </ul> |
 
 
 ### Method: spatially_contains(other) {#spatially_contains_other_28}
@@ -624,15 +624,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"spatially contains\" شكلًا هندسيًا آخر. <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل \"يحتوي مكانيًا\" على شكل آخر. <see langword=\"false\" /> وإلا. |
 
 
 ### Method: spatially_equals(other) {#spatially_equals_other_29}
@@ -642,19 +642,19 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  spatially_equals(other) 
 ```
 
-يحدد ما إذا كانت هذه الهندسة مساوية مكانيًا لهندسة محددة.
+يحدد ما إذا كانت هذه الهندسة مكانيًا مساوية لهندسة محددة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"spatially equals\" إلى الشكل الهندسي المحدد. <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل \"يساوي مكانيًا\" الشكل المحدد. <see langword=\"false\" /> وإلا. |
 
 
 ### Method: sym_difference(other) {#sym_difference_other_30}
@@ -668,15 +668,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي لحساب الفرق المتناظر معه. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل لحساب الفرق المتناظر معه. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي يمثل الفرق المتناظر بين هذا الشكل الهندسي ومعطى. يحتوي الشكل الهندسي الناتج على<br/> مجموعة نقاط موجودة في أحد الشكلين الهندسيين ولكن ليست موجودة في كليهما. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل يمثل الفرق المتناظر بين هذا الشكل ومعطى. يحتوي الشكل الناتج على<br/>            مجموعة نقاط موجودة في أحد الشكلين ولكن ليست موجودة في كليهما. |
 
 
 ### Method: to_editable() {#to_editable__31}
@@ -690,9 +690,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Curve](/psd/python-net/aspose.gis.geometries/curve) | نسخة قابلة للتحرير من هذا الشكل الهندسي. |
+| [Curve](/psd/python-net/aspose.gis.geometries/curve) | نسخة قابلة للتحرير من هذا الشكل. |
 
 
 ### Method: to_linear_geometry() {#to_linear_geometry__32}
@@ -706,9 +706,9 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | ‏[ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) التي تقرب أو تعادل هذا المنحنى.<br/> هذا هو ما يعادل <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) مع<br/> <c>tolerance</c> افتراضي. قيمة <c>tolerance</c> الافتراضية تعتمد على [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) لهذه الهندسة:<br/> <ul><br/> <li> بالنسبة لنظام الإحداثيات المسقط، يكون التسامح 0.001 متر (بوحدات نظام الإحداثيات) </li><br/> <li> بالنسبة لنظام الإحداثيات الجغرافي، يكون التسامح <c>1e-5</c> درجة (بوحدات نظام الإحداثيات) </li><br/> <li> بالنسبة لنظام إحداثيات غير معروف، يكون التسامح <c>1e-5</c> </li><br/> </ul><br/> لمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفة <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) المواصفة. |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | ‏[ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) التي تقرب أو تعادل هذا المنحنى.<br/>            هذا هو ما يعادل <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float) مع<br/>            <c>tolerance</c> الافتراضية. قيمة <c>tolerance</c> الافتراضية تعتمد على [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) لهذه الهندسة:<br/>            <ul><br/>            <li> بالنسبة لنظام الإحداثيات المسقطة (SRS) يكون التسامح 0.001 متر (بوحدات SRS) </li><br/>            <li> بالنسبة لنظام الإحداثيات الجغرافي (SRS) يكون التسامح <c>1e-5</c> درجة (بوحدات SRS) </li><br/>            <li> بالنسبة لنظام إحداثيات غير معروف يكون التسامح <c>1e-5</c> </li><br/>            </ul><br/>            لمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات <DOM Element: class at 0x2a1791540d0>.ICurve.to_linear_geometry()(float). |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_33}
@@ -722,15 +722,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| التحمل | double | ‏<c>tolerance</c> المراد استخدامها. يضمن أن تكون النتيجة أقل من <c>tolerance</c> بعيدًا عن الشكل الهندسي المنحني، ما لم يتجاوز عدد النقاط اللازمة لتقويم الشكل الهندسي الحد الأقصى لكل ربع،<br/> وهو حاليًا يساوي 10000 نقطة. |
+| التسامح | double | قيمة <c>tolerance</c> المستخدمة. النتيجة مضمونة أن تكون أقل من <c>tolerance</c> بعيدًا عن الشكل الهندسي المنحني، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الشكل الحد الأقصى لكل ربع،<br/>            وهو حاليًا يساوي 10000 نقطة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | ‏‏ [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) التي تقرب أو تعادل هذا المنحنى:<br/>             <ul><br/>             إذا كان هذا الكائن هو [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) نفسه فإن النتيجة تعادل هذا الكائن<br/>             إذا كان هذا الكائن هو [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) فإن النتيجة هي السلسلة الدائرية المخطَّطة بالتحمل المحدد <paramref name="tolerance" /><br/>             إذا كان هذا الكائن هو [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) - يتم تخطيط جميع المنحنيات منه ثم دمجها في [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
+| [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring) | ‏[ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) التي تقرب أو تعادل هذا المنحنى:<br/>             <ul><br/>             إذا كان هذا الكائن هو نفسه [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) فإن النتيجة تعادل هذا الكائن<br/>             إذا كان هذا الكائن هو [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) فإن النتيجة هي السلسلة الدائرية التي تم تحويلها إلى خطية باستخدام <paramref name="tolerance" /> المحددة<br/>             إذا كان هذا الكائن هو [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) - يتم تحويل جميع المنحنيات منه إلى خطية ثم ربطها في [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/)<br/>            </ul> |
 
 
 ### Method: touches(other) {#touches_other_34}
@@ -740,19 +740,19 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
  touches(other) 
 ```
 
-يحدد ما إذا كانت هذه الهندسة وهندسة محددة تلامسان.
+يحدد ما إذا كانت هذه الهندسة وهندسة محددة تلامس بعضها.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"spatially touches\" شكلًا هندسيًا آخر. <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"يتلامس مكانيًا\" مع شكل هندسي آخر. <see langword=\"false\" /> خلاف ذلك. |
 
 
 ### Method: union(other) {#union_other_35}
@@ -766,15 +766,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي للاتحاد معه. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي يمثل اتحاد هذا الشكل الهندسي ومعطى. يحتوي الشكل الهندسي الناتج على<br/> مجموعة نقاط موجودة في هذا الشكل الهندسي أو في المعطى. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي يمثل اتحاد هذا الشكل الهندسي مع وسيط. الشكل الهندسي الناتج يحتوي على<br/>            مجموعة نقاط موجودة في هذا الشكل الهندسي أو في الوسيط. |
 
 
 ### Method: union(other) {#union_other_36}
@@ -788,15 +788,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry[]](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي للاتحاد معه. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي يمثل اتحاد هذا الشكل الهندسي ومعطى. يحتوي الشكل الهندسي الناتج على<br/> مجموعة نقاط موجودة في هذا الشكل الهندسي أو في المعطى. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | شكل هندسي يمثل اتحاد هذا الشكل الهندسي مع وسيط. الشكل الهندسي الناتج يحتوي على<br/>            مجموعة نقاط موجودة في هذا الشكل الهندسي أو في الوسيط. |
 
 
 ### Method: within(extent) {#within_extent_37}
@@ -810,15 +810,15 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | الامتداد. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | النطاق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي داخل النطاق؛ <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي داخل الامتداد؛ <see langword=\"false\" /> خلاف ذلك. |
 
 
 ### Method: within(other) {#within_other_38}
@@ -832,14 +832,14 @@ url: /ar/python-net/aspose.gis.geometries/icurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | هندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"spatially within\" شكلًا هندسيًا آخر. <see langword=\"false\" /> وإلا. |
+| bool | <see langword=\"true\" /> إذا كان هذا الشكل الهندسي \"داخل مكانيًا\" شكل هندسي آخر. <see langword=\"false\" /> خلاف ذلك. |
 
 

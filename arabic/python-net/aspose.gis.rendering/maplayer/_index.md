@@ -1,5 +1,5 @@
 ---
-title: "فئة MapLayer"
+title: "MapLayer فئة"
 type: docs
 weight: 110
 url: /ar/python-net/aspose.gis.rendering/maplayer/
@@ -16,6 +16,6 @@ url: /ar/python-net/aspose.gis.rendering/maplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| opacity | double | قراءة/كتابة | شفافية الطبقة. |
+| opacity | double | r/w | شفافية الطبقة. |
 
 

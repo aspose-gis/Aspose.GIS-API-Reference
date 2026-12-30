@@ -5,7 +5,7 @@ weight: 410
 url: /ar/python-net/aspose.gis.rendering/capstyle/
 ---
 
-يحدد كيفية عرض الخطوط عند نهاياتها.
+‏يحدد كيفية عرض الخطوط عند نهاياتها.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 

@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktTokenizer(text)](#WktTokenizer_text_1) | ينشئ مثيلاً جديداً لفئة WktTokenizer |
+| [WktTokenizer(text)](#WktTokenizer_text_1) | ينشئ مثيلاً جديداً من فئة WktTokenizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -34,11 +34,11 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
  WktTokenizer(text) 
 ```
 
-ينشئ مثيلاً جديداً لفئة WktTokenizer
+ينشئ مثيلاً جديداً من فئة WktTokenizer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 

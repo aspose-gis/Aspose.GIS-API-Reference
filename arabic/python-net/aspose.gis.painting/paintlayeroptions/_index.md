@@ -1,5 +1,5 @@
 ---
-title: "PaintLayerOptions فئة"
+title: "فئة PaintLayerOptions"
 type: docs
 weight: 50
 url: /ar/python-net/aspose.gis.painting/paintlayeroptions/
@@ -42,7 +42,7 @@ url: /ar/python-net/aspose.gis.painting/paintlayeroptions/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) |  |
 
@@ -58,7 +58,7 @@ url: /ar/python-net/aspose.gis.painting/paintlayeroptions/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) |  |
 
@@ -74,13 +74,13 @@ url: /ar/python-net/aspose.gis.painting/paintlayeroptions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -96,13 +96,13 @@ url: /ar/python-net/aspose.gis.painting/paintlayeroptions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | new_opacity | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) |  |
 
@@ -118,14 +118,14 @@ url: /ar/python-net/aspose.gis.painting/paintlayeroptions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | new_scale_x | double |  |
 | new_scale_y | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) |  |
 

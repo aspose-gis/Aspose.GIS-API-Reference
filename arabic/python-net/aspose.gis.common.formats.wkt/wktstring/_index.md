@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktstring/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktString(value)](#WktString_value_1) | ينشئ مثيلاً جديداً لفئة WktString |
+| [WktString(value)](#WktString_value_1) | ينشئ مثيلاً جديداً من فئة WktString |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,11 +39,11 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktstring/
  WktString(value) 
 ```
 
-ينشئ مثيلاً جديداً لفئة WktString
+ينشئ مثيلاً جديداً من فئة WktString
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | string |  |
 
@@ -58,13 +58,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktstring/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | wkt | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -80,7 +80,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktstring/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -96,7 +96,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktstring/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

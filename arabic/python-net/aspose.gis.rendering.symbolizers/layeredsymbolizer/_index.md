@@ -18,17 +18,17 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LayeredSymbolizer()](#LayeredSymbolizer__1) | ينشئ مثلاً جديداً. |
-| [LayeredSymbolizer(rendering_order)](#LayeredSymbolizer_rendering_order_2) | ينشئ مثلاً جديداً. |
+| [LayeredSymbolizer()](#LayeredSymbolizer__1) | إنشاء نسخة جديدة. |
+| [LayeredSymbolizer(rendering_order)](#LayeredSymbolizer_rendering_order_2) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | يقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء ويتخطى فعليًا رسم الهندسة التي يُطبق عليها. |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | يحدد ترتيب العرض.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض جميع الرموز للميزة، ثم الانتقال إلى الميزة التالية. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض جميع الميزات باستخدام الرمز، ثم الانتقال إلى الرمز التالي. </li><br/>            </ul> |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | تقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء وتتفادى فعلياً رسم الهندسة التي تُطبق عليها. |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | يحدد ترتيب العرض.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض جميع المُرمّزات للعنصر، ثم المتابعة إلى العنصر التالي. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض جميع العناصر باستخدام المُرمّز، ثم المتابعة إلى المُرمّز التالي. </li><br/>            </ul> |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add(symbolizer)](#add_symbolizer_1) | يضيف الرمز المحدد. |
+| [add(symbolizer)](#add_symbolizer_1) | يضيف المُرمّز المحدد. |
 
 
 ### Constructor: LayeredSymbolizer() {#LayeredSymbolizer__1}
@@ -38,7 +38,7 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
  LayeredSymbolizer() 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 ### Constructor: LayeredSymbolizer(rendering_order) {#LayeredSymbolizer_rendering_order_2}
 
@@ -47,13 +47,13 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
  LayeredSymbolizer(rendering_order) 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | يحدد ترتيب العرض.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض الميزة مع جميع الرموز، ثم الانتقال إلى الميزة التالية. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض جميع الميزات باستخدام رمز واحد، ثم المتابعة برسم الميزات إلى الرمز التالي. </li><br/>            </ul> |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | يحدد ترتيب العرض.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض العنصر بجميع المُرمّزات، ثم المتابعة إلى العنصر التالي. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            عرض جميع العناصر باستخدام مُرمّز، ثم المتابعة برسم العناصر إلى المُرمّز التالي. </li><br/>            </ul> |
 
 ### Method: add(symbolizer) {#add_symbolizer_1}
 
@@ -62,11 +62,11 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
  add(symbolizer) 
 ```
 
-يضيف الرمز المحدد.
+يضيف المُرمّز المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | الرمز المراد إضافته. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | المُرمّز للإضافة. |
 

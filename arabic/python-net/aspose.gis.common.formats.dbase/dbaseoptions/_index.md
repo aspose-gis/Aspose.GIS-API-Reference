@@ -1,5 +1,5 @@
 ---
-title: "DBaseOptions فئة"
+title: "الفئة DBaseOptions"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [DBaseOptions()](#DBaseOptions__1) | ينشئ مثيلاً جديدًا من فئة DBaseOptions |
+| [DBaseOptions()](#DBaseOptions__1) | ينشئ مثلاً جديداً من الفئة DBaseOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| is_trim_long_data | bool | قراءة/كتابة |  |
-| write_code_page_file | bool | قراءة/كتابة |  |
+| is_trim_long_data | bool | r/w |  |
+| write_code_page_file | bool | r/w |  |
 
 
 ### Constructor: DBaseOptions() {#DBaseOptions__1}
@@ -31,5 +31,5 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
  DBaseOptions() 
 ```
 
-ينشئ مثيلاً جديدًا من فئة DBaseOptions
+ينشئ مثلاً جديداً من الفئة DBaseOptions
 

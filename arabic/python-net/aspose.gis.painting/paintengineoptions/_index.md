@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineOptions فئة"
+title: "فئة PaintEngineOptions"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.painting/paintengineoptions/
@@ -16,14 +16,14 @@ url: /ar/python-net/aspose.gis.painting/paintengineoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PaintEngineOptions()](#PaintEngineOptions__1) | تهيئة نسخة جديدة من فئة PaintEngineOptions |
+| [PaintEngineOptions()](#PaintEngineOptions__1) | يُنشئ مثلاً جديداً من فئة PaintEngineOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | قراءة/كتابة |  |
-| الارتفاع | int | قراءة/كتابة |  |
-| الدقة | int | قراءة/كتابة |  |
-| width | int | قراءة/كتابة |  |
+| background_color | System.Drawing.Color | r/w |  |
+| الارتفاع | int | r/w |  |
+| الدقة | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.painting/paintengineoptions/
  PaintEngineOptions() 
 ```
 
-تهيئة نسخة جديدة من فئة PaintEngineOptions
+يُنشئ مثلاً جديداً من فئة PaintEngineOptions
 
 ### Method: clone() {#clone__1}
 
@@ -50,7 +50,7 @@ url: /ar/python-net/aspose.gis.painting/paintengineoptions/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions) |  |
 

@@ -1,5 +1,5 @@
 ---
-title: "GeographicDatumEntry فئة"
+title: "فئة GeographicDatumEntry"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.epsg/geographicdatumentry/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.epsg/geographicdatumentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeographicDatumEntry()](#GeographicDatumEntry__1) | يُنشئ مثلاً جديداً من الفئة GeographicDatumEntry |
+| [GeographicDatumEntry()](#GeographicDatumEntry__1) | إنشاء نسخة جديدة من الفئة GeographicDatumEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.epsg/geographicdatumentry/
  GeographicDatumEntry() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة GeographicDatumEntry
+إنشاء نسخة جديدة من الفئة GeographicDatumEntry
 
 ### Method: create(name, ellipsoid_code, prime_meridian_code)  [static] {#create_name_ellipsoid_code_prime_meridian_code_1}
 
@@ -49,7 +49,7 @@ url: /ar/python-net/aspose.gis.epsg/geographicdatumentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | ellipsoid_code | int |  |
@@ -57,7 +57,7 @@ url: /ar/python-net/aspose.gis.epsg/geographicdatumentry/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [GeographicDatumEntry](/psd/python-net/aspose.gis.epsg/geographicdatumentry) |  |
 

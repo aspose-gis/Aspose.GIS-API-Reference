@@ -1,5 +1,5 @@
 ---
-title: "GeometryGenerator فئة"
+title: "فئة GeometryGenerator"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
@@ -18,12 +18,12 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeometryGenerator()](#GeometryGenerator__1) | يقوم بإنشاء نسخة جديدة من الفئة GeometryGenerator |
+| [GeometryGenerator()](#GeometryGenerator__1) | يُنشئ مثلاً جديداً من فئة GeometryGenerator |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | يقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء ويتخطى فعليًا رسم الهندسة التي يُطبق عليها. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد مُرمّزًا لتطبيقه على الهندسة المعدلة.<br/>            الافتراضي هو <see langword=\"NullVectorSymbolizer\" />. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | تقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء وتتفادى فعلياً رسم الهندسة التي تُطبق عليها. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد symbolizer لتطبيقه على الهندسة المعدلة.<br/>            الافتراضي هو <see langword="NullVectorSymbolizer" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}
@@ -33,5 +33,5 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
  GeometryGenerator() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة GeometryGenerator
+يُنشئ مثلاً جديداً من فئة GeometryGenerator
 

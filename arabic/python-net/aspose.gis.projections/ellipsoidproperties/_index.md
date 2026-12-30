@@ -1,5 +1,5 @@
 ---
-title: "EllipsoidProperties فئة"
+title: "EllipsoidProperties الفئة"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.projections/ellipsoidproperties/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.projections/ellipsoidproperties/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | يقوم بإنشاء نسخة جديدة من الفئة EllipsoidProperties |
+| [EllipsoidProperties(semi_major_axis, inverse_flattening)](#EllipsoidProperties_semi_major_axis_inverse_flattening_1) | يُنشئ مثيلًا جديدًا من الفئة EllipsoidProperties |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.projections/ellipsoidproperties/
  EllipsoidProperties(semi_major_axis, inverse_flattening) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة EllipsoidProperties
+يُنشئ مثيلًا جديدًا من الفئة EllipsoidProperties
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | semi_major_axis | double |  |
 | inverse_flattening | double |  |

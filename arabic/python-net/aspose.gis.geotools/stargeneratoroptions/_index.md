@@ -16,19 +16,19 @@ url: /ar/python-net/aspose.gis.geotools/stargeneratoroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [StarGeneratorOptions()](#StarGeneratorOptions__1) | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
+| [StarGeneratorOptions()](#StarGeneratorOptions__1) | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| العدد | int | قراءة/كتابة | عدد المضلعات لإنشائها. |
-| maximum_star_vertex | int | قراءة/كتابة | أقصى رأس خارجي للجانب المُولد. |
-| minimum_star_vertex | int | قراءة/كتابة | أدنى رأس خارجي للجانب المُولد. |
+| العدد | int | r/w | عدد المضلعات لإنشائها. |
+| maximum_star_vertex | int | r/w | أقصى رأس خارجي للجانب المُولد. |
+| minimum_star_vertex | int | r/w | أدنى رأس خارجي للجانب المُولد. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | وضع التوضع في الخلايا المُولدة. |
-| seed | int | قراءة/كتابة | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| seed | int | r/w | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية شبه العشوائية. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | استنساخ الكائن إلى كائن آخر. |
+| [clone()](#clone__1) | استنساخ الكائن إلى آخر. |
 
 
 ### Constructor: StarGeneratorOptions() {#StarGeneratorOptions__1}
@@ -38,7 +38,7 @@ url: /ar/python-net/aspose.gis.geotools/stargeneratoroptions/
  StarGeneratorOptions() 
 ```
 
-إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
+إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
 
 ### Method: clone() {#clone__1}
 
@@ -47,11 +47,11 @@ url: /ar/python-net/aspose.gis.geotools/stargeneratoroptions/
  clone() 
 ```
 
-استنساخ الكائن إلى كائن آخر.
+استنساخ الكائن إلى آخر.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | استنساخ الكائن إلى آخر [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 

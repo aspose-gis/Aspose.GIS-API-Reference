@@ -1,5 +1,5 @@
 ---
-title: "فئة الخط"
+title: "فئة Line"
 type: docs
 weight: 50
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
@@ -18,13 +18,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Line()](#Line__1) | يُنشئ مثلاً جديداً لفئة الخط |
+| [Line()](#Line__1) | يُنشئ مثلاً جديدًا من الفئة Line |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| pen | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | قراءة/كتابة |  |
+| قلم | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 ## **Methods**
 | **Name** | **Description** |
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
  Line() 
 ```
 
-يُنشئ مثلاً جديداً لفئة الخط
+يُنشئ مثلاً جديدًا من الفئة Line
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -52,7 +52,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

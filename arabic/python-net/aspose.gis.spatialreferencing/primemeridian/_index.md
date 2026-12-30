@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.spatialreferencing/primemeridian/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PrimeMeridian(name, longitude, identifier)](#PrimeMeridian_name_longitude_identifier_1) | ينشئ مثلاً جديداً. |
+| [PrimeMeridian(name, longitude, identifier)](#PrimeMeridian_name_longitude_identifier_1) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | إذا كان معرف هذا الكائن هو معرف EPSG - يتم إرجاع رمزه. وإلا - يتم إرجاع -1. |
+| epsg_code | int | r | إذا كان معرف هذا الكائن هو معرف EPSG - أرجع رمزه. وإلا - أرجع -1. |
 | greenwich [static] | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | خط غرينتش. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | معرف هذا الكائن القابل للتعريف. |
-| خط الطول | double | r | المسافة من خط غرينتش إلى خط الزوال الأساسي بالدرجات. |
+| خط الطول | double | r | المسافة من خط غرينتش إلى خط الزوال الرئيسي بالدرجات. |
 | الاسم | string | r | اسم هذا الكائن. |
 
 
@@ -36,13 +36,13 @@ url: /ar/python-net/aspose.gis.spatialreferencing/primemeridian/
  PrimeMeridian(name, longitude, identifier) 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | اسم هذا خط الزوال الأساسي. |
-| خط الطول | double | خط الطول لخط الزوال الأساسي بالنسبة إلى غرينتش بالدرجات. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | معرف خط الزوال الأساسي. |
+| الاسم | string | اسم هذا خط الزوال الرئيسي. |
+| خط الطول | double | خط الطول لخط الزوال الرئيسي بالنسبة إلى غرينتش بالدرجات. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | معرف خط الزوال الرئيسي. |
 

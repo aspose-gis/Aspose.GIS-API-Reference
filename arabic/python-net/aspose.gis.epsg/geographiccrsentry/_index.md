@@ -1,5 +1,5 @@
 ---
-title: "GeographicCrsEntry فئة"
+title: "فئة GeographicCrsEntry"
 type: docs
 weight: 50
 url: /ar/python-net/aspose.gis.epsg/geographiccrsentry/
@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.epsg/geographiccrsentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeographicCrsEntry()](#GeographicCrsEntry__1) | يُنشئ مثلاً جديداً من الفئة GeographicCrsEntry |
+| [GeographicCrsEntry()](#GeographicCrsEntry__1) | إنشاء نسخة جديدة من الفئة GeographicCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
-| مهمل | bool | r |  |
+| متقادم | bool | r |  |
 | الاسم | string | r |  |
 | three_dimensional | bool | r |  |
 | to_wgs_84_entry_index | int | r |  |
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.epsg/geographiccrsentry/
  GeographicCrsEntry() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة GeographicCrsEntry
+إنشاء نسخة جديدة من الفئة GeographicCrsEntry
 
 ### Method: create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)  [static] {#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1}
 
@@ -52,18 +52,18 @@ url: /ar/python-net/aspose.gis.epsg/geographiccrsentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | to_wgs_84_entry_index | int |  |
 | datum_code | int |  |
 | unit_code | int |  |
 | three_dimensional | bool |  |
-| مهمل | bool |  |
+| متقادم | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [GeographicCrsEntry](/psd/python-net/aspose.gis.epsg/geographiccrsentry) |  |
 

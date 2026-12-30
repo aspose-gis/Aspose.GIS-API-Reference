@@ -16,10 +16,10 @@ url: /ar/python-net/aspose.gis/geoconvert/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | يعيد الموضع المحسوب كسلسلة في الصيغة المحددة. |
-| [as_point_text(point, format)](#as_point_text_point_format_2) | يعيد الموضع المحسوب كسلسلة في الصيغة المحددة. |
-| [parse_point_text(text)](#parse_point_text_text_3) | يقوم بتحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint. |
-| [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | يقوم بتحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint. قيمة الإرجاع تشير إلى ما إذا كان التحويل قد نجح أو فشل. |
+| [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | إرجاع الموضع المحسوب كسلسلة نصية بالتنسيق المحدد. |
+| [as_point_text(point, format)](#as_point_text_point_format_2) | إرجاع الموضع المحسوب كسلسلة نصية بالتنسيق المحدد. |
+| [parse_point_text(text)](#parse_point_text_text_3) | تحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint. |
+| [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | تحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint. قيمة الإرجاع تشير إلى ما إذا كان التحويل ناجحًا أم فشل. |
 
 
 ### Method: as_point_text(latitude, longitude, format)  [static] {#as_point_text_latitude_longitude_format_1}
@@ -29,21 +29,21 @@ url: /ar/python-net/aspose.gis/geoconvert/
  as_point_text(latitude, longitude, format) 
 ```
 
-يعيد الموضع المحسوب كسلسلة في الصيغة المحددة.
+إرجاع الموضع المحسوب كسلسلة نصية بالتنسيق المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | خط العرض | double | خط عرض الموضع. |
 | خط الطول | double | خط طول الموضع. |
-| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | صيغة النتيجة. |
+| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | تنسيق النتيجة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| string | الموضع كسلسلة. |
+| string | الموضع كسلسلة نصية. |
 
 
 ### Method: as_point_text(point, format)  [static] {#as_point_text_point_format_2}
@@ -53,20 +53,20 @@ url: /ar/python-net/aspose.gis/geoconvert/
  as_point_text(point, format) 
 ```
 
-يعيد الموضع المحسوب كسلسلة في الصيغة المحددة.
+إرجاع الموضع المحسوب كسلسلة نصية بالتنسيق المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | كائن IPoint. |
-| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | صيغة النتيجة. |
+| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | تنسيق النتيجة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| string | الموضع كسلسلة. |
+| string | الموضع كسلسلة نصية. |
 
 
 ### Method: parse_point_text(text)  [static] {#parse_point_text_text_3}
@@ -76,19 +76,19 @@ url: /ar/python-net/aspose.gis/geoconvert/
  parse_point_text(text) 
 ```
 
-يقوم بتحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint.
+تحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| text | string | سلسلة تحتوي على إحداثيات للتحويل.<br/>            يجب أن تحتوي السلسلة على كل من إحداثي خط العرض وخط الطول.<br/>            يجب أن تكون الإحداثيات مفصولة بمسافة، أو بفاصلة أو بفاصلة منقوطة. |
+| text | string | سلسلة تحتوي على إحداثيات للتحويل.<br/>            يجب أن تحتوي السلسلة على كل من خط العرض وخط الطول.<br/>            يجب فصل الإحداثيات بمسافة، أو بفاصلة أو بفاصلة منقوطة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | كائن IPoint مع إحداثيات مكافئة للسلسلة المدخلة. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | كائن IPoint يحتوي على إحداثيات مكافئة لسلسلة الإدخال. |
 
 
 ### Method: try_parse_point_text(text, point)  [static] {#try_parse_point_text_text_point_4}
@@ -98,18 +98,18 @@ url: /ar/python-net/aspose.gis/geoconvert/
  try_parse_point_text(text, point) 
 ```
 
-يقوم بتحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint. قيمة الإرجاع تشير إلى ما إذا كان التحويل قد نجح أو فشل.
+تحويل السلسلة التي تحتوي على إحداثيات إلى كائن IPoint. قيمة الإرجاع تشير إلى ما إذا كان التحويل ناجحًا أم فشل.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| text | string | سلسلة تحتوي على إحداثيات للتحويل.<br/>            يجب أن تحتوي السلسلة على كل من إحداثي خط العرض وخط الطول.<br/>            يجب أن تكون الإحداثيات مفصولة بمسافة، أو بفاصلة أو بفاصلة منقوطة. |
+| text | string | سلسلة تحتوي على إحداثيات للتحويل.<br/>            يجب أن تحتوي السلسلة على كل من خط العرض وخط الطول.<br/>            يجب فصل الإحداثيات بمسافة، أو بفاصلة أو بفاصلة منقوطة. |
 | point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | عند عودة هذه الطريقة، يحتوي على كائن IPoint مع الإحداثيات التي تم تحليلها إذا نجح التحويل، أو null إذا فشل التحويل. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | True إذا تم تحليل النص بنجاح، وإلا False. |
 

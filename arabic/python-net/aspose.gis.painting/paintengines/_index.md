@@ -1,5 +1,5 @@
 ---
-title: "PaintEngines فئة"
+title: "فئة PaintEngines"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.painting/paintengines/
@@ -34,14 +34,14 @@ url: /ar/python-net/aspose.gis.painting/paintengines/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine) |  |
 
@@ -57,14 +57,14 @@ url: /ar/python-net/aspose.gis.painting/paintengines/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [SvgGeometryOptions](/psd/python-net/aspose.gis.painting/svggeometryoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine) |  |
 
@@ -80,14 +80,14 @@ url: /ar/python-net/aspose.gis.painting/paintengines/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine) |  |
 
@@ -103,14 +103,14 @@ url: /ar/python-net/aspose.gis.painting/paintengines/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine) |  |
 
@@ -126,14 +126,14 @@ url: /ar/python-net/aspose.gis.painting/paintengines/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [SvgOptions](/psd/python-net/aspose.gis.painting/svgoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine) |  |
 

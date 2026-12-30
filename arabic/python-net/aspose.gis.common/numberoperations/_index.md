@@ -43,7 +43,7 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | double |  |
 | min | double |  |
@@ -51,7 +51,7 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -67,13 +67,13 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | درجات | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -89,13 +89,13 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | درجات | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -111,15 +111,15 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| أ | double |  |
+| a | double |  |
 | b | double |  |
-| إبسيلون | double |  |
+| epsilon | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -135,15 +135,15 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| أ | double |  |
+| a | double |  |
 | b | double |  |
-| إبسيلون | double |  |
+| epsilon | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -159,15 +159,15 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| أ | double |  |
+| a | double |  |
 | b | double |  |
-| إبسيلون | double |  |
+| epsilon | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -183,13 +183,13 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | راديان | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -205,15 +205,15 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| أ | double |  |
+| a | double |  |
 | b | double |  |
-| إبسيلون | double |  |
+| epsilon | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -229,15 +229,15 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| أ | double |  |
+| a | double |  |
 | b | double |  |
-| إبسيلون | double |  |
+| epsilon | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -253,14 +253,14 @@ url: /ar/python-net/aspose.gis.common/numberoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
-| التحمل | double |  |
+| خط_الطول_بالراديان | double |  |
+| التسامح | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 

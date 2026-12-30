@@ -1,5 +1,5 @@
 ---
-title: "PenLineJoin تعداد"
+title: "تعداد PenLineJoin"
 type: docs
 weight: 230
 url: /ar/python-net/aspose.gis.painting/penlinejoin/

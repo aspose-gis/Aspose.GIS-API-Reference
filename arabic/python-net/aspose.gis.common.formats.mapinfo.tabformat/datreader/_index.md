@@ -35,7 +35,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 | الترميز | System.Text.Encoding |  |
@@ -43,7 +43,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader) |  |
 
@@ -59,7 +59,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | الترميز | System.Text.Encoding |  |
@@ -67,7 +67,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader) |  |
 
@@ -83,7 +83,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 | الترميز | System.Text.Encoding |  |
@@ -91,7 +91,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader) |  |
 
@@ -107,7 +107,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | الترميز | System.Text.Encoding |  |
@@ -115,7 +115,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader) |  |
 

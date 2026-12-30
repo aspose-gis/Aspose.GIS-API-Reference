@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.epsg/projectedcrsentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ينشئ مثلاً جديداً من فئة ProjectedCrsEntry |
+| [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ينشئ مثيلاً جديداً للفئة ProjectedCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.epsg/projectedcrsentry/
  ProjectedCrsEntry() 
 ```
 
-ينشئ مثلاً جديداً من فئة ProjectedCrsEntry
+ينشئ مثيلاً جديداً للفئة ProjectedCrsEntry
 
 ### Method: create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)  [static] {#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1}
 
@@ -52,7 +52,7 @@ url: /ar/python-net/aspose.gis.epsg/projectedcrsentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | geog_crs_code | int |  |
@@ -63,7 +63,7 @@ url: /ar/python-net/aspose.gis.epsg/projectedcrsentry/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ProjectedCrsEntry](/psd/python-net/aspose.gis.epsg/projectedcrsentry) |  |
 

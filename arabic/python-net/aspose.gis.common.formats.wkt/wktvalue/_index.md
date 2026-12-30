@@ -1,5 +1,5 @@
 ---
-title: "WktValue فئة"
+title: "فئة WktValue"
 type: docs
 weight: 80
 url: /ar/python-net/aspose.gis.common.formats.wkt/wktvalue/
@@ -36,13 +36,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | wkt | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -58,7 +58,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -74,7 +74,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

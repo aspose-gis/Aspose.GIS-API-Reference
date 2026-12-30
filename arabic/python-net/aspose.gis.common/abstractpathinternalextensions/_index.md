@@ -30,14 +30,14 @@ url: /ar/python-net/aspose.gis.common/abstractpathinternalextensions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | تم الإنشاء | Boolean |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | _io.BufferedRandom |  |
 

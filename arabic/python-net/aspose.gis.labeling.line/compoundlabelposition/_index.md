@@ -18,13 +18,13 @@ url: /ar/python-net/aspose.gis.labeling.line/compoundlabelposition/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | إنشاء نسخة جديدة من الفئة CompoundLabelPosition |
+| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | يُنشئ نسخة جديدة من فئة CompoundLabelPosition |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | التكلفة | double | r |  |
-| الأجزاء | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
+| أجزاء | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
 
 
 ### Constructor: CompoundLabelPosition(parts, cost) {#CompoundLabelPosition_parts_cost_1}
@@ -34,12 +34,12 @@ url: /ar/python-net/aspose.gis.labeling.line/compoundlabelposition/
  CompoundLabelPosition(parts, cost) 
 ```
 
-إنشاء نسخة جديدة من الفئة CompoundLabelPosition
+يُنشئ نسخة جديدة من فئة CompoundLabelPosition
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الأجزاء | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
+| أجزاء | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
 | التكلفة | double |  |
 

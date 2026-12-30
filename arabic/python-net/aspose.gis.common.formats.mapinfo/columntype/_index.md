@@ -1,5 +1,5 @@
 ---
-title: "ColumnType تعداد"
+title: "تعداد ColumnType"
 type: docs
 weight: 400
 url: /ar/python-net/aspose.gis.common.formats.mapinfo/columntype/
@@ -21,8 +21,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/columntype/
 | DATE_TIME |  |
 | DECIMAL |  |
 | FLOAT |  |
-| عدد صحيح |  |
+| INTEGER |  |
 | LARGE_INTEGER |  |
 | LOGICAL |  |
 | SMALL_INTEGER |  |
-| وقت |  |
+| الوقت |  |

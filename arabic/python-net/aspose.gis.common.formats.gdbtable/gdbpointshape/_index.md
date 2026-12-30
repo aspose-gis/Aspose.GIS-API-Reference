@@ -1,5 +1,5 @@
 ---
-title: "GdbPointShape فئة"
+title: "فئة GdbPointShape"
 type: docs
 weight: 100
 url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
@@ -18,17 +18,17 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbPointShape()](#GdbPointShape__1) | يقوم بتهيئة نسخة جديدة من الفئة GdbPointShape |
+| [GdbPointShape()](#GdbPointShape__1) | يقوم بإنشاء نسخة جديدة من الفئة GdbPointShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | Nullable<double> | قراءة/كتابة |  |
-| x | double | قراءة/كتابة |  |
-| y | double | قراءة/كتابة |  |
-| z | Nullable<double> | قراءة/كتابة |  |
+| m | Nullable<double> | r/w |  |
+| x | double | r/w |  |
+| y | double | r/w |  |
+| z | Nullable<double> | r/w |  |
 
 
 ### Constructor: GdbPointShape() {#GdbPointShape__1}
@@ -38,5 +38,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/
  GdbPointShape() 
 ```
 
-يقوم بتهيئة نسخة جديدة من الفئة GdbPointShape
+يقوم بإنشاء نسخة جديدة من الفئة GdbPointShape
 

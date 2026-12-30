@@ -21,15 +21,15 @@ url: /ar/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | نقطة الهدف للطريق |
-| is_move_only_road | bool | قراءة/كتابة | اعثر على الطريق باستخدام الطريق فقط |
+| is_move_only_road | bool | r/w | ابحث عن الطريق فقط عبر الطريق |
 | is_scale_fixed | bool | r | هل المقياس ثابت |
-| نصف القطر | double | قراءة/كتابة | نصف القطر للبحث |
-| المقياس | int | قراءة/كتابة | مقياس الخريطة |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | نقطة بداية الطريق |
+| نصف القطر | double | r/w | نصف القطر للبحث |
+| scale | int | r/w | مقياس الخريطة |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | نقطة البداية للطريق |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | استنساخ الكائن إلى كائن آخر. |
+| [clone()](#clone__1) | استنساخ الكائن إلى آخر. |
 
 
 ### Constructor: WayOptions(scale) {#WayOptions_scale_1}
@@ -43,9 +43,9 @@ url: /ar/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| المقياس | int | ثابت المقياس |
+| scale | int | ثابت المقياس |
 
 ### Method: clone() {#clone__1}
 
@@ -54,12 +54,12 @@ url: /ar/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
  clone() 
 ```
 
-استنساخ الكائن إلى كائن آخر.
+استنساخ الكائن إلى آخر.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | استنساخ الكائن إلى كائن آخر [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | استنساخ الكائن إلى آخر [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
 
 

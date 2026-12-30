@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common/coordinate/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Coordinate()](#Coordinate__1) | يُنشئ مثلاً جديداً من فئة Coordinate |
-| [Coordinate(x, y)](#Coordinate_x_y_2) | يُنشئ مثلاً جديداً من فئة Coordinate |
+| [Coordinate()](#Coordinate__1) | يقوم بإنشاء نسخة جديدة من فئة Coordinate |
+| [Coordinate(x, y)](#Coordinate_x_y_2) | يقوم بإنشاء نسخة جديدة من فئة Coordinate |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /ar/python-net/aspose.gis.common/coordinate/
  Coordinate() 
 ```
 
-يُنشئ مثلاً جديداً من فئة Coordinate
+يقوم بإنشاء نسخة جديدة من فئة Coordinate
 
 ### Constructor: Coordinate(x, y) {#Coordinate_x_y_2}
 
@@ -49,11 +49,11 @@ url: /ar/python-net/aspose.gis.common/coordinate/
  Coordinate(x, y) 
 ```
 
-يُنشئ مثلاً جديداً من فئة Coordinate
+يقوم بإنشاء نسخة جديدة من فئة Coordinate
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
@@ -69,13 +69,13 @@ url: /ar/python-net/aspose.gis.common/coordinate/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -91,13 +91,13 @@ url: /ar/python-net/aspose.gis.common/coordinate/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -113,13 +113,13 @@ url: /ar/python-net/aspose.gis.common/coordinate/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

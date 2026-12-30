@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MifTokenizer(path)](#MifTokenizer_path_1) | ينشئ نسخة جديدة من فئة MifTokenizer |
-| [MifTokenizer(path)](#MifTokenizer_path_2) | ينشئ نسخة جديدة من فئة MifTokenizer |
+| [MifTokenizer(path)](#MifTokenizer_path_1) | يُنشئ مثيلًا جديدًا من فئة MifTokenizer |
+| [MifTokenizer(path)](#MifTokenizer_path_2) | يُنشئ مثيلًا جديدًا من فئة MifTokenizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| الترميز | System.Text.Encoding | قراءة/كتابة |  |
-| line_number | long | r |  |
+| الترميز | System.Text.Encoding | r/w |  |
+| رقم_السطر | long | r |  |
 | الموضع | long | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -46,11 +46,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-ينشئ نسخة جديدة من فئة MifTokenizer
+يُنشئ مثيلًا جديدًا من فئة MifTokenizer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 
@@ -61,11 +61,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-ينشئ نسخة جديدة من فئة MifTokenizer
+يُنشئ مثيلًا جديدًا من فئة MifTokenizer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 
@@ -80,7 +80,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
 
@@ -96,15 +96,15 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| حرف |  |
+| char |  |
 
 
 ### Method: read_double(description) {#read_double_description_3}
@@ -118,13 +118,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -140,13 +140,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -162,13 +162,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -184,13 +184,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -206,7 +206,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
 
@@ -222,14 +222,14 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | expected_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) |  |
 | الوصف | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
 

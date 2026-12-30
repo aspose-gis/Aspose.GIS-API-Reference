@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.labeling/placedlabel/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | يُهيئ نسخة جديدة من فئة PlacedLabel |
+| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | ينشئ نسخة جديدة من فئة PlacedLabel |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,11 +31,11 @@ url: /ar/python-net/aspose.gis.labeling/placedlabel/
  PlacedLabel(label, position_index) 
 ```
 
-يُهيئ نسخة جديدة من فئة PlacedLabel
+ينشئ نسخة جديدة من فئة PlacedLabel
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | label | [Label](/psd/python-net/aspose.gis.topology.graph/label) |  |
 | position_index | int |  |

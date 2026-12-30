@@ -1,5 +1,5 @@
 ---
-title: "VerticalCrsEntry فئة"
+title: "فئة VerticalCrsEntry"
 type: docs
 weight: 130
 url: /ar/python-net/aspose.gis.epsg/verticalcrsentry/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.epsg/verticalcrsentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [VerticalCrsEntry()](#VerticalCrsEntry__1) | يُنشئ مثلاً جديداً من الفئة VerticalCrsEntry |
+| [VerticalCrsEntry()](#VerticalCrsEntry__1) | إنشاء نسخة جديدة من الفئة VerticalCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.epsg/verticalcrsentry/
  VerticalCrsEntry() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة VerticalCrsEntry
+إنشاء نسخة جديدة من الفئة VerticalCrsEntry
 
 ### Method: create(name, unit_code, datum_code, up)  [static] {#create_name_unit_code_datum_code_up_1}
 
@@ -50,7 +50,7 @@ url: /ar/python-net/aspose.gis.epsg/verticalcrsentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | unit_code | int |  |
@@ -59,7 +59,7 @@ url: /ar/python-net/aspose.gis.epsg/verticalcrsentry/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VerticalCrsEntry](/psd/python-net/aspose.gis.epsg/verticalcrsentry) |  |
 

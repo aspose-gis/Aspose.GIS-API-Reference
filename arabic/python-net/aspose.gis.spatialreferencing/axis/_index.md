@@ -16,15 +16,15 @@ url: /ar/python-net/aspose.gis.spatialreferencing/axis/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Axis(name, direction)](#Axis_name_direction_1) | ينشئ مثلاً جديداً. |
+| [Axis(name, direction)](#Axis_name_direction_1) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | اتجاه هذا المحور. |
-| is_east_west_axis | bool | r | يكتشف ما إذا كان اتجاه المحور شرقًا أو غربًا. |
-| is_north_south_axis | bool | r | يكتشف ما إذا كان اتجاه المحور شمالًا أو جنوبًا. |
-| is_other_axis | bool | r | يكتشف ما إذا كان اتجاه هذا المحور هو آخر. |
-| is_up_down_axis | bool | r | يكتشف ما إذا كان اتجاه المحور أعلى أو أسفل. |
+| is_east_west_axis | bool | r | يكشف ما إذا كان اتجاه المحور شرقًا أو غربًا. |
+| is_north_south_axis | bool | r | يكشف ما إذا كان اتجاه المحور شمالًا أو جنوبًا. |
+| is_other_axis | bool | r | يكشف ما إذا كان اتجاه هذا المحور آخر. |
+| is_up_down_axis | bool | r | يكشف ما إذا كان اتجاه المحور أعلى أو أسفل. |
 | الاسم | string | r | اسم هذا المحور. |
 
 
@@ -35,11 +35,11 @@ url: /ar/python-net/aspose.gis.spatialreferencing/axis/
  Axis(name, direction) 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم المحور. |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | اتجاه المحور. |

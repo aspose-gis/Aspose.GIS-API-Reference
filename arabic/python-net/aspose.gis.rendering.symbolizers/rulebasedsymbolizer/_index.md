@@ -18,16 +18,16 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | ينشئ نسخة جديدة من فئة RuleBasedSymbolizer |
+| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | يُنشئ مثلاً جديداً من فئة RuleBasedSymbolizer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | يقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء ويتخطى فعليًا رسم الهندسة التي يُطبق عليها. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | تقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء وتتفادى فعلياً رسم الهندسة التي تُطبق عليها. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add(rule)](#add_rule_1) | يضيف قاعدةً. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | يضيف symbolizer الذي سيتم تطبيقه على العناصر التي لا تتطابق مع أي قاعدة تصفية. |
+| [add(rule)](#add_rule_1) | يضيف قاعدة. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | يضيف مُرمّزًا سيتم تطبيقه على العناصر التي لا تطابق أي قاعدة تصفية. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  RuleBasedSymbolizer() 
 ```
 
-ينشئ نسخة جديدة من فئة RuleBasedSymbolizer
+يُنشئ مثلاً جديداً من فئة RuleBasedSymbolizer
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -46,13 +46,13 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  add(rule) 
 ```
 
-يضيف قاعدةً.
+يضيف قاعدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | القاعدة للإضافة. |
+| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | قاعدة للإضافة. |
 
 ### Method: add_else_rule(symbolizer) {#add_else_rule_symbolizer_2}
 
@@ -61,11 +61,11 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  add_else_rule(symbolizer) 
 ```
 
-يضيف symbolizer الذي سيتم تطبيقه على العناصر التي لا تتطابق مع أي قاعدة تصفية.
+يضيف مُرمّزًا سيتم تطبيقه على العناصر التي لا تطابق أي قاعدة تصفية.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | رمز. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | مُرمّز. |
 

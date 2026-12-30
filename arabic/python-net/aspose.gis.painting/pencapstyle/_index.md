@@ -1,5 +1,5 @@
 ---
-title: "PenCapStyle تعداد"
+title: "تعداد PenCapStyle"
 type: docs
 weight: 220
 url: /ar/python-net/aspose.gis.painting/pencapstyle/

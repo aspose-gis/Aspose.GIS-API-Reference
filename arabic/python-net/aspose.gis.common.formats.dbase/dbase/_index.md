@@ -1,5 +1,5 @@
 ---
-title: "DBase فئة"
+title: "فئة DBase"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
@@ -65,7 +65,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | long |  |
 
@@ -81,14 +81,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DBase](/psd/python-net/aspose.gis.common.formats.dbase/dbase) |  |
 
@@ -104,14 +104,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DBase](/psd/python-net/aspose.gis.common.formats.dbase/dbase) |  |
 
@@ -127,7 +127,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
@@ -135,7 +135,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DBase](/psd/python-net/aspose.gis.common.formats.dbase/dbase) |  |
 
@@ -151,14 +151,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -174,13 +174,13 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -196,14 +196,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 | الترميز | System.Text.Encoding |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DBase](/psd/python-net/aspose.gis.common.formats.dbase/dbase) |  |
 
@@ -219,14 +219,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | الترميز | System.Text.Encoding |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DBase](/psd/python-net/aspose.gis.common.formats.dbase/dbase) |  |
 
@@ -242,14 +242,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -265,14 +265,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -288,7 +288,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
@@ -296,7 +296,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | datetime |  |
 
@@ -312,14 +312,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -335,7 +335,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
@@ -343,7 +343,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -359,7 +359,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
@@ -367,7 +367,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | long |  |
 
@@ -383,7 +383,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
@@ -391,7 +391,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -407,7 +407,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
@@ -415,7 +415,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -431,14 +431,14 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbase/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | record_index | long |  |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 

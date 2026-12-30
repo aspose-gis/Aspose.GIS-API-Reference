@@ -1,5 +1,5 @@
 ---
-title: "MapInfoSizes فئة"
+title: "فئة MapInfoSizes"
 type: docs
 weight: 200
 url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapInfoSizes()](#MapInfoSizes__1) | يُنشئ مثلاً جديداً من الفئة MapInfoSizes |
+| [MapInfoSizes()](#MapInfoSizes__1) | ينشئ مثيلاً جديداً لفئة MapInfoSizes |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,5 +36,5 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
  MapInfoSizes() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة MapInfoSizes
+ينشئ مثيلاً جديداً لفئة MapInfoSizes
 

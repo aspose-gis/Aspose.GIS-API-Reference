@@ -1,5 +1,5 @@
 ---
-title: "RTree فئة"
+title: "فئة RTree"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
@@ -40,13 +40,13 @@ url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | point | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | list[int] |  |
 
@@ -62,14 +62,14 @@ url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | filename | string |  |
 | options | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RTree](/psd/python-net/aspose.gis.indexing.rtree/rtree) |  |
 
@@ -85,14 +85,14 @@ url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | max_values_per_node | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RTree](/psd/python-net/aspose.gis.indexing.rtree/rtree) |  |
 
@@ -108,14 +108,14 @@ url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RTree](/psd/python-net/aspose.gis.indexing.rtree/rtree) |  |
 
@@ -131,13 +131,13 @@ url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | max_values_per_node | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RTree](/psd/python-net/aspose.gis.indexing.rtree/rtree) |  |
 
@@ -153,13 +153,13 @@ url: /ar/python-net/aspose.gis.indexing.rtree/rtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | search_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | list[int] |  |
 

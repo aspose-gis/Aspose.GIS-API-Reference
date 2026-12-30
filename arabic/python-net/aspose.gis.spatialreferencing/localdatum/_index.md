@@ -18,12 +18,12 @@ url: /ar/python-net/aspose.gis.spatialreferencing/localdatum/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | إنشاء مثال جديد. |
+| [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | إنشاء كائن جديد. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| datum_type | int | r | عدد صحيح، يشير إلى طريقة القياس التي تم استخدامها. |
-| epsg_code | int | r | إذا كان معرف هذا الكائن هو معرف EPSG - يتم إرجاع رمزه. وإلا - يتم إرجاع -1. |
+| نوع_المرجع | int | r | عدد صحيح، يشير إلى طريقة القياس التي تم استخدامها. |
+| epsg_code | int | r | إذا كان معرف هذا الكائن هو معرف EPSG - أرجع رمزه. وإلا - أرجع -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | معرف هذا الكائن القابل للتعريف. |
 | الاسم | string | r | اسم هذا الكائن. |
 
@@ -35,13 +35,13 @@ url: /ar/python-net/aspose.gis.spatialreferencing/localdatum/
  LocalDatum(name, datum_type, identifier) 
 ```
 
-إنشاء مثال جديد.
+إنشاء كائن جديد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم المرجع. |
-| datum_type | int | عدد صحيح، يمثل نوع المرجع. |
+| نوع_المرجع | int | عدد صحيح، يمثل نوع المرجع. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | معرف المرجع. |
 

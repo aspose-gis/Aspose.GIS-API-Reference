@@ -1,5 +1,5 @@
 ---
-title: "CompoundCrsEntry فئة"
+title: "فئة CompoundCrsEntry"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.epsg/compoundcrsentry/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.epsg/compoundcrsentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [CompoundCrsEntry()](#CompoundCrsEntry__1) | يُنشئ مثلاً جديداً من الفئة CompoundCrsEntry |
+| [CompoundCrsEntry()](#CompoundCrsEntry__1) | إنشاء نسخة جديدة من الفئة CompoundCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.epsg/compoundcrsentry/
  CompoundCrsEntry() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة CompoundCrsEntry
+إنشاء نسخة جديدة من الفئة CompoundCrsEntry
 
 ### Method: create(name, horizontal_crs_code, vertical_crs_code)  [static] {#create_name_horizontal_crs_code_vertical_crs_code_1}
 
@@ -49,7 +49,7 @@ url: /ar/python-net/aspose.gis.epsg/compoundcrsentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | horizontal_crs_code | int |  |
@@ -57,7 +57,7 @@ url: /ar/python-net/aspose.gis.epsg/compoundcrsentry/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [CompoundCrsEntry](/psd/python-net/aspose.gis.epsg/compoundcrsentry) |  |
 

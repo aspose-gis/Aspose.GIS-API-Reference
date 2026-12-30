@@ -1,5 +1,5 @@
 ---
-title: "الفئة Rule"
+title: "فئة القاعدة"
 type: docs
 weight: 90
 url: /ar/python-net/aspose.gis.rendering.symbolizers/rule/
@@ -22,7 +22,7 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/rule/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | ينشئ قاعدة جديدة تطبق مُرمّزًا على العنصر كلما لم يتطابق مع أي قاعدة تصفية. |
+| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | ينشئ قاعدة جديدة تُطبق مُرمّزًا على العنصر كلما لم يتطابق مع أي قاعدة تصفية. |
 
 
 ### Method: create_else_rule(symbolizer)  [static] {#create_else_rule_symbolizer_1}
@@ -32,17 +32,17 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/rule/
  create_else_rule(symbolizer) 
 ```
 
-ينشئ قاعدة جديدة تطبق مُرمّزًا على العنصر كلما لم يتطابق مع أي قاعدة تصفية.
+ينشئ قاعدة جديدة تُطبق مُرمّزًا على العنصر كلما لم يتطابق مع أي قاعدة تصفية.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | المُرمّز للتطبيق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | كائن قاعدة جديد. |
 

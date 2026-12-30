@@ -1,5 +1,5 @@
 ---
-title: "OutputBuffer فئة"
+title: "فئة OutputBuffer"
 type: docs
 weight: 70
 url: /ar/python-net/aspose.gis.common.io/outputbuffer/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.io/outputbuffer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | يُنشئ مثيلاً جديدًا لفئة OutputBuffer |
+| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | يقوم بإنشاء نسخة جديدة من الفئة OutputBuffer |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,11 +39,11 @@ url: /ar/python-net/aspose.gis.common.io/outputbuffer/
  OutputBuffer(initial_size) 
 ```
 
-يُنشئ مثيلاً جديدًا لفئة OutputBuffer
+يقوم بإنشاء نسخة جديدة من الفئة OutputBuffer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | initial_size | int |  |
 

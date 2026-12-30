@@ -1,5 +1,5 @@
 ---
-title: "الفئة ImageData"
+title: "فئة ImageData"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.imagemetadata/imagedata/

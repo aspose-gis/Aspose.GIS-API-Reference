@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
 | [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | إنشاء نسخة من المثيل [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| distance | double | قراءة/كتابة | معامل للتحقق هو أن النقطة قريبة من مقطع الخط. القيمة الافتراضية هي 0. |
+| المسافة | double | r/w | معامل للتحقق ما إذا كانت النقطة قريبة من قطعة الخط. القيمة الافتراضية هي 0. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -35,7 +35,7 @@ url: /ar/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
+إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 
@@ -48,7 +48,7 @@ url: /ar/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | الكائن المصدر. |
 
@@ -63,8 +63,8 @@ url: /ar/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | نسخة الخيارات. |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | استنساخ الخيارات. |
 
 

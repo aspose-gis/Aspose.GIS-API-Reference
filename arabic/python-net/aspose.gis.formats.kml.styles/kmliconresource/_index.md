@@ -16,11 +16,11 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlIconResource()](#KmlIconResource__1) | ينشئ مثلاً جديداً من فئة KmlIconResource |
+| [KmlIconResource()](#KmlIconResource__1) | يُنشئ مثلاً جديدًا من الفئة KmlIconResource |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | قراءة/كتابة | يحدد موقع المورد كعنوان URL.<br/>            القيمة الافتراضية هي <see langword="null" /> يعني أن href لا شيء. |
+| href | string | r/w | يحدد موقع المورد كعنوان URL.<br/>            القيمة الافتراضية هي <see langword="null" /> يعني أن href لا شيء. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}
@@ -30,5 +30,5 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmliconresource/
  KmlIconResource() 
 ```
 
-ينشئ مثلاً جديداً من فئة KmlIconResource
+يُنشئ مثلاً جديدًا من الفئة KmlIconResource
 

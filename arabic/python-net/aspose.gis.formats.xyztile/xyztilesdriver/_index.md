@@ -1,5 +1,5 @@
 ---
-title: "XyzTilesDriver فئة"
+title: "فئة XyzTilesDriver"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | يُنشئ مثلاً جديداً من فئة XyzTilesDriver |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | يقوم بتهيئة نسخة جديدة من فئة XyzTilesDriver |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /ar/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-يُنشئ مثلاً جديداً من فئة XyzTilesDriver
+يقوم بتهيئة نسخة جديدة من فئة XyzTilesDriver
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -45,13 +45,13 @@ url: /ar/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | اتصال لتنسيق XyzTiles. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles) | مثال على [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/). |
 

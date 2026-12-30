@@ -18,13 +18,13 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeoPackageDataset(path, options)](#GeoPackageDataset_path_options_1) | ينشئ مثلاً جديداً. |
+| [GeoPackageDataset(path, options)](#GeoPackageDataset_path_options_1) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| can_create_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا مجموعة البيانات يمكنها إنشاء طبقات متجهية. |
-| can_remove_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا مجموعة البيانات يمكنها إزالة طبقات متجهية. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | يحصل على [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) الذي أنشأ هذه مجموعة البيانات. |
+| can_create_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان مجموعة البيانات هذه يمكنها إنشاء طبقات متجهة. |
+| can_remove_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان مجموعة البيانات هذه يمكنها إزالة طبقات متجهة. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | يحصل على [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) الذي أنشأ مجموعة البيانات هذه. |
 | layers_count | int | r | يحصل على عدد الطبقات في مجموعة البيانات هذه. |
 | tile_layers_count | int | r | يحصل على عدد طبقات البلاط في مجموعة البيانات هذه. |
 ## **Methods**
@@ -42,7 +42,7 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | هذه الطريقة لا تزال قيد التطوير. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | هذه الطريقة لا تزال قيد التطوير. |
 | [get_layer_name(index)](#get_layer_name_index_12) | يحصل على اسم الطبقة في الفهرس المحدد. |
-| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | يحصل على اسم طبقة البلاط عند الفهرس المحدد. |
+| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | يحصل على اسم طبقة البلاط في الفهرس المحدد. |
 | [has_layer_with_name(name)](#has_layer_with_name_name_14) | تحقق مما إذا كان مجموعة البيانات الحالية تحتوي على طبقة بالاسم المحدد |
 | [open(path, driver)](#open_path_driver_15) | يفتح مجموعة البيانات. |
 | [open(path, driver)](#open_path_driver_16) | يفتح مجموعة البيانات. |
@@ -53,9 +53,9 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [open_layer_at(index, options)](#open_layer_at_index_options_21) | يفتح الطبقة في الفهرس المحدد للقراءة. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_22) | يفتح الطبقة في الفهرس المحدد للقراءة. |
 | [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | يفتح طبقة البلاط بالاسم المحدد للقراءة. |
-| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | يفتح طبقة البلاط عند الفهرس المحدد للقراءة. |
-| [remove_layer(name)](#remove_layer_name_25) | يزيل الطبقة المتجهة بالاسم المحدد. |
-| [remove_layer_at(index)](#remove_layer_at_index_26) | يزيل الطبقة المتجهة في الفهرس المحدد. |
+| [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | يفتح طبقة البلاط في الفهرس المحدد للقراءة. |
+| [remove_layer(name)](#remove_layer_name_25) | يزيل طبقة المتجه بالاسم المحدد. |
+| [remove_layer_at(index)](#remove_layer_at_index_26) | يزيل طبقة المتجه في الفهرس المحدد. |
 | [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | إعادة تسمية الطبقة في مجموعة البيانات |
 
 
@@ -66,11 +66,11 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  GeoPackageDataset(path, options) 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | مسار ملف gpkg. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | إعدادات تتعلق بخصوصيات قراءة ملف gpkg. |
@@ -86,16 +86,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_2}
@@ -109,16 +109,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_3}
@@ -132,17 +132,17 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_4}
@@ -156,17 +156,17 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -180,9 +180,9 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوح للكتابة. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | ‏[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوحة للكتابة. |
 
 
 ### Method: create_layer(name, options, spatial_reference_system) {#create_layer_name_options_spatial_reference_system_6}
@@ -196,17 +196,17 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم الطبقة. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات الفتح. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني للطبقة الجديدة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوح للكتابة. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | ‏[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوحة للكتابة. |
 
 
 ### Method: create_layer(name, spatial_reference_system) {#create_layer_name_spatial_reference_system_7}
@@ -220,16 +220,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم الطبقة. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني للطبقة الجديدة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوح للكتابة. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | ‏[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوحة للكتابة. |
 
 
 ### Method: create_layer(options, spatial_reference_system) {#create_layer_options_spatial_reference_system_8}
@@ -243,16 +243,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات الفتح. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني للطبقة الجديدة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوح للكتابة. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | ‏[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوحة للكتابة. |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_9}
@@ -266,15 +266,15 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني للطبقة الجديدة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوح للكتابة. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | ‏[VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) مفتوحة للكتابة. |
 
 
 ### Method: edit_layer(name, options, spatial_reference_system) {#edit_layer_name_options_spatial_reference_system_10}
@@ -288,15 +288,15 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | اسم الطبقة للتحرير. |
+| الاسم | string | اسم الطبقة للتعديل. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات الفتح. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني للأشكال الهندسية الجديدة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية للأشكال الجديدة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) |
 
@@ -312,15 +312,15 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة للتحرير. |
+| index | int | فهرس الطبقة للتعديل. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات الفتح. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني للأشكال الهندسية الجديدة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية للأشكال الجديدة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) |
 
@@ -336,13 +336,13 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة. |
+| index | int | فهرس الطبقة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string | اسم الطبقة. |
 
@@ -354,17 +354,17 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  get_tile_layer_name(index) 
 ```
 
-يحصل على اسم طبقة البلاط عند الفهرس المحدد.
+يحصل على اسم طبقة البلاط في الفهرس المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة. |
+| index | int | فهرس الطبقة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string | اسم الطبقة. |
 
@@ -380,15 +380,15 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم الطبقة |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword=\"true\" />, إذا كانت مجموعة البيانات تحتوي على طبقة بهذا الاسم؛ وإلا، <see langword=\"false\" /> |
+| bool | <see langword=\"true\" />, إذا كان مجموعة البيانات تحتوي على طبقة بهذا الاسم؛ وإلا، <see langword=\"false\" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_15}
@@ -402,16 +402,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_16}
@@ -425,16 +425,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_17}
@@ -448,17 +448,17 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_18}
@@ -472,17 +472,17 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | المشغل للاستخدام. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open(path, options)  [static] {#open_path_options_19}
@@ -496,14 +496,14 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | مسار ملف gpkg. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | إعدادات تتعلق بخصوصيات قراءة ملف gpkg. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset) | [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) |
 
@@ -519,14 +519,14 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم الطبقة للفتح. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات الفتح. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | الطبقة المفتوحة للقراءة. |
 
@@ -542,14 +542,14 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة للفتح. |
+| index | int | فهرس الطبقة للفتح. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات الفتح. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | الطبقة المفتوحة للقراءة. |
 
@@ -565,14 +565,14 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة للفتح. |
+| index | int | فهرس الطبقة للفتح. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | خيارات الفتح. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | الطبقة المفتوحة للقراءة. |
 
@@ -588,16 +588,16 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم الطبقة للفتح. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | خيارات الفتح. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | تم فتح طبقة البلاط للقراءة. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | طبقة البلاط المفتوحة للقراءة. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}
@@ -607,18 +607,18 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open_tile_layer_at(index, options) 
 ```
 
-يفتح طبقة البلاط عند الفهرس المحدد للقراءة.
+يفتح طبقة البلاط في الفهرس المحدد للقراءة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة للفتح. |
+| index | int | فهرس الطبقة للفتح. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | خيارات الفتح. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) |
 
@@ -630,11 +630,11 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  remove_layer(name) 
 ```
 
-يزيل الطبقة المتجهة بالاسم المحدد.
+يزيل طبقة المتجه بالاسم المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم الطبقة |
 
@@ -645,13 +645,13 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  remove_layer_at(index) 
 ```
 
-يزيل الطبقة المتجهة في الفهرس المحدد.
+يزيل طبقة المتجه في الفهرس المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس الطبقة |
+| index | int | فهرس الطبقة |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_27}
 
@@ -664,7 +664,7 @@ url: /ar/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | current_name | string | الاسم الحالي للطبقة |
 | new_name | string | اسم جديد للطبقة |

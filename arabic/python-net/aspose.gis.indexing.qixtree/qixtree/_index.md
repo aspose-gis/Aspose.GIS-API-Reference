@@ -33,13 +33,13 @@ url: /ar/python-net/aspose.gis.indexing.qixtree/qixtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | point | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | list[int] |  |
 
@@ -55,13 +55,13 @@ url: /ar/python-net/aspose.gis.indexing.qixtree/qixtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [QixTree](/psd/python-net/aspose.gis.indexing.qixtree/qixtree) |  |
 
@@ -77,14 +77,14 @@ url: /ar/python-net/aspose.gis.indexing.qixtree/qixtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
 | options | [QixTreeOptions](/psd/python-net/aspose.gis.indexing.qixtree/qixtreeoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [QixTree](/psd/python-net/aspose.gis.indexing.qixtree/qixtree) |  |
 
@@ -100,13 +100,13 @@ url: /ar/python-net/aspose.gis.indexing.qixtree/qixtree/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | search_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | list[int] |  |
 

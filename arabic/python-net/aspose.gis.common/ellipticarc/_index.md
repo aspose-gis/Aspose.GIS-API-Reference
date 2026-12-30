@@ -1,5 +1,5 @@
 ---
-title: "EllipticArc فئة"
+title: "فئة EllipticArc"
 type: docs
 weight: 280
 url: /ar/python-net/aspose.gis.common/ellipticarc/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common/ellipticarc/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [EllipticArc()](#EllipticArc__1) | ينشئ مثيلًا جديدًا من فئة EllipticArc |
+| [EllipticArc()](#EllipticArc__1) | ينشئ مثلاً جديداً من فئة EllipticArc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,5 +37,5 @@ url: /ar/python-net/aspose.gis.common/ellipticarc/
  EllipticArc() 
 ```
 
-ينشئ مثيلًا جديدًا من فئة EllipticArc
+ينشئ مثلاً جديداً من فئة EllipticArc
 

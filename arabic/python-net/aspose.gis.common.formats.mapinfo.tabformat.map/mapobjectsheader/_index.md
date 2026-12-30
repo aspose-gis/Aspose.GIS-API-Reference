@@ -16,16 +16,16 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapObjectsHeader()](#MapObjectsHeader__1) | يُنشئ مثلاً جديداً من الفئة MapObjectsHeader |
+| [MapObjectsHeader()](#MapObjectsHeader__1) | يُنشئ مثلاً جديدًا من فئة MapObjectsHeader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| center_x | int | قراءة/كتابة |  |
-| center_y | int | قراءة/كتابة |  |
-| first_coordinate_block | int | قراءة/كتابة |  |
-| identifier | short | قراءة/كتابة |  |
-| last_coordinate_block | int | قراءة/كتابة |  |
-| used_bytes_count | short | قراءة/كتابة |  |
+| center_x | int | r/w |  |
+| center_y | int | r/w |  |
+| first_coordinate_block | int | r/w |  |
+| معرّف | short | r/w |  |
+| last_coordinate_block | int | r/w |  |
+| used_bytes_count | short | r/w |  |
 
 
 ### Constructor: MapObjectsHeader() {#MapObjectsHeader__1}
@@ -35,5 +35,5 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
  MapObjectsHeader() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة MapObjectsHeader
+يُنشئ مثلاً جديدًا من فئة MapObjectsHeader
 

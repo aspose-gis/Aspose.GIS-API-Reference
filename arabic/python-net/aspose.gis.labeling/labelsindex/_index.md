@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.labeling/labelsindex/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LabelsIndex()](#LabelsIndex__1) | يُنشئ مثلاً جديداً من الفئة LabelsIndex |
+| [LabelsIndex()](#LabelsIndex__1) | ينشئ مثيلاً جديدًا لفئة LabelsIndex |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.labeling/labelsindex/
  LabelsIndex() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة LabelsIndex
+ينشئ مثيلاً جديدًا لفئة LabelsIndex
 
 ### Method: has_intersections(position) {#has_intersections_position_1}
 
@@ -49,13 +49,13 @@ url: /ar/python-net/aspose.gis.labeling/labelsindex/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | position | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

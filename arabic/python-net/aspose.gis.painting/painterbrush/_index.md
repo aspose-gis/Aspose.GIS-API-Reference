@@ -1,5 +1,5 @@
 ---
-title: "PainterBrush فئة"
+title: "فئة PainterBrush"
 type: docs
 weight: 70
 url: /ar/python-net/aspose.gis.painting/painterbrush/
@@ -30,7 +30,7 @@ url: /ar/python-net/aspose.gis.painting/painterbrush/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

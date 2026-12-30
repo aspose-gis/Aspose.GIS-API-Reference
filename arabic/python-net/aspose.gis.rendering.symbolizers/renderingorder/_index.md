@@ -1,5 +1,5 @@
 ---
-title: "RenderingOrder تعداد"
+title: "تعداد RenderingOrder"
 type: docs
 weight: 170
 url: /ar/python-net/aspose.gis.rendering.symbolizers/renderingorder/
@@ -16,5 +16,5 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/renderingorder/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| BY_FEATURES | ارسم العنصر مع جميع الرموز، ثم انتقل إلى العنصر التالي. |
-| BY_LAYERS | ارسم جميع العناصر باستخدام رمز واحد، ثم استمر في رسم العناصر إلى الرمز التالي. |
+| BY_FEATURES | قم بعرض الميزة مع جميع الرموز، ثم انتقل إلى الميزة التالية. |
+| BY_LAYERS | اعرض جميع الميزات باستخدام symbolizer، ثم استمر في رسم الميزات إلى symbolizer التالي. |

@@ -1,5 +1,5 @@
 ---
-title: "MapHeaderConst فئة"
+title: "فئة MapHeaderConst"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheaderconst/

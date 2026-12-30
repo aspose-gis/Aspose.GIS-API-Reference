@@ -1,5 +1,5 @@
 ---
-title: "FontStyle تعداد"
+title: "تعداد FontStyle"
 type: docs
 weight: 90
 url: /ar/python-net/aspose.gis.rendering.labelings/fontstyle/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.rendering.labelings/fontstyle/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| BOLD | نص غامق. |
-| ITALIC | نص مائل. |
+| عريض | نص عريض. |
+| مائل | نص مائل. |
 | REGULAR | نص عادي. |
-| STRIKEOUT | نص مع خط عبر الوسط. |
-| UNDERLINE | نص مسطر. |
+| مشطوب | نص مع خط عبر الوسط. |
+| تحته خط | نص تحته خط. |

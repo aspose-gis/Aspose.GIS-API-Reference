@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.labeling/labelsplacer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | يُهيئ نسخة جديدة من فئة LabelsPlacer |
-| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | يُهيئ نسخة جديدة من فئة LabelsPlacer |
+| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | ينشئ مثيلاً جديدًا لفئة LabelsPlacer |
+| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | ينشئ مثيلاً جديدًا لفئة LabelsPlacer |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -33,11 +33,11 @@ url: /ar/python-net/aspose.gis.labeling/labelsplacer/
  LabelsPlacer(bounding_rectangle) 
 ```
 
-يُهيئ نسخة جديدة من فئة LabelsPlacer
+ينشئ مثيلاً جديدًا لفئة LabelsPlacer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) |  |
 
@@ -48,11 +48,11 @@ url: /ar/python-net/aspose.gis.labeling/labelsplacer/
  LabelsPlacer(x_min, y_min, x_max, y_max) 
 ```
 
-يُهيئ نسخة جديدة من فئة LabelsPlacer
+ينشئ مثيلاً جديدًا لفئة LabelsPlacer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x_min | double |  |
 | y_min | double |  |
@@ -70,7 +70,7 @@ url: /ar/python-net/aspose.gis.labeling/labelsplacer/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.IEnumerable<PlacedLabel> |  |
 

@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/markercluster/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MarkerCluster(distance)](#MarkerCluster_distance_1) | ينشئ مثيلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/). |
-| [MarkerCluster(other)](#MarkerCluster_other_2) | ينشئ مثيلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/). |
+| [MarkerCluster(distance)](#MarkerCluster_distance_1) | يُنشئ مثلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/). |
+| [MarkerCluster(other)](#MarkerCluster_other_2) | يُنشئ مثلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد رمز العلامة في مركز العنقود. |
-| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد رمز العلامة لنقاط العنقود المتداخلة. القيمة الافتراضية هي [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | يقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء ويتخطى فعليًا رسم الهندسة التي يُطبق عليها. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد مُرمّز العلامة في مركز العنقود. |
+| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد مُرمّز العلامة لنقاط العنقود المتداخلة. الافتراضي هو [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | تقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء وتتفادى فعلياً رسم الهندسة التي تُطبق عليها. |
 
 
 ### Constructor: MarkerCluster(distance) {#MarkerCluster_distance_1}
@@ -35,11 +35,11 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/markercluster/
  MarkerCluster(distance) 
 ```
 
-ينشئ مثيلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/).
+يُنشئ مثلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | distance | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | يحدد المسافة التي تجمع أقرب النقاط. |
 
@@ -50,11 +50,11 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/markercluster/
  MarkerCluster(other) 
 ```
 
-ينشئ مثيلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/).
+يُنشئ مثلاً جديداً من الفئة [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | الـ[MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) الآخر لنسخ البيانات منه. |
+| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | الآخر [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) لنسخ البيانات منه. |
 

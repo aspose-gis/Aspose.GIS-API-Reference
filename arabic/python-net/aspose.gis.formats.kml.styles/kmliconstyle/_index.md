@@ -1,5 +1,5 @@
 ---
-title: "فئة KmlIconStyle"
+title: "KmlIconStyle فئة"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
@@ -18,16 +18,16 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlIconStyle()](#KmlIconStyle__1) | يُنشئ مثلاً جديداً من الفئة KmlIconStyle |
+| [KmlIconStyle()](#KmlIconStyle__1) | يُنشئ مثيلًا جديدًا من الفئة KmlIconStyle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| اللون | System.Drawing.Color | قراءة/كتابة | يحدد لون العنصر الرسومي. القيمة الافتراضية . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | يحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: عادي. |
-| العنوان | double | قراءة/كتابة | الاتجاه (شمال، جنوب، شرق، غرب) بالدرجات العشرية. القيم تتراوح من 0 (شمال) إلى 360 درجة. القيمة الافتراضية هي '0'. |
-| hot_spot | [KmlCoordinate](/psd/python-net/aspose.gis.formats.kml.styles/kmlcoordinate) | r/w | يحدد موضع نقطة المرجع على الأيقونة المثبتة على النقطة المحددة في الـ Placemark.<br/>            القيمة الافتراضية هي <see langword="null" /> تعني أن HotSpot مفقود. |
-| resource | [KmlIconResource](/psd/python-net/aspose.gis.formats.kml.styles/kmliconresource) | r/w | يحدد موقع المورد. القيمة الافتراضية هي <see langword="null" /> تعني أن الأيقونة مفقودة. |
-| المقياس | double | قراءة/كتابة | يحدد عامل مقياس يُطبق على العنصر الرسومي. القيمة الافتراضية هي '1'. |
+| color | System.Drawing.Color | r/w | يحدد لون العنصر الرسومي. القيمة الافتراضية . |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | يحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: normal. |
+| العنوان | double | r/w | الاتجاه (شمال، جنوب، شرق، غرب) بالدرجات العشرية. القيم تتراوح من 0 (شمال) إلى 360 درجة. القيمة الافتراضية هي '0'. |
+| hot_spot | [KmlCoordinate](/psd/python-net/aspose.gis.formats.kml.styles/kmlcoordinate) | r/w | يحدد موضع نقطة الإشارة على الأيقونة التي يتم تثبيتها على النقطة المحددة في Placemark.<br/>            القيمة الافتراضية هي <see langword=\"null\" /> يعني أن HotSpot مفقود. |
+| resource | [KmlIconResource](/psd/python-net/aspose.gis.formats.kml.styles/kmliconresource) | r/w | يحدد موقع المورد. القيمة الافتراضية هي <see langword=\"null\" /> يعني أن الأيقونة مفقودة. |
+| scale | double | r/w | يحدد عامل المقياس الذي سيُطبق على العنصر الرسومي. القيمة الافتراضية هي '1'. |
 
 
 ### Constructor: KmlIconStyle() {#KmlIconStyle__1}
@@ -37,5 +37,5 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
  KmlIconStyle() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة KmlIconStyle
+يُنشئ مثيلًا جديدًا من الفئة KmlIconStyle
 

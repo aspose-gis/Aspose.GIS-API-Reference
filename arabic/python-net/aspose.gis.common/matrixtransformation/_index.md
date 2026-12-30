@@ -1,5 +1,5 @@
 ---
-title: "MatrixTransformation فئة"
+title: "فئة MatrixTransformation"
 type: docs
 weight: 670
 url: /ar/python-net/aspose.gis.common/matrixtransformation/
@@ -16,18 +16,18 @@ url: /ar/python-net/aspose.gis.common/matrixtransformation/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MatrixTransformation()](#MatrixTransformation__1) | يُنشئ مثيلاً جديدًا من فئة MatrixTransformation |
+| [MatrixTransformation()](#MatrixTransformation__1) | يقوم بإنشاء نسخة جديدة من الفئة MatrixTransformation |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dx | double | قراءة/كتابة |  |
-| dy | double | قراءة/كتابة |  |
+| dx | double | r/w |  |
+| dy | double | r/w |  |
 | is_editable | bool | r |  |
 | is_null | bool | r |  |
-| m11 | double | قراءة/كتابة |  |
-| m12 | double | قراءة/كتابة |  |
-| m21 | double | قراءة/كتابة |  |
-| m22 | double | قراءة/كتابة |  |
+| m11 | double | r/w |  |
+| m12 | double | r/w |  |
+| m21 | double | r/w |  |
+| m22 | double | r/w |  |
 | دوران | double | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -50,7 +50,7 @@ url: /ar/python-net/aspose.gis.common/matrixtransformation/
  MatrixTransformation() 
 ```
 
-يُنشئ مثيلاً جديدًا من فئة MatrixTransformation
+يقوم بإنشاء نسخة جديدة من الفئة MatrixTransformation
 
 ### Method: clone() {#clone__1}
 
@@ -63,7 +63,7 @@ url: /ar/python-net/aspose.gis.common/matrixtransformation/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation) |  |
 
@@ -79,13 +79,13 @@ url: /ar/python-net/aspose.gis.common/matrixtransformation/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
@@ -101,14 +101,14 @@ url: /ar/python-net/aspose.gis.common/matrixtransformation/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 

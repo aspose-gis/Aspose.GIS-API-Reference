@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common/idsequence/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [IdSequence(prefix)](#IdSequence_prefix_1) | يُنشئ مثلاً جديداً من فئة IdSequence |
+| [IdSequence(prefix)](#IdSequence_prefix_1) | يقوم بإنشاء نسخة جديدة من فئة IdSequence |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -30,11 +30,11 @@ url: /ar/python-net/aspose.gis.common/idsequence/
  IdSequence(prefix) 
 ```
 
-يُنشئ مثلاً جديداً من فئة IdSequence
+يقوم بإنشاء نسخة جديدة من فئة IdSequence
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | بادئة | string |  |
 
@@ -49,7 +49,7 @@ url: /ar/python-net/aspose.gis.common/idsequence/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

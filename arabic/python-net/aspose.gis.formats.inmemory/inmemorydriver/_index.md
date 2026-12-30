@@ -18,10 +18,10 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا المشغل يمكنه إنشاء مجموعات البيانات. |
-| can_create_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا المشغل يمكنه إنشاء طبقات المتجهات. |
-| can_open_datasets | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا المشغل يمكنه فتح مجموعات البيانات. |
-| can_open_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا المشغل يمكنه فتح طبقات المتجهات. |
+| can_create_datasets | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه إنشاء مجموعات البيانات. |
+| can_create_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه إنشاء طبقات المتجهات. |
+| can_open_datasets | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح مجموعات البيانات. |
+| can_open_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح طبقات المتجهات. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -50,7 +50,7 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 | [open_layer(path)](#open_layer_path_23) | يفتح الطبقة للقراءة. |
 | [open_layer(path, options)](#open_layer_path_options_24) | يفتح طبقة للقراءة. |
 | [open_layer(path, options)](#open_layer_path_options_25) | يفتح طبقة للقراءة. |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_26) | يحدد ما إذا كان نظام الإسناد المكاني المحدد مدعومًا من قبل السائق. |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_26) | يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -64,15 +64,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -86,15 +86,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -108,16 +108,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -131,16 +131,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -154,9 +154,9 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(features_sequence) {#create_layer_features_sequence_6}
@@ -170,15 +170,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | تسلسل الميزات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path) {#create_layer_path_7}
@@ -192,15 +192,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path) {#create_layer_path_8}
@@ -214,15 +214,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_9}
@@ -236,16 +236,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_10}
@@ -259,16 +259,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_11}
@@ -282,17 +282,17 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_12}
@@ -306,17 +306,17 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_13}
@@ -330,16 +330,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_14}
@@ -353,16 +353,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_15}
@@ -376,15 +376,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_16}
@@ -398,16 +398,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_17}
@@ -421,16 +421,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_18}
@@ -444,15 +444,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_19}
@@ -466,15 +466,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_20}
@@ -488,16 +488,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى مجموعة البيانات. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_21}
@@ -511,16 +511,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى مجموعة البيانات. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | مثال على [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | كائن من [Dataset](/psd/python-net/aspose.gis/dataset/). |
 
 
 ### Method: open_layer(path) {#open_layer_path_22}
@@ -534,15 +534,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_layer(path) {#open_layer_path_23}
@@ -556,15 +556,15 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_24}
@@ -578,16 +578,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_25}
@@ -601,16 +601,16 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
-| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالمشغل. |
+| options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | مثال على [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | كائن من [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_26}
@@ -620,18 +620,18 @@ url: /ar/python-net/aspose.gis.formats.inmemory/inmemorydriver/
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-يحدد ما إذا كان نظام الإسناد المكاني المحدد مدعومًا من قبل السائق.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإسناد المكاني. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | قيمة منطقية تشير إلى ما إذا كان نظام الإسناد المكاني المحدد مدعومًا من قبل السائق. |
+| bool | قيمة منطقية تشير إلى ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق. |
 
 

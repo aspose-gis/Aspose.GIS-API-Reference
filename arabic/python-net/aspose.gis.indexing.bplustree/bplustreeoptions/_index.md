@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BPlusTreeOptions()](#BPlusTreeOptions__1) | ينشئ مثلاً جديداً من فئة BPlusTreeOptions |
+| [BPlusTreeOptions()](#BPlusTreeOptions__1) | ينشئ مثيلاً جديداً لفئة BPlusTreeOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| cache_size | int | قراءة/كتابة |  |
-| dirty_nodes_capacity | int | قراءة/كتابة |  |
-| max_values_per_node | int | قراءة/كتابة |  |
+| cache_size | int | r/w |  |
+| dirty_nodes_capacity | int | r/w |  |
+| max_values_per_node | int | r/w |  |
 
 
 ### Constructor: BPlusTreeOptions() {#BPlusTreeOptions__1}
@@ -32,5 +32,5 @@ url: /ar/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
  BPlusTreeOptions() 
 ```
 
-ينشئ مثلاً جديداً من فئة BPlusTreeOptions
+ينشئ مثيلاً جديداً لفئة BPlusTreeOptions
 

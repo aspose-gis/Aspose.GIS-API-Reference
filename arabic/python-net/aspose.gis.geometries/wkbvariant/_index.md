@@ -1,5 +1,5 @@
 ---
-title: "تعداد WkbVariant"
+title: "WkbVariant تعداد"
 type: docs
 weight: 350
 url: /ar/python-net/aspose.gis.geometries/wkbvariant/
@@ -16,6 +16,6 @@ url: /ar/python-net/aspose.gis.geometries/wkbvariant/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| EXTENDED_POST_GIS | متغيّر Extended Well-Known Binary صُمم بواسطة PostGIS لتصدير معرف نظام الإسناد المكاني (رمز EPSG). |
+| EXTENDED_POST_GIS | متغيّر Extended Well-Known Binary صُمم بواسطة PostGIS الذي يصدر معرف نظام الإسناد المكاني (رمز EPSG). |
 | ISO | Well-Known Binary متوافق مع معيار ISO "SQL Multimedia and application packages - Part 3: Spatial" و<br/>            مواصفة Simple Feature Access، الإصدار 1.2. |
-| SIMPLE_FEATURE_ACCESS_OUTDATED | التمثيل الثنائي المعروف المتوافق مع مواصفة Simple Feature Access، الإصدار 1.1. |
+| SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Binary المتوافق مع مواصفة Simple Feature Access، الإصدار 1.1. |

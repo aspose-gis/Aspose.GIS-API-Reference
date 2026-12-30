@@ -1,5 +1,5 @@
 ---
-title: "فئة DatabaseQueryDataSourceBuilder"
+title: "DatabaseQueryDataSourceBuilder فئة"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
@@ -18,10 +18,10 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 | :- | :- |
 | [add_attribute(name, type)](#add_attribute_name_type_1) | يضبط اسم الحقل الذي سيحتوي على معلومات سمة الميزة. |
 | [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | قم بتكوين الطبقة الناتجة لتتبع التغييرات وإنشاء مصدر بيانات لمزامنة التغييرات التي تم إجراؤها. |
-| [build()](#build__3) | تسترجع الطريقة تنفيذًا لـ [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
+| [build()](#build__3) | الطريقة تسترجع تنفيذًا لـ [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 | [geometry_field(name)](#geometry_field_name_4) | يضبط اسم الحقل الذي سيتم استخراج الهندسة منه. |
-| [srid_field(name)](#srid_field_name_5) | تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكاني (srid). |
-| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإحداثيات المكاني من طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS. |
+| [srid_field(name)](#srid_field_name_5) | تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكانية (srid). |
+| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإحداثيات المكانية من طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS. |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -35,14 +35,14 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم حقل الاستعلام للخاصية. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | نوع البيانات التي يجب تحويل بيانات قاعدة البيانات إليها. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder) | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/) |
 
@@ -58,16 +58,16 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | table_name | string | اسم الجدول الذي ستُجرى فيه التغييرات. |
-| identity_attribute | string | سمة للميزة سيتم التعامل معها على أنها تحدد الميزة بشكل فريد. |
-| overwrite_same_key | bool | إذا تم تعيين هذه العلامة إلى true، فسيتم استبدال الميزات المضافة حديثًا ذات المعرف الفريد المتطابق مع الموجود بالفعل في الطبقة، وسيتم قراءة البيانات كأنها محدثة إذا وُجدت اختلافات. |
+| identity_attribute | string | خاصية للميزة ستُعامل كمعرّف فريد للميزة. |
+| overwrite_same_key | bool | إذا تم تعيين هذه العلامة إلى true، فسيتم استبدال الميزات المضافة حديثًا التي تحمل معرفًا فريدًا موجودًا بالفعل في الطبقة بالنسخة الحالية، وسيتم قراءة البيانات على أنها محدثة إذا وُجدت اختلافات. |
 | db_func | string | الدالة التي سيتم توفيرها في استعلام SQL لتحويل البيانات الثنائية إلى تمثيل بيانات جغرافية لقاعدة البيانات الحالية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatabaseEditableDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.dataediting/databaseeditabledatasourcebuilder/) | [DatabaseEditableDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.dataediting/databaseeditabledatasourcebuilder/) |
 
@@ -79,11 +79,11 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  build() 
 ```
 
-تسترجع الطريقة تنفيذًا لـ [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/)
+الطريقة تسترجع تنفيذًا لـ [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/)
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | تنفيذ لـ [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 
@@ -99,13 +99,13 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم حقل الهندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder) | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/) |
 
@@ -117,17 +117,17 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  srid_field(name) 
 ```
 
-تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكاني (srid).
+تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكانية (srid).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | اسم حقل الاستعلام الذي يحتوي على معرف نظام الإحداثيات المكاني. |
+| الاسم | string | اسم حقل الاستعلام الذي يحتوي على معرف نظام الإحداثيات المكانية. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder) | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/) |
 
@@ -139,17 +139,17 @@ url: /ar/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  use_external_srs_from_query(srs_query) 
 ```
 
-يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإحداثيات المكاني من طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS.
+يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإحداثيات المكانية من طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | srs_query | string | استعلام لاسترجاع معلومات حول أنظمة الإحداثيات المكانية الإضافية المستخدمة في الاستعلام الرئيسي لاسترجاع الكائنات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatabaseExternalSrsSettingsBuilder](/psd/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuilder) | [DatabaseExternalSrsSettingsBuilder](/psd/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuilder/) |
 

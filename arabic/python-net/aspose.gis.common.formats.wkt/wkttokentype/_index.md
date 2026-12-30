@@ -1,5 +1,5 @@
 ---
-title: "WktTokenType تعداد"
+title: "تعداد WktTokenType"
 type: docs
 weight: 110
 url: /ar/python-net/aspose.gis.common.formats.wkt/wkttokentype/
@@ -19,11 +19,11 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 | إغلاق |  |
 | فاصلة |  |
 | DATE_TIME |  |
-| نهاية الملف |  |
+| نهاية_الملف |  |
 | EQUALS |  |
-| غير_صالح |  |
-| كلمة مفتاحية |  |
-| الرقم |  |
+| INVALID |  |
+| كلمة_مفتاح |  |
+| NUMBER |  |
 | فتح |  |
 | SEMI_COLON |  |
-| سلسلة |  |
+| STRING |  |

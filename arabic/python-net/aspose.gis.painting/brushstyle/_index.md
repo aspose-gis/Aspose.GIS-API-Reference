@@ -1,5 +1,5 @@
 ---
-title: "BrushStyle تعداد"
+title: "تعداد BrushStyle"
 type: docs
 weight: 210
 url: /ar/python-net/aspose.gis.painting/brushstyle/
@@ -21,6 +21,6 @@ url: /ar/python-net/aspose.gis.painting/brushstyle/
 | DIAGONAL_CROSS_HATCH |  |
 | FORWARD_DIAGONAL_HATCH |  |
 | HORIZONTAL_HATCH |  |
-| بدون |  |
-| SOLID |  |
+| NONE |  |
+| متصل |  |
 | VERTICAL_HATCH |  |

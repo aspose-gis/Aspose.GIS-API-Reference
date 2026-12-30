@@ -30,14 +30,14 @@ url: /ar/python-net/aspose.gis.labeling/labelpositionintersector/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | position1 | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) |  |
 | position2 | [LabelPosition](/psd/python-net/aspose.gis.labeling/labelposition) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

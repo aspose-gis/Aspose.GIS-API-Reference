@@ -1,5 +1,5 @@
 ---
-title: "DBaseField فئة"
+title: "فئة DBaseField"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.common.formats.dbase/dbasefield/
@@ -16,16 +16,16 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbasefield/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [DBaseField()](#DBaseField__1) | يُنشئ مثيلًا جديدًا من فئة DBaseField |
-| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | يُنشئ مثيلًا جديدًا من فئة DBaseField |
+| [DBaseField()](#DBaseField__1) | يُنشئ مثلاً جديداً من فئة DBaseField |
+| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | يُنشئ مثلاً جديداً من فئة DBaseField |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| عشريات | int | r |  |
+| الأعداد العشرية | int | r |  |
 | الطول | int | r |  |
 | الاسم | string | r |  |
 | الإزاحة | int | r |  |
-| النوع | حرف | r |  |
+| النوع | char | r |  |
 
 
 ### Constructor: DBaseField() {#DBaseField__1}
@@ -35,7 +35,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbasefield/
  DBaseField() 
 ```
 
-يُنشئ مثيلًا جديدًا من فئة DBaseField
+يُنشئ مثلاً جديداً من فئة DBaseField
 
 ### Constructor: DBaseField(name, type, length, decimals, offset) {#DBaseField_name_type_length_decimals_offset_2}
 
@@ -44,15 +44,15 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbasefield/
  DBaseField(name, type, length, decimals, offset) 
 ```
 
-يُنشئ مثيلًا جديدًا من فئة DBaseField
+يُنشئ مثلاً جديداً من فئة DBaseField
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
-| النوع | حرف |  |
+| النوع | char |  |
 | الطول | int |  |
-| عشريات | int |  |
+| الأعداد العشرية | int |  |
 | الإزاحة | int |  |
 

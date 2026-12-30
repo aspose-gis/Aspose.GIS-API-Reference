@@ -1,5 +1,5 @@
 ---
-title: "تعداد KmlItemIconStates"
+title: "KmlItemIconStates Enumeration"
 type: docs
 weight: 140
 url: /ar/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -21,5 +21,5 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 | FETCHING0 | حالة الجلب 0. |
 | FETCHING1 | حالة الجلب 1. |
 | FETCHING2 | حالة الجلب 2. |
-| بدون | غير معرف (بدون). |
+| NONE | غير محدد (لا شيء). |
 | فتح | فتح المجلد. |

@@ -1,5 +1,5 @@
 ---
-title: "فئة GraphicalCollection"
+title: "GraphicalCollection فئة"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalcollection/
@@ -18,11 +18,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GraphicalCollection()](#GraphicalCollection__1) | يُنشئ مثلاً جديدًا من فئة GraphicalCollection |
+| [GraphicalCollection()](#GraphicalCollection__1) | يُهيئ نسخة جديدة من الفئة GraphicalCollection |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| العناصر | System.Collections.Generic.List<GraphicalObject> | قراءة/كتابة |  |
+| العناصر | System.Collections.Generic.List<GraphicalObject> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 ## **Methods**
 | **Name** | **Description** |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
  GraphicalCollection() 
 ```
 
-يُنشئ مثلاً جديدًا من فئة GraphicalCollection
+يُهيئ نسخة جديدة من الفئة GraphicalCollection
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -50,7 +50,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

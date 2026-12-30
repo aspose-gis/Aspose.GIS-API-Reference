@@ -1,5 +1,5 @@
 ---
-title: "فئة WebTiles"
+title: "الفئة WebTiles"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.raster.web/webtiles/

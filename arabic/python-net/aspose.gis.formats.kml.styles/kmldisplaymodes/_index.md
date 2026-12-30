@@ -1,5 +1,5 @@
 ---
-title: "تعداد KmlDisplayModes"
+title: "KmlDisplayModes Enumeration"
 type: docs
 weight: 130
 url: /ar/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/

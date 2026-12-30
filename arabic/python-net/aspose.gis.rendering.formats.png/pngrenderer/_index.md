@@ -33,10 +33,10 @@ url: /ar/python-net/aspose.gis.rendering.formats.png/pngrenderer/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | map | [Map](/psd/python-net/aspose.gis.rendering/map) | الخريطة للعرض. |
-| output_path | string | المسار إلى ملف الإخراج. |
+| output_path | string | مسار ملف الإخراج. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
 
@@ -49,8 +49,8 @@ url: /ar/python-net/aspose.gis.rendering.formats.png/pngrenderer/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | map | [Map](/psd/python-net/aspose.gis.rendering/map) | الخريطة للعرض. |
-| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى ملف الإخراج. |
+| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | مسار ملف الإخراج. |
 

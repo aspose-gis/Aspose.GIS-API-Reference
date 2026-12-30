@@ -1,5 +1,5 @@
 ---
-title: "GdbMultiPartShape فئة"
+title: "فئة GdbMultiPartShape"
 type: docs
 weight: 80
 url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbMultiPartShape()](#GdbMultiPartShape__1) | يُنشئ مثيلًا جديدًا من فئة GdbMultiPartShape |
+| [GdbMultiPartShape()](#GdbMultiPartShape__1) | يقوم بتهيئة نسخة جديدة من الفئة GdbMultiPartShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -27,10 +27,10 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
 | has_curves | bool | r |  |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | double | قراءة/كتابة |  |
-| parts_sizes | int | قراءة/كتابة |  |
+| m | double | r/w |  |
+| parts_sizes | int | r/w |  |
 | xy | [Coordinate[]](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| z | double | قراءة/كتابة |  |
+| z | double | r/w |  |
 
 
 ### Constructor: GdbMultiPartShape() {#GdbMultiPartShape__1}
@@ -40,5 +40,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/
  GdbMultiPartShape() 
 ```
 
-يُنشئ مثيلًا جديدًا من فئة GdbMultiPartShape
+يقوم بتهيئة نسخة جديدة من الفئة GdbMultiPartShape
 

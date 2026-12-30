@@ -1,5 +1,5 @@
 ---
-title: "SvgGeometryOptions الفئة"
+title: "فئة SvgGeometryOptions"
 type: docs
 weight: 150
 url: /ar/python-net/aspose.gis.painting/svggeometryoptions/
@@ -16,11 +16,11 @@ url: /ar/python-net/aspose.gis.painting/svggeometryoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SvgGeometryOptions()](#SvgGeometryOptions__1) | يقوم بإنشاء نسخة جديدة من الفئة SvgGeometryOptions |
+| [SvgGeometryOptions()](#SvgGeometryOptions__1) | يُنشئ مثلاً جديداً من فئة SvgGeometryOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | قراءة/كتابة |  |
+| background_color | System.Drawing.Color | r/w |  |
 
 
 ### Constructor: SvgGeometryOptions() {#SvgGeometryOptions__1}
@@ -30,5 +30,5 @@ url: /ar/python-net/aspose.gis.painting/svggeometryoptions/
  SvgGeometryOptions() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة SvgGeometryOptions
+يُنشئ مثلاً جديداً من فئة SvgGeometryOptions
 

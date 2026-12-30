@@ -18,19 +18,19 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | يُنشئ مثلاً جديداً من فئة GdbCircularArcSegment |
+| [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | يقوم بتهيئة نسخة جديدة من الفئة GdbCircularArcSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| coordinate_is_interior | bool | قراءة/كتابة |  |
-| is_counter_clockwise | bool | قراءة/كتابة |  |
-| is_empty | bool | قراءة/كتابة |  |
-| is_line | bool | قراءة/كتابة |  |
-| is_minor | bool | قراءة/كتابة |  |
-| is_point | bool | قراءة/كتابة |  |
+| coordinate_is_interior | bool | r/w |  |
+| is_counter_clockwise | bool | r/w |  |
+| is_empty | bool | r/w |  |
+| is_line | bool | r/w |  |
+| is_minor | bool | r/w |  |
+| is_point | bool | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | int | قراءة/كتابة |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbCircularArcSegment() {#GdbCircularArcSegment__1}
@@ -40,5 +40,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
  GdbCircularArcSegment() 
 ```
 
-يُنشئ مثلاً جديداً من فئة GdbCircularArcSegment
+يقوم بتهيئة نسخة جديدة من الفئة GdbCircularArcSegment
 

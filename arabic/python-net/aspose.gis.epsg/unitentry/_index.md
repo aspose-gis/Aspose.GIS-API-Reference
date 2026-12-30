@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.epsg/unitentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [UnitEntry()](#UnitEntry__1) | ينشئ مثلاً جديداً من فئة UnitEntry |
-| [UnitEntry(name, factor)](#UnitEntry_name_factor_2) | ينشئ مثلاً جديداً من فئة UnitEntry |
+| [UnitEntry()](#UnitEntry__1) | ينشئ مثيلاً جديداً للفئة UnitEntry |
+| [UnitEntry(name, factor)](#UnitEntry_name_factor_2) | ينشئ مثيلاً جديداً للفئة UnitEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.epsg/unitentry/
  UnitEntry() 
 ```
 
-ينشئ مثلاً جديداً من فئة UnitEntry
+ينشئ مثيلاً جديداً للفئة UnitEntry
 
 ### Constructor: UnitEntry(name, factor) {#UnitEntry_name_factor_2}
 
@@ -45,11 +45,11 @@ url: /ar/python-net/aspose.gis.epsg/unitentry/
  UnitEntry(name, factor) 
 ```
 
-ينشئ مثلاً جديداً من فئة UnitEntry
+ينشئ مثيلاً جديداً للفئة UnitEntry
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | عامل | double |  |
@@ -65,14 +65,14 @@ url: /ar/python-net/aspose.gis.epsg/unitentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | عامل | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [UnitEntry](/psd/python-net/aspose.gis.epsg/unitentry) |  |
 

@@ -1,5 +1,5 @@
 ---
-title: "WktDateTime فئة"
+title: "فئة WktDateTime"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.common.formats.wkt/wktdatetime/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktDateTime(value)](#WktDateTime_value_1) | يُنشئ مثلاً جديداً من الفئة WktDateTime |
+| [WktDateTime(value)](#WktDateTime_value_1) | ينشئ مثيلاً جديداً من فئة WktDateTime |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,11 +39,11 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktdatetime/
  WktDateTime(value) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة WktDateTime
+ينشئ مثيلاً جديداً من فئة WktDateTime
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | string |  |
 
@@ -58,13 +58,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | wkt | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -80,7 +80,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -96,7 +96,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktdatetime/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

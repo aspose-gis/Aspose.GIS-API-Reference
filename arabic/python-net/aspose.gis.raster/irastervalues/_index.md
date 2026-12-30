@@ -1,5 +1,5 @@
 ---
-title: "فئة IRasterValues"
+title: "IRasterValues فئة"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.raster/irastervalues/
@@ -16,16 +16,16 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="bool" />. |
-| [as_byte(band_index)](#as_byte_band_index_2) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="byte" />. |
-| [as_double(band_index)](#as_double_band_index_3) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="double" />. |
-| [as_float(band_index)](#as_float_band_index_4) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="float" />. |
-| [as_integer(band_index)](#as_integer_band_index_5) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="int" />. |
-| [as_long(band_index)](#as_long_band_index_6) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="long" />. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | يحوّل بيانات النطاق المحدد إلى قيمة <see langword="bool" />. |
+| [as_byte(band_index)](#as_byte_band_index_2) | يحوّل بيانات النطاق المحدد إلى قيمة <see langword="byte" />. |
+| [as_double(band_index)](#as_double_band_index_3) | يحوّل بيانات النطاق المحدد إلى قيمة <see langword="double" />. |
+| [as_float(band_index)](#as_float_band_index_4) | يحوّل بيانات النطاق المحدد إلى قيمة <see langword="float" />. |
+| [as_integer(band_index)](#as_integer_band_index_5) | يحوّل بيانات النطاق المحدد إلى قيمة <see langword="int" />. |
+| [as_long(band_index)](#as_long_band_index_6) | يحوّل بيانات النطاق المحدد إلى قيمة <see langword="long" />. |
 | [as_short(band_index)](#as_short_band_index_7) | يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="short" />. |
 | [equals_no_data(band_index)](#equals_no_data_band_index_8) | يتحقق مما إذا كانت القيمة تمثل الخلفية أو 'لا بيانات' في النطاق المحدد. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | يحصل على نوع القيم. |
-| [is_null(band_index)](#is_null_band_index_10) | يتحقق مما إذا كانت قيمة الراستر مضبوطة في النطاق المحدد. |
+| [is_null(band_index)](#is_null_band_index_10) | يتحقق مما إذا تم تعيين قيمة الراستر في النطاق المحدد. |
 
 
 ### Method: as_boolean(band_index) {#as_boolean_band_index_1}
@@ -35,17 +35,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="bool" />.
+يحوّل بيانات النطاق المحدد إلى قيمة <see langword="bool" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | القيمة المحوّلة. |
 
@@ -57,17 +57,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  as_byte(band_index) 
 ```
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="byte" />.
+يحوّل بيانات النطاق المحدد إلى قيمة <see langword="byte" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte | القيمة المحوّلة. |
 
@@ -79,17 +79,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  as_double(band_index) 
 ```
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="double" />.
+يحوّل بيانات النطاق المحدد إلى قيمة <see langword="double" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double | القيمة المحوّلة. |
 
@@ -101,17 +101,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  as_float(band_index) 
 ```
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="float" />.
+يحوّل بيانات النطاق المحدد إلى قيمة <see langword="float" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | float | القيمة المحوّلة. |
 
@@ -123,17 +123,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  as_integer(band_index) 
 ```
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="int" />.
+يحوّل بيانات النطاق المحدد إلى قيمة <see langword="int" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int | القيمة المحوّلة. |
 
@@ -145,17 +145,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  as_long(band_index) 
 ```
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة <see langword="long" />.
+يحوّل بيانات النطاق المحدد إلى قيمة <see langword="long" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | long | القيمة المحوّلة. |
 
@@ -171,13 +171,13 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | short | القيمة المحوّلة. |
 
@@ -193,13 +193,13 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | إرجاع 'true' إذا كانت تمثل الخلفية أو 'لا بيانات'. |
 
@@ -215,13 +215,13 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | نوع القيم. |
 
@@ -233,17 +233,17 @@ url: /ar/python-net/aspose.gis.raster/irastervalues/
  is_null(band_index) 
 ```
 
-يتحقق مما إذا كانت قيمة الراستر مضبوطة في النطاق المحدد.
+يتحقق مما إذا تم تعيين قيمة الراستر في النطاق المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | إرجاع 'false' إذا لم توجد. |
 

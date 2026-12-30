@@ -1,5 +1,5 @@
 ---
-title: "فئة DatabaseDataSourceBuilder"
+title: "DatabaseDataSourceBuilder فئة"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | يُنشئ نسخة جديدة من فئة DatabaseDataSourceBuilder |
+| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | يُنشئ مثلاً جديدًا من فئة DatabaseDataSourceBuilder |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -30,7 +30,7 @@ url: /ar/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
  DatabaseDataSourceBuilder() 
 ```
 
-يُنشئ نسخة جديدة من فئة DatabaseDataSourceBuilder
+يُنشئ مثلاً جديدًا من فئة DatabaseDataSourceBuilder
 
 ### Method: from_query(query) {#from_query_query_1}
 
@@ -43,13 +43,13 @@ url: /ar/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | query | string | سلسلة الاستعلام. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder) | [DatabaseQueryDataSourceBuilder](/psd/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/) |
 

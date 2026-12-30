@@ -1,5 +1,5 @@
 ---
-title: "فئة SavingOptions"
+title: "الفئة SavingOptions"
 type: docs
 weight: 3590
 url: /ar/python-net/aspose.gis/savingoptions/
@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis/savingoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SavingOptions()](#SavingOptions__1) | يُنشئ نسخة جديدة من فئة SavingOptions |
+| [SavingOptions()](#SavingOptions__1) | ينشئ مثيلاً جديدًا من الفئة SavingOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | محول مخصص للسمات.<br/>            إذا لم يكن <see langword="null" />, يتم استدعاؤه لكل سمة من طبقة المصدر ومن المتوقع أن يغيّرها إذا لزم الأمر. |
-| driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | خيارات خاصة بالمشغل للطبقة الناتجة. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | خيارات خاصة بالمشغل للطبقة الناتجة. |
+| driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | خيارات خاصة بالمحرك للطبقة الناتجة. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | خيارات خاصة بالمحرك للطبقة الناتجة. |
 
 
 ### Constructor: SavingOptions() {#SavingOptions__1}
@@ -32,5 +32,5 @@ url: /ar/python-net/aspose.gis/savingoptions/
  SavingOptions() 
 ```
 
-يُنشئ نسخة جديدة من فئة SavingOptions
+ينشئ مثيلاً جديدًا من الفئة SavingOptions
 

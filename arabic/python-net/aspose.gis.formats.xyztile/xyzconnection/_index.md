@@ -1,5 +1,5 @@
 ---
-title: "XyzConnection فئة"
+title: "فئة XyzConnection"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.formats.xyztile/xyzconnection/
@@ -20,7 +20,7 @@ url: /ar/python-net/aspose.gis.formats.xyztile/xyzconnection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| url | string | r | قالب Url. |
+| url | string | r | قالب URL. |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -34,7 +34,7 @@ url: /ar/python-net/aspose.gis.formats.xyztile/xyzconnection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| url_template | string | قالب URL لخادم البلاط. يحتوي هذا القالب على {z} و {x} و {y}. |
+| url_template | string | قالب URL لخادم البلاط. يحتوي هذا القالب على عناصر نائبة {z} و {x} و {y}. |
 

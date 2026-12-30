@@ -1,5 +1,5 @@
 ---
-title: "BoundingRectangle فئة"
+title: "فئة BoundingRectangle"
 type: docs
 weight: 100
 url: /ar/python-net/aspose.gis.common/boundingrectangle/
@@ -16,22 +16,22 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BoundingRectangle()](#BoundingRectangle__1) | ينشئ مثيلًا جديدًا من فئة BoundingRectangle |
-| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | ينشئ مثيلًا جديدًا من فئة BoundingRectangle |
+| [BoundingRectangle()](#BoundingRectangle__1) | ينشئ مثلاً جديداً من فئة BoundingRectangle |
+| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | ينشئ مثلاً جديداً من فئة BoundingRectangle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| المساحة | double | r |  |
+| area | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | has_values | bool | r |  |
 | الارتفاع | double | r |  |
 | max_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | width | double | r |  |
-| x_max | double | قراءة/كتابة |  |
-| x_min | double | قراءة/كتابة |  |
-| y_max | double | قراءة/كتابة |  |
-| y_min | double | قراءة/كتابة |  |
+| x_max | double | r/w |  |
+| x_min | double | r/w |  |
+| y_max | double | r/w |  |
+| y_min | double | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -63,7 +63,7 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle() 
 ```
 
-ينشئ مثيلًا جديدًا من فئة BoundingRectangle
+ينشئ مثلاً جديداً من فئة BoundingRectangle
 
 ### Constructor: BoundingRectangle(x_min, y_min, x_max, y_max) {#BoundingRectangle_x_min_y_min_x_max_y_max_2}
 
@@ -72,11 +72,11 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle(x_min, y_min, x_max, y_max) 
 ```
 
-ينشئ مثيلًا جديدًا من فئة BoundingRectangle
+ينشئ مثلاً جديداً من فئة BoundingRectangle
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x_min | double |  |
 | y_min | double |  |
@@ -94,7 +94,7 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
@@ -110,13 +110,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | c | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -132,13 +132,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -154,14 +154,14 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -177,13 +177,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -199,13 +199,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | y | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -221,13 +221,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -243,13 +243,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -265,14 +265,14 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -288,13 +288,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
@@ -310,13 +310,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -332,13 +332,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | c | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -354,13 +354,13 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -376,14 +376,14 @@ url: /ar/python-net/aspose.gis.common/boundingrectangle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 

@@ -18,8 +18,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MifReader(path)](#MifReader_path_1) | ينشئ نسخة جديدة من فئة MifReader |
-| [MifReader(path)](#MifReader_path_2) | ينشئ نسخة جديدة من فئة MifReader |
+| [MifReader(path)](#MifReader_path_1) | يُنشئ مثيلًا جديدًا من فئة MifReader |
+| [MifReader(path)](#MifReader_path_2) | يُنشئ مثيلًا جديدًا من فئة MifReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -27,7 +27,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 | الأعمدة | System.Collections.Generic.IReadOnlyList<Column> | r |  |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| الفاصل | حرف | r |  |
+| فاصل | char | r |  |
 | الإصدار | int | r |  |
 
 
@@ -38,11 +38,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
  MifReader(path) 
 ```
 
-ينشئ نسخة جديدة من فئة MifReader
+يُنشئ مثيلًا جديدًا من فئة MifReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 
@@ -53,11 +53,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
  MifReader(path) 
 ```
 
-ينشئ نسخة جديدة من فئة MifReader
+يُنشئ مثيلًا جديدًا من فئة MifReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 

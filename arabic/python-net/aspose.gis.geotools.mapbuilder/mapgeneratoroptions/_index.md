@@ -20,12 +20,12 @@ url: /ar/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| الارتفاع | int | قراءة/كتابة | ارتفاع الخريطة (عدد الصفوف). |
-| width | int | قراءة/كتابة | عرض الخريطة (عدد الأعمدة). |
+| الارتفاع | int | r/w | ارتفاع الخريطة (عدد الصفوف). |
+| width | int | r/w | عرض الخريطة (عدد الأعمدة). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | استنساخ الكائن إلى كائن آخر. |
+| [clone()](#clone__1) | استنساخ الكائن إلى آخر. |
 
 
 ### Constructor: MapGeneratorOptions() {#MapGeneratorOptions__1}
@@ -44,12 +44,12 @@ url: /ar/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
  clone() 
 ```
 
-استنساخ الكائن إلى كائن آخر.
+استنساخ الكائن إلى آخر.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | استنساخ الكائن إلى كائن آخر [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
+| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | استنساخ الكائن إلى آخر [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
 
 

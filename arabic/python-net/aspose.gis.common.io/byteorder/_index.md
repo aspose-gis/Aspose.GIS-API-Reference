@@ -1,5 +1,5 @@
 ---
-title: "ByteOrder تعداد"
+title: "تعداد ByteOrder"
 type: docs
 weight: 100
 url: /ar/python-net/aspose.gis.common.io/byteorder/

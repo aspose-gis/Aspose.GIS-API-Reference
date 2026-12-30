@@ -1,11 +1,11 @@
 ---
-title: "تعداد LineJoin"
+title: "LineJoin تعداد"
 type: docs
 weight: 450
 url: /ar/python-net/aspose.gis.rendering/linejoin/
 ---
 
-يحدد كيفية عرض الخطوط عند تقاطع مقاطع الخط.
+‏يحدد كيفية عرض الخطوط عند تقاطعات مقاطع الخط.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 

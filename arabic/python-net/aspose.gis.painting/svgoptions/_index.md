@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions فئة"
+title: "SvgOptions الفئة"
 type: docs
 weight: 160
 url: /ar/python-net/aspose.gis.painting/svgoptions/
@@ -16,16 +16,16 @@ url: /ar/python-net/aspose.gis.painting/svgoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SvgOptions()](#SvgOptions__1) | يقوم بإنشاء نسخة جديدة من الفئة SvgOptions |
+| [SvgOptions()](#SvgOptions__1) | يُنشئ مثلاً جديدًا من الفئة SvgOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | قراءة/كتابة |  |
-| الارتفاع | string | قراءة/كتابة |  |
-| pixel_height | double | قراءة/كتابة |  |
-| pixel_width | double | قراءة/كتابة |  |
-| view_box | Nullable<Aspose.Gis.Common.Rectangle> | قراءة/كتابة |  |
-| width | string | قراءة/كتابة |  |
+| background_color | System.Drawing.Color | r/w |  |
+| الارتفاع | string | r/w |  |
+| pixel_height | double | r/w |  |
+| pixel_width | double | r/w |  |
+| view_box | Nullable<Aspose.Gis.Common.Rectangle> | r/w |  |
+| width | string | r/w |  |
 
 
 ### Constructor: SvgOptions() {#SvgOptions__1}
@@ -35,5 +35,5 @@ url: /ar/python-net/aspose.gis.painting/svgoptions/
  SvgOptions() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة SvgOptions
+يُنشئ مثلاً جديدًا من الفئة SvgOptions
 

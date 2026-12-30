@@ -1,5 +1,5 @@
 ---
-title: "StrokeTemplates الفئة"
+title: "فئة StrokeTemplates"
 type: docs
 weight: 140
 url: /ar/python-net/aspose.gis.painting/stroketemplates/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.painting/stroketemplates/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [StrokeTemplates()](#StrokeTemplates__1) | يقوم بإنشاء نسخة جديدة من الفئة StrokeTemplates |
+| [StrokeTemplates()](#StrokeTemplates__1) | يُنشئ مثلاً جديداً من فئة StrokeTemplates |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.painting/stroketemplates/
  StrokeTemplates() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة StrokeTemplates
+يُنشئ مثلاً جديداً من فئة StrokeTemplates
 
 ### Method: is_equal_pattern(multipliers, pattern)  [static] {#is_equal_pattern_multipliers_pattern_1}
 
@@ -50,14 +50,14 @@ url: /ar/python-net/aspose.gis.painting/stroketemplates/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| المضاعفات | double |  |
+| مضاعفات | double |  |
 | النمط | float |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

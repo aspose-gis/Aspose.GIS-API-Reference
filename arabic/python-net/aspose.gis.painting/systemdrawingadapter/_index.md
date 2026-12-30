@@ -1,5 +1,5 @@
 ---
-title: "SystemDrawingAdapter فئة"
+title: "فئة SystemDrawingAdapter"
 type: docs
 weight: 180
 url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
@@ -42,13 +42,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | brush | [SolidPainterBrush](/psd/python-net/aspose.gis.painting/solidpainterbrush) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Drawing.Brush |  |
 
@@ -64,13 +64,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Drawing.PointF |  |
 
@@ -86,13 +86,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Drawing.Pen |  |
 
@@ -108,13 +108,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | shape | [PolylinesShape](/psd/python-net/aspose.gis.painting/polylinesshape) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Drawing.Drawing2D.GraphicsPath |  |
 
@@ -130,13 +130,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | transformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Drawing.Drawing2D.Matrix |  |
 
@@ -152,14 +152,14 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | خط | System.Drawing.Font |  |
 | value_in_design_units | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -175,13 +175,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | خط | System.Drawing.Font |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -197,13 +197,13 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | خط | System.Drawing.Font |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -219,7 +219,7 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الرسومات | System.Drawing.Graphics |  |
 | text | string |  |
@@ -227,7 +227,7 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingadapter/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Size](/psd/python-net/aspose.gis.common/size/) |  |
 

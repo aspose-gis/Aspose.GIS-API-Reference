@@ -1,5 +1,5 @@
 ---
-title: "فئة TopoJsonTransform"
+title: "TopoJsonTransform فئة"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.formats.topojson/topojsontransform/
@@ -20,10 +20,10 @@ url: /ar/python-net/aspose.gis.formats.topojson/topojsontransform/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| x_scale | double | قراءة/كتابة | المقياس لتطبيقه على إحداثي X. |
-| x_translate | double | قراءة/كتابة | التحويل لتطبيقه على إحداثي X. |
-| y_scale | double | قراءة/كتابة | المقياس لتطبيقه على إحداثي Y. |
-| y_translate | double | قراءة/كتابة | التحويل لتطبيقه على إحداثي Y. |
+| x_scale | double | r/w | المقياس لتطبيقه على إحداثي X. |
+| x_translate | double | r/w | التحويل لتطبيقه على إحداثي X. |
+| y_scale | double | r/w | المقياس لتطبيقه على إحداثي Y. |
+| y_translate | double | r/w | التحويل لتطبيقه على إحداثي Y. |
 
 
 ### Constructor: TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) {#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1}
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.formats.topojson/topojsontransform/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x_translate | double | التحويل لتطبيقه على إحداثي X. |
 | y_translate | double | التحويل لتطبيقه على إحداثي Y. |

@@ -16,17 +16,17 @@ url: /ar/python-net/aspose.gis.spatialreferencing/identifier/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | إنشاء مثال جديد. |
+| [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | إنشاء كائن جديد. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| authority_name | string | r | اسم السلطة التي أعطت [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
+| authority_name | string | r | اسم الجهة التي أعطت [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 | authority_unique_identifier | string | r | طريقة فريدة لتمثيل كائن داخل [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [epsg(epsg_code)](#epsg_epsg_code_1) | ينشئ معرفًا جديدًا يمثل معرف EPSG بالرمز <paramref name="epsgCode" />. |
-| [get_epsg_code()](#get_epsg_code__2) | إذا كان هذا الكائن يمثل معرف EPSG صالح (مثال: - اسم السلطة هو "EPSG" ومعرف السلطة الفريد هو عدد صحيح) -<br/>            إرجاعه. وإلا - إرجاع -1. |
+| [epsg(epsg_code)](#epsg_epsg_code_1) | ينشئ معرفاً جديداً يمثل معرف EPSG بالرمز <paramref name="epsgCode" />. |
+| [get_epsg_code()](#get_epsg_code__2) | إذا كان هذا الكائن يمثل معرف EPSG صالح (مثلاً - اسم الجهة هو "EPSG" والمعرف الفريد للجهة هو عدد صحيح) -<br/>            إرجاعه. وإلا - إرجاع -1. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.spatialreferencing/identifier/
  Identifier(authority_name, authority_unique_identifier) 
 ```
 
-إنشاء مثال جديد.
+إنشاء كائن جديد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | authority_name | string | [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 | authority_unique_identifier | string | [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
@@ -52,19 +52,19 @@ url: /ar/python-net/aspose.gis.spatialreferencing/identifier/
  epsg(epsg_code) 
 ```
 
-ينشئ معرفًا جديدًا يمثل معرف EPSG بالرمز <paramref name="epsgCode" />.
+ينشئ معرفاً جديداً يمثل معرف EPSG بالرمز <paramref name="epsgCode" />.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | epsg_code | int | رمز EPSG. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | معرف جديد مع [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" و [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/> إذا كان <paramref name="epsgCode" /> أقل من 0 - إرجاع <see langword="null" />; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | معرف جديد مع [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" و[Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            إذا كان <paramref name="epsgCode" /> أقل من 0 - إرجاع <see langword="null" />; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,11 +74,11 @@ url: /ar/python-net/aspose.gis.spatialreferencing/identifier/
  get_epsg_code() 
 ```
 
-إذا كان هذا الكائن يمثل معرف EPSG صالح (مثال: - اسم السلطة هو "EPSG" ومعرف السلطة الفريد هو عدد صحيح) -<br/>            إرجاعه. وإلا - إرجاع -1.
+إذا كان هذا الكائن يمثل معرف EPSG صالح (مثلاً - اسم الجهة هو "EPSG" والمعرف الفريد للجهة هو عدد صحيح) -<br/>            إرجاعه. وإلا - إرجاع -1.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int | معرف EPSG الممثل بهذا الكائن. إذا لم يمثل هذا الكائن معرف EPSG - إرجاع -1. |
 

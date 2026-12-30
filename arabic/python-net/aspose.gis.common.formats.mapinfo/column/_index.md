@@ -1,5 +1,5 @@
 ---
-title: "Column فئة"
+title: "فئة Column"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.common.formats.mapinfo/column/
@@ -16,14 +16,14 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/column/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Column()](#Column__1) | يُنشئ مثلاً جديداً من الفئة Column |
+| [Column()](#Column__1) | ينشئ مثيلاً جديداً لفئة Column |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
-| الاسم | string | قراءة/كتابة |  |
-| precision | int | قراءة/كتابة |  |
-| width | int | قراءة/كتابة |  |
+| الاسم | string | r/w |  |
+| دقة | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/column/
  Column() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة Column
+ينشئ مثيلاً جديداً لفئة Column
 
 ### Method: get_type(type_name)  [static] {#get_type_type_name_1}
 
@@ -50,13 +50,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/column/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | type_name | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) |  |
 

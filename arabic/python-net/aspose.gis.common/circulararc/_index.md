@@ -1,5 +1,5 @@
 ---
-title: "CircularArc فئة"
+title: "فئة CircularArc"
 type: docs
 weight: 140
 url: /ar/python-net/aspose.gis.common/circulararc/
@@ -16,9 +16,9 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [CircularArc()](#CircularArc__1) | يُنشئ مثيلاً جديدًا من فئة CircularArc |
-| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | يُنشئ مثيلاً جديدًا من فئة CircularArc |
-| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | يُنشئ مثيلاً جديدًا من فئة CircularArc |
+| [CircularArc()](#CircularArc__1) | يقوم بإنشاء نسخة جديدة من الفئة CircularArc |
+| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | يقوم بإنشاء نسخة جديدة من الفئة CircularArc |
+| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | يقوم بإنشاء نسخة جديدة من الفئة CircularArc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -53,7 +53,7 @@ url: /ar/python-net/aspose.gis.common/circulararc/
  CircularArc() 
 ```
 
-يُنشئ مثيلاً جديدًا من فئة CircularArc
+يقوم بإنشاء نسخة جديدة من الفئة CircularArc
 
 ### Constructor: CircularArc(start, mid, end) {#CircularArc_start_mid_end_2}
 
@@ -62,11 +62,11 @@ url: /ar/python-net/aspose.gis.common/circulararc/
  CircularArc(start, mid, end) 
 ```
 
-يُنشئ مثيلاً جديدًا من فئة CircularArc
+يقوم بإنشاء نسخة جديدة من الفئة CircularArc
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
@@ -79,11 +79,11 @@ url: /ar/python-net/aspose.gis.common/circulararc/
  CircularArc(x0, y0, x1, y1, x2, y2) 
 ```
 
-يُنشئ مثيلاً جديدًا من فئة CircularArc
+يقوم بإنشاء نسخة جديدة من الفئة CircularArc
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x0 | double |  |
 | y0 | double |  |
@@ -103,13 +103,13 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other | [CircularArc](/psd/python-net/aspose.gis.common/circulararc) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -125,7 +125,7 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | نصف القطر | double |  |
@@ -135,7 +135,7 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [CircularArc](/psd/python-net/aspose.gis.common/circulararc) |  |
 
@@ -151,7 +151,7 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
@@ -160,7 +160,7 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [CircularArc](/psd/python-net/aspose.gis.common/circulararc) |  |
 
@@ -176,13 +176,13 @@ url: /ar/python-net/aspose.gis.common/circulararc/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| زاوية | double |  |
+| الزاوية | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 

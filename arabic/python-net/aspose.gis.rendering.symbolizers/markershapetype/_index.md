@@ -1,5 +1,5 @@
 ---
-title: "MarkerShapeType تعداد"
+title: "تعداد MarkerShapeType"
 type: docs
 weight: 160
 url: /ar/python-net/aspose.gis.rendering.symbolizers/markershapetype/
@@ -20,5 +20,5 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 | CROSS | شكل صليب. |
 | SQUARE | شكل مربع. |
 | STAR | شكل نجمة. |
-| TRIANGLE | شكل مثلث. |
-| X | 'X' شكل حرف. |
+| مثلث | شكل مثلث. |
+| X | شكل حرف 'X'. |

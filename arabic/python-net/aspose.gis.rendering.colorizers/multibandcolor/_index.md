@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | يُنشئ مثلاً جديداً من الفئة [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) |
+| [MultiBandColor()](#MultiBandColor__1) | ينشئ مثلاً جديداً من الفئة [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | يحدد المكوّن ألفا للراستر الخاص بنا. |
 | blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | يحدد المكوّن الأزرق للراستر الخاص بنا. |
 | green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | يحدد المكوّن الأخضر للراستر الخاص بنا. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | ال [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) لا يرسم شيئًا ويتخطى فعليًا عملية رسم الخلايا التي يُطبق عليها. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | يقوم الـ [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) برسم لا شيء ويتخطى فعليًا عملية تصيير الخلايا التي يُطبّق عليها. |
 | red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | يحدد المكوّن الأحمر للراستر الخاص بنا. |
 
 
@@ -36,5 +36,5 @@ url: /ar/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/)
+ينشئ مثلاً جديداً من الفئة [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/).
 

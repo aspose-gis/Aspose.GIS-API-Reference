@@ -1,5 +1,5 @@
 ---
-title: "MidReader فئة"
+title: "فئة MidReader"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/
@@ -18,8 +18,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | يقوم بإنشاء نسخة جديدة من فئة MidReader |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | يقوم بإنشاء نسخة جديدة من فئة MidReader |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | يُنشئ مثيلًا جديدًا من الفئة MidReader |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | يُنشئ مثيلًا جديدًا من الفئة MidReader |
 
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_1}
@@ -29,14 +29,14 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
  MidReader(path, separator, encoding) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة MidReader
+يُنشئ مثيلًا جديدًا من الفئة MidReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
-| separator | حرف |  |
+| separator | char |  |
 | الترميز | System.Text.Encoding |  |
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_2}
@@ -46,13 +46,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
  MidReader(path, separator, encoding) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة MidReader
+يُنشئ مثيلًا جديدًا من الفئة MidReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| separator | حرف |  |
+| separator | char |  |
 | الترميز | System.Text.Encoding |  |
 

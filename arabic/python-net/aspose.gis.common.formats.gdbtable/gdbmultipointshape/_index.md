@@ -18,16 +18,16 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbMultiPointShape()](#GdbMultiPointShape__1) | يقوم بتهيئة نسخة جديدة من الفئة GdbMultiPointShape |
+| [GdbMultiPointShape()](#GdbMultiPointShape__1) | يقوم بإنشاء نسخة جديدة من الفئة GdbMultiPointShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r/w |    |
 | has_m | bool | r |  |
 | has_z | bool | r |  |
-| m | double | قراءة/كتابة |  |
+| m | double | r/w |  |
 | xy | [Coordinate[]](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| z | double | قراءة/كتابة |  |
+| z | double | r/w |  |
 
 
 ### Constructor: GdbMultiPointShape() {#GdbMultiPointShape__1}
@@ -37,5 +37,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
  GdbMultiPointShape() 
 ```
 
-يقوم بتهيئة نسخة جديدة من الفئة GdbMultiPointShape
+يقوم بإنشاء نسخة جديدة من الفئة GdbMultiPointShape
 

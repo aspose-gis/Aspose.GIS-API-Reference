@@ -5,7 +5,7 @@ weight: 150
 url: /ar/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 
-يحدد الجانب الذي سيتم محاذاته أفقياً.
+يحدد الجانب الذي يجب محاذاته أفقيًا.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 

@@ -1,5 +1,5 @@
 ---
-title: "JoinOptions فئة"
+title: "JoinOptions الفئة"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.relationship.joins/joinoptions/
@@ -20,10 +20,10 @@ url: /ar/python-net/aspose.gis.relationship.joins/joinoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| join_attribute_name | string | r/w | يحدد اسم سمة للطبقة المرتبطة سيتم استخدام قيمتها في [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/). |
-| join_attribute_names | list[str] | قراءة/كتابة | يحدد قائمة بأسماء السمات التي سيتم ربطها.<br/>            إذا كانت <see langword="null" /> أو فارغة، سيتم ربط جميع سمات الطبقة المرتبطة. |
-| joined_attributes_prefix | string | قراءة/كتابة | يحدد سلسلة بادئة لأسماء السمات المرتبطة. القيمة الافتراضية هي "joined_". |
-| target_attribute_name | string | r/w | يحدد اسم سمة للطبقة الرئيسية سيتم استخدام قيمتها في [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/). |
+| join_attribute_name | string | r/w | يحدد اسم سمة للطبقة المدمجة التي سيتم استخدام قيمتها في [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/). |
+| join_attribute_names | list[str] | r/w | يحدد قائمة بأسماء السمات التي سيتم دمجها.<br/>            إذا كانت <see langword="null" /> أو فارغة، فسيتم دمج جميع سمات الطبقة المدمجة. |
+| joined_attributes_prefix | string | r/w | يحدد سلسلة بادئة لأسماء السمات المدمجة. القيمة الافتراضية هي "joined_". |
+| target_attribute_name | string | r/w | يحدد اسم سمة للطبقة الرئيسية التي سيتم استخدام قيمتها في [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/). |
 
 
 ### Constructor: JoinOptions() {#JoinOptions__1}

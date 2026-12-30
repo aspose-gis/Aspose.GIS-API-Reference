@@ -1,5 +1,5 @@
 ---
-title: "AttributesConverterActions Class"
+title: "فئة AttributesConverterActions"
 type: docs
 weight: 50
 url: /ar/python-net/aspose.gis/attributesconverteractions/
@@ -16,11 +16,11 @@ url: /ar/python-net/aspose.gis/attributesconverteractions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [AttributesConverterActions()](#AttributesConverterActions__1) | ينشئ مثيلاً جديداً لفئة AttributesConverterActions |
+| [AttributesConverterActions()](#AttributesConverterActions__1) | يُنشئ مثيلًا جديدًا لفئة AttributesConverterActions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| استبعاد | bool | قراءة/كتابة | يضبط <see langword="true" /> لاستبعاد الخاصية من الطبقة الوجهة. القيمة الأولية هي <see langword="false" />. |
+| استبعاد | bool | r/w | يضبط <see langword="true" /> لاستبعاد الخاصية من طبقة الوجهة. القيمة الأولية هي <see langword="false" />. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}
@@ -30,5 +30,5 @@ url: /ar/python-net/aspose.gis/attributesconverteractions/
  AttributesConverterActions() 
 ```
 
-ينشئ مثيلاً جديداً لفئة AttributesConverterActions
+يُنشئ مثيلًا جديدًا لفئة AttributesConverterActions
 

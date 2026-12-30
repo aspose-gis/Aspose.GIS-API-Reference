@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.labeling/simplelabelposition/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | يُنشئ مثلاً جديداً من الفئة SimpleLabelPosition |
+| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | ينشئ مثيلاً جديدًا لفئة SimpleLabelPosition |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.labeling/simplelabelposition/
  SimpleLabelPosition(rectangle, rotation, cost) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة SimpleLabelPosition
+ينشئ مثيلاً جديدًا لفئة SimpleLabelPosition
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | rectangle | [Rectangle](/psd/python-net/aspose.gis.common/rectangle/) |  |
 | دوران | double |  |

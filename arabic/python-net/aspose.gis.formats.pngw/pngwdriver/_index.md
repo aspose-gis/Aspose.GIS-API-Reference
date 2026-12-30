@@ -1,5 +1,5 @@
 ---
-title: "PngWDriver فئة"
+title: "الفئة PngWDriver"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.formats.pngw/pngwdriver/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.formats.pngw/pngwdriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا المشغل يمكنه فتح طبقات الراستر. |
+| can_open_layers | bool | r | يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح طبقات الراستر. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,13 +39,13 @@ url: /ar/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | مثال على [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
 
@@ -61,13 +61,13 @@ url: /ar/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | مثال على [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
 
@@ -83,14 +83,14 @@ url: /ar/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | المسار إلى الملف. |
-| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | خيارات خاصة بالمشغل. |
+| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | مثال على [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
 
@@ -106,14 +106,14 @@ url: /ar/python-net/aspose.gis.formats.pngw/pngwdriver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | المسار إلى الملف. |
-| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | خيارات خاصة بالمشغل. |
+| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | خيارات خاصة بالسائق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | مثال على [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/). |
 

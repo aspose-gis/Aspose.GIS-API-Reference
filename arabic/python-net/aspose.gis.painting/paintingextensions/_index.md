@@ -1,5 +1,5 @@
 ---
-title: "PaintingExtensions فئة"
+title: "PaintingExtensions الفئة"
 type: docs
 weight: 100
 url: /ar/python-net/aspose.gis.painting/paintingextensions/
@@ -30,13 +30,13 @@ url: /ar/python-net/aspose.gis.painting/paintingextensions/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | options | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions) |  |
 

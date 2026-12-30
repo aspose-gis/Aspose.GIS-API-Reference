@@ -1,5 +1,5 @@
 ---
-title: "PrimeMeridianEntry فئة"
+title: "فئة PrimeMeridianEntry"
 type: docs
 weight: 70
 url: /ar/python-net/aspose.gis.epsg/primemeridianentry/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.epsg/primemeridianentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | يُنشئ مثلاً جديداً من الفئة PrimeMeridianEntry |
-| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | يُنشئ مثلاً جديداً من الفئة PrimeMeridianEntry |
+| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | إنشاء نسخة جديدة من الفئة PrimeMeridianEntry |
+| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | إنشاء نسخة جديدة من الفئة PrimeMeridianEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.epsg/primemeridianentry/
  PrimeMeridianEntry() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة PrimeMeridianEntry
+إنشاء نسخة جديدة من الفئة PrimeMeridianEntry
 
 ### Constructor: PrimeMeridianEntry(name, longitude_in_degrees) {#PrimeMeridianEntry_name_longitude_in_degrees_2}
 
@@ -45,11 +45,11 @@ url: /ar/python-net/aspose.gis.epsg/primemeridianentry/
  PrimeMeridianEntry(name, longitude_in_degrees) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة PrimeMeridianEntry
+إنشاء نسخة جديدة من الفئة PrimeMeridianEntry
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | longitude_in_degrees | double |  |
@@ -65,14 +65,14 @@ url: /ar/python-net/aspose.gis.epsg/primemeridianentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | longitude_in_degrees | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PrimeMeridianEntry](/psd/python-net/aspose.gis.epsg/primemeridianentry) |  |
 

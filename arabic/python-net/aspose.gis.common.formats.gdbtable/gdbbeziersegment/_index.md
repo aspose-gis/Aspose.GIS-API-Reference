@@ -1,5 +1,5 @@
 ---
-title: "GdbBezierSegment فئة"
+title: "فئة GdbBezierSegment"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbBezierSegment()](#GdbBezierSegment__1) | يقوم بتهيئة نسخة جديدة من الفئة GdbBezierSegment |
+| [GdbBezierSegment()](#GdbBezierSegment__1) | يقوم بإنشاء نسخة جديدة من الفئة GdbBezierSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | int | قراءة/كتابة |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbBezierSegment() {#GdbBezierSegment__1}
@@ -35,5 +35,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/
  GdbBezierSegment() 
 ```
 
-يقوم بتهيئة نسخة جديدة من الفئة GdbBezierSegment
+يقوم بإنشاء نسخة جديدة من الفئة GdbBezierSegment
 

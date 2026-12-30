@@ -1,5 +1,5 @@
 ---
-title: "IndexableStreamReader فئة"
+title: "الفئة IndexableStreamReader"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.common.io/indexablestreamreader/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.io/indexablestreamreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | يقوم بإنشاء نسخة جديدة من فئة IndexableStreamReader |
+| [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | يُنشئ مثيلًا جديدًا من الفئة IndexableStreamReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,11 +35,11 @@ url: /ar/python-net/aspose.gis.common.io/indexablestreamreader/
  IndexableStreamReader(stream) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة IndexableStreamReader
+يُنشئ مثيلًا جديدًا من الفئة IndexableStreamReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | stream | [BomStream](/psd/python-net/aspose.gis.common.io/bomstream) |  |
 

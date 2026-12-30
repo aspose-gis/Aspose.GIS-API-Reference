@@ -1,5 +1,5 @@
 ---
-title: "SolidPainterBrush فئة"
+title: "فئة SolidPainterBrush"
 type: docs
 weight: 130
 url: /ar/python-net/aspose.gis.painting/solidpainterbrush/
@@ -18,12 +18,12 @@ url: /ar/python-net/aspose.gis.painting/solidpainterbrush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SolidPainterBrush()](#SolidPainterBrush__1) | تهيئة نسخة جديدة من فئة SolidPainterBrush |
-| [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | تهيئة نسخة جديدة من فئة SolidPainterBrush |
+| [SolidPainterBrush()](#SolidPainterBrush__1) | يقوم بإنشاء نسخة جديدة من فئة SolidPainterBrush |
+| [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | يقوم بإنشاء نسخة جديدة من فئة SolidPainterBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| اللون | System.Drawing.Color | r |  |
+| color | System.Drawing.Color | r |  |
 | no_brush [static] | [SolidPainterBrush](/psd/python-net/aspose.gis.painting/solidpainterbrush) | r |    |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) | r |    |
 ## **Methods**
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.painting/solidpainterbrush/
  SolidPainterBrush() 
 ```
 
-تهيئة نسخة جديدة من فئة SolidPainterBrush
+يقوم بإنشاء نسخة جديدة من فئة SolidPainterBrush
 
 ### Constructor: SolidPainterBrush(color, style) {#SolidPainterBrush_color_style_2}
 
@@ -48,13 +48,13 @@ url: /ar/python-net/aspose.gis.painting/solidpainterbrush/
  SolidPainterBrush(color, style) 
 ```
 
-تهيئة نسخة جديدة من فئة SolidPainterBrush
+يقوم بإنشاء نسخة جديدة من فئة SolidPainterBrush
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| اللون | System.Drawing.Color |  |
+| color | System.Drawing.Color |  |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}
@@ -68,7 +68,7 @@ url: /ar/python-net/aspose.gis.painting/solidpainterbrush/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

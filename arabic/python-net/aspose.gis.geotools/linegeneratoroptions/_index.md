@@ -16,17 +16,17 @@ url: /ar/python-net/aspose.gis.geotools/linegeneratoroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LineGeneratorOptions()](#LineGeneratorOptions__1) | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
+| [LineGeneratorOptions()](#LineGeneratorOptions__1) | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| العدد | int | قراءة/كتابة | عدد الخطوط التي سيتم إنشاؤها. |
+| العدد | int | r/w | عدد الخطوط لإنشائها. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | وضع التوضع في الخلايا المُولدة. |
-| seed | int | قراءة/كتابة | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| seed | int | r/w | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية شبه العشوائية. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | استنساخ الكائن إلى كائن آخر. |
+| [clone()](#clone__1) | استنساخ الكائن إلى آخر. |
 
 
 ### Constructor: LineGeneratorOptions() {#LineGeneratorOptions__1}
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.geotools/linegeneratoroptions/
  LineGeneratorOptions() 
 ```
 
-إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
+إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
 
 ### Method: clone() {#clone__1}
 
@@ -45,11 +45,11 @@ url: /ar/python-net/aspose.gis.geotools/linegeneratoroptions/
  clone() 
 ```
 
-استنساخ الكائن إلى كائن آخر.
+استنساخ الكائن إلى آخر.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | استنساخ الكائن إلى آخر [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
 

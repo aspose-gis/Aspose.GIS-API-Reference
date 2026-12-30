@@ -18,13 +18,13 @@ url: /ar/python-net/aspose.gis.rendering/rastermaplayer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | ينشئ مثلاً جديداً. |
+| [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | مُلوّن لاستخدامه في عرض خلايا الصورة النقطية. |
-| opacity | double | قراءة/كتابة | شفافية الطبقة. |
-| resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | يحدد خيارات التشويه للطبقة على الخريطة. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer لاستخدامه لتصيير خلايا الصورة النقطية. |
+| opacity | double | r/w | شفافية الطبقة. |
+| resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | يحدد خيارات الالتواء للطبقة على الخريطة. |
 
 
 ### Constructor: RasterMapLayer(layer, colorizer, keep_open) {#RasterMapLayer_layer_colorizer_keep_open_1}
@@ -34,13 +34,13 @@ url: /ar/python-net/aspose.gis.rendering/rastermaplayer/
  RasterMapLayer(layer, colorizer, keep_open) 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | طبقة نقطية. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | مُرمّز لاستخدامه في عرض الطبقة. إذا كان <see langword=\"null\" />، سيتم استخدام المُلوّن الافتراضي. |
-| keep_open | bool | <see langword=\"true\" /> لترك الطبقة مفتوحة بعد التخلص من كائن [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); وإلا، <see langword=\"false\" />. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer لاستخدامه لتصيير الطبقة. إذا كان <see langword="null" />, سيتم استخدام المُلوّن الافتراضي. |
+| keep_open | bool | <see langword="true" /> لترك الطبقة مفتوحة بعد التخلص من كائن [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/); وإلا، <see langword="false" />. |
 

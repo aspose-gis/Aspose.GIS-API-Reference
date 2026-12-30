@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Polygon()](#Polygon__1) | يقوم بإنشاء نسخة جديدة من فئة Polygon |
+| [Polygon()](#Polygon__1) | يُنشئ مثلاً جديداً من فئة Polygon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| exterior_ring | System.Collections.Generic.List<Coordinate> | قراءة/كتابة |  |
-| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | قراءة/كتابة |  |
+| exterior_ring | System.Collections.Generic.List<Coordinate> | r/w |  |
+| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
 
 
 ### Constructor: Polygon() {#Polygon__1}
@@ -31,5 +31,5 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
  Polygon() 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة Polygon
+يُنشئ مثلاً جديداً من فئة Polygon
 

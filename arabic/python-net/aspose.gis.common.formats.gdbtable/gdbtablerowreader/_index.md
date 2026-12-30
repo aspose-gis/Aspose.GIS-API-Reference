@@ -50,7 +50,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -66,7 +66,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | datetime |  |
 
@@ -82,7 +82,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | float |  |
 
@@ -98,7 +98,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -114,7 +114,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | Guid |  |
 
@@ -130,7 +130,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | Guid |  |
 
@@ -146,7 +146,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | short |  |
 
@@ -162,7 +162,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -178,7 +178,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -194,7 +194,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [GdbShape](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbshape) |  |
 
@@ -210,7 +210,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -226,7 +226,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

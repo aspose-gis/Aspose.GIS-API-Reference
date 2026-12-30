@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapLayersGenerator()](#MapLayersGenerator__1) | يُهيئ نسخة جديدة من فئة MapLayersGenerator |
+| [MapLayersGenerator()](#MapLayersGenerator__1) | يُهيئ نسخة جديدة من الفئة MapLayersGenerator class |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /ar/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
  MapLayersGenerator() 
 ```
 
-يُهيئ نسخة جديدة من فئة MapLayersGenerator
+يُهيئ نسخة جديدة من الفئة MapLayersGenerator class
 
 ### Method: get_list_of_layers(options)  [static] {#get_list_of_layers_options_1}
 
@@ -44,15 +44,15 @@ url: /ar/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | options | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | خيارات مولد الخريطة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| System.Collections.Generic.List<VectorLayer> | قائمة الطبقات مع الهندسة المُولدة. |
+| System.Collections.Generic.List<VectorLayer> | قائمة الطبقات مع الهندسة المُولَّدة. |
 
 
 ### Method: produce_map(options)  [static] {#produce_map_options_2}
@@ -66,13 +66,13 @@ url: /ar/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | options | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | خيارات مولد الخريطة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Map](/psd/python-net/aspose.gis.rendering/map/) | الخريطة المكتملة. |
 

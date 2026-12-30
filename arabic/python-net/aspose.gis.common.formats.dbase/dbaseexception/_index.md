@@ -1,5 +1,5 @@
 ---
-title: "DBaseException فئة"
+title: "فئة DBaseException"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseexception/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [DBaseException()](#DBaseException__1) | يُنشئ مثيلًا جديدًا من فئة DBaseException |
-| [DBaseException(message)](#DBaseException_message_2) | يُنشئ مثيلًا جديدًا من فئة DBaseException |
+| [DBaseException()](#DBaseException__1) | يُنشئ مثلاً جديداً من فئة DBaseException |
+| [DBaseException(message)](#DBaseException_message_2) | يُنشئ مثلاً جديداً من فئة DBaseException |
 
 
 ### Constructor: DBaseException() {#DBaseException__1}
@@ -27,7 +27,7 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException() 
 ```
 
-يُنشئ مثيلًا جديدًا من فئة DBaseException
+يُنشئ مثلاً جديداً من فئة DBaseException
 
 ### Constructor: DBaseException(message) {#DBaseException_message_2}
 
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException(message) 
 ```
 
-يُنشئ مثيلًا جديدًا من فئة DBaseException
+يُنشئ مثلاً جديداً من فئة DBaseException
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الرسالة | string |  |
 

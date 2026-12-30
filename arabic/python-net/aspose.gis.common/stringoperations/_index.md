@@ -1,5 +1,5 @@
 ---
-title: "StringOperations فئة"
+title: "فئة StringOperations"
 type: docs
 weight: 870
 url: /ar/python-net/aspose.gis.common/stringoperations/
@@ -31,13 +31,13 @@ url: /ar/python-net/aspose.gis.common/stringoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -53,7 +53,7 @@ url: /ar/python-net/aspose.gis.common/stringoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 | النمط | string |  |
@@ -61,7 +61,7 @@ url: /ar/python-net/aspose.gis.common/stringoperations/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

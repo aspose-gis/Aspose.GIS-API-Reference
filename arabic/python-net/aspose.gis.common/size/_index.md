@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common/size/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Size()](#Size__1) | يُهيئ مثيلًا جديدًا من فئة Size |
-| [Size(width, height)](#Size_width_height_2) | يُهيئ مثيلًا جديدًا من فئة Size |
+| [Size()](#Size__1) | يُنشئ مثلاً جديداً من الفئة Size |
+| [Size(width, height)](#Size_width_height_2) | يُنشئ مثلاً جديداً من الفئة Size |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.common/size/
  Size() 
 ```
 
-يُهيئ مثيلًا جديدًا من فئة Size
+يُنشئ مثلاً جديداً من الفئة Size
 
 ### Constructor: Size(width, height) {#Size_width_height_2}
 
@@ -45,11 +45,11 @@ url: /ar/python-net/aspose.gis.common/size/
  Size(width, height) 
 ```
 
-يُهيئ مثيلًا جديدًا من فئة Size
+يُنشئ مثلاً جديداً من الفئة Size
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | width | double |  |
 | الارتفاع | double |  |
@@ -65,7 +65,7 @@ url: /ar/python-net/aspose.gis.common/size/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 

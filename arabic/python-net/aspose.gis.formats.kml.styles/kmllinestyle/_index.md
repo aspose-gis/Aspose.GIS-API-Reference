@@ -1,5 +1,5 @@
 ---
-title: "فئة KmlLineStyle"
+title: "KmlLineStyle فئة"
 type: docs
 weight: 90
 url: /ar/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
@@ -18,13 +18,13 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | ينشئ نسخة جديدة من فئة KmlLineStyle |
+| [KmlLineStyle()](#KmlLineStyle__1) | ينشئ نسخة جديدة من الفئة KmlLineStyle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| اللون | System.Drawing.Color | قراءة/كتابة | يحدد لون العنصر الرسومي. القيمة الافتراضية . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | يحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: عادي. |
-| width | double | قراءة/كتابة | عرض الخط، بالبكسل. القيمة الافتراضية هي '1'. |
+| color | System.Drawing.Color | r/w | يحدد لون العنصر الرسومي. القيمة الافتراضية . |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | يحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: normal. |
+| width | double | r/w | عرض الخط، بالبكسل. القيمة الافتراضية هي '1'. |
 
 
 ### Constructor: KmlLineStyle() {#KmlLineStyle__1}
@@ -34,5 +34,5 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-ينشئ نسخة جديدة من فئة KmlLineStyle
+ينشئ نسخة جديدة من الفئة KmlLineStyle
 

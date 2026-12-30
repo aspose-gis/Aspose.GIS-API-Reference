@@ -16,11 +16,11 @@ url: /ar/python-net/aspose.gis.labeling.line/symboltetragon/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | إنشاء نسخة جديدة من الفئة SymbolTetragon |
+| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | يقوم بإنشاء نسخة جديدة من فئة SymbolTetragon |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| زاوية | double | r |  |
+| الزاوية | double | r |  |
 | symbol_index | int | r |  |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 ## **Methods**
@@ -36,16 +36,16 @@ url: /ar/python-net/aspose.gis.labeling.line/symboltetragon/
  SymbolTetragon(x, y, width, height, angle, symbol_index) 
 ```
 
-إنشاء نسخة جديدة من الفئة SymbolTetragon
+يقوم بإنشاء نسخة جديدة من فئة SymbolTetragon
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
 | width | double |  |
 | الارتفاع | double |  |
-| زاوية | double |  |
+| الزاوية | double |  |
 | symbol_index | int |  |
 

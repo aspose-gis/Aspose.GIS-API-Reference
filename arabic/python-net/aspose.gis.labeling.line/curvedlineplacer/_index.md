@@ -1,5 +1,5 @@
 ---
-title: "CurvedLinePlacer فئة"
+title: "فئة CurvedLinePlacer"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.labeling.line/curvedlineplacer/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.labeling.line/curvedlineplacer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | ينشئ مثيلًا جديدًا لفئة CurvedLinePlacer |
+| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | يُنشئ نسخة جديدة من فئة CurvedLinePlacer |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -32,11 +32,11 @@ url: /ar/python-net/aspose.gis.labeling.line/curvedlineplacer/
  CurvedLinePlacer(context, label_widths) 
 ```
 
-ينشئ مثيلًا جديدًا لفئة CurvedLinePlacer
+يُنشئ نسخة جديدة من فئة CurvedLinePlacer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | context | [LinePlacerContext](/psd/python-net/aspose.gis.labeling.line/lineplacercontext) |  |
 | label_widths | double |  |
