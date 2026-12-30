@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [KmlItemIcon()](#KmlItemIcon__1) | KmlItemIcon 클래스의 새 인스턴스를 초기화합니다 |
+| [KmlItemIcon()](#KmlItemIcon__1) | KmlItemIcon 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| href | string | r/w | 리소스 위치를 URL로 지정합니다.<br/>            기본값은 <see langword="null" />이며, 이는 href가 없음을 의미합니다. |
+| href | string | r/w | 리소스 위치를 URL로 지정합니다.<br/>            기본값은 <see langword=\"null\" />이며, 이는 href가 없음을 의미합니다. |
 | state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | NetworkLink 또는 폴더의 현재 상태를 지정합니다.<br/>            기본값은 [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/)입니다. |
 | sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | NetworkLink 또는 폴더의 추가 상태를 지정합니다.<br/>            기본값은 [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/)입니다. |
 
@@ -32,5 +32,5 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
  KmlItemIcon() 
 ```
 
-KmlItemIcon 클래스의 새 인스턴스를 초기화합니다
+KmlItemIcon 클래스의 새 인스턴스를 초기화합니다.
 

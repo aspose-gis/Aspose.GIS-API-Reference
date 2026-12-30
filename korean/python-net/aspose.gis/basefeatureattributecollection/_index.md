@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis/basefeatureattributecollection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | count | int | r | 특정 [Feature](/psd/python-net/aspose.gis/feature/)의 속성 수를 가져옵니다. |
 | is_locked | bool | r | 이 속성 컬렉션이 잠겨 있는지 여부를 나타내는 값을 가져옵니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | 컬렉션에 속성을 추가합니다. |
 | [contains(name)](#contains_name_2) | 속성 컬렉션에 지정된 이름의 속성이 포함되어 있는지 확인합니다. |
@@ -63,7 +63,7 @@ url: /ko/python-net/aspose.gis/basefeatureattributecollection/
 
 | 형식 | 설명 |
 | :- | :- |
-| bool | <see langword="true" /> 지정된 이름의 속성이 속성 컬렉션에 포함되어 있으면; 그렇지 않으면 <see langword="false" />. |
+| bool | <see langword=\"true\" /> 지정된 이름의 속성이 속성 컬렉션에 포함된 경우; 그렇지 않으면 <see langword=\"false\" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}

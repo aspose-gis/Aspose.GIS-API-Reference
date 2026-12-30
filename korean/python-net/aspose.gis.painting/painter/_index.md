@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.painting/painter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Painter(engine)](#Painter_engine_1) | Painter 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | 폰트 | System.Drawing.Font | r/w |  |
@@ -27,7 +27,7 @@ url: /ko/python-net/aspose.gis.painting/painter/
 | rounded_width | double | r |  |
 | tranformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | draw_characters(path) |  |
 | draw_ellipse(center, rx, ry) |  |

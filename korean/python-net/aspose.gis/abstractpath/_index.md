@@ -14,24 +14,24 @@ url: /ko/python-net/aspose.gis/abstractpath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| location | string | r | 이 <c>AbstractPath</c>의 위치에 대한 문자열 표현을 가져옵니다. |
-| separator | char | r | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 문자열의 디렉터리 수준을 구분하는 구분 문자를 가져옵니다. |
+| 위치 | string | r | 이 <c>AbstractPath</c>의 위치에 대한 문자열 표현을 가져옵니다. |
+| separator | char | r | [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 문자열의 디렉터리 수준을 구분하는 데 사용되는 구분 문자를 가져옵니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [combine(location)](#combine_location_1) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 지정된 경로 구성 요소와 결합합니다. |
+| [combine(location)](#combine_location_1) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)와 지정된 경로 구성 요소를 결합합니다. |
 | delete() | 이 경로가 가리키는 파일을 삭제합니다. |
-| [from_local_path(path)](#from_local_path_path_2) | 로컬 파일 시스템의 위치를 나타내는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 생성합니다. |
-| [from_stream(stream)](#from_stream_stream_3) | 스트림에서 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 생성합니다. |
+| [from_local_path(path)](#from_local_path_path_2) | 로컬 파일 시스템의 위치를 나타내는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)을 생성합니다. |
+| [from_stream(stream)](#from_stream_stream_3) | 스트림에서 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)을 생성합니다. |
 | [get_extension()](#get_extension__4) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 확장자를 반환합니다. |
 | [get_file_name()](#get_file_name__5) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 파일 이름과 확장자를 반환합니다. |
-| [get_file_name_without_extension()](#get_file_name_without_extension__6) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 파일 이름을 확장자 없이 반환합니다. |
+| [get_file_name_without_extension()](#get_file_name_without_extension__6) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 확장자 없이 파일 이름을 반환합니다. |
 | [is_file()](#is_file__7) | 이 경로가 읽기용으로 열 수 있는 기존 파일을 가리키는지 여부를 나타내는 값을 가져옵니다. |
 | [list_directory()](#list_directory__8) | 디렉터리인 경우 이 <c>AbstractPath</c> 내부에 위치한 경로들을 반환합니다. |
 | [open(access)](#open_access_9) | 이 <c>AbstractPath</c>를 파일로 엽니다. |
-| [with_extension(new_extension)](#with_extension_new_extension_10) | 파일 확장자를 지정된 값으로 변경한 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 반환합니다. |
+| [with_extension(new_extension)](#with_extension_new_extension_10) | 파일 확장자를 지정된 값으로 변경한 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)을 반환합니다. |
 
 
 ### Method: combine(location) {#combine_location_1}
@@ -41,19 +41,19 @@ url: /ko/python-net/aspose.gis/abstractpath/
  combine(location) 
 ```
 
-이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 지정된 경로 구성 요소와 결합합니다.
+이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)와 지정된 경로 구성 요소를 결합합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| location | string | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)에 추가할 경로 구성 요소. |
+| location | string | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)에 추가할 경로 구성 요소입니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)와 인수의 위치를 결합한 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)을 가리키는 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/).<br/>            인수. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)와 <br/>인수의 위치를 결합한 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)을 가리키는 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)입니다. |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -63,19 +63,19 @@ url: /ko/python-net/aspose.gis/abstractpath/
  from_local_path(path) 
 ```
 
-로컬 파일 시스템의 위치를 나타내는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 생성합니다.
+로컬 파일 시스템의 위치를 나타내는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)을 생성합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 로컬 파일 시스템의 경로, 예: <c>"C:\\file.shp"</c> 또는 <c>"D:\\directory\\"</c>. |
+| path | string | 로컬 파일 시스템상의 경로이며, 예를 들어 <c>"C:\\file.shp"</c> 또는 <c>"D:\\directory\\"</c>와 같습니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | <paramref name="path" />에 정의된 위치를 나타내는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)입니다. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | <paramref name="path" />에 의해 정의된 위치를 나타내는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)입니다. |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -85,19 +85,19 @@ url: /ko/python-net/aspose.gis/abstractpath/
  from_stream(stream) 
 ```
 
-스트림에서 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 생성합니다.
+스트림에서 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)을 생성합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 생성하기 위한 스트림. <c>Aspose.GIS</c>는 스트림을 해제하지 않습니다. |
+| stream | _io.BufferedRandom | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 생성하기 위한 스트림입니다. <c>Aspose.GIS</c>는 스트림을 해제하지 않습니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 지정된 스트림을 내용으로 갖는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 인스턴스. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 지정된 스트림을 내용으로 갖는 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) 인스턴스입니다. |
 
 
 ### Method: get_extension() {#get_extension__4}
@@ -113,7 +113,7 @@ url: /ko/python-net/aspose.gis/abstractpath/
 
 | 형식 | 설명 |
 | :- | :- |
-| string | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 확장자(점 "." 포함) 또는<br/>            확장자가 없을 경우 빈 문자열. |
+| string | 이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 확장자(점 "." 포함) 또는 <br/>해당 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)에 확장자가 없을 경우 빈 문자열입니다. |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -129,7 +129,7 @@ url: /ko/python-net/aspose.gis/abstractpath/
 
 | 형식 | 설명 |
 | :- | :- |
-| string | 마지막 [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 문자 뒤의 문자열은 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)에 있습니다.<br/>            마지막 문자가 [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/)이면 빈 문자열을 반환합니다.<br/>            [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)에 [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 문자가 없으면 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 자체<br/>            반환됩니다. |
+| string | 이 [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)에서 마지막 [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 문자 뒤의 문자열입니다. 만약 <br/>마지막 문자가 [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 문자라면 빈 문자열이 반환됩니다. 만약 <br/>[AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)에 [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) 문자가 전혀 없으면, [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) 자체가 반환됩니다. |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -139,13 +139,13 @@ url: /ko/python-net/aspose.gis/abstractpath/
  get_file_name_without_extension() 
 ```
 
-이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 파일 이름을 확장자 없이 반환합니다.
+이 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)의 확장자 없이 파일 이름을 반환합니다.
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| string | [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/)가 반환하는 문자열에서 마지막 점과 그 뒤의 모든 문자를 제외한 문자열. |
+| string | [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/)이 반환하는 문자열에서 마지막 점과 그 뒤의 모든 문자를 제외한 문자열입니다. |
 
 
 ### Method: is_file() {#is_file__7}
@@ -177,7 +177,7 @@ url: /ko/python-net/aspose.gis/abstractpath/
 
 | 형식 | 설명 |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPath> | 이 <c>AbstractPath</c> 내부에 있는 경로. |
+| System.Collections.Generic.IEnumerable<AbstractPath> | 이 <c>AbstractPath</c> 내부에 위치한 경로입니다. |
 
 
 ### Method: open(access) {#open_access_9}
@@ -209,18 +209,18 @@ url: /ko/python-net/aspose.gis/abstractpath/
  with_extension(new_extension) 
 ```
 
-파일 확장자를 지정된 값으로 변경한 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)를 반환합니다.
+파일 확장자를 지정된 값으로 변경한 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)을 반환합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| new_extension | string | 새로운 확장자. |
+| new_extension | string | 새 확장자입니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 같은 디렉터리의 파일을 가리키지만 새로운 확장자를 가진 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)입니다. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 같은 디렉터리 내에 파일을 가리키지만 새 확장자를 가진 새로운 [AbstractPath](/psd/python-net/aspose.gis/abstractpath/)입니다. |
 
 

@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.common.formats.wkb/wkbtype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | CIRCULAR_STRING |  |
 | COMPOUND_CURVE |  |
@@ -26,7 +26,7 @@ url: /ko/python-net/aspose.gis.common.formats.wkb/wkbtype/
 | MULTI_POINT |  |
 | MULTI_POLYGON |  |
 | MULTI_SURFACE |  |
-| 점 |  |
+| POINT |  |
 | POLYGON |  |
 | POLYHEDRAL_SURFACE |  |
 | TIN |  |

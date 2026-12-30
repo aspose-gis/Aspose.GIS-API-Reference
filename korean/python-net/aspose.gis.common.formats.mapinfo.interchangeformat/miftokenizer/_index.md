@@ -14,18 +14,18 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [MifTokenizer(path)](#MifTokenizer_path_1) | MifTokenizer 클래스의 새 인스턴스를 초기화합니다. |
-| [MifTokenizer(path)](#MifTokenizer_path_2) | MifTokenizer 클래스의 새 인스턴스를 초기화합니다. |
+| [MifTokenizer(path)](#MifTokenizer_path_1) | MifTokenizer 클래스의 새 인스턴스를 초기화합니다 |
+| [MifTokenizer(path)](#MifTokenizer_path_2) | MifTokenizer 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 인코딩 | System.Text.Encoding | r/w |  |
 | line_number | long | r |  |
 | 위치 | long | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [peek_token()](#peek_token__1) |    |
 | [read_char(description)](#read_char_description_2) |    |
@@ -46,7 +46,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-MifTokenizer 클래스의 새 인스턴스를 초기화합니다.
+MifTokenizer 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 
@@ -61,7 +61,7 @@ MifTokenizer 클래스의 새 인스턴스를 초기화합니다.
  MifTokenizer(path) 
 ```
 
-MifTokenizer 클래스의 새 인스턴스를 초기화합니다.
+MifTokenizer 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 
@@ -104,7 +104,7 @@ MifTokenizer 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| char |  |
+| 문자 |  |
 
 
 ### Method: read_double(description) {#read_double_description_3}

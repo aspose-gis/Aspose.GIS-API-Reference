@@ -9,8 +9,8 @@ url: /ko/python-net/aspose.gis.formats.xyztile/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
-| [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) | XyzTiles 형식에 대한 연결. |
+| [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) | XyzTiles 형식에 대한 연결입니다. |
 | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | XyzTiles는 [XyzTile](/psd/python-net/aspose.gis.formats.xyztile/xyztile/) 객체에 대한 접근을 제공합니다. |
-| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | XYZ 타일 웹 지도에 대한 드라이버. |
+| [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | XYZ 타일 웹 지도에 대한 드라이버입니다. |

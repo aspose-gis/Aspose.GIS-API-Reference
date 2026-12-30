@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [MapInfoSizes()](#MapInfoSizes__1) | MapInfoSizes 클래스의 새 인스턴스를 초기화합니다 |
+| [MapInfoSizes()](#MapInfoSizes__1) | MapInfoSizes 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | COMPRESSED_COORDINATE [static] | short | r |  |
 | COORDINATE_HEADER [static] | short | r |  |
@@ -36,5 +36,5 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
  MapInfoSizes() 
 ```
 
-MapInfoSizes 클래스의 새 인스턴스를 초기화합니다
+MapInfoSizes 클래스의 새 인스턴스를 초기화합니다.
 

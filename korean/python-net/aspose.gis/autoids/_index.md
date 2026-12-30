@@ -14,8 +14,8 @@ ID를 자동 생성합니다.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
-| GUID | Guid ID를 생성합니다. |
-| 없음 | Auto ID를 숨깁니다. |
-| NUMBER | 숫자 ID를 증가시킵니다. |
+| GUID | Guid Id를 생성합니다. |
+| NONE | Auto Id를 숨깁니다. |
+| 숫자 | Number Id를 증가시�니다. |

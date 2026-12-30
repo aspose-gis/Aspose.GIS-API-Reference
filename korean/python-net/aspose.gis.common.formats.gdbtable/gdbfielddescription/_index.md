@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | GdbFieldDescription 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 별칭 | string | r/w |  |
+| alias | string | r/w |  |
 | default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | is_nullable | bool | r/w |  |

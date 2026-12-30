@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common/boundingrectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [BoundingRectangle()](#BoundingRectangle__1) | BoundingRectangle 클래스의 새 인스턴스를 초기화합니다. |
-| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | BoundingRectangle 클래스의 새 인스턴스를 초기화합니다. |
+| [BoundingRectangle()](#BoundingRectangle__1) | BoundingRectangle 클래스의 새 인스턴스를 초기화합니다 |
+| [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | BoundingRectangle 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 면적 | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
@@ -33,7 +33,7 @@ url: /ko/python-net/aspose.gis.common/boundingrectangle/
 | y_max | double | r/w |  |
 | y_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 현재 인스턴스의 복사본인 새 객체를 생성합니다. |
 | [contains(c)](#contains_c_2) |    |
@@ -63,7 +63,7 @@ url: /ko/python-net/aspose.gis.common/boundingrectangle/
  BoundingRectangle() 
 ```
 
-BoundingRectangle 클래스의 새 인스턴스를 초기화합니다.
+BoundingRectangle 클래스의 새 인스턴스를 초기화합니다
 
 ### Constructor: BoundingRectangle(x_min, y_min, x_max, y_max) {#BoundingRectangle_x_min_y_min_x_max_y_max_2}
 
@@ -72,7 +72,7 @@ BoundingRectangle 클래스의 새 인스턴스를 초기화합니다.
  BoundingRectangle(x_min, y_min, x_max, y_max) 
 ```
 
-BoundingRectangle 클래스의 새 인스턴스를 초기화합니다.
+BoundingRectangle 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 

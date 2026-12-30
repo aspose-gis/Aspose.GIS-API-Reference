@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.common.formats.xml/xmlindex2/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [XmlIndex2(stream)](#XmlIndex2_stream_1) | XmlIndex2 클래스의 새 인스턴스를 초기화합니다. |
+| [XmlIndex2(stream)](#XmlIndex2_stream_1) | XmlIndex2 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 카운트 | int | r |  |
+| count | int | r |  |
 | offsets_pos | System.Collections.Generic.IReadOnlyList<long> | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | build(root_name, split_name, symbol_to_replace_illegal) |  |
 | build(root_name, split_names, symbol_to_replace_illegal) |  |
@@ -36,7 +36,7 @@ url: /ko/python-net/aspose.gis.common.formats.xml/xmlindex2/
  XmlIndex2(stream) 
 ```
 
-XmlIndex2 클래스의 새 인스턴스를 초기화합니다.
+XmlIndex2 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 

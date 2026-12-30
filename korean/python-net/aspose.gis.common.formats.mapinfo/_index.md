@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [Column](/psd/python-net/aspose.gis.common.formats.mapinfo/column/) |  |
 | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/) |  |
@@ -20,7 +20,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo/
 | [MapInfoException](/psd/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/) |  |
 | [MapInfoSizes](/psd/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |
 | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype/) |  |
 | [UnitId](/psd/python-net/aspose.gis.common.formats.mapinfo/unitid/) |  |

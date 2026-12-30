@@ -9,10 +9,10 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.tabformat/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [DatReader](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/) |  |
 | [TabFileData](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |

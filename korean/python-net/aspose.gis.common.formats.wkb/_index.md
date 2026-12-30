@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.common.formats.wkb/
 
 
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |
 | [EWkbFlags](/psd/python-net/aspose.gis.common.formats.wkb/ewkbflags/) |  |
 | [WkbByteOrder](/psd/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/) |  |

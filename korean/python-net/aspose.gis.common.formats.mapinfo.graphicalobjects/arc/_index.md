@@ -16,20 +16,20 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Arc()](#Arc__1) | Arc 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | ellipse_coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | ellipse_coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| end_angle | double | r/w |  |
+| 끝_각도 | double | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| pen | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| start_angle | double | r/w |  |
+| 펜 | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| 시작_각도 | double | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

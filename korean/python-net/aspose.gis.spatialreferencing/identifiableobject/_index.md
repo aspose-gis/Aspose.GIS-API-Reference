@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.spatialreferencing/identifiableobject/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | epsg_code | int | r | 이 객체의 식별자가 EPSG 식별자인 경우 - 코드를 반환합니다. 그렇지 않으면 -1을 반환합니다. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | 이 식별 가능한 객체의 식별자입니다. |

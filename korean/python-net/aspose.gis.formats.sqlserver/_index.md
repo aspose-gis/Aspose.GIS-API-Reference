@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.formats.sqlserver/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
-| [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | SQL Server 데이터베이스용 드라이버입니다. |
-| [SqlServerOptions](/psd/python-net/aspose.gis.formats.sqlserver/sqlserveroptions/) | SqlServer 형식에 대한 드라이버별 옵션입니다.<br/>            현재 드라이버는 사용자 정의 옵션을 제공하지 않습니다. |
+| [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | SQL Server 데이터베이스용 드라이버. |
+| [SqlServerOptions](/psd/python-net/aspose.gis.formats.sqlserver/sqlserveroptions/) | SqlServer 형식에 대한 드라이버별 옵션.<br/>            현재 드라이버는 사용자 정의 옵션을 제공하지 않습니다. |

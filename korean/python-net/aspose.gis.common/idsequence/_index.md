@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common/idsequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [IdSequence(prefix)](#IdSequence_prefix_1) | IdSequence 클래스의 새 인스턴스를 초기화합니다 |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_next()](#get_next__1) |    |
 

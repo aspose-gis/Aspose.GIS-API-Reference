@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.painting/painterpen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PainterPen()](#PainterPen__1) | PainterPen 클래스의 새 인스턴스를 초기화합니다 |
 | [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | PainterPen 클래스의 새 인스턴스를 초기화합니다 |
 | [PainterPen(options)](#PainterPen_options_3) | PainterPen 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
-| color | System.Drawing.Color | r |  |
+| 색상 | System.Drawing.Color | r |  |
 | dash_offset | double | r |  |
 | dash_pattern | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r |    |
@@ -54,7 +54,7 @@ PainterPen 클래스의 새 인스턴스를 초기화합니다
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| color | System.Drawing.Color |  |
+| 색상 | System.Drawing.Color |  |
 | width | double |  |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) |  |

@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common/matrixtransformation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [MatrixTransformation()](#MatrixTransformation__1) | MatrixTransformation 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | dx | double | r/w |  |
 | dy | double | r/w |  |
@@ -30,7 +30,7 @@ url: /ko/python-net/aspose.gis.common/matrixtransformation/
 | m22 | double | r/w |  |
 | 회전 | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 현재 인스턴스의 복사본인 새 객체를 생성합니다. |
 | lock_from_editing() |  |

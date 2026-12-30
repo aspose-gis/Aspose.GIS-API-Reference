@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
-| [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | MapInfo Tab 형식용 드라이버입니다. |
-| [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | MapInfo Tab 형식에 대한 드라이버별 옵션입니다. |
+| [MapInfoTabDriver](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/) | MapInfo Tab 형식용 드라이버. |
+| [MapInfoTabOptions](/psd/python-net/aspose.gis.formats.mapinfotab/mapinfotaboptions/) | MapInfo Tab 형식에 대한 드라이버별 옵션. |

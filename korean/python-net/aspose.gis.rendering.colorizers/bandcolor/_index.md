@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.rendering.colorizers/bandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [BandColor()](#BandColor__1) | 새 인스턴스를 초기화합니다 [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) 클래스. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | band_index | int | r/w | 밴드의 인덱스를 지정합니다. 번호는 0부터 시작합니다. |
 | max | double | r/w | 최대 값을 지정합니다. |

@@ -14,19 +14,19 @@ url: /ko/python-net/aspose.gis/featuressequence/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | 이 [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 피처에 대한 사용자 정의 속성 컬렉션을 가져옵니다. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | 이 피처 시퀀스의 공간 참조 시스템을 가져옵니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_extent()](#get_extent__1) | 이 레이어의 공간 범위를 가져옵니다. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | 피처 시퀀스를 레이어에 저장합니다. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | 피처 시퀀스를 레이어에 저장합니다. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | 피처 시퀀스를 레이어에 저장합니다. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_5) | 피처 시퀀스를 레이어에 저장합니다. |
-| [split_to()](#split_to__6) | 피처를 기하학 유형별로 분할합니다. |
+| [split_to()](#split_to__6) | 피처를 지오메트리 유형별로 분할합니다. |
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | 제공된 값과 동일한 속성 값을 가진 피처를 선택합니다. |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | 제공된 값보다 큰 속성 값을 가진 피처를 선택합니다. |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | 제공된 값보다 크거나 같은 속성 값을 가진 피처를 선택합니다. |
@@ -55,7 +55,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | 이 레이어의 공간 범위. |
+| [Extent](/psd/python-net/aspose.gis/extent) | 이 레이어의 공간 범위입니다. |
 
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_2}
@@ -131,13 +131,13 @@ url: /ko/python-net/aspose.gis/featuressequence/
  split_to() 
 ```
 
-피처를 기하학 유형별로 분할합니다.
+피처를 지오메트리 유형별로 분할합니다.
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | 동일한 기하 유형을 가진 레이어. |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | 동일한 지오메트리 유형을 가진 레이어. |
 
 
 ### Method: where_equal(attribute_name, value) {#where_equal_attribute_name_value_7}
@@ -154,7 +154,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | attribute_name | string | 필터링할 속성. |
-| 값 | object | 비교할 값. |
+| value | object | 비교할 값. |
 
 **Returns**
 
@@ -177,7 +177,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | attribute_name | string | 필터링할 속성. |
-| 값 | object | 비교할 값. |
+| value | object | 비교할 값. |
 
 **Returns**
 
@@ -200,7 +200,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | attribute_name | string | 필터링할 속성. |
-| 값 | object | 비교할 값. |
+| value | object | 비교할 값. |
 
 **Returns**
 
@@ -228,7 +228,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 기하학과 교차하는 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 기하와 교차하는 피처들. |
 
 
 ### Method: where_intersects(geometry) {#where_intersects_geometry_11}
@@ -244,13 +244,13 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 필터 기하학. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | 기하학 필터링. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 기하학과 교차하는 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 기하와 교차하는 피처들. |
 
 
 ### Method: where_intersects(sequence) {#where_intersects_sequence_12}
@@ -272,7 +272,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 다른 피처 시퀀스의 모든 기하학의 합집합과 교차하는 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 다른 피처 시퀀스의 모든 기하학의 합집합과 교차하는 피처들. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -289,13 +289,13 @@ url: /ko/python-net/aspose.gis/featuressequence/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | attribute_name | string | 필터링할 속성. |
-| 값 | object | 비교할 값. |
+| value | object | 비교할 값. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 값과 같지 않은 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 값과 같지 않은 속성 값을 가진 피처들. |
 
 
 ### Method: where_not_null(attribute_name) {#where_not_null_attribute_name_14}
@@ -317,7 +317,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | null과 같지 않은 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | null이 아닌 속성 값을 가진 피처들. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_15}
@@ -339,7 +339,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | null과 같은 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 속성 값이 null인 피처들. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_16}
@@ -361,7 +361,7 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 설정된 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 속성 값이 설정된 피처들. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_17}
@@ -378,13 +378,13 @@ url: /ko/python-net/aspose.gis/featuressequence/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | attribute_name | string | 필터링할 속성. |
-| 값 | object | 비교할 값. |
+| value | object | 비교할 값. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 값보다 작은 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 값보다 작은 속성 값을 가진 피처들. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_18}
@@ -401,13 +401,13 @@ url: /ko/python-net/aspose.gis/featuressequence/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | attribute_name | string | 필터링할 속성. |
-| 값 | object | 비교할 값. |
+| value | object | 비교할 값. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 값보다 작거나 같은 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 제공된 값보다 작거나 같은 속성 값을 가진 피처들. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_19}
@@ -429,6 +429,6 @@ url: /ko/python-net/aspose.gis/featuressequence/
 
 | 형식 | 설명 |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 설정되지 않은 속성 값을 가진 피처. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | 속성 값이 설정되지 않은 피처들. |
 
 

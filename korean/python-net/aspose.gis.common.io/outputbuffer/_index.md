@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.common.io/outputbuffer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | OutputBuffer 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 크기 | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | reset_and_fix_size(size_limit) |  |
 | reset_and_grow() |  |

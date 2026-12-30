@@ -9,6 +9,6 @@ url: /ko/python-net/aspose.gis.rendering.formats.png/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [PngRenderer](/psd/python-net/aspose.gis.rendering.formats.png/pngrenderer/) | PNG 파일로 [Map](/psd/python-net/aspose.gis.rendering/map/)을 렌더링하는 [Renderer](/psd/python-net/aspose.gis.rendering/renderer/)입니다. |

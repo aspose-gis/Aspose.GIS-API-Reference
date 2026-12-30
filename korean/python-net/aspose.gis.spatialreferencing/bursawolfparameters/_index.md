@@ -14,22 +14,22 @@ url: /ko/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | 새 인스턴스를 생성합니다 [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | 새 인스턴스를 생성합니다 [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| dx | double | r | Dx (미터). |
-| dy | double | r | Dy (미터). |
-| dz | double | r | Dz (미터). |
+| dx | double | r | Dx는 미터 단위입니다. |
+| dy | double | r | Dy는 미터 단위입니다. |
+| dz | double | r | Dz는 미터 단위입니다. |
 | is_null | bool | r | 이 인스턴스가 [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/)인지 확인합니다. |
 | null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | 특수 값으로, 매개변수를 알 수 없음을 나타냅니다. |
-| rx | double | r | Rx (초). |
-| ry | double | r | Ry (초). |
-| rz | double | r | Rz (초). |
-| scale | double | r | 스케일 (백만분율). |
+| rx | double | r | Rx는 초 단위입니다. |
+| ry | double | r | Ry는 초 단위입니다. |
+| rz | double | r | Rz는 초 단위입니다. |
+| 스케일 | double | r | 스케일은 백만분율 단위입니다. |
 
 
 ### Constructor: BursaWolfParameters(dx, dy, dz) {#BursaWolfParameters_dx_dy_dz_1}
@@ -45,9 +45,9 @@ url: /ko/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| dx | double | Dx (미터). |
-| dy | double | Dy (미터). |
-| dz | double | Dz (미터). |
+| dx | double | Dx는 미터 단위입니다. |
+| dy | double | Dy는 미터 단위입니다. |
+| dz | double | Dz는 미터 단위입니다. |
 
 ### Constructor: BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale) {#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2}
 
@@ -62,11 +62,11 @@ url: /ko/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| dx | double | Dx (미터). |
-| dy | double | Dy (미터). |
-| dz | double | Dz (미터). |
-| rx | double | Rx (초). |
-| ry | double | Ry (초). |
-| rz | double | Rz (초). |
-| scale | double | 스케일 (백만분율). |
+| dx | double | Dx는 미터 단위입니다. |
+| dy | double | Dy는 미터 단위입니다. |
+| dz | double | Dz는 미터 단위입니다. |
+| rx | double | Rx는 초 단위입니다. |
+| ry | double | Ry는 초 단위입니다. |
+| rz | double | Rz는 초 단위입니다. |
+| 스케일 | double | 스케일은 백만분율 단위입니다. |
 

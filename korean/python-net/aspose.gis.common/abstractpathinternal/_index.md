@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common/abstractpathinternal/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| location | string | r |  |
-| separator | char | r |  |
+| 위치 | string | r |  |
+| separator | 문자 | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |

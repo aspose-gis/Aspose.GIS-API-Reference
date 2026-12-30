@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.formats.filegdb/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | FileGDB 레이어 내부의 좌표 정밀도 그리드입니다. |
 | [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | ESRI 파일 지오데이터베이스 형식용 드라이버입니다. |

@@ -14,10 +14,10 @@ url: /ko/python-net/aspose.gis.rendering.labelings/fontstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | BOLD | 굵은 텍스트입니다. |
-| ITALIC | 이탤릭 텍스트입니다. |
-| REGULAR | 보통 텍스트입니다. |
+| ITALIC | 기울임 텍스트입니다. |
+| REGULAR | 일반 텍스트입니다. |
 | STRIKEOUT | 중간에 선이 그어진 텍스트입니다. |
 | UNDERLINE | 밑줄이 그어진 텍스트입니다. |

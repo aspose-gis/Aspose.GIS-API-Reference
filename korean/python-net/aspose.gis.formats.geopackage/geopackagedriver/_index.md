@@ -16,18 +16,18 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GeoPackageDriver()](#GeoPackageDriver__1) | GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | 이 드라이버가 데이터 세트를 생성할 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_create_layers | bool | r | 이 드라이버가 벡터 레이어를 생성할 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_open_datasets | bool | r | 이 드라이버가 데이터 세트를 열 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_open_layers | bool | r | 이 드라이버가 벡터 레이어를 열 수 있는지 여부를 나타내는 값을 가져옵니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | 데이터 세트를 생성합니다. |
 | [create_dataset(path)](#create_dataset_path_2) | 데이터 세트를 생성합니다. |
@@ -43,11 +43,11 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_12) | 레이어를 생성하고 추가를 위해 엽니다. |
 | [edit_layer(path, options)](#edit_layer_path_options_13) | 편집을 위해 레이어를 엽니다. |
 | [edit_layer(path, options)](#edit_layer_path_options_14) | 편집을 위해 레이어를 엽니다. |
-| [open_dataset(path)](#open_dataset_path_15) | 데이터세트를 엽니다. |
-| [open_dataset(path)](#open_dataset_path_16) | 데이터세트를 엽니다. |
-| [open_dataset(path, options)](#open_dataset_path_options_17) | 데이터세트를 엽니다. |
-| [open_dataset(path, options)](#open_dataset_path_options_18) | 데이터세트를 엽니다. |
-| [open_dataset(path, options)](#open_dataset_path_options_19) | 데이터세트를 엽니다. |
+| [open_dataset(path)](#open_dataset_path_15) | 데이터셋을 엽니다. |
+| [open_dataset(path)](#open_dataset_path_16) | 데이터셋을 엽니다. |
+| [open_dataset(path, options)](#open_dataset_path_options_17) | 데이터셋을 엽니다. |
+| [open_dataset(path, options)](#open_dataset_path_options_18) | 데이터셋을 엽니다. |
+| [open_dataset(path, options)](#open_dataset_path_options_19) | 데이터셋을 엽니다. |
 | [open_layer(path)](#open_layer_path_20) | 읽기를 위해 레이어를 엽니다. |
 | [open_layer(path)](#open_layer_path_21) | 읽기를 위해 레이어를 엽니다. |
 | [open_layer(path, options)](#open_layer_path_options_22) | 읽기를 위해 레이어를 엽니다. |
@@ -77,13 +77,13 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -99,13 +99,13 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -121,14 +121,14 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -144,14 +144,14 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_layer(path) {#create_layer_path_5}
@@ -173,7 +173,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path) {#create_layer_path_6}
@@ -195,7 +195,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_7}
@@ -218,7 +218,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_8}
@@ -241,7 +241,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_9}
@@ -265,7 +265,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_10}
@@ -289,7 +289,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_11}
@@ -312,7 +312,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_12}
@@ -335,7 +335,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_13}
@@ -358,7 +358,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_14}
@@ -381,7 +381,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_15}
@@ -391,19 +391,19 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
  open_dataset(path) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_16}
@@ -413,19 +413,19 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
  open_dataset(path) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_17}
@@ -435,20 +435,20 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
  open_dataset(path, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_18}
@@ -458,20 +458,20 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
  open_dataset(path, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_19}
@@ -481,20 +481,20 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
  open_dataset(path, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_layer(path) {#open_layer_path_20}
@@ -516,7 +516,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path) {#open_layer_path_21}
@@ -538,7 +538,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_22}
@@ -561,7 +561,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_23}
@@ -584,7 +584,7 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_24}
@@ -606,6 +606,6 @@ GeoPackageDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 형식 | 설명 |
 | :- | :- |
-| bool | 드라이버가 지정된 공간 참조 시스템을 지원하는지 여부를 나타내는 Boolean 값.<br/>            <see langword="null" />은 모든 드라이버에서 지원되는 것으로 간주됩니다. |
+| bool | Boolean 값은 지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 나타냅니다.<br/>            <see langword=\"null\" /> 은 모든 드라이버에서 지원되는 것으로 간주됩니다. |
 
 

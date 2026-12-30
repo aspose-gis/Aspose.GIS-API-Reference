@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.indexing.rtree/rtreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [RTreeOptions()](#RTreeOptions__1) | RTreeOptions 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | cache_size | int | r/w |  |
 | dirty_nodes_capacity | int | r/w |  |

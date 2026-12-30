@@ -16,15 +16,15 @@ url: /ko/python-net/aspose.gis.labeling.line/compoundlabelposition/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | CompoundLabelPosition 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | 비용 | double | r |  |
-| parts | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
+| 부분 | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
 
 
 ### Constructor: CompoundLabelPosition(parts, cost) {#CompoundLabelPosition_parts_cost_1}
@@ -40,6 +40,6 @@ CompoundLabelPosition 클래스의 새 인스턴스를 초기화합니다
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| parts | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
+| 부분 | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
 | 비용 | double |  |
 

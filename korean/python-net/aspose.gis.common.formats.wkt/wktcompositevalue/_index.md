@@ -16,13 +16,13 @@ url: /ko/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| 카운트 | int | r |  |
+| count | int | r |  |
 | 이름 | string | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_composite_value(index)](#get_composite_value_index_2) |    |

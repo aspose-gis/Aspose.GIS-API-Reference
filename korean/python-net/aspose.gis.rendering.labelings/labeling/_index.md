@@ -14,8 +14,8 @@ url: /ko/python-net/aspose.gis.rendering.labelings/labeling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | 다음의 인스턴스를 가져옵니다: [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) 인스턴스를 가져옵니다. |
 
 

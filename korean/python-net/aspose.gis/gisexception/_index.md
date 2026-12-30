@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis/gisexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GisException()](#GisException__1) | 새로운 [GisException](/psd/python-net/aspose.gis/gisexception/) 클래스 인스턴스를 초기화합니다. |
 | [GisException(message)](#GisException_message_2) | 새로운 [GisException](/psd/python-net/aspose.gis/gisexception/) 클래스 인스턴스를 초기화합니다. |

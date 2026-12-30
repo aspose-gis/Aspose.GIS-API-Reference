@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [JoinByGeometryOptions()](#JoinByGeometryOptions__1) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | r/w | 조인된 속성 이름에 대한 접두사 문자열을 지정합니다. 기본값은 \"joined_\" 입니다. |
+| joined_attributes_prefix | string | r/w | 조인된 속성 이름에 대한 접두사 문자열을 지정합니다. 기본값은 \"joined_\"입니다. |
 | 반경 | double | r/w | 조인된 지오메트리를 찾기 위한 반경을 지정합니다. |
 
 

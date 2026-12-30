@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | KmlAbstractColorStyle 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| color | System.Drawing.Color | r/w | 그래픽 요소의 색상을 지정합니다. 기본값은 . |
+| 색상 | System.Drawing.Color | r/w | 그래픽 요소의 색상을 지정합니다. 기본값은 . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | 그래픽 요소의 색상 모드를 지정합니다. 기본값: normal. |
 
 

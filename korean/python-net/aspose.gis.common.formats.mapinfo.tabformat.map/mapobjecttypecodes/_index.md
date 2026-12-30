@@ -14,23 +14,23 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | ARC |  |
-| 컬렉션 |  |
+| COLLECTION |  |
 | CUSTOM_POINT |  |
-| 타원 |  |
+| ELLIPSE |  |
 | FONT_POINT |  |
-| 선 |  |
+| LINE |  |
 | MULTI_POINT |  |
 | MULTI_POLYLINE |  |
-| 없음 |  |
-| 점 |  |
-| 폴리라인 |  |
-| 사각형 |  |
-| 영역 |  |
+| NONE |  |
+| POINT |  |
+| POLYLINE |  |
+| RECTANGLE |  |
+| REGION |  |
 | ROUNDED_RECTANGLE |  |
-| 텍스트 |  |
+| TEXT |  |
 | UNKNOWN1 |  |
 | V450_MULTI_POLYLINE |  |
 | V450_REGION |  |

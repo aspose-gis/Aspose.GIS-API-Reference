@@ -9,6 +9,6 @@ url: /ko/python-net/aspose.gis.rendering.formats.svg/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
-| [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/)는 [Map](/psd/python-net/aspose.gis.rendering/map/)을 SVG 파일로 렌더링합니다. |
+| [SvgRenderer](/psd/python-net/aspose.gis.rendering.formats.svg/svgrenderer/) | SVG 파일로 [Map](/psd/python-net/aspose.gis.rendering/map/)을 렌더링하는 [Renderer](/psd/python-net/aspose.gis.rendering/renderer/)입니다. |

@@ -14,10 +14,10 @@ url: /ko/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [DBaseException()](#DBaseException__1) | DBaseException 클래스의 새 인스턴스를 초기화합니다 |
-| [DBaseException(message)](#DBaseException_message_2) | DBaseException 클래스의 새 인스턴스를 초기화합니다 |
+| [DBaseException()](#DBaseException__1) | 새로운 DBaseException 클래스의 인스턴스를 초기화합니다 |
+| [DBaseException(message)](#DBaseException_message_2) | 새로운 DBaseException 클래스의 인스턴스를 초기화합니다 |
 
 
 ### Constructor: DBaseException() {#DBaseException__1}
@@ -27,7 +27,7 @@ url: /ko/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException() 
 ```
 
-DBaseException 클래스의 새 인스턴스를 초기화합니다
+새로운 DBaseException 클래스의 인스턴스를 초기화합니다
 
 ### Constructor: DBaseException(message) {#DBaseException_message_2}
 
@@ -36,7 +36,7 @@ DBaseException 클래스의 새 인스턴스를 초기화합니다
  DBaseException(message) 
 ```
 
-DBaseException 클래스의 새 인스턴스를 초기화합니다
+새로운 DBaseException 클래스의 인스턴스를 초기화합니다
 
 **Parameters:**
 

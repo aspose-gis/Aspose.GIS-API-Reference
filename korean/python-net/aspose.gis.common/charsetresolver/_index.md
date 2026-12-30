@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.common/charsetresolver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_encoding(charset_name)](#get_encoding_charset_name_1) |    |
 

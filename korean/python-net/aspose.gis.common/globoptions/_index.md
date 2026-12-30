@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.common/globoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [GlobOptions()](#GlobOptions__1) | GlobOptions 클래스의 새 인스턴스를 초기화합니다. |
+| [GlobOptions()](#GlobOptions__1) | GlobOptions 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| escape_char | char | r/w |  |
+| escape_char | 문자 | r/w |  |
 | match_case | bool | r/w |  |
-| single_char | char | r/w |  |
-| wild_card | char | r/w |  |
+| single_char | 문자 | r/w |  |
+| wild_card | 문자 | r/w |  |
 
 
 ### Constructor: GlobOptions() {#GlobOptions__1}
@@ -33,5 +33,5 @@ url: /ko/python-net/aspose.gis.common/globoptions/
  GlobOptions() 
 ```
 
-GlobOptions 클래스의 새 인스턴스를 초기화합니다.
+GlobOptions 클래스의 새 인스턴스를 초기화합니다
 

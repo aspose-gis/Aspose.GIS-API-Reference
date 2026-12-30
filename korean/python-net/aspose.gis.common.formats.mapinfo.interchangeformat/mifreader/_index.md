@@ -16,18 +16,18 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [MifReader(path)](#MifReader_path_1) | MifReader 클래스의 새 인스턴스를 초기화합니다. |
-| [MifReader(path)](#MifReader_path_2) | MifReader 클래스의 새 인스턴스를 초기화합니다. |
+| [MifReader(path)](#MifReader_path_1) | MifReader 클래스의 새 인스턴스를 초기화합니다 |
+| [MifReader(path)](#MifReader_path_2) | MifReader 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | charset_encoding | System.Text.Encoding | r |  |
 | 열 | System.Collections.Generic.IReadOnlyList<Column> | r |  |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| delimiter | char | r |  |
+| 구분자 | 문자 | r |  |
 | 버전 | int | r |  |
 
 
@@ -38,7 +38,7 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
  MifReader(path) 
 ```
 
-MifReader 클래스의 새 인스턴스를 초기화합니다.
+MifReader 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 
@@ -53,7 +53,7 @@ MifReader 클래스의 새 인스턴스를 초기화합니다.
  MifReader(path) 
 ```
 
-MifReader 클래스의 새 인스턴스를 초기화합니다.
+MifReader 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 

@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.indexing/indexingexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [IndexingException()](#IndexingException__1) | IndexingException 클래스의 새 인스턴스를 초기화합니다 |
 | [IndexingException(message)](#IndexingException_message_2) | IndexingException 클래스의 새 인스턴스를 초기화합니다 |

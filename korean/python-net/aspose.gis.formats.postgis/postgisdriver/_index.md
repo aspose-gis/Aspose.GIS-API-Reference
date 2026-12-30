@@ -16,9 +16,9 @@ url: /ko/python-net/aspose.gis.formats.postgis/postgisdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | 데이터 소스 [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/)를 구성하는 프로세스를 시작하도록 허용합니다. |
+| [from_definition(table_name)](#from_definition_table_name_1) | 데이터 소스 [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) 를 구성하는 프로세스를 시작하도록 허용합니다. |
 | [from_query(query)](#from_query_query_2) | 맞춤형 데이터베이스 쿼리를 위한 데이터 소스 구성. |
 
 
@@ -29,13 +29,13 @@ url: /ko/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-데이터 소스 [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/)를 구성하는 프로세스를 시작하도록 허용합니다.
+데이터 소스 [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) 를 구성하는 프로세스를 시작하도록 허용합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| table_name | string | 데이터가 추출될 데이터베이스 테이블의 이름 |
+| table_name | string | 데이터를 추출할 데이터베이스 테이블의 이름 |
 
 **Returns**
 

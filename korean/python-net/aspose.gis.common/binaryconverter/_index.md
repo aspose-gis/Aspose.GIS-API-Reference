@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | big_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 | little_endian [static] | [BinaryConverter](/psd/python-net/aspose.gis.common/binaryconverter) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_bytes(value)](#get_bytes_value_1) |    |
 | [get_bytes(value)](#get_bytes_value_2) |    |
@@ -57,7 +57,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | bool |  |
+| value | bool |  |
 
 **Returns**
 
@@ -79,7 +79,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | short |  |
+| value | short |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | int |  |
+| value | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | long |  |
+| value | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | char |  |
+| value | 문자 |  |
 
 **Returns**
 
@@ -167,7 +167,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | ushort |  |
+| value | ushort |  |
 
 **Returns**
 
@@ -189,7 +189,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | uint |  |
+| value | uint |  |
 
 **Returns**
 
@@ -211,7 +211,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | ulong |  |
+| value | ulong |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | float |  |
+| value | float |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | double |  |
+| value | double |  |
 
 **Returns**
 
@@ -277,7 +277,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -300,14 +300,14 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| char |  |
+| 문자 |  |
 
 
 ### Method: to_double(value, start_index) {#to_double_value_start_index_13}
@@ -323,7 +323,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -346,7 +346,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -369,7 +369,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -392,7 +392,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -415,7 +415,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 
 **Returns**
 
@@ -437,7 +437,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -460,7 +460,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -483,7 +483,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -506,7 +506,7 @@ url: /ko/python-net/aspose.gis.common/binaryconverter/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | byte |  |
+| value | byte |  |
 | start_index | int |  |
 
 **Returns**

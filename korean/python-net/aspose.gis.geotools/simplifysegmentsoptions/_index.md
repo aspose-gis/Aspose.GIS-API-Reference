@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | 기본적으로 초기 필드가 설정된 인스턴스를 생성합니다. |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | 기본적으로 초기 필드가 있는 인스턴스를 생성합니다. |
 | [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | 인스턴스 [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/)의 복사본을 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 거리 | double | r/w | 점이 선분에 가까운지 확인하기 위한 매개변수입니다. 기본값은 0입니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 객체의 복사본을 생성합니다. |
 
@@ -35,7 +35,7 @@ url: /ko/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-기본적으로 초기 필드가 설정된 인스턴스를 생성합니다.
+기본적으로 초기 필드가 있는 인스턴스를 생성합니다.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 
@@ -50,7 +50,7 @@ url: /ko/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 원본 객체. |
+| source | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | 소스 객체. |
 
 ### Method: clone() {#clone__1}
 

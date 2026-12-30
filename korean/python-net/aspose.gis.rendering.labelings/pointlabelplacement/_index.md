@@ -16,20 +16,20 @@ url: /ko/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PointLabelPlacement()](#PointLabelPlacement__1) | 새 인스턴스를 생성합니다. |
 | [PointLabelPlacement(other)](#PointLabelPlacement_other_2) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | 라벨의 어느 쪽이 포인트 위치와 수평으로 정렬될지 지정합니다. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 포인트 위치에서 라벨 앵커 포인트까지의 수평 오프셋을 지정합니다. |
-| 회전 | double | r/w | 라벨의 회전을 각도로 지정합니다. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 포인트 위치에서 라벨 앵커 지점까지의 수평 오프셋을 지정합니다. |
+| 회전 | double | r/w | 라벨의 회전을 도 단위로 지정합니다. |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | 라벨의 어느 쪽이 포인트 위치와 수직으로 정렬될지 지정합니다. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 포인트 위치에서 라벨 앵커 포인트까지의 수직 오프셋을 지정합니다. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | 포인트 위치에서 라벨 앵커 지점까지의 수직 오프셋을 지정합니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clone()](#clone__1) | 이 인스턴스를 복제합니다. |
 

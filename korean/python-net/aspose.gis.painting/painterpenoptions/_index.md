@@ -14,14 +14,14 @@ url: /ko/python-net/aspose.gis.painting/painterpenoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [PainterPenOptions()](#PainterPenOptions__1) | PainterPenOptions 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
-| color | System.Drawing.Color | r/w |  |
+| 색상 | System.Drawing.Color | r/w |  |
 | dash_offset | Nullable<double> | r/w |  |
 | dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |

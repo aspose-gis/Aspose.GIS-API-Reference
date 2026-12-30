@@ -16,15 +16,15 @@ url: /ko/python-net/aspose.gis.painting/svgtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | SvgTextureBrush 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | url_pattern_id | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

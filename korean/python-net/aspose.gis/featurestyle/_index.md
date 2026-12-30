@@ -16,7 +16,7 @@ url: /ko/python-net/aspose.gis/featurestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | null 스타일의 인스턴스를 가져옵니다. |
 

@@ -9,7 +9,7 @@ url: /ko/python-net/aspose.gis.painting/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **클래스** | **설명** |
 | :- | :- |
 | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine/) |  |
 | [PaintEngineOptions](/psd/python-net/aspose.gis.painting/paintengineoptions/) |  |
@@ -32,7 +32,7 @@ url: /ko/python-net/aspose.gis.painting/
 | [SystemDrawingPaintEngine](/psd/python-net/aspose.gis.painting/systemdrawingpaintengine/) |  |
 | [SystemDrawingTextureBrush](/psd/python-net/aspose.gis.painting/systemdrawingtexturebrush/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **열거형** | **설명** |
 | :- | :- |
 | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle/) |  |
 | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle/) |  |

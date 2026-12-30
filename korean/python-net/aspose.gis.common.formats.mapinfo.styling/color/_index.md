@@ -14,12 +14,12 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [Color()](#Color__1) | Color 클래스의 새 인스턴스를 초기화합니다 |
 | [Color(r, g, b)](#Color_r_g_b_2) | Color 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 파란색 | byte | r |  |
 | 초록색 | byte | r |  |

@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.raster/rasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [RasterBand(data_type)](#RasterBand_data_type_1) | 다음의 인스턴스를 생성합니다 [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/). |
+| [RasterBand(data_type)](#RasterBand_data_type_1) | [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/)의 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | 각 셀에 저장된 값의 유형을 가져옵니다. |
 
@@ -32,7 +32,7 @@ url: /ko/python-net/aspose.gis.raster/rasterband/
  RasterBand(data_type) 
 ```
 
-다음의 인스턴스를 생성합니다 [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/).
+[RasterBand](/psd/python-net/aspose.gis.raster/rasterband/)의 인스턴스를 생성합니다.
 
 **Parameters:**
 

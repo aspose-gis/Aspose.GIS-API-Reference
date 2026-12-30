@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.painting/painterbrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

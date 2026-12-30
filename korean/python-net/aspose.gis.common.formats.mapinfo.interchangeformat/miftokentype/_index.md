@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | 닫기 |  |
 | 쉼표 |  |
 | EOF |  |
 | 키워드 |  |
 | 새 줄 |  |
-| NUMBER |  |
+| 숫자 |  |
 | 열기 |  |
 | STRING |  |

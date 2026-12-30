@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)의 인스턴스를 생성합니다 |
+| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | 다음의 인스턴스를 생성합니다 [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [add_block(x, y, size_x, size_y, velocity)](#add_block_x_y_size_x_size_y_velocity_1) | 셀에 블록을 추가합니다 |
 | [add_road(start_point, end_point, velocity)](#add_road_start_point_end_point_velocity_2) | 셀에 도로를 추가합니다 |
-| [find_the_way(start_point, goal_point, radius)](#find_the_way_start_point_goal_point_radius_3) | 시작 지점에서 목표까지의 경로를 찾습니다 |
+| [find_the_way(start_point, goal_point, radius)](#find_the_way_start_point_goal_point_radius_3) | 시작 지점에서 목표까지 경로를 찾습니다 |
 
 
 ### Constructor: WayLayerGenerator(options) {#WayLayerGenerator_options_1}
@@ -32,13 +32,13 @@ url: /ko/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
  WayLayerGenerator(options) 
 ```
 
-[WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)의 인스턴스를 생성합니다
+다음의 인스턴스를 생성합니다 [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| options | [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | 생성기의 옵션. |
+| options | [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | 생성기의 옵션입니다. |
 
 ### Method: add_block(x, y, size_x, size_y, velocity) {#add_block_x_y_size_x_size_y_velocity_1}
 
@@ -72,8 +72,8 @@ url: /ko/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 시작 지점. |
-| end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 끝 지점. |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 시작점. |
+| end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 끝점. |
 | 속도 | double | 속도. |
 
 ### Method: find_the_way(start_point, goal_point, radius) {#find_the_way_start_point_goal_point_radius_3}
@@ -83,15 +83,15 @@ url: /ko/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
  find_the_way(start_point, goal_point, radius) 
 ```
 
-시작 지점에서 목표까지의 경로를 찾습니다
+시작 지점에서 목표까지 경로를 찾습니다
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 시작 지점 |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 목표 지점 |
-| 반경 | double | 검색할 반경 |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | 시작 Point |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | goa lPoint |
+| 반경 | double | 찾을 반경 |
 
 **Returns**
 

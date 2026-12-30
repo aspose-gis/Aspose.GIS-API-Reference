@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [MapRasterOptions()](#MapRasterOptions__1) | MapRasterOptions 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | 레이어 공간 참조에 대한 값을 지정합니다. |
-| pixel_per_column | int | r/w | 래스터의 너비(픽셀 단위). |
-| pixel_per_row | int | r/w | 래스터의 높이(픽셀 단위). |
+| pixel_per_column | int | r/w | 래스터의 너비(픽셀). |
+| pixel_per_row | int | r/w | 래스터의 높이(픽셀). |
 | raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | 래스터 레이어. |
 
 

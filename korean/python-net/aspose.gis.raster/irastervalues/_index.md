@@ -14,16 +14,16 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | 지정된 밴드 데이터를 <see langword="bool" /> 값으로 변환합니다. |
-| [as_byte(band_index)](#as_byte_band_index_2) | 지정된 밴드 데이터를 <see langword="byte" /> 값으로 변환합니다. |
-| [as_double(band_index)](#as_double_band_index_3) | 지정된 밴드 데이터를 <see langword="double" /> 값으로 변환합니다. |
-| [as_float(band_index)](#as_float_band_index_4) | 지정된 밴드 데이터를 <see langword="float" /> 값으로 변환합니다. |
-| [as_integer(band_index)](#as_integer_band_index_5) | 지정된 밴드 데이터를 <see langword="int" /> 값으로 변환합니다. |
-| [as_long(band_index)](#as_long_band_index_6) | 지정된 밴드 데이터를 <see langword="long" /> 값으로 변환합니다. |
-| [as_short(band_index)](#as_short_band_index_7) | 지정된 밴드 데이터를 <see langword="short" /> 값으로 변환합니다. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | 값이 지정된 밴드에서 배경 또는 'no data'를 나타내는지 확인합니다. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | 지정된 밴드 데이터를 <see langword=\"bool\" /> 값으로 변환합니다. |
+| [as_byte(band_index)](#as_byte_band_index_2) | 지정된 밴드 데이터를 <see langword=\"byte\" /> 값으로 변환합니다. |
+| [as_double(band_index)](#as_double_band_index_3) | 지정된 밴드 데이터를 <see langword=\"double\" /> 값으로 변환합니다. |
+| [as_float(band_index)](#as_float_band_index_4) | 지정된 밴드 데이터를 <see langword=\"float\" /> 값으로 변환합니다. |
+| [as_integer(band_index)](#as_integer_band_index_5) | 지정된 밴드 데이터를 <see langword=\"int\" /> 값으로 변환합니다. |
+| [as_long(band_index)](#as_long_band_index_6) | 지정된 밴드 데이터를 <see langword=\"long\" /> 값으로 변환합니다. |
+| [as_short(band_index)](#as_short_band_index_7) | 지정된 밴드 데이터를 <see langword=\"short\" /> 값으로 변환합니다. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | 지정된 밴드에서 값이 배경 또는 'no data'를 나타내는지 확인합니다. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | 값의 유형을 가져옵니다. |
 | [is_null(band_index)](#is_null_band_index_10) | 지정된 밴드에 래스터 값이 설정되어 있는지 확인합니다. |
 
@@ -35,7 +35,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="bool" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"bool\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_byte(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="byte" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"byte\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_double(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="double" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"double\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_float(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="float" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"float\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_integer(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="int" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"int\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_long(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="long" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"long\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -167,7 +167,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  as_short(band_index) 
 ```
 
-지정된 밴드 데이터를 <see langword="short" /> 값으로 변환합니다.
+지정된 밴드 데이터를 <see langword=\"short\" /> 값으로 변환합니다.
 
 **Parameters:**
 
@@ -189,7 +189,7 @@ url: /ko/python-net/aspose.gis.raster/irastervalues/
  equals_no_data(band_index) 
 ```
 
-값이 지정된 밴드에서 배경 또는 'no data'를 나타내는지 확인합니다.
+지정된 밴드에서 값이 배경 또는 'no data'를 나타내는지 확인합니다.
 
 **Parameters:**
 

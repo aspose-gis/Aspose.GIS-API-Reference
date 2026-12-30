@@ -14,10 +14,10 @@ url: /ko/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [end_external_srs()](#end_external_srs__1) | 외부 srs 구성을 완료하고 상위 컨텍스트를 반환합니다. |
-| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | 추가로 요청된 공간 기준 시스템에 대한 정보를 읽어올 특수 필드 이름을 지정합니다. |
+| [end_external_srs()](#end_external_srs__1) | 외부 srs의 구성을 완료하고 상위 컨텍스트를 반환합니다. |
+| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | 추가로 요청된 공간 참조 시스템에 대한 정보를 읽어올 특수 필드 이름을 지정합니다. |
 
 
 ### Method: end_external_srs() {#end_external_srs__1}
@@ -27,7 +27,7 @@ url: /ko/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
  end_external_srs() 
 ```
 
-외부 srs 구성을 완료하고 상위 컨텍스트를 반환합니다.
+외부 srs의 구성을 완료하고 상위 컨텍스트를 반환합니다.
 
 **Returns**
 
@@ -43,14 +43,14 @@ url: /ko/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
  external_srs_fields(auth_srid_field, sr_text_field) 
 ```
 
-추가로 요청된 공간 기준 시스템에 대한 정보를 읽어올 특수 필드 이름을 지정합니다.
+추가로 요청된 공간 참조 시스템에 대한 정보를 읽어올 특수 필드 이름을 지정합니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| auth_srid_field | string | 공간 기준 ID를 읽기 위한 필드이며, 기본값은 auth_srid입니다. |
-| sr_text_field | string | WKT로 표현된 공간 좌표 시스템을 읽기 위한 필드이며, 기본값은 srtext입니다. |
+| auth_srid_field | string | 공간 참조 ID를 읽기 위한 필드이며, 기본값은 auth_srid입니다. |
+| sr_text_field | string | WKT로 표현된 공간 좌표계를 읽기 위한 필드이며, 기본값은 srtext입니다. |
 
 **Returns**
 

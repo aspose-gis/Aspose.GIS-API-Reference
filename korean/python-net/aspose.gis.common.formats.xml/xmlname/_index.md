@@ -14,15 +14,15 @@ url: /ko/python-net/aspose.gis.common.formats.xml/xmlname/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
-| [XmlName(local_name)](#XmlName_local_name_1) | XmlName 클래스의 새 인스턴스를 초기화합니다. |
+| [XmlName(local_name)](#XmlName_local_name_1) | XmlName 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | local_name | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [equals_name(name_of_local)](#equals_name_name_of_local_1) |    |
 
@@ -34,7 +34,7 @@ url: /ko/python-net/aspose.gis.common.formats.xml/xmlname/
  XmlName(local_name) 
 ```
 
-XmlName 클래스의 새 인스턴스를 초기화합니다.
+XmlName 클래스의 새 인스턴스를 초기화합니다
 
 **Parameters:**
 

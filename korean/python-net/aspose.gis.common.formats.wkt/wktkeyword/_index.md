@@ -16,16 +16,16 @@ url: /ko/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [WktKeyword(value)](#WktKeyword_value_1) | WktKeyword 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| 값 | string | r |  |
+| value | string | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -45,7 +45,7 @@ WktKeyword 클래스의 새 인스턴스를 초기화합니다
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | string |  |
+| value | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

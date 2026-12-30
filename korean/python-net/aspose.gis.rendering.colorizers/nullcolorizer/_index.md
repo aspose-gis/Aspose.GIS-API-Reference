@@ -16,9 +16,9 @@ url: /ko/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | <c>NullColorizer</c>의 인스턴스를 가져옵니다. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/)은 아무 것도 그리지 않으며 적용된 셀의 렌더링을 효과적으로 건너뜁니다. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/)는 아무 것도 그리지 않으며 적용된 셀의 렌더링을 효과적으로 건너뜁니다. |
 
 

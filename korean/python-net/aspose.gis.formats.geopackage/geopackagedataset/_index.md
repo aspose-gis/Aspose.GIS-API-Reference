@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GeoPackageDataset(path, options)](#GeoPackageDataset_path_options_1) | 새 인스턴스를 생성합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | can_create_layers | bool | r | 이 데이터셋이 벡터 레이어를 생성할 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_remove_layers | bool | r | 이 데이터셋이 벡터 레이어를 제거할 수 있는지 여부를 나타내는 값을 가져옵니다. |
@@ -28,7 +28,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | layers_count | int | r | 이 데이터셋의 레이어 수를 가져옵니다. |
 | tile_layers_count | int | r | 이 데이터셋의 타일 레이어 수를 가져옵니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create(path, driver)](#create_path_driver_1) | 데이터 세트를 생성합니다. |
 | [create(path, driver)](#create_path_driver_2) | 데이터 세트를 생성합니다. |
@@ -44,10 +44,10 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [get_layer_name(index)](#get_layer_name_index_12) | 지정된 인덱스에 있는 레이어의 이름을 가져옵니다. |
 | [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | 지정된 인덱스에 있는 타일 레이어의 이름을 가져옵니다. |
 | [has_layer_with_name(name)](#has_layer_with_name_name_14) | 현재 데이터셋에 특정 이름의 레이어가 있는지 확인합니다. |
-| [open(path, driver)](#open_path_driver_15) | 데이터세트를 엽니다. |
-| [open(path, driver)](#open_path_driver_16) | 데이터세트를 엽니다. |
-| [open(path, driver, options)](#open_path_driver_options_17) | 데이터세트를 엽니다. |
-| [open(path, driver, options)](#open_path_driver_options_18) | 데이터세트를 엽니다. |
+| [open(path, driver)](#open_path_driver_15) | 데이터셋을 엽니다. |
+| [open(path, driver)](#open_path_driver_16) | 데이터셋을 엽니다. |
+| [open(path, driver, options)](#open_path_driver_options_17) | 데이터셋을 엽니다. |
+| [open(path, driver, options)](#open_path_driver_options_18) | 데이터셋을 엽니다. |
 | [open(path, options)](#open_path_options_19) | gpkg 파일에서 데이터셋을 생성하기 위한 팩터리 메서드. |
 | [open_layer(name, options)](#open_layer_name_options_20) | 지정된 이름의 레이어를 읽기를 위해 엽니다. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_21) | 지정된 인덱스에 있는 레이어를 읽기를 위해 엽니다. |
@@ -56,7 +56,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | 지정된 인덱스의 타일 레이어를 읽기 위해 엽니다. |
 | [remove_layer(name)](#remove_layer_name_25) | 지정된 이름의 벡터 레이어를 제거합니다. |
 | [remove_layer_at(index)](#remove_layer_at_index_26) | 지정된 인덱스에 있는 벡터 레이어를 제거합니다. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | 데이터셋에서 레이어 이름을 바꿉니다. |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | 데이터셋의 레이어 이름을 바꿉니다 |
 
 
 ### Constructor: GeoPackageDataset(path, options) {#GeoPackageDataset_path_options_1}
@@ -88,14 +88,14 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_2}
@@ -111,14 +111,14 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_3}
@@ -134,7 +134,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
@@ -142,7 +142,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_4}
@@ -158,7 +158,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
@@ -166,7 +166,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_layer() {#create_layer__5}
@@ -292,7 +292,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | :- | :- | :- |
 | 이름 | string | 편집할 레이어의 이름입니다. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 열기 옵션입니다. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 새 기하학에 대한 공간 참조 시스템입니다. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 새 기하 객체의 공간 참조 시스템입니다. |
 
 **Returns**
 
@@ -316,7 +316,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | :- | :- | :- |
 | index | int | 편집할 레이어의 인덱스입니다. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 열기 옵션입니다. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 새 기하학에 대한 공간 참조 시스템입니다. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | 새 기하 객체의 공간 참조 시스템입니다. |
 
 **Returns**
 
@@ -398,20 +398,20 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open(path, driver) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_16}
@@ -421,20 +421,20 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open(path, driver) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_17}
@@ -444,13 +444,13 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open(path, driver, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
@@ -458,7 +458,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_18}
@@ -468,13 +468,13 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
  open(path, driver, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | 사용할 드라이버입니다. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
@@ -482,7 +482,7 @@ url: /ko/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open(path, options)  [static] {#open_path_options_19}
@@ -597,7 +597,7 @@ gpkg 파일에서 데이터셋을 생성하기 위한 팩터리 메서드.
 
 | 형식 | 설명 |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | 타일 레이어가 읽기 위해 열렸습니다. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | 타일 레이어를 읽기 위해 열었습니다. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}
@@ -660,7 +660,7 @@ gpkg 파일에서 데이터셋을 생성하기 위한 팩터리 메서드.
  rename_layer(current_name, new_name) 
 ```
 
-데이터셋에서 레이어 이름을 바꿉니다.
+데이터셋의 레이어 이름을 바꿉니다
 
 **Parameters:**
 

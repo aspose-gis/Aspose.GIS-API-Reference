@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | GdbEllipticArcSegment 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 각도 | double | r/w |  |
 | angle_delta | double | r/w |  |

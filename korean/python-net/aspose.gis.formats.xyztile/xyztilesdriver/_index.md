@@ -16,11 +16,11 @@ url: /ko/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver 클래스의 새 인스턴스를 초기화합니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [open_layer(connection)](#open_layer_connection_1) | 타일 세트를 엽니다. |
 
@@ -47,7 +47,7 @@ XyzTilesDriver 클래스의 새 인스턴스를 초기화합니다.
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | XyzTiles 형식에 대한 연결. |
+| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | XyzTiles 형식에 대한 연결입니다. |
 
 **Returns**
 

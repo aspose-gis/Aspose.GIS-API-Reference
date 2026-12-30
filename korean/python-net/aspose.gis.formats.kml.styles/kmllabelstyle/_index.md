@@ -16,15 +16,15 @@ url: /ko/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [KmlLabelStyle()](#KmlLabelStyle__1) | KmlLabelStyle 클래스의 새 인스턴스를 초기화합니다. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| color | System.Drawing.Color | r/w | 그래픽 요소의 색상을 지정합니다. 기본값은 . |
+| 색상 | System.Drawing.Color | r/w | 그래픽 요소의 색상을 지정합니다. 기본값은 . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | 그래픽 요소의 색상 모드를 지정합니다. 기본값: normal. |
-| scale | double | r/w | 레이블에 적용될 배율을 지정합니다. 기본값은 '1'입니다. |
+| 스케일 | double | r/w | 레이블에 적용될 배율을 지정합니다. 기본값은 '1'입니다. |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}

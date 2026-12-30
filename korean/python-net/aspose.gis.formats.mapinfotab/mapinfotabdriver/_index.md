@@ -16,14 +16,14 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | can_create_datasets | bool | r | 이 드라이버가 데이터 세트를 생성할 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_create_layers | bool | r | 이 드라이버가 벡터 레이어를 생성할 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_open_datasets | bool | r | 이 드라이버가 데이터 세트를 열 수 있는지 여부를 나타내는 값을 가져옵니다. |
 | can_open_layers | bool | r | 이 드라이버가 벡터 레이어를 열 수 있는지 여부를 나타내는 값을 가져옵니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | 데이터 세트를 생성합니다. |
 | [create_dataset(path)](#create_dataset_path_2) | 데이터 세트를 생성합니다. |
@@ -31,21 +31,21 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 | [create_dataset(path, options)](#create_dataset_path_options_4) | 데이터 세트를 생성합니다. |
 | [create_layer(path)](#create_layer_path_5) | 레이어를 생성하고 추가를 위해 엽니다. |
 | [create_layer(path)](#create_layer_path_6) | 레이어를 생성하고 추가를 위해 엽니다. |
-| [create_layer(path, options)](#create_layer_path_options_7) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
-| [create_layer(path, options)](#create_layer_path_options_8) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
-| [create_layer(path, options)](#create_layer_path_options_9) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
-| [create_layer(path, options)](#create_layer_path_options_10) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | 새 레이어를 만들고 새 피처를 추가하기 위해 엽니다. |
+| [create_layer(path, options)](#create_layer_path_options_7) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
+| [create_layer(path, options)](#create_layer_path_options_8) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
+| [create_layer(path, options)](#create_layer_path_options_9) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
+| [create_layer(path, options)](#create_layer_path_options_10) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | 새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_14) | 레이어를 생성하고 추가를 위해 엽니다. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_15) | 레이어를 생성하고 추가를 위해 엽니다. |
 | [edit_layer(path, options)](#edit_layer_path_options_16) | 편집을 위해 레이어를 엽니다. |
 | [edit_layer(path, options)](#edit_layer_path_options_17) | 편집을 위해 레이어를 엽니다. |
-| [open_dataset(path)](#open_dataset_path_18) | 데이터세트를 엽니다. |
-| [open_dataset(path)](#open_dataset_path_19) | 데이터세트를 엽니다. |
-| [open_dataset(path, options)](#open_dataset_path_options_20) | 데이터세트를 엽니다. |
-| [open_dataset(path, options)](#open_dataset_path_options_21) | 데이터세트를 엽니다. |
+| [open_dataset(path)](#open_dataset_path_18) | 데이터셋을 엽니다. |
+| [open_dataset(path)](#open_dataset_path_19) | 데이터셋을 엽니다. |
+| [open_dataset(path, options)](#open_dataset_path_options_20) | 데이터셋을 엽니다. |
+| [open_dataset(path, options)](#open_dataset_path_options_21) | 데이터셋을 엽니다. |
 | [open_layer(path)](#open_layer_path_22) | 읽기를 위해 레이어를 엽니다. |
 | [open_layer(path)](#open_layer_path_23) | 읽기를 위해 레이어를 엽니다. |
 | [open_layer(path, options)](#open_layer_path_options_24) | 읽기를 위해 레이어를 엽니다. |
@@ -68,13 +68,13 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_2}
@@ -90,13 +90,13 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_3}
@@ -112,14 +112,14 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_dataset(path, options) {#create_dataset_path_options_4}
@@ -135,14 +135,14 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: create_layer(path) {#create_layer_path_5}
@@ -164,7 +164,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path) {#create_layer_path_6}
@@ -186,7 +186,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_7}
@@ -196,7 +196,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -209,7 +209,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_8}
@@ -219,7 +219,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -232,7 +232,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_9}
@@ -242,7 +242,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -255,7 +255,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options) {#create_layer_path_options_10}
@@ -265,7 +265,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -278,7 +278,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_11}
@@ -288,7 +288,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -302,7 +302,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_12}
@@ -312,7 +312,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -326,7 +326,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, options, spatial_reference_system) {#create_layer_path_options_spatial_reference_system_13}
@@ -336,7 +336,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-새 레이어를 만들고 새 피처를 추가하기 위해 엽니다.
+새 레이어를 생성하고 새 기능을 추가하기 위해 엽니다.
 
 **Parameters:**
 
@@ -350,7 +350,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_14}
@@ -373,7 +373,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: create_layer(path, spatial_reference_system) {#create_layer_path_spatial_reference_system_15}
@@ -396,7 +396,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_16}
@@ -419,7 +419,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: edit_layer(path, options) {#edit_layer_path_options_17}
@@ -442,7 +442,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_18}
@@ -452,19 +452,19 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  open_dataset(path) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path) {#open_dataset_path_19}
@@ -474,19 +474,19 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  open_dataset(path) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_20}
@@ -496,20 +496,20 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  open_dataset(path, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | string | 데이터세트 경로. |
+| path | string | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_dataset(path, options) {#open_dataset_path_options_21}
@@ -519,20 +519,20 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
  open_dataset(path, options) 
 ```
 
-데이터세트를 엽니다.
+데이터셋을 엽니다.
 
 **Parameters:**
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터세트 경로. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | 데이터셋 경로. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | 드라이버별 옵션. |
 
 **Returns**
 
 | 형식 | 설명 |
 | :- | :- |
-| [Dataset](/psd/python-net/aspose.gis/dataset) | 다음의 인스턴스: [Dataset](/psd/python-net/aspose.gis/dataset/). |
+| [Dataset](/psd/python-net/aspose.gis/dataset) | [Dataset](/psd/python-net/aspose.gis/dataset/)의 인스턴스. |
 
 
 ### Method: open_layer(path) {#open_layer_path_22}
@@ -554,7 +554,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path) {#open_layer_path_23}
@@ -576,7 +576,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_24}
@@ -599,7 +599,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_25}
@@ -622,7 +622,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_26}
@@ -645,7 +645,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: open_layer(path, options) {#open_layer_path_options_27}
@@ -668,7 +668,7 @@ url: /ko/python-net/aspose.gis.formats.mapinfotab/mapinfotabdriver/
 
 | 형식 | 설명 |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | 다음의 인스턴스: [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)의 인스턴스. |
 
 
 ### Method: supports_spatial_reference_system(spatial_reference_system) {#supports_spatial_reference_system_spatial_reference_system_28}

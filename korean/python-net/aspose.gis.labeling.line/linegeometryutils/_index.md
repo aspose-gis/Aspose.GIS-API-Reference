@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.labeling.line/linegeometryutils/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [angle(end, start)](#angle_end_start_1) |    |
 | [angle_anti(end, start)](#angle_anti_end_start_2) |    |
@@ -82,7 +82,7 @@ url: /ko/python-net/aspose.gis.labeling.line/linegeometryutils/
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
 | charter_start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
-| diameter | double |  |
+| 직경 | double |  |
 | segment_start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 | segment_end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 

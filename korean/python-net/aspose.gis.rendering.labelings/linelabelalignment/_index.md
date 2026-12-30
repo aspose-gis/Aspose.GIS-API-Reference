@@ -14,8 +14,8 @@ url: /ko/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **멤버 이름** | **Description** |
+| **멤버 이름** | **설명** |
 | :- | :- |
 | CURVED | 레이블이 선의 형태를 따라갑니다. |
-| HORIZONTAL | 정렬이 없습니다. 레이블이 수평입니다. |
+| HORIZONTAL | 정렬되지 않음. 레이블이 수평입니다. |
 | PARALLEL | 레이블이 선과 평행합니다. |

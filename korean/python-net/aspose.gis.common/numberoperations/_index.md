@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| EPSILON [static] | double | r |  |
+| EPSILON [정적] | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [clamp(value, min, max)](#clamp_value_min_max_1) |    |
 | [degrees_to_radians(degrees)](#degrees_to_radians_degrees_2) |    |
@@ -45,7 +45,7 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| 값 | double |  |
+| value | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -115,7 +115,7 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | 하나 | double |  |
 | b | double |  |
-| epsilon | double |  |
+| 엡실론 | double |  |
 
 **Returns**
 
@@ -139,7 +139,7 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | 하나 | double |  |
 | b | double |  |
-| epsilon | double |  |
+| 엡실론 | double |  |
 
 **Returns**
 
@@ -163,7 +163,7 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | 하나 | double |  |
 | b | double |  |
-| epsilon | double |  |
+| 엡실론 | double |  |
 
 **Returns**
 
@@ -209,7 +209,7 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | 하나 | double |  |
 | b | double |  |
-| epsilon | double |  |
+| 엡실론 | double |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /ko/python-net/aspose.gis.common/numberoperations/
 | :- | :- | :- |
 | 하나 | double |  |
 | b | double |  |
-| epsilon | double |  |
+| 엡실론 | double |  |
 
 **Returns**
 

@@ -14,7 +14,7 @@ url: /ko/python-net/aspose.gis.imagemetadata/geolocation/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | 위도 | double | r | GeoLocation의 위도 |
 | 경도 | double | r | GeoLocation의 경도 |

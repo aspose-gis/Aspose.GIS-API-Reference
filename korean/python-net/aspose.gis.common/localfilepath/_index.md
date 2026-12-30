@@ -16,16 +16,16 @@ url: /ko/python-net/aspose.gis.common/localfilepath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [LocalFilePath(path)](#LocalFilePath_path_1) | LocalFilePath 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| location | string | r |  |
-| separator | char | r |  |
+| 위치 | string | r |  |
+| separator | 문자 | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [combine(filename)](#combine_filename_1) |    |
 | delete() |  |

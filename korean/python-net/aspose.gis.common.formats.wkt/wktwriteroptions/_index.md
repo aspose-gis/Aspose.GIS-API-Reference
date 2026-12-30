@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [WktWriterOptions()](#WktWriterOptions__1) | WktWriterOptions 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | dispose_writer | bool | r/w |  |
 | force_uppercase_keywords | bool | r/w |  |

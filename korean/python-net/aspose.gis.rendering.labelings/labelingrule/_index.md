@@ -14,13 +14,13 @@ url: /ko/python-net/aspose.gis.rendering.labelings/labelingrule/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | 이 규칙이 "else-rule"인지 여부를 나타내는 값을 가져옵니다. |
 | is_filter_rule | bool | r | 이 규칙이 "filter-rule"인지 여부를 나타내는 값을 가져옵니다. |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | 피처에 적용할 라벨링입니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [create_else_rule(labeling)](#create_else_rule_labeling_1) | 필터 규칙과 일치하지 않을 때마다 피처에 라벨링을 적용하는 새 규칙을 생성합니다. |
 

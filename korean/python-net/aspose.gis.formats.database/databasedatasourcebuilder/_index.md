@@ -14,11 +14,11 @@ url: /ko/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | DatabaseDataSourceBuilder 클래스의 새 인스턴스를 초기화합니다. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [from_query(query)](#from_query_query_1) | 맞춤형 데이터베이스 쿼리를 위한 데이터 소스 구성. |
 

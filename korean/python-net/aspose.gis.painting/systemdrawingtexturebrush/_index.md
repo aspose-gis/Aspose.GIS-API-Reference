@@ -16,15 +16,15 @@ url: /ko/python-net/aspose.gis.painting/systemdrawingtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | SystemDrawingTextureBrush 클래스의 새 인스턴스를 초기화합니다 |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **설명** |
 | :- | :- | :- | :- |
-| brush | System.Drawing.TextureBrush | r |  |
+| 브러시 | System.Drawing.TextureBrush | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **설명** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -42,7 +42,7 @@ SystemDrawingTextureBrush 클래스의 새 인스턴스를 초기화합니다
 
 | 매개변수 | 형식 | 설명 |
 | :- | :- | :- |
-| brush | System.Drawing.TextureBrush |  |
+| 브러시 | System.Drawing.TextureBrush |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
