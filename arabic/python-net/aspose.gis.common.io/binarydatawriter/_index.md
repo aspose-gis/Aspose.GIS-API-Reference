@@ -1,5 +1,5 @@
 ---
-title: "BinaryDataWriter فئة"
+title: "فئة BinaryDataWriter"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.common.io/binarydatawriter/
@@ -47,14 +47,14 @@ url: /ar/python-net/aspose.gis.common.io/binarydatawriter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| الإخراج | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BinaryDataWriter](/psd/python-net/aspose.gis.common.io/binarydatawriter) |  |
 
@@ -70,14 +70,14 @@ url: /ar/python-net/aspose.gis.common.io/binarydatawriter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| الإخراج | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BinaryDataWriter](/psd/python-net/aspose.gis.common.io/binarydatawriter) |  |
 

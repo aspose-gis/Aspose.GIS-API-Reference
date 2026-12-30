@@ -1,5 +1,5 @@
 ---
-title: "ImageFormat تعداد"
+title: "تعداد ImageFormat"
 type: docs
 weight: 50
 url: /ar/python-net/aspose.gis.imagemetadata/imageformat/
@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.imagemetadata/imageformat/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| BMP | Bmp تنسيق الصورة |
-| EMF | Emf تنسيق الصورة |
-| EXIF | Exif تنسيق الصورة |
-| GIF | Gif تنسيق الصورة |
-| ICON | Icon تنسيق الصورة |
-| JPEG | Jpeg تنسيق الصورة |
+| BMP | تنسيق صورة Bmp |
+| EMF | تنسيق صورة Emf |
+| EXIF | تنسيق صورة Exif |
+| GIF | تنسيق صورة Gif |
+| ICON | تنسيق صورة Icon |
+| JPEG | تنسيق صورة Jpeg |
 | MEMORY_BMP | تنسيق صورة MemoryBmp |
-| PNG | تنسيق صورة Png |
-| TIFF | تنسيق صورة Tiff |
-| WMF | تنسيق صورة Wmf |
+| PNG | تنسيق صورة PNG |
+| TIFF | تنسيق صورة TIFF |
+| WMF | تنسيق صورة WMF |

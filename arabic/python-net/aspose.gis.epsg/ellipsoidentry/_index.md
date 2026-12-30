@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.epsg/ellipsoidentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [EllipsoidEntry()](#EllipsoidEntry__1) | ينشئ مثلاً جديداً من فئة EllipsoidEntry |
-| [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | ينشئ مثلاً جديداً من فئة EllipsoidEntry |
+| [EllipsoidEntry()](#EllipsoidEntry__1) | ينشئ مثيلاً جديداً للفئة EllipsoidEntry |
+| [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | ينشئ مثيلاً جديداً للفئة EllipsoidEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.epsg/ellipsoidentry/
  EllipsoidEntry() 
 ```
 
-ينشئ مثلاً جديداً من فئة EllipsoidEntry
+ينشئ مثيلاً جديداً للفئة EllipsoidEntry
 
 ### Constructor: EllipsoidEntry(name, semi_major_axis, inverse_flattening) {#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2}
 
@@ -46,11 +46,11 @@ url: /ar/python-net/aspose.gis.epsg/ellipsoidentry/
  EllipsoidEntry(name, semi_major_axis, inverse_flattening) 
 ```
 
-ينشئ مثلاً جديداً من فئة EllipsoidEntry
+ينشئ مثيلاً جديداً للفئة EllipsoidEntry
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | semi_major_axis | double |  |
@@ -67,7 +67,7 @@ url: /ar/python-net/aspose.gis.epsg/ellipsoidentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | semi_major_axis | double |  |
@@ -75,7 +75,7 @@ url: /ar/python-net/aspose.gis.epsg/ellipsoidentry/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [EllipsoidEntry](/psd/python-net/aspose.gis.epsg/ellipsoidentry) |  |
 

@@ -1,5 +1,5 @@
 ---
-title: "الفئة MixedGeometrySymbolizer"
+title: "فئة MixedGeometrySymbolizer"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MixedGeometrySymbolizer()](#MixedGeometrySymbolizer__1) | ينشئ مثلاً جديداً. |
+| [MixedGeometrySymbolizer()](#MixedGeometrySymbolizer__1) | إنشاء نسخة جديدة. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد مُرمّزًا لاستخدامه مع أشكال الخط في الطبقة. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | يقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء ويتخطى فعليًا رسم الهندسة التي يُطبق عليها. |
-| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد مُرمّزًا لاستخدامه مع أشكال النقطة في الطبقة. |
-| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد مُرمّزًا لاستخدامه مع أشكال المضلع في الطبقة. |
+| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد symbolizer لاستخدامه مع هندسات الخط في الطبقة. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | تقوم [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) برسم لا شيء وتتفادى فعلياً رسم الهندسة التي تُطبق عليها. |
+| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد symbolizer لاستخدامه مع هندسات النقطة في الطبقة. |
+| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | يحدد symbolizer لاستخدامه مع هندسات المضلع في الطبقة. |
 
 
 ### Constructor: MixedGeometrySymbolizer() {#MixedGeometrySymbolizer__1}
@@ -35,5 +35,5 @@ url: /ar/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
  MixedGeometrySymbolizer() 
 ```
 
-ينشئ مثلاً جديداً.
+إنشاء نسخة جديدة.
 

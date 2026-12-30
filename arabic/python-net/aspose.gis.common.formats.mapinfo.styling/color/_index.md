@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Color()](#Color__1) | يُهيئ نسخة جديدة من فئة Color |
-| [Color(r, g, b)](#Color_r_g_b_2) | يُهيئ نسخة جديدة من فئة Color |
+| [Color()](#Color__1) | ينشئ مثالا جديدا من فئة Color |
+| [Color(r, g, b)](#Color_r_g_b_2) | ينشئ مثالا جديدا من فئة Color |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color() 
 ```
 
-يُهيئ نسخة جديدة من فئة Color
+ينشئ مثالا جديدا من فئة Color
 
 ### Constructor: Color(r, g, b) {#Color_r_g_b_2}
 
@@ -42,11 +42,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color(r, g, b) 
 ```
 
-يُهيئ نسخة جديدة من فئة Color
+ينشئ مثالا جديدا من فئة Color
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | r | byte |  |
 | g | byte |  |

@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapRasterOptions()](#MapRasterOptions__1) | يُنشئ نسخة جديدة من فئة MapRasterOptions |
+| [MapRasterOptions()](#MapRasterOptions__1) | يُنشئ مثلاً جديداً من الفئة MapRasterOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | يحدد قيمة للإشارة المكانية للطبقة. |
-| pixel_per_column | int | قراءة/كتابة | عرض الراستر بالبكسل. |
-| pixel_per_row | int | قراءة/كتابة | ارتفاع الراستر بالبكسل. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | يحدد قيمة لمرجع الفضاء للطبقة. |
+| pixel_per_column | int | r/w | عرض النقطية بالبكسل. |
+| pixel_per_row | int | r/w | ارتفاع النقطية بالبكسل. |
 | raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | طبقة نقطية. |
 
 
@@ -33,5 +33,5 @@ url: /ar/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
  MapRasterOptions() 
 ```
 
-يُنشئ نسخة جديدة من فئة MapRasterOptions
+يُنشئ مثلاً جديداً من الفئة MapRasterOptions
 

@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.formats.database.dataediting/databaseeditabledata
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [build()](#build__1) | يقوم بتهيئة وبناء [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) |
+| [build()](#build__1) | يقوم بتكوين وبناء [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) |
 
 
 ### Method: build() {#build__1}
@@ -26,11 +26,11 @@ url: /ar/python-net/aspose.gis.formats.database.dataediting/databaseeditabledata
  build() 
 ```
 
-يقوم بتهيئة وبناء [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/)
+يقوم بتكوين وبناء [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/)
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource) | [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) |
 

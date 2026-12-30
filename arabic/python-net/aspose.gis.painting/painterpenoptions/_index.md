@@ -1,5 +1,5 @@
 ---
-title: "PainterPenOptions فئة"
+title: "فئة PainterPenOptions"
 type: docs
 weight: 90
 url: /ar/python-net/aspose.gis.painting/painterpenoptions/
@@ -16,17 +16,17 @@ url: /ar/python-net/aspose.gis.painting/painterpenoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PainterPenOptions()](#PainterPenOptions__1) | يقوم بإنشاء نسخة جديدة من الفئة PainterPenOptions |
+| [PainterPenOptions()](#PainterPenOptions__1) | يُنشئ مثلاً جديدًا من الفئة PainterPenOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
-| اللون | System.Drawing.Color | قراءة/كتابة |  |
-| dash_offset | Nullable<double> | قراءة/كتابة |  |
-| dash_pattern | System.Collections.Generic.IEnumerable<double> | قراءة/كتابة |  |
+| color | System.Drawing.Color | r/w |  |
+| dash_offset | Nullable<double> | r/w |  |
+| dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) | r/w |    |
-| width | double | قراءة/كتابة |  |
+| width | double | r/w |  |
 
 
 ### Constructor: PainterPenOptions() {#PainterPenOptions__1}
@@ -36,5 +36,5 @@ url: /ar/python-net/aspose.gis.painting/painterpenoptions/
  PainterPenOptions() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة PainterPenOptions
+يُنشئ مثلاً جديدًا من الفئة PainterPenOptions
 

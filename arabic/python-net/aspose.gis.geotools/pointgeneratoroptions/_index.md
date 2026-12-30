@@ -20,13 +20,13 @@ url: /ar/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| العدد | int | قراءة/كتابة | عدد النقاط لإنشائها. |
+| العدد | int | r/w | عدد النقاط لإنشائها. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | وضع التوضع في الخلايا المُولدة. |
-| seed | int | قراءة/كتابة | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| seed | int | r/w | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية شبه العشوائية. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | استنساخ الكائن إلى كائن آخر. |
+| [clone()](#clone__1) | استنساخ الكائن إلى آخر. |
 
 
 ### Constructor: PointGeneratorOptions() {#PointGeneratorOptions__1}
@@ -45,11 +45,11 @@ url: /ar/python-net/aspose.gis.geotools/pointgeneratoroptions/
  clone() 
 ```
 
-استنساخ الكائن إلى كائن آخر.
+استنساخ الكائن إلى آخر.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions) | استنساخ الكائن إلى آخر [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/). |
 

@@ -1,5 +1,5 @@
 ---
-title: "فئة Polyline"
+title: "Polyline فئة"
 type: docs
 weight: 100
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Polyline()](#Polyline__1) | يُنشئ مثلاً جديدًا من فئة Polyline |
+| [Polyline()](#Polyline__1) | يُهيئ نسخة جديدة من الفئة Polyline |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| الخطوط | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | قراءة/كتابة |  |
-| pen | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | قراءة/كتابة |  |
-| سلس | bool | قراءة/كتابة |  |
+| الخطوط | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| قلم | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
+| ناعم | bool | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
  Polyline() 
 ```
 
-يُنشئ مثلاً جديدًا من فئة Polyline
+يُهيئ نسخة جديدة من الفئة Polyline
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -52,7 +52,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

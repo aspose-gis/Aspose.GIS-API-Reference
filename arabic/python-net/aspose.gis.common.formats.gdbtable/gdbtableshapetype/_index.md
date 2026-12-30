@@ -1,5 +1,5 @@
 ---
-title: "GdbTableShapeType تعداد"
+title: "تعداد GdbTableShapeType"
 type: docs
 weight: 200
 url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
@@ -17,8 +17,8 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
 | **اسم العضو** | **Description** |
 | :- | :- |
 | MULTI_PATCH |  |
-| نقطة_متعددة |  |
-| بدون |  |
-| نقطة |  |
-| POLYGON |  |
-| متعدد_الخطوط |  |
+| MULTI_POINT |  |
+| NONE |  |
+| POINT |  |
+| مُضلّع |  |
+| POLYLINE |  |

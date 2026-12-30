@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | ينشئ مثيلاً جديداً لفئة XmlQualifiedNamespace |
+| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | يُنشئ مثلاً جديداً من فئة XmlQualifiedNamespace |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| بادئة | string | قراءة/كتابة |  |
-| uri | string | قراءة/كتابة |  |
+| بادئة | string | r/w |  |
+| uri | string | r/w |  |
 
 
 ### Constructor: XmlQualifiedNamespace() {#XmlQualifiedNamespace__1}
@@ -31,5 +31,5 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
  XmlQualifiedNamespace() 
 ```
 
-ينشئ مثيلاً جديداً لفئة XmlQualifiedNamespace
+يُنشئ مثلاً جديداً من فئة XmlQualifiedNamespace
 

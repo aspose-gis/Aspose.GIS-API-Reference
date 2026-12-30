@@ -1,5 +1,5 @@
 ---
-title: "فئة IAttributesConverter"
+title: "الفئة IAttributesConverter"
 type: docs
 weight: 1470
 url: /ar/python-net/aspose.gis/iattributesconverter/
@@ -30,8 +30,8 @@ url: /ar/python-net/aspose.gis/iattributesconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | نسخة من سمة الطبقة المصدر. |
-| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | يحدد الإجراءات الاختيارية مع سمات الطبقة الوجهة.<br/>            على سبيل المثال، يسمح لنا باستبعاد السمة الخاصة بنا. |
+| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | يحدد إجراءات اختيارية مع سمات الطبقة الوجهة.<br/>            على سبيل المثال، يسمح لنا باستبعاد السمة الخاصة بنا. |
 

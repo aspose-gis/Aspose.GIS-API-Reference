@@ -1,5 +1,5 @@
 ---
-title: "LabelingRule فئة"
+title: "الفئة LabelingRule"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.rendering.labelings/labelingrule/
@@ -18,11 +18,11 @@ url: /ar/python-net/aspose.gis.rendering.labelings/labelingrule/
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | يحصل على قيمة تشير إلى ما إذا كانت هذه القاعدة "else-rule". |
 | is_filter_rule | bool | r | يحصل على قيمة تشير إلى ما إذا كانت هذه القاعدة "filter-rule". |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | التسمية لتطبيقها على الميزة. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | التصنيف لتطبيقه على الميزة. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [create_else_rule(labeling)](#create_else_rule_labeling_1) | ينشئ قاعدة جديدة تطبق تسمية على الميزة كلما لم تتطابق مع أي قاعدة filter rule. |
+| [create_else_rule(labeling)](#create_else_rule_labeling_1) | ينشئ قاعدة جديدة تطبق تصنيفًا على الميزة كلما لم تتطابق مع أي قاعدة تصفية. |
 
 
 ### Method: create_else_rule(labeling)  [static] {#create_else_rule_labeling_1}
@@ -32,18 +32,18 @@ url: /ar/python-net/aspose.gis.rendering.labelings/labelingrule/
  create_else_rule(labeling) 
 ```
 
-ينشئ قاعدة جديدة تطبق تسمية على الميزة كلما لم تتطابق مع أي قاعدة filter rule.
+ينشئ قاعدة جديدة تطبق تصنيفًا على الميزة كلما لم تتطابق مع أي قاعدة تصفية.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | التوسيم للتطبيق. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | التصنيف لتطبيقه. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | كائن LabelingRule الجديد. |
+| [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | كائن LabelingRule جديد. |
 
 

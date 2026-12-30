@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.labeling.line/straightensegments/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | يُنشئ مثيلًا جديدًا من الفئة StraightenSegments |
+| [StraightenSegments(measured_line)](#StraightenSegments_measured_line_1) | ينشئ مثيلاً جديدًا لفئة StraightenSegments |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -31,11 +31,11 @@ url: /ar/python-net/aspose.gis.labeling.line/straightensegments/
  StraightenSegments(measured_line) 
 ```
 
-يُنشئ مثيلًا جديدًا من الفئة StraightenSegments
+ينشئ مثيلاً جديدًا لفئة StraightenSegments
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | measured_line | [MeasuredLine](/psd/python-net/aspose.gis.labeling.line/measuredline) |  |
 

@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis/gisexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GisException()](#GisException__1) | يقوم بإنشاء نسخة جديدة من الفئة [GisException](/psd/python-net/aspose.gis/gisexception/). |
-| [GisException(message)](#GisException_message_2) | يقوم بإنشاء نسخة جديدة من الفئة [GisException](/psd/python-net/aspose.gis/gisexception/). |
+| [GisException()](#GisException__1) | يقوم بتهيئة نسخة جديدة من فئة [GisException](/psd/python-net/aspose.gis/gisexception/). |
+| [GisException(message)](#GisException_message_2) | يقوم بتهيئة نسخة جديدة من فئة [GisException](/psd/python-net/aspose.gis/gisexception/). |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /ar/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة [GisException](/psd/python-net/aspose.gis/gisexception/).
+يقوم بتهيئة نسخة جديدة من فئة [GisException](/psd/python-net/aspose.gis/gisexception/).
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis/gisexception/
  GisException(message) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة [GisException](/psd/python-net/aspose.gis/gisexception/).
+يقوم بتهيئة نسخة جديدة من فئة [GisException](/psd/python-net/aspose.gis/gisexception/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الرسالة | string | الرسالة التي تصف الخطأ. |
 

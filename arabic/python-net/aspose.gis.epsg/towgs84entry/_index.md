@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.epsg/towgs84entry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [ToWgs84Entry()](#ToWgs84Entry__1) | ينشئ مثلاً جديداً من فئة ToWgs84Entry |
+| [ToWgs84Entry()](#ToWgs84Entry__1) | ينشئ مثيلاً جديداً للفئة ToWgs84Entry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -26,7 +26,7 @@ url: /ar/python-net/aspose.gis.epsg/towgs84entry/
 | rx | float | r |  |
 | ry | float | r |  |
 | rz | float | r |  |
-| المقياس | float | r |  |
+| scale | float | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -40,7 +40,7 @@ url: /ar/python-net/aspose.gis.epsg/towgs84entry/
  ToWgs84Entry() 
 ```
 
-ينشئ مثلاً جديداً من فئة ToWgs84Entry
+ينشئ مثيلاً جديداً للفئة ToWgs84Entry
 
 ### Method: create(dx, dy, dz, rx, ry, rz, scale)  [static] {#create_dx_dy_dz_rx_ry_rz_scale_1}
 
@@ -53,7 +53,7 @@ url: /ar/python-net/aspose.gis.epsg/towgs84entry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | dx | float |  |
 | dy | float |  |
@@ -61,11 +61,11 @@ url: /ar/python-net/aspose.gis.epsg/towgs84entry/
 | rx | float |  |
 | ry | float |  |
 | rz | float |  |
-| المقياس | float |  |
+| scale | float |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ToWgs84Entry](/psd/python-net/aspose.gis.epsg/towgs84entry) |  |
 

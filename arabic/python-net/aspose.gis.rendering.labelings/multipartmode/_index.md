@@ -1,5 +1,5 @@
 ---
-title: "MultipartMode تعداد"
+title: "تعداد MultipartMode"
 type: docs
 weight: 110
 url: /ar/python-net/aspose.gis.rendering.labelings/multipartmode/
@@ -16,6 +16,6 @@ url: /ar/python-net/aspose.gis.rendering.labelings/multipartmode/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| ALL | يضع تسمية بالقرب من كل جزء من الهندسة طالما توجد مساحة بالقرب من الجزء. |
-| ANY | يضع تسمية واحدة لكامل الهندسة. |
-| LARGEST | يضع تسمية للجزء الأكبر من الهندسة طالما توجد مساحة للتسمية. |
+| ALL | يضع تسمية بالقرب من كل جزء من الشكل طالما هناك مساحة بالقرب من الجزء. |
+| ANY | يضع تسمية واحدة لكامل الشكل. |
+| LARGEST | يضع تسمية لأكبر جزء من الشكل الهندسي طالما هناك مساحة للتسمية. |

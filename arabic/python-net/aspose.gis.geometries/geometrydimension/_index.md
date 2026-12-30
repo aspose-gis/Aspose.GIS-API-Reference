@@ -16,6 +16,6 @@ url: /ar/python-net/aspose.gis.geometries/geometrydimension/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| خط | أحادي البُعد (خط). |
-| نقطة | صفر البُعد (نقطة). |
-| سطح | ثنائي الأبعاد (سطح). |
+| LINE | أحادي البُعد (خط). |
+| POINT | صفر البُعد (نقطة). |
+| SURFACE | ثنائي البُعد (سطح). |

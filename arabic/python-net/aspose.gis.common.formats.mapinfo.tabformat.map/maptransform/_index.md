@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant)](#MapTransform_x_displacement_y_displacement_x_scale_y_scale_coordinates_origin_quadrant_1) | يُهيئ نسخة جديدة من فئة MapTransform |
+| [MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant)](#MapTransform_x_displacement_y_displacement_x_scale_y_scale_coordinates_origin_quadrant_1) | يُنشئ مثلاً جديداً من فئة MapTransform |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,11 +40,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
  MapTransform(x_displacement, y_displacement, x_scale, y_scale, coordinates_origin_quadrant) 
 ```
 
-يُهيئ نسخة جديدة من فئة MapTransform
+يُنشئ مثلاً جديداً من فئة MapTransform
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | x_displacement | double |  |
 | y_displacement | double |  |
@@ -63,14 +63,14 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | ix | int |  |
 | iy | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 

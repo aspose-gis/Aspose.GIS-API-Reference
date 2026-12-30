@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common/ellipse/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | يقوم بإنشاء نسخة جديدة من فئة Ellipse |
+| [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | يُنشئ مثلاً جديداً من فئة Ellipse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,11 +40,11 @@ url: /ar/python-net/aspose.gis.common/ellipse/
  Ellipse(center, x_radius, y_radius, rotation) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة Ellipse
+يُنشئ مثلاً جديداً من فئة Ellipse
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | x_radius | double |  |
@@ -62,13 +62,13 @@ url: /ar/python-net/aspose.gis.common/ellipse/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -84,7 +84,7 @@ url: /ar/python-net/aspose.gis.common/ellipse/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
@@ -92,7 +92,7 @@ url: /ar/python-net/aspose.gis.common/ellipse/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [EllipticArc](/psd/python-net/aspose.gis.common/ellipticarc) |  |
 
@@ -108,13 +108,13 @@ url: /ar/python-net/aspose.gis.common/ellipse/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | parametric_angle | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 

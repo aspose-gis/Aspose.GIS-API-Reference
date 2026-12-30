@@ -48,14 +48,14 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingpaintengine/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
-| text_font | System.Drawing.Font |  |
+| خط_النص | System.Drawing.Font |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Size](/psd/python-net/aspose.gis.common/size/) |  |
 
@@ -71,14 +71,14 @@ url: /ar/python-net/aspose.gis.painting/systemdrawingpaintengine/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
-| text_font | System.Drawing.Font |  |
+| خط_النص | System.Drawing.Font |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.List<Aspose.Gis.Common.Size> |  |
 

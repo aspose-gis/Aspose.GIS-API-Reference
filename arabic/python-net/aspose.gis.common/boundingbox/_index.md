@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common/boundingbox/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BoundingBox()](#BoundingBox__1) | يُهيئ مثيلًا جديدًا من فئة BoundingBox |
+| [BoundingBox()](#BoundingBox__1) | يُنشئ مثلاً جديداً من الفئة BoundingBox |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -25,21 +25,21 @@ url: /ar/python-net/aspose.gis.common/boundingbox/
 | has_z | bool | r |  |
 | m_center | double | r |  |
 | m_length | double | r |  |
-| m_max | double | قراءة/كتابة |  |
-| m_min | double | قراءة/كتابة |  |
+| m_max | double | r/w |  |
+| m_min | double | r/w |  |
 | x_center | double | r |  |
 | x_length | double | r |  |
-| x_max | double | قراءة/كتابة |  |
-| x_min | double | قراءة/كتابة |  |
+| x_max | double | r/w |  |
+| x_min | double | r/w |  |
 | xy_center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | y_center | double | r |  |
 | y_length | double | r |  |
-| y_max | double | قراءة/كتابة |  |
-| y_min | double | قراءة/كتابة |  |
+| y_max | double | r/w |  |
+| y_min | double | r/w |  |
 | z_center | double | r |  |
 | z_length | double | r |  |
-| z_max | double | قراءة/كتابة |  |
-| z_min | double | قراءة/كتابة |  |
+| z_max | double | r/w |  |
+| z_min | double | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -60,7 +60,7 @@ url: /ar/python-net/aspose.gis.common/boundingbox/
  BoundingBox() 
 ```
 
-يُهيئ مثيلًا جديدًا من فئة BoundingBox
+يُنشئ مثلاً جديداً من الفئة BoundingBox
 
 ### Method: clone() {#clone__1}
 
@@ -73,7 +73,7 @@ url: /ar/python-net/aspose.gis.common/boundingbox/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) |  |
 
@@ -89,7 +89,7 @@ url: /ar/python-net/aspose.gis.common/boundingbox/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

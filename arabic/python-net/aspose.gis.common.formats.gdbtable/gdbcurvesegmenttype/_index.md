@@ -19,5 +19,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
 | BEZIER |  |
 | CIRCULAR_ARC |  |
 | ELLIPTIC_ARC |  |
-| خط |  |
+| LINE |  |
 | SPIRAL |  |

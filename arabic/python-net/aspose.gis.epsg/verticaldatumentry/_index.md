@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.epsg/verticaldatumentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [VerticalDatumEntry()](#VerticalDatumEntry__1) | يقوم بإنشاء نسخة جديدة من الفئة VerticalDatumEntry |
-| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | يقوم بإنشاء نسخة جديدة من الفئة VerticalDatumEntry |
+| [VerticalDatumEntry()](#VerticalDatumEntry__1) | يُهيئ نسخة جديدة من الفئة VerticalDatumEntry |
+| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | يُهيئ نسخة جديدة من الفئة VerticalDatumEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /ar/python-net/aspose.gis.epsg/verticaldatumentry/
  VerticalDatumEntry() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة VerticalDatumEntry
+يُهيئ نسخة جديدة من الفئة VerticalDatumEntry
 
 ### Constructor: VerticalDatumEntry(name) {#VerticalDatumEntry_name_2}
 
@@ -44,11 +44,11 @@ url: /ar/python-net/aspose.gis.epsg/verticaldatumentry/
  VerticalDatumEntry(name) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة VerticalDatumEntry
+يُهيئ نسخة جديدة من الفئة VerticalDatumEntry
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 
@@ -63,13 +63,13 @@ url: /ar/python-net/aspose.gis.epsg/verticaldatumentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VerticalDatumEntry](/psd/python-net/aspose.gis.epsg/verticaldatumentry) |  |
 

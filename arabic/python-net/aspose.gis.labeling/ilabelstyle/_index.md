@@ -31,13 +31,13 @@ url: /ar/python-net/aspose.gis.labeling/ilabelstyle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Size](/psd/python-net/aspose.gis.common/size/) |  |
 
@@ -53,13 +53,13 @@ url: /ar/python-net/aspose.gis.labeling/ilabelstyle/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.List<Aspose.Gis.Common.Size> |  |
 

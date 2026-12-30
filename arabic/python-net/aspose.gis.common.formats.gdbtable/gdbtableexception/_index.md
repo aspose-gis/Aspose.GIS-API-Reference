@@ -1,5 +1,5 @@
 ---
-title: "فئة GdbTableException"
+title: "GdbTableException فئة"
 type: docs
 weight: 130
 url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbTableException()](#GdbTableException__1) | ينشئ مثيلاً جديدًا لفئة GdbTableException |
-| [GdbTableException(message)](#GdbTableException_message_2) | ينشئ مثيلاً جديدًا لفئة GdbTableException |
+| [GdbTableException()](#GdbTableException__1) | يُنشئ نسخة جديدة من فئة GdbTableException |
+| [GdbTableException(message)](#GdbTableException_message_2) | يُنشئ نسخة جديدة من فئة GdbTableException |
 
 
 ### Constructor: GdbTableException() {#GdbTableException__1}
@@ -27,7 +27,7 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
  GdbTableException() 
 ```
 
-ينشئ مثيلاً جديدًا لفئة GdbTableException
+يُنشئ نسخة جديدة من فئة GdbTableException
 
 ### Constructor: GdbTableException(message) {#GdbTableException_message_2}
 
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
  GdbTableException(message) 
 ```
 
-ينشئ مثيلاً جديدًا لفئة GdbTableException
+يُنشئ نسخة جديدة من فئة GdbTableException
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الرسالة | string |  |
 

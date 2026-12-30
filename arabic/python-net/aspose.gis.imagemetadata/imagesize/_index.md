@@ -1,5 +1,5 @@
 ---
-title: "الفئة ImageSize"
+title: "فئة ImageSize"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.imagemetadata/imagesize/

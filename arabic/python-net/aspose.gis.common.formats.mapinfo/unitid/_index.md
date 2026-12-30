@@ -16,19 +16,19 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/unitid/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| CENTIMETER |  |
-| CHAIN |  |
-| DEGREE |  |
-| EMPTY |  |
-| INCH |  |
-| INTERNATIONAL_FOOT |  |
+| سنتيمتر |  |
+| سلسلة |  |
+| درجة |  |
+| فارغ |  |
+| بوصة |  |
+| قدم_دولي |  |
 | كيلومتر |  |
 | رابط |  |
 | متر |  |
 | ميل |  |
 | ملليمتر |  |
-| ميل بحري |  |
+| ميل_بحري |  |
 | قضيب |  |
 | غير معروف |  |
-| قدم مسح أمريكي |  |
+| US_SURVEY_FOOT |  |
 | يارد |  |

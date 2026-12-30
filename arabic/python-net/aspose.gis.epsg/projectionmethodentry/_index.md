@@ -1,5 +1,5 @@
 ---
-title: "ProjectionMethodEntry فئة"
+title: "فئة ProjectionMethodEntry"
 type: docs
 weight: 90
 url: /ar/python-net/aspose.gis.epsg/projectionmethodentry/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.epsg/projectionmethodentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | يُنشئ مثلاً جديداً من الفئة ProjectionMethodEntry |
-| [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | يُنشئ مثلاً جديداً من الفئة ProjectionMethodEntry |
+| [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | إنشاء نسخة جديدة من الفئة ProjectionMethodEntry |
+| [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | إنشاء نسخة جديدة من الفئة ProjectionMethodEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /ar/python-net/aspose.gis.epsg/projectionmethodentry/
  ProjectionMethodEntry() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة ProjectionMethodEntry
+إنشاء نسخة جديدة من الفئة ProjectionMethodEntry
 
 ### Constructor: ProjectionMethodEntry(name) {#ProjectionMethodEntry_name_2}
 
@@ -44,11 +44,11 @@ url: /ar/python-net/aspose.gis.epsg/projectionmethodentry/
  ProjectionMethodEntry(name) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة ProjectionMethodEntry
+إنشاء نسخة جديدة من الفئة ProjectionMethodEntry
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 
@@ -63,13 +63,13 @@ url: /ar/python-net/aspose.gis.epsg/projectionmethodentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ProjectionMethodEntry](/psd/python-net/aspose.gis.epsg/projectionmethodentry) |  |
 

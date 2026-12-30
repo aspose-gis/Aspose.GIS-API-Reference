@@ -1,5 +1,5 @@
 ---
-title: "فئة RasterBand"
+title: "RasterBand فئة"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.raster/rasterband/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.raster/rasterband/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RasterBand(data_type)](#RasterBand_data_type_1) | إنشاء مثال من [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/). |
+| [RasterBand(data_type)](#RasterBand_data_type_1) | إنشاء نسخة من [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -32,11 +32,11 @@ url: /ar/python-net/aspose.gis.raster/rasterband/
  RasterBand(data_type) 
 ```
 
-إنشاء مثال من [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/).
+إنشاء نسخة من [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | يحدد النوع والحجم للقيم المخزنة في كل بكسل أو خلية. |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | يحدد نوع وحجم القيم المخزنة في كل بكسل أو خلية. |
 

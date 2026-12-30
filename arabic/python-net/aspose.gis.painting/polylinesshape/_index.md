@@ -16,11 +16,11 @@ url: /ar/python-net/aspose.gis.painting/polylinesshape/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PolylinesShape()](#PolylinesShape__1) | ينشئ مثلاً جديداً من فئة PolylinesShape |
+| [PolylinesShape()](#PolylinesShape__1) | يقوم بإنشاء نسخة جديدة من فئة PolylinesShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| متعدد الخطوط | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
+| خطوط متعددة | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -35,5 +35,5 @@ url: /ar/python-net/aspose.gis.painting/polylinesshape/
  PolylinesShape() 
 ```
 
-ينشئ مثلاً جديداً من فئة PolylinesShape
+يقوم بإنشاء نسخة جديدة من فئة PolylinesShape
 

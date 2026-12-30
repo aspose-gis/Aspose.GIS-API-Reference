@@ -1,5 +1,5 @@
 ---
-title: "WktWriterOptions فئة"
+title: "فئة WktWriterOptions"
 type: docs
 weight: 100
 url: /ar/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktWriterOptions()](#WktWriterOptions__1) | يُنشئ مثلاً جديداً من الفئة WktWriterOptions |
+| [WktWriterOptions()](#WktWriterOptions__1) | يُنشئ مثلاً جديدًا من فئة WktWriterOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dispose_writer | bool | قراءة/كتابة |  |
-| force_uppercase_keywords | bool | قراءة/كتابة |  |
-| use_square_brackets | bool | قراءة/كتابة |  |
+| dispose_writer | bool | r/w |  |
+| force_uppercase_keywords | bool | r/w |  |
+| use_square_brackets | bool | r/w |  |
 
 
 ### Constructor: WktWriterOptions() {#WktWriterOptions__1}
@@ -32,5 +32,5 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
  WktWriterOptions() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة WktWriterOptions
+يُنشئ مثلاً جديدًا من فئة WktWriterOptions
 

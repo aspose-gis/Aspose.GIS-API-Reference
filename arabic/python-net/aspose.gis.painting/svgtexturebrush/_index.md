@@ -1,5 +1,5 @@
 ---
-title: "SvgTextureBrush فئة"
+title: "SvgTextureBrush الفئة"
 type: docs
 weight: 170
 url: /ar/python-net/aspose.gis.painting/svgtexturebrush/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.painting/svgtexturebrush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | يقوم بإنشاء نسخة جديدة من الفئة SvgTextureBrush |
+| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | يُنشئ مثلاً جديدًا من الفئة SvgTextureBrush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.painting/svgtexturebrush/
  SvgTextureBrush(url_pattern_id) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة SvgTextureBrush
+يُنشئ مثلاً جديدًا من الفئة SvgTextureBrush
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | url_pattern_id | string |  |
 
@@ -55,7 +55,7 @@ url: /ar/python-net/aspose.gis.painting/svgtexturebrush/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

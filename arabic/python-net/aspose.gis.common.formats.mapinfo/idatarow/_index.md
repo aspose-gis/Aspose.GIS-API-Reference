@@ -45,13 +45,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -67,13 +67,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -89,13 +89,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | datetime |  |
 
@@ -111,13 +111,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | datetime |  |
 
@@ -133,13 +133,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -155,13 +155,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -177,13 +177,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -199,13 +199,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | long |  |
 
@@ -221,13 +221,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -243,13 +243,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | short |  |
 
@@ -265,13 +265,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | field_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | datetime |  |
 

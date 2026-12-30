@@ -16,17 +16,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [build_centerline(polygon)](#build_centerline_polygon_1) | إنشاء مخطط الخط المركزي للمضلع |
+| [build_centerline(polygon)](#build_centerline_polygon_1) | إنشاء مخطط الخط المركزي للمضلّع |
 | [build_centerline(sites)](#build_centerline_sites_2) | إنشاء مخطط الخط المركزي لمجموعة من النقاط (المواقع) |
-| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | يغلق المقاطع الهندسية في الحلقات إذا لزم الأمر. |
-| [create_midpoints(geometry)](#create_midpoints_geometry_4) | إنشاء نقاط وسط عن طريق إضافة نقطة جديدة في الوسط لكل مقطع. |
-| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | حذف النقاط التي تكون قريبة جدًا من بعضها البعض. |
+| [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | يغلق القطاعات الهندسية في الحلقات إذا لزم الأمر. |
+| [create_midpoints(geometry)](#create_midpoints_geometry_4) | إنشاء نقاط وسط عن طريق إضافة نقطة جديدة في الوسط لكل قطاع. |
+| [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | حذف النقاط التي هي قريبة جدًا من بعضها البعض. |
 | [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | استخراج مجموعة الهندسة من الطبقة |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | الحصول على طول الخط المركزي |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | الحصول على طول الخط المركزي |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | إنشاء مخطط "فورونوي" لمجموعة من النقاط (المواقع) |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | رتب مجموعة الهندسة حسب النوع إلى أربع مجموعات (نقطة، خط، مضلع ونوع آخر) |
-| [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | حذف النقاط الواقعة على نفس المقطع. |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | احصل على طول الخط المركزي |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | احصل على طول الخط المركزي |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | إنشاء مخطط "Voronoi" لمجموعة من النقاط (المواقع) |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | ترتيب مجموعة الهندسة حسب النوع إلى أربع مجموعات (نقطة، خط، مضلع ونوع آخر) |
+| [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | حذف النقاط الواقعة على نفس القطاع. |
 
 
 ### Method: build_centerline(polygon)  [static] {#build_centerline_polygon_1}
@@ -36,17 +36,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(polygon) 
 ```
 
-إنشاء مخطط الخط المركزي للمضلع
+إنشاء مخطط الخط المركزي للمضلّع
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | مضلع لمخطط الخط المركزي |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | مجموعة من حواف الخط المركزي |
 
@@ -62,13 +62,13 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | المواقع | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | مجموعة من النقاط (المواقع) |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | مجموعة من حواف الخط المركزي |
 
@@ -80,17 +80,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  close_linear_ring(geometry) 
 ```
 
-يغلق المقاطع الهندسية في الحلقات إذا لزم الأمر.
+يغلق القطاعات الهندسية في الحلقات إذا لزم الأمر.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة للإغلاق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة بعد الإغلاق. |
 
@@ -102,17 +102,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  create_midpoints(geometry) 
 ```
 
-إنشاء نقاط وسط عن طريق إضافة نقطة جديدة في الوسط لكل مقطع.
+إنشاء نقاط وسط عن طريق إضافة نقطة جديدة في الوسط لكل قطاع.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة للمعالجة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة بعد المعالجة. |
 
@@ -124,18 +124,18 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  delete_near_points(geometry, options) 
 ```
 
-حذف النقاط التي تكون قريبة جدًا من بعضها البعض.
+حذف النقاط التي هي قريبة جدًا من بعضها البعض.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة لحذف أقرب النقاط. |
 | options | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | خيارات حذف أقرب النقاط. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة بعد حذف أقرب نقطة. |
 
@@ -151,15 +151,15 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | طبقة الإدخال |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | المجموعة تحتوي على جميع الهندسات لطبقة الإدخال |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | المجموعة تحتوي على جميع الأشكال الهندسية لطبقة الإدخال |
 
 
 ### Method: get_centerline_length(polygon)  [static] {#get_centerline_length_polygon_7}
@@ -169,17 +169,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  get_centerline_length(polygon) 
 ```
 
-الحصول على طول الخط المركزي
+احصل على طول الخط المركزي
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | مضلع لمخطط الخط المركزي |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double | طول حواف الخط المركزي |
 
@@ -191,17 +191,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  get_centerline_length(sites) 
 ```
 
-الحصول على طول الخط المركزي
+احصل على طول الخط المركزي
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | المواقع | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.Point> | مجموعة من النقاط (المواقع) |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double | طول حواف الخط المركزي |
 
@@ -213,19 +213,19 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  make_voronoi_graph(sites) 
 ```
 
-إنشاء مخطط "فورونوي" لمجموعة من النقاط (المواقع)
+إنشاء مخطط "Voronoi" لمجموعة من النقاط (المواقع)
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | المواقع | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPoint> | مجموعة من النقاط (المواقع) |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | مجموعة حواف مخطط فورونوي |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | مجموعة حواف مخطط فوروين |
 
 
 ### Method: order_geometry_collection(geometry)  [static] {#order_geometry_collection_geometry_10}
@@ -235,17 +235,17 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  order_geometry_collection(geometry) 
 ```
 
-رتب مجموعة الهندسة حسب النوع إلى أربع مجموعات (نقطة، خط، مضلع ونوع آخر)
+ترتيب مجموعة الهندسة حسب النوع إلى أربع مجموعات (نقطة، خط، مضلع ونوع آخر)
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | مجموعة الهندسة للترتيب |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | مجموعة الأشكال الهندسية للترتيب |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | المجموعة تحتوي على أربع مجموعات (نقطة، خط، مضلع ونوع آخر) |
 
@@ -257,18 +257,18 @@ url: /ar/python-net/aspose.gis.geotools/geometryoperations/
  simplify_segments(geometry, options) 
 ```
 
-حذف النقاط الواقعة على نفس المقطع.
+حذف النقاط الواقعة على نفس القطاع.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة لحذف النقطة الزائدة |
-| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | خيارات حذف النقطة الزائدة |
+| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | خيارات لحذف النقطة الزائدة |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الهندسة بعد حذف النقطة الزائدة |
 

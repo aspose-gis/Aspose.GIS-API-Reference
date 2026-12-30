@@ -1,5 +1,5 @@
 ---
-title: "MapReader فئة"
+title: "فئة MapReader"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
@@ -18,8 +18,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapReader(path, encoding)](#MapReader_path_encoding_1) | يُنشئ مثلاً جديداً من الفئة MapReader |
-| [MapReader(path, encoding)](#MapReader_path_encoding_2) | يُنشئ مثلاً جديداً من الفئة MapReader |
+| [MapReader(path, encoding)](#MapReader_path_encoding_1) | يُنشئ مثيلًا جديدًا لفئة MapReader |
+| [MapReader(path, encoding)](#MapReader_path_encoding_2) | يُنشئ مثيلًا جديدًا لفئة MapReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -34,11 +34,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
  MapReader(path, encoding) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة MapReader
+يُنشئ مثيلًا جديدًا لفئة MapReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 | الترميز | System.Text.Encoding |  |
@@ -50,11 +50,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
  MapReader(path, encoding) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة MapReader
+يُنشئ مثيلًا جديدًا لفئة MapReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | الترميز | System.Text.Encoding |  |

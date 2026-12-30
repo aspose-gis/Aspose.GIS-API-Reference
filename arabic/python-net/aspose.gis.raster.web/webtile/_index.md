@@ -1,5 +1,5 @@
 ---
-title: "فئة WebTile"
+title: "الفئة WebTile"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.raster.web/webtile/
@@ -21,10 +21,10 @@ url: /ar/python-net/aspose.gis.raster.web/webtile/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [as_binary()](#as_binary__1) | يرجع تسلسل بايتات الصورة |
-| [as_path()](#as_path__2) | يعرض محتوى القطعة كUrl أو مسار إلى ملف. |
-| [as_raster()](#as_raster__3) | يعرض محتوى البلاطة كطبقة Raster. |
-| [get_extent()](#get_extent__4) | يعرض مدى مكاني لهذه الطبقة. |
+| [as_binary()](#as_binary__1) | يعيد تسلسل بايتات الصورة |
+| [as_path()](#as_path__2) | يعرض محتوى القطعة كعنوان URL أو مسار إلى ملف. |
+| [as_raster()](#as_raster__3) | يعرض محتوى القطعة كطبقة Raster. |
+| [get_extent()](#get_extent__4) | يعرض النطاق المكاني لهذه الطبقة. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -34,13 +34,13 @@ url: /ar/python-net/aspose.gis.raster.web/webtile/
  as_binary() 
 ```
 
-يرجع تسلسل بايتات الصورة
+يعيد تسلسل بايتات الصورة
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| byte | تسلسل بايت |
+| byte | تسلسل البايتات |
 
 
 ### Method: as_path() {#as_path__2}
@@ -50,13 +50,13 @@ url: /ar/python-net/aspose.gis.raster.web/webtile/
  as_path() 
 ```
 
-يعرض محتوى القطعة كUrl أو مسار إلى ملف.
+يعرض محتوى القطعة كعنوان URL أو مسار إلى ملف.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| string | Url أو مسار إلى ملف |
+| string | عنوان URL أو مسار إلى ملف |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,13 +66,13 @@ url: /ar/python-net/aspose.gis.raster.web/webtile/
  as_raster() 
 ```
 
-يعرض محتوى البلاطة كطبقة Raster.
+يعرض محتوى القطعة كطبقة Raster.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | ال Raster. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | الـ Raster. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -82,12 +82,12 @@ url: /ar/python-net/aspose.gis.raster.web/webtile/
  get_extent() 
 ```
 
-يعرض مدى مكاني لهذه الطبقة.
+يعرض النطاق المكاني لهذه الطبقة.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | نطاق مكاني لهذه الطبقة. |
+| [Extent](/psd/python-net/aspose.gis/extent) | امتداد مكاني لهذه الطبقة. |
 
 

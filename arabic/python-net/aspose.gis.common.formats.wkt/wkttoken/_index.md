@@ -1,5 +1,5 @@
 ---
-title: "WktToken فئة"
+title: "فئة WktToken"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.common.formats.wkt/wkttoken/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttoken/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktToken()](#WktToken__1) | يُنشئ مثلاً جديداً من الفئة WktToken |
-| [WktToken(type, text, position)](#WktToken_type_text_position_2) | يُنشئ مثلاً جديداً من الفئة WktToken |
+| [WktToken()](#WktToken__1) | يُنشئ مثلاً جديدًا من فئة WktToken |
+| [WktToken(type, text, position)](#WktToken_type_text_position_2) | يُنشئ مثلاً جديدًا من فئة WktToken |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttoken/
  WktToken() 
 ```
 
-يُنشئ مثلاً جديداً من الفئة WktToken
+يُنشئ مثلاً جديدًا من فئة WktToken
 
 ### Constructor: WktToken(type, text, position) {#WktToken_type_text_position_2}
 
@@ -46,11 +46,11 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttoken/
  WktToken(type, text, position) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة WktToken
+يُنشئ مثلاً جديدًا من فئة WktToken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) |  |
 | text | string |  |
@@ -67,13 +67,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wkttoken/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

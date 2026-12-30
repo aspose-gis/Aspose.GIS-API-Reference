@@ -18,6 +18,6 @@ url: /ar/python-net/aspose.gis/featurestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | يحصل على نسخة من النمط الفارغ. |
+| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | يحصل على نسخة من نمط null. |
 
 

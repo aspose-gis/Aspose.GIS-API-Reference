@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MifToken()](#MifToken__1) | ينشئ نسخة جديدة من فئة MifToken |
+| [MifToken()](#MifToken__1) | يُنشئ مثيلًا جديدًا من فئة MifToken |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -43,7 +43,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifToken() 
 ```
 
-ينشئ نسخة جديدة من فئة MifToken
+يُنشئ مثيلًا جديدًا من فئة MifToken
 
 ### Method: is_keyword(keyword) {#is_keyword_keyword_1}
 
@@ -56,13 +56,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| كلمة مفتاحية | string |  |
+| كلمة مفتاح | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -78,13 +78,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
 
@@ -100,13 +100,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
 
@@ -122,13 +122,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
 

@@ -16,16 +16,16 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | يُنشئ مثيلًا جديدًا من فئة GdbFieldDescription |
+| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | يُنشئ مثلاً جديداً من فئة GdbFieldDescription |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| الاسم المستعار | string | قراءة/كتابة |  |
-| default_value | object | قراءة/كتابة |  |
+| اسم مستعار | string | r/w |  |
+| default_value | كائن | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
-| is_nullable | bool | قراءة/كتابة |  |
-| الاسم | string | قراءة/كتابة |  |
-| width | uint | قراءة/كتابة |  |
+| is_nullable | bool | r/w |  |
+| الاسم | string | r/w |  |
+| width | uint | r/w |  |
 
 
 ### Constructor: GdbFieldDescription(type) {#GdbFieldDescription_type_1}
@@ -35,11 +35,11 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
  GdbFieldDescription(type) 
 ```
 
-يُنشئ مثيلًا جديدًا من فئة GdbFieldDescription
+يُنشئ مثلاً جديداً من فئة GdbFieldDescription
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) |  |
 

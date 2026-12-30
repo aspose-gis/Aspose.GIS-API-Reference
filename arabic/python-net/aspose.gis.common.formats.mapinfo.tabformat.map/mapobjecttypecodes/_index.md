@@ -16,21 +16,21 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| قوس |  |
+| ARC |  |
 | COLLECTION |  |
 | CUSTOM_POINT |  |
-| قطع ناقص |  |
+| ELLIPSE |  |
 | FONT_POINT |  |
-| خط |  |
-| نقطة_متعددة |  |
+| LINE |  |
+| MULTI_POINT |  |
 | MULTI_POLYLINE |  |
-| بدون |  |
-| نقطة |  |
-| متعدد_الخطوط |  |
-| مستطيل |  |
-| منطقة |  |
-| مستطيل_مستدير |  |
-| نص |  |
+| NONE |  |
+| POINT |  |
+| POLYLINE |  |
+| RECTANGLE |  |
+| REGION |  |
+| ROUNDED_RECTANGLE |  |
+| TEXT |  |
 | UNKNOWN1 |  |
 | V450_MULTI_POLYLINE |  |
 | V450_REGION |  |

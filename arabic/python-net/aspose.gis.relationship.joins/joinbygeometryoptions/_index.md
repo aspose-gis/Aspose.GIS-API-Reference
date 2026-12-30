@@ -1,5 +1,5 @@
 ---
-title: "JoinByGeometryOptions فئة"
+title: "JoinByGeometryOptions الفئة"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
@@ -20,8 +20,8 @@ url: /ar/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | قراءة/كتابة | يحدد سلسلة بادئة لأسماء السمات المرتبطة. القيمة الافتراضية هي "joined_". |
-| نصف القطر | double | قراءة/كتابة | يحدد نصف قطر للبحث عن الهندسة المرتبطة. |
+| joined_attributes_prefix | string | r/w | يحدد سلسلة بادئة لأسماء السمات المدمجة. القيمة الافتراضية هي "joined_". |
+| نصف القطر | double | r/w | يحدد نصف قطر للبحث عن الهندسة المدمجة. |
 
 
 ### Constructor: JoinByGeometryOptions() {#JoinByGeometryOptions__1}

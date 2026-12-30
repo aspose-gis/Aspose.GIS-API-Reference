@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineState الفئة"
+title: "فئة PaintEngineState"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.painting/paintenginestate/
@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.painting/paintenginestate/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PaintEngineState()](#PaintEngineState__1) | يقوم بإنشاء نسخة جديدة من الفئة PaintEngineState |
+| [PaintEngineState()](#PaintEngineState__1) | يُنشئ مثلاً جديداً من فئة PaintEngineState |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| خط | System.Drawing.Font | قراءة/كتابة |  |
+| خط | System.Drawing.Font | r/w |  |
 | is_brush_dirty | bool | r |  |
 | is_dirty | bool | r |  |
 | is_font_dirty | bool | r |  |
@@ -45,5 +45,5 @@ url: /ar/python-net/aspose.gis.painting/paintenginestate/
  PaintEngineState() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة PaintEngineState
+يُنشئ مثلاً جديداً من فئة PaintEngineState
 

@@ -1,5 +1,5 @@
 ---
-title: "فئة Text"
+title: "Text فئة"
 type: docs
 weight: 140
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
@@ -18,14 +18,14 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Text()](#Text__1) | يُنشئ مثلاً جديدًا من فئة Text |
+| [Text()](#Text__1) | يُهيئ نسخة جديدة من الفئة Text |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| text_string | string | قراءة/كتابة |  |
+| text_string | string | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,7 +39,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
  Text() 
 ```
 
-يُنشئ مثلاً جديدًا من فئة Text
+يُهيئ نسخة جديدة من الفئة Text
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -52,7 +52,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

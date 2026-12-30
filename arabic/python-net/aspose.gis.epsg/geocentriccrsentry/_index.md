@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.epsg/geocentriccrsentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | يقوم بإنشاء نسخة جديدة من الفئة GeocentricCrsEntry |
+| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | يُهيئ نسخة جديدة من الفئة GeocentricCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.epsg/geocentriccrsentry/
  GeocentricCrsEntry() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة GeocentricCrsEntry
+يُهيئ نسخة جديدة من الفئة GeocentricCrsEntry
 
 ### Method: create(name, unit_code, datum_code)  [static] {#create_name_unit_code_datum_code_1}
 
@@ -49,7 +49,7 @@ url: /ar/python-net/aspose.gis.epsg/geocentriccrsentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string |  |
 | unit_code | int |  |
@@ -57,7 +57,7 @@ url: /ar/python-net/aspose.gis.epsg/geocentriccrsentry/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [GeocentricCrsEntry](/psd/python-net/aspose.gis.epsg/geocentriccrsentry) |  |
 

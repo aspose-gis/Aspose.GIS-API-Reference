@@ -1,5 +1,5 @@
 ---
-title: "Painter فئة"
+title: "Painter الفئة"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.painting/painter/
@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.painting/painter/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Painter(engine)](#Painter_engine_1) | يقوم بإنشاء نسخة جديدة من الفئة Painter |
+| [Painter(engine)](#Painter_engine_1) | يُنشئ مثلاً جديدًا من الفئة Painter |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
-| خط | System.Drawing.Font | قراءة/كتابة |  |
+| خط | System.Drawing.Font | r/w |  |
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r/w |    |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
@@ -55,11 +55,11 @@ url: /ar/python-net/aspose.gis.painting/painter/
  Painter(engine) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة Painter
+يُنشئ مثلاً جديدًا من الفئة Painter
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | engine | [PaintEngine](/psd/python-net/aspose.gis.painting/paintengine) |  |
 
@@ -74,14 +74,14 @@ url: /ar/python-net/aspose.gis.painting/painter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 | خط | System.Drawing.Font |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Size](/psd/python-net/aspose.gis.common/size/) |  |
 
@@ -97,14 +97,14 @@ url: /ar/python-net/aspose.gis.painting/painter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 | خط | System.Drawing.Font |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.List<Aspose.Gis.Common.Size> |  |
 

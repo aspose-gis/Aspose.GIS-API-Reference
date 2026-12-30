@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Symbol()](#Symbol__1) | يُهيئ نسخة جديدة من فئة Symbol |
-| [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | يُهيئ نسخة جديدة من فئة Symbol |
+| [Symbol()](#Symbol__1) | ينشئ مثالا جديدا من فئة Symbol |
+| [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | ينشئ مثالا جديدا من فئة Symbol |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
  Symbol() 
 ```
 
-يُهيئ نسخة جديدة من فئة Symbol
+ينشئ مثالا جديدا من فئة Symbol
 
 ### Constructor: Symbol(shape, color, size) {#Symbol_shape_color_size_2}
 
@@ -42,11 +42,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
  Symbol(shape, color, size) 
 ```
 
-يُهيئ نسخة جديدة من فئة Symbol
+ينشئ مثالا جديدا من فئة Symbol
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الشكل | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |

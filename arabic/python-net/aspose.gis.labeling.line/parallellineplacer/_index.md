@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.labeling.line/parallellineplacer/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | يُنشئ مثيلًا جديدًا من الفئة ParallelLinePlacer |
+| [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | ينشئ مثيلاً جديدًا لفئة ParallelLinePlacer |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -32,11 +32,11 @@ url: /ar/python-net/aspose.gis.labeling.line/parallellineplacer/
  ParallelLinePlacer(context, is_parallel) 
 ```
 
-يُنشئ مثيلًا جديدًا من الفئة ParallelLinePlacer
+ينشئ مثيلاً جديدًا لفئة ParallelLinePlacer
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | context | [LinePlacerContext](/psd/python-net/aspose.gis.labeling.line/lineplacercontext) |  |
 | is_parallel | bool |  |

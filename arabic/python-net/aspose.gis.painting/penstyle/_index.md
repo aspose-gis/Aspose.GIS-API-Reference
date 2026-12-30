@@ -1,5 +1,5 @@
 ---
-title: "PenStyle تعداد"
+title: "تعداد PenStyle"
 type: docs
 weight: 240
 url: /ar/python-net/aspose.gis.painting/penstyle/
@@ -20,6 +20,6 @@ url: /ar/python-net/aspose.gis.painting/penstyle/
 | DASH |  |
 | DASH_DOT |  |
 | DASH_DOT_DOT |  |
-| DOT |  |
-| بدون |  |
-| SOLID |  |
+| نقطة |  |
+| NONE |  |
+| متصل |  |

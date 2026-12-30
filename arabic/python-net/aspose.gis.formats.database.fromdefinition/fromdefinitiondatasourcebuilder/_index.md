@@ -33,14 +33,14 @@ url: /ar/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | اسم حقل قاعدة البيانات للسمة. |
+| الاسم | string | اسم حقل قاعدة البيانات للخاصية. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | نوع البيانات التي يجب تحويل بيانات قاعدة البيانات إليها. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [FromDefinitionDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder) | [FromDefinitionDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder/) |
 
@@ -56,9 +56,9 @@ url: /ar/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | تنفيذ [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
+| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | تنفيذ لـ [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_3}
@@ -72,13 +72,13 @@ url: /ar/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم حقل الهندسة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [FromDefinitionDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder) | [FromDefinitionDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder/) |
 
@@ -94,14 +94,14 @@ url: /ar/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | سمة للميزة سيتم التعامل معها على أنها تحدد الميزة بشكل فريد. |
-| overwrite_same_key | bool | إذا تم تعيين هذه العلامة إلى true، فسيتم استبدال الميزات المضافة حديثًا التي لها معرف فريد مماثل للموجود بالفعل في الطبقة، <br/>            وسيتم الكتابة فوق الحالية، وسيتم قراءة البيانات كأنها محدثة إذا تم العثور على اختلافات.<br/>            وإلا، سيتم إلقاء استثناء. |
+| الاسم | string | خاصية للميزة ستُعامل كمعرّف فريد للميزة. |
+| overwrite_same_key | bool | إذا تم تعيين هذه العلامة إلى true، فسيتم استبدال الميزات التي أضيفت حديثًا والتي لها معرف فريد يطابق الموجود بالفعل في الطبقة، <br/>            وسيتم الكتابة فوق الحالية، وستُقرأ البيانات على أنها محدثة إذا وُجدت اختلافات.<br/>            وإلا، سيتم إلقاء استثناء. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [FromDefinitionDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder) | [FromDefinitionDataSourceBuilder](/psd/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder/) |
 

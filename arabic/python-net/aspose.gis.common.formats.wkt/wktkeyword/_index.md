@@ -1,5 +1,5 @@
 ---
-title: "WktKeyword فئة"
+title: "فئة WktKeyword"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.common.formats.wkt/wktkeyword/
@@ -18,7 +18,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [WktKeyword(value)](#WktKeyword_value_1) | يُنشئ مثلاً جديداً من الفئة WktKeyword |
+| [WktKeyword(value)](#WktKeyword_value_1) | يُنشئ مثلاً جديدًا من فئة WktKeyword |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -39,11 +39,11 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktkeyword/
  WktKeyword(value) 
 ```
 
-يُنشئ مثلاً جديداً من الفئة WktKeyword
+يُنشئ مثلاً جديدًا من فئة WktKeyword
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | string |  |
 
@@ -58,13 +58,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | wkt | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -80,7 +80,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -96,7 +96,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktkeyword/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

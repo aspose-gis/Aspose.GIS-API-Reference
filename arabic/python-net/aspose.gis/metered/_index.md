@@ -18,8 +18,8 @@ url: /ar/python-net/aspose.gis/metered/
 | :- | :- |
 | [get_consumption_credit()](#get_consumption_credit__1) | يحصل على رصيد الاستهلاك |
 | [get_consumption_quantity()](#get_consumption_quantity__2) | يحصل على حجم ملف الاستهلاك |
-| reset_metered_key() | يزيل الترخيص المُعد مسبقًا |
-| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | يضبط المفتاح العام والخاص القائم على القياس |
+| reset_metered_key() | يزيل الترخيص الذي تم إعداده مسبقًا |
+| [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | يعيّن المفتاح العام والخاص للقياس |
 
 
 ### Method: get_consumption_credit()  [static] {#get_consumption_credit__1}
@@ -33,7 +33,7 @@ url: /ar/python-net/aspose.gis/metered/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | عشري | كمية الاستهلاك |
 
@@ -49,7 +49,7 @@ url: /ar/python-net/aspose.gis/metered/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | عشري | كمية الاستهلاك |
 
@@ -61,11 +61,11 @@ url: /ar/python-net/aspose.gis/metered/
  set_metered_key(public_key, private_key) 
 ```
 
-يضبط المفتاح العام والخاص القائم على القياس
+يعيّن المفتاح العام والخاص للقياس
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | public_key | string | المفتاح العام |
 | private_key | string | المفتاح الخاص |

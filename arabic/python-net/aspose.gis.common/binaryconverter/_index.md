@@ -55,13 +55,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -77,13 +77,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | short |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -99,13 +99,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -121,13 +121,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | long |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -143,13 +143,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| القيمة | حرف |  |
+| القيمة | char |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -165,13 +165,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | ushort |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -187,13 +187,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | uint |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -209,13 +209,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | ulong |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -231,13 +231,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | float |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -253,13 +253,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -275,14 +275,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -298,16 +298,16 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| حرف |  |
+| char |  |
 
 
 ### Method: to_double(value, start_index) {#to_double_value_start_index_13}
@@ -321,14 +321,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -344,14 +344,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | short |  |
 
@@ -367,14 +367,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -390,14 +390,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | long |  |
 
@@ -413,13 +413,13 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | sbyte |  |
 
@@ -435,14 +435,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | float |  |
 
@@ -458,14 +458,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | ushort |  |
 
@@ -481,14 +481,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | uint |  |
 
@@ -504,14 +504,14 @@ url: /ar/python-net/aspose.gis.common/binaryconverter/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | القيمة | byte |  |
 | start_index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | ulong |  |
 

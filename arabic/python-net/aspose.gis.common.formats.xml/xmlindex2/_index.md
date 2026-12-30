@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlindex2/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlIndex2(stream)](#XmlIndex2_stream_1) | ينشئ مثيلاً جديداً لفئة XmlIndex2 |
+| [XmlIndex2(stream)](#XmlIndex2_stream_1) | يُنشئ مثلاً جديداً من فئة XmlIndex2 |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.common.formats.xml/xmlindex2/
  XmlIndex2(stream) 
 ```
 
-ينشئ مثيلاً جديداً لفئة XmlIndex2
+يُنشئ مثلاً جديداً من فئة XmlIndex2
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 

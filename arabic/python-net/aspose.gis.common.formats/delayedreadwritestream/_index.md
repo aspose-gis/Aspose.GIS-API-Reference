@@ -1,5 +1,5 @@
 ---
-title: "DelayedReadWriteStream فئة"
+title: "الفئة DelayedReadWriteStream"
 type: docs
 weight: 120
 url: /ar/python-net/aspose.gis.common.formats/delayedreadwritestream/
@@ -30,14 +30,14 @@ url: /ar/python-net/aspose.gis.common.formats/delayedreadwritestream/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | initial_access | System.IO.FileAccess |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [DelayedReadWriteStream](/psd/python-net/aspose.gis.common.formats/delayedreadwritestream) |  |
 

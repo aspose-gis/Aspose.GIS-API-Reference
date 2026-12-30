@@ -16,22 +16,22 @@ url: /ar/python-net/aspose.gis/abstractpath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| الموقع | string | r | يحصل على تمثيل نصي للموقع لهذا <c>AbstractPath</c>. |
+| location | string | r | يحصل على تمثيل نصي لموقع هذا <c>AbstractPath</c>. |
 | separator | char | r | يحصل على حرف الفاصل المستخدم لفصل مستويات الدليل في سلسلة [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [combine(location)](#combine_location_1) | يجمع هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) مع مكوّنات المسار المحددة. |
+| [combine(location)](#combine_location_1) | يجمع هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) مع مكونات المسار المحددة. |
 | delete() | يحذف ملفًا يشير إليه هذا المسار. |
 | [from_local_path(path)](#from_local_path_path_2) | ينشئ [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) يمثل موقعًا على نظام الملفات المحلي. |
 | [from_stream(stream)](#from_stream_stream_3) | ينشئ [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) من تدفق. |
-| [get_extension()](#get_extension__4) | يعيد امتداد هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
-| [get_file_name()](#get_file_name__5) | يعيد اسم الملف والامتداد لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
-| [get_file_name_without_extension()](#get_file_name_without_extension__6) | يعيد اسم الملف لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) بدون الامتداد. |
+| [get_extension()](#get_extension__4) | يرجع امتداد هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
+| [get_file_name()](#get_file_name__5) | يرجع اسم الملف والامتداد لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
+| [get_file_name_without_extension()](#get_file_name_without_extension__6) | يرجع اسم الملف لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) بدون الامتداد. |
 | [is_file()](#is_file__7) | يحصل على قيمة تشير إلى ما إذا كان هذا المسار يشير إلى ملف موجود يمكن فتحه للقراءة. |
-| [list_directory()](#list_directory__8) | يعيد المسارات الموجودة داخل هذا <c>AbstractPath</c>، إذا كان دليلًا. |
+| [list_directory()](#list_directory__8) | يرجع المسارات الموجودة داخل هذا <c>AbstractPath</c>، إذا كان دليلًا. |
 | [open(access)](#open_access_9) | يفتح هذا <c>AbstractPath</c> كملف. |
-| [with_extension(new_extension)](#with_extension_new_extension_10) | يعيد [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) جديدًا مع تغيير امتداد الملف إلى القيمة المحددة. |
+| [with_extension(new_extension)](#with_extension_new_extension_10) | يرجع [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) جديدًا مع تغيير امتداد الملف إلى القيمة المحددة. |
 
 
 ### Method: combine(location) {#combine_location_1}
@@ -41,19 +41,19 @@ url: /ar/python-net/aspose.gis/abstractpath/
  combine(location) 
 ```
 
-يجمع هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) مع مكوّنات المسار المحددة.
+يجمع هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) مع مكونات المسار المحددة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | location | string | مكوّن مسار لإضافته إلى هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) جديد يشير إلى [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) وهو مزيج من مواقع هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) و<br/>            الوسيطة. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | جديد [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) يشير إلى [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) التي هي مزيج من مواقع هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) و<br/>            الوسيط. |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -67,15 +67,15 @@ url: /ar/python-net/aspose.gis/abstractpath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string | مسار على نظام الملفات المحلي، مثل <c>"C:\\file.shp"</c> أو <c>"D:\\directory\\"</c>. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) يمثل الموقع المحدد بواسطة <paramref name="path" />. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | [AbstractPath] الذي يمثل الموقع المحدد بواسطة <paramref name="path" />. |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -89,15 +89,15 @@ url: /ar/python-net/aspose.gis/abstractpath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | دفق لإنشاء [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) منه. <c>Aspose.GIS</c> لا يقوم بتحرير الدفق. |
+| stream | _io.BufferedRandom | تدفق لإنشاء [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) منه. <c>Aspose.GIS</c> لا يقوم بتحرير التدفق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | كائن من [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) يحتوي على الدفق المحدد كمحتواه. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | مثال من [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) مع التدفق المحدد كمحتواه. |
 
 
 ### Method: get_extension() {#get_extension__4}
@@ -107,11 +107,11 @@ url: /ar/python-net/aspose.gis/abstractpath/
  get_extension() 
 ```
 
-يعيد امتداد هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/).
+يرجع امتداد هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/).
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string | امتداد هذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (بما في ذلك النقطة ".") أو<br/>            سلسلة فارغة إذا كان [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) لا يحتوي على امتداد. |
 
@@ -123,13 +123,13 @@ url: /ar/python-net/aspose.gis/abstractpath/
  get_file_name() 
 ```
 
-يعيد اسم الملف والامتداد لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/).
+يرجع اسم الملف والامتداد لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/).
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| string | الأحرف التي تلي آخر حرف [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) في [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). إذا كان<br/>            الحرف الأخير هو حرف [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/)، تُرجع سلسلة فارغة. إذا لم يكن هناك<br/>            أحرف [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) في [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)، تُرجع [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) نفسه. |
+| string | الأحرف التي تلي آخر حرف [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) في [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). إذا كان<br/>            آخر حرف هو حرف [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/)، تُرجع سلسلة فارغة. إذا لم يكن هناك<br/>            أحرف [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) في [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/)، تُرجع [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) نفسها<br/>            . |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -139,13 +139,13 @@ url: /ar/python-net/aspose.gis/abstractpath/
  get_file_name_without_extension() 
 ```
 
-يعيد اسم الملف لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) بدون الامتداد.
+يرجع اسم الملف لهذا [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) بدون الامتداد.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| string | السلسلة التي تُرجعها [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) بعد حذف آخر نقطة وجميع الأحرف التي تليها. |
+| string | السلسلة التي تُرجعها الدالة [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) بعد حذف آخر نقطة وجميع الأحرف التي تليها. |
 
 
 ### Method: is_file() {#is_file__7}
@@ -159,9 +159,9 @@ url: /ar/python-net/aspose.gis/abstractpath/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | <see langword="true" /> إذا كان الموقع يشير إلى ملف؛ <see langword="false" /> غير ذلك. |
+| bool | <see langword="true" /> إذا كان الموقع يشير إلى ملف؛ <see langword="false" /> خلاف ذلك. |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -171,11 +171,11 @@ url: /ar/python-net/aspose.gis/abstractpath/
  list_directory() 
 ```
 
-يعيد المسارات الموجودة داخل هذا <c>AbstractPath</c>، إذا كان دليلًا.
+يرجع المسارات الموجودة داخل هذا <c>AbstractPath</c>، إذا كان دليلًا.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Collections.Generic.IEnumerable<AbstractPath> | المسارات الموجودة داخل هذا <c>AbstractPath</c>. |
 
@@ -191,13 +191,13 @@ url: /ar/python-net/aspose.gis/abstractpath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الوصول | System.IO.FileAccess | يحدد مجموعة فرعية من العمليات التي يمكن إجراؤها على دفق. |
+| الوصول | System.IO.FileAccess | يحدد مجموعة فرعية من العمليات التي يمكن إجراؤها على تدفق. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | _io.BufferedRandom | دفق تم فتحه باستخدام FileAccess المحدد. |
 
@@ -209,18 +209,18 @@ url: /ar/python-net/aspose.gis/abstractpath/
  with_extension(new_extension) 
 ```
 
-يعيد [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) جديدًا مع تغيير امتداد الملف إلى القيمة المحددة.
+يرجع [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) جديدًا مع تغيير امتداد الملف إلى القيمة المحددة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | new_extension | string | امتداد جديد. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) جديد، يشير إلى ملف في نفس الدليل، ولكن بامتداد جديد. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | مسار [AbstractPath] جديد، يشير إلى ملف في نفس الدليل، ولكن بامتداد جديد. |
 
 

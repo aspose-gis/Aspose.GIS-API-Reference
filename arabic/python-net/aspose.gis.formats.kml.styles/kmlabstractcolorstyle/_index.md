@@ -1,5 +1,5 @@
 ---
-title: "فئة KmlAbstractColorStyle"
+title: "KmlAbstractColorStyle فئة"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | ينشئ نسخة جديدة من فئة KmlAbstractColorStyle |
+| [KmlAbstractColorStyle()](#KmlAbstractColorStyle__1) | ينشئ نسخة جديدة من الفئة KmlAbstractColorStyle |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| اللون | System.Drawing.Color | قراءة/كتابة | يحدد لون العنصر الرسومي. القيمة الافتراضية . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | يحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: عادي. |
+| color | System.Drawing.Color | r/w | يحدد لون العنصر الرسومي. القيمة الافتراضية . |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | يحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: normal. |
 
 
 ### Constructor: KmlAbstractColorStyle() {#KmlAbstractColorStyle__1}
@@ -31,5 +31,5 @@ url: /ar/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
  KmlAbstractColorStyle() 
 ```
 
-ينشئ نسخة جديدة من فئة KmlAbstractColorStyle
+ينشئ نسخة جديدة من الفئة KmlAbstractColorStyle
 

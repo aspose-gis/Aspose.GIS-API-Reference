@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
-| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | إنشاء نسخة من المثيل [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
+| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | إنشاء نسخة من الكائن [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| distance | double | قراءة/كتابة | معامل للتحقق ما إذا كانت النقطة قريبة من نقطة أخرى. القيمة الافتراضية هي 0. |
+| المسافة | double | r/w | معامل للتحقق ما إذا كانت النقطة قريبة من نقطة أخرى. القيمة الافتراضية هي 0. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -35,7 +35,7 @@ url: /ar/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
+إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 
@@ -44,11 +44,11 @@ url: /ar/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions(source) 
 ```
 
-إنشاء نسخة من المثيل [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
+إنشاء نسخة من الكائن [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | source | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | الكائن المصدر. |
 
@@ -63,8 +63,8 @@ url: /ar/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | نسخة الخيارات. |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | استنساخ الخيارات. |
 
 

@@ -18,12 +18,12 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | يُهيئ مثيلًا جديدًا من فئة SingleStreamPath |
+| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | يُنشئ مثلاً جديداً من الفئة SingleStreamPath |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| الموقع | string | r |  |
-| separator | حرف | r |  |
+| location | string | r |  |
+| separator | char | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -43,13 +43,13 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
  SingleStreamPath(stream) 
 ```
 
-يُهيئ مثيلًا جديدًا من فئة SingleStreamPath
+يُنشئ مثلاً جديداً من الفئة SingleStreamPath
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 
 ### Method: combine(path) {#combine_path_1}
 
@@ -62,13 +62,13 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 
@@ -84,7 +84,7 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -100,9 +100,9 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}
@@ -116,13 +116,13 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصول | System.IO.FileAccess |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | _io.BufferedRandom |  |
 
@@ -138,13 +138,13 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | new_extension | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 
@@ -160,13 +160,13 @@ url: /ar/python-net/aspose.gis.common/singlestreampath/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | path | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 

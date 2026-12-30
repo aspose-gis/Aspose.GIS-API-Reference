@@ -1,5 +1,5 @@
 ---
-title: "ProjectionException فئة"
+title: "فئة ProjectionException"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.projections/projectionexception/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.projections/projectionexception/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [ProjectionException()](#ProjectionException__1) | يقوم بإنشاء نسخة جديدة من الفئة ProjectionException |
-| [ProjectionException(message)](#ProjectionException_message_2) | يقوم بإنشاء نسخة جديدة من الفئة ProjectionException |
+| [ProjectionException()](#ProjectionException__1) | يُنشئ مثيلًا جديدًا من الفئة ProjectionException |
+| [ProjectionException(message)](#ProjectionException_message_2) | يُنشئ مثيلًا جديدًا من الفئة ProjectionException |
 
 
 ### Constructor: ProjectionException() {#ProjectionException__1}
@@ -27,7 +27,7 @@ url: /ar/python-net/aspose.gis.projections/projectionexception/
  ProjectionException() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة ProjectionException
+يُنشئ مثيلًا جديدًا من الفئة ProjectionException
 
 ### Constructor: ProjectionException(message) {#ProjectionException_message_2}
 
@@ -36,11 +36,11 @@ url: /ar/python-net/aspose.gis.projections/projectionexception/
  ProjectionException(message) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة ProjectionException
+يُنشئ مثيلًا جديدًا من الفئة ProjectionException
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الرسالة | string |  |
 

@@ -16,28 +16,28 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| band_count | int | r | يحصل على عدد القنوات في طبقة الراستر. |
+| band_count | int | r | يحصل على عدد النطاقات في طبقة الراستر. |
 | bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | يحصل على حدود الراستر. |
 | cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | يحصل على حجم الخلية أو البكسل للراستر. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | يحصل على [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) الذي أنشأ هذه الطبقة. |
-| الارتفاع | int | r | يحصل على ارتفاع الراستر بالبكسل. كما يُعرف أيضًا بعدد الصفوف. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | يحصل على القيم التي تمثل الخلفية أو 'لا بيانات' للراستر. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | يحصل على نظام الإحداثيات المكانية للراستر.<br/>            يمكن أن يكون <see langword="null" /> إذا كان غير معروف. |
-| upper_left_x | double | r | يحصل على إحداثي x للزاوية العليا اليسرى للراستر. |
-| upper_left_y | double | r | يحصل على إحداثي y للزاوية العليا اليسرى للراستر. |
-| width | int | r | يحصل على عرض الراستر بالبكسل. كما يُعرف أيضًا بعدد الأعمدة. |
+| الارتفاع | int | r | يحصل على ارتفاع الصورة النقطية بالبكسل. كما يُعرف أيضًا بعدد الصفوف. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | يحصل على القيم التي تمثل الخلفية أو 'لا بيانات' في الصورة النقطية. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | يحصل على نظام الإحداثيات المكاني للصورة النقطية.<br/>            يمكن أن يكون <see langword="null" /> إذا كان غير معروف. |
+| upper_left_x | double | r | يحصل على إحداثي x لزاوية الصورة النقطية العلوية اليسرى. |
+| upper_left_y | double | r | يحصل على إحداثي y لزاوية الصورة النقطية العلوية اليسرى. |
+| width | int | r | يحصل على عرض الصورة النقطية بالبكسل. كما يُعرف أيضًا بعدد الأعمدة. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | يقص طبقة الراستر باستخدام شكل (وقناع القنوات). |
-| [crop(masks)](#crop_masks_2) | يقص طبقة الراستر باستخدام قناع القنوات). |
-| [get_band(index)](#get_band_index_3) | يحصل على قناة وفق الفهرس المحدد. |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | يقص طبقة الصورة النقطية باستخدام شكل (وقناع النطاق). |
+| [crop(masks)](#crop_masks_2) | يقص طبقة الصورة النقطية باستخدام قناع النطاق). |
+| [get_band(index)](#get_band_index_3) | يحصل على نطاق بواسطة الفهرس المحدد. |
 | [get_extent()](#get_extent__4) | يحسب الامتداد المكاني لهذه الطبقة. |
-| [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | يحول العمود والصف المحددين إلى الإحداثيات المكانية. |
-| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | احسب الإحصاءات الملخصة التي تتضمن العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى. |
+| [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | يحوّل العمود والصف المحددين إلى الإحداثيات المكانية. |
+| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | احسب إحصائيات ملخصة تتضمن العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | يقرأ القيم في الخلية المحددة. |
 | [get_values_dump(rect)](#get_values_dump_rect_8) | يقرأ القيم في الكتلة المحددة كمصفوفة ذات بعد واحد. |
-| [warp(options)](#warp_options_9) | يشوه طبقة الراستر إلى أخرى. |
+| [warp(options)](#warp_options_9) | يحوّل طبقة الصورة النقطية إلى أخرى. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -47,20 +47,20 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-يقص طبقة الراستر باستخدام شكل (وقناع القنوات).
+يقص طبقة الصورة النقطية باستخدام شكل (وقناع النطاق).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | الجيومتري تمثل الشكل. |
-| الأقنعة | double | قناع لطبقة القص |
+| أقنعة | double | قناع لطبقة القص |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | طبقة الراستر المقصوصة. إذا لم يتم العثور على تقاطعات تُعيد <see langword=\"null\" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | طبقة الصورة النقطية المقصوصة. إذا لم يتم العثور على تقاطعات تُعيد <see langword="null" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -70,19 +70,19 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
  crop(masks) 
 ```
 
-يقص طبقة الراستر باستخدام قناع القنوات).
+يقص طبقة الصورة النقطية باستخدام قناع النطاق).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الأقنعة | double | قناع لطبقة القص |
+| أقنعة | double | قناع لطبقة القص |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | طبقة الراستر المقصوصة. إذا لم يتم العثور على تقاطعات تُعيد <see langword=\"null\" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | طبقة الصورة النقطية المقصوصة. إذا لم يتم العثور على تقاطعات تُعيد <see langword="null" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -92,19 +92,19 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
  get_band(index) 
 ```
 
-يحصل على قناة وفق الفهرس المحدد.
+يحصل على نطاق بواسطة الفهرس المحدد.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | تبدأ أرقام النطاقات من 0 ويُفترض أن النطاق هو 0 إذا لم يُحدد. |
+| index | int | تبدأ أرقام النطاقات من 0 ويُفترض أن النطاق هو 0 إذا لم يُحدد. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | يعيد بيانات تعريف أساسية حول نطاق الراستر. |
+| [IRasterBand](/psd/python-net/aspose.gis.raster/irasterband) | يعيد بيانات تعريف أساسية حول نطاق الصورة النقطية. |
 
 
 ### Method: get_extent() {#get_extent__4}
@@ -118,9 +118,9 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | نطاق مكاني لهذه الطبقة. |
+| [Extent](/psd/python-net/aspose.gis/extent) | امتداد مكاني لهذه الطبقة. |
 
 
 ### Method: get_spatial_point(cell_x, cell_y) {#get_spatial_point_cell_x_cell_y_5}
@@ -130,20 +130,20 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
  get_spatial_point(cell_x, cell_y) 
 ```
 
-يحول العمود والصف المحددين إلى الإحداثيات المكانية.
+يحوّل العمود والصف المحددين إلى الإحداثيات المكانية.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| cell_x | int | القيمة للعمود (الإحداثي س). يبدأ الترقيم من 0. |
+| cell_x | int | القيمة للعمود (إحداثي x). يبدأ الترقيم من 0. |
 | cell_y | int | القيمة للصف (الإحداثي ص). يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | يعيد إحداثي س للزاوية العليا اليسرى بناءً على العمود والصف. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | يعيد إحداثي س للزاوية العلوية اليسرى عند إعطاء العمود والصف. |
 
 
 ### Method: get_statistics(band_index, exclude_nodata_value) {#get_statistics_band_index_exclude_nodata_value_6}
@@ -153,18 +153,18 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
  get_statistics(band_index, exclude_nodata_value) 
 ```
 
-احسب الإحصاءات الملخصة التي تتضمن العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى.
+احسب إحصائيات ملخصة تتضمن العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | band_index | int | فهرس النطاق. يبدأ الترقيم من 0. |
 | exclude_nodata_value | bool | يسمح باستبعاد قيم 'nodata'. إذا تم تعيين 'excludeNodataValue' إلى false، فسيتم اعتبار جميع البكسلات. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RasterStatistics](/psd/python-net/aspose.gis.raster/rasterstatistics) | إحصائيات الملخص. |
 
@@ -180,14 +180,14 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| cell_x | int | القيمة للعمود (الإحداثي س). يبدأ الترقيم من 0. |
+| cell_x | int | القيمة للعمود (إحداثي x). يبدأ الترقيم من 0. |
 | cell_y | int | القيمة للصف (الإحداثي ص). يبدأ الترقيم من 0. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | قيم الراستر. |
 
@@ -203,13 +203,13 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | rect | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | كتلة من خلايا الراستر حيث يتم قراءة التفريغ. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [IRasterValues[]](/psd/python-net/aspose.gis.raster/irastervalues) | تفريغ القيم. |
 
@@ -221,17 +221,17 @@ url: /ar/python-net/aspose.gis.raster/rasterlayer/
  warp(options) 
 ```
 
-يشوه طبقة الراستر إلى أخرى.
+يحوّل طبقة الصورة النقطية إلى أخرى.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | options | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions) | خيارات إجراء إعادة الإسقاط. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | طبقة الراستر المشوهة. |
 

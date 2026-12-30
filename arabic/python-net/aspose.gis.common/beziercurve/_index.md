@@ -1,5 +1,5 @@
 ---
-title: "BezierCurve فئة"
+title: "فئة BezierCurve"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.common/beziercurve/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common/beziercurve/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | ينشئ مثيلًا جديدًا من فئة BezierCurve |
+| [BezierCurve(c0, c1, c2, c3)](#BezierCurve_c0_c1_c2_c3_1) | ينشئ مثلاً جديداً من فئة BezierCurve |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -38,11 +38,11 @@ url: /ar/python-net/aspose.gis.common/beziercurve/
  BezierCurve(c0, c1, c2, c3) 
 ```
 
-ينشئ مثيلًا جديدًا من فئة BezierCurve
+ينشئ مثلاً جديداً من فئة BezierCurve
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | c0 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | c1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
@@ -60,13 +60,13 @@ url: /ar/python-net/aspose.gis.common/beziercurve/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | t | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 

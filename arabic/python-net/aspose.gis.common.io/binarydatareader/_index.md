@@ -1,5 +1,5 @@
 ---
-title: "BinaryDataReader فئة"
+title: "الفئة BinaryDataReader"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.common.io/binarydatareader/
@@ -47,14 +47,14 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| الإدخال | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BinaryDataReader](/psd/python-net/aspose.gis.common.io/binarydatareader) |  |
 
@@ -70,15 +70,15 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | byte_order | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder) |  |
-| input | _io.BufferedRandom |  |
+| الإدخال | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BinaryDataReader](/psd/python-net/aspose.gis.common.io/binarydatareader) |  |
 
@@ -94,14 +94,14 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| الإدخال | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [BinaryDataReader](/psd/python-net/aspose.gis.common.io/binarydatareader) |  |
 
@@ -117,7 +117,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | byte |  |
 
@@ -133,7 +133,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -149,7 +149,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | short |  |
 
@@ -165,7 +165,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -181,7 +181,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | long |  |
 
@@ -197,7 +197,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | sbyte |  |
 
@@ -213,7 +213,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | float |  |
 
@@ -229,7 +229,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | ushort |  |
 
@@ -245,7 +245,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | uint |  |
 
@@ -261,7 +261,7 @@ url: /ar/python-net/aspose.gis.common.io/binarydatareader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | ulong |  |
 

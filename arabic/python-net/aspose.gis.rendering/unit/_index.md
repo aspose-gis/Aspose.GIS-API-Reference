@@ -5,7 +5,7 @@ weight: 510
 url: /ar/python-net/aspose.gis.rendering/unit/
 ---
 
-وحدة قياس.
+‏وحدة قياس.
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -16,9 +16,9 @@ url: /ar/python-net/aspose.gis.rendering/unit/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| INCHES | يحدد البوصات. البوصة الواحدة تساوي 25.4 مليمتر. |
-| MAP_UNITS | يحدد وحدات الخريطة الخاصة بالمرجع المكاني. |
+| البوصات | يحدد البوصات. البوصة الواحدة تساوي 25.4 مليمتر. |
+| MAP_UNITS | يحدد وحدات الخريطة الخاصة بـ Spatial Reference. |
 | METERS_ON_EARTH | يحدد طولًا بالأمتار الفعلية على الأرض بغض النظر عما هو [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/). |
-| MILLIMETERS | يحدد المليمترات. |
+| المليمترات | يحدد المليمترات. |
 | بكسل | يحدد البكسلات. |
-| POINTS | يحدد النقاط. هناك 72 نقطة في البوصة. |
+| النقاط | يحدد النقاط. هناك 72 نقطة في البوصة. |

@@ -18,25 +18,25 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | يحصل على العناصر الفرعية. |
-| id | string | قراءة/كتابة | معرف عقدة 'Region'. |
+| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | يحصل على الأطفال. |
+| id | string | r/w | معرف عقدة 'Region'. |
 | lat_lon_alt_box | [KmlLatLonAltBox](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllatlonaltbox) | r/w | يحدد الكائن من عقدة Kml 'LatLonAltBox'. |
 | lod | [KmlLodSettings](/psd/python-net/aspose.gis.formats.kml.specificfields/kmllodsettings) | r/w | يحدد الكائن من عقدة Kml 'Lod'. |
 | name_without_prefix | string | r | يحصل على الاسم بدون البادئة. |
-| node_name | string | قراءة/كتابة | يحصل أو يضبط الاسم. |
-| node_value | string | قراءة/كتابة | يحصل أو يضبط القيمة. |
+| node_name | string | r/w | يحصل أو يعيّن الاسم. |
+| node_value | string | r/w | يحصل أو يعيّن القيمة. |
 | بادئة | string | r | يحصل على البادئة. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add_child(child)](#add_child_child_1) | يضيف العنصر الفرعي. |
-| [as_bool()](#as_bool__2) | يعيد القيمة محوّلة إلى النوع bool |
-| [as_double()](#as_double__3) | يعيد القيمة محوّلة إلى النوع double. |
+| [add_child(child)](#add_child_child_1) | يضيف الطفل. |
+| [as_bool()](#as_bool__2) | يعيد القيمة محوّلة إلى bool |
+| [as_double()](#as_double__3) | يعيد القيمة محوّلة إلى double. |
 | [as_int()](#as_int__4) | يعيد القيمة محوّلة إلى int. |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | يبحث عن عقد XML بالاسم |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | يحصل على العقدة بالاسم. يرجى ملاحظة أن هذه الطريقة ستعيد أول عقدة تم العثور عليها.<br/>            لا يهم في أي مستوى تم العثور عليها |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | يحصل على العقدة بالاسم. يرجى ملاحظة أن هذه الطريقة ستعيد أول عقدة تم العثور عليها.<br/>            لا يهم في أي مستوى سيتم العثور عليها |
 | [get_node_content()](#get_node_content__7) | يحصل على محتوى العقدة. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | يحصل على جميع العقد بالاسم المحدد. <br/>            لا يهم في أي مستوى تم العثور عليها |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | يحصل على جميع العقد بالاسم المحدد. <br/>            لا يهم في أي مستوى سيتم العثور عليها |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -46,11 +46,11 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
  add_child(child) 
 ```
 
-يضيف العنصر الفرعي.
+يضيف الطفل.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | child | [NodeLink](/psd/python-net/aspose.gis/nodelink) | الطفل. |
 
@@ -61,13 +61,13 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
  as_bool() 
 ```
 
-يعيد القيمة محوّلة إلى النوع bool
+يعيد القيمة محوّلة إلى bool
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| bool | قيمة bool للعقدة |
+| bool | قيمة bool للعنصر |
 
 
 ### Method: as_double() {#as_double__3}
@@ -77,13 +77,13 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
  as_double() 
 ```
 
-يعيد القيمة محوّلة إلى النوع double.
+يعيد القيمة محوّلة إلى double.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| double | قيمة double للعقدة |
+| double | قيمة double للعنصر |
 
 
 ### Method: as_int() {#as_int__4}
@@ -97,9 +97,9 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| int | قيمة int للعقدة |
+| int | قيمة int للعنصر |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -113,13 +113,13 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | اسم العقدة |
+| الاسم | string | اسم العنصر |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | مصفوفة من عقد XML بالاسم |
 
@@ -131,19 +131,19 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
  get_node_by_name(name) 
 ```
 
-يحصل على العقدة بالاسم. يرجى ملاحظة أن هذه الطريقة ستعيد أول عقدة تم العثور عليها.<br/>            لا يهم في أي مستوى تم العثور عليها
+يحصل على العقدة بالاسم. يرجى ملاحظة أن هذه الطريقة ستعيد أول عقدة تم العثور عليها.<br/>            لا يهم في أي مستوى سيتم العثور عليها
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الاسم | string | اسم العقدة التي تريد العثور عليها. |
+| الاسم | string | اسم العنصر الذي تريد العثور عليه. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | العقدة التي تم العثور عليها باستخدام NodeLink API |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | العنصر الموجود باستخدام NodeLink API |
 
 
 ### Method: get_node_content() {#get_node_content__7}
@@ -157,9 +157,9 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| string | محتوى العقدة |
+| string | محتوى العنصر |
 
 
 ### Method: get_nodes_by_name(names) {#get_nodes_by_name_names_8}
@@ -169,18 +169,18 @@ url: /ar/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo/
  get_nodes_by_name(names) 
 ```
 
-يحصل على جميع العقد بالاسم المحدد. <br/>            لا يهم في أي مستوى تم العثور عليها
+يحصل على جميع العقد بالاسم المحدد. <br/>            لا يهم في أي مستوى سيتم العثور عليها
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الأسماء | string | الأسماء. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | مصفوفة العقد التي تم العثور عليها. |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | مصفوفة العناصر الموجودة. |
 
 

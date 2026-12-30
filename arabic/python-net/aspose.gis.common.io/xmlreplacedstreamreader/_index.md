@@ -1,5 +1,5 @@
 ---
-title: "XmlReplacedStreamReader فئة"
+title: "الفئة XmlReplacedStreamReader"
 type: docs
 weight: 90
 url: /ar/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | يُنشئ مثيلاً جديدًا لفئة XmlReplacedStreamReader |
-| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | يُنشئ مثيلاً جديدًا لفئة XmlReplacedStreamReader |
+| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | يُنشئ مثيلًا جديدًا من الفئة XmlReplacedStreamReader |
+| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | يُنشئ مثيلًا جديدًا من الفئة XmlReplacedStreamReader |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -31,13 +31,13 @@ url: /ar/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
  XmlReplacedStreamReader(stream) 
 ```
 
-يُنشئ مثيلاً جديدًا لفئة XmlReplacedStreamReader
+يُنشئ مثيلًا جديدًا من الفئة XmlReplacedStreamReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 
 ### Constructor: XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) {#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2}
 
@@ -46,13 +46,13 @@ url: /ar/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
  XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) 
 ```
 
-يُنشئ مثيلاً جديدًا لفئة XmlReplacedStreamReader
+يُنشئ مثيلًا جديدًا من الفئة XmlReplacedStreamReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 | الترميز | System.Text.Encoding |  |
 | detect_encoding_from_byte_order_marks | bool |  |
 

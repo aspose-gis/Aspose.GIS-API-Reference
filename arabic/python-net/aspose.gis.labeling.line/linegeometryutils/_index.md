@@ -1,5 +1,5 @@
 ---
-title: "LineGeometryUtils فئة"
+title: "فئة LineGeometryUtils"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.labeling.line/linegeometryutils/
@@ -33,14 +33,14 @@ url: /ar/python-net/aspose.gis.labeling.line/linegeometryutils/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -56,14 +56,14 @@ url: /ar/python-net/aspose.gis.labeling.line/linegeometryutils/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -79,7 +79,7 @@ url: /ar/python-net/aspose.gis.labeling.line/linegeometryutils/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | charter_start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 | قطر | double |  |
@@ -88,7 +88,7 @@ url: /ar/python-net/aspose.gis.labeling.line/linegeometryutils/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
@@ -104,13 +104,13 @@ url: /ar/python-net/aspose.gis.labeling.line/linegeometryutils/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| زاوية | double |  |
+| الزاوية | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 

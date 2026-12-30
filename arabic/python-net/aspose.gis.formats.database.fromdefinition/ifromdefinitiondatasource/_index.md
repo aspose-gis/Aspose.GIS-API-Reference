@@ -30,7 +30,7 @@ url: /ar/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) |
 

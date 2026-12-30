@@ -1,5 +1,5 @@
 ---
-title: "GeoLocation فئة"
+title: "فئة GeoLocation"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.imagemetadata/geolocation/

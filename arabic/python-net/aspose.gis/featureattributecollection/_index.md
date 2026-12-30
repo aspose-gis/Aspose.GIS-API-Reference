@@ -1,5 +1,5 @@
 ---
-title: "فئة FeatureAttributeCollection"
+title: "FeatureAttributeCollection فئة"
 type: docs
 weight: 850
 url: /ar/python-net/aspose.gis/featureattributecollection/
@@ -42,7 +42,7 @@ url: /ar/python-net/aspose.gis/featureattributecollection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | السمة المراد إضافتها. |
 
@@ -57,13 +57,13 @@ url: /ar/python-net/aspose.gis/featureattributecollection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم السمة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | <see langword=\"true\" /> إذا كانت مجموعة السمات تحتوي على سمة بالاسم المحدد؛ وإلا، <see langword=\"false\" />. |
 
@@ -79,15 +79,15 @@ url: /ar/python-net/aspose.gis/featureattributecollection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم السمة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
-| int | الفهرس الصفري للسمة داخل المجموعة، إذا تم العثور عليها؛ وإلا، –1. |
+| int | الفهرس الصفري للسمة داخل المجموعة، إذا وجدت؛ وإلا، –1. |
 
 
 ### Method: remove(index) {#remove_index_4}
@@ -101,9 +101,9 @@ url: /ar/python-net/aspose.gis/featureattributecollection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int | فهرس السمة. |
+| index | int | فهرس السمة. |
 
 ### Method: remove(name) {#remove_name_5}
 
@@ -116,7 +116,7 @@ url: /ar/python-net/aspose.gis/featureattributecollection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الاسم | string | اسم السمة. |
 

@@ -5,7 +5,7 @@ weight: 180
 url: /ar/python-net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 
-يحدد الجانب الذي سيتم محاذاته عمودياً.
+يحدد الجانب الذي يجب محاذاته عموديًا.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 

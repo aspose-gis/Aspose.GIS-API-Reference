@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapCoordinatesSection()](#MapCoordinatesSection__1) | يقوم بإنشاء نسخة جديدة من الفئة MapCoordinatesSection |
-| [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | يقوم بإنشاء نسخة جديدة من الفئة MapCoordinatesSection |
+| [MapCoordinatesSection()](#MapCoordinatesSection__1) | يُنشئ مثلاً جديدًا من فئة MapCoordinatesSection |
+| [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | يُنشئ مثلاً جديدًا من فئة MapCoordinatesSection |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -32,7 +32,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
  MapCoordinatesSection() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة MapCoordinatesSection
+يُنشئ مثلاً جديدًا من فئة MapCoordinatesSection
 
 ### Constructor: MapCoordinatesSection(coordinates_count, holes_count) {#MapCoordinatesSection_coordinates_count_holes_count_2}
 
@@ -41,11 +41,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
  MapCoordinatesSection(coordinates_count, holes_count) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة MapCoordinatesSection
+يُنشئ مثلاً جديدًا من فئة MapCoordinatesSection
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | coordinates_count | int |  |
 | holes_count | int |  |

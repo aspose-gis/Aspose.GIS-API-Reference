@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/none/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

@@ -1,5 +1,5 @@
 ---
-title: "WktCompositeValue فئة"
+title: "فئة WktCompositeValue"
 type: docs
 weight: 10
 url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
@@ -54,13 +54,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | wkt | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -76,13 +76,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -98,14 +98,14 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 | expected_name | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -121,13 +121,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | other_names | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -143,14 +143,14 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | regular_name | string |  |
 | other_name | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
@@ -166,13 +166,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | value_name | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -188,13 +188,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | double |  |
 
@@ -210,7 +210,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -226,13 +226,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -248,13 +248,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -270,14 +270,14 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 | default_value | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 
@@ -293,13 +293,13 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -315,7 +315,7 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 
@@ -331,15 +331,15 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 | expected_name | string |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -355,14 +355,14 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
+| index | int |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -378,14 +378,14 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | value_name | string |  |
 | value | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -401,14 +401,14 @@ url: /ar/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| الفهرس | int |  |
-| output | float[] |  |
+| index | int |  |
+| الإخراج | float[] |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

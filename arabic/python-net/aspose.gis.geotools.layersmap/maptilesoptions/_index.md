@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MapTilesOptions()](#MapTilesOptions__1) | ينشئ مثلاً جديداً من فئة MapTilesOptions |
+| [MapTilesOptions()](#MapTilesOptions__1) | ينشئ مثيلاً جديداً لفئة MapTilesOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| level | int | قراءة/كتابة | مستوى التكبير لتحميل البلاط. القيمة الافتراضية هي 3. |
-| url | string | قراءة/كتابة | عنوان URL أو مسار إلى ملف. |
+| المستوى | int | r/w | مستوى التكبير لتحميل البلاط. القيمة الافتراضية هي 3. |
+| url | string | r/w | Url أو مسار إلى ملف. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}
@@ -31,5 +31,5 @@ url: /ar/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
  MapTilesOptions() 
 ```
 
-ينشئ مثلاً جديداً من فئة MapTilesOptions
+ينشئ مثيلاً جديداً لفئة MapTilesOptions
 

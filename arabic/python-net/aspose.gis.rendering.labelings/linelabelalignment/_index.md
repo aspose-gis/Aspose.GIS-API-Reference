@@ -17,5 +17,5 @@ url: /ar/python-net/aspose.gis.rendering.labelings/linelabelalignment/
 | **اسم العضو** | **Description** |
 | :- | :- |
 | CURVED | التسمية تتبع شكل الخط. |
-| HORIZONTAL | لا محاذاة. التسمية أفقية. |
+| HORIZONTAL | بدون محاذاة. التسمية أفقية. |
 | PARALLEL | التسمية موازية للخط. |

@@ -1,5 +1,5 @@
 ---
-title: "TextIndex فئة"
+title: "الفئة TextIndex"
 type: docs
 weight: 80
 url: /ar/python-net/aspose.gis.common.io/textindex/
@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.common.io/textindex/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | يقوم بإنشاء نسخة جديدة من فئة TextIndex |
+| [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | يُنشئ مثيلًا جديدًا من الفئة TextIndex |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | end_of_stream | bool | r |  |
-| الموضع | long | قراءة/كتابة |  |
+| الموضع | long | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -35,13 +35,13 @@ url: /ar/python-net/aspose.gis.common.io/textindex/
  TextIndex(stream, buffer_size) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة TextIndex
+يُنشئ مثيلًا جديدًا من الفئة TextIndex
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 | buffer_size | int |  |
 
 ### Method: read_line() {#read_line__1}
@@ -55,7 +55,7 @@ url: /ar/python-net/aspose.gis.common.io/textindex/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | string |  |
 

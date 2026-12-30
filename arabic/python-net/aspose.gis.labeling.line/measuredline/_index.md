@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine فئة"
+title: "فئة MeasuredLine"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.labeling.line/measuredline/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.labeling.line/measuredline/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MeasuredLine(line)](#MeasuredLine_line_1) | ينشئ مثيلًا جديدًا لفئة MeasuredLine |
+| [MeasuredLine(line)](#MeasuredLine_line_1) | يُنشئ نسخة جديدة من فئة MeasuredLine |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -40,11 +40,11 @@ url: /ar/python-net/aspose.gis.labeling.line/measuredline/
  MeasuredLine(line) 
 ```
 
-ينشئ مثيلًا جديدًا لفئة MeasuredLine
+يُنشئ نسخة جديدة من فئة MeasuredLine
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
 
@@ -59,13 +59,13 @@ url: /ar/python-net/aspose.gis.labeling.line/measuredline/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | distance_along_line | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 
@@ -81,13 +81,13 @@ url: /ar/python-net/aspose.gis.labeling.line/measuredline/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | distance_along_line | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

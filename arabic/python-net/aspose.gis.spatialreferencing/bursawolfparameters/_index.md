@@ -16,20 +16,20 @@ url: /ar/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | ينشئ نسخة جديدة من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
-| [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | ينشئ نسخة جديدة من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | ينشئ مثلاً جديداً من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | ينشئ مثلاً جديداً من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dx | double | r | Dx بالأمتار. |
-| dy | double | r | Dy بالأمتار. |
-| dz | double | r | Dz بالأمتار. |
-| is_null | bool | r | تحديد ما إذا كانت هذه النسخة هي [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| dx | double | r | Dx بالمتر. |
+| dy | double | r | Dy بالمتر. |
+| dz | double | r | Dz بالمتر. |
+| is_null | bool | r | تحديد ما إذا كان هذا الكائن هو [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | قيمة خاصة، تشير إلى أن المعلمات غير معروفة. |
 | rx | double | r | Rx بالثواني. |
 | ry | double | r | Ry بالثواني. |
 | rz | double | r | Rz بالثواني. |
-| المقياس | double | r | المقياس بالأجزاء في المليون. |
+| scale | double | r | المقياس بالأجزاء في المليون. |
 
 
 ### Constructor: BursaWolfParameters(dx, dy, dz) {#BursaWolfParameters_dx_dy_dz_1}
@@ -39,15 +39,15 @@ url: /ar/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
  BursaWolfParameters(dx, dy, dz) 
 ```
 
-ينشئ نسخة جديدة من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
+ينشئ مثلاً جديداً من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| dx | double | Dx بالأمتار. |
-| dy | double | Dy بالأمتار. |
-| dz | double | Dz بالأمتار. |
+| dx | double | Dx بالمتر. |
+| dy | double | Dy بالمتر. |
+| dz | double | Dz بالمتر. |
 
 ### Constructor: BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale) {#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2}
 
@@ -56,17 +56,17 @@ url: /ar/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
  BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale) 
 ```
 
-ينشئ نسخة جديدة من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
+ينشئ مثلاً جديداً من [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/).
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| dx | double | Dx بالأمتار. |
-| dy | double | Dy بالأمتار. |
-| dz | double | Dz بالأمتار. |
+| dx | double | Dx بالمتر. |
+| dy | double | Dy بالمتر. |
+| dz | double | Dz بالمتر. |
 | rx | double | Rx بالثواني. |
 | ry | double | Ry بالثواني. |
 | rz | double | Rz بالثواني. |
-| المقياس | double | المقياس بالأجزاء في المليون. |
+| scale | double | المقياس بالأجزاء في المليون. |
 

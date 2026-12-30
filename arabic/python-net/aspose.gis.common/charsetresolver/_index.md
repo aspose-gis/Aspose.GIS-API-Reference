@@ -30,13 +30,13 @@ url: /ar/python-net/aspose.gis.common/charsetresolver/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | charset_name | string |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | System.Text.Encoding |  |
 

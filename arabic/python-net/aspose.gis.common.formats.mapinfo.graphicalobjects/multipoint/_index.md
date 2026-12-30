@@ -1,5 +1,5 @@
 ---
-title: "فئة MultiPoint"
+title: "MultiPoint فئة"
 type: docs
 weight: 60
 url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/
@@ -18,13 +18,13 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MultiPoint()](#MultiPoint__1) | يُنشئ مثلاً جديدًا من فئة MultiPoint |
+| [MultiPoint()](#MultiPoint__1) | يُهيئ نسخة جديدة من الفئة MultiPoint |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| الإحداثيات | System.Collections.Generic.List<Coordinate> | قراءة/كتابة |  |
+| الإحداثيات | System.Collections.Generic.List<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| الرمز | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | قراءة/كتابة |  |
+| رمز | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -38,7 +38,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
  MultiPoint() 
 ```
 
-يُنشئ مثلاً جديدًا من فئة MultiPoint
+يُهيئ نسخة جديدة من الفئة MultiPoint
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -51,7 +51,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

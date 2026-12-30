@@ -20,7 +20,7 @@ url: /ar/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| cache_size | int | قراءة/كتابة |  |
+| cache_size | int | r/w |  |
 
 
 ### Constructor: QixTreeOptions() {#QixTreeOptions__1}

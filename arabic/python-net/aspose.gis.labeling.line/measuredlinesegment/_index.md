@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLineSegment فئة"
+title: "فئة MeasuredLineSegment"
 type: docs
 weight: 70
 url: /ar/python-net/aspose.gis.labeling.line/measuredlinesegment/
@@ -16,14 +16,14 @@ url: /ar/python-net/aspose.gis.labeling.line/measuredlinesegment/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | ينشئ مثيلًا جديدًا لفئة MeasuredLineSegment |
+| [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | يُنشئ نسخة جديدة من فئة MeasuredLineSegment |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | along_line_center | double | r |  |
 | along_line_end | double | r |  |
 | along_line_start | double | r |  |
-| زاوية | double | r |  |
+| الزاوية | double | r |  |
 | الطول | double | r |  |
 
 
@@ -34,11 +34,11 @@ url: /ar/python-net/aspose.gis.labeling.line/measuredlinesegment/
  MeasuredLineSegment(measured_line, start_index, end_index) 
 ```
 
-ينشئ مثيلًا جديدًا لفئة MeasuredLineSegment
+يُنشئ نسخة جديدة من فئة MeasuredLineSegment
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | measured_line | [MeasuredLine](/psd/python-net/aspose.gis.labeling.line/measuredline) |  |
 | start_index | int |  |

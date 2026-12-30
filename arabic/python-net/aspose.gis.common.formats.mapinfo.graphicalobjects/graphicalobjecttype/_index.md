@@ -16,15 +16,15 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| قوس |  |
-| قطع ناقص |  |
-| مجموعة_رسومية |  |
-| خط |  |
-| نقطة_متعددة |  |
-| بدون |  |
-| نقطة |  |
-| متعدد_الخطوط |  |
-| مستطيل |  |
-| منطقة |  |
-| مستطيل_مستدير |  |
-| نص |  |
+| ARC |  |
+| ELLIPSE |  |
+| GRAPHICAL_COLLECTION |  |
+| LINE |  |
+| MULTI_POINT |  |
+| NONE |  |
+| POINT |  |
+| POLYLINE |  |
+| RECTANGLE |  |
+| REGION |  |
+| ROUNDED_RECTANGLE |  |
+| TEXT |  |

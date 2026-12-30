@@ -5,7 +5,7 @@ weight: 340
 url: /ar/python-net/aspose.gis.geometries/geometrytype/
 ---
 
-نوع الهندسة في طبقة.
+نوع الهندسة في الطبقة.
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 
@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.geometries/geometrytype/
 ## **Members**
 | **اسم العضو** | **Description** |
 | :- | :- |
-| CIRCULAR_STRING | الهندسة هي [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
-| COMPOUND_CURVE | الهندسة هي [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
+| CIRCULAR_STRING | الجيومتري هو [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
+| COMPOUND_CURVE | الجيومتري هو [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
 | CURVE_POLYGON | الهندسة هي [ICurvePolygon](/psd/python-net/aspose.gis.geometries/icurvepolygon/). |
 | GEOMETRY_COLLECTION | الهندسة هي [IGeometryCollection](/psd/python-net/aspose.gis.geometries/igeometrycollection/). |
 | LINEAR_RING | الهندسة هي [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/). |

@@ -27,5 +27,5 @@ url: /ar/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
 | OBJECT_ID |  |
 | RASTER |  |
 | SHAPE |  |
-| سلسلة |  |
+| STRING |  |
 | XML |  |

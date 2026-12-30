@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LayersMapBuilder()](#LayersMapBuilder__1) | ينشئ مثيلاً جديداً لفئة LayersMapBuilder |
+| [LayersMapBuilder()](#LayersMapBuilder__1) | يُنشئ مثلاً جديداً من الفئة LayersMapBuilder |
 
 
 ### Constructor: LayersMapBuilder() {#LayersMapBuilder__1}
@@ -26,5 +26,5 @@ url: /ar/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
  LayersMapBuilder() 
 ```
 
-ينشئ مثيلاً جديداً لفئة LayersMapBuilder
+يُنشئ مثلاً جديداً من الفئة LayersMapBuilder
 

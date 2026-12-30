@@ -1,5 +1,5 @@
 ---
-title: "الفئة ImageMetadataReader"
+title: "فئة ImageMetadataReader"
 type: docs
 weight: 30
 url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
@@ -16,11 +16,11 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [get_reader(file_name)](#get_reader_file_name_1) | ينشئ مثيل قارئ لعلامات EXIF |
-| [get_reader(stream)](#get_reader_stream_2) | ينشئ مثيل قارئ لعلامات EXIF |
-| [read_data()](#read_data__3) | يستخرج جميع علامات EXIF المدعومة |
-| [save(file_name)](#save_file_name_4) | احفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات |
-| [save(file_name, format)](#save_file_name_format_5) | احفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات |
+| [get_reader(file_name)](#get_reader_file_name_1) | إنشاء نسخة قارئ لعلامات EXIF |
+| [get_reader(stream)](#get_reader_stream_2) | إنشاء نسخة قارئ لعلامات EXIF |
+| [read_data()](#read_data__3) | استخراج جميع علامات EXIF المدعومة |
+| [save(file_name)](#save_file_name_4) | حفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات |
+| [save(file_name, format)](#save_file_name_format_5) | حفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات |
 | [save(stream)](#save_stream_6) | حفظ التغييرات إلى تدفق منفصل |
 | [save(stream, format)](#save_stream_format_7) | حفظ التغييرات إلى تدفق منفصل |
 | [set_artist(artist)](#set_artist_artist_8) | حفظ علامة EXIF Artist، إضافة أو استبدال البيانات. |
@@ -28,11 +28,11 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | حفظ علامات EXIF GPSLatitudeRef و GPSLongitudeRef و GPSLatitude و GPSLongitude، إضافة أو استبدال البيانات. |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | حفظ علامات EXIF ImageWidth و ImageHeight، إضافة أو استبدال البيانات. |
 | [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | حفظ علامة EXIF ModifyDate (DataTime)، إضافة أو استبدال البيانات. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | يحاول العثور على علامة EXIF Artist، إذا لم يتم العثور على العلامة يُعيد null |
-| [try_get_description(description)](#try_get_description_description_14) | يحاول العثور على علامة EXIF ImageDescription، إذا لم يتم العثور على العلامة يُعيد null |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | يحاول العثور على مجموعة علامات EXIF GPSLatitudeRef و GPSLongitudeRef و GPSLatitude و GPSLongitude، إذا لم تكن العلامات موجودة يُعيد null |
-| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | يحاول العثور على مجموعة علامات EXIF ImageWidth و ImageHeight، إذا لم تكن العلامات موجودة يُعيد null |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | يحاول العثور على علامة EXIF ModifyDate (DataTime)، إذا لم يتم العثور على العلامة يُعيد القيمة الافتراضية لـ DataTime |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | يحاول العثور على علامة EXIF Artist، إذا لم يتم العثور على العلامة فإنه يُعيد null |
+| [try_get_description(description)](#try_get_description_description_14) | يحاول العثور على علامة EXIF ImageDescription، إذا لم يتم العثور على العلامة فإنه يُعيد null |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | يحاول العثور على مجموعة علامات EXIF GPSLatitudeRef و GPSLongitudeRef و GPSLatitude و GPSLongitude، إذا لم تُعرض العلامات فإنه يُعيد null |
+| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | يحاول العثور على مجموعة علامات EXIF ImageWidth و ImageHeight، إذا لم تُعرض العلامات فإنه يُعيد null |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | يحاول العثور على علامة EXIF ModifyDate (DataTime)، إذا لم يتم العثور على العلامة فإنه يُعيد قيمة DataTime الافتراضية |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -42,17 +42,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  get_reader(file_name) 
 ```
 
-ينشئ مثيل قارئ لعلامات EXIF
+إنشاء نسخة قارئ لعلامات EXIF
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | file_name | string | الاسم الكامل لملف الصورة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | مثيل قارئ البيانات الوصفية |
 
@@ -64,17 +64,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  get_reader(stream) 
 ```
 
-ينشئ مثيل قارئ لعلامات EXIF
+إنشاء نسخة قارئ لعلامات EXIF
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom | دفق مصدر بيانات الصورة |
+| تدفق | _io.BufferedRandom | تدفق مصدر بيانات الصورة |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | مثيل قارئ البيانات الوصفية |
 
@@ -86,11 +86,11 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  read_data() 
 ```
 
-يستخرج جميع علامات EXIF المدعومة
+استخراج جميع علامات EXIF المدعومة
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData التي تمثل مجموعة العلامات المدعومة |
 
@@ -102,11 +102,11 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  save(file_name) 
 ```
 
-احفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات
+حفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | file_name | string | الاسم الكامل للملف الوجهة |
 
@@ -117,11 +117,11 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  save(file_name, format) 
 ```
 
-احفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات
+حفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | file_name | string | الاسم الكامل للملف الوجهة |
 | format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | يحدد التنسيق للحفظ |
@@ -137,9 +137,9 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom | دفق الوجهة |
+| تدفق | _io.BufferedRandom | تدفق الوجهة |
 
 ### Method: save(stream, format) {#save_stream_format_7}
 
@@ -152,9 +152,9 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom | دفق الوجهة |
+| تدفق | _io.BufferedRandom | تدفق الوجهة |
 | format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | يحدد التنسيق للحفظ |
 
 ### Method: set_artist(artist) {#set_artist_artist_8}
@@ -168,7 +168,7 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الفنان | string | الفنان. |
 
@@ -183,7 +183,7 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | string | الوصف. |
 
@@ -198,7 +198,7 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | خط العرض | double | خط العرض. |
 | خط الطول | double | خط الطول. |
@@ -214,7 +214,7 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | width | int | العرض. |
 | الارتفاع | int | الارتفاع. |
@@ -230,7 +230,7 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | modify_date | datetime | تاريخ التعديل. |
 
@@ -241,17 +241,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_artist(artist) 
 ```
 
-يحاول العثور على علامة EXIF Artist، إذا لم يتم العثور على العلامة يُعيد null
+يحاول العثور على علامة EXIF Artist، إذا لم يتم العثور على العلامة فإنه يُعيد null
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الفنان | سلسلة | الفنان. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | صحيح إذا نجح |
 
@@ -263,17 +263,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_description(description) 
 ```
 
-يحاول العثور على علامة EXIF ImageDescription، إذا لم يتم العثور على العلامة يُعيد null
+يحاول العثور على علامة EXIF ImageDescription، إذا لم يتم العثور على العلامة فإنه يُعيد null
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الوصف | سلسلة | الوصف. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | صحيح إذا نجح |
 
@@ -285,17 +285,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_geo_location(geo_location) 
 ```
 
-يحاول العثور على مجموعة علامات EXIF GPSLatitudeRef و GPSLongitudeRef و GPSLatitude و GPSLongitude، إذا لم تكن العلامات موجودة يُعيد null
+يحاول العثور على مجموعة علامات EXIF GPSLatitudeRef و GPSLongitudeRef و GPSLatitude و GPSLongitude، إذا لم تُعرض العلامات فإنه يُعيد null
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | geo_location | [GeoLocation[]](/psd/python-net/aspose.gis.imagemetadata/geolocation) | الموقع الجغرافي. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | صحيح إذا نجح |
 
@@ -307,17 +307,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_image_size(image_size) 
 ```
 
-يحاول العثور على مجموعة علامات EXIF ImageWidth و ImageHeight، إذا لم تكن العلامات موجودة يُعيد null
+يحاول العثور على مجموعة علامات EXIF ImageWidth و ImageHeight، إذا لم تُعرض العلامات فإنه يُعيد null
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | image_size | [ImageSize[]](/psd/python-net/aspose.gis.imagemetadata/imagesize) | حجم الصورة. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | صحيح إذا نجح |
 
@@ -329,17 +329,17 @@ url: /ar/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  try_get_modify_date(modify_date) 
 ```
 
-يحاول العثور على علامة EXIF ModifyDate (DataTime)، إذا لم يتم العثور على العلامة يُعيد القيمة الافتراضية لـ DataTime
+يحاول العثور على علامة EXIF ModifyDate (DataTime)، إذا لم يتم العثور على العلامة فإنه يُعيد قيمة DataTime الافتراضية
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | modify_date | datetime[] | تاريخ التعديل. |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool | صحيح إذا نجح |
 

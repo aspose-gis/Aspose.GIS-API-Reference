@@ -1,5 +1,5 @@
 ---
-title: "BufferingReadStream فئة"
+title: "الفئة BufferingReadStream"
 type: docs
 weight: 40
 url: /ar/python-net/aspose.gis.common.io/bufferingreadstream/
@@ -16,7 +16,7 @@ url: /ar/python-net/aspose.gis.common.io/bufferingreadstream/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | يقوم بإنشاء نسخة جديدة من فئة BufferingReadStream |
+| [BufferingReadStream(stream)](#BufferingReadStream_stream_1) | يُنشئ مثيلًا جديدًا من الفئة BufferingReadStream |
 
 
 ### Constructor: BufferingReadStream(stream) {#BufferingReadStream_stream_1}
@@ -26,11 +26,11 @@ url: /ar/python-net/aspose.gis.common.io/bufferingreadstream/
  BufferingReadStream(stream) 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة BufferingReadStream
+يُنشئ مثيلًا جديدًا من الفئة BufferingReadStream
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 

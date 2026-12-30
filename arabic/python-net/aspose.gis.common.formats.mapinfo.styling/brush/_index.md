@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Brush()](#Brush__1) | يُهيئ نسخة جديدة من فئة Brush |
-| [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | يُهيئ نسخة جديدة من فئة Brush |
+| [Brush()](#Brush__1) | ينشئ مثالا جديدا من فئة Brush |
+| [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | ينشئ مثالا جديدا من فئة Brush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
  Brush() 
 ```
 
-يُهيئ نسخة جديدة من فئة Brush
+ينشئ مثالا جديدا من فئة Brush
 
 ### Constructor: Brush(pattern, fore_color, back_color) {#Brush_pattern_fore_color_back_color_2}
 
@@ -42,11 +42,11 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
  Brush(pattern, fore_color, back_color) 
 ```
 
-يُهيئ نسخة جديدة من فئة Brush
+ينشئ مثالا جديدا من فئة Brush
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | النمط | int |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |

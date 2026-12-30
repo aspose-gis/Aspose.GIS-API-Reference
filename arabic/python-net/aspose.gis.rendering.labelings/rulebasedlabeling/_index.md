@@ -1,5 +1,5 @@
 ---
-title: "فئة RuleBasedLabeling"
+title: "الفئة RuleBasedLabeling"
 type: docs
 weight: 70
 url: /ar/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
@@ -18,16 +18,16 @@ url: /ar/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RuleBasedLabeling()](#RuleBasedLabeling__1) | يُهيئ مثلاً جديداً لفئة RuleBasedLabeling |
+| [RuleBasedLabeling()](#RuleBasedLabeling__1) | يُهيئ نسخة جديدة من الفئة RuleBasedLabeling |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | يحصل على مثيل من [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | يحصل على نسخة من [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add(rule)](#add_rule_1) | يضيف قاعدةً. |
-| [add_else_rule(labeling)](#add_else_rule_labeling_2) | يضيف تسمية سيتم تطبيقها على العناصر التي لا تطابق أي قاعدة تصفية. |
+| [add(rule)](#add_rule_1) | يضيف قاعدة. |
+| [add_else_rule(labeling)](#add_else_rule_labeling_2) | يضيف تسمية سيتم تطبيقها على الكائنات التي لا تطابق أي قاعدة تصفية. |
 
 
 ### Constructor: RuleBasedLabeling() {#RuleBasedLabeling__1}
@@ -37,7 +37,7 @@ url: /ar/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  RuleBasedLabeling() 
 ```
 
-يُهيئ مثلاً جديداً لفئة RuleBasedLabeling
+يُهيئ نسخة جديدة من الفئة RuleBasedLabeling
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -46,13 +46,13 @@ url: /ar/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  add(rule) 
 ```
 
-يضيف قاعدةً.
+يضيف قاعدة.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| rule | [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | القاعدة للإضافة. |
+| rule | [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | قاعدة للإضافة. |
 
 ### Method: add_else_rule(labeling) {#add_else_rule_labeling_2}
 
@@ -61,11 +61,11 @@ url: /ar/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  add_else_rule(labeling) 
 ```
 
-يضيف تسمية سيتم تطبيقها على العناصر التي لا تطابق أي قاعدة تصفية.
+يضيف تسمية سيتم تطبيقها على الكائنات التي لا تطابق أي قاعدة تصفية.
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | تسمية. |
 

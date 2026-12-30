@@ -18,12 +18,12 @@ url: /ar/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SingleBandColor()](#SingleBandColor__1) | يُهيئ نسخة جديدة من فئة [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/). |
+| [SingleBandColor()](#SingleBandColor__1) | ينشئ نسخة جديدة من فئة [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | يحدد المكوّن الرمادي للراستر الخاص بنا. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | ال [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) لا يرسم شيئًا ويتخطى فعليًا عملية رسم الخلايا التي يُطبق عليها. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | يقوم الـ [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) برسم لا شيء ويتخطى فعليًا عملية تصيير الخلايا التي يُطبّق عليها. |
 
 
 ### Constructor: SingleBandColor() {#SingleBandColor__1}
@@ -33,5 +33,5 @@ url: /ar/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
  SingleBandColor() 
 ```
 
-يُهيئ نسخة جديدة من فئة [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/).
+ينشئ نسخة جديدة من فئة [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/).
 

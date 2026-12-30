@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | ينشئ مثيلاً جديداً لفئة TrackingXmlReader |
+| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | يُنشئ مثلاً جديداً من فئة TrackingXmlReader |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | file_offset | long | r |  |
-| line_number | int | r |  |
+| رقم_السطر | int | r |  |
 | line_position | int | r |  |
 ## **Methods**
 | **Name** | **Description** |
@@ -36,13 +36,13 @@ url: /ar/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
  TrackingXmlReader(stream, dispose_stream) 
 ```
 
-ينشئ مثيلاً جديداً لفئة TrackingXmlReader
+يُنشئ مثلاً جديداً من فئة TrackingXmlReader
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| دفق | _io.BufferedRandom |  |
+| تدفق | _io.BufferedRandom |  |
 | dispose_stream | bool |  |
 
 ### Method: has_line_info() {#has_line_info__1}
@@ -56,7 +56,7 @@ url: /ar/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

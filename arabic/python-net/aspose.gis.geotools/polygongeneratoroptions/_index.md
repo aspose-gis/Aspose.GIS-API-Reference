@@ -16,19 +16,19 @@ url: /ar/python-net/aspose.gis.geotools/polygongeneratoroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
+| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| العدد | int | قراءة/كتابة | عدد المضلعات لإنشائها. |
-| maximum_polygon_points | int | قراءة/كتابة | أقصى طول للمضلع المُولد. |
-| minimum_polygon_points | int | قراءة/كتابة | أدنى طول للمضلع المُولد. |
+| العدد | int | r/w | عدد المضلعات لإنشائها. |
+| maximum_polygon_points | int | r/w | أقصى طول للمضلع المُولد. |
+| minimum_polygon_points | int | r/w | أدنى طول للمضلع المُولد. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | وضع التوضع في الخلايا المُولدة. |
-| seed | int | قراءة/كتابة | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| seed | int | r/w | رقم يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية شبه العشوائية. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [clone()](#clone__1) | استنساخ الكائن إلى كائن آخر. |
+| [clone()](#clone__1) | استنساخ الكائن إلى آخر. |
 
 
 ### Constructor: PolygonGeneratorOptions() {#PolygonGeneratorOptions__1}
@@ -38,7 +38,7 @@ url: /ar/python-net/aspose.gis.geotools/polygongeneratoroptions/
  PolygonGeneratorOptions() 
 ```
 
-إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
+إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
 
 ### Method: clone() {#clone__1}
 
@@ -47,11 +47,11 @@ url: /ar/python-net/aspose.gis.geotools/polygongeneratoroptions/
  clone() 
 ```
 
-استنساخ الكائن إلى كائن آخر.
+استنساخ الكائن إلى آخر.
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions) | استنساخ الكائن إلى آخر [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 

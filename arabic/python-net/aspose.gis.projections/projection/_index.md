@@ -1,5 +1,5 @@
 ---
-title: "فئة Projection"
+title: "Projection الفئة"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.projections/projection/
@@ -32,14 +32,14 @@ url: /ar/python-net/aspose.gis.projections/projection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | projection_method_id | [ProjectionMethodIdentifier](/psd/python-net/aspose.gis.projections/projectionmethodidentifier) |  |
 | parameters | [ProjectionParameters](/psd/python-net/aspose.gis.projections/projectionparameters) |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [Projection](/psd/python-net/aspose.gis.spatialreferencing/projection) |  |
 
@@ -55,7 +55,7 @@ url: /ar/python-net/aspose.gis.projections/projection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | الإحداثي الشرقي | double |  |
 | الإحداثي الشمالي | double |  |
@@ -64,7 +64,7 @@ url: /ar/python-net/aspose.gis.projections/projection/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 
@@ -80,7 +80,7 @@ url: /ar/python-net/aspose.gis.projections/projection/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | خط الطول | double |  |
 | خط العرض | double |  |
@@ -89,7 +89,7 @@ url: /ar/python-net/aspose.gis.projections/projection/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | bool |  |
 

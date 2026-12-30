@@ -16,8 +16,8 @@ url: /ar/python-net/aspose.gis.epsg/projectionparametervalueentry/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | يقوم بإنشاء نسخة جديدة من الفئة ProjectionParameterValueEntry |
-| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | يقوم بإنشاء نسخة جديدة من الفئة ProjectionParameterValueEntry |
+| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | يُهيئ نسخة جديدة من الفئة ProjectionParameterValueEntry |
+| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | يُهيئ نسخة جديدة من الفئة ProjectionParameterValueEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /ar/python-net/aspose.gis.epsg/projectionparametervalueentry/
  ProjectionParameterValueEntry() 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة ProjectionParameterValueEntry
+يُهيئ نسخة جديدة من الفئة ProjectionParameterValueEntry
 
 ### Constructor: ProjectionParameterValueEntry(parameter_code, value) {#ProjectionParameterValueEntry_parameter_code_value_2}
 
@@ -45,11 +45,11 @@ url: /ar/python-net/aspose.gis.epsg/projectionparametervalueentry/
  ProjectionParameterValueEntry(parameter_code, value) 
 ```
 
-يقوم بإنشاء نسخة جديدة من الفئة ProjectionParameterValueEntry
+يُهيئ نسخة جديدة من الفئة ProjectionParameterValueEntry
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | parameter_code | int |  |
 | القيمة | double |  |
@@ -65,14 +65,14 @@ url: /ar/python-net/aspose.gis.epsg/projectionparametervalueentry/
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | parameter_code | int |  |
 | القيمة | double |  |
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | [ProjectionParameterValueEntry](/psd/python-net/aspose.gis.epsg/projectionparametervalueentry) |  |
 

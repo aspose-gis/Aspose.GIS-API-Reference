@@ -16,12 +16,12 @@ url: /ar/python-net/aspose.gis.labeling/label/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | يُهيئ نسخة جديدة من فئة Label |
+| [Label(text, style, positions, priority)](#Label_text_style_positions_priority_1) | ينشئ نسخة جديدة من فئة Label |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | possible_positions | System.Collections.Generic.IReadOnlyList<LabelPosition> | r |  |
-| الأولوية | int | r |  |
+| priority | int | r |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) | r |    |
 | text | string | r |  |
 
@@ -33,14 +33,14 @@ url: /ar/python-net/aspose.gis.labeling/label/
  Label(text, style, positions, priority) 
 ```
 
-يُهيئ نسخة جديدة من فئة Label
+ينشئ نسخة جديدة من فئة Label
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
 | text | string |  |
 | style | [ILabelStyle](/psd/python-net/aspose.gis.labeling/ilabelstyle) |  |
 | positions | System.Collections.Generic.List<LabelPosition> |  |
-| الأولوية | int |  |
+| priority | int |  |
 

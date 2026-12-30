@@ -16,13 +16,13 @@ url: /ar/python-net/aspose.gis.raster/rasterexpressioncontext/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [RasterExpressionContext()](#RasterExpressionContext__1) | يُنشئ مثيلًا جديدًا من الفئة RasterExpressionContext |
-| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | إنشاء مثيل من [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
+| [RasterExpressionContext()](#RasterExpressionContext__1) | ينشئ مثيلاً جديدًا لفئة RasterExpressionContext |
+| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | إنشاء مثيل لـ [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| cell_x | int | r | يحصل أو يضبط قيمة العمود (الإحداثي س). يبدأ الترقيم من 0. |
-| cell_y | int | r | يحصل أو يضبط قيمة الصف (الإحداثي ص). يبدأ الترقيم من 0. |
+| cell_x | int | r | يحصل أو يضبط قيمة العمود (الإحداثي x). يبدأ الترقيم من 0. |
+| cell_y | int | r | يحصل أو يضبط قيمة الصف (الإحداثي y). يبدأ الترقيم من 0. |
 
 
 ### Constructor: RasterExpressionContext() {#RasterExpressionContext__1}
@@ -32,7 +32,7 @@ url: /ar/python-net/aspose.gis.raster/rasterexpressioncontext/
  RasterExpressionContext() 
 ```
 
-يُنشئ مثيلًا جديدًا من الفئة RasterExpressionContext
+ينشئ مثيلاً جديدًا لفئة RasterExpressionContext
 
 ### Constructor: RasterExpressionContext(cell_x, cell_y) {#RasterExpressionContext_cell_x_cell_y_2}
 
@@ -41,12 +41,12 @@ url: /ar/python-net/aspose.gis.raster/rasterexpressioncontext/
  RasterExpressionContext(cell_x, cell_y) 
 ```
 
-إنشاء مثيل من [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/)
+إنشاء مثيل لـ [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/)
 
 **Parameters:**
 
-| معامل | نوع | وصف |
+| معامل | نوع | الوصف |
 | :- | :- | :- |
-| cell_x | int | قيمة العمود (الإحداثي س). |
-| cell_y | int | قيمة الصف (الإحداثي ص). |
+| cell_x | int | قيمة العمود (الإحداثي x). |
+| cell_y | int | قيمة الصف (الإحداثي y). |
 

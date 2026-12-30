@@ -18,9 +18,9 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | :- | :- |
 | إغلاق |  |
 | فاصلة |  |
-| نهاية الملف |  |
-| كلمة مفتاحية |  |
-| سطر جديد |  |
-| الرقم |  |
+| نهاية_الملف |  |
+| كلمة_مفتاح |  |
+| سطر_جديد |  |
+| NUMBER |  |
 | فتح |  |
-| سلسلة |  |
+| STRING |  |

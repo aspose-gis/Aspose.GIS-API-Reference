@@ -18,15 +18,15 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [Ellipse()](#Ellipse__1) | يقوم بإنشاء نسخة جديدة من فئة Ellipse |
+| [Ellipse()](#Ellipse__1) | يُنشئ مثلاً جديداً من فئة Ellipse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| فرشاة | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | قراءة/كتابة |  |
+| فرشاة | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
-| pen | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | قراءة/كتابة |  |
+| قلم | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -40,7 +40,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/
  Ellipse() 
 ```
 
-يقوم بإنشاء نسخة جديدة من فئة Ellipse
+يُنشئ مثلاً جديداً من فئة Ellipse
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -53,7 +53,7 @@ url: /ar/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/
 
 **Returns**
 
-| نوع | وصف |
+| نوع | الوصف |
 | :- | :- |
 | int |  |
 

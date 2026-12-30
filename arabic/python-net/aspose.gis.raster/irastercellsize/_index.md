@@ -1,5 +1,5 @@
 ---
-title: "فئة IRasterCellSize"
+title: "IRasterCellSize فئة"
 type: docs
 weight: 20
 url: /ar/python-net/aspose.gis.raster/irastercellsize/
@@ -17,10 +17,10 @@ url: /ar/python-net/aspose.gis.raster/irastercellsize/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | الارتفاع | double | r | يحصل على ارتفاع الخلية أو البكسل، دائمًا موجب. |
-| scale_x | double | r | يحصل على المكوّن x لعرض الخلية أو البكسل (مقياس x). |
-| scale_y | double | r | يحصل على المكوّن y لارتفاع الخلية أو البكسل (مقياس y)، عادةً سالب. |
-| skew_x | double | r | يحصل على المكوّن x لارتفاع الخلية أو البكسل (انحراف x). |
-| skew_y | double | r | يحصل على المكوّن y لعرض الخلية أو البكسل (انحراف y). |
+| scale_x | double | r | يحصل على المكوّن x للخلية أو عرض البكسل (x-scale). |
+| scale_y | double | r | يحصل على المكوّن y للخلية أو ارتفاع البكسل (y-scale)، عادةً سالب. |
+| skew_x | double | r | يحصل على المكوّن x للخلية أو ارتفاع البكسل (x-skew). |
+| skew_y | double | r | يحصل على المكوّن y للخلية أو عرض البكسل (y-skew). |
 | width | double | r | يحصل على عرض الخلية أو البكسل، دائمًا موجب. |
 
 
