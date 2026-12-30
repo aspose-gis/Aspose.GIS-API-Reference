@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis/numericformat/
 | **Name** | **Descrizione** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | Converte un numero in un testo a virgola fissa senza notazione scientifica. |
-| [general(precision)](#general_precision_2) | Converte un numero nella forma più compatta, sia a virgola fissa che in notazione scientifica,<br/>            a seconda del tipo di numero e se è presente uno specificatore di precisione. Consigliato da utilizzare. |
+| [general(precision)](#general_precision_2) | Converte un numero nella forma più compatta tra notazione a virgola fissa o scientifica,<br/>            a seconda del tipo di numero e della presenza di uno specificatore di precisione. Consigliato da utilizzare. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -53,13 +53,13 @@ Converte un numero in un testo a virgola fissa senza notazione scientifica.
  general(precision) 
 ```
 
-Converte un numero nella forma più compatta, sia a virgola fissa che in notazione scientifica,<br/>            a seconda del tipo di numero e se è presente uno specificatore di precisione. Consigliato da utilizzare.
+Converte un numero nella forma più compatta tra notazione a virgola fissa o scientifica,<br/>            a seconda del tipo di numero e della presenza di uno specificatore di precisione. Consigliato da utilizzare.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| precision | int | La precisione definisce il numero massimo di cifre significative che possono apparire nella stringa risultato.<br/>            Se la precisione è zero, viene usato il valore "15". La precisione massima disponibile è "17". |
+| precision | int | La precisione definisce il numero massimo di cifre significative che possono apparire nella stringa di risultato.<br/>            Se la precisione è zero, viene usato il valore "15". La precisione massima disponibile è "17". |
 
 **Returns**
 

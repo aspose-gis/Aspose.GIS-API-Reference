@@ -5,7 +5,7 @@ weight: 210
 url: /it/python-net/aspose.gis.geotools/generatorplaces/
 ---
 
-Descrive le posizioni degli oggetti utilizzate dal [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/).
+Descrive i luoghi degli oggetti utilizzati dal [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/).
 
 **Module:** [aspose.gis.geotools](/psd/python-net/aspose.gis.geotools/)
 

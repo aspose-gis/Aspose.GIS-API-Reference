@@ -1,5 +1,5 @@
 ---
-title: "ILabelStyle Classe"
+title: "Classe ILabelStyle"
 type: docs
 weight: 40
 url: /it/python-net/aspose.gis.labeling/ilabelstyle/

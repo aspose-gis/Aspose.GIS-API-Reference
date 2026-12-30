@@ -22,12 +22,12 @@ url: /it/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Ottiene un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Restituisce un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Aggiunge una regola. |
-| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Aggiunge un'etichettatura che verrà applicata alle feature che non corrispondono a nessuna regola di filtro. |
+| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Aggiunge un'etichettatura che verrà applicata alle feature che non corrispondono a nessuna regola di filtraggio. |
 
 
 ### Constructor: RuleBasedLabeling() {#RuleBasedLabeling__1}
@@ -61,7 +61,7 @@ Aggiunge una regola.
  add_else_rule(labeling) 
 ```
 
-Aggiunge un'etichettatura che verrà applicata alle feature che non corrispondono a nessuna regola di filtro.
+Aggiunge un'etichettatura che verrà applicata alle feature che non corrispondono a nessuna regola di filtraggio.
 
 **Parameters:**
 

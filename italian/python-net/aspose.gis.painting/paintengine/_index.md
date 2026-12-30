@@ -49,7 +49,7 @@ url: /it/python-net/aspose.gis.painting/paintengine/
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | text | string |  |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 
@@ -72,7 +72,7 @@ url: /it/python-net/aspose.gis.painting/paintengine/
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | text | string |  |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 

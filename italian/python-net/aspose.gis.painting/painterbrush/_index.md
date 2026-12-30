@@ -1,5 +1,5 @@
 ---
-title: "PainterBrush Classe"
+title: "Classe PainterBrush"
 type: docs
 weight: 70
 url: /it/python-net/aspose.gis.painting/painterbrush/

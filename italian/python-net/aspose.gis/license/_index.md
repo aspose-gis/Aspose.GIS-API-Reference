@@ -1,5 +1,5 @@
 ---
-title: "Classe License"
+title: "Classe Licenza"
 type: docs
 weight: 2240
 url: /it/python-net/aspose.gis/license/
@@ -46,5 +46,5 @@ Concede la licenza al componente.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | Un flusso che contiene la licenza. |
+| stream | _io.BufferedRandom | Uno stream che contiene la licenza. |
 

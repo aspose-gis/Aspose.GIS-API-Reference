@@ -22,7 +22,7 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | codifica | System.Text.Encoding | r/w |  |
-| line_number | long | r |  |
+| numero_riga | long | r |  |
 | posizione | long | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
@@ -52,7 +52,7 @@ Inizializza una nuova istanza della classe MifTokenizer
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 ### Constructor: MifTokenizer(path) {#MifTokenizer_path_2}
 

@@ -34,7 +34,7 @@ Renderizza la mappa.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | map | [Map](/psd/python-net/aspose.gis.rendering/map) | Mappa da renderizzare. |
-| output_path | string | Percorso del file di output. |
+| percorso_output | string | Percorso del file di output. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
 

@@ -1,5 +1,5 @@
 ---
-title: "Ellipse Classe"
+title: "Classe Ellipse"
 type: docs
 weight: 260
 url: /it/python-net/aspose.gis.common/ellipse/
@@ -22,8 +22,8 @@ url: /it/python-net/aspose.gis.common/ellipse/
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | rotazione | double | r |  |
-| x_radius | double | r |  |
-| y_radius | double | r |  |
+| x_raggio | double | r |  |
+| y_raggio | double | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -47,8 +47,8 @@ Inizializza una nuova istanza della classe Ellipse
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| x_radius | double |  |
-| y_radius | double |  |
+| x_raggio | double |  |
+| y_raggio | double |  |
 | rotazione | double |  |
 
 ### Method: get_angle(coordinate) {#get_angle_coordinate_1}
@@ -88,7 +88,7 @@ Inizializza una nuova istanza della classe Ellipse
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| orario | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 

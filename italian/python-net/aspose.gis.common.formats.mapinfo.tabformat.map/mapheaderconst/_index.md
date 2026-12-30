@@ -1,5 +1,5 @@
 ---
-title: "Classe MapHeaderConst"
+title: "MapHeaderConst Classe"
 type: docs
 weight: 40
 url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheaderconst/

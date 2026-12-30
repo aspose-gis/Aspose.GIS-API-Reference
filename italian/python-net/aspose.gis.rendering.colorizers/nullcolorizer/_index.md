@@ -19,6 +19,6 @@ url: /it/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Ottiene un'istanza di <c>NullColorizer</c>. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Il [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui è applicato. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Il [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui viene applicato. |
 
 

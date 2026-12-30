@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbCurveSegment"
+title: "GdbCurveSegment Classe"
 type: docs
 weight: 50
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegment/

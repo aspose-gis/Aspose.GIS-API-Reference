@@ -1,5 +1,5 @@
 ---
-title: "CharsetResolver Class"
+title: "CharsetResolver Classe"
 type: docs
 weight: 130
 url: /it/python-net/aspose.gis.common/charsetresolver/

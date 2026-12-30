@@ -1,5 +1,5 @@
 ---
-title: "PainterPenOptions Classe"
+title: "Classe PainterPenOptions"
 type: docs
 weight: 90
 url: /it/python-net/aspose.gis.painting/painterpenoptions/
@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis.painting/painterpenoptions/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r/w |    |
-| colore | System.Drawing.Color | r/w |  |
+| color | System.Drawing.Color | r/w |  |
 | dash_offset | Nullable<double> | r/w |  |
 | dash_pattern | System.Collections.Generic.IEnumerable<double> | r/w |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r/w |    |

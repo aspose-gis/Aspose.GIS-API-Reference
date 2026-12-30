@@ -35,7 +35,7 @@ Inizializza una nuova istanza della classe MidReader
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 | separator | char |  |
 | codifica | System.Text.Encoding |  |
 

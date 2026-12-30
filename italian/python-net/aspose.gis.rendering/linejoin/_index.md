@@ -17,5 +17,5 @@ Determina come le linee vengono renderizzate alle intersezioni dei segmenti di l
 | **Nome membro** | **Descrizione** |
 | :- | :- |
 | BEVEL | Angolo diagonale. |
-| MITER | Angolo acuto. |
+| MITER | Angolo affilato. |
 | ROUND | Angolo arrotondato. |

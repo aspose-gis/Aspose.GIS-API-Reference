@@ -26,7 +26,7 @@ url: /it/python-net/aspose.gis.geotools/linegeneratoroptions/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [clone()](#clone__1) | Clona l'oggetto a un altro. |
+| [clone()](#clone__1) | Clona l'oggetto in un altro. |
 
 
 ### Constructor: LineGeneratorOptions() {#LineGeneratorOptions__1}
@@ -45,7 +45,7 @@ Crea un'istanza con i campi di inizializzazione predefiniti.
  clone() 
 ```
 
-Clona l'oggetto a un altro.
+Clona l'oggetto in un altro.
 
 **Returns**
 

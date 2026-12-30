@@ -20,7 +20,7 @@ url: /it/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unità da utilizzare in questo SRS. Il valore predefinito è [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| angular_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unità da utilizzare in questo SRS. L'impostazione predefinita è [Unit.degree](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
 | axises_order | [GeographicAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder) | r/w | Ordine degli assi. Il valore predefinito è [GeographicAxisesOrder.LONGITUDE_LATITUDE](/psd/python-net/aspose.gis.spatialreferencing/geographicaxisesorder/). |
 | datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | Datum del SRS geografico. Il valore predefinito è [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/). |
 | latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Asse che descrive la latitudine. Il valore predefinito è l'asse con direzione nord. |

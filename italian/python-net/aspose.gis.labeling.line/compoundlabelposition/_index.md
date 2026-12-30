@@ -1,5 +1,5 @@
 ---
-title: "CompoundLabelPosition Classe"
+title: "Classe CompoundLabelPosition"
 type: docs
 weight: 10
 url: /it/python-net/aspose.gis.labeling.line/compoundlabelposition/
@@ -24,7 +24,7 @@ url: /it/python-net/aspose.gis.labeling.line/compoundlabelposition/
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | costo | double | r |  |
-| parti | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
+| parts | System.Collections.Generic.IReadOnlyList<SymbolTetragon> | r |  |
 
 
 ### Constructor: CompoundLabelPosition(parts, cost) {#CompoundLabelPosition_parts_cost_1}
@@ -40,6 +40,6 @@ Inizializza una nuova istanza della classe CompoundLabelPosition
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| parti | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
+| parts | System.Collections.Generic.IReadOnlyList<SymbolTetragon> |  |
 | costo | double |  |
 

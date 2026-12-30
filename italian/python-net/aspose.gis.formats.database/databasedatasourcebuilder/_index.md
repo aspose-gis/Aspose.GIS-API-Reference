@@ -1,5 +1,5 @@
 ---
-title: "Classe DatabaseDataSourceBuilder"
+title: "DatabaseDataSourceBuilder Classe"
 type: docs
 weight: 10
 url: /it/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
@@ -20,7 +20,7 @@ url: /it/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [from_query(query)](#from_query_query_1) | Configurazione dell'origine dati per query di database personalizzate. |
+| [from_query(query)](#from_query_query_1) | Configurazione della fonte dati per query di database personalizzate. |
 
 
 ### Constructor: DatabaseDataSourceBuilder() {#DatabaseDataSourceBuilder__1}
@@ -39,7 +39,7 @@ Inizializza una nuova istanza della classe DatabaseDataSourceBuilder
  from_query(query) 
 ```
 
-Configurazione dell'origine dati per query di database personalizzate.
+Configurazione della fonte dati per query di database personalizzate.
 
 **Parameters:**
 

@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | file_offset | long | r |  |
-| line_number | int | r |  |
+| numero_riga | int | r |  |
 | line_position | int | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |

@@ -1,5 +1,5 @@
 ---
-title: "Brush Classe"
+title: "Classe Brush"
 type: docs
 weight: 10
 url: /it/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
@@ -21,9 +21,9 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| colore_sfondo | Nullable<Color> | r |  |
+| back_color | Nullable<Color> | r |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| motivo | int | r |  |
+| modello | int | r |  |
 
 
 ### Constructor: Brush() {#Brush__1}
@@ -48,7 +48,7 @@ Inizializza una nuova istanza della classe Brush
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| motivo | int |  |
+| modello | int |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| colore_sfondo | Nullable<Color> |  |
+| back_color | Nullable<Color> |  |
 

@@ -22,13 +22,13 @@ url: /it/python-net/aspose.gis.rendering/measurement/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Un'unità di misura. |
-| valore | double | r | Un numero che indica la lunghezza della misura. |
-| zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Una misura di lunghezza zero. |
+| value | double | r | Un numero che indica la lunghezza della misurazione. |
+| zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Una misurazione di lunghezza zero. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
 | [inches(value)](#inches_value_1) | Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in pollici. |
-| [map_units(value)](#map_units_value_2) | Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in unità di riferimento spaziale delle mappe. |
+| [map_units(value)](#map_units_value_2) | Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in unità di Riferimento Spaziale delle mappe. |
 | [meters_on_earth(value)](#meters_on_earth_value_3) | Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in metri sulla Terra. |
 | [millimeters(value)](#millimeters_value_4) | Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in millimetri. |
 | [pixels(value)](#pixels_value_5) | Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in pixel. |
@@ -57,7 +57,7 @@ Crea una nuova istanza.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Un numero che indica la lunghezza della misura. |
+| value | double | Un numero che indica la lunghezza della misurazione. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Un'unità di misura. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -73,7 +73,7 @@ Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Numero di pollici. |
+| value | double | Numero di pollici. |
 
 **Returns**
 
@@ -89,13 +89,13 @@ Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza
  map_units(value) 
 ```
 
-Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in unità di riferimento spaziale delle mappe.
+Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza in unità di Riferimento Spaziale delle mappe.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Numero di unità. |
+| value | double | Numero di unità. |
 
 **Returns**
 
@@ -117,7 +117,7 @@ Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Numero di metri. |
+| value | double | Numero di metri. |
 
 **Returns**
 
@@ -139,7 +139,7 @@ Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Numero di millimetri. |
+| value | double | Numero di millimetri. |
 
 **Returns**
 
@@ -161,7 +161,7 @@ Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Numero di pixel. |
+| value | double | Numero di pixel. |
 
 **Returns**
 
@@ -183,7 +183,7 @@ Restituisce una nuova istanza di <c>Measurement</c> che rappresenta la lunghezza
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Numero di punti. |
+| value | double | Numero di punti. |
 
 **Returns**
 

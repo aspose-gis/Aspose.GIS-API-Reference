@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbTableRowReader"
+title: "GdbTableRowReader Classe"
 type: docs
 weight: 160
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowreader/

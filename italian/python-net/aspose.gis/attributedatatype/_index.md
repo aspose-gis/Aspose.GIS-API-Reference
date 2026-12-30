@@ -16,12 +16,12 @@ Il tipo di dato di un attributo della feature.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| BOOLEAN | Valore Boolean (true/false). |
+| BOOLEAN | Valore Boolean (vero/falso). |
 | DATE | Valore data. |
 | DATE_TIME | Valore data e ora. |
 | DOUBLE | Numero reale a doppia precisione. |
-| GUID | Un identificatore globale unico (GUID). |
-| INTERO | Intero a 32 bit. |
+| GUID | Un identificatore univoco globale (GUID). |
+| INTEGER | Intero a 32 bit. |
 | LONG | Intero a 64 bit. |
-| STRINGA | Valore stringa. |
-| TEMPO | Valore temporale. |
+| STRING | Valore stringa. |
+| TEMPO | Valore del tempo. |

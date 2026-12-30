@@ -1,5 +1,5 @@
 ---
-title: "Classe Identifier"
+title: "Identifier Classe"
 type: docs
 weight: 110
 url: /it/python-net/aspose.gis.spatialreferencing/identifier/
@@ -26,7 +26,7 @@ url: /it/python-net/aspose.gis.spatialreferencing/identifier/
 | **Name** | **Descrizione** |
 | :- | :- |
 | [epsg(epsg_code)](#epsg_epsg_code_1) | Crea un nuovo Identifier che rappresenta l'identificatore EPSG con codice <paramref name="epsgCode" />. |
-| [get_epsg_code()](#get_epsg_code__2) | Se questo oggetto rappresenta un identificatore EPSG valido (ad es. - il nome dell'autorità è "EPSG" e l'identificatore unico dell'autorità è un intero) -<br/>            restituiscilo. Altrimenti - restituisci -1. |
+| [get_epsg_code()](#get_epsg_code__2) | Se questo oggetto rappresenta un identificatore EPSG valido (ad es. - il nome dell'autorità è "EPSG" e l'identificatore unico dell'autorità è un intero) -<br/> restituiscilo. Altrimenti - restituisci -1. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -64,7 +64,7 @@ Crea un nuovo Identifier che rappresenta l'identificatore EPSG con codice <param
 
 | Tipo | Descrizione |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Nuovo identificatore con [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) \"EPSG\" e [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name=\"epsgCode\" />.<br/> Se <paramref name=\"epsgCode\" /> è inferiore a 0 - restituisce <see langword=\"null\" />; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Nuovo identificatore con [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" e [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/> Se <paramref name="epsgCode" /> è minore di 0 - restituisce <see langword="null" />; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,7 +74,7 @@ Crea un nuovo Identifier che rappresenta l'identificatore EPSG con codice <param
  get_epsg_code() 
 ```
 
-Se questo oggetto rappresenta un identificatore EPSG valido (ad es. - il nome dell'autorità è "EPSG" e l'identificatore unico dell'autorità è un intero) -<br/>            restituiscilo. Altrimenti - restituisci -1.
+Se questo oggetto rappresenta un identificatore EPSG valido (ad es. - il nome dell'autorità è "EPSG" e l'identificatore unico dell'autorità è un intero) -<br/> restituiscilo. Altrimenti - restituisci -1.
 
 **Returns**
 

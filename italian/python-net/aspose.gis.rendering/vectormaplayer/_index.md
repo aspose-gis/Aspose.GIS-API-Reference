@@ -29,9 +29,9 @@ url: /it/python-net/aspose.gis.rendering/vectormaplayer/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | La sequenza di feature rappresentata da questo <c>VectorMapLayer</c>. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Specifica le opzioni di warp del livello della mappa. |
-| opacità | double | r/w | Opacità del livello. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Symbolizer da utilizzare per renderizzare le feature del livello. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Specifica le opzioni di warp del layer della mappa. |
+| opacity | double | r/w | Opacità del livello. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Symbolizer da utilizzare per renderizzare le feature del layer. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -69,7 +69,7 @@ Crea una nuova istanza con lo symbolizer predefinito.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Sequenza di feature. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il livello. Se <see langword="null" />, verrà usato lo symbolizer predefinito. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il layer. Se <see langword="null" />, verrà utilizzato lo symbolizer predefinito. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) {#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3}
 
@@ -85,9 +85,9 @@ Crea una nuova istanza con lo symbolizer predefinito.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Sequenza di feature. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il livello. Se <see langword="null" />, verrà usato lo symbolizer predefinito. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etichettatura da usare per etichettare le feature nel livello. Se <see langword="null" />, verrà utilizzato il [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predefinito. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Specifica un valore per un riferimento spaziale di origine (layer\\sequence) se mancante. Verrà usato null di default. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il layer. Se <see langword="null" />, verrà utilizzato lo symbolizer predefinito. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etichettatura da utilizzare per etichettare le feature nel layer. Se <see langword="null" />, verrà utilizzato il valore predefinito [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Specifica un valore per un riferimento spaziale di origine (layer\sequence) se mancante. Verrà utilizzato null predefinito. |
 
 ### Constructor: VectorMapLayer(layer, keep_open) {#VectorMapLayer_layer_keep_open_4}
 
@@ -102,8 +102,8 @@ Crea una nuova istanza con lo symbolizer predefinito.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Livello vettoriale. |
-| keep_open | bool | <see langword=\"true\" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword=\"false\" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Layer vettoriale. |
+| keep_open | bool | <see langword="true" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, keep_open) {#VectorMapLayer_layer_symbolizer_keep_open_5}
 
@@ -118,9 +118,9 @@ Crea una nuova istanza.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Livello vettoriale. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il livello. Se <see langword="null" />, verrà usato lo symbolizer predefinito. |
-| keep_open | bool | <see langword=\"true\" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword=\"false\" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Layer vettoriale. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il layer. Se <see langword="null" />, verrà utilizzato lo symbolizer predefinito. |
+| keep_open | bool | <see langword="true" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6}
 
@@ -135,11 +135,11 @@ Crea una nuova istanza.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Livello vettoriale. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il livello. Se <see langword="null" />, verrà usato lo symbolizer predefinito. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etichettatura da usare per etichettare le feature nel livello. Se <see langword="null" />, verrà utilizzato il [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predefinito. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Specifica un valore per un riferimento spaziale di origine (layer\\sequence) se mancante. Verrà usato null di default. |
-| keep_open | bool | <see langword=\"true\" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword=\"false\" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Layer vettoriale. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il layer. Se <see langword="null" />, verrà utilizzato lo symbolizer predefinito. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etichettatura da utilizzare per etichettare le feature nel layer. Se <see langword="null" />, verrà utilizzato il valore predefinito [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Specifica un valore per un riferimento spaziale di origine (layer\sequence) se mancante. Verrà utilizzato null predefinito. |
+| keep_open | bool | <see langword="true" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_keep_open_7}
 
@@ -154,10 +154,10 @@ Crea una nuova istanza.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Livello vettoriale. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il livello. Se <see langword="null" />, verrà usato lo symbolizer predefinito. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etichettatura da usare per etichettare le feature nel livello. Se <see langword="null" />, verrà utilizzato il [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) predefinito. |
-| keep_open | bool | <see langword=\"true\" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword=\"false\" />. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Layer vettoriale. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer da utilizzare per renderizzare il layer. Se <see langword="null" />, verrà utilizzato lo symbolizer predefinito. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Etichettatura da utilizzare per etichettare le feature nel layer. Se <see langword="null" />, verrà utilizzato il valore predefinito [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| keep_open | bool | <see langword="true" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword="false" />. |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_1}
 
@@ -172,7 +172,7 @@ Importa lo stile dal file Styled Layer Descriptor situato al percorso specificat
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso al file Styled Layer Descriptor. |
+| percorso | string | Percorso al file Styled Layer Descriptor. |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Opzioni di importazione. |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_2}
@@ -204,6 +204,6 @@ Importa lo stile dalla stringa Styled Layer Descriptor specificata.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| sld | string | Descrittore di livello stilizzato. |
+| sld | string | Styled Layer Descriptor. |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Opzioni di importazione. |
 

@@ -35,11 +35,11 @@ url: /it/python-net/aspose.gis/extent/
 | **Name** | **Descrizione** |
 | :- | :- |
 | [clone()](#clone__1) | Clona questa istanza. |
-| [contains(extent)](#contains_extent_2) | Determina se questa estensione contiene l'argomento. |
-| [contains(geometry)](#contains_geometry_3) | Determina se questa estensione contiene l'argomento. |
-| [contains(x, y)](#contains_x_y_4) | Determina se questa estensione contiene una coordinata definita dagli argomenti. |
-| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Restituisce una nuova estensione nel [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) specificato che contiene questa estensione. |
-| [grow(extent)](#grow_extent_6) | Espande questa estensione in modo che includa l'argomento. |
+| [contains(extent)](#contains_extent_2) | Determina se questo extent contiene l'argomento. |
+| [contains(geometry)](#contains_geometry_3) | Determina se questo extent contiene l'argomento. |
+| [contains(x, y)](#contains_x_y_4) | Determina se questo extent contiene una coordinata definita dagli argomenti. |
+| [get_transformed(target_srs)](#get_transformed_target_srs_5) | Restituisce un nuovo extent nel [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) specificato che contiene questo extent. |
+| [grow(extent)](#grow_extent_6) | Espande questo extent in modo che includa l'argomento. |
 | [grow(x, y)](#grow_x_y_7) | Espande questa estensione in modo che includa il punto specificato. |
 | [grow_x(value)](#grow_x_value_8) | Espande questa estensione lungo l'asse X in modo che includa il valore specificato. |
 | [grow_y(value)](#grow_y_value_9) | Espande questa estensione lungo l'asse Y in modo che includa il valore specificato. |
@@ -105,7 +105,7 @@ Clona questa istanza.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Clone di questa istanza. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Clona di questa istanza. |
 
 
 ### Method: contains(extent) {#contains_extent_2}
@@ -115,7 +115,7 @@ Clona questa istanza.
  contains(extent) 
 ```
 
-Determina se questa estensione contiene l'argomento.
+Determina se questo extent contiene l'argomento.
 
 **Parameters:**
 
@@ -137,13 +137,13 @@ Determina se questa estensione contiene l'argomento.
  contains(geometry) 
 ```
 
-Determina se questa estensione contiene l'argomento.
+Determina se questo extent contiene l'argomento.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Una geometria da testare per il contenimento. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Una geometria da testare per contenimento. |
 
 **Returns**
 
@@ -159,7 +159,7 @@ Determina se questa estensione contiene l'argomento.
  contains(x, y) 
 ```
 
-Determina se questa estensione contiene una coordinata definita dagli argomenti.
+Determina se questo extent contiene una coordinata definita dagli argomenti.
 
 **Parameters:**
 
@@ -172,7 +172,7 @@ Determina se questa estensione contiene una coordinata definita dagli argomenti.
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | Valore, che indica se la coordinata è all'interno del riquadro delimitante. |
+| bool | Valore, che indica se la coordinata è all'interno del riquadro di delimitazione. |
 
 
 ### Method: get_transformed(target_srs) {#get_transformed_target_srs_5}
@@ -182,13 +182,13 @@ Determina se questa estensione contiene una coordinata definita dagli argomenti.
  get_transformed(target_srs) 
 ```
 
-Restituisce una nuova estensione nel [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) specificato che contiene questa estensione.
+Restituisce un nuovo extent nel [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) specificato che contiene questo extent.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) in cui trasformare. |
+| target_srs | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) a cui trasformare. |
 
 **Returns**
 
@@ -204,7 +204,7 @@ Restituisce una nuova estensione nel [SpatialReferenceSystem](/psd/python-net/as
  grow(extent) 
 ```
 
-Espande questa estensione in modo che includa l'argomento.
+Espande questo extent in modo che includa l'argomento.
 
 **Parameters:**
 
@@ -241,7 +241,7 @@ Espande questa estensione lungo l'asse X in modo che includa il valore specifica
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Valore da includere. |
+| value | double | Valore da includere. |
 
 ### Method: grow_y(value) {#grow_y_value_9}
 
@@ -256,7 +256,7 @@ Espande questa estensione lungo l'asse Y in modo che includa il valore specifica
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double | Valore da includere. |
+| value | double | Valore da includere. |
 
 ### Method: intersects(extent) {#intersects_extent_10}
 
@@ -293,7 +293,7 @@ Determina se questa estensione interseca l'argomento.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Una geometria da testare per l'intersezione |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Una geometria per testare l'intersezione |
 
 **Returns**
 

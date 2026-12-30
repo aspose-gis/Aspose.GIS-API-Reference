@@ -22,7 +22,7 @@ url: /it/python-net/aspose.gis.common/localfilepath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| posizione | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
@@ -49,7 +49,7 @@ Inizializza una nuova istanza della classe LocalFilePath
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 ### Method: combine(filename) {#combine_filename_1}
 
@@ -102,7 +102,7 @@ Inizializza una nuova istanza della classe LocalFilePath
 
 | Tipo | Descrizione |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
 
 
 ### Method: open(access) {#open_access_4}

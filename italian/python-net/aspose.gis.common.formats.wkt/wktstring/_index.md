@@ -1,5 +1,5 @@
 ---
-title: "Classe WktString"
+title: "WktString Classe"
 type: docs
 weight: 50
 url: /it/python-net/aspose.gis.common.formats.wkt/wktstring/
@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.common.formats.wkt/wktstring/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| valore | string | r |  |
+| value | string | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -45,7 +45,7 @@ Inizializza una nuova istanza della classe WktString
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | string |  |
+| value | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

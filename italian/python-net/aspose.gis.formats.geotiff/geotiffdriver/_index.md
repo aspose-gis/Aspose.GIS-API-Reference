@@ -18,7 +18,7 @@ url: /it/python-net/aspose.gis.formats.geotiff/geotiffdriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | Restituisce un valore che indica se questo driver può aprire i layer raster. |
+| can_open_layers | bool | r | Restituisce un valore che indica se questo driver può aprire layer raster. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -43,7 +43,7 @@ Apre il layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 
 **Returns**
 
@@ -110,7 +110,7 @@ Apre il layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [GeoTiffOptions](/psd/python-net/aspose.gis.formats.geotiff/geotiffoptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -156,7 +156,7 @@ Apre il layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Opzioni specifiche del driver. |
 
 **Returns**

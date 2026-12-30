@@ -16,5 +16,5 @@ Determina l'ordine di rendering.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| BY_FEATURES | Render la feature con tutti i simbolizzatori, poi procedi alla feature successiva. |
-| BY_LAYERS | Render tutte le feature con un simbolizzatore, poi procedi con il disegno delle feature al simbolizzatore successivo. |
+| BY_FEATURES | Renderizza la feature con tutti i simbolizzatori, poi procedi alla feature successiva. |
+| BY_LAYERS | Renderizza tutte le feature con un simbolizzatore, poi procedi con il disegno delle feature al simbolizzatore successivo. |

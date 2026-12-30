@@ -1,5 +1,5 @@
 ---
-title: "GeometryDimension Enumerazione"
+title: "Enumerazione GeometryDimension"
 type: docs
 weight: 330
 url: /it/python-net/aspose.gis.geometries/geometrydimension/
@@ -16,6 +16,6 @@ Dimensione topologica di una [Geometry](/psd/python-net/aspose.gis.geometries/ge
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| LINE | 1-dimensionale (una linea). |
-| POINT | 0-dimensionale (un punto). |
+| LINEA | 1-dimensionale (una linea). |
+| PUNTO | 0-dimensionale (un punto). |
 | SUPERFICIE | 2-dimensionale (una superficie). |

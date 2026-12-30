@@ -1,5 +1,5 @@
 ---
-title: "Classe MapReader"
+title: "MapReader Classe"
 type: docs
 weight: 60
 url: /it/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
@@ -40,7 +40,7 @@ Inizializza una nuova istanza della classe MapReader
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 | codifica | System.Text.Encoding |  |
 
 ### Constructor: MapReader(path, encoding) {#MapReader_path_encoding_2}

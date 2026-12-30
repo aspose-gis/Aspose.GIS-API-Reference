@@ -1,5 +1,5 @@
 ---
-title: "Classe GeoPackageDriver"
+title: "GeoPackageDriver Classe"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.formats.geopackage/geopackagedriver/
@@ -41,8 +41,8 @@ url: /it/python-net/aspose.gis.formats.geopackage/geopackagedriver/
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_10) | Crea il livello e lo apre per l'aggiunta. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_11) | Crea il livello e lo apre per l'aggiunta. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_12) | Crea il livello e lo apre per l'aggiunta. |
-| [edit_layer(path, options)](#edit_layer_path_options_13) | Apre un layer per la modifica. |
-| [edit_layer(path, options)](#edit_layer_path_options_14) | Apre un layer per la modifica. |
+| [edit_layer(path, options)](#edit_layer_path_options_13) | Apre un livello per la modifica. |
+| [edit_layer(path, options)](#edit_layer_path_options_14) | Apre un livello per la modifica. |
 | [open_dataset(path)](#open_dataset_path_15) | Apre il dataset. |
 | [open_dataset(path)](#open_dataset_path_16) | Apre il dataset. |
 | [open_dataset(path, options)](#open_dataset_path_options_17) | Apre il dataset. |
@@ -77,7 +77,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 
 **Returns**
 
@@ -99,7 +99,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 
 **Returns**
 
@@ -121,7 +121,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -144,7 +144,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -167,7 +167,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 
 **Returns**
 
@@ -211,7 +211,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -281,7 +281,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale. |
 
@@ -305,7 +305,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale. |
 
 **Returns**
@@ -345,13 +345,13 @@ Crea il livello e lo apre per l'aggiunta.
  edit_layer(path, options) 
 ```
 
-Apre un layer per la modifica.
+Apre un livello per la modifica.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -368,7 +368,7 @@ Apre un layer per la modifica.
  edit_layer(path, options) 
 ```
 
-Apre un layer per la modifica.
+Apre un livello per la modifica.
 
 **Parameters:**
 
@@ -397,7 +397,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 
 **Returns**
 
@@ -419,7 +419,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 
 **Returns**
 
@@ -441,7 +441,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -464,7 +464,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -487,7 +487,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**
@@ -510,7 +510,7 @@ Apre il layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 
 **Returns**
 
@@ -577,7 +577,7 @@ Apre il layer per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
 **Returns**

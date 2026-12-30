@@ -18,15 +18,15 @@ url: /it/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 ## **Constructors**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | Inizializza una nuova istanza della classe [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) |
+| [MultiBandColor()](#MultiBandColor__1) | Inizializza una nuova istanza della classe [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente alfa del nostro raster. |
-| blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente blu del nostro raster. |
-| green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente verde del nostro raster. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Il [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui è applicato. |
-| red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente rosso del nostro raster. |
+| alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente alfa per il nostro raster. |
+| blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente blu per il nostro raster. |
+| green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente verde per il nostro raster. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Il [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui viene applicato. |
+| red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Specifica il componente rosso per il nostro raster. |
 
 
 ### Constructor: MultiBandColor() {#MultiBandColor__1}
@@ -36,5 +36,5 @@ url: /it/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-Inizializza una nuova istanza della classe [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/)
+Inizializza una nuova istanza della classe [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/).
 

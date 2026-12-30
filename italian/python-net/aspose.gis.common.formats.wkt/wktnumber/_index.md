@@ -1,5 +1,5 @@
 ---
-title: "Classe WktNumber"
+title: "WktNumber Classe"
 type: docs
 weight: 40
 url: /it/python-net/aspose.gis.common.formats.wkt/wktnumber/
@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.common.formats.wkt/wktnumber/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| valore | double | r |  |
+| value | double | r |  |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -45,7 +45,7 @@ Inizializza una nuova istanza della classe WktNumber
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double |  |
+| value | double |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

@@ -1,5 +1,5 @@
 ---
-title: "Classe GeneratorTilesRenderOptions"
+title: "GeneratorTilesRenderOptions Classe"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.geotools/generatortilesrenderoptions/

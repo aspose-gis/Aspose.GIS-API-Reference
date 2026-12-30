@@ -16,7 +16,7 @@ Un tipo di forma del marcatore.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| CIRCLE | Forma circolare. |
+| CIRCLE | Forma a cerchio. |
 | CROSS | Forma a croce. |
 | SQUARE | Forma quadrata. |
 | STAR | Forma a stella. |

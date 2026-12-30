@@ -1,5 +1,5 @@
 ---
-title: "RasterLayer Classe"
+title: "Classe RasterLayer"
 type: docs
 weight: 70
 url: /it/python-net/aspose.gis.raster/rasterlayer/
@@ -16,28 +16,28 @@ url: /it/python-net/aspose.gis.raster/rasterlayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| band_count | int | r | Ottiene il numero di bande nel livello raster. |
+| band_count | int | r | Ottiene il numero di bande nel layer raster. |
 | bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Ottiene i limiti del raster. |
 | cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Ottiene la dimensione della cella o del pixel del raster. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Ottiene il [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) che ha istanziato questo layer. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Ottiene il [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) che ha istanziato questo livello. |
 | altezza | int | r | Ottiene l'altezza del raster in pixel. È anche conosciuta come conteggio delle righe. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Ottiene i valori che rappresentano lo sfondo o 'no data' del raster. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Ottiene un sistema di riferimento spaziale del raster.<br/>            Può essere <see langword="null" /> se è sconosciuto. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Ottiene i valori che rappresentano lo sfondo o 'nessun dato' del raster. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Ottiene un sistema di riferimento spaziale del raster.<br/>            Può essere <see langword=\"null\" /> se è sconosciuto. |
 | upper_left_x | double | r | Ottiene la coordinata x dell'angolo superiore sinistro del raster. |
 | upper_left_y | double | r | Ottiene la coordinata y dell'angolo superiore sinistro del raster. |
 | width | int | r | Ottiene la larghezza del raster in pixel. È anche conosciuta come conteggio delle colonne. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | Ritaglia il layer raster usando una forma geometrica (e una maschera di banda). |
-| [crop(masks)](#crop_masks_2) | Ritaglia il layer raster usando una maschera di banda). |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | Ritaglia il livello raster usando una forma geometrica (e una maschera di banda). |
+| [crop(masks)](#crop_masks_2) | Ritaglia il livello raster usando una maschera di banda). |
 | [get_band(index)](#get_band_index_3) | Ottiene una banda tramite l'indice specificato. |
-| [get_extent()](#get_extent__4) | Calcola l'estensione spaziale di questo layer. |
+| [get_extent()](#get_extent__4) | Calcola l'estensione spaziale di questo livello. |
 | [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Converte la colonna e la riga specificate nella coordinata spaziale. |
 | [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Calcola le statistiche riepilogative composte da conteggio, somma, media, minimo, massimo. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Legge i valori nella cella specificata. |
 | [get_values_dump(rect)](#get_values_dump_rect_8) | Legge i valori nel blocco specificato come un array monodimensionale. |
-| [warp(options)](#warp_options_9) | Deforma il layer raster verso un altro. |
+| [warp(options)](#warp_options_9) | Deforma il livello raster verso un altro. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -47,20 +47,20 @@ url: /it/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-Ritaglia il layer raster usando una forma geometrica (e una maschera di banda).
+Ritaglia il livello raster usando una forma geometrica (e una maschera di banda).
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometria rappresenta la forma. |
-| maschere | double | Maschera per livello di ritaglio |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometria rappresenta la forma geometrica. |
+| maschere | double | Maschera per il livello di ritaglio |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Il livello raster ritagliato. Se non vengono trovate intersezioni restituisce <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Il livello raster ritagliato. Se non vengono trovate intersezioni restituisce <see langword=\"null\" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -70,19 +70,19 @@ Ritaglia il layer raster usando una forma geometrica (e una maschera di banda).
  crop(masks) 
 ```
 
-Ritaglia il layer raster usando una maschera di banda).
+Ritaglia il livello raster usando una maschera di banda).
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| maschere | double | Maschera per livello di ritaglio |
+| maschere | double | Maschera per il livello di ritaglio |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Il livello raster ritagliato. Se non vengono trovate intersezioni restituisce <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Il livello raster ritagliato. Se non vengono trovate intersezioni restituisce <see langword=\"null\" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -98,7 +98,7 @@ Ottiene una banda tramite l'indice specificato.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | I numeri di banda iniziano da 0 e la banda è assunta essere 0 se non specificata. |
+| index | int | I numeri delle bande iniziano da 0 e la banda è assunta essere 0 se non specificata. |
 
 **Returns**
 
@@ -114,7 +114,7 @@ Ottiene una banda tramite l'indice specificato.
  get_extent() 
 ```
 
-Calcola l'estensione spaziale di questo layer.
+Calcola l'estensione spaziale di questo livello.
 
 **Returns**
 
@@ -143,7 +143,7 @@ Converte la colonna e la riga specificate nella coordinata spaziale.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Restituisce la coordinata x dell'angolo superiore sinistro dato una colonna e una riga. |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | Restituisce la coordinata x dell'angolo in alto a sinistra dato una colonna e una riga. |
 
 
 ### Method: get_statistics(band_index, exclude_nodata_value) {#get_statistics_band_index_exclude_nodata_value_6}
@@ -221,7 +221,7 @@ Legge i valori nel blocco specificato come un array monodimensionale.
  warp(options) 
 ```
 
-Deforma il layer raster verso un altro.
+Deforma il livello raster verso un altro.
 
 **Parameters:**
 

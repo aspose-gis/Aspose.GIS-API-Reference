@@ -1,5 +1,5 @@
 ---
-title: "Classe BoundingRectangle"
+title: "BoundingRectangle Classe"
 type: docs
 weight: 100
 url: /it/python-net/aspose.gis.common/boundingrectangle/

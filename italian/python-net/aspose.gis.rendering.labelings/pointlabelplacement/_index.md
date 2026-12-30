@@ -71,6 +71,6 @@ Clona questa istanza.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Una copia di questa istanza. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Un clone di questa istanza. |
 
 

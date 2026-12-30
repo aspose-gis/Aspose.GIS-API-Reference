@@ -1,5 +1,5 @@
 ---
-title: "Rectangle Classe"
+title: "Classe Rectangle"
 type: docs
 weight: 810
 url: /it/python-net/aspose.gis.common/rectangle/

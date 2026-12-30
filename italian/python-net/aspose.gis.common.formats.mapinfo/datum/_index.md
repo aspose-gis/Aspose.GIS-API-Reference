@@ -27,7 +27,7 @@ url: /it/python-net/aspose.gis.common.formats.mapinfo/datum/
 | rotation_x | double | r/w |  |
 | rotation_y | double | r/w |  |
 | rotation_z | double | r/w |  |
-| scala | double | r/w |  |
+| scale | double | r/w |  |
 | shift_x | double | r/w |  |
 | shift_y | double | r/w |  |
 | shift_z | double | r/w |  |

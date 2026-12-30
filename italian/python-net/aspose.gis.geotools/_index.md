@@ -24,4 +24,4 @@ url: /it/python-net/aspose.gis.geotools/
 ## **Enumerations**
 | **Enumerazione** | **Descrizione** |
 | :- | :- |
-| [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces/) | Descrive le posizioni degli oggetti utilizzate dal [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/). |
+| [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces/) | Descrive i luoghi degli oggetti utilizzati dal [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/). |

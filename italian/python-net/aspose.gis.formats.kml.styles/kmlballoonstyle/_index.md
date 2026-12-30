@@ -1,5 +1,5 @@
 ---
-title: "KmlBalloonStyle Classe"
+title: "Classe KmlBalloonStyle"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
@@ -22,7 +22,7 @@ url: /it/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito è . |
 | display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Controlla se il balloon è visualizzato o nascosto. Il valore predefinito è [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | r/w | Specifica il testo visualizzato nel balloon. Il valore predefinito è <see langword="null" />. |
+| text | string | r/w | Specifica il testo visualizzato nel balloon. Il valore predefinito è <see langword=\"null\" />. |
 | text_color | System.Drawing.Color | r/w | Specifica il colore di primo piano del testo. Il valore predefinito è . |
 
 

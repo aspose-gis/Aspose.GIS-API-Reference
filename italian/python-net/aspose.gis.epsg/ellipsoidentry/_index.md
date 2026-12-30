@@ -1,5 +1,5 @@
 ---
-title: "EllipsoidEntry Classe"
+title: "Classe EllipsoidEntry"
 type: docs
 weight: 20
 url: /it/python-net/aspose.gis.epsg/ellipsoidentry/

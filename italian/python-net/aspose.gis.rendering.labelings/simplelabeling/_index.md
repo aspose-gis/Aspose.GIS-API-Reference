@@ -28,13 +28,13 @@ url: /it/python-net/aspose.gis.rendering.labelings/simplelabeling/
 | font_family | string | r/w | Famiglia di caratteri da utilizzare per renderizzare il testo. Il valore predefinito dipende dal sistema. |
 | font_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Dimensione del testo. |
 | font_style | [FontStyle](/psd/python-net/aspose.gis.rendering.labelings/fontstyle) | r/w | Stile da applicare al testo. |
-| halo_color | System.Drawing.Color | r/w | Colore dell'alone (tratto) attorno al testo. |
-| halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Dimensione dell'alone (tratto) attorno al testo. |
-| label_attribute | string | r/w | Nome dell'attributo da utilizzare come origine delle etichette. Ignorato se [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) è impostato.<br/>            O [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) o [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) devono essere impostati prima del rendering;<br/>            Altrimenti viene sollevata InvalidOperationException. |
-| multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Specifica il comportamento di rendering per geometrie multipart. L'impostazione predefinita è [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Ottiene un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Il posizionamento delle etichette specifica come le etichette sono collocate rispetto alle geometrie della feature. |
-| priorità | int | r/w | Indica la priorità di questa etichetta nel caso si sovrapponga a un'altra etichetta. L'etichetta con priorità più bassa non viene renderizzata.<br/>            Il valore predefinito è 1000. |
+| halo_color | System.Drawing.Color | r/w | Colore dell'aureola (contorno) intorno al testo. |
+| halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Dimensione dell'aureola (contorno) intorno al testo. |
+| label_attribute | string | r/w | Nome dell'attributo da utilizzare come origine delle etichette. Ignorato se [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) è impostato.<br/> O [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) o [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) devono essere impostati prima del rendering;<br/> Altrimenti viene sollevata InvalidOperationException. |
+| multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Specifica il comportamento di rendering per geometrie multipart. Il valore predefinito è [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Restituisce un'istanza di [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Il posizionamento delle etichette specifica come le etichette sono collocate rispetto alle geometrie delle feature. |
+| priority | int | r/w | Indica la priorità di questa etichetta nel caso si sovrapponga a un'altra etichetta. L'etichetta con priorità più bassa non viene renderizzata.<br/> Il valore predefinito è 1000. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -63,7 +63,7 @@ Inizializza una nuova istanza della classe [SimpleLabeling](/psd/python-net/aspo
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| label_attribute | string | Nome dell'attributo da utilizzare come fonte delle etichette. |
+| label_attribute | string | Nome attributo da utilizzare come origine delle etichette. |
 
 ### Constructor: SimpleLabeling(other) {#SimpleLabeling_other_3}
 
@@ -93,6 +93,6 @@ Clona questa istanza.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Una copia di questa istanza. |
+| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Un clone di questa istanza. |
 
 

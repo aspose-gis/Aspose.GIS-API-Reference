@@ -5,7 +5,7 @@ weight: 350
 url: /it/python-net/aspose.gis.geometries/wkbvariant/
 ---
 
-La variante di Well-Known Binary
+La variante del Well-Known Binary
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 

@@ -20,67 +20,67 @@ url: /it/python-net/aspose.gis.formats.kml/kmllayer/
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Ottiene la collezione di attributi personalizzati per le feature in questo [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 | conteggio | int | r | Ottiene il numero di feature in questo layer. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Ottiene il [KmlLayer.driver](/psd/python-net/aspose.gis.formats.kml/kmllayer/) che ha istanziato questo livello. |
-| features | [Feature[]](/psd/python-net/aspose.gis/feature) | r | Ottiene l'elenco delle feature. |
-| geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | Restituisce il tipo di geometria per il layer. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Ottiene il [KmlLayer.driver](/psd/python-net/aspose.gis.formats.kml/kmllayer/) che ha istanziato questo layer. |
+| features | [Feature[]](/psd/python-net/aspose.gis/feature) | r | Ottiene le funzionalità dell'elenco. |
+| geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | Ottiene il tipo di geometria per il layer. |
 | ground_overlay_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlGroundOverlayInfo> | r | Elenco di KmlGroundOverlayInfo dai nodi GroundOverlay |
 | network_link_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlNetworkLinkInfo> | r | Elenco di KmlNetworkLinkInfo dai nodi NetworkLink |
 | region_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlRegionInfo> | r | Elenco di KmlRegionInfo dai nodi Region |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Ottieni il sistema di riferimento spaziale di questo livello. Per KML è sempre WGS84. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Ottieni il sistema di riferimento spaziale di questo layer. Per KML è sempre WGS84. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [add(feature)](#add_feature_1) | Aggiunge una nuova feature al layer, se supportato dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) del [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
-| [add(feature, style)](#add_feature_style_2) | Aggiunge una nuova feature con lo stile specificato al layer, se supportato dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) del [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
+| [add(feature)](#add_feature_1) | Aggiunge una nuova feature al layer, se supportata dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
+| [add(feature, style)](#add_feature_style_2) | Aggiunge una nuova feature con lo stile specificato al layer, se supportata dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
 | [as_in_memory()](#as_in_memory__3) | Crea un clone di layer nel formato InMemory. |
-| [construct_feature()](#construct_feature__4) | Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti alla collezione di attributi di questo layer.<br/>            Quando hai terminato di impostare i dati per la feature, usa [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) per aggiungere la feature al layer. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Converti un layer in un formato diverso. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Converti un layer in un formato diverso. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Converti un layer in un formato diverso. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Converti un layer in un formato diverso. |
+| [construct_feature()](#construct_feature__4) | Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti alla collezione di attributi di questo layer.<br/>            Quando hai finito di impostare i dati per la feature, usa [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) per aggiungere la feature al layer. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Converti un livello in un formato diverso. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Converti un livello in un formato diverso. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Converti un livello in un formato diverso. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Converti un livello in un formato diverso. |
 | [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | Copia gli attributi di un altro [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) in questo. |
 | [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | Copia gli attributi di un altro [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) in questo. |
-| [create(path, driver)](#create_path_driver_11) | Crea il layer e lo apre per aggiungere nuove feature. |
-| [create(path, driver)](#create_path_driver_12) | Crea il layer e lo apre per aggiungere nuove feature. |
-| [create(path, driver, options)](#create_path_driver_options_13) | Crea il layer e lo apre per aggiungere nuove feature. |
-| [create(path, driver, options)](#create_path_driver_options_14) | Crea il layer e lo apre per aggiungere nuove feature. |
+| [create(path, driver)](#create_path_driver_11) | Crea il livello e lo apre per aggiungere nuove feature. |
+| [create(path, driver)](#create_path_driver_12) | Crea il livello e lo apre per aggiungere nuove feature. |
+| [create(path, driver, options)](#create_path_driver_options_13) | Crea il livello e lo apre per aggiungere nuove feature. |
+| [create(path, driver, options)](#create_path_driver_options_14) | Crea il livello e lo apre per aggiungere nuove feature. |
 | [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_15) | Crea il livello e lo apre per l'aggiunta. |
 | [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_16) | Crea il livello e lo apre per l'aggiunta. |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | Crea il livello e lo apre per l'aggiunta. |
 | [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_18) | Crea il livello e lo apre per l'aggiunta. |
-| [get_extent()](#get_extent__19) | Restituisce l'estensione spaziale di questo layer. |
-| [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | Interseca un layer con il layer corrente tramite geometria. |
-| [join(layer, options)](#join_layer_options_21) | Unisce un layer al layer corrente. |
-| [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | Unisce un layer al layer corrente tramite geometria. |
-| [nearest_to(point)](#nearest_to_point_23) | Restituisce la feature più vicina al punto fornito. |
-| [nearest_to(x, y)](#nearest_to_x_y_24) | Restituisce la feature più vicina alla coordinata fornita. |
-| [open(path, driver)](#open_path_driver_25) | Apri il layer in lettura. |
-| [open(path, driver)](#open_path_driver_26) | Apri il layer in lettura. |
-| [open(path, driver, options)](#open_path_driver_options_27) | Apri il layer in lettura. |
-| [open(path, driver, options)](#open_path_driver_options_28) | Apri il layer in lettura. |
-| [remove_at(index)](#remove_at_index_29) | Rimuove la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato. |
-| [replace_at(index, feature)](#replace_at_index_feature_30) | Sostituisce la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_31) | Salva la sequenza di feature nel layer. |
-| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_32) | Salva la sequenza di feature nel layer. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_33) | Salva la sequenza di feature nel layer. |
-| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_34) | Salva la sequenza di feature nel layer. |
+| [get_extent()](#get_extent__19) | Ottiene l'estensione spaziale di questo livello. |
+| [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | Interseca un livello con il livello corrente mediante geometria. |
+| [join(layer, options)](#join_layer_options_21) | Unisce un livello al livello corrente. |
+| [join_by_geometry(layer, options)](#join_by_geometry_layer_options_22) | Unisce un livello al livello corrente mediante geometria. |
+| [nearest_to(point)](#nearest_to_point_23) | Ottiene la feature più vicina al punto fornito. |
+| [nearest_to(x, y)](#nearest_to_x_y_24) | Ottiene la feature più vicina alla coordinata fornita. |
+| [open(path, driver)](#open_path_driver_25) | Apri il livello in lettura. |
+| [open(path, driver)](#open_path_driver_26) | Apri il livello in lettura. |
+| [open(path, driver, options)](#open_path_driver_options_27) | Apri il livello in lettura. |
+| [open(path, driver, options)](#open_path_driver_options_28) | Apri il livello in lettura. |
+| [remove_at(index)](#remove_at_index_29) | Rimuovi la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato. |
+| [replace_at(index, feature)](#replace_at_index_feature_30) | Sostituisci la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_31) | Salva la sequenza di feature nel livello. |
+| [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_32) | Salva la sequenza di feature nel livello. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_33) | Salva la sequenza di feature nel livello. |
+| [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_34) | Salva la sequenza di feature nel livello. |
 | [split_to()](#split_to__35) | Dividi le feature per tipo di geometria. |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice. |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice. |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice. |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice. |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice. |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice. |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice. |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice. |
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | Seleziona le feature con valore dell'attributo uguale al valore fornito. |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | Seleziona le feature con valore dell'attributo maggiore del valore fornito. |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | Seleziona le feature con valore dell'attributo maggiore o uguale al valore fornito. |
 | [where_intersects(extent)](#where_intersects_extent_43) | Filtra le feature in base all'estensione. |
 | [where_intersects(geometry)](#where_intersects_geometry_44) | Filtra le feature in base alla geometria fornita. |
 | [where_intersects(sequence)](#where_intersects_sequence_45) | Filtra le feature in base all'unione di tutte le geometrie nella sequenza di altre feature. |
-| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_46) | Seleziona le feature il cui valore dell'attributo non è uguale al valore fornito. |
-| [where_not_null(attribute_name)](#where_not_null_attribute_name_47) | Seleziona le feature il cui attributo non è uguale a null. |
-| [where_null(attribute_name)](#where_null_attribute_name_48) | Seleziona le feature il cui attributo è uguale a null. |
-| [where_set(attribute_name)](#where_set_attribute_name_49) | Seleziona le feature con attributo impostato. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Seleziona le feature il cui valore dell'attributo è inferiore al valore fornito. |
-| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Seleziona le feature il cui valore dell'attributo è inferiore o uguale al valore fornito. |
+| [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_46) | Seleziona le feature con valore dell'attributo diverso dal valore fornito. |
+| [where_not_null(attribute_name)](#where_not_null_attribute_name_47) | Seleziona le feature con attributo diverso da null. |
+| [where_null(attribute_name)](#where_null_attribute_name_48) | Seleziona le feature con attributo uguale a null. |
+| [where_set(attribute_name)](#where_set_attribute_name_49) | Seleziona le feature con l'attributo impostato. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Seleziona le feature con valore dell'attributo inferiore al valore fornito. |
+| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Seleziona le feature con valore dell'attributo inferiore o uguale al valore fornito. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_52) | Seleziona le feature dove l'attributo specificato non è impostato. |
 
 
@@ -91,7 +91,7 @@ url: /it/python-net/aspose.gis.formats.kml/kmllayer/
  add(feature) 
 ```
 
-Aggiunge una nuova feature al layer, se supportato dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) del [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
+Aggiunge una nuova feature al layer, se supportata dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
 
 **Parameters:**
 
@@ -106,14 +106,14 @@ Aggiunge una nuova feature al layer, se supportato dal [VectorLayer](/psd/python
  add(feature, style) 
 ```
 
-Aggiunge una nuova feature con lo stile specificato al layer, se supportato dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) del [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
+Aggiunge una nuova feature con lo stile specificato al layer, se supportata dal [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | La feature da aggiungere. |
-| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | Lo stile della feature. Usa <see langword="null" /> per indicare uno stile mancante. |
+| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | Lo stile della feature. Usa <see langword="null" /> per indicare lo stile mancante. |
 
 ### Method: as_in_memory() {#as_in_memory__3}
 
@@ -138,7 +138,7 @@ Crea un clone di layer nel formato InMemory.
  construct_feature() 
 ```
 
-Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti alla collezione di attributi di questo layer.<br/>            Quando hai terminato di impostare i dati per la feature, usa [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) per aggiungere la feature al layer.
+Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti alla collezione di attributi di questo layer.<br/>            Quando hai finito di impostare i dati per la feature, usa [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) per aggiungere la feature al layer.
 
 **Returns**
 
@@ -154,7 +154,7 @@ Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti a
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Converti un layer in un formato diverso.
+Converti un livello in un formato diverso.
 
 **Parameters:**
 
@@ -172,7 +172,7 @@ Converti un layer in un formato diverso.
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Converti un layer in un formato diverso.
+Converti un livello in un formato diverso.
 
 **Parameters:**
 
@@ -190,7 +190,7 @@ Converti un layer in un formato diverso.
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Converti un layer in un formato diverso.
+Converti un livello in un formato diverso.
 
 **Parameters:**
 
@@ -209,7 +209,7 @@ Converti un layer in un formato diverso.
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Converti un layer in un formato diverso.
+Converti un livello in un formato diverso.
 
 **Parameters:**
 
@@ -250,7 +250,7 @@ Copia gli attributi di un altro [VectorLayer](/psd/python-net/aspose.gis/vectorl
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | La sequenza di feature da cui copiare gli attributi. |
-| converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | Un'istanza personalizzata di [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter/) che elaborerà gli attributi uno per uno. |
+| converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | Un'istanza di [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter/) personalizzata che elaborerà gli attributi uno per uno. |
 
 ### Method: create(path, driver)  [static] {#create_path_driver_11}
 
@@ -259,20 +259,20 @@ Copia gli attributi di un altro [VectorLayer](/psd/python-net/aspose.gis/vectorl
  create(path, driver) 
 ```
 
-Crea il layer e lo apre per aggiungere nuove feature.
+Crea il livello e lo apre per aggiungere nuove feature.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer a sola scrittura. |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_12}
@@ -282,7 +282,7 @@ Crea il layer e lo apre per aggiungere nuove feature.
  create(path, driver) 
 ```
 
-Crea il layer e lo apre per aggiungere nuove feature.
+Crea il livello e lo apre per aggiungere nuove feature.
 
 **Parameters:**
 
@@ -295,7 +295,7 @@ Crea il layer e lo apre per aggiungere nuove feature.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer a sola scrittura. |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_13}
@@ -305,13 +305,13 @@ Crea il layer e lo apre per aggiungere nuove feature.
  create(path, driver, options) 
 ```
 
-Crea il layer e lo apre per aggiungere nuove feature.
+Crea il livello e lo apre per aggiungere nuove feature.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
@@ -319,7 +319,7 @@ Crea il layer e lo apre per aggiungere nuove feature.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer a sola scrittura. |
 
 
 ### Method: create(path, driver, options)  [static] {#create_path_driver_options_14}
@@ -329,7 +329,7 @@ Crea il layer e lo apre per aggiungere nuove feature.
  create(path, driver, options) 
 ```
 
-Crea il layer e lo apre per aggiungere nuove feature.
+Crea il livello e lo apre per aggiungere nuove feature.
 
 **Parameters:**
 
@@ -343,7 +343,7 @@ Crea il layer e lo apre per aggiungere nuove feature.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer a sola scrittura. |
 
 
 ### Method: create(path, driver, options, spatial_reference_system)  [static] {#create_path_driver_options_spatial_reference_system_15}
@@ -359,7 +359,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale. |
@@ -409,7 +409,7 @@ Crea il livello e lo apre per l'aggiunta.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale. |
 
@@ -451,7 +451,7 @@ Crea il livello e lo apre per l'aggiunta.
  get_extent() 
 ```
 
-Restituisce l'estensione spaziale di questo layer.
+Ottiene l'estensione spaziale di questo livello.
 
 **Returns**
 
@@ -467,19 +467,19 @@ Restituisce l'estensione spaziale di questo layer.
  intersection_by_geometry(layer) 
 ```
 
-Interseca un layer con il layer corrente tramite geometria.
+Interseca un livello con il livello corrente mediante geometria.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello da intersecare. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer da intersecare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un nuovo livello come risultato dell'intersezione di due livelli. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un nuovo layer come risultato dell'intersezione di due layer. |
 
 
 ### Method: join(layer, options) {#join_layer_options_21}
@@ -489,20 +489,20 @@ Interseca un layer con il layer corrente tramite geometria.
  join(layer, options) 
 ```
 
-Unisce un layer al layer corrente.
+Unisce un livello al livello corrente.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello da unire. |
-| options | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Parametri di unione. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer da unire. |
+| options | [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Parametri di join. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un nuovo livello come risultato dell'unione di due livelli. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un nuovo layer come risultato dell'unione di due layer. |
 
 
 ### Method: join_by_geometry(layer, options) {#join_by_geometry_layer_options_22}
@@ -512,20 +512,20 @@ Unisce un layer al layer corrente.
  join_by_geometry(layer, options) 
 ```
 
-Unisce un layer al layer corrente tramite geometria.
+Unisce un livello al livello corrente mediante geometria.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello da unire. |
-| options | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Parametri di unione. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer da unire. |
+| options | [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Parametri di join. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un nuovo livello come risultato dell'unione di due livelli. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un nuovo layer come risultato dell'unione di due layer. |
 
 
 ### Method: nearest_to(point) {#nearest_to_point_23}
@@ -535,7 +535,7 @@ Unisce un layer al layer corrente tramite geometria.
  nearest_to(point) 
 ```
 
-Restituisce la feature più vicina al punto fornito.
+Ottiene la feature più vicina al punto fornito.
 
 **Parameters:**
 
@@ -547,7 +547,7 @@ Restituisce la feature più vicina al punto fornito.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [Feature](/psd/python-net/aspose.gis/feature) | La caratteristica più vicina al punto fornito. |
+| [Feature](/psd/python-net/aspose.gis/feature) | La feature più vicina al punto fornito. |
 
 
 ### Method: nearest_to(x, y) {#nearest_to_x_y_24}
@@ -557,7 +557,7 @@ Restituisce la feature più vicina al punto fornito.
  nearest_to(x, y) 
 ```
 
-Restituisce la feature più vicina alla coordinata fornita.
+Ottiene la feature più vicina alla coordinata fornita.
 
 **Parameters:**
 
@@ -570,7 +570,7 @@ Restituisce la feature più vicina alla coordinata fornita.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [Feature](/psd/python-net/aspose.gis/feature) | La caratteristica più vicina alla coordinata fornita. |
+| [Feature](/psd/python-net/aspose.gis/feature) | La feature più vicina alla coordinata fornita. |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_25}
@@ -580,20 +580,20 @@ Restituisce la feature più vicina alla coordinata fornita.
  open(path, driver) 
 ```
 
-Apri il layer in lettura.
+Apri il livello in lettura.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello di sola lettura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola lettura. |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_26}
@@ -603,7 +603,7 @@ Apri il layer in lettura.
  open(path, driver) 
 ```
 
-Apri il layer in lettura.
+Apri il livello in lettura.
 
 **Parameters:**
 
@@ -616,7 +616,7 @@ Apri il layer in lettura.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello di sola lettura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola lettura. |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_27}
@@ -626,13 +626,13 @@ Apri il layer in lettura.
  open(path, driver, options) 
 ```
 
-Apri il layer in lettura.
+Apri il livello in lettura.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del file. |
+| percorso | string | Percorso del file. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
@@ -640,7 +640,7 @@ Apri il layer in lettura.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello di sola lettura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola lettura. |
 
 
 ### Method: open(path, driver, options)  [static] {#open_path_driver_options_28}
@@ -650,7 +650,7 @@ Apri il layer in lettura.
  open(path, driver, options) 
 ```
 
-Apri il layer in lettura.
+Apri il livello in lettura.
 
 **Parameters:**
 
@@ -664,7 +664,7 @@ Apri il layer in lettura.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un livello di sola lettura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un layer di sola lettura. |
 
 
 ### Method: remove_at(index) {#remove_at_index_29}
@@ -674,13 +674,13 @@ Apri il layer in lettura.
  remove_at(index) 
 ```
 
-Rimuove la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato.
+Rimuovi la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | L'indice della caratteristica. |
+| index | int | L'indice della feature. |
 
 ### Method: replace_at(index, feature) {#replace_at_index_feature_30}
 
@@ -689,14 +689,14 @@ Rimuove la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato
  replace_at(index, feature) 
 ```
 
-Sostituisce la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato.
+Sostituisci la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specificato.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | L'indice della caratteristica. |
-| feature | [Feature](/psd/python-net/aspose.gis/feature) | La caratteristica da impostare. |
+| index | int | L'indice della feature. |
+| feature | [Feature](/psd/python-net/aspose.gis/feature) | La feature da impostare. |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_31}
 
@@ -705,14 +705,14 @@ Sostituisce la [Feature](/psd/python-net/aspose.gis/feature/) all'indice specifi
  save_to(destination_path, destination_driver) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | string | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | string | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_32}
 
@@ -721,14 +721,14 @@ Salva la sequenza di feature nel layer.
  save_to(destination_path, destination_driver) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 
 ### Method: save_to(destination_path, destination_driver, options) {#save_to_destination_path_destination_driver_options_33}
 
@@ -737,14 +737,14 @@ Salva la sequenza di feature nel layer.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | string | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | string | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 | options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Opzioni per la procedura di salvataggio. |
 
 ### Method: save_to(destination_path, destination_driver, options) {#save_to_destination_path_destination_driver_options_34}
@@ -754,14 +754,14 @@ Salva la sequenza di feature nel layer.
  save_to(destination_path, destination_driver, options) 
 ```
 
-Salva la sequenza di feature nel layer.
+Salva la sequenza di feature nel livello.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del livello di output. |
-| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il livello di output. |
+| destination_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al layer di output. |
+| destination_driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Il driver di formato per il layer di output. |
 | options | [SavingOptions](/psd/python-net/aspose.gis/savingoptions) | Opzioni per la procedura di salvataggio. |
 
 ### Method: split_to() {#split_to__35}
@@ -777,7 +777,7 @@ Dividi le feature per tipo di geometria.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Livelli con lo stesso tipo di geometria. |
+| [VectorLayer[]](/psd/python-net/aspose.gis/vectorlayer) | Layer con lo stesso tipo di geometria. |
 
 
 ### Method: use_attributes_index(index_path, attribute_name, force_rebuild) {#use_attributes_index_index_path_attribute_name_force_rebuild_36}
@@ -787,15 +787,15 @@ Dividi le feature per tipo di geometria.
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice.
+Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index_path | string | Percorso del file di indice. |
+| index_path | string | Percorso al file di indice. |
 | attribute_name | string | Nome dell'attributo su cui costruire l'indice. |
-| force_rebuild | bool | Se ricreare l'indice anche se esiste già. |
+| force_rebuild | bool | Indica se ricreare l'indice anche se esiste già. |
 
 ### Method: use_attributes_index(index_path, attribute_name, force_rebuild) {#use_attributes_index_index_path_attribute_name_force_rebuild_37}
 
@@ -804,15 +804,15 @@ Carica l'indice degli attributi per velocizzare il filtraggio per valore degli a
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice.
+Carica l'indice degli attributi per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del file di indice. |
+| index_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al file di indice. |
 | attribute_name | string | Nome dell'attributo su cui costruire l'indice. |
-| force_rebuild | bool | Se ricreare l'indice anche se esiste già. |
+| force_rebuild | bool | Indica se ricreare l'indice anche se esiste già. |
 
 ### Method: use_spatial_index(index_path, force_rebuild) {#use_spatial_index_index_path_force_rebuild_38}
 
@@ -821,14 +821,14 @@ Carica l'indice degli attributi per velocizzare il filtraggio per valore degli a
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice.
+Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index_path | string | Percorso del file di indice. |
-| force_rebuild | bool | Se ricreare l'indice anche se esiste già. |
+| index_path | string | Percorso al file di indice. |
+| force_rebuild | bool | Indica se ricreare l'indice anche se esiste già. |
 
 ### Method: use_spatial_index(index_path, force_rebuild) {#use_spatial_index_index_path_force_rebuild_39}
 
@@ -837,14 +837,14 @@ Carica l'indice spaziale per velocizzare il filtraggio per valore degli attribut
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name=\"forceRebuild\" /> per forzare la ricreazione dell'indice.
+Carica l'indice spaziale per velocizzare il filtraggio per valore degli attributi nei metodi di filtro come Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            e Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Se l'indice non esiste lo crea prima. Usa <paramref name="forceRebuild" /> per forzare la ricreazione dell'indice.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del file di indice. |
-| force_rebuild | bool | Se ricreare l'indice anche se esiste già. |
+| index_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al file di indice. |
+| force_rebuild | bool | Indica se ricreare l'indice anche se esiste già. |
 
 ### Method: where_equal(attribute_name, value) {#where_equal_attribute_name_value_40}
 
@@ -860,13 +860,13 @@ Seleziona le feature con valore dell'attributo uguale al valore fornito.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo uguale al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo uguale al valore fornito. |
 
 
 ### Method: where_greater(attribute_name, value) {#where_greater_attribute_name_value_41}
@@ -883,13 +883,13 @@ Seleziona le feature con valore dell'attributo maggiore del valore fornito.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo maggiore del valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo maggiore del valore fornito. |
 
 
 ### Method: where_greater_or_equal(attribute_name, value) {#where_greater_or_equal_attribute_name_value_42}
@@ -906,13 +906,13 @@ Seleziona le feature con valore dell'attributo maggiore o uguale al valore forni
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo maggiore o uguale al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo maggiore o uguale al valore fornito. |
 
 
 ### Method: where_intersects(extent) {#where_intersects_extent_43}
@@ -928,13 +928,13 @@ Filtra le feature in base all'estensione.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filtra l'estensione. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Estensione del filtro. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Features che si intersecano con la geometria fornita. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che intersecano la geometria fornita. |
 
 
 ### Method: where_intersects(geometry) {#where_intersects_geometry_44}
@@ -950,13 +950,13 @@ Filtra le feature in base alla geometria fornita.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filtra la geometria. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometria del filtro. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Features che si intersecano con la geometria fornita. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che intersecano la geometria fornita. |
 
 
 ### Method: where_intersects(sequence) {#where_intersects_sequence_45}
@@ -978,7 +978,7 @@ Filtra le feature in base all'unione di tutte le geometrie nella sequenza di alt
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che si intersecano con l'unione di tutte le geometrie nella sequenza di altre feature. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature che intersecano l'unione di tutte le geometrie nella sequenza di altre feature. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_46}
@@ -988,14 +988,14 @@ Filtra le feature in base all'unione di tutte le geometrie nella sequenza di alt
  where_not_equal(attribute_name, value) 
 ```
 
-Seleziona le feature il cui valore dell'attributo non è uguale al valore fornito.
+Seleziona le feature con valore dell'attributo diverso dal valore fornito.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
@@ -1011,7 +1011,7 @@ Seleziona le feature il cui valore dell'attributo non è uguale al valore fornit
  where_not_null(attribute_name) 
 ```
 
-Seleziona le feature il cui attributo non è uguale a null.
+Seleziona le feature con attributo diverso da null.
 
 **Parameters:**
 
@@ -1023,7 +1023,7 @@ Seleziona le feature il cui attributo non è uguale a null.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo diverso da null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo diverso da null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_48}
@@ -1033,7 +1033,7 @@ Seleziona le feature il cui attributo non è uguale a null.
  where_null(attribute_name) 
 ```
 
-Seleziona le feature il cui attributo è uguale a null.
+Seleziona le feature con attributo uguale a null.
 
 **Parameters:**
 
@@ -1045,7 +1045,7 @@ Seleziona le feature il cui attributo è uguale a null.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo uguale a null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo uguale a null. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_49}
@@ -1055,7 +1055,7 @@ Seleziona le feature il cui attributo è uguale a null.
  where_set(attribute_name) 
 ```
 
-Seleziona le feature con attributo impostato.
+Seleziona le feature con l'attributo impostato.
 
 **Parameters:**
 
@@ -1067,7 +1067,7 @@ Seleziona le feature con attributo impostato.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo impostato. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo impostato. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_50}
@@ -1077,20 +1077,20 @@ Seleziona le feature con attributo impostato.
  where_smaller(attribute_name, value) 
 ```
 
-Seleziona le feature il cui valore dell'attributo è inferiore al valore fornito.
+Seleziona le feature con valore dell'attributo inferiore al valore fornito.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo inferiore al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo inferiore al valore fornito. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_51}
@@ -1100,20 +1100,20 @@ Seleziona le feature il cui valore dell'attributo è inferiore al valore fornito
  where_smaller_or_equal(attribute_name, value) 
 ```
 
-Seleziona le feature il cui valore dell'attributo è inferiore o uguale al valore fornito.
+Seleziona le feature con valore dell'attributo inferiore o uguale al valore fornito.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | attribute_name | string | Attributo per filtrare. |
-| valore | object | Valore da confrontare. |
+| value | object | Valore da confrontare. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo inferiore o uguale al valore fornito. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo inferiore o uguale al valore fornito. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_52}
@@ -1135,6 +1135,6 @@ Seleziona le feature dove l'attributo specificato non è impostato.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Feature con valore dell'attributo non impostato. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Caratteristiche con valore dell'attributo non impostato. |
 
 

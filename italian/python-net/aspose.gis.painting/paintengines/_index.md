@@ -1,5 +1,5 @@
 ---
-title: "Classe PaintEngines"
+title: "PaintEngines Classe"
 type: docs
 weight: 40
 url: /it/python-net/aspose.gis.painting/paintengines/

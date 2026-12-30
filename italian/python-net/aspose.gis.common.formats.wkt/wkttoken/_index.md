@@ -1,5 +1,5 @@
 ---
-title: "Classe WktToken"
+title: "WktToken Classe"
 type: docs
 weight: 60
 url: /it/python-net/aspose.gis.common.formats.wkt/wkttoken/

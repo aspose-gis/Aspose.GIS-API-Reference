@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbTableFile"
+title: "GdbTableFile Classe"
 type: docs
 weight: 140
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
@@ -79,7 +79,7 @@ url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 **Returns**
 
@@ -207,7 +207,7 @@ url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string |  |
+| percorso | string |  |
 
 **Returns**
 

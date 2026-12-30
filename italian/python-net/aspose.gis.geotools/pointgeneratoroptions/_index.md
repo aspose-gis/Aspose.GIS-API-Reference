@@ -26,7 +26,7 @@ url: /it/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [clone()](#clone__1) | Clona l'oggetto a un altro. |
+| [clone()](#clone__1) | Clona l'oggetto in un altro. |
 
 
 ### Constructor: PointGeneratorOptions() {#PointGeneratorOptions__1}
@@ -45,7 +45,7 @@ Crea un'istanza usando le opzioni predefinite.
  clone() 
 ```
 
-Clona l'oggetto a un altro.
+Clona l'oggetto in un altro.
 
 **Returns**
 

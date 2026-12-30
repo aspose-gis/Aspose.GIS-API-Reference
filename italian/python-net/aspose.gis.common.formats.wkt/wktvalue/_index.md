@@ -1,5 +1,5 @@
 ---
-title: "Classe WktValue"
+title: "WktValue Classe"
 type: docs
 weight: 80
 url: /it/python-net/aspose.gis.common.formats.wkt/wktvalue/

@@ -1,11 +1,11 @@
 ---
-title: "WktVariant Enumerazione"
+title: "Enumerazione WktVariant"
 type: docs
 weight: 360
 url: /it/python-net/aspose.gis.geometries/wktvariant/
 ---
 
-La variante di Well-Known Text
+La variante del Well-Known Text
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 

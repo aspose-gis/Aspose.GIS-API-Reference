@@ -11,5 +11,5 @@ url: /it/python-net/aspose.gis.formats.infile/
 ## **Classes**
 | **Classe** | **Descrizione** |
 | :- | :- |
-| [InFileDriver](/psd/python-net/aspose.gis.formats.infile/infiledriver/) | Un driver per gestire i dati e il salvataggio temporaneo su file. |
+| [InFileDriver](/psd/python-net/aspose.gis.formats.infile/infiledriver/) | Un driver per lavorare con i dati e salvare temporaneamente su file. |
 | [InFileOptions](/psd/python-net/aspose.gis.formats.infile/infileoptions/) | Opzioni specifiche del driver per il layer InFile. |

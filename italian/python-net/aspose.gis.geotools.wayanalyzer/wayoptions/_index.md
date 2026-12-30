@@ -20,16 +20,16 @@ url: /it/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Punto obiettivo del percorso |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Punto di arrivo del percorso |
 | is_move_only_road | bool | r/w | Trova il percorso solo per strada |
 | is_scale_fixed | bool | r | La scala è costante |
 | raggio | double | r/w | Raggio per la ricerca |
-| scala | int | r/w | Scala della mappa |
+| scale | int | r/w | Scala della mappa |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Punto di partenza del percorso |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [clone()](#clone__1) | Clona l'oggetto a un altro. |
+| [clone()](#clone__1) | Clona l'oggetto in un altro. |
 
 
 ### Constructor: WayOptions(scale) {#WayOptions_scale_1}
@@ -45,7 +45,7 @@ Crea un'istanza usando le opzioni predefinite.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| scala | int | la costante di scala |
+| scale | int | la costante di scala |
 
 ### Method: clone() {#clone__1}
 
@@ -54,12 +54,12 @@ Crea un'istanza usando le opzioni predefinite.
  clone() 
 ```
 
-Clona l'oggetto a un altro.
+Clona l'oggetto in un altro.
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Clona l'oggetto in un altro [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Clona l'oggetto l'uno con l'altro [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
 
 

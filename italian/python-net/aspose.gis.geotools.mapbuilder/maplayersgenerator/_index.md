@@ -21,7 +21,7 @@ url: /it/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 | **Name** | **Descrizione** |
 | :- | :- |
 | [get_list_of_layers(options)](#get_list_of_layers_options_1) | Ottieni l'elenco dei layer: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
-| [produce_map(options)](#produce_map_options_2) | Genera la mappa. |
+| [produce_map(options)](#produce_map_options_2) | Genera mappa. |
 
 
 ### Constructor: MapLayersGenerator() {#MapLayersGenerator__1}
@@ -62,7 +62,7 @@ Ottieni l'elenco dei layer: roadLayer, buildingLayer, parkLayer, parkRoadLayer, 
  produce_map(options) 
 ```
 
-Genera la mappa.
+Genera mappa.
 
 **Parameters:**
 

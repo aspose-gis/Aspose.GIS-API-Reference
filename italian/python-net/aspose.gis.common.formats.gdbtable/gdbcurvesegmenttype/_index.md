@@ -1,5 +1,5 @@
 ---
-title: "Enumerazione GdbCurveSegmentType"
+title: "GdbCurveSegmentType Enumerazione"
 type: docs
 weight: 180
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
@@ -19,5 +19,5 @@ url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/
 | BEZIER |  |
 | CIRCULAR_ARC |  |
 | ELLIPTIC_ARC |  |
-| LINE |  |
+| LINEA |  |
 | SPIRAL |  |

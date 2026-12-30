@@ -1,5 +1,5 @@
 ---
-title: "Enumerazione KmlColorModes"
+title: "KmlColorModes Enumerazione"
 type: docs
 weight: 120
 url: /it/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
@@ -17,4 +17,4 @@ Specifica la modalità colore per un elemento grafico.
 | **Nome membro** | **Descrizione** |
 | :- | :- |
 | NORMAL | Specifica un valore di colore singolo. |
-| RANDOM | Specifica di usare un valore di colore casuale. |
+| RANDOM | Specifica di utilizzare un valore di colore casuale. |

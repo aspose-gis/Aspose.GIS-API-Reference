@@ -154,7 +154,7 @@ url: /it/python-net/aspose.gis.painting/systemdrawingadapter/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 | value_in_design_units | int |  |
 
 **Returns**
@@ -177,7 +177,7 @@ url: /it/python-net/aspose.gis.painting/systemdrawingadapter/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 
@@ -199,7 +199,7 @@ url: /it/python-net/aspose.gis.painting/systemdrawingadapter/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 
@@ -223,7 +223,7 @@ url: /it/python-net/aspose.gis.painting/systemdrawingadapter/
 | :- | :- | :- |
 | grafica | System.Drawing.Graphics |  |
 | text | string |  |
-| font | System.Drawing.Font |  |
+| carattere | System.Drawing.Font |  |
 
 **Returns**
 

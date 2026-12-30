@@ -24,7 +24,7 @@ url: /it/python-net/aspose.gis.raster/irastervalues/
 | [as_long(band_index)](#as_long_band_index_6) | Converte i dati della banda specificata in un valore <see langword="long" />. |
 | [as_short(band_index)](#as_short_band_index_7) | Converte i dati della banda specificata in un valore <see langword="short" />. |
 | [equals_no_data(band_index)](#equals_no_data_band_index_8) | Verifica se il valore rappresenta lo sfondo o 'no data' nella banda specificata. |
-| [get_data_type(band_index)](#get_data_type_band_index_9) | Ottiene il tipo dei valori. |
+| [get_data_type(band_index)](#get_data_type_band_index_9) | Ottiene il tipo di valori. |
 | [is_null(band_index)](#is_null_band_index_10) | Verifica se il valore raster è impostato nella banda specificata. |
 
 
@@ -211,7 +211,7 @@ Verifica se il valore rappresenta lo sfondo o 'no data' nella banda specificata.
  get_data_type(band_index) 
 ```
 
-Ottiene il tipo dei valori.
+Ottiene il tipo di valori.
 
 **Parameters:**
 
@@ -223,7 +223,7 @@ Ottiene il tipo dei valori.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | Il tipo dei valori. |
+| [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | Il tipo di valori. |
 
 
 ### Method: is_null(band_index) {#is_null_band_index_10}

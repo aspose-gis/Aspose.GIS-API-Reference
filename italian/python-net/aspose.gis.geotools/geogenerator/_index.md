@@ -16,10 +16,10 @@ url: /it/python-net/aspose.gis.geotools/geogenerator/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Crea un nuovo enumeratore ILineString con un numero specificato di elementi casuali, tutti all'interno di un'estensione data. |
+| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Crea un nuovo enumeratore ILineString con un numero specificato di elementi casuali, tutti all'interno di una determinata estensione. |
 | [produce_points(rect, options)](#produce_points_rect_options_2) | Crea un array di punti appartenenti all'area specificata. |
-| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Crea un nuovo enumeratore IPolygon con un numero specificato di elementi casuali, tutti all'interno di un'estensione data. |
-| [produce_stars(rect, options)](#produce_stars_rect_options_4) | Crea un array di stelle, tutte all'interno di un'estensione data. |
+| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Crea un nuovo enumeratore IPolygon con un numero specificato di elementi casuali, tutti all'interno di una determinata estensione. |
+| [produce_stars(rect, options)](#produce_stars_rect_options_4) | Crea un array di stelle, tutte all'interno di una determinata estensione. |
 
 
 ### Method: produce_lines(rect, options)  [static] {#produce_lines_rect_options_1}
@@ -29,7 +29,7 @@ url: /it/python-net/aspose.gis.geotools/geogenerator/
  produce_lines(rect, options) 
 ```
 
-Crea un nuovo enumeratore ILineString con un numero specificato di elementi casuali, tutti all'interno di un'estensione data.
+Crea un nuovo enumeratore ILineString con un numero specificato di elementi casuali, tutti all'interno di una determinata estensione.
 
 **Parameters:**
 
@@ -75,7 +75,7 @@ Crea un array di punti appartenenti all'area specificata.
  produce_polygons(rect, options) 
 ```
 
-Crea un nuovo enumeratore IPolygon con un numero specificato di elementi casuali, tutti all'interno di un'estensione data.
+Crea un nuovo enumeratore IPolygon con un numero specificato di elementi casuali, tutti all'interno di una determinata estensione.
 
 **Parameters:**
 
@@ -98,7 +98,7 @@ Crea un nuovo enumeratore IPolygon con un numero specificato di elementi casuali
  produce_stars(rect, options) 
 ```
 
-Crea un array di stelle, tutte all'interno di un'estensione data.
+Crea un array di stelle, tutte all'interno di una determinata estensione.
 
 **Parameters:**
 

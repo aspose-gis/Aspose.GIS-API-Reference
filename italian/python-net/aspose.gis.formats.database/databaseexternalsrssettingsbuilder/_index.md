@@ -1,5 +1,5 @@
 ---
-title: "Classe DatabaseExternalSrsSettingsBuilder"
+title: "DatabaseExternalSrsSettingsBuilder Classe"
 type: docs
 weight: 30
 url: /it/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuilder/
@@ -17,7 +17,7 @@ url: /it/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 | **Name** | **Descrizione** |
 | :- | :- |
 | [end_external_srs()](#end_external_srs__1) | Completa la configurazione del srs esterno e restituisci il contesto padre. |
-| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Specifica i nomi dei campi speciali da cui leggere le informazioni sui sistemi di riferimento spaziale richiesti aggiuntivamente. |
+| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Specifica i nomi dei campi speciali da cui leggere le informazioni sui sistemi di riferimento spaziale richiesti in aggiunta. |
 
 
 ### Method: end_external_srs() {#end_external_srs__1}
@@ -43,14 +43,14 @@ Completa la configurazione del srs esterno e restituisci il contesto padre.
  external_srs_fields(auth_srid_field, sr_text_field) 
 ```
 
-Specifica i nomi dei campi speciali da cui leggere le informazioni sui sistemi di riferimento spaziale richiesti aggiuntivamente.
+Specifica i nomi dei campi speciali da cui leggere le informazioni sui sistemi di riferimento spaziale richiesti in aggiunta.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| auth_srid_field | string | Campo per leggere l'ID del riferimento spaziale, predefinito: auth_srid. |
-| sr_text_field | string | Campo per leggere il sistema di coordinate spaziali rappresentato in WKT, predefinito: srtext. |
+| auth_srid_field | string | Campo per la lettura dell'ID di riferimento spaziale, predefinito: auth_srid. |
+| sr_text_field | string | Campo per la lettura del sistema di coordinate spaziali rappresentato da WKT, valore predefinito: srtext. |
 
 **Returns**
 

@@ -16,7 +16,7 @@ Un'unità di misura.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| INCHES | Specifica i pollici. Un pollice è 25.4 millimetri. |
+| INCHES | Specifica i pollici. Un pollice è pari a 25,4 millimetri. |
 | MAP_UNITS | Specifica le unità di mappa specifiche del Riferimento Spaziale. |
 | METERS_ON_EARTH | Specifica una lunghezza in metri reali sulla Terra indipendentemente da quale sia il [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/). |
 | MILLIMETERS | Specifica i millimetri. |

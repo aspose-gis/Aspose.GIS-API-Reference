@@ -17,5 +17,5 @@ Genera automaticamente gli ID.
 | **Nome membro** | **Descrizione** |
 | :- | :- |
 | GUID | Genera ID Guid. |
-| NESSUNO | Nascondi Auto ID. |
-| NUMERO | Incrementa gli ID numerici. |
+| NESSUNO | Nascondi Auto Ids. |
+| NUMBER | Incrementa ID Numerici. |

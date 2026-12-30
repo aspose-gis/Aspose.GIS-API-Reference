@@ -1,5 +1,5 @@
 ---
-title: "MatrixTransformation Classe"
+title: "Classe MatrixTransformation"
 type: docs
 weight: 670
 url: /it/python-net/aspose.gis.common/matrixtransformation/

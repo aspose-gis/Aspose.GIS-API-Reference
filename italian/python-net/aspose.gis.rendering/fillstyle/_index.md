@@ -16,10 +16,10 @@ Specifica un modello di riempimento.
 ## **Members**
 | **Nome membro** | **Descrizione** |
 | :- | :- |
-| BACKWARD_DIAGONAL_HATCH | Un modello di linee su una diagonale dall'angolo in alto a destra a quello in basso a sinistra. |
+| BACKWARD_DIAGONAL_HATCH | Un modello di linee su una diagonale dall'angolo superiore destro a quello inferiore sinistro. |
 | CROSS_HATCH | Un modello di linee orizzontali e verticali che si incrociano. |
 | DIAGONAL_CROSS_HATCH | Un modello di linee diagonali incrociate. |
-| FORWARD_DIAGONAL_HATCH | Un modello di linee su una diagonale dall'angolo in alto a sinistra a quello in basso a destra. |
+| FORWARD_DIAGONAL_HATCH | Un modello di linee su una diagonale dall'angolo superiore sinistro a quello inferiore destro. |
 | HORIZONTAL_HATCH | Un modello di linee orizzontali. |
 | NESSUNO | Non riempire. |
 | SOLID | Riempimento solido. |

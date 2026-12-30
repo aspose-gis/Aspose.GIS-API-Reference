@@ -22,14 +22,14 @@ url: /it/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 | est | double | r/w | Est del nodo 'LatLonBox'. |
 | max_altitude | Nullable<double> | r/w | MaxAltitude del nodo 'LatLonBox'. |
 | min_altitude | Nullable<double> | r/w | MinAltitude del nodo 'LatLonBox'. |
-| name_without_prefix | string | r | Restituisce il nome senza prefisso. |
+| name_without_prefix | string | r | Ottiene il nome senza prefisso. |
 | node_name | string | r/w | Ottiene o imposta il nome. |
 | node_value | string | r/w | Ottiene o imposta il valore. |
-| nord | double | r/w | Nord del nodo 'LatLonBox'. |
-| prefisso | string | r | Restituisce il prefisso. |
+| north | double | r/w | Nord del nodo 'LatLonBox'. |
+| prefix | string | r | Ottiene il prefisso. |
 | rotazione | Nullable<double> | r/w | Rotazione del nodo 'LatLonBox'. |
-| sud | double | r/w | Sud del nodo 'LatLonBox'. |
-| ovest | double | r/w | Ovest del nodo 'LatLonBox'. |
+| south | double | r/w | Sud del nodo 'LatLonBox'. |
+| west | double | r/w | Ovest del nodo 'LatLonBox'. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -38,9 +38,9 @@ url: /it/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 | [as_double()](#as_double__3) | Restituisce il valore convertito in double. |
 | [as_int()](#as_int__4) | Restituisce il valore convertito in int. |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Trova i nodi XML per nome |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Ottiene il nodo per nome. Si prega di notare, questo metodo restituirà il primo Nodo trovato.<br/>            Non importa a quale livello venga trovato |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Ottiene il nodo per nome. Si prega di notare che questo metodo restituirà il primo Nodo trovato.<br/>            Non importa a quale livello venga trovato. |
 | [get_node_content()](#get_node_content__7) | Ottiene il contenuto del nodo. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Ottiene tutti i nodi con il nome specificato. <br/>            Non importa a quale livello venga trovato |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Ottiene tutti i nodi con il nome specificato. <br/>            Non importa a quale livello vengano trovati. |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -71,7 +71,7 @@ Restituisce il valore convertito in bool
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | Il valore booleano del nodo |
+| bool | Il valore bool del nodo |
 
 
 ### Method: as_double() {#as_double__3}
@@ -135,7 +135,7 @@ Trova i nodi XML per nome
  get_node_by_name(name) 
 ```
 
-Ottiene il nodo per nome. Si prega di notare, questo metodo restituirà il primo Nodo trovato.<br/>            Non importa a quale livello venga trovato
+Ottiene il nodo per nome. Si prega di notare che questo metodo restituirà il primo Nodo trovato.<br/>            Non importa a quale livello venga trovato.
 
 **Parameters:**
 
@@ -147,7 +147,7 @@ Ottiene il nodo per nome. Si prega di notare, questo metodo restituirà il primo
 
 | Tipo | Descrizione |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Il nodo trovato con l'API NodeLink |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | Il nodo trovato con NodeLink API |
 
 
 ### Method: get_node_content() {#get_node_content__7}
@@ -173,7 +173,7 @@ Ottiene il contenuto del nodo.
  get_nodes_by_name(names) 
 ```
 
-Ottiene tutti i nodi con il nome specificato. <br/>            Non importa a quale livello venga trovato
+Ottiene tutti i nodi con il nome specificato. <br/>            Non importa a quale livello vengano trovati.
 
 **Parameters:**
 

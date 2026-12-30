@@ -45,7 +45,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| valore | double |  |
+| value | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -113,7 +113,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -137,7 +137,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -161,7 +161,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -207,7 +207,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -231,7 +231,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| un | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -255,7 +255,7 @@ url: /it/python-net/aspose.gis.common/numberoperations/
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| longitude_in_radians | double |  |
+| longitudine_in_radianti | double |  |
 | tolleranza | double |  |
 
 **Returns**

@@ -1,5 +1,5 @@
 ---
-title: "Classe IdentifiableObject"
+title: "IdentifiableObject Classe"
 type: docs
 weight: 100
 url: /it/python-net/aspose.gis.spatialreferencing/identifiableobject/

@@ -16,10 +16,10 @@ url: /it/python-net/aspose.gis/dataset/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
-| can_create_layers | bool | r | Ottiene un valore che indica se questo dataset può creare layer vettoriali. |
-| can_remove_layers | bool | r | Ottiene un valore che indica se questo dataset può rimuovere layer vettoriali. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Ottiene il [Dataset.driver](/psd/python-net/aspose.gis/dataset/) che ha istanziato questo dataset. |
-| layers_count | int | r | Ottiene il numero di layer in questo dataset. |
+| can_create_layers | bool | r | Restituisce un valore che indica se questo dataset può creare layer vettoriali. |
+| can_remove_layers | bool | r | Restituisce un valore che indica se questo dataset può rimuovere layer vettoriali. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Restituisce il [Dataset.driver](/psd/python-net/aspose.gis/dataset/) che ha istanziato questo dataset. |
+| layers_count | int | r | Restituisce il numero di layer in questo dataset. |
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
@@ -27,24 +27,24 @@ url: /it/python-net/aspose.gis/dataset/
 | [create(path, driver)](#create_path_driver_2) | Crea un set di dati. |
 | [create(path, driver, options)](#create_path_driver_options_3) | Crea un set di dati. |
 | [create(path, driver, options)](#create_path_driver_options_4) | Crea un set di dati. |
-| [create_layer()](#create_layer__5) | Crea un nuovo layer vettoriale e lo apre per l'aggiunta. |
-| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Crea un nuovo layer vettoriale con il nome specificato e lo apre per l'aggiunta. |
-| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Crea un nuovo layer vettoriale con il nome specificato e lo apre per l'aggiunta. |
-| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Crea un nuovo layer vettoriale e lo apre per l'aggiunta. |
-| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Crea un nuovo layer vettoriale e lo apre per l'aggiunta. |
+| [create_layer()](#create_layer__5) | Crea un nuovo layer vettoriale e lo apre per aggiunta. |
+| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Crea un nuovo layer vettoriale con il nome specificato e lo apre per aggiunta. |
+| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Crea un nuovo layer vettoriale con il nome specificato e lo apre per aggiunta. |
+| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Crea un nuovo layer vettoriale e lo apre per aggiunta. |
+| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Crea un nuovo layer vettoriale e lo apre per aggiunta. |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Apre il layer con il nome specificato per la modifica. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Apre il layer con il nome specificato per la modifica. |
-| [get_layer_name(index)](#get_layer_name_index_12) | Ottiene il nome del layer all'indice specificato. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Verifica se il dataset corrente ha un layer con nome specifico. |
+| [get_layer_name(index)](#get_layer_name_index_12) | Restituisce il nome del layer all'indice specificato. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Verifica se il dataset corrente ha un layer con un nome specifico |
 | [open(path, driver)](#open_path_driver_14) | Apre il dataset. |
 | [open(path, driver)](#open_path_driver_15) | Apre il dataset. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Apre il dataset. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Apre il dataset. |
 | [open_layer(name, options)](#open_layer_name_options_18) | Apre il layer con il nome specificato per la lettura. |
-| [open_layer_at(index, options)](#open_layer_at_index_options_19) | Apre il layer all'indice specificato per la lettura. |
-| [remove_layer(name)](#remove_layer_name_20) | Rimuove il layer vettoriale con il nome specificato. |
-| [remove_layer_at(index)](#remove_layer_at_index_21) | Rimuove il layer vettoriale all'indice specificato. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Rinomina il layer nel dataset |
+| [open_layer_at(index, options)](#open_layer_at_index_options_19) | Apre lo strato all'indice specificato per la lettura. |
+| [remove_layer(name)](#remove_layer_name_20) | Rimuove lo strato vettoriale con il nome specificato. |
+| [remove_layer_at(index)](#remove_layer_at_index_21) | Rimuove lo strato vettoriale all'indice specificato. |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Rinomina lo strato nel dataset |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
@@ -60,7 +60,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 
 **Returns**
@@ -83,7 +83,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 
 **Returns**
@@ -106,7 +106,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
@@ -130,7 +130,7 @@ Crea un set di dati.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
@@ -148,13 +148,13 @@ Crea un set di dati.
  create_layer() 
 ```
 
-Crea un nuovo layer vettoriale e lo apre per l'aggiunta.
+Crea un nuovo layer vettoriale e lo apre per aggiunta.
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per la scrittura. |
 
 
 ### Method: create_layer(name, options, spatial_reference_system) {#create_layer_name_options_spatial_reference_system_6}
@@ -164,21 +164,21 @@ Crea un nuovo layer vettoriale e lo apre per l'aggiunta.
  create_layer(name, options, spatial_reference_system) 
 ```
 
-Crea un nuovo layer vettoriale con il nome specificato e lo apre per l'aggiunta.
+Crea un nuovo layer vettoriale con il nome specificato e lo apre per aggiunta.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del layer. |
+| nome | string | Nome dello strato. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni di apertura. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo layer. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo strato. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per la scrittura. |
 
 
 ### Method: create_layer(name, spatial_reference_system) {#create_layer_name_spatial_reference_system_7}
@@ -188,20 +188,20 @@ Crea un nuovo layer vettoriale con il nome specificato e lo apre per l'aggiunta.
  create_layer(name, spatial_reference_system) 
 ```
 
-Crea un nuovo layer vettoriale con il nome specificato e lo apre per l'aggiunta.
+Crea un nuovo layer vettoriale con il nome specificato e lo apre per aggiunta.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del layer. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo layer. |
+| nome | string | Nome dello strato. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo strato. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per la scrittura. |
 
 
 ### Method: create_layer(options, spatial_reference_system) {#create_layer_options_spatial_reference_system_8}
@@ -211,20 +211,20 @@ Crea un nuovo layer vettoriale con il nome specificato e lo apre per l'aggiunta.
  create_layer(options, spatial_reference_system) 
 ```
 
-Crea un nuovo layer vettoriale e lo apre per l'aggiunta.
+Crea un nuovo layer vettoriale e lo apre per aggiunta.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni di apertura. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo layer. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo strato. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per la scrittura. |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_9}
@@ -234,19 +234,19 @@ Crea un nuovo layer vettoriale e lo apre per l'aggiunta.
  create_layer(spatial_reference_system) 
 ```
 
-Crea un nuovo layer vettoriale e lo apre per l'aggiunta.
+Crea un nuovo layer vettoriale e lo apre per aggiunta.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo layer. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale del nuovo strato. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per scrittura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Un [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) aperto per la scrittura. |
 
 
 ### Method: edit_layer(name, options, spatial_reference_system) {#edit_layer_name_options_spatial_reference_system_10}
@@ -262,7 +262,7 @@ Apre il layer con il nome specificato per la modifica.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del layer da modificare. |
+| nome | string | Nome dello strato da modificare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni di apertura. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale per le nuove geometrie. |
 
@@ -270,7 +270,7 @@ Apre il layer con il nome specificato per la modifica.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Il layer aperto per la modifica. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lo strato aperto per la modifica. |
 
 
 ### Method: edit_layer_at(index, options, spatial_reference_system) {#edit_layer_at_index_options_spatial_reference_system_11}
@@ -286,7 +286,7 @@ Apre il layer con il nome specificato per la modifica.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | Indice del layer da modificare. |
+| index | int | Indice dello strato da modificare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni di apertura. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistema di riferimento spaziale per le nuove geometrie. |
 
@@ -294,7 +294,7 @@ Apre il layer con il nome specificato per la modifica.
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Il layer aperto per la modifica. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lo strato aperto per la modifica. |
 
 
 ### Method: get_layer_name(index) {#get_layer_name_index_12}
@@ -304,19 +304,19 @@ Apre il layer con il nome specificato per la modifica.
  get_layer_name(index) 
 ```
 
-Ottiene il nome del layer all'indice specificato.
+Restituisce il nome del layer all'indice specificato.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | Indice del layer. |
+| index | int | Indice dello strato. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| string | Nome del layer. |
+| string | Nome dello strato. |
 
 
 ### Method: has_layer_with_name(name) {#has_layer_with_name_name_13}
@@ -326,19 +326,19 @@ Ottiene il nome del layer all'indice specificato.
  has_layer_with_name(name) 
 ```
 
-Verifica se il dataset corrente ha un layer con nome specifico.
+Verifica se il dataset corrente ha un layer con un nome specifico
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del layer |
+| nome | string | Nome dello strato |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| bool | <see langword="true" />, se il dataset ha un layer con questo nome; altrimenti, <see langword="false" /> |
+| bool | <see langword=\"true\" />, se il dataset ha uno strato con questo nome; altrimenti, <see langword=\"false\" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -354,7 +354,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 
 **Returns**
@@ -377,7 +377,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 
 **Returns**
@@ -400,7 +400,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | string | Percorso del dataset. |
+| percorso | string | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
@@ -424,7 +424,7 @@ Apre il dataset.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso del dataset. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Percorso al dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver da utilizzare. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni specifiche del driver. |
 
@@ -448,14 +448,14 @@ Apre il layer con il nome specificato per la lettura.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del layer da aprire. |
+| nome | string | Nome dello strato da aprire. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni di apertura. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Il layer aperto per la lettura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lo strato aperto per la lettura. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_19}
@@ -465,20 +465,20 @@ Apre il layer con il nome specificato per la lettura.
  open_layer_at(index, options) 
 ```
 
-Apre il layer all'indice specificato per la lettura.
+Apre lo strato all'indice specificato per la lettura.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | Indice del layer da aprire. |
+| index | int | Indice dello strato da aprire. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opzioni di apertura. |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Il layer aperto per la lettura. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lo strato aperto per la lettura. |
 
 
 ### Method: remove_layer(name) {#remove_layer_name_20}
@@ -488,13 +488,13 @@ Apre il layer all'indice specificato per la lettura.
  remove_layer(name) 
 ```
 
-Rimuove il layer vettoriale con il nome specificato.
+Rimuove lo strato vettoriale con il nome specificato.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| nome | string | Nome del layer |
+| nome | string | Nome dello strato |
 
 ### Method: remove_layer_at(index) {#remove_layer_at_index_21}
 
@@ -503,13 +503,13 @@ Rimuove il layer vettoriale con il nome specificato.
  remove_layer_at(index) 
 ```
 
-Rimuove il layer vettoriale all'indice specificato.
+Rimuove lo strato vettoriale all'indice specificato.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| index | int | Indice del livello |
+| index | int | Indice dello strato |
 
 ### Method: rename_layer(current_name, new_name) {#rename_layer_current_name_new_name_22}
 
@@ -518,12 +518,12 @@ Rimuove il layer vettoriale all'indice specificato.
  rename_layer(current_name, new_name) 
 ```
 
-Rinomina il layer nel dataset
+Rinomina lo strato nel dataset
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| current_name | string | Nome corrente del livello |
-| new_name | string | Nuovo nome per il livello |
+| current_name | string | Nome corrente dello strato |
+| new_name | string | Nuovo nome per lo strato |
 

@@ -16,7 +16,7 @@ url: /it/python-net/aspose.gis/iattributesconverter/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Regola un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) secondo le necessità del livello di destinazione. |
+| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Regola un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) secondo le necessità per lo strato di destinazione. |
 
 
 ### Method: modify_attribute(attribute, actions) {#modify_attribute_attribute_actions_1}
@@ -26,12 +26,12 @@ url: /it/python-net/aspose.gis/iattributesconverter/
  modify_attribute(attribute, actions) 
 ```
 
-Regola un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) secondo le necessità del livello di destinazione.
+Regola un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) secondo le necessità per lo strato di destinazione.
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | Una copia di un attributo del livello sorgente. |
-| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Specifica azioni opzionali con gli attributi del livello di destinazione.<br/>            Ad esempio, consente di escludere il nostro attributo. |
+| attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | Una copia di un attributo dello strato di origine. |
+| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Specifica azioni opzionali con gli attributi dello strato di destinazione.<br/>            Ad esempio, consente di escludere il nostro attributo. |
 

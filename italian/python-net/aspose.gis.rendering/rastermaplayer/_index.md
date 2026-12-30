@@ -23,7 +23,7 @@ url: /it/python-net/aspose.gis.rendering/rastermaplayer/
 | **Name** | **Type** | **Access** | **Descrizione** |
 | :- | :- | :- | :- |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizzatore da utilizzare per renderizzare le celle del raster. |
-| opacità | double | r/w | Opacità del livello. |
+| opacity | double | r/w | Opacità del livello. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Specifica le opzioni di deformazione del livello su una mappa. |
 
 
@@ -41,6 +41,6 @@ Crea una nuova istanza.
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Livello raster. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Simbolizzatore da utilizzare per renderizzare il livello. Se <see langword=\"null\" />, verrà usato il colorizzatore predefinito. |
-| keep_open | bool | <see langword=\"true\" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword=\"false\" />. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Simbolizzatore da utilizzare per renderizzare il livello. Se <see langword="null" />, verrà usato il colorizzatore predefinito. |
+| keep_open | bool | <see langword="true" /> per lasciare il livello aperto dopo che l'oggetto [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) è stato eliminato; altrimenti, <see langword="false" />. |
 

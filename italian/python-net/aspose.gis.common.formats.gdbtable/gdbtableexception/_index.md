@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbTableException"
+title: "GdbTableException Classe"
 type: docs
 weight: 130
 url: /it/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/

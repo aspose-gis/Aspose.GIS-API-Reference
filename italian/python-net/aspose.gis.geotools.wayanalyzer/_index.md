@@ -11,5 +11,5 @@ url: /it/python-net/aspose.gis.geotools.wayanalyzer/
 ## **Classes**
 | **Classe** | **Descrizione** |
 | :- | :- |
-| [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) | Generatore di livelli di percorsi |
+| [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) | Generatore di layer di percorsi |
 | [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/) | Opzioni per trovare un percorso sulla mappa |

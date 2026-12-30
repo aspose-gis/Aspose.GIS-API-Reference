@@ -16,16 +16,16 @@ url: /it/python-net/aspose.gis.geotools/geometryoperations/
 ## **Methods**
 | **Name** | **Descrizione** |
 | :- | :- |
-| [build_centerline(polygon)](#build_centerline_polygon_1) | Crea diagramma della linea centrale per il poligono |
-| [build_centerline(sites)](#build_centerline_sites_2) | Crea diagramma della linea centrale per una collezione di punti (siti) |
+| [build_centerline(polygon)](#build_centerline_polygon_1) | Crea diagramma centerline per poligono |
+| [build_centerline(sites)](#build_centerline_sites_2) | Crea diagramma centerline per collezione di punti (siti) |
 | [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Chiude i segmenti geometrici negli anelli se necessario. |
 | [create_midpoints(geometry)](#create_midpoints_geometry_4) | Crea punti medi aggiungendo un nuovo punto al centro di ogni segmento. |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Elimina i punti che sono troppo vicini tra loro. |
-| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Estrai la collezione geometrica dal livello |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Ottieni la lunghezza della linea centrale |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Ottieni la lunghezza della linea centrale |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Crea diagramma "Voronoi" per una collezione di punti (siti) |
-| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ordina la collezione geometrica per tipo in quattro collezioni (punto, linea, poligono e altri tipi) |
+| [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Estrai la collezione di geometrie dal livello |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Ottieni la lunghezza centerline |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Ottieni la lunghezza centerline |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Crea diagramma "Voronoi" per collezione di punti (siti) |
+| [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Ordina la collezione di geometrie per tipo in quattro collezioni (punto, linea, poligono e altri tipi) |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Elimina i punti che giacciono sullo stesso segmento. |
 
 
@@ -36,19 +36,19 @@ url: /it/python-net/aspose.gis.geotools/geometryoperations/
  build_centerline(polygon) 
 ```
 
-Crea diagramma della linea centrale per il poligono
+Crea diagramma centerline per poligono
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Poligono per il diagramma della linea centrale |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Poligono per diagramma centerline |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collezione di spigoli della linea centrale |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collezione di spigoli centerline |
 
 
 ### Method: build_centerline(sites)  [static] {#build_centerline_sites_2}
@@ -58,7 +58,7 @@ Crea diagramma della linea centrale per il poligono
  build_centerline(sites) 
 ```
 
-Crea diagramma della linea centrale per una collezione di punti (siti)
+Crea diagramma centerline per collezione di punti (siti)
 
 **Parameters:**
 
@@ -70,7 +70,7 @@ Crea diagramma della linea centrale per una collezione di punti (siti)
 
 | Tipo | Descrizione |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collezione di spigoli della linea centrale |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collezione di spigoli centerline |
 
 
 ### Method: close_linear_ring(geometry)  [static] {#close_linear_ring_geometry_3}
@@ -147,19 +147,19 @@ Elimina i punti che sono troppo vicini tra loro.
  extract_geometry_collection(layer) 
 ```
 
-Estrai la collezione geometrica dal livello
+Estrai la collezione di geometrie dal livello
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Layer di input |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Livello di input |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La collezione contiene tutte le geometrie del layer di input. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La collezione contiene tutte le geometrie del layer di input |
 
 
 ### Method: get_centerline_length(polygon)  [static] {#get_centerline_length_polygon_7}
@@ -169,19 +169,19 @@ Estrai la collezione geometrica dal livello
  get_centerline_length(polygon) 
 ```
 
-Ottieni la lunghezza della linea centrale
+Ottieni la lunghezza centerline
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Poligono per il diagramma della linea centrale |
+| polygon | [Polygon](/psd/python-net/aspose.gis.geometries/polygon/) | Poligono per diagramma centerline |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| double | Lunghezza dei bordi della linea centrale. |
+| double | Lunghezza dei bordi della linea centrale |
 
 
 ### Method: get_centerline_length(sites)  [static] {#get_centerline_length_sites_8}
@@ -191,7 +191,7 @@ Ottieni la lunghezza della linea centrale
  get_centerline_length(sites) 
 ```
 
-Ottieni la lunghezza della linea centrale
+Ottieni la lunghezza centerline
 
 **Parameters:**
 
@@ -203,7 +203,7 @@ Ottieni la lunghezza della linea centrale
 
 | Tipo | Descrizione |
 | :- | :- |
-| double | Lunghezza dei bordi della linea centrale. |
+| double | Lunghezza dei bordi della linea centrale |
 
 
 ### Method: make_voronoi_graph(sites)  [static] {#make_voronoi_graph_sites_9}
@@ -213,7 +213,7 @@ Ottieni la lunghezza della linea centrale
  make_voronoi_graph(sites) 
 ```
 
-Crea diagramma "Voronoi" per una collezione di punti (siti)
+Crea diagramma "Voronoi" per collezione di punti (siti)
 
 **Parameters:**
 
@@ -225,7 +225,7 @@ Crea diagramma "Voronoi" per una collezione di punti (siti)
 
 | Tipo | Descrizione |
 | :- | :- |
-| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collezione dei bordi del diagramma di Voronoi. |
+| System.Collections.Generic.List<Aspose.Gis.Geometries.LineString> | Collezione dei bordi del diagramma di Voronoi |
 
 
 ### Method: order_geometry_collection(geometry)  [static] {#order_geometry_collection_geometry_10}
@@ -235,19 +235,19 @@ Crea diagramma "Voronoi" per una collezione di punti (siti)
  order_geometry_collection(geometry) 
 ```
 
-Ordina la collezione geometrica per tipo in quattro collezioni (punto, linea, poligono e altri tipi)
+Ordina la collezione di geometrie per tipo in quattro collezioni (punto, linea, poligono e altri tipi)
 
 **Parameters:**
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Collezione di geometrie per ordine. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Collezione di geometrie per l'ordine |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La collezione contiene quattro collezioni (punto, linea, poligono e altro tipo). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La collezione contiene quattro collezioni (punto, linea, poligono e altro tipo) |
 
 
 ### Method: simplify_segments(geometry, options)  [static] {#simplify_segments_geometry_options_11}
@@ -263,13 +263,13 @@ Elimina i punti che giacciono sullo stesso segmento.
 
 | Parametro | Tipo | Descrizione |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometria per l'eliminazione del punto extra. |
-| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Opzioni per l'eliminazione del punto extra. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometria per eliminare il punto extra |
+| options | [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Opzioni per eliminare il punto extra |
 
 **Returns**
 
 | Tipo | Descrizione |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometria dopo l'eliminazione del punto extra. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La geometria dopo aver eliminato il punto extra |
 
 

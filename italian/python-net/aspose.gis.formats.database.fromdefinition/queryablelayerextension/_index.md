@@ -1,5 +1,5 @@
 ---
-title: "Classe QueryableLayerExtension"
+title: "QueryableLayerExtension Classe"
 type: docs
 weight: 30
 url: /it/python-net/aspose.gis.formats.database.fromdefinition/queryablelayerextension/

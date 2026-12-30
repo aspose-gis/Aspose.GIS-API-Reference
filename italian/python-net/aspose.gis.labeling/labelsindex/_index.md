@@ -1,5 +1,5 @@
 ---
-title: "LabelsIndex Classe"
+title: "Classe LabelsIndex"
 type: docs
 weight: 80
 url: /it/python-net/aspose.gis.labeling/labelsindex/
