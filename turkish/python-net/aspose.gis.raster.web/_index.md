@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.raster.web/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | Soyut Web Döşeme Modeli. |
-| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Web döşemelerine erişim sağlar. |
+| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | Web döşemelere erişim sağlar. |

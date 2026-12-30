@@ -14,8 +14,8 @@ Bir [Geometry](/psd/python-net/aspose.gis.geometries/geometry/) topolojik boyutu
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | LINE | 1-boyutlu (bir çizgi). |
 | POINT | 0-boyutlu (bir nokta). |
-| YÜZEY | 2 boyutlu (bir yüzey). |
+| YÜZEY | 2-boyutlu (bir yüzey). |

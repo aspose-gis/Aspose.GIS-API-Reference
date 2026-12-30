@@ -16,17 +16,17 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MultiPoint()](#MultiPoint__1) | MultiPoint sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | koordinatlar | System.Collections.Generic.List<Coordinate> | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | sembol | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

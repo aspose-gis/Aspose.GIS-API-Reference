@@ -16,9 +16,9 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| instance [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Bir <c>NullSymbolizer</c> örneği alır. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
+| instance [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | <c>NullSymbolizer</c> örneğini alır. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
 
 

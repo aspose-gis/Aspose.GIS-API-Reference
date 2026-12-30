@@ -1,5 +1,5 @@
 ---
-title: "Rule Sınıfı"
+title: "Kural Sınıfı"
 type: docs
 weight: 90
 url: /tr/python-net/aspose.gis.rendering.symbolizers/rule/
@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/rule/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | Bu kuralın "else-rule" olup olmadığını gösteren bir değer alır. |
 | is_filter_rule | bool | r | Bu kuralın "filter-rule" olup olmadığını gösteren bir değer alır. |
 | symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Özelliğe uygulanacak sembolleyici. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Filtre kuralıyla eşleşmediği her durumda bir sembolleyiciyi özelliğe uygulayan yeni bir kural oluşturur. |
+| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Herhangi bir filtre kuralına uymadığında özelliğe bir sembolleyici uygulayan yeni bir kural oluşturur. |
 
 
 ### Method: create_else_rule(symbolizer)  [static] {#create_else_rule_symbolizer_1}
@@ -32,7 +32,7 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/rule/
  create_else_rule(symbolizer) 
 ```
 
-Filtre kuralıyla eşleşmediği her durumda bir sembolleyiciyi özelliğe uygulayan yeni bir kural oluşturur.
+Herhangi bir filtre kuralına uymadığında özelliğe bir sembolleyici uygulayan yeni bir kural oluşturur.
 
 **Parameters:**
 
@@ -44,6 +44,6 @@ Filtre kuralıyla eşleşmediği her durumda bir sembolleyiciyi özelliğe uygul
 
 | Tür | Açıklama |
 | :- | :- |
-| [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Yeni Rule nesnesi. |
+| [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Yeni Kural nesnesi. |
 
 

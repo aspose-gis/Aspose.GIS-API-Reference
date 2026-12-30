@@ -16,20 +16,20 @@ url: /tr/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PointLabelPlacement()](#PointLabelPlacement__1) | Yeni bir örnek oluşturur. |
 | [PointLabelPlacement(other)](#PointLabelPlacement_other_2) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Bir etiketin hangi tarafının nokta konumuyla yatay olarak hizalanacağını belirtir. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Nokta konumundan etiketin bağlama noktasına yatay ofseti belirtir. |
-| rotasyon | double | r/w | Etiketin derece cinsinden dönüşünü belirtir. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Nokta konumundan etiketin bağlama noktasına olan yatay offseti belirtir. |
+| dönme | double | r/w | Etiketin derece cinsinden dönüşünü belirtir. |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Bir etiketin hangi tarafının nokta konumuyla dikey olarak hizalanacağını belirtir. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Nokta konumundan etiketin bağlama noktasına dikey ofseti belirtir. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Nokta konumundan etiketin bağlama noktasına olan dikey offseti belirtir. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Bu örneği klonlar. |
 

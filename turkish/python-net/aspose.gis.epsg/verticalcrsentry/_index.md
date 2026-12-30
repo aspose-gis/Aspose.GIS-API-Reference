@@ -1,5 +1,5 @@
 ---
-title: "VerticalCrsEntry Sınıf"
+title: "VerticalCrsEntry Sınıfı"
 type: docs
 weight: 130
 url: /tr/python-net/aspose.gis.epsg/verticalcrsentry/
@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.epsg/verticalcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [VerticalCrsEntry()](#VerticalCrsEntry__1) | VerticalCrsEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | unit_code | int | r |  |
 | yukarı | bool | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, unit_code, datum_code, up)](#create_name_unit_code_datum_code_up_1) |    |
 
@@ -52,7 +52,7 @@ VerticalCrsEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | unit_code | int |  |
 | datum_code | int |  |
 | yukarı | bool |  |

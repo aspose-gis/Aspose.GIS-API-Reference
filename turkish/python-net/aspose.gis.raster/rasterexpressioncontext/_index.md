@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.raster/rasterexpressioncontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RasterExpressionContext()](#RasterExpressionContext__1) | RasterExpressionContext sınıfının yeni bir örneğini başlatır |
-| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | Bir [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) örneği oluşturun |
+| [RasterExpressionContext(cell_x, cell_y)](#RasterExpressionContext_cell_x_cell_y_2) | Bir örnek oluşturun [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | cell_x | int | r | Sütun değerini (x-koordinatı) alır veya ayarlar. Numaralandırma 0'dan başlar. |
 | cell_y | int | r | Satır değerini (y-koordinatı) alır veya ayarlar. Numaralandırma 0'dan başlar. |
@@ -41,7 +41,7 @@ RasterExpressionContext sınıfının yeni bir örneğini başlatır
  RasterExpressionContext(cell_x, cell_y) 
 ```
 
-Bir [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/) örneği oluşturun
+Bir örnek oluşturun [RasterExpressionContext](/psd/python-net/aspose.gis.raster/rasterexpressioncontext/)
 
 **Parameters:**
 

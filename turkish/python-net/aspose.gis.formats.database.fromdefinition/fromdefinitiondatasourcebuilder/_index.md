@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add_attribute(name, type)](#add_attribute_name_type_1) | Özellik özniteliği için bilgi içerecek alanın adını yapılandırır. |
 | [build()](#build__2) | Yöntem, [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) uygulamasını alır. |
@@ -35,7 +35,7 @@ url: /tr/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Öznitelik için veritabanı alanının adı. |
+| ad | dize | Öznitelik için veritabanı alanının adı. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Veritabanından gelen verilerin dönüştürülmesi gereken veri tipi. |
 
 **Returns**
@@ -58,7 +58,7 @@ Yöntem, [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database
 
 | Tür | Açıklama |
 | :- | :- |
-| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Uygulaması [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
+| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) uygulaması |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_3}
@@ -74,7 +74,7 @@ Geometrinin çıkarılacağı alanın adını yapılandırır.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Geometri alanının adı. |
+| ad | dize | Geometri alanının adı. |
 
 **Returns**
 
@@ -96,7 +96,7 @@ Değişikliklerin izlenmesine izin veren zorunlu ayar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Bir özelliğin benzersiz olarak tanımlanmasını sağlayacak bir öznitelik. |
+| ad | dize | Bir özelliğin benzersiz şekilde tanımlanmasını sağlayacak bir öznitelik. |
 | overwrite_same_key | bool | Bu bayrak true olarak ayarlanırsa, katmanda zaten bulunan aynı benzersiz tanımlayıcıya sahip yeni eklenen özellikler, <br/>            mevcut olanı üzerine yazılacak ve farklılıklar bulunursa veri güncellenmiş olarak okunacaktır.<br/>            Aksi takdirde bir istisna fırlatılacaktır. |
 
 **Returns**

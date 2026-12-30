@@ -16,15 +16,15 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GdbShapeFieldDescription()](#GdbShapeFieldDescription__1) | GdbShapeFieldDescription sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| alias | string | r/w |  |
+| takma ad | dize | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| default_value | object | r/w |  |
+| default_value | nesne | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | has_m | bool | r/w |  |
 | has_z | bool | r/w |  |
@@ -32,10 +32,10 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 | m_origin | double | r/w |  |
 | m_scale | double | r/w |  |
 | m_tolerance | double | r/w |  |
-| ad | string | r/w |  |
-| srs_wkt | string | r/w |  |
-| unknown_srs_string [static] | string | r |  |
-| genişlik | uint | r/w |  |
+| ad | dize | r/w |  |
+| srs_wkt | dize | r/w |  |
+| unknown_srs_string [static] | dize | r |  |
+| width | uint | r/w |  |
 | x_origin | double | r/w |  |
 | xy_scale | double | r/w |  |
 | xy_tolerance | double | r/w |  |

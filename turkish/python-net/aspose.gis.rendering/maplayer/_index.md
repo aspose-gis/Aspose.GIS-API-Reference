@@ -14,8 +14,8 @@ url: /tr/python-net/aspose.gis.rendering/maplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| opaklık | double | r/w | Katmanın opaklığı. |
+| opacity | double | r/w | Katmanın opaklığı. |
 
 

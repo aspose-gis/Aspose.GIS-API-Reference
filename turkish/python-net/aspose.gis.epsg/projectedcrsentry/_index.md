@@ -14,20 +14,20 @@ url: /tr/python-net/aspose.gis.epsg/projectedcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [ProjectedCrsEntry()](#ProjectedCrsEntry__1) | ProjectedCrsEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| axises_orientation | string | r |  |
+| axises_orientation | dize | r |  |
 | geographic_crs_code | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | projection_method_code | int | r |  |
 | projection_parameters_value_code | int | r |  |
 | unit_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, geog_crs_code, unit_code, projection_method_code, projection_parameters_value_code, axises_orientation)](#create_name_geog_crs_code_unit_code_projection_method_code_projection_parameters_value_code_axises_orientation_1) |    |
 
@@ -54,12 +54,12 @@ ProjectedCrsEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | geog_crs_code | int |  |
 | unit_code | int |  |
 | projection_method_code | int |  |
 | projection_parameters_value_code | int |  |
-| axises_orientation | string |  |
+| axises_orientation | dize |  |
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine Sınıf"
+title: "MeasuredLine Sınıfı"
 type: docs
 weight: 60
 url: /tr/python-net/aspose.gis.labeling.line/measuredline/
@@ -14,20 +14,20 @@ url: /tr/python-net/aspose.gis.labeling.line/measuredline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MeasuredLine(line)](#MeasuredLine_line_1) | MeasuredLine sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | distance_to_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | is_closed | bool | r |  |
-| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
+| çizgi | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
 | middle_of_line | double | r |  |
 | segment_lengths | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | total_line_length | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_point_by_distance(distance_along_line)](#get_point_by_distance_distance_along_line_1) |    |
 | [get_segment_index(distance_along_line)](#get_segment_index_distance_along_line_2) |    |
@@ -46,7 +46,7 @@ MeasuredLine sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
+| çizgi | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
 
 ### Method: get_point_by_distance(distance_along_line) {#get_point_by_distance_distance_along_line_1}
 

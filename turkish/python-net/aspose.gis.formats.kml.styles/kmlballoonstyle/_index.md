@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [KmlBalloonStyle()](#KmlBalloonStyle__1) | KmlBalloonStyle sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Grafik öğesinin arka plan rengini belirtir. Varsayılan değer . |
-| display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Balonun görüntülenip görüntülenmeyeceğini kontrol eder. Varsayılan değer [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | r/w | Balonda görüntülenen metni belirtir. Varsayılan değer <see langword=\"null\" />. |
+| display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Balonun görüntülenip görüntülenmeyeceğini kontrol eder. Varsayılan değer [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/). |
+| text | dize | r/w | Balonda görüntülenen metni belirtir. Varsayılan değer <see langword=\"null\" />. |
 | text_color | System.Drawing.Color | r/w | Metnin ön plan rengini belirtir. Varsayılan değer . |
 
 

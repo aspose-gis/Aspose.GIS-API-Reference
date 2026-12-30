@@ -16,18 +16,18 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | RuleBasedSymbolizer sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Bir kural ekler. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Filtreleme kuralına uymayan özelliklere uygulanacak bir symbolizer ekler. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir sembolizatör ekler. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -61,11 +61,11 @@ Bir kural ekler.
  add_else_rule(symbolizer) 
 ```
 
-Filtreleme kuralına uymayan özelliklere uygulanacak bir symbolizer ekler.
+Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir sembolizatör ekler.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Bir symbolizer. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Bir sembolizatör. |
 

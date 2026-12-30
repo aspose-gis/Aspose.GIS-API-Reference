@@ -16,9 +16,9 @@ url: /tr/python-net/aspose.gis.formats.postgis/postgisdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [from_definition(table_name)](#from_definition_table_name_1) | Veri kaynağını [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) yapılandırma sürecinin başlatılmasına izin verir, böylece onunla daha ileri çalışmalar yapılabilir. |
+| [from_definition(table_name)](#from_definition_table_name_1) | [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) veri kaynağını yapılandırma sürecinin başlatılmasına izin verir, böylece onunla daha ileri çalışmalar yapılabilir. |
 | [from_query(query)](#from_query_query_2) | Özel veritabanı sorguları için veri kaynağını yapılandırma. |
 
 
@@ -29,13 +29,13 @@ url: /tr/python-net/aspose.gis.formats.postgis/postgisdriver/
  from_definition(table_name) 
 ```
 
-Veri kaynağını [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) yapılandırma sürecinin başlatılmasına izin verir, böylece onunla daha ileri çalışmalar yapılabilir.
+[IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) veri kaynağını yapılandırma sürecinin başlatılmasına izin verir, böylece onunla daha ileri çalışmalar yapılabilir.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| table_name | string | Verinin çıkarılacağı veritabanı tablosunun adı |
+| table_name | dize | Verilerin çıkarılacağı veritabanı tablosunun adı |
 
 **Returns**
 
@@ -57,7 +57,7 @@ Veri kaynağını [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| query | string | Sorgu dizesi. |
+| query | dize | Sorgu dizesi. |
 
 **Returns**
 

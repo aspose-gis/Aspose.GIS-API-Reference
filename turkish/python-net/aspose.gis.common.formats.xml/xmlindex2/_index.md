@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.common.formats.xml/xmlindex2/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [XmlIndex2(stream)](#XmlIndex2_stream_1) | XmlIndex2 sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | sayım | int | r |  |
 | offsets_pos | System.Collections.Generic.IReadOnlyList<long> | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | build(root_name, split_name, symbol_to_replace_illegal) |  |
 | build(root_name, split_names, symbol_to_replace_illegal) |  |

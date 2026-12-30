@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.formats.gpx/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [GpxDriver](/psd/python-net/aspose.gis.formats.gpx/gpxdriver/) | GPX formatı için bir sürücü. |
 | [GpxOptions](/psd/python-net/aspose.gis.formats.gpx/gpxoptions/) | GPX formatı için sürücüye özgü seçenekler. |

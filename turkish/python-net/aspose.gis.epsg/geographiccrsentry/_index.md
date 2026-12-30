@@ -1,5 +1,5 @@
 ---
-title: "GeographicCrsEntry Sınıf"
+title: "GeographicCrsEntry Sınıfı"
 type: docs
 weight: 50
 url: /tr/python-net/aspose.gis.epsg/geographiccrsentry/
@@ -14,20 +14,20 @@ url: /tr/python-net/aspose.gis.epsg/geographiccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GeographicCrsEntry()](#GeographicCrsEntry__1) | GeographicCrsEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
-| kullanımdan kaldırıldı | bool | r |  |
-| ad | string | r |  |
+| kullanımdan kaldırılmış | bool | r |  |
+| ad | dize | r |  |
 | üç_boyutlu | bool | r |  |
 | to_wgs_84_entry_index | int | r |  |
 | unit_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)](#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1) |    |
 
@@ -54,12 +54,12 @@ GeographicCrsEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | to_wgs_84_entry_index | int |  |
 | datum_code | int |  |
 | unit_code | int |  |
 | üç_boyutlu | bool |  |
-| kullanımdan kaldırıldı | bool |  |
+| kullanımdan kaldırılmış | bool |  |
 
 **Returns**
 

@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [BursaWolfParameters(dx, dy, dz)](#BursaWolfParameters_dx_dy_dz_1) | Yeni bir [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) örneği oluşturur. |
 | [BursaWolfParameters(dx, dy, dz, rx, ry, rz, scale)](#BursaWolfParameters_dx_dy_dz_rx_ry_rz_scale_2) | Yeni bir [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) örneği oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | dx | double | r | Dx metre cinsinden. |
 | dy | double | r | Dy metre cinsinden. |
 | dz | double | r | Dz metre cinsinden. |
 | is_null | bool | r | Bu örneğin [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) olup olmadığını belirleyin. |
-| null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Parametrelerin bilinmediğini gösteren özel değer. |
+| null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Parametrelerin bilinmediğini gösteren özel bir değer. |
 | rx | double | r | Rx saniye cinsinden. |
 | ry | double | r | Ry saniye cinsinden. |
 | rz | double | r | Rz saniye cinsinden. |

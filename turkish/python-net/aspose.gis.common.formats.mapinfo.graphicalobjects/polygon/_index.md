@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Polygon()](#Polygon__1) | Polygon sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | dış_halka | System.Collections.Generic.List<Coordinate> | r/w |  |
 | iç_halkalar | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |

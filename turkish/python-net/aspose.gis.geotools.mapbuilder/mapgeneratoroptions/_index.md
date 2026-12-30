@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapGeneratorOptions()](#MapGeneratorOptions__1) | Varsayılan seçenekleri kullanarak bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | yükseklik | int | r/w | Haritanın yüksekliği (satır sayısı). |
-| genişlik | int | r/w | Haritanın genişliği (sütun sayısı). |
+| width | int | r/w | Haritanın genişliği (sütun sayısı). |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Nesneyi birbirine kopyala. |
+| [clone()](#clone__1) | Nesneyi birbirine klonla. |
 
 
 ### Constructor: MapGeneratorOptions() {#MapGeneratorOptions__1}
@@ -44,12 +44,12 @@ Varsayılan seçenekleri kullanarak bir örnek oluştur.
  clone() 
 ```
 
-Nesneyi birbirine kopyala.
+Nesneyi birbirine klonla.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | Nesneyi birbirine kopyala [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
+| [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | Nesneyi birbirine klonla [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/). |
 
 

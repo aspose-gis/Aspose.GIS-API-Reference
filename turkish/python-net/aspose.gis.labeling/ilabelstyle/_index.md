@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.labeling/ilabelstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [measure_text(text)](#measure_text_text_1) |    |
 | [measure_text_characters(text)](#measure_text_characters_text_2) |    |
@@ -33,7 +33,7 @@ url: /tr/python-net/aspose.gis.labeling/ilabelstyle/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 
 **Returns**
 
@@ -55,7 +55,7 @@ url: /tr/python-net/aspose.gis.labeling/ilabelstyle/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 
 **Returns**
 

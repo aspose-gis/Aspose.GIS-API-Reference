@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.labeling.line/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [CompoundLabelPosition](/psd/python-net/aspose.gis.labeling.line/compoundlabelposition/) |  |
 | [CurvedLinePlacer](/psd/python-net/aspose.gis.labeling.line/curvedlineplacer/) |  |

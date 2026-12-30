@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.painting/polylinesshape/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PolylinesShape()](#PolylinesShape__1) | PolylinesShape sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| çoklu çizgiler | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
+| polylines | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | add_polyline(coordinates) |  |
 | add_rectangle(rectangle) |  |

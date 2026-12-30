@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.formats.pngw/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [PngWDriver](/psd/python-net/aspose.gis.formats.pngw/pngwdriver/) | PngW rasteri için bir sürücü. |

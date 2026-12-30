@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.painting/placedcharacter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PlacedCharacter()](#PlacedCharacter__1) | PlacedCharacter sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
-| döndür | double | r/w |  |
+| rotate | double | r/w |  |
 | sembol | char | r/w |  |
 
 

@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbase/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | kodlama | System.Text.Encoding | r |  |
 | alanlar | System.Collections.Generic.IList<DBaseField> | r |  |
-| records_count | long | r |  |
+| kayıt_sayısı | long | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | add_field(name, type, width, precision) |  |
 | [add_record()](#add_record__1) |    |
@@ -83,7 +83,7 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
@@ -198,7 +198,7 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 | kodlama | System.Text.Encoding |  |
 
 **Returns**
@@ -274,7 +274,7 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: read_date(record_index, field_index, is_ignore_wrong_data) {#read_date_record_index_field_index_is_ignore_wrong_data_11}
@@ -321,7 +321,7 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: read_integer(record_index, field_index, is_ignore_wrong_data) {#read_integer_record_index_field_index_is_ignore_wrong_data_13}

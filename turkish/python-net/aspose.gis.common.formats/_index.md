@@ -9,9 +9,9 @@ url: /tr/python-net/aspose.gis.common.formats/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [DelayedReadWriteStream](/psd/python-net/aspose.gis.common.formats/delayedreadwritestream/) |  |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **Numaralandırma** | **Açıklama** |
 | :- | :- |

@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheadercon
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | FILE_MAGIC_NUMBER [static] | int | r |  |
 | HEADER_OBJECT_SIZES [static] | byte | r |  |

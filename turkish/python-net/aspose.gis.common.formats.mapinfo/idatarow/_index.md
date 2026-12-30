@@ -1,5 +1,5 @@
 ---
-title: "IDataRow Sınıf"
+title: "IDataRow Sınıfı"
 type: docs
 weight: 110
 url: /tr/python-net/aspose.gis.common.formats.mapinfo/idatarow/
@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | fields_count | int | r |  |
 | row_number | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [is_null(field_index)](#is_null_field_index_1) |    |
 | [read_character(field_index)](#read_character_field_index_2) |    |
@@ -75,7 +75,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: read_date(field_index) {#read_date_field_index_3}

@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.common/abstractpathinternal/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| konum | string | r |  |
+| location | dize | r |  |
 | separator | char | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -43,7 +43,7 @@ url: /tr/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 
@@ -119,7 +119,7 @@ url: /tr/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| new_extension | string |  |
+| yeni_uzantı | dize |  |
 
 **Returns**
 
@@ -141,7 +141,7 @@ url: /tr/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 

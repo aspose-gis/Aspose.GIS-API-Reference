@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.epsg/ellipsoidentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [EllipsoidEntry()](#EllipsoidEntry__1) | EllipsoidEntry sınıfının yeni bir örneğini başlatır |
 | [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | EllipsoidEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | inverse_flattening | double | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | semi_major_axis | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, semi_major_axis, inverse_flattening)](#create_name_semi_major_axis_inverse_flattening_1) |    |
 
@@ -52,7 +52,7 @@ EllipsoidEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | semi_major_axis | double |  |
 | inverse_flattening | double |  |
 
@@ -69,7 +69,7 @@ EllipsoidEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | semi_major_axis | double |  |
 | inverse_flattening | double |  |
 

@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MifTokenizer(path)](#MifTokenizer_path_1) | MifTokenizer sınıfının yeni bir örneğini başlatır |
 | [MifTokenizer(path)](#MifTokenizer_path_2) | MifTokenizer sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | kodlama | System.Text.Encoding | r/w |  |
 | line_number | long | r |  |
-| position | long | r |  |
+| konum | long | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [peek_token()](#peek_token__1) |    |
 | [read_char(description)](#read_char_description_2) |    |
@@ -52,7 +52,7 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 ### Constructor: MifTokenizer(path) {#MifTokenizer_path_2}
 
@@ -98,7 +98,7 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| açıklama | string |  |
+| açıklama | dize |  |
 
 **Returns**
 
@@ -120,7 +120,7 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| açıklama | string |  |
+| açıklama | dize |  |
 
 **Returns**
 
@@ -142,7 +142,7 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| açıklama | string |  |
+| açıklama | dize |  |
 
 **Returns**
 
@@ -164,13 +164,13 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| açıklama | string |  |
+| açıklama | dize |  |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: read_string(description) {#read_string_description_6}
@@ -186,13 +186,13 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| açıklama | string |  |
+| açıklama | dize |  |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 
 ### Method: read_token() {#read_token__7}
@@ -225,7 +225,7 @@ MifTokenizer sınıfının yeni bir örneğini başlatır
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | expected_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) |  |
-| açıklama | string |  |
+| açıklama | dize |  |
 
 **Returns**
 

@@ -14,10 +14,10 @@ url: /tr/python-net/aspose.gis/gisexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [GisException()](#GisException__1) | Yeni bir [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfı örneği başlatır. |
-| [GisException(message)](#GisException_message_2) | Yeni bir [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfı örneği başlatır. |
+| [GisException()](#GisException__1) | [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfının yeni bir örneğini başlatır. |
+| [GisException(message)](#GisException_message_2) | [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfının yeni bir örneğini başlatır. |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /tr/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-Yeni bir [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfı örneği başlatır.
+[GisException](/psd/python-net/aspose.gis/gisexception/) sınıfının yeni bir örneğini başlatır.
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,11 +36,11 @@ Yeni bir [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfı örn
  GisException(message) 
 ```
 
-Yeni bir [GisException](/psd/python-net/aspose.gis/gisexception/) sınıfı örneği başlatır.
+[GisException](/psd/python-net/aspose.gis/gisexception/) sınıfının yeni bir örneğini başlatır.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| mesaj | string | Hata hakkında açıklama içeren mesaj. |
+| mesaj | dize | Hatayı açıklayan mesaj. |
 

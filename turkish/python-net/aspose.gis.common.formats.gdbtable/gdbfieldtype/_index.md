@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BINARY |  |
 | DATE_TIME |  |
@@ -27,5 +27,5 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
 | OBJECT_ID |  |
 | RASTER |  |
 | SHAPE |  |
-| DİZİ |  |
+| STRING |  |
 | XML |  |

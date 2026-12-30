@@ -5,7 +5,7 @@ weight: 160
 url: /tr/python-net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 
-Bir görüntü koordinat sisteminin birimlerini belirtir.
+Bir görüntü koordinat sistemi için birimleri belirtir.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -14,8 +14,8 @@ Bir görüntü koordinat sisteminin birimlerini belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | FRACTION | x değerinin simgenin bir kesri olduğunu gösterir. |
 | INSET_PIXELS | Simgenin sağ kenarından girintiyi gösterir. |
-| PİKSEL | x değerini piksel cinsinden gösterir. |
+| PIXELS | Piksel cinsinden x değerini gösterir. |

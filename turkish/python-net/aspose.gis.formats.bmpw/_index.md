@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.formats.bmpw/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | BmpW rasterı için bir sürücü. |

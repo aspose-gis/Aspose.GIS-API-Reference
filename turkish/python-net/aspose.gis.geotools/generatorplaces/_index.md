@@ -1,11 +1,11 @@
 ---
-title: "GeneratorPlaces Sayımı"
+title: "GeneratorPlaces Sıralaması"
 type: docs
 weight: 210
 url: /tr/python-net/aspose.gis.geotools/generatorplaces/
 ---
 
-[GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) tarafından kullanılan nesne yerlerini tanımlar.
+Nesne konumlarını [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) kullanarak tanımlar.
 
 **Module:** [aspose.gis.geotools](/psd/python-net/aspose.gis.geotools/)
 
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.geotools/generatorplaces/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| RANDOM | Rastgele yerler. |
+| RANDOM | Yerler rastgele. |
 | REGULAR | Merkezlerdeki yerler |

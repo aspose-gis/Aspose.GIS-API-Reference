@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.common.formats.wkt/wktnumber/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [WktNumber(value)](#WktNumber_value_1) | WktNumber sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | double | r |  |
+| değer | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -45,7 +45,7 @@ WktNumber sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| value | double |  |
+| değer | double |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 
@@ -60,7 +60,7 @@ WktNumber sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | dize |  |
 
 **Returns**
 
@@ -98,6 +98,6 @@ WktNumber sınıfının yeni bir örneğini başlatır
 
 | Tür | Açıklama |
 | :- | :- |
-| string |  |
+| dize |  |
 
 

@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common.io/bomstream/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [BomStream(stream)](#BomStream_stream_1) | BomStream sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | bom_offset | int | r |  |
 

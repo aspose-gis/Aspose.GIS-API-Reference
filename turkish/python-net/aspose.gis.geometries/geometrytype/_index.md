@@ -1,5 +1,5 @@
 ---
-title: "GeometryType Enumerasyonu"
+title: "GeometryType Sıralaması"
 type: docs
 weight: 340
 url: /tr/python-net/aspose.gis.geometries/geometrytype/
@@ -14,10 +14,10 @@ Bir katmandaki geometrinin türü.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| CIRCULAR_STRING | Geometri bir [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
-| COMPOUND_CURVE | Geometri bir [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
+| CIRCULAR_STRING | Geometri bir [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/) nesnedir. |
+| COMPOUND_CURVE | Geometri bir [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/) nesnedir. |
 | CURVE_POLYGON | Geometri bir [ICurvePolygon](/psd/python-net/aspose.gis.geometries/icurvepolygon/). |
 | GEOMETRY_COLLECTION | Geometri bir [IGeometryCollection](/psd/python-net/aspose.gis.geometries/igeometrycollection/). |
 | LINEAR_RING | Geometri bir [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/). |

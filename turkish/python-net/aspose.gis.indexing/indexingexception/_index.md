@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.indexing/indexingexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [IndexingException()](#IndexingException__1) | IndexingException sınıfının yeni bir örneğini başlatır |
 | [IndexingException(message)](#IndexingException_message_2) | IndexingException sınıfının yeni bir örneğini başlatır |
@@ -42,5 +42,5 @@ IndexingException sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| mesaj | string |  |
+| mesaj | dize |  |
 

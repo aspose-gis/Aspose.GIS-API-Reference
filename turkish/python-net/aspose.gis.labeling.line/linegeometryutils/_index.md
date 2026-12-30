@@ -1,5 +1,5 @@
 ---
-title: "LineGeometryUtils Sınıf"
+title: "LineGeometryUtils Sınıfı"
 type: docs
 weight: 40
 url: /tr/python-net/aspose.gis.labeling.line/linegeometryutils/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.labeling.line/linegeometryutils/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [angle(end, start)](#angle_end_start_1) |    |
 | [angle_anti(end, start)](#angle_anti_end_start_2) |    |

@@ -16,14 +16,14 @@ url: /tr/python-net/aspose.gis.rendering/rastermaplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Raster hücrelerini renderlemek için kullanılacak renkleyici. |
-| opaklık | double | r/w | Katmanın opaklığı. |
+| opacity | double | r/w | Katmanın opaklığı. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Harita üzerindeki katmanın bükülme seçeneklerini belirtir. |
 
 
@@ -42,5 +42,5 @@ Yeni bir örnek oluşturur.
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Raster katmanı. |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Katmanı renderlemek için kullanılacak sembolleyici. Eğer <see langword=\"null\" /> ise, varsayılan renkleyici kullanılacaktır. |
-| keep_open | bool | <see langword=\"true\" /> katmanı, [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) nesnesi serbest bırakıldıktan sonra açık bırakmak için; aksi takdirde <see langword=\"false\" />. |
+| keep_open | bool | <see langword=\"true\" /> katmanı, [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) nesnesi serbest bırakıldıktan sonra açık bırakmak için; aksi takdirde, <see langword=\"false\" />. |
 

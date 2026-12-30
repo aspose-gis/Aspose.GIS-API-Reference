@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.rendering.formats.bmp/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
-| [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | BMP dosyasına render eden bir [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) ve [Map](/psd/python-net/aspose.gis.rendering/map/) |
+| [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | BMP dosyasına [Map](/psd/python-net/aspose.gis.rendering/map/) render eden bir [Renderer](/psd/python-net/aspose.gis.rendering/renderer/). |

@@ -16,18 +16,18 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MarkerPatternFill()](#MarkerPatternFill__1) | Yeni bir [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) sınıfı örneği başlatır. |
 | [MarkerPatternFill(other)](#MarkerPatternFill_other_2) | Yeni bir [MarkerPatternFill](/psd/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/) sınıfı örneği başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Çift yatay satırlardaki işaretçiler için yatay kaydırmayı belirtir. |
+| horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Çift yatay satırlardaki işaretçiler için yatay ofseti belirtir. |
 | horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | İşaretçiler arasındaki yatay aralığı belirtir. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Doldurma için işaretçi sembolizörünü belirtir. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
-| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Çift dikey satırlardaki işaretçiler için dikey kaydırmayı belirtir. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Doldurma için işaretçi sembolizatörünü belirtir. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
+| vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Çift dikey satırlardaki işaretçiler için dikey ofseti belirtir. |
 | vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | İşaretçiler arasındaki dikey aralığı belirtir. |
 
 

@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.formats.xyztile/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) | XyzTiles formatı için bir bağlantı. |
 | [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | XyzTiles, [XyzTile](/psd/python-net/aspose.gis.formats.xyztile/xyztile/) nesnelerine erişim sağlar. |

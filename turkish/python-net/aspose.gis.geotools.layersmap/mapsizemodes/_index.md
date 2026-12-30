@@ -5,7 +5,7 @@ weight: 60
 url: /tr/python-net/aspose.gis.geotools.layersmap/mapsizemodes/
 ---
 
-[LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) için Harita boyutu modları.
+[LayersMapBuilder](/psd/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/) için harita boyut modları.
 
 **Module:** [aspose.gis.geotools.layersmap](/psd/python-net/aspose.gis.geotools.layersmap/)
 
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.geotools.layersmap/mapsizemodes/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | AUTO | Otomatik harita boyutları. |
 | CUSTOM | Seçeneklerden boyutları kullanın [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) ve [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |

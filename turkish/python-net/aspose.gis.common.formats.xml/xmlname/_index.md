@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.common.formats.xml/xmlname/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [XmlName(local_name)](#XmlName_local_name_1) | XmlName sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| local_name | string | r |  |
+| local_name | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [equals_name(name_of_local)](#equals_name_name_of_local_1) |    |
 
@@ -40,7 +40,7 @@ XmlName sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| local_name | string |  |
+| local_name | dize |  |
 
 ### Method: equals_name(name_of_local) {#equals_name_name_of_local_1}
 
@@ -55,7 +55,7 @@ XmlName sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| name_of_local | string |  |
+| name_of_local | dize |  |
 
 **Returns**
 

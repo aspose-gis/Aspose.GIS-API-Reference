@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.formats.xyztile/xyzconnection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [XyzConnection(url_template)](#XyzConnection_url_template_1) | Yeni bir [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) örneği oluşturun. |
+| [XyzConnection(url_template)](#XyzConnection_url_template_1) | Yeni bir [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) örneği oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| url | string | r | Url şablonu. |
+| url | dize | r | Url şablonu. |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}
@@ -30,11 +30,11 @@ url: /tr/python-net/aspose.gis.formats.xyztile/xyzconnection/
  XyzConnection(url_template) 
 ```
 
-Yeni bir [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) örneği oluşturun.
+Yeni bir [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/) örneği oluştur.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| url_template | string | Döşeme sunucusu URL şablonu. Bu şablon {z}, {x} ve {y} yer tutucularını içerir. |
+| url_template | dize | Döşeme sunucusu URL şablonu. Bu şablon {z}, {x} ve {y} yer tutucularını içerir. |
 

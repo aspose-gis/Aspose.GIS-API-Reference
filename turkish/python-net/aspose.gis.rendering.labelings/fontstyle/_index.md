@@ -1,5 +1,5 @@
 ---
-title: "FontStyle Sınıflandırması"
+title: "FontStyle Sınıflaması"
 type: docs
 weight: 90
 url: /tr/python-net/aspose.gis.rendering.labelings/fontstyle/
@@ -14,10 +14,10 @@ Metne uygulanacak stili belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| BOLD | Kalın metin. |
-| ITALIC | İtalik metin. |
+| KALIN | Kalın metin. |
+| İTALİK | İtalik metin. |
 | REGULAR | Normal metin. |
-| STRIKEOUT | Ortasında çizgi olan metin. |
-| UNDERLINE | Altı çizili metin. |
+| ÜSTÜ ÇİZGİLİ | Ortası çizgili metin. |
+| ALT ÇİZGİ | Altı çizili metin. |

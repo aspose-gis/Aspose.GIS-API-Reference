@@ -1,5 +1,5 @@
 ---
-title: "PrimeMeridianEntry Sınıf"
+title: "PrimeMeridianEntry Sınıfı"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.epsg/primemeridianentry/
@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.epsg/primemeridianentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | PrimeMeridianEntry sınıfının yeni bir örneğini başlatır |
 | [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | PrimeMeridianEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | longitude_in_degrees | double | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, longitude_in_degrees)](#create_name_longitude_in_degrees_1) |    |
 
@@ -51,7 +51,7 @@ PrimeMeridianEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | longitude_in_degrees | double |  |
 
 ### Method: create(name, longitude_in_degrees)  [static] {#create_name_longitude_in_degrees_1}
@@ -67,7 +67,7 @@ PrimeMeridianEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | longitude_in_degrees | double |  |
 
 **Returns**

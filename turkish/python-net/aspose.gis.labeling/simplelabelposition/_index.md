@@ -16,17 +16,17 @@ url: /tr/python-net/aspose.gis.labeling/simplelabelposition/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | SimpleLabelPosition sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | bounding_tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 | maliyet | double | r |  |
-| rotasyon | double | r |  |
+| dönme | double | r |  |
 
 
 ### Constructor: SimpleLabelPosition(rectangle, rotation, cost) {#SimpleLabelPosition_rectangle_rotation_cost_1}
@@ -43,6 +43,6 @@ SimpleLabelPosition sınıfının yeni bir örneğini başlatır
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | rectangle | [Rectangle](/psd/python-net/aspose.gis.common/rectangle/) |  |
-| rotasyon | double |  |
+| dönme | double |  |
 | maliyet | double |  |
 

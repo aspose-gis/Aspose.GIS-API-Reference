@@ -14,21 +14,21 @@ url: /tr/python-net/aspose.gis.geotools/stargeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [StarGeneratorOptions()](#StarGeneratorOptions__1) | Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur. |
+| [StarGeneratorOptions()](#StarGeneratorOptions__1) | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | sayım | int | r/w | Oluşturulacak poligon sayısı. |
-| maximum_star_vertex | int | r/w | Oluşturulan kenarın en dış köşesi. |
-| minimum_star_vertex | int | r/w | Oluşturulan kenarın en iç köşesi. |
+| maximum_star_vertex | int | r/w | Oluşturulan kenarın maksimum dış köşesi. |
+| minimum_star_vertex | int | r/w | Oluşturulan kenarın minimum dış köşesi. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Oluşturulan hücrelerde yerleştirme modu. |
-| seed | int | r/w | Sahte rastgele sayı dizisi için seed değerini hesaplamakta kullanılan bir sayı. |
+| tohum | int | r/w | Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Nesneyi birbirine kopyala. |
+| [clone()](#clone__1) | Nesneyi birbirine klonla. |
 
 
 ### Constructor: StarGeneratorOptions() {#StarGeneratorOptions__1}
@@ -38,7 +38,7 @@ url: /tr/python-net/aspose.gis.geotools/stargeneratoroptions/
  StarGeneratorOptions() 
 ```
 
-Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ### Method: clone() {#clone__1}
 
@@ -47,7 +47,7 @@ Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
  clone() 
 ```
 
-Nesneyi birbirine kopyala.
+Nesneyi birbirine klonla.
 
 **Returns**
 

@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | DatabaseDataSourceBuilder sınıfının yeni bir örneğini başlatır |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [from_query(query)](#from_query_query_1) | Özel veritabanı sorguları için veri kaynağını yapılandırma. |
 
@@ -45,7 +45,7 @@ DatabaseDataSourceBuilder sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| query | string | Sorgu dizesi. |
+| query | dize | Sorgu dizesi. |
 
 **Returns**
 

@@ -16,17 +16,17 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/markerline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [MarkerLine()](#MarkerLine__1) | Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneğini başlatır. |
-| [MarkerLine(other)](#MarkerLine_other_2) | Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneğini başlatır. |
+| [MarkerLine()](#MarkerLine__1) | Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneği başlatır. |
+| [MarkerLine(other)](#MarkerLine_other_2) | Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneği başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Çizgi boyunca işaretçiler arasındaki aralığı belirtir. |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Çizgi boyunca işaretçi sembolleyicisini belirtir. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Orijinal çizgiden ofseti belirtir.<br/>            Pozitif mesafe için ofset, giriş çizgisinin sol tarafında (çizgi yönüne göre) olacaktır.<br/>            Negatif mesafe için ise sağ tarafta olacaktır. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Orijinal çizgiden offseti belirtir.<br/>            Pozitif mesafe için offset, giriş çizgisinin sol tarafında (çizgi yönüne göre) olacaktır.<br/>            Negatif mesafe için ise sağ tarafında olacaktır. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | İlk işaretçi için çizgi boyunca ofseti belirtir. |
 | rotate_markers | bool | r/w | İşaretçilerin çizgi boyunca döndürülüp döndürülmeyeceğini belirtir. |
 
@@ -38,7 +38,7 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/markerline/
  MarkerLine() 
 ```
 
-Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneğini başlatır.
+Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneği başlatır.
 
 ### Constructor: MarkerLine(other) {#MarkerLine_other_2}
 
@@ -47,7 +47,7 @@ Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerlin
  MarkerLine(other) 
 ```
 
-Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneğini başlatır.
+Yeni bir [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) sınıfı örneği başlatır.
 
 **Parameters:**
 

@@ -14,13 +14,13 @@ url: /tr/python-net/aspose.gis.labeling/tetragon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Tetragon()](#Tetragon__1) | Tetragon sınıfının yeni bir örneğini başlatır |
 | [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Tetragon sınıfının yeni bir örneğini başlatır |
 | [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Tetragon sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | açı | double | r |  |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
@@ -29,7 +29,7 @@ url: /tr/python-net/aspose.gis.labeling/tetragon/
 | c2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
 | c3 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [intersects(tetragon)](#intersects_tetragon_1) |    |
 | [translate(delta)](#translate_delta_2) |    |
@@ -75,7 +75,7 @@ Tetragon sınıfının yeni bir örneğini başlatır
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| genişlik | double |  |
+| width | double |  |
 | yükseklik | double |  |
 | açı | double |  |
 

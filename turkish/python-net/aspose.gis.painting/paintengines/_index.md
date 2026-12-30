@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.painting/paintengines/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [bmp(path, options)](#bmp_path_options_1) |    |
 | [g_svg(path, options)](#g_svg_path_options_2) |    |

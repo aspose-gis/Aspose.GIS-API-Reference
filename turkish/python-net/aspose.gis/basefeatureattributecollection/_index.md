@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis/basefeatureattributecollection/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | count | int | r | Bir [Feature](/psd/python-net/aspose.gis/feature/) içindeki öznitelik sayısını alır. |
 | is_locked | bool | r | Bu öznitelik koleksiyonunun kilitli olup olmadığını gösteren bir değer alır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add(attribute)](#add_attribute_1) | Koleksiyona bir öznitelik ekler. |
 | [contains(name)](#contains_name_2) | Öznitelik koleksiyonunun belirtilen ada sahip bir öznitelik içerip içermediğini belirler. |
@@ -57,13 +57,13 @@ Koleksiyona bir öznitelik ekler.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Öznitelik adı. |
+| ad | dize | Öznitelik adı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| bool | <see langword="true" /> eğer öznitelik koleksiyonu belirtilen ada sahip bir öznitelik içeriyorsa; aksi takdirde <see langword="false" />. |
+| bool | <see langword=\"true\" /> eğer öznitelik koleksiyonu belirtilen ada sahip bir öznitelik içeriyorsa; aksi takdirde, <see langword=\"false\" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}
@@ -79,13 +79,13 @@ Koleksiyona bir öznitelik ekler.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Öznitelik adı. |
+| ad | dize | Öznitelik adı. |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| int | Öznitelik koleksiyon içinde bulunduğunda, sıfır tabanlı indeks; aksi takdirde –1. |
+| int | Koleksiyon içinde öznitelik bulunursa, sıfır tabanlı indeks; aksi takdirde, –1. |
 
 
 ### Method: remove(index) {#remove_index_4}
@@ -116,5 +116,5 @@ Koleksiyona bir öznitelik ekler.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Öznitelik adı. |
+| ad | dize | Öznitelik adı. |
 

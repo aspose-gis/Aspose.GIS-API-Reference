@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common/ellipse/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | Ellipse sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| rotasyon | double | r |  |
+| dönme | double | r |  |
 | x_yarıçap | double | r |  |
 | y_yarıçap | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_angle(coordinate)](#get_angle_coordinate_1) |    |
 | [get_arc(start, end, clockwise)](#get_arc_start_end_clockwise_2) |    |
@@ -49,7 +49,7 @@ Ellipse sınıfının yeni bir örneğini başlatır
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | x_yarıçap | double |  |
 | y_yarıçap | double |  |
-| rotasyon | double |  |
+| dönme | double |  |
 
 ### Method: get_angle(coordinate) {#get_angle_coordinate_1}
 
@@ -88,7 +88,7 @@ Ellipse sınıfının yeni bir örneğini başlatır
 | :- | :- | :- |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
-| saat yönünde | bool |  |
+| clockwise | bool |  |
 
 **Returns**
 

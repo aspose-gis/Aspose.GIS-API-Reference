@@ -14,22 +14,22 @@ url: /tr/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [WayOptions(scale)](#WayOptions_scale_1) | Varsayılan seçenekleri kullanarak bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Yolun hedef noktası |
-| is_move_only_road | bool | r/w | Yolu sadece yola göre bul |
-| is_scale_fixed | bool | r | Ölçek sabit mi |
+| is_move_only_road | bool | r/w | Yolu yalnızca yola göre bul |
+| is_scale_fixed | bool | r | Ölçek sabit |
 | yarıçap | double | r/w | Arama için yarıçap |
 | ölçek | int | r/w | Haritanın ölçeği |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Yolun başlangıç noktası |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Nesneyi birbirine kopyala. |
+| [clone()](#clone__1) | Nesneyi birbirine klonla. |
 
 
 ### Constructor: WayOptions(scale) {#WayOptions_scale_1}
@@ -54,7 +54,7 @@ Varsayılan seçenekleri kullanarak bir örnek oluştur.
  clone() 
 ```
 
-Nesneyi birbirine kopyala.
+Nesneyi birbirine klonla.
 
 **Returns**
 

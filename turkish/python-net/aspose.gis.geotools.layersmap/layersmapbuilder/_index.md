@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [LayersMapBuilder()](#LayersMapBuilder__1) | LayersMapBuilder sınıfının yeni bir örneğini başlatır |
 

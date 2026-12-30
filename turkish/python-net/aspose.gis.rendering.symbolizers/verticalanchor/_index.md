@@ -1,5 +1,5 @@
 ---
-title: "VerticalAnchor Sıralaması"
+title: "VerticalAnchor Enumerasyonu"
 type: docs
 weight: 180
 url: /tr/python-net/aspose.gis.rendering.symbolizers/verticalanchor/
@@ -14,8 +14,8 @@ Dikey olarak hizalanacak kenarı belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
-| ALT | Alt tarafların hizalanacağını belirtir |
+| BOTTOM | Alt tarafların hizalanacağını belirtir |
 | CENTER | Merkezlerin hizalanacağını belirtir. |
-| ÜST | Üst tarafların hizalanacağını belirtir. |
+| TOP | Üst tarafların hizalanacağını belirtir. |

@@ -1,5 +1,5 @@
 ---
-title: "Brush Sınıfı"
+title: "Fırça Sınıfı"
 type: docs
 weight: 10
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Brush()](#Brush__1) | Brush sınıfının yeni bir örneğini başlatır |
 | [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Brush sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| back_color | Nullable<Color> | r |  |
+| arka_renk | Nullable<Color> | r |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | desen | int | r |  |
 
@@ -50,5 +50,5 @@ Brush sınıfının yeni bir örneğini başlatır
 | :- | :- | :- |
 | desen | int |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| back_color | Nullable<Color> |  |
+| arka_renk | Nullable<Color> |  |
 

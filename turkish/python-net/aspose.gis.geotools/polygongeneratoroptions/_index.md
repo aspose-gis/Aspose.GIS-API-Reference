@@ -14,21 +14,21 @@ url: /tr/python-net/aspose.gis.geotools/polygongeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur. |
+| [PolygonGeneratorOptions()](#PolygonGeneratorOptions__1) | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | sayım | int | r/w | Oluşturulacak poligon sayısı. |
-| maximum_polygon_points | int | r/w | Oluşturulan poligonun maksimum uzunluğu. |
-| minimum_polygon_points | int | r/w | Oluşturulan poligonun minimum uzunluğu. |
+| maximum_polygon_points | int | r/w | Oluşturulan çokgenin maksimum uzunluğu. |
+| minimum_polygon_points | int | r/w | Oluşturulan çokgenin minimum uzunluğu. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Oluşturulan hücrelerde yerleştirme modu. |
-| seed | int | r/w | Sahte rastgele sayı dizisi için seed değerini hesaplamakta kullanılan bir sayı. |
+| tohum | int | r/w | Sahte rastgele sayı dizisi için tohum değerini hesaplamakta kullanılan bir sayı. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Nesneyi birbirine kopyala. |
+| [clone()](#clone__1) | Nesneyi birbirine klonla. |
 
 
 ### Constructor: PolygonGeneratorOptions() {#PolygonGeneratorOptions__1}
@@ -38,7 +38,7 @@ url: /tr/python-net/aspose.gis.geotools/polygongeneratoroptions/
  PolygonGeneratorOptions() 
 ```
 
-Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ### Method: clone() {#clone__1}
 
@@ -47,7 +47,7 @@ Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
  clone() 
 ```
 
-Nesneyi birbirine kopyala.
+Nesneyi birbirine klonla.
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "Color Sınıfı"
+title: "Renk Sınıfı"
 type: docs
 weight: 20
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/color/
@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Color()](#Color__1) | Color sınıfının yeni bir örneğini başlatır |
 | [Color(r, g, b)](#Color_r_g_b_2) | Color sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | mavi | byte | r |  |
 | yeşil | byte | r |  |

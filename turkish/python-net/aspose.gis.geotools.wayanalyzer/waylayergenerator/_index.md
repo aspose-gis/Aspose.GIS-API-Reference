@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Bir [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) örneği oluştur |
+| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Bir örnek oluştur [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add_block(x, y, size_x, size_y, velocity)](#add_block_x_y_size_x_size_y_velocity_1) | Bloğu hücreye ekle |
 | [add_road(start_point, end_point, velocity)](#add_road_start_point_end_point_velocity_2) | Yolu hücreye ekle |
@@ -32,13 +32,13 @@ url: /tr/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
  WayLayerGenerator(options) 
 ```
 
-Bir [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) örneği oluştur
+Bir örnek oluştur [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| options | [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | oluşturucunun seçenekleri. |
+| options | [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | üreticinin seçenekleri. |
 
 ### Method: add_block(x, y, size_x, size_y, velocity) {#add_block_x_y_size_x_size_y_velocity_1}
 
@@ -56,7 +56,7 @@ Bloğu hücreye ekle
 | x | int | bloğun x'i |
 | y | int | bloğun y'si |
 | size_x | int | bloğun sizeX'i |
-| size_y | int | bloğun sizeY'si |
+| size_y | int | bloğun sizeY |
 | hız | double | bloğun hızı |
 
 ### Method: add_road(start_point, end_point, velocity) {#add_road_start_point_end_point_velocity_2}
@@ -91,7 +91,7 @@ Başlangıç noktasından hedefe yolu bul
 | :- | :- | :- |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | başlangıç Noktası |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | hedef Noktası |
-| yarıçap | double | aramak için yarıçap |
+| yarıçap | double | aranacak yarıçap |
 
 **Returns**
 

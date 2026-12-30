@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.epsg/projectionparametervalueentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır |
-| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır |
+| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır. |
+| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| value | double | r |  |
+| değer | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(parameter_code, value)](#create_parameter_code_value_1) |    |
 
@@ -36,7 +36,7 @@ url: /tr/python-net/aspose.gis.epsg/projectionparametervalueentry/
  ProjectionParameterValueEntry() 
 ```
 
-ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır
+ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır.
 
 ### Constructor: ProjectionParameterValueEntry(parameter_code, value) {#ProjectionParameterValueEntry_parameter_code_value_2}
 
@@ -45,14 +45,14 @@ ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır
  ProjectionParameterValueEntry(parameter_code, value) 
 ```
 
-ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır
+ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| değer | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ ProjectionParameterValueEntry sınıfının yeni bir örneğini başlatır
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| değer | double |  |
 
 **Returns**
 

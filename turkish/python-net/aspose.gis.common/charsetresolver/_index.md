@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common/charsetresolver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_encoding(charset_name)](#get_encoding_charset_name_1) |    |
 
@@ -32,7 +32,7 @@ url: /tr/python-net/aspose.gis.common/charsetresolver/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| charset_name | string |  |
+| charset_name | dize |  |
 
 **Returns**
 

@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | GeneratorTilesRenderOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Arka plan rengi |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Özellik geometrisine, geometrik tipine göre doğru sembolizatörü uygular |
-| tile_name_template | string | r/w | Döşeme adı şablonu |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Geometri tipine göre bir özellik geometrisine doğru sembolleyiciyi uygular |
+| tile_name_template | dize | r/w | Döşeme adı şablonu |
 | tile_size | double | r/w | Döşemenin boyutu |
 
 

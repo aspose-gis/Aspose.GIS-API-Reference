@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.formats.topojson/topojsontransform/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Yeni bir örnek oluştur [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
+| [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | Yeni bir [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/) örneği oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | x_scale | double | r/w | X koordinatına uygulanacak ölçek. |
 | x_translate | double | r/w | X koordinatına uygulanacak çeviri. |
@@ -33,7 +33,7 @@ url: /tr/python-net/aspose.gis.formats.topojson/topojsontransform/
  TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) 
 ```
 
-Yeni bir örnek oluştur [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/).
+Yeni bir [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/) örneği oluştur.
 
 **Parameters:**
 

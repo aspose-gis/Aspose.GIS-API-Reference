@@ -1,5 +1,5 @@
 ---
-title: "Pen Sınıfı"
+title: "Kalem Sınıfı"
 type: docs
 weight: 30
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Pen()](#Pen__1) | Pen sınıfının yeni bir örneğini başlatır |
 | [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Pen sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | desen | int | r |  |
-| genişlik | int | r |  |
+| width | int | r |  |
 
 
 ### Constructor: Pen() {#Pen__1}
@@ -48,7 +48,7 @@ Pen sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| genişlik | int |  |
+| width | int |  |
 | desen | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
 

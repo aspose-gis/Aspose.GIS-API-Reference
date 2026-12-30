@@ -1,5 +1,5 @@
 ---
-title: "BrushStyle Enumerasyonu"
+title: "BrushStyle Sınıflandırması"
 type: docs
 weight: 210
 url: /tr/python-net/aspose.gis.painting/brushstyle/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.painting/brushstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BACKWARD_DIAGONAL_HATCH |  |
 | CROSS_HATCH |  |

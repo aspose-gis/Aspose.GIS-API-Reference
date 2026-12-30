@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [KmlCoordinate()](#KmlCoordinate__1) | KmlCoordinate sınıfının yeni bir örneğini başlatır |
+| [KmlCoordinate()](#KmlCoordinate__1) | KmlCoordinate sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| x | double | r/w | Bir noktanın X bileşeni. Varsayılan değer 0.5'tir. |
+| x | double | r/w | Bir noktanın X bileşeni. Varsayılan değer 0.5. |
 | x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | X değerinin belirtildiği birimler. Varsayılan değer [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/)'dır. |
-| y | double | r/w | Bir noktanın Y bileşeni. Varsayılan değer 0.5'tir. |
+| y | double | r/w | Bir noktanın Y bileşeni. Varsayılan değer 0.5. |
 | y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Y değerinin belirtildiği birimler. Varsayılan değer [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/)'dır. |
 
 
@@ -33,5 +33,5 @@ url: /tr/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
  KmlCoordinate() 
 ```
 
-KmlCoordinate sınıfının yeni bir örneğini başlatır
+KmlCoordinate sınıfının yeni bir örneğini başlatır.
 

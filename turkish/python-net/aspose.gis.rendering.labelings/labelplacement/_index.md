@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.rendering.labelings/labelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Bu örneği klonlar. |
 

@@ -1,5 +1,5 @@
 ---
-title: "PainterBrush Sınıf"
+title: "PainterBrush Sınıfı"
 type: docs
 weight: 70
 url: /tr/python-net/aspose.gis.painting/painterbrush/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.painting/painterbrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 

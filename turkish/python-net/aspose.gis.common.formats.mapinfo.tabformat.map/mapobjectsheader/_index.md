@@ -1,5 +1,5 @@
 ---
-title: "MapObjectsHeader Sınıfı"
+title: "MapObjectsHeader Sınıf"
 type: docs
 weight: 50
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectsheader/
@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapObjectsHeader()](#MapObjectsHeader__1) | MapObjectsHeader sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | center_x | int | r/w |  |
 | center_y | int | r/w |  |
-| ilk_koordinat_bloku | int | r/w |  |
+| first_coordinate_block | int | r/w |  |
 | tanımlayıcı | short | r/w |  |
-| son_koordinat_bloku | int | r/w |  |
-| kullanılan_bayt_sayısı | short | r/w |  |
+| last_coordinate_block | int | r/w |  |
+| used_bytes_count | short | r/w |  |
 
 
 ### Constructor: MapObjectsHeader() {#MapObjectsHeader__1}

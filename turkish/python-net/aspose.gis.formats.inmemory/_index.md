@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.formats.inmemory/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [InMemoryDriver](/psd/python-net/aspose.gis.formats.inmemory/inmemorydriver/) | Bellekteki verilerle çalışmak için bir sürücü. |

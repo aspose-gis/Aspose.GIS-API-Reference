@@ -1,5 +1,5 @@
 ---
-title: "LocalDatum Sınıfı"
+title: "LocalDatum Class"
 type: docs
 weight: 120
 url: /tr/python-net/aspose.gis.spatialreferencing/localdatum/
@@ -16,16 +16,16 @@ url: /tr/python-net/aspose.gis.spatialreferencing/localdatum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | Yeni bir örnek oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| datum_type | int | r | Kullanılan ölçüm yöntemini gösteren bir tamsayı. |
-| epsg_code | int | r | Eğer bu nesnenin tanımlayıcısı EPSG tanımlayıcısıysa - kodunu döndür. Aksi takdirde -1 döndür. |
+| datum_türü | int | r | Kullanılan ölçüm yöntemini belirten bir tam sayı. |
+| epsg_code | int | r | Bu nesnenin tanımlayıcısı EPSG tanımlayıcısıysa - kodunu döndür. Aksi takdirde -1 döndür. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Bu tanımlanabilir nesnenin tanımlayıcısı. |
-| ad | string | r | Bu nesnenin adı. |
+| ad | dize | r | Bu nesnenin adı. |
 
 
 ### Constructor: LocalDatum(name, datum_type, identifier) {#LocalDatum_name_datum_type_identifier_1}
@@ -41,7 +41,7 @@ Yeni bir örnek oluştur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | datum adı. |
-| datum_type | int | datum tipini temsil eden tamsayı. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | datum tanımlayıcısı. |
+| ad | dize | datum adı. |
+| datum_türü | int | tamsayı, veri tipini temsil eder. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | verinin tanımlayıcısı. |
 

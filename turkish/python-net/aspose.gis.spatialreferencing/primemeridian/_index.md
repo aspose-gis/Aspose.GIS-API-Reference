@@ -16,17 +16,17 @@ url: /tr/python-net/aspose.gis.spatialreferencing/primemeridian/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [PrimeMeridian(name, longitude, identifier)](#PrimeMeridian_name_longitude_identifier_1) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | Eğer bu nesnenin tanımlayıcısı EPSG tanımlayıcısıysa - kodunu döndür. Aksi takdirde -1 döndür. |
+| epsg_code | int | r | Bu nesnenin tanımlayıcısı EPSG tanımlayıcısıysa - kodunu döndür. Aksi takdirde -1 döndür. |
 | greenwich [static] | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Greenwich meridyeni. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Bu tanımlanabilir nesnenin tanımlayıcısı. |
-| boylam | double | r | Greenwich meridyeninden prime meridyene derece cinsinden mesafe. |
-| ad | string | r | Bu nesnenin adı. |
+| boylam | double | r | Greenwich meridyeninden ana meridyene derece cinsinden mesafe. |
+| ad | dize | r | Bu nesnenin adı. |
 
 
 ### Constructor: PrimeMeridian(name, longitude, identifier) {#PrimeMeridian_name_longitude_identifier_1}
@@ -42,7 +42,7 @@ Yeni bir örnek oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Bu prime meridyenin adı. |
-| boylam | double | Prime meridyenin Greenwich'e göre derece cinsinden boylamı. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Prime meridyenin tanımlayıcısı. |
+| ad | dize | Bu ana meridyenin adı. |
+| boylam | double | Ana meridyenin Greenwich'e göre uzunluğu derece cinsinden. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Ana meridyenin tanımlayıcısı. |
 

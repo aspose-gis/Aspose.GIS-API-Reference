@@ -1,5 +1,5 @@
 ---
-title: "GdbTableFile Sınıf"
+title: "GdbTableFile Sınıfı"
 type: docs
 weight: 140
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | sayım | int | r |  |
 | alanlar | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
@@ -25,7 +25,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | shape_field | [GdbShapeFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription) | r |    |
 | shape_type | [GdbTableShapeType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype) | r/w |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | add_field(field) |  |
 | [add_row(row)](#add_row_row_1) |    |
@@ -79,7 +79,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 
@@ -139,7 +139,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 
 **Returns**
 
@@ -161,7 +161,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | hata | Dize |  |
 
 **Returns**
@@ -184,7 +184,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | hata | Dize |  |
 
 **Returns**
@@ -207,7 +207,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 

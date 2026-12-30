@@ -14,15 +14,15 @@ url: /tr/python-net/aspose.gis.common.io/indexablestreamreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | IndexableStreamReader sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | offsets_pos | System.Collections.Generic.IReadOnlyList<long> | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | set_split_settings(words) |  |
 | set_symbol_to_replace_illegal(symbol_to_replace_illegal) |  |

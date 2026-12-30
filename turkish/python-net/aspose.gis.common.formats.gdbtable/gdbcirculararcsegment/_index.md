@@ -1,5 +1,5 @@
 ---
-title: "GdbCircularArcSegment Sınıf"
+title: "GdbCircularArcSegment Sınıfı"
 type: docs
 weight: 40
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbcirculararcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [GdbCircularArcSegment()](#GdbCircularArcSegment__1) | GdbCircularArcSegment sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | coordinate_is_interior | bool | r/w |  |

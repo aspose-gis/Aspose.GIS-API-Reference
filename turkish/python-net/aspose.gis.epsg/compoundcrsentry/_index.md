@@ -1,5 +1,5 @@
 ---
-title: "CompoundCrsEntry Sınıf"
+title: "CompoundCrsEntry Sınıfı"
 type: docs
 weight: 10
 url: /tr/python-net/aspose.gis.epsg/compoundcrsentry/
@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.epsg/compoundcrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [CompoundCrsEntry()](#CompoundCrsEntry__1) | CompoundCrsEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | horizontal_crs_code | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | vertical_crs_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, horizontal_crs_code, vertical_crs_code)](#create_name_horizontal_crs_code_vertical_crs_code_1) |    |
 
@@ -51,7 +51,7 @@ CompoundCrsEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | horizontal_crs_code | int |  |
 | vertical_crs_code | int |  |
 

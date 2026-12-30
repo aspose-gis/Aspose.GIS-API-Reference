@@ -16,18 +16,18 @@ url: /tr/python-net/aspose.gis.raster/rastercellsize/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [RasterCellSize()](#RasterCellSize__1) | Bir [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) örneği oluştur. |
+| [RasterCellSize()](#RasterCellSize__1) | [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) bir örnek oluşturun. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | yükseklik | double | r | Piksel yüksekliğini hesapla. |
-| scale_x | double | r/w | Piksel genişliğinin x bileşenini (x-ölçeği) alır veya ayarlar. |
-| scale_y | double | r/w | Piksel yüksekliğinin y bileşenini (y-ölçeği) alır veya ayarlar, genellikle negatiftir. |
-| skew_x | double | r/w | Piksel yüksekliğinin x bileşenini (x-eğim) alır veya ayarlar. |
-| skew_y | double | r/w | Piksel genişliğinin y bileşenini (y-eğim) alır veya ayarlar. |
-| genişlik | double | r | Piksel genişliğini hesapla. |
+| scale_x | double | r/w | Piksel genişliğinin (x-ölçeği) x bileşenini alır veya ayarlar. |
+| scale_y | double | r/w | Piksel yüksekliğinin (y-ölçeği) y bileşenini alır veya ayarlar, genellikle negatiftir. |
+| skew_x | double | r/w | Piksel yüksekliğinin (x-eğim) x bileşenini alır veya ayarlar. |
+| skew_y | double | r/w | Piksel genişliğinin (y-eğim) y bileşenini alır veya ayarlar. |
+| width | double | r | Piksel genişliğini hesapla. |
 
 
 ### Constructor: RasterCellSize() {#RasterCellSize__1}
@@ -37,5 +37,5 @@ url: /tr/python-net/aspose.gis.raster/rastercellsize/
  RasterCellSize() 
 ```
 
-Bir [RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) örneği oluştur.
+[RasterCellSize](/psd/python-net/aspose.gis.raster/rastercellsize/) bir örnek oluşturun.
 

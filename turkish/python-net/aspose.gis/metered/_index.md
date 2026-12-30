@@ -1,5 +1,5 @@
 ---
-title: "Metered Sınıfı"
+title: "Metered Sınıf"
 type: docs
 weight: 2640
 url: /tr/python-net/aspose.gis/metered/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis/metered/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_consumption_credit()](#get_consumption_credit__1) | Tüketim kredisini alır |
 | [get_consumption_quantity()](#get_consumption_quantity__2) | Tüketim dosya boyutunu alır |
-| reset_metered_key() | Önceden ayarlanmış lisansı kaldırır |
+| reset_metered_key() | Daha önce ayarlanmış lisansı kaldırır |
 | [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Ölçülen genel ve özel anahtarı ayarlar |
 
 
@@ -35,7 +35,7 @@ Tüketim kredisini alır
 
 | Tür | Açıklama |
 | :- | :- |
-| ondalık | tüketim miktarı |
+| decimal | tüketim miktarı |
 
 
 ### Method: get_consumption_quantity()  [static] {#get_consumption_quantity__2}
@@ -51,7 +51,7 @@ Tüketim dosya boyutunu alır
 
 | Tür | Açıklama |
 | :- | :- |
-| ondalık | tüketim miktarı |
+| decimal | tüketim miktarı |
 
 
 ### Method: set_metered_key(public_key, private_key)  [static] {#set_metered_key_public_key_private_key_3}
@@ -67,6 +67,6 @@ Tüketim dosya boyutunu alır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| public_key | string | genel anahtar |
-| private_key | string | özel anahtar |
+| public_key | dize | genel anahtar |
+| private_key | dize | özel anahtar |
 

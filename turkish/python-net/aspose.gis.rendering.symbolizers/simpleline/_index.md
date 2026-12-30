@@ -16,24 +16,24 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/simpleline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SimpleLine()](#SimpleLine__1) | Yeni bir örnek oluşturur. |
 | [SimpleLine(other)](#SimpleLine_other_2) | Yeni bir [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) sınıfı örneği başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | Çizgilerin uçlarında nasıl render edildiğini belirtir. |
+| cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | Çizgilerin uçlarında nasıl renderlanacağını belirtir. |
 | renk | System.Drawing.Color | r/w | Çizgiye verilen renk ve şeffaflığı belirtir. |
 | dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Bir çizginin başlangıcından tire deseninin başlangıcına olan mesafeyi belirtir. |
-| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Kesikli çizgilerde alternatif tire ve boşlukların uzunluklarını belirten mesafeler dizisini belirtir.<br/>            kesikli çizgilerde. |
-| line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Çizgi parçalarının kesişiminde çizgilerin nasıl işleneceğini belirler. |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Orijinal çizgiden ofseti belirtir.<br/>            Pozitif mesafe için ofset, giriş çizgisinin sol tarafında (çizgi yönüne göre) olacaktır.<br/>            Negatif mesafe için ise sağ tarafta olacaktır. |
+| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Alternatif tire ve boşluk uzunluklarını belirten bir mesafe dizisini tanımlar.<br/>            Kesikli çizgilerde. |
+| line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Çizgi segmentlerinin kesişiminde çizgilerin nasıl işleneceğini belirler. |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Orijinal çizgiden offseti belirtir.<br/>            Pozitif mesafe için offset, giriş çizgisinin sol tarafında (çizgi yönüne göre) olacaktır.<br/>            Negatif mesafe için ise sağ tarafında olacaktır. |
 | style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Sembol çizgilerinin nasıl çizileceğini belirtir. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Çizginin genişliğini belirtir. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Bu örneği klonlar. |
 
@@ -60,7 +60,7 @@ Yeni bir [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simplelin
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| other | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | Veri kopyalanacak diğer [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/). |
+| other | [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline) | Veri kopyalamak için diğer [SimpleLine](/psd/python-net/aspose.gis.rendering.symbolizers/simpleline/) |
 
 ### Method: clone() {#clone__1}
 

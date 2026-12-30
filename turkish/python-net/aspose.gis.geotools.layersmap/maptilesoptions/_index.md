@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [MapTilesOptions()](#MapTilesOptions__1) | MapTilesOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| level | int | r/w | Kareleri yüklemek için yakınlaştırma seviyesi. Varsayılan değer 3. |
-| url | string | r/w | Dosya için URL veya Yol. |
+| seviye | int | r/w | Döşemeleri yüklemek için yakınlaştırma seviyesi. Varsayılan değer 3. |
+| url | dize | r/w | Bir dosyanın URL'si veya yolu. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}

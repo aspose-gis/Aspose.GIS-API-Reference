@@ -1,5 +1,5 @@
 ---
-title: "ProjectionMethodEntry Sınıf"
+title: "ProjectionMethodEntry Sınıfı"
 type: docs
 weight: 90
 url: /tr/python-net/aspose.gis.epsg/projectionmethodentry/
@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.epsg/projectionmethodentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [ProjectionMethodEntry()](#ProjectionMethodEntry__1) | ProjectionMethodEntry sınıfının yeni bir örneğini başlatır |
 | [ProjectionMethodEntry(name)](#ProjectionMethodEntry_name_2) | ProjectionMethodEntry sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| ad | string | r |  |
+| ad | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 
@@ -50,7 +50,7 @@ ProjectionMethodEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 
 ### Method: create(name)  [static] {#create_name_1}
 
@@ -65,7 +65,7 @@ ProjectionMethodEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 
 **Returns**
 

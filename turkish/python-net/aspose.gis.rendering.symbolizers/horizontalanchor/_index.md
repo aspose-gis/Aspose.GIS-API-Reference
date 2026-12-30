@@ -1,5 +1,5 @@
 ---
-title: "HorizontalAnchor Sınıflandırması"
+title: "HorizontalAnchor Sıralaması"
 type: docs
 weight: 150
 url: /tr/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
@@ -14,7 +14,7 @@ Yatay olarak hizalanacak kenarı belirtir.
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | CENTER | Merkezlerin hizalanacağını belirtir. |
 | LEFT | Sol tarafların hizalanacağını belirtir. |

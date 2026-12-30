@@ -1,5 +1,5 @@
 ---
-title: "PaintingExtensions Sınıf"
+title: "PaintingExtensions Sınıfı"
 type: docs
 weight: 100
 url: /tr/python-net/aspose.gis.painting/paintingextensions/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.painting/paintingextensions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [customize_background_to_white(options)](#customize_background_to_white_options_1) |    |
 

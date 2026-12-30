@@ -1,5 +1,5 @@
 ---
-title: "BoundingRectangle Sınıfı"
+title: "BoundingRectangle Sınıf"
 type: docs
 weight: 100
 url: /tr/python-net/aspose.gis.common/boundingrectangle/
@@ -14,28 +14,28 @@ url: /tr/python-net/aspose.gis.common/boundingrectangle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [BoundingRectangle()](#BoundingRectangle__1) | BoundingRectangle sınıfının yeni bir örneğini başlatır |
 | [BoundingRectangle(x_min, y_min, x_max, y_max)](#BoundingRectangle_x_min_y_min_x_max_y_max_2) | BoundingRectangle sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| alan | double | r |  |
+| area | double | r |  |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | has_values | bool | r |  |
 | yükseklik | double | r |  |
 | max_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| genişlik | double | r |  |
+| width | double | r |  |
 | x_max | double | r/w |  |
 | x_min | double | r/w |  |
 | y_max | double | r/w |  |
 | y_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [clone()](#clone__1) | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [clone()](#clone__1) | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
 | [contains(c)](#contains_c_2) |    |
 | [contains(other)](#contains_other_3) |    |
 | [contains(x, y)](#contains_x_y_4) |    |
@@ -90,7 +90,7 @@ BoundingRectangle sınıfının yeni bir örneğini başlatır
  clone() 
 ```
 
-Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur.
+Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur.
 
 **Returns**
 

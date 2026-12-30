@@ -1,5 +1,5 @@
 ---
-title: "GdbTableShapeType Enumerasyonu"
+title: "GdbTableShapeType Sınıflandırması"
 type: docs
 weight: 200
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | MULTI_PATCH |  |
 | MULTI_POINT |  |

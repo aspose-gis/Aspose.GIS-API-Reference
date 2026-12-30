@@ -14,22 +14,22 @@ url: /tr/python-net/aspose.gis/nodelink/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Çocukları alır. |
-| node_name | string | r/w | Adı alır veya ayarlar. |
-| node_value | string | r/w | Değeri alır veya ayarlar. |
+| node_name | dize | r/w | Adı alır veya ayarlar. |
+| node_value | dize | r/w | Değeri alır veya ayarlar. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Çocuğu ekler. |
 | [as_bool()](#as_bool__2) | Değeri bool tipine dönüştürerek döndürür |
 | [as_double()](#as_double__3) | Değeri double tipine dönüştürerek döndürür. |
-| [as_int()](#as_int__4) | Tam sayıya dönüştürülmüş değeri döndürür. |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Düğümleri ada göre bulur |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Düğümü ada göre alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunursa bulunsun fark etmez |
+| [as_int()](#as_int__4) | Değeri int tipine dönüştürerek döndürür. |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Adına göre düğümleri bulur |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Adına göre düğümü alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunduğu önemli değildir. |
 | [get_node_content()](#get_node_content__7) | Düğümün içeriğini alır. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunursa bulunsun fark etmez |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunduğu önemli değildir. |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -86,7 +86,7 @@ Değeri double tipine dönüştürerek döndürür.
  as_int() 
 ```
 
-Tam sayıya dönüştürülmüş değeri döndürür.
+Değeri int tipine dönüştürerek döndürür.
 
 **Returns**
 
@@ -102,19 +102,19 @@ Tam sayıya dönüştürülmüş değeri döndürür.
  find_nodes_by_name(name) 
 ```
 
-Düğümleri ada göre bulur
+Adına göre düğümleri bulur
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Düğümün adı |
+| ad | dize | Düğümün adı |
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Ada göre biçimlendirilmiş Düğümler dizisi |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | Adına göre biçimlendirilmiş Düğümlerin dizisi |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -124,13 +124,13 @@ Düğümleri ada göre bulur
  get_node_by_name(name) 
 ```
 
-Düğümü ada göre alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunursa bulunsun fark etmez
+Adına göre düğümü alır. Lütfen unutmayın, bu yöntem bulunan ilk Düğümü döndürür.<br/>            Hangi seviyede bulunduğu önemli değildir.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string | Bulmak istediğiniz düğümün adı. |
+| ad | dize | Bulmak istediğiniz düğümün adı. |
 
 **Returns**
 
@@ -152,7 +152,7 @@ Düğümün içeriğini alır.
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Düğümün içeriği |
+| dize | Düğümün içeriği |
 
 
 ### Method: get_nodes_by_name(names) {#get_nodes_by_name_names_8}
@@ -162,13 +162,13 @@ Düğümün içeriğini alır.
  get_nodes_by_name(names) 
 ```
 
-Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunursa bulunsun fark etmez
+Belirtilen ada sahip tüm düğümleri alır. <br/>            Hangi seviyede bulunduğu önemli değildir.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| adlar | string | İsimler. |
+| adlar | dize | Adlar. |
 
 **Returns**
 

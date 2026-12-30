@@ -14,12 +14,12 @@ url: /tr/python-net/aspose.gis.painting/paintengine/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | rounded_height | double | r |  |
 | rounded_width | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | close() |  |
 | draw_characters(path) |  |
@@ -48,7 +48,7 @@ url: /tr/python-net/aspose.gis.painting/paintengine/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 | yazı tipi | System.Drawing.Font |  |
 
 **Returns**
@@ -71,7 +71,7 @@ url: /tr/python-net/aspose.gis.painting/paintengine/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 | yazı tipi | System.Drawing.Font |  |
 
 **Returns**

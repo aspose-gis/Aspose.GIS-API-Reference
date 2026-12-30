@@ -14,17 +14,17 @@ url: /tr/python-net/aspose.gis.epsg/geocentriccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | GeocentricCrsEntry sınıfının yeni bir örneğini başlatır |
+| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | GeocentricCrsEntry sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | unit_code | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create(name, unit_code, datum_code)](#create_name_unit_code_datum_code_1) |    |
 
@@ -36,7 +36,7 @@ url: /tr/python-net/aspose.gis.epsg/geocentriccrsentry/
  GeocentricCrsEntry() 
 ```
 
-GeocentricCrsEntry sınıfının yeni bir örneğini başlatır
+GeocentricCrsEntry sınıfının yeni bir örneğini başlatır.
 
 ### Method: create(name, unit_code, datum_code)  [static] {#create_name_unit_code_datum_code_1}
 
@@ -51,7 +51,7 @@ GeocentricCrsEntry sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
+| ad | dize |  |
 | unit_code | int |  |
 | datum_code | int |  |
 

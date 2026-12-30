@@ -1,5 +1,5 @@
 ---
-title: "WkbByteOrder Enumerasyonu"
+title: "WkbByteOrder Sıralaması"
 type: docs
 weight: 20
 url: /tr/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkb/wkbbyteorder/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | BIG_ENDIAN |  |
 | LITTLE_ENDIAN |  |

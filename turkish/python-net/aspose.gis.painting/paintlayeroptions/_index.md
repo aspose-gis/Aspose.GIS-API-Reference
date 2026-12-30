@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.painting/paintlayeroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
-| opaklık | double | r |  |
+| opacity | double | r |  |
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [allow_crisp_edges()](#allow_crisp_edges__1) |    |
-| [clone()](#clone__2) | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [clone()](#clone__2) | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
 | [nearly_equal(other)](#nearly_equal_other_3) |    |
 | [with_opacity(new_opacity)](#with_opacity_new_opacity_4) |    |
 | [with_scale(new_scale_x, new_scale_y)](#with_scale_new_scale_x_new_scale_y_5) |    |
@@ -54,7 +54,7 @@ url: /tr/python-net/aspose.gis.painting/paintlayeroptions/
  clone() 
 ```
 
-Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur.
+Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur.
 
 **Returns**
 

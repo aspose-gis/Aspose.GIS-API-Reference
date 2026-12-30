@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.rendering.sld/sldimportoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SldImportOptions()](#SldImportOptions__1) | SldImportOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | load_internet_resources | bool | r/w | Aspose.GIS'in Internet'ten kaynakları yüklemesine izin verilip verilmediğini belirler.<br/>            Eğer <see langword="false" /> olarak ayarlanırsa, 'file://' ile başlamayan mutlak URI'lere sahip şemalar yüklenmez.<br/>            Varsayılan <see langword="false" />. |
 

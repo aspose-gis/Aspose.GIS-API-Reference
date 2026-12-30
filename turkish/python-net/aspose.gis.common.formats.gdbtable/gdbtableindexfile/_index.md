@@ -1,5 +1,5 @@
 ---
-title: "GdbTableIndexFile Sınıfı"
+title: "GdbTableIndexFile Sınıf"
 type: docs
 weight: 150
 url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | blocks_count | int | r |  |
 | last_row_id | int | r |  |
 | next_row_id | int | r |  |
 | number_of_offsets_in_block | int | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [add(offset)](#add_offset_1) |    |
 | [create(path)](#create_path_2) |    |
@@ -68,7 +68,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ url: /tr/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string |  |
+| yol | dize |  |
 
 **Returns**
 

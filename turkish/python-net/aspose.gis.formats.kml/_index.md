@@ -9,12 +9,12 @@ url: /tr/python-net/aspose.gis.formats.kml/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | KML formatı için bir sürücü |
-| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Bir Kml katmanını, özellikleri ve öznitelikleri aynı anda okuma ve yazma desteği sağlayan, yıkıcı olmayan davranışa sahip olarak temsil eder.<br/>            Bir Kml katmanı, bir dosyada depolanan coğrafi özelliklerin bir koleksiyonudur. |
+| [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Bir Kml katmanını, özellikleri ve öznitelikleri aynı anda okuma ve yazma desteği sağlayan, yıkıcı olmayan davranışıyla temsil eder.<br/>            Bir Kml katmanı, bir dosyada depolanan coğrafi özelliklerin bir koleksiyonudur. |
 | [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | KML formatı için sürücüye özgü seçenekler. |
 ## **Enumerations**
-| **Enumeration** | **Description** |
+| **Numaralandırma** | **Açıklama** |
 | :- | :- |
 | [AltitudeModes](/psd/python-net/aspose.gis.formats.kml/altitudemodes/) | KML geometrileri için irtifa modu. |

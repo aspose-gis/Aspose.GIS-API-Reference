@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.indexing.bplustree/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [BPlusTreeOptions](/psd/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/) |  |

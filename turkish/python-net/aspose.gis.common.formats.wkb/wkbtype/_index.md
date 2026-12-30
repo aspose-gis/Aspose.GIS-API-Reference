@@ -1,5 +1,5 @@
 ---
-title: "WkbType Enumerasyonu"
+title: "WkbType Sıralaması"
 type: docs
 weight: 30
 url: /tr/python-net/aspose.gis.common.formats.wkb/wkbtype/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common.formats.wkb/wkbtype/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | CIRCULAR_STRING |  |
 | COMPOUND_CURVE |  |

@@ -16,19 +16,19 @@ url: /tr/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [LayeredSymbolizer()](#LayeredSymbolizer__1) | Yeni bir örnek oluşturur. |
 | [LayeredSymbolizer(rendering_order)](#LayeredSymbolizer_rendering_order_2) | Yeni bir örnek oluşturur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde renderlamayı atlar. |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | Renderleme sırasını belirler.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            özelliğin tüm sembolizörlerini render eder, ardından bir sonraki özelliğe geçer. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            sembolizör ile tüm özellikleri render eder, ardından bir sonraki sembolizöre geçer. </li><br/>            </ul> |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin işlenmesini etkili bir şekilde atlar. |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | Renderleme sırasını belirler.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            özelliğin tüm sembolleyicilerini render eder, ardından bir sonraki özelliğe geçer. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            sembolleyici ile tüm özellikleri render eder, ardından bir sonraki sembolleyiciye geçer. </li><br/>            </ul> |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [add(symbolizer)](#add_symbolizer_1) | Belirtilen sembolizörü ekler. |
+| [add(symbolizer)](#add_symbolizer_1) | Belirtilen sembolleyiciyi ekler. |
 
 
 ### Constructor: LayeredSymbolizer() {#LayeredSymbolizer__1}
@@ -53,7 +53,7 @@ Yeni bir örnek oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | Renderleme sırasını belirler.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            özelliği tüm sembolizörlerle render eder, ardından bir sonraki özelliğe geçer. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            bir sembolizör ile tüm özellikleri render eder, ardından bir sonraki sembolizöre geçmek için özellik çizmeye devam eder. </li><br/>            </ul> |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | Renderleme sırasını belirler.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            tüm sembolleyicilerle özelliği render eder, ardından bir sonraki özelliğe geçer. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            bir sembolleyici ile tüm özellikleri render eder, ardından bir sonraki sembolleyiciye geçmek için özellikleri çizmeye devam eder. </li><br/>            </ul> |
 
 ### Method: add(symbolizer) {#add_symbolizer_1}
 
@@ -62,11 +62,11 @@ Yeni bir örnek oluşturur.
  add(symbolizer) 
 ```
 
-Belirtilen sembolizörü ekler.
+Belirtilen sembolleyiciyi ekler.
 
 **Parameters:**
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Eklenecek sembolizör. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Eklenecek sembolleyici. |
 

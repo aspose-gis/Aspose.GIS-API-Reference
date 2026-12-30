@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.common/boundingbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [BoundingBox()](#BoundingBox__1) | BoundingBox sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle) | r |    |
 | has_m | bool | r |  |
@@ -41,10 +41,10 @@ url: /tr/python-net/aspose.gis.common/boundingbox/
 | z_max | double | r/w |  |
 | z_min | double | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | clear() |  |
-| [clone()](#clone__1) | Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur. |
+| [clone()](#clone__1) | Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur. |
 | grow(other, has_z, has_m) |  |
 | grow_m(m) |  |
 | grow_x(x) |  |
@@ -69,7 +69,7 @@ BoundingBox sınıfının yeni bir örneğini başlatır
  clone() 
 ```
 
-Mevcut örneğin bir kopyası olan yeni bir nesne oluşturur.
+Geçerli örneğin bir kopyası olan yeni bir nesne oluşturur.
 
 **Returns**
 

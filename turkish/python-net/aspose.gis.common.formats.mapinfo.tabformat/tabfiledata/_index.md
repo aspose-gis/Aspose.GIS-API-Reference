@@ -14,14 +14,14 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
 | alanlar | System.Collections.Generic.IReadOnlyList<Column> | r |  |
 | table_encoding | System.Text.Encoding | r |  |
-| table_type | string | r |  |
+| table_type | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [read(tab_file_path)](#read_tab_file_path_1) |    |
 | [read(tab_path)](#read_tab_path_2) |    |
@@ -40,7 +40,7 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| tab_file_path | string |  |
+| tab_file_path | dize |  |
 
 **Returns**
 

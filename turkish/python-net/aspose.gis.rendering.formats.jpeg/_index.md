@@ -9,6 +9,6 @@ url: /tr/python-net/aspose.gis.rendering.formats.jpeg/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
-| [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | Bir [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) [Map](/psd/python-net/aspose.gis.rendering/map/) öğesini JPEG dosyasına render eder. |
+| [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) [Map](/psd/python-net/aspose.gis.rendering/map/) haritasını JPEG dosyasına render eder. |

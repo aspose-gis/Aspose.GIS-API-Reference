@@ -1,5 +1,5 @@
 ---
-title: "FeatureStyle Sınıfı"
+title: "FeatureStyle Sınıf"
 type: docs
 weight: 860
 url: /tr/python-net/aspose.gis/featurestyle/
@@ -16,7 +16,7 @@ url: /tr/python-net/aspose.gis/featurestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Null stilinin bir örneğini alır. |
 

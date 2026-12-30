@@ -16,11 +16,11 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [SingleBandColor()](#SingleBandColor__1) | [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) sınıfının yeni bir örneğini başlatır. |
+| [SingleBandColor()](#SingleBandColor__1) | Bu [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | gray_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Rasterimiz için gri bileşeni belirtir. |
 | null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | Bu [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) hiçbir şey çizmez ve uygulandığı hücrelerin işlenmesini etkili bir şekilde atlar. |
@@ -33,5 +33,5 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/singlebandcolor/
  SingleBandColor() 
 ```
 
-[SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) sınıfının yeni bir örneğini başlatır.
+Bu [SingleBandColor](/psd/python-net/aspose.gis.rendering.colorizers/singlebandcolor/) sınıfının yeni bir örneğini başlatır.
 

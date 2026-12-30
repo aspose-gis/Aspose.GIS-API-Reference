@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.labeling/labelpositionintersector/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [intersects(position1, position2)](#intersects_position1_position2_1) |    |
 

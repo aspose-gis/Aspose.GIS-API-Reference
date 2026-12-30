@@ -1,5 +1,5 @@
 ---
-title: "MapObjectTypeCodes Numaralandırması"
+title: "MapObjectTypeCodes Sınıflandırma"
 type: docs
 weight: 80
 url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttypecodes/
@@ -14,10 +14,10 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 **Aspose.PSD Version:** 25.9.0
 
 ## **Members**
-| **Üye adı** | **Description** |
+| **Üye adı** | **Açıklama** |
 | :- | :- |
 | ARC |  |
-| KOLEKSİYON |  |
+| COLLECTION |  |
 | CUSTOM_POINT |  |
 | ELLIPSE |  |
 | FONT_POINT |  |

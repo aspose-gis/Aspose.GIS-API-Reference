@@ -14,9 +14,9 @@ url: /tr/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [get_empty_layer()](#get_empty_layer__1) | Boş bir katman oluşturulmasına izin verir. Bu, yalnızca veritabanına yeni bir kayıt eklerken faydalı olabilir.<br/>            Ancak daha sonra katman, yeni eklenen kayıtları düzenlemek için kullanılabilir. |
+| [get_empty_layer()](#get_empty_layer__1) | Boş bir katman oluşturulmasına izin verir. Bu, yalnızca veritabanına yeni bir kayıt eklerken yararlı olabilir.<br/>            Ancak daha sonra katman, yeni eklenen kayıtları düzenlemek için kullanılabilir. |
 
 
 ### Method: get_empty_layer() {#get_empty_layer__1}
@@ -26,7 +26,7 @@ url: /tr/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
  get_empty_layer() 
 ```
 
-Boş bir katman oluşturulmasına izin verir. Bu, yalnızca veritabanına yeni bir kayıt eklerken faydalı olabilir.<br/>            Ancak daha sonra katman, yeni eklenen kayıtları düzenlemek için kullanılabilir.
+Boş bir katman oluşturulmasına izin verir. Bu, yalnızca veritabanına yeni bir kayıt eklerken yararlı olabilir.<br/>            Ancak daha sonra katman, yeni eklenen kayıtları düzenlemek için kullanılabilir.
 
 **Returns**
 

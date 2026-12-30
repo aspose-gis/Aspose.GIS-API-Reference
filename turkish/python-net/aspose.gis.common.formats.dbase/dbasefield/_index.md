@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common.formats.dbase/dbasefield/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [DBaseField()](#DBaseField__1) | DBaseField sınıfının yeni bir örneğini başlatır |
 | [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | DBaseField sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | ondalıklar | int | r |  |
 | uzunluk | int | r |  |
-| ad | string | r |  |
+| ad | dize | r |  |
 | ofset | int | r |  |
-| tip | char | r |  |
+| tür | char | r |  |
 
 
 ### Constructor: DBaseField() {#DBaseField__1}
@@ -50,8 +50,8 @@ DBaseField sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| ad | string |  |
-| tip | char |  |
+| ad | dize |  |
+| tür | char |  |
 | uzunluk | int |  |
 | ondalıklar | int |  |
 | ofset | int |  |

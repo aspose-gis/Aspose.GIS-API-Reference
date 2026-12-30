@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [BPlusTreeOptions()](#BPlusTreeOptions__1) | BPlusTreeOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | cache_size | int | r/w |  |
 | dirty_nodes_capacity | int | r/w |  |

@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.formats.esriascii/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
 | [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | Esri ASCII Grid için bir sürücü |
 | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions/) | EsriAscii formatı için sürücüye özgü seçenekler. |

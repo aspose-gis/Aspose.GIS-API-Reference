@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/bandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [BandColor()](#BandColor__1) | Yeni bir [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) sınıfının bir örneğini başlatır. |
+| [BandColor()](#BandColor__1) | Bu [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) sınıfının yeni bir örneğini başlatır. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | band_index | int | r/w | Bandın indeksini belirtir. Numaralandırma 0'dan başlar. |
 | max | double | r/w | Maksimum değeri belirtir. |
@@ -32,5 +32,5 @@ url: /tr/python-net/aspose.gis.rendering.colorizers/bandcolor/
  BandColor() 
 ```
 
-Yeni bir [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) sınıfının bir örneğini başlatır.
+Bu [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) sınıfının yeni bir örneğini başlatır.
 

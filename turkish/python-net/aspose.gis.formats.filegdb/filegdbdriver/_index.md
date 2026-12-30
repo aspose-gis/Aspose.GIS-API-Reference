@@ -16,14 +16,14 @@ url: /tr/python-net/aspose.gis.formats.filegdb/filegdbdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır. |
-| can_create_layers | bool | r | Bu sürücünün vektör katmanları oluşturup oluşturamayacağını gösteren bir değer alır. |
-| can_open_datasets | bool | r | Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer alır. |
-| can_open_layers | bool | r | Bu sürücünün vektör katmanlarını açıp açamayacağını gösteren bir değer alır. |
+| can_create_datasets | bool | r | Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değeri alır. |
+| can_create_layers | bool | r | Bu sürücünün vektör katmanları oluşturup oluşturamayacağını gösteren bir değeri alır. |
+| can_open_datasets | bool | r | Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değeri alır. |
+| can_open_layers | bool | r | Bu sürücünün vektör katmanlarını açıp açamayacağını gösteren bir değeri alır. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [create_dataset(path)](#create_dataset_path_1) | Bir veri kümesi oluşturur. |
 | [create_dataset(path)](#create_dataset_path_2) | Bir veri kümesi oluşturur. |
@@ -72,7 +72,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 
 **Returns**
 
@@ -94,7 +94,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 
 **Returns**
 
@@ -116,7 +116,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -139,7 +139,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -162,7 +162,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -185,7 +185,7 @@ Bir veri kümesi oluşturur.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -208,7 +208,7 @@ Katmanı oluşturur ve ekleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 
 **Returns**
 
@@ -252,7 +252,7 @@ Bir katman oluşturur ve yeni özellikler eklemek için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -275,7 +275,7 @@ Bir katman oluşturur ve yeni özellikler eklemek için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -321,7 +321,7 @@ Bir katman oluşturur ve ekleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Uzamsal referans sistemi. |
 
@@ -393,7 +393,7 @@ Bir katman oluşturur ve ekleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Uzamsal referans sistemi. |
 
@@ -417,7 +417,7 @@ Katmanı oluşturur ve ekleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Uzamsal referans sistemi. |
 
 **Returns**
@@ -486,7 +486,7 @@ Bir katmanı düzenleme için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -509,7 +509,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 
 **Returns**
 
@@ -531,7 +531,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 
 **Returns**
 
@@ -553,7 +553,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -576,7 +576,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -599,7 +599,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine yol. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Veri kümesine giden yol. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -622,7 +622,7 @@ Veri kümesini açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Veri kümesine yol. |
+| yol | dize | Veri kümesine giden yol. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -645,7 +645,7 @@ Katmanı okuma için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 
 **Returns**
 
@@ -689,7 +689,7 @@ Bir katmanı okuma için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions) | Sürücüye özgü seçenekler. |
 
 **Returns**
@@ -758,7 +758,7 @@ Bir katmanı okuma için açar.
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| yol | string | Dosyanın yolu. |
+| yol | dize | Dosyanın yolu. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Sürücüye özgü seçenekler. |
 
 **Returns**

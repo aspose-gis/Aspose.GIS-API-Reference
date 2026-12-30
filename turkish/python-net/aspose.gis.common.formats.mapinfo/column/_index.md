@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.common.formats.mapinfo/column/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Column()](#Column__1) | Column sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
-| ad | string | r/w |  |
-| precision | int | r/w |  |
-| genişlik | int | r/w |  |
+| ad | dize | r/w |  |
+| hassasiyet | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_type(type_name)](#get_type_type_name_1) |    |
 
@@ -52,7 +52,7 @@ Column sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| type_name | string |  |
+| type_name | dize |  |
 
 **Returns**
 

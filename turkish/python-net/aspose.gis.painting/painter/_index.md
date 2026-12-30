@@ -1,5 +1,5 @@
 ---
-title: "Painter Sınıf"
+title: "Painter Sınıfı"
 type: docs
 weight: 60
 url: /tr/python-net/aspose.gis.painting/painter/
@@ -14,11 +14,11 @@ url: /tr/python-net/aspose.gis.painting/painter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [Painter(engine)](#Painter_engine_1) | Painter sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | yazı tipi | System.Drawing.Font | r/w |  |
@@ -27,7 +27,7 @@ url: /tr/python-net/aspose.gis.painting/painter/
 | rounded_width | double | r |  |
 | tranformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | draw_characters(path) |  |
 | draw_ellipse(center, rx, ry) |  |
@@ -76,7 +76,7 @@ Painter sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 | yazı tipi | System.Drawing.Font |  |
 
 **Returns**
@@ -99,7 +99,7 @@ Painter sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 | yazı tipi | System.Drawing.Font |  |
 
 **Returns**

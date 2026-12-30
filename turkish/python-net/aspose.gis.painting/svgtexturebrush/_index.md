@@ -1,5 +1,5 @@
 ---
-title: "SvgTextureBrush Sınıf"
+title: "SvgTextureBrush Sınıfı"
 type: docs
 weight: 170
 url: /tr/python-net/aspose.gis.painting/svgtexturebrush/
@@ -16,15 +16,15 @@ url: /tr/python-net/aspose.gis.painting/svgtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | SvgTextureBrush sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| url_pattern_id | string | r |  |
+| url_pattern_id | dize | r |  |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -42,7 +42,7 @@ SvgTextureBrush sınıfının yeni bir örneğini başlatır
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| url_pattern_id | string |  |
+| url_pattern_id | dize |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur. |
-| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Bir [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) örneğinin kopyasını oluştur. |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
+| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Örnek [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) kopyasını oluştur. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | mesafe | double | r/w | Bir noktanın başka bir noktaya yakın olup olmadığını kontrol etmek için parametre. Varsayılan değer 0. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [clone()](#clone__1) | Nesnenin bir kopyasını oluştur. |
 
@@ -35,7 +35,7 @@ url: /tr/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 
@@ -44,7 +44,7 @@ Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur.
  NearPointsCleanerOptions(source) 
 ```
 
-Bir [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) örneğinin kopyasını oluştur.
+Örnek [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) kopyasını oluştur.
 
 **Parameters:**
 

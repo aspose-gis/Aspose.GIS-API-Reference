@@ -16,7 +16,7 @@ url: /tr/python-net/aspose.gis.rendering.labelings/nulllabeling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Bir [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) örneği alır. |
 | null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Bir [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) örneği alır. |

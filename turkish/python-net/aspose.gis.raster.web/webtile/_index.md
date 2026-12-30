@@ -14,16 +14,16 @@ url: /tr/python-net/aspose.gis.raster.web/webtile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| cell_x | int | r | Bir karonun X-Sütunu. |
-| cell_y | int | r | Bir karonun Y-Satırı. |
+| cell_x | int | r | Karonun X-Sütunu. |
+| cell_y | int | r | Karonun Y-Satırı. |
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Görüntünün bayt dizisini döndürür |
-| [as_path()](#as_path__2) | Karo içeriğini bir URL olarak ya da bir dosya yolu şeklinde sunar. |
-| [as_raster()](#as_raster__3) | Döşeme içeriğini Raster katmanı olarak sunar. |
+| [as_path()](#as_path__2) | Karo içeriğini bir URL veya dosya yolu olarak sunar. |
+| [as_raster()](#as_raster__3) | Karo içeriğini bir Raster katmanı olarak sunar. |
 | [get_extent()](#get_extent__4) | Bu katmanın uzamsal kapsamını sunar. |
 
 
@@ -50,13 +50,13 @@ Görüntünün bayt dizisini döndürür
  as_path() 
 ```
 
-Karo içeriğini bir URL olarak ya da bir dosya yolu şeklinde sunar.
+Karo içeriğini bir URL veya dosya yolu olarak sunar.
 
 **Returns**
 
 | Tür | Açıklama |
 | :- | :- |
-| string | Dosyanın URL'si veya yolu |
+| dize | URL veya dosya yolu |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Karo içeriğini bir URL olarak ya da bir dosya yolu şeklinde sunar.
  as_raster() 
 ```
 
-Döşeme içeriğini Raster katmanı olarak sunar.
+Karo içeriğini bir Raster katmanı olarak sunar.
 
 **Returns**
 

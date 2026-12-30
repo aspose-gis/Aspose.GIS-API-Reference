@@ -16,13 +16,13 @@ url: /tr/python-net/aspose.gis.raster/rasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [RasterBand(data_type)](#RasterBand_data_type_1) | Bir [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) örneği oluşturun. |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Her hücrede depolanan değerlerin türünü alır. |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | Her hücrede depolanan değerlerin tipini alır. |
 
 
 ### Constructor: RasterBand(data_type) {#RasterBand_data_type_1}
@@ -38,5 +38,5 @@ Bir [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) örneği oluştu
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | Her piksel veya hücrede depolanan değerlerin türünü ve boyutunu belirtir. |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | Her piksel veya hücrede depolanan değerlerin tipini ve boyutunu belirtir. |
 

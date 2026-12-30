@@ -9,7 +9,7 @@ url: /tr/python-net/aspose.gis.relationship.joins/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **Sınıf** | **Açıklama** |
 | :- | :- |
-| [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Katman birleştirme seçenekleri. |
-| [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Katman birleştirme seçenekleri. |
+| [JoinByGeometryOptions](/psd/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/) | Katmanların birleştirilmesi için seçenekler. |
+| [JoinOptions](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) | Katmanların birleştirilmesi için seçenekler. |

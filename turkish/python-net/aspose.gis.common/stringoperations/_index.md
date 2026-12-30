@@ -1,5 +1,5 @@
 ---
-title: "StringOperations Sınıfı"
+title: "StringOperations Sınıf"
 type: docs
 weight: 870
 url: /tr/python-net/aspose.gis.common/stringoperations/
@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.common/stringoperations/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [is_ascii(text)](#is_ascii_text_1) |    |
 | [matches(text, pattern, options)](#matches_text_pattern_options_2) |    |
@@ -33,7 +33,7 @@ url: /tr/python-net/aspose.gis.common/stringoperations/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
+| text | dize |  |
 
 **Returns**
 
@@ -55,8 +55,8 @@ url: /tr/python-net/aspose.gis.common/stringoperations/
 
 | Parametre | Tür | Açıklama |
 | :- | :- | :- |
-| text | string |  |
-| desen | string |  |
+| text | dize |  |
+| desen | dize |  |
 | options | [GlobOptions](/psd/python-net/aspose.gis.common/globoptions) |  |
 
 **Returns**

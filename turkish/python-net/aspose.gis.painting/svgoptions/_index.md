@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions Sınıf"
+title: "SvgOptions Sınıfı"
 type: docs
 weight: 160
 url: /tr/python-net/aspose.gis.painting/svgoptions/
@@ -14,18 +14,18 @@ url: /tr/python-net/aspose.gis.painting/svgoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [SvgOptions()](#SvgOptions__1) | SvgOptions sınıfının yeni bir örneğini başlatır |
 ## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
+| **Name** | **Type** | **Access** | **Açıklama** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
-| yükseklik | string | r/w |  |
+| yükseklik | dize | r/w |  |
 | pixel_height | double | r/w |  |
 | pixel_width | double | r/w |  |
 | view_box | Nullable<Aspose.Gis.Common.Rectangle> | r/w |  |
-| genişlik | string | r/w |  |
+| width | dize | r/w |  |
 
 
 ### Constructor: SvgOptions() {#SvgOptions__1}

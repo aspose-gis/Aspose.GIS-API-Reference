@@ -14,7 +14,7 @@ url: /tr/python-net/aspose.gis.raster/irastervalues/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **Name** | **Description** |
+| **Name** | **Açıklama** |
 | :- | :- |
 | [as_boolean(band_index)](#as_boolean_band_index_1) | Belirtilen bant verisini bir <see langword="bool" /> değerine dönüştürür. |
 | [as_byte(band_index)](#as_byte_band_index_2) | Belirtilen bant verisini bir <see langword="byte" /> değerine dönüştürür. |
@@ -23,9 +23,9 @@ url: /tr/python-net/aspose.gis.raster/irastervalues/
 | [as_integer(band_index)](#as_integer_band_index_5) | Belirtilen bant verisini bir <see langword="int" /> değerine dönüştürür. |
 | [as_long(band_index)](#as_long_band_index_6) | Belirtilen bant verisini bir <see langword="long" /> değerine dönüştürür. |
 | [as_short(band_index)](#as_short_band_index_7) | Belirtilen bant verisini bir <see langword="short" /> değerine dönüştürür. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Belirtilen bantta değerin arka planı veya 'veri yok' olduğunu kontrol eder. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Değerin belirtilen bandta arka planı veya 'veri yok' olduğunu kontrol eder. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Değerlerin tipini alır. |
-| [is_null(band_index)](#is_null_band_index_10) | Belirtilen bantta raster değerinin ayarlanıp ayarlanmadığını kontrol eder. |
+| [is_null(band_index)](#is_null_band_index_10) | Raster değerinin belirtilen bandta ayarlanıp ayarlanmadığını kontrol eder. |
 
 
 ### Method: as_boolean(band_index) {#as_boolean_band_index_1}
@@ -189,7 +189,7 @@ Belirtilen bant verisini bir <see langword="short" /> değerine dönüştürür.
  equals_no_data(band_index) 
 ```
 
-Belirtilen bantta değerin arka planı veya 'veri yok' olduğunu kontrol eder.
+Değerin belirtilen bandta arka planı veya 'veri yok' olduğunu kontrol eder.
 
 **Parameters:**
 
@@ -233,7 +233,7 @@ Değerlerin tipini alır.
  is_null(band_index) 
 ```
 
-Belirtilen bantta raster değerinin ayarlanıp ayarlanmadığını kontrol eder.
+Raster değerinin belirtilen bandta ayarlanıp ayarlanmadığını kontrol eder.
 
 **Parameters:**
 
