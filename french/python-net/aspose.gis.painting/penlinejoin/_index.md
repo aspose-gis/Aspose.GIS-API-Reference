@@ -1,5 +1,5 @@
 ---
-title: "Énumération PenLineJoin"
+title: "PenLineJoin Énumération"
 type: docs
 weight: 230
 url: /fr/python-net/aspose.gis.painting/penlinejoin/

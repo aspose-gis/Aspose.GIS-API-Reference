@@ -28,7 +28,7 @@ url: /fr/python-net/aspose.gis/
 | [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) | Une [FeatureAttributeCollection](/psd/python-net/aspose.gis/featureattributecollection/) définit quels attributs sont disponibles pour une [Feature](/psd/python-net/aspose.gis/feature/). |
 | [FeatureStyle](/psd/python-net/aspose.gis/featurestyle/) | La classe racine abstraite de la hiérarchie des styles de fonctionnalités. |
 | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence/) | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence/) représente un ensemble de fonctionnalités vectorielles. |
-| [FileDriver](/psd/python-net/aspose.gis/filedriver/) | Un pilote pour un format spécifique basé sur des fichiers. |
+| [FileDriver](/psd/python-net/aspose.gis/filedriver/) | Un pilote pour un format de fichier spécifique. |
 | [GeoConvert](/psd/python-net/aspose.gis/geoconvert/) | Convertit les coordonnées vers/de différents formats. |
 | [GisException](/psd/python-net/aspose.gis/gisexception/) | L'exception qui est levée lorsqu'une erreur se produit lors du traitement des données GIS. |
 | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter/) | Un convertisseur personnalisé pour les attributs de couche. |
@@ -50,4 +50,4 @@ url: /fr/python-net/aspose.gis/
 | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype/) | Le type de données d'un attribut de fonctionnalité. |
 | [AutoIds](/psd/python-net/aspose.gis/autoids/) | Générer automatiquement des identifiants. |
 | [PointFormats](/psd/python-net/aspose.gis/pointformats/) | [PointFormats](/psd/python-net/aspose.gis/pointformats/) sont utilisés pour convertir les coordonnées en texte. |
-| [SpatialReferenceSystemMode](/psd/python-net/aspose.gis/spatialreferencesystemmode/) | Spécifie un mode d'écriture du système de référence spatiale (SRS) dans la base de données<br/>            s'il s'agit d'un SRS inconnu. |
+| [SpatialReferenceSystemMode](/psd/python-net/aspose.gis/spatialreferencesystemmode/) | Spécifie un mode d'écriture du système de référence spatiale (SRS) dans la base de données<br/>            si c'est un SRS inconnu. |

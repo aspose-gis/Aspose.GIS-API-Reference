@@ -1,5 +1,5 @@
 ---
-title: "IndexingException Classe"
+title: "Classe IndexingException"
 type: docs
 weight: 20
 url: /fr/python-net/aspose.gis.indexing/indexingexception/

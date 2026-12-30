@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| nombre | int | r |  |
+| compte | int | r |  |
 | champs | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
 | gdb_table_version | [GdbTableVersion](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion) | r |    |
 | is_dirty | bool | r |  |
@@ -162,7 +162,7 @@ url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | nom | string |  |
-| erreur | String |  |
+| erreur | Chaîne |  |
 
 **Returns**
 
@@ -185,7 +185,7 @@ url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | nom | string |  |
-| erreur | String |  |
+| erreur | Chaîne |  |
 
 **Returns**
 

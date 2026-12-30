@@ -22,9 +22,9 @@ url: /fr/python-net/aspose.gis.raster.web/webtile/
 | **Name** | **Description** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Renvoie la séquence d'octets de l'image |
-| [as_path()](#as_path__2) | Présente le contenu de la tuile sous forme d'URL ou de chemin vers un fichier. |
-| [as_raster()](#as_raster__3) | Présente le contenu de la tuile sous forme de couche Raster. |
-| [get_extent()](#get_extent__4) | Présente une étendue spatiale de cette couche. |
+| [as_path()](#as_path__2) | Présente le contenu de la tuile sous forme d'Url ou de chemin vers un fichier. |
+| [as_raster()](#as_raster__3) | Présente le contenu de la tuile sous forme d'une couche Raster. |
+| [get_extent()](#get_extent__4) | Présente l'étendue spatiale de cette couche. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -50,13 +50,13 @@ Renvoie la séquence d'octets de l'image
  as_path() 
 ```
 
-Présente le contenu de la tuile sous forme d'URL ou de chemin vers un fichier.
+Présente le contenu de la tuile sous forme d'Url ou de chemin vers un fichier.
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| string | URL ou chemin vers un fichier |
+| string | Url ou chemin vers un fichier |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Présente le contenu de la tuile sous forme d'URL ou de chemin vers un fichier.
  as_raster() 
 ```
 
-Présente le contenu de la tuile sous forme de couche Raster.
+Présente le contenu de la tuile sous forme d'une couche Raster.
 
 **Returns**
 
@@ -82,7 +82,7 @@ Présente le contenu de la tuile sous forme de couche Raster.
  get_extent() 
 ```
 
-Présente une étendue spatiale de cette couche.
+Présente l'étendue spatiale de cette couche.
 
 **Returns**
 

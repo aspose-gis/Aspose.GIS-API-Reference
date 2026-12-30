@@ -21,8 +21,8 @@ url: /fr/python-net/aspose.gis.raster/rasterexpressioncontext/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| cell_x | int | r | Obtient ou définit la valeur de la colonne (coordonnée x). Le comptage commence à 0. |
-| cell_y | int | r | Obtient ou définit la valeur de la ligne (coordonnée y). Le comptage commence à 0. |
+| cell_x | int | r | Obtient ou définit la valeur de la colonne (coordonnée x). La numérotation commence à 0. |
+| cell_y | int | r | Obtient ou définit la valeur de la ligne (coordonnée y). La numérotation commence à 0. |
 
 
 ### Constructor: RasterExpressionContext() {#RasterExpressionContext__1}

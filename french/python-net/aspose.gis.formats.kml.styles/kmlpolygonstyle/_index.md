@@ -1,5 +1,5 @@
 ---
-title: "KmlPolygonStyle Classe"
+title: "Classe KmlPolygonStyle"
 type: docs
 weight: 110
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
@@ -23,9 +23,9 @@ url: /fr/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | couleur | System.Drawing.Color | r/w | Spécifie la couleur de l'élément graphique. Valeur par défaut . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normal. |
-| fill | bool | r/w | Spécifie s'il faut remplir le polygone. La valeur par défaut est <see langword=\"true\" />. |
-| outline | bool | r/w | Spécifie s'il faut tracer le contour du polygone. La valeur par défaut est <see langword=\"true\" />. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Spécifie le mode couleur de l'élément graphique. Valeur par défaut: normal. |
+| fill | bool | r/w | Spécifie s'il faut remplir le polygone. La valeur par défaut est <see langword="true" />. |
+| outline | bool | r/w | Spécifie s'il faut tracer le contour du polygone. La valeur par défaut est <see langword="true" />. |
 
 
 ### Constructor: KmlPolygonStyle() {#KmlPolygonStyle__1}

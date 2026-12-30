@@ -16,14 +16,14 @@ url: /fr/python-net/aspose.gis/pointformats/
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| DECIMAL_DEGREES | Format Degrés Décimaux (DD). |
-| DEGREE_DECIMAL_MINUTES | Format Degrés Décimaux Minutes (DDM). |
-| DEGREE_MINUTES_SECONDS | Format Degrés Minutes Secondes (DMS). |
-| GARS | Système de Référence d'Area Global |
-| GEO_REF | Système de Référence Géographique Mondial. |
+| DECIMAL_DEGREES | Degrés décimaux (DD) format. |
+| DEGREE_DECIMAL_MINUTES | Degrés minutes décimales (DDM) format. |
+| DEGREE_MINUTES_SECONDS | Degrés minutes secondes (DMS) format. |
+| GARS | Système de référence d'aire globale |
+| GEO_REF | Système de référence géographique mondial. |
 | MAIDENHEAD | Le système de localisation Maidenhead (alias QTH Locator et IARU Locator) |
-| MGRS | Système de Référence de Grille Militaire avec le datum WGS 84. |
-| PLUS_CODE | Le code d'emplacement ouvert (OLC) ou Plus Code |
+| MGRS | Système de référence de grille militaire avec le datum WGS 84. |
+| PLUS_CODE | Le code de localisation ouvert (OLC) ou Plus Code |
 | UPS | Système de coordonnées stéréographique polaire universel |
-| USNG | Grille Nationale des États-Unis avec le datum WGS 84. |
-| UTM | Mercator Transverse Universel |
+| USNG | Grille nationale des États-Unis avec le datum WGS 84. |
+| UTM | Transverse Mercator universel |

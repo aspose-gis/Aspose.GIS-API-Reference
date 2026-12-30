@@ -16,6 +16,6 @@ url: /fr/python-net/aspose.gis.rendering/maplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| opacité | double | r/w | Opacité de la couche. |
+| opacity | double | r/w | Opacité de la couche. |
 
 

@@ -19,9 +19,9 @@ url: /fr/python-net/aspose.gis.formats.kml/kmllayer/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Obtient la collection d'attributs personnalisés pour les entités de ce [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
-| nombre | int | r | Obtient le nombre d'entités dans cette couche. |
+| compte | int | r | Obtient le nombre d'entités dans cette couche. |
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Obtient le [KmlLayer.driver](/psd/python-net/aspose.gis.formats.kml/kmllayer/) qui a instancié cette couche. |
-| features | [Feature[]](/psd/python-net/aspose.gis/feature) | r | Obtient la liste des features. |
+| features | [Feature[]](/psd/python-net/aspose.gis/feature) | r | Obtient la liste des entités. |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype/) | r | Obtient le type de la géométrie pour la couche. |
 | ground_overlay_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlGroundOverlayInfo> | r | Liste de KmlGroundOverlayInfo provenant des nœuds GroundOverlay |
 | network_link_list | System.Collections.Generic.List<Aspose.Gis.Formats.Kml.SpecificFields.KmlNetworkLinkInfo> | r | Liste de KmlNetworkLinkInfo provenant des nœuds NetworkLink |
@@ -30,24 +30,24 @@ url: /fr/python-net/aspose.gis.formats.kml/kmllayer/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [add(feature)](#add_feature_1) | Ajoute une nouvelle entité à la couche, si prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
-| [add(feature, style)](#add_feature_style_2) | Ajoute une nouvelle entité avec le style spécifié à la couche, si prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
-| [as_in_memory()](#as_in_memory__3) | Crée un clone de couche au format InMemory. |
-| [construct_feature()](#construct_feature__4) | Crée (mais n’ajoute pas à la couche) une nouvelle entité avec des attributs correspondant à la collection d’attributs de cette couche.<br/>            Une fois les données de l’entité définies, utilisez [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) pour ajouter l’entité à la couche. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Convertit une couche vers un format différent. |
-| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Convertit une couche vers un format différent. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Convertit une couche vers un format différent. |
-| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Convertit une couche vers un format différent. |
-| [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | Copie les attributs d’un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci. |
-| [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | Copie les attributs d’un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci. |
+| [add(feature)](#add_feature_1) | Ajoute une nouvelle entité à la couche, si elle est prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
+| [add(feature, style)](#add_feature_style_2) | Ajoute une nouvelle entité avec le style spécifié à la couche, si elle est prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/). |
+| [as_in_memory()](#as_in_memory__3) | Créez un clone de couche au format InMemory. |
+| [construct_feature()](#construct_feature__4) | Crée (mais n'ajoute pas à la couche) une nouvelle entité avec des attributs correspondant à la collection d'attributs de cette couche.<br/>            Une fois le paramétrage des données de l'entité terminé, utilisez [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) pour ajouter l'entité à la couche. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_5) | Convertir une couche dans un format différent. |
+| [convert(source_path, source_driver, destination_path, destination_driver)](#convert_source_path_source_driver_destination_path_destination_driver_6) | Convertir une couche dans un format différent. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_7) | Convertir une couche dans un format différent. |
+| [convert(source_path, source_driver, destination_path, destination_driver, options)](#convert_source_path_source_driver_destination_path_destination_driver_options_8) | Convertir une couche dans un format différent. |
+| [copy_attributes(features_sequence)](#copy_attributes_features_sequence_9) | Copie les attributs d'un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci. |
+| [copy_attributes(features_sequence, converter)](#copy_attributes_features_sequence_converter_10) | Copie les attributs d'un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci. |
 | [create(path, driver)](#create_path_driver_11) | Crée la couche et l'ouvre pour ajouter de nouvelles entités. |
 | [create(path, driver)](#create_path_driver_12) | Crée la couche et l'ouvre pour ajouter de nouvelles entités. |
 | [create(path, driver, options)](#create_path_driver_options_13) | Crée la couche et l'ouvre pour ajouter de nouvelles entités. |
 | [create(path, driver, options)](#create_path_driver_options_14) | Crée la couche et l'ouvre pour ajouter de nouvelles entités. |
-| [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_15) | Crée la couche et l'ouvre en mode ajout. |
-| [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_16) | Crée la couche et l'ouvre en mode ajout. |
-| [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | Crée la couche et l'ouvre en mode ajout. |
-| [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_18) | Crée la couche et l'ouvre en mode ajout. |
+| [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_15) | Crée le calque et l'ouvre en mode ajout. |
+| [create(path, driver, options, spatial_reference_system)](#create_path_driver_options_spatial_reference_system_16) | Crée le calque et l'ouvre en mode ajout. |
+| [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_17) | Crée le calque et l'ouvre en mode ajout. |
+| [create(path, driver, spatial_reference_system)](#create_path_driver_spatial_reference_system_18) | Crée le calque et l'ouvre en mode ajout. |
 | [get_extent()](#get_extent__19) | Obtient l'étendue spatiale de cette couche. |
 | [intersection_by_geometry(layer)](#intersection_by_geometry_layer_20) | Intersecte une couche avec la couche actuelle par géométrie. |
 | [join(layer, options)](#join_layer_options_21) | Joint une couche à la couche actuelle. |
@@ -58,29 +58,29 @@ url: /fr/python-net/aspose.gis.formats.kml/kmllayer/
 | [open(path, driver)](#open_path_driver_26) | Ouvre la couche en lecture. |
 | [open(path, driver, options)](#open_path_driver_options_27) | Ouvre la couche en lecture. |
 | [open(path, driver, options)](#open_path_driver_options_28) | Ouvre la couche en lecture. |
-| [remove_at(index)](#remove_at_index_29) | Supprime le [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié. |
-| [replace_at(index, feature)](#replace_at_index_feature_30) | Remplace le [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié. |
+| [remove_at(index)](#remove_at_index_29) | Supprime la [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié. |
+| [replace_at(index, feature)](#replace_at_index_feature_30) | Remplace la [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_31) | Enregistre la séquence d'entités dans la couche. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_32) | Enregistre la séquence d'entités dans la couche. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_33) | Enregistre la séquence d'entités dans la couche. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_34) | Enregistre la séquence d'entités dans la couche. |
 | [split_to()](#split_to__35) | Divise les entités par type de géométrie. |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
-| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
-| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_36) | Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
+| [use_attributes_index(index_path, attribute_name, force_rebuild)](#use_attributes_index_index_path_attribute_name_force_rebuild_37) | Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_38) | Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
+| [use_spatial_index(index_path, force_rebuild)](#use_spatial_index_index_path_force_rebuild_39) | Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index. |
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_40) | Sélectionne les entités dont la valeur d'attribut est égale à la valeur fournie. |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_41) | Sélectionne les entités dont la valeur d'attribut est supérieure à la valeur fournie. |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_42) | Sélectionne les entités dont la valeur d'attribut est supérieure ou égale à la valeur fournie. |
 | [where_intersects(extent)](#where_intersects_extent_43) | Filtre les entités en fonction de l'étendue. |
 | [where_intersects(geometry)](#where_intersects_geometry_44) | Filtre les entités en fonction de la géométrie fournie. |
-| [where_intersects(sequence)](#where_intersects_sequence_45) | Filtre les entités en fonction de l'union de toutes les géométries dans la séquence d'autres entités. |
+| [where_intersects(sequence)](#where_intersects_sequence_45) | Filtre les entités en fonction de l'union de toutes les géométries d'une autre séquence d'entités. |
 | [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_46) | Sélectionne les entités dont la valeur d'attribut n'est pas égale à la valeur fournie. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_47) | Sélectionne les entités dont l'attribut n'est pas nul. |
 | [where_null(attribute_name)](#where_null_attribute_name_48) | Sélectionne les entités dont l'attribut est nul. |
 | [where_set(attribute_name)](#where_set_attribute_name_49) | Sélectionne les entités dont l'attribut est défini. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur fournie. |
-| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Sélectionne les entités dont la valeur d'attribut est inférieure ou égale à la valeur fournie. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_50) | Sélectionne les entités dont la valeur de l'attribut est inférieure à la valeur fournie. |
+| [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_51) | Sélectionne les entités dont la valeur de l'attribut est inférieure ou égale à la valeur fournie. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_52) | Sélectionne les entités où l'attribut spécifié n'est pas défini. |
 
 
@@ -91,7 +91,7 @@ url: /fr/python-net/aspose.gis.formats.kml/kmllayer/
  add(feature) 
 ```
 
-Ajoute une nouvelle entité à la couche, si prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
+Ajoute une nouvelle entité à la couche, si elle est prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
 
 **Parameters:**
 
@@ -106,14 +106,14 @@ Ajoute une nouvelle entité à la couche, si prise en charge par le [VectorLayer
  add(feature, style) 
 ```
 
-Ajoute une nouvelle entité avec le style spécifié à la couche, si prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
+Ajoute une nouvelle entité avec le style spécifié à la couche, si elle est prise en charge par le [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/)'s [VectorLayer.driver](/psd/python-net/aspose.gis/vectorlayer/).
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | feature | [Feature](/psd/python-net/aspose.gis/feature) | L'entité à ajouter. |
-| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | Le style de l'entité. Utilisez <see langword=\"null\" /> pour indiquer un style manquant. |
+| style | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | Le style de l'entité. Utilisez <see langword="null" /> pour indiquer un style manquant. |
 
 ### Method: as_in_memory() {#as_in_memory__3}
 
@@ -122,7 +122,7 @@ Ajoute une nouvelle entité avec le style spécifié à la couche, si prise en c
  as_in_memory() 
 ```
 
-Crée un clone de couche au format InMemory.
+Créez un clone de couche au format InMemory.
 
 **Returns**
 
@@ -138,7 +138,7 @@ Crée un clone de couche au format InMemory.
  construct_feature() 
 ```
 
-Crée (mais n’ajoute pas à la couche) une nouvelle entité avec des attributs correspondant à la collection d’attributs de cette couche.<br/>            Une fois les données de l’entité définies, utilisez [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) pour ajouter l’entité à la couche.
+Crée (mais n'ajoute pas à la couche) une nouvelle entité avec des attributs correspondant à la collection d'attributs de cette couche.<br/>            Une fois le paramétrage des données de l'entité terminé, utilisez [VectorLayer.add(feature)](/psd/python-net/aspose.gis/vectorlayer/) pour ajouter l'entité à la couche.
 
 **Returns**
 
@@ -154,7 +154,7 @@ Crée (mais n’ajoute pas à la couche) une nouvelle entité avec des attributs
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Convertit une couche vers un format différent.
+Convertir une couche dans un format différent.
 
 **Parameters:**
 
@@ -172,7 +172,7 @@ Convertit une couche vers un format différent.
  convert(source_path, source_driver, destination_path, destination_driver) 
 ```
 
-Convertit une couche vers un format différent.
+Convertir une couche dans un format différent.
 
 **Parameters:**
 
@@ -190,7 +190,7 @@ Convertit une couche vers un format différent.
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Convertit une couche vers un format différent.
+Convertir une couche dans un format différent.
 
 **Parameters:**
 
@@ -209,7 +209,7 @@ Convertit une couche vers un format différent.
  convert(source_path, source_driver, destination_path, destination_driver, options) 
 ```
 
-Convertit une couche vers un format différent.
+Convertir une couche dans un format différent.
 
 **Parameters:**
 
@@ -228,7 +228,7 @@ Convertit une couche vers un format différent.
  copy_attributes(features_sequence) 
 ```
 
-Copie les attributs d’un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci.
+Copie les attributs d'un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci.
 
 **Parameters:**
 
@@ -243,7 +243,7 @@ Copie les attributs d’un autre [VectorLayer](/psd/python-net/aspose.gis/vector
  copy_attributes(features_sequence, converter) 
 ```
 
-Copie les attributs d’un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci.
+Copie les attributs d'un autre [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) vers celui-ci.
 
 **Parameters:**
 
@@ -265,7 +265,7 @@ Crée la couche et l'ouvre pour ajouter de nouvelles entités.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 
 **Returns**
@@ -288,7 +288,7 @@ Crée la couche et l'ouvre pour ajouter de nouvelles entités.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 
 **Returns**
@@ -311,7 +311,7 @@ Crée la couche et l'ouvre pour ajouter de nouvelles entités.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
@@ -335,7 +335,7 @@ Crée la couche et l'ouvre pour ajouter de nouvelles entités.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
@@ -353,13 +353,13 @@ Crée la couche et l'ouvre pour ajouter de nouvelles entités.
  create(path, driver, options, spatial_reference_system) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
@@ -378,13 +378,13 @@ Crée la couche et l'ouvre en mode ajout.
  create(path, driver, options, spatial_reference_system) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
@@ -403,13 +403,13 @@ Crée la couche et l'ouvre en mode ajout.
  create(path, driver, spatial_reference_system) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
 
@@ -427,13 +427,13 @@ Crée la couche et l'ouvre en mode ajout.
  create(path, driver, spatial_reference_system) 
 ```
 
-Crée la couche et l'ouvre en mode ajout.
+Crée le calque et l'ouvre en mode ajout.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Système de référence spatiale. |
 
@@ -586,7 +586,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 
 **Returns**
@@ -609,7 +609,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 
 **Returns**
@@ -632,7 +632,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
@@ -656,7 +656,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Pilote à utiliser. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Options spécifiques au pilote. |
 
@@ -674,7 +674,7 @@ Ouvre la couche en lecture.
  remove_at(index) 
 ```
 
-Supprime le [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié.
+Supprime la [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié.
 
 **Parameters:**
 
@@ -689,7 +689,7 @@ Supprime le [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié
  replace_at(index, feature) 
 ```
 
-Remplace le [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié.
+Remplace la [Feature](/psd/python-net/aspose.gis/feature/) à l'index spécifié.
 
 **Parameters:**
 
@@ -787,7 +787,7 @@ Divise les entités par type de géométrie.
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
+Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
 
 **Parameters:**
 
@@ -804,7 +804,7 @@ Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs d
  use_attributes_index(index_path, attribute_name, force_rebuild) 
 ```
 
-Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
+Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereGreater``1(string,``0).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
 
 **Parameters:**
 
@@ -821,7 +821,7 @@ Charge l'index d'attributs pour accélérer le filtrage par valeur d'attributs d
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
+Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
 
 **Parameters:**
 
@@ -837,7 +837,7 @@ Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans 
  use_spatial_index(index_path, force_rebuild) 
 ```
 
-Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage comme Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
+Charge l'index spatial pour accélérer le filtrage par valeur d'attributs dans les méthodes de filtrage telles que Aspose.Gis.FeaturesSequence.WhereIntersects(Aspose.Gis.Geometries.IGeometry)<br/>            et Aspose.Gis.VectorLayer.NearestTo(float,float).<br/>            Si l'index n'existe pas, il le crée d'abord. Utilisez <paramref name="forceRebuild" /> pour forcer la recréation de l'index.
 
 **Parameters:**
 
@@ -928,7 +928,7 @@ Filtre les entités en fonction de l'étendue.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filtrer l'étendue. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Étendue du filtre. |
 
 **Returns**
 
@@ -950,7 +950,7 @@ Filtre les entités en fonction de la géométrie fournie.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filtrer la géométrie. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Géométrie du filtre. |
 
 **Returns**
 
@@ -966,19 +966,19 @@ Filtre les entités en fonction de la géométrie fournie.
  where_intersects(sequence) 
 ```
 
-Filtre les entités en fonction de l'union de toutes les géométries dans la séquence d'autres entités.
+Filtre les entités en fonction de l'union de toutes les géométries d'une autre séquence d'entités.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Autre séquence d'entités. |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence d'autres entités. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités qui intersectent l'union de toutes les géométries de l'autre séquence d'entités. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités qui intersectent l'union de toutes les géométries dans la séquence d'autres entités. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_46}
@@ -1023,7 +1023,7 @@ Sélectionne les entités dont l'attribut n'est pas nul.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut n'est pas égale à null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut différente de null. |
 
 
 ### Method: where_null(attribute_name) {#where_null_attribute_name_48}
@@ -1045,7 +1045,7 @@ Sélectionne les entités dont l'attribut est nul.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut est égale à null. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut égale à null. |
 
 
 ### Method: where_set(attribute_name) {#where_set_attribute_name_49}
@@ -1067,7 +1067,7 @@ Sélectionne les entités dont l'attribut est défini.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités avec une valeur d'attribut définie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut définie. |
 
 
 ### Method: where_smaller(attribute_name, value) {#where_smaller_attribute_name_value_50}
@@ -1077,7 +1077,7 @@ Sélectionne les entités dont l'attribut est défini.
  where_smaller(attribute_name, value) 
 ```
 
-Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur fournie.
+Sélectionne les entités dont la valeur de l'attribut est inférieure à la valeur fournie.
 
 **Parameters:**
 
@@ -1090,7 +1090,7 @@ Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut est inférieure à la valeur fournie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut inférieure à la valeur fournie. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_51}
@@ -1100,7 +1100,7 @@ Sélectionne les entités dont la valeur d'attribut est inférieure à la valeur
  where_smaller_or_equal(attribute_name, value) 
 ```
 
-Sélectionne les entités dont la valeur d'attribut est inférieure ou égale à la valeur fournie.
+Sélectionne les entités dont la valeur de l'attribut est inférieure ou égale à la valeur fournie.
 
 **Parameters:**
 
@@ -1113,7 +1113,7 @@ Sélectionne les entités dont la valeur d'attribut est inférieure ou égale à
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut est inférieure ou égale à la valeur fournie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut inférieure ou égale à la valeur fournie. |
 
 
 ### Method: where_unset(attribute_name) {#where_unset_attribute_name_52}
@@ -1135,6 +1135,6 @@ Sélectionne les entités où l'attribut spécifié n'est pas défini.
 
 | Type | Description |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Entités dont la valeur d'attribut n'est pas définie. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fonctionnalités avec une valeur d'attribut non définie. |
 
 

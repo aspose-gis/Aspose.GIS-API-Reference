@@ -20,8 +20,8 @@ url: /fr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| anneau_externe | System.Collections.Generic.List<Coordinate> | r/w |  |
-| anneaux_internes | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
+| exterior_ring | System.Collections.Generic.List<Coordinate> | r/w |  |
+| interior_rings | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Coordinate>> | r/w |  |
 
 
 ### Constructor: Polygon() {#Polygon__1}

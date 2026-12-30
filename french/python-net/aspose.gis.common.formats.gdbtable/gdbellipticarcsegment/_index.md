@@ -31,9 +31,9 @@ url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 | is_complete | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| est_ligne | bool | r/w |  |
+| est_mineur | bool | r/w |  |
+| est_point | bool | r/w |  |
 | minor_major_ratio | double | r/w |  |
 | rotation | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |

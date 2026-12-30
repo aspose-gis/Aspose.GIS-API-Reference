@@ -16,10 +16,10 @@ url: /fr/python-net/aspose.gis.imagemetadata/imagedata/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| artiste | string | r | Balise EXIF Artist |
-| description | string | r | Balise EXIF ImageDescription |
-| geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | Balises EXIF GPSLatitude, GPSLongitude |
-| image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | Balises EXIF ImageWidth et ImageHeight |
-| date_modification | datetime | r | Balise EXIF ModifyDate (DataTime) |
+| artiste | string | r | balise EXIF Artist |
+| description | string | r | balise EXIF ImageDescription |
+| geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | balises EXIF GPSLatitude, GPSLongitude |
+| image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | balises EXIF ImageWidth et ImageHeight |
+| modify_date | datetime | r | balise EXIF ModifyDate (DataTime) |
 
 

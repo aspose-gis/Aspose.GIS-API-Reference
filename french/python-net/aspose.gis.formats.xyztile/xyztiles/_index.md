@@ -41,7 +41,7 @@ Créez une instance de [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyz
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | Une connexion contenant des options web |
+| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | Une connexion contenant des options web. |
 
 ### Method: get_tile(zoom, x, y) {#get_tile_zoom_x_y_1}
 
@@ -57,14 +57,14 @@ Charge la tuile spécifiée.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | zoom | int | Le niveau de zoom pour charger les tuiles. Le niveau de zoom le plus élevé est 0. La plupart des fournisseurs de tuiles ont environ 22 niveaux de zoom maximum. |
-| x | int | Une colonne x d'une tuile |
-| y | int | Une ligne y d'une tuile |
+| x | int | Une colonne x d'une tuile. |
+| y | int | Une ligne y d'une tuile. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | La tuile web |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | La tuile web. |
 
 
 ### Method: get_tile(zoom, x, y, tile_size) {#get_tile_zoom_x_y_tile_size_2}
@@ -81,15 +81,15 @@ Charge la tuile spécifiée.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | zoom | int | Le niveau de zoom pour charger les tuiles. Le niveau de zoom le plus élevé est 0. La plupart des fournisseurs de tuiles ont environ 22 niveaux de zoom maximum. |
-| x | int | Une colonne x d'une tuile |
-| y | int | Une ligne y d'une tuile |
+| x | int | Une colonne x d'une tuile. |
+| y | int | Une ligne y d'une tuile. |
 | tile_size | int | Taille des tuiles, par défaut 256 (c'est la taille standard des tuiles). |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | La tuile web |
+| [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | La tuile web. |
 
 
 ### Method: get_tiles(zoom, extent) {#get_tiles_zoom_extent_3}

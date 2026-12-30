@@ -5,7 +5,7 @@ weight: 150
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlitemtypes/
 ---
 
-Spécifie comment une kml:Feature et son contenu doivent être affichés en tant qu'éléments dans une vue en liste.
+Spécifie comment un kml:Feature et son contenu doivent être affichés en tant qu'éléments dans une vue en liste.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -18,5 +18,5 @@ Spécifie comment une kml:Feature et son contenu doivent être affichés en tant
 | :- | :- |
 | CHECK | La visibilité est liée à la case à cocher de l'élément |
 | CHECK_HIDE_CHILDREN | Utilisez une case à cocher normale pour la visibilité mais n'affichez pas les enfants de l'élément dans la vue liste. |
-| CHECK_OFF_ONLY | Empêche tous les éléments d'être rendus visibles en même temps—c’est-à-dire,<br/>            l'utilisateur peut désactiver tout le groupe de conteneurs mais ne peut pas activer tout en même temps. |
+| CHECK_OFF_ONLY | Empêche tous les éléments d'être rendus visibles en même temps—c’est-à-dire,<br/>            l'utilisateur peut désactiver tout le Container Group mais ne peut pas l'activer en même temps. |
 | RADIO_FOLDER | Un seul des éléments doit être visible à la fois. |

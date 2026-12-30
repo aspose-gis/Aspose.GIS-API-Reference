@@ -24,7 +24,7 @@ url: /fr/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | dx | double | r | Dx en mètres. |
 | dy | double | r | Dy en mètres. |
 | dz | double | r | Dz en mètres. |
-| is_null | bool | r | Détermine si cette instance est [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
+| is_null | bool | r | Déterminez si cette instance est [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/). |
 | null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Valeur spéciale, indiquant que les paramètres sont inconnus. |
 | rx | double | r | Rx en secondes. |
 | ry | double | r | Ry en secondes. |

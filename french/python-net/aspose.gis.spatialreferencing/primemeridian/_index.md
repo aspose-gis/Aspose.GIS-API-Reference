@@ -1,5 +1,5 @@
 ---
-title: "PrimeMeridian Classe"
+title: "Classe PrimeMeridian"
 type: docs
 weight: 140
 url: /fr/python-net/aspose.gis.spatialreferencing/primemeridian/
@@ -22,7 +22,7 @@ url: /fr/python-net/aspose.gis.spatialreferencing/primemeridian/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | Si l’identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
+| epsg_code | int | r | Si l'identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
 | greenwich [static] | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Méridien de Greenwich. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifiant de cet objet identifiable. |
 | longitude | double | r | Distance du méridien de Greenwich au méridien principal en degrés. |

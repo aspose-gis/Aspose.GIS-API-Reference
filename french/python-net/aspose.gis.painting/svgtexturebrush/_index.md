@@ -1,5 +1,5 @@
 ---
-title: "SvgTextureBrush Classe"
+title: "Classe SvgTextureBrush"
 type: docs
 weight: 170
 url: /fr/python-net/aspose.gis.painting/svgtexturebrush/

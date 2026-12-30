@@ -1,5 +1,5 @@
 ---
-title: "KmlAbstractColorStyle Classe"
+title: "Classe KmlAbstractColorStyle"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
@@ -21,7 +21,7 @@ url: /fr/python-net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | couleur | System.Drawing.Color | r/w | Spécifie la couleur de l'élément graphique. Valeur par défaut . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normal. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Spécifie le mode couleur de l'élément graphique. Valeur par défaut: normal. |
 
 
 ### Constructor: KmlAbstractColorStyle() {#KmlAbstractColorStyle__1}

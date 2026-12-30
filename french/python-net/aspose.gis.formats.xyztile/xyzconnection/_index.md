@@ -1,5 +1,5 @@
 ---
-title: "XyzConnection Classe"
+title: "Classe XyzConnection"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.formats.xyztile/xyzconnection/
@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.formats.xyztile/xyzconnection/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [XyzConnection(url_template)](#XyzConnection_url_template_1) | Créer une nouvelle instance de [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/). |
+| [XyzConnection(url_template)](#XyzConnection_url_template_1) | Créez une nouvelle instance de [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -30,7 +30,7 @@ url: /fr/python-net/aspose.gis.formats.xyztile/xyzconnection/
  XyzConnection(url_template) 
 ```
 
-Créer une nouvelle instance de [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/).
+Créez une nouvelle instance de [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection/).
 
 **Parameters:**
 

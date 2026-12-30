@@ -20,8 +20,8 @@ Le type de données d'un attribut de fonctionnalité.
 | DATE | Valeur de date. |
 | DATE_TIME | Valeur de date et d'heure. |
 | DOUBLE | Nombre réel à double précision. |
-| GUID | Un identifiant globalement unique (GUID). |
-| ENTIER | Entier sur 32 bits. |
+| GUID | Un identifiant unique global (GUID). |
+| INTEGER | Entier sur 32 bits. |
 | LONG | Entier sur 64 bits. |
-| CHAÎNE | Valeur de chaîne. |
-| TEMPS | Valeur de temps. |
+| STRING | Valeur de chaîne. |
+| TEMPS | Valeur du temps. |

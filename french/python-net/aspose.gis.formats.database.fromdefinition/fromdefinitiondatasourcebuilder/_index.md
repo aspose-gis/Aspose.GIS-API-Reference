@@ -58,7 +58,7 @@ La méthode récupère une implémentation de [IFromDefinitionDataSource](/psd/p
 
 | Type | Description |
 | :- | :- |
-| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Implémentation de l'[IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
+| [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource) | Implémentation de [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_3}
@@ -96,8 +96,8 @@ Paramètre obligatoire qui permet le suivi des modifications.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| nom | string | Un attribut d'une entité qui sera traité comme identifiant unique de l'entité. |
-| overwrite_same_key | bool | Si ce drapeau est défini sur true, alors les nouvelles entités ajoutées avec un identifiant unique identique à celui déjà présent dans la couche, <br/>            la actuelle sera écrasée, et les données seront lues comme mises à jour si des différences sont trouvées.<br/>            Sinon, une exception sera levée. |
+| nom | string | Un attribut d'une entité qui sera considéré comme identifiant unique de l'entité. |
+| overwrite_same_key | bool | Si ce drapeau est défini sur true, alors les entités nouvellement ajoutées avec un identifiant unique identique à celui déjà présent dans la couche, <br/>            celle en cours sera écrasée, et les données seront lues comme mises à jour si des différences sont trouvées.<br/>            Sinon, une exception sera levée. |
 
 **Returns**
 

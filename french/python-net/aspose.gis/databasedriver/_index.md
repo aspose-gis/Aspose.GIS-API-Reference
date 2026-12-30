@@ -1,5 +1,5 @@
 ---
-title: "DatabaseDriver Classe"
+title: "Classe DatabaseDriver"
 type: docs
 weight: 540
 url: /fr/python-net/aspose.gis/databasedriver/

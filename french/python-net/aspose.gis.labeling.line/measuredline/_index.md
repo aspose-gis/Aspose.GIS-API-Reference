@@ -1,5 +1,5 @@
 ---
-title: "MeasuredLine Classe"
+title: "Classe MeasuredLine"
 type: docs
 weight: 60
 url: /fr/python-net/aspose.gis.labeling.line/measuredline/
@@ -22,7 +22,7 @@ url: /fr/python-net/aspose.gis.labeling.line/measuredline/
 | :- | :- | :- | :- |
 | distance_to_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | is_closed | bool | r |  |
-| ligne | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
+| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
 | middle_of_line | double | r |  |
 | segment_lengths | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | total_line_length | double | r |  |
@@ -46,7 +46,7 @@ Initialise une nouvelle instance de la classe MeasuredLine
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| ligne | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
+| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
 
 ### Method: get_point_by_distance(distance_along_line) {#get_point_by_distance_distance_along_line_1}
 

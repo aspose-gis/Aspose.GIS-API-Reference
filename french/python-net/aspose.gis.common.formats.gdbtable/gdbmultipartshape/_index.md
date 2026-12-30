@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbMultiPartShape"
+title: "GdbMultiPartShape Classe"
 type: docs
 weight: 80
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbmultipartshape/

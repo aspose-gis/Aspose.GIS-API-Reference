@@ -22,7 +22,7 @@ url: /fr/python-net/aspose.gis.raster/rasterlayer/
 | driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Obtient le [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) qui a instancié cette couche. |
 | hauteur | int | r | Obtient la hauteur du raster en pixels. Elle est également connue sous le nom de nombre de lignes. |
 | no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Obtient les valeurs qui représentent l'arrière-plan ou « no data » du raster. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtient un système de référence spatiale du raster.<br/>            Peut être <see langword=\"null\" /> s'il est inconnu. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Obtient un système de référence spatiale du raster.<br/>            Peut être <see langword="null" /> s'il est inconnu. |
 | upper_left_x | double | r | Obtient la coordonnée x du coin supérieur gauche du raster. |
 | upper_left_y | double | r | Obtient la coordonnée y du coin supérieur gauche du raster. |
 | width | int | r | Obtient la largeur du raster en pixels. Elle est également connue sous le nom de nombre de colonnes. |
@@ -34,9 +34,9 @@ url: /fr/python-net/aspose.gis.raster/rasterlayer/
 | [get_band(index)](#get_band_index_3) | Obtient une bande par l'index spécifié. |
 | [get_extent()](#get_extent__4) | Calcule l'étendue spatiale de cette couche. |
 | [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Convertit la colonne et la ligne spécifiées en coordonnées spatiales. |
-| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Calcule les statistiques récapitulatives composées du nombre, de la somme, de la moyenne, du minimum et du maximum. |
+| [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Calcule les statistiques récapitulatives comprenant le compte, la somme, la moyenne, le minimum, le maximum. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Lit les valeurs dans la cellule spécifiée. |
-| [get_values_dump(rect)](#get_values_dump_rect_8) | Lit les valeurs dans le bloc spécifié sous forme d'un tableau à une dimension. |
+| [get_values_dump(rect)](#get_values_dump_rect_8) | Lit les valeurs dans le bloc spécifié sous forme de tableau unidimensionnel. |
 | [warp(options)](#warp_options_9) | Déforme la couche raster vers une autre. |
 
 
@@ -54,13 +54,13 @@ Recadre la couche raster en utilisant une forme (et un masque de bande).
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | La géométrie représente la forme. |
-| masques | double | Masque pour la couche de recadrage |
+| masques | double | Masque pour la couche découpée |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La couche raster recadrée. Si aucune intersection n'est trouvée, renvoie <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La couche raster découpée. Si aucune intersection n'est trouvée, renvoie <see langword="null" />. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -76,13 +76,13 @@ Recadre la couche raster en utilisant un masque de bande).
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| masques | double | Masque pour la couche de recadrage |
+| masques | double | Masque pour la couche découpée |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La couche raster recadrée. Si aucune intersection n'est trouvée, renvoie <see langword="null" />. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | La couche raster découpée. Si aucune intersection n'est trouvée, renvoie <see langword="null" />. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -153,14 +153,14 @@ Convertit la colonne et la ligne spécifiées en coordonnées spatiales.
  get_statistics(band_index, exclude_nodata_value) 
 ```
 
-Calcule les statistiques récapitulatives composées du nombre, de la somme, de la moyenne, du minimum et du maximum.
+Calcule les statistiques récapitulatives comprenant le compte, la somme, la moyenne, le minimum, le maximum.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | band_index | int | L'index de la bande. Le comptage commence à 0. |
-| exclude_nodata_value | bool | Permet d'exclure les valeurs 'nodata'. Si 'excludeNodataValue' est défini sur false, alors tous les pixels sont pris en compte. |
+| exclude_nodata_value | bool | Permet d'exclure les valeurs 'nodata'. Si 'excludeNodataValue' est réglé sur false, alors tous les pixels sont pris en compte. |
 
 **Returns**
 
@@ -199,7 +199,7 @@ Lit les valeurs dans la cellule spécifiée.
  get_values_dump(rect) 
 ```
 
-Lit les valeurs dans le bloc spécifié sous forme d'un tableau à une dimension.
+Lit les valeurs dans le bloc spécifié sous forme de tableau unidimensionnel.
 
 **Parameters:**
 

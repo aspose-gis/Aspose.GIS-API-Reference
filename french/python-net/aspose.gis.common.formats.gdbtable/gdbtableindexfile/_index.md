@@ -1,5 +1,5 @@
 ---
-title: "Classe GdbTableIndexFile"
+title: "GdbTableIndexFile Classe"
 type: docs
 weight: 150
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/

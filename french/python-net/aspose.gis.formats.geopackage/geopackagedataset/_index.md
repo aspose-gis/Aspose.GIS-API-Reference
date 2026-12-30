@@ -1,5 +1,5 @@
 ---
-title: "Classe GeoPackageDataset"
+title: "GeoPackageDataset Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.formats.geopackage/geopackagedataset/
@@ -43,15 +43,15 @@ url: /fr/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Cette méthode est encore en cours de développement. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Obtient le nom de la couche à l'index spécifié. |
 | [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Obtient le nom de la couche de tuiles à l'index spécifié. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Vérifie si le jeu de données actuel possède une couche avec un nom spécifique |
+| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Vérifie si l'ensemble de données actuel possède une couche avec le nom spécifié |
 | [open(path, driver)](#open_path_driver_15) | Ouvre le jeu de données. |
 | [open(path, driver)](#open_path_driver_16) | Ouvre le jeu de données. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Ouvre le jeu de données. |
 | [open(path, driver, options)](#open_path_driver_options_18) | Ouvre le jeu de données. |
-| [open(path, options)](#open_path_options_19) | Méthode d'usine pour créer un ensemble de données à partir d'un fichier gpkg. |
-| [open_layer(name, options)](#open_layer_name_options_20) | Ouvre la couche avec le nom spécifié pour la lecture. |
-| [open_layer_at(index, options)](#open_layer_at_index_options_21) | Ouvre la couche à l'index spécifié pour la lecture. |
-| [open_layer_at(index, options)](#open_layer_at_index_options_22) | Ouvre la couche à l'index spécifié pour la lecture. |
+| [open(path, options)](#open_path_options_19) | Méthode de fabrique pour créer un ensemble de données à partir d'un fichier gpkg. |
+| [open_layer(name, options)](#open_layer_name_options_20) | Ouvre la couche avec le nom spécifié en lecture. |
+| [open_layer_at(index, options)](#open_layer_at_index_options_21) | Ouvre la couche à l'index spécifié en lecture. |
+| [open_layer_at(index, options)](#open_layer_at_index_options_22) | Ouvre la couche à l'index spécifié en lecture. |
 | [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Ouvre la couche de tuiles avec le nom spécifié en lecture. |
 | [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Ouvre la couche de tuiles à l'index spécifié en lecture. |
 | [remove_layer(name)](#remove_layer_name_25) | Supprime la couche vectorielle avec le nom spécifié. |
@@ -376,7 +376,7 @@ Obtient le nom de la couche de tuiles à l'index spécifié.
  has_layer_with_name(name) 
 ```
 
-Vérifie si le jeu de données actuel possède une couche avec un nom spécifique
+Vérifie si l'ensemble de données actuel possède une couche avec le nom spécifié
 
 **Parameters:**
 
@@ -388,7 +388,7 @@ Vérifie si le jeu de données actuel possède une couche avec un nom spécifiqu
 
 | Type | Description |
 | :- | :- |
-| bool | <see langword="true" />, si le jeu de données possède une couche avec ce nom ; sinon, <see langword="false" /> |
+| bool | <see langword="true" />, si le jeu de données possède une couche avec ce nom ; sinon, <see langword="false" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_15}
@@ -492,7 +492,7 @@ Ouvre le jeu de données.
  open(path, options) 
 ```
 
-Méthode d'usine pour créer un ensemble de données à partir d'un fichier gpkg.
+Méthode de fabrique pour créer un ensemble de données à partir d'un fichier gpkg.
 
 **Parameters:**
 
@@ -515,7 +515,7 @@ Méthode d'usine pour créer un ensemble de données à partir d'un fichier gpkg
  open_layer(name, options) 
 ```
 
-Ouvre la couche avec le nom spécifié pour la lecture.
+Ouvre la couche avec le nom spécifié en lecture.
 
 **Parameters:**
 
@@ -528,7 +528,7 @@ Ouvre la couche avec le nom spécifié pour la lecture.
 
 | Type | Description |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte pour la lecture. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte en lecture. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_21}
@@ -538,7 +538,7 @@ Ouvre la couche avec le nom spécifié pour la lecture.
  open_layer_at(index, options) 
 ```
 
-Ouvre la couche à l'index spécifié pour la lecture.
+Ouvre la couche à l'index spécifié en lecture.
 
 **Parameters:**
 
@@ -551,7 +551,7 @@ Ouvre la couche à l'index spécifié pour la lecture.
 
 | Type | Description |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte pour la lecture. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte en lecture. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_22}
@@ -561,7 +561,7 @@ Ouvre la couche à l'index spécifié pour la lecture.
  open_layer_at(index, options) 
 ```
 
-Ouvre la couche à l'index spécifié pour la lecture.
+Ouvre la couche à l'index spécifié en lecture.
 
 **Parameters:**
 
@@ -574,7 +574,7 @@ Ouvre la couche à l'index spécifié pour la lecture.
 
 | Type | Description |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte pour la lecture. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | La couche ouverte en lecture. |
 
 
 ### Method: open_tile_layer(name, options) {#open_tile_layer_name_options_23}
@@ -597,7 +597,7 @@ Ouvre la couche de tuiles avec le nom spécifié en lecture.
 
 | Type | Description |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | La couche de tuiles ouverte pour la lecture. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | La couche de tuiles ouverte en lecture. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}

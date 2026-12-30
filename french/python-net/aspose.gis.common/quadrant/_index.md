@@ -1,5 +1,5 @@
 ---
-title: "Énumération Quadrant"
+title: "Quadrant Énumération"
 type: docs
 weight: 1200
 url: /fr/python-net/aspose.gis.common/quadrant/

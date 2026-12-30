@@ -1,5 +1,5 @@
 ---
-title: "GdbPointShape Classe"
+title: "Classe GdbPointShape"
 type: docs
 weight: 100
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbpointshape/

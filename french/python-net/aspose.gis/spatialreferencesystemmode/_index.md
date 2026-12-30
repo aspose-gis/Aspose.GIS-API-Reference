@@ -5,7 +5,7 @@ weight: 4930
 url: /fr/python-net/aspose.gis/spatialreferencesystemmode/
 ---
 
-Spécifie un mode d'écriture du système de référence spatiale (SRS) dans la base de données<br/>            s'il s'agit d'un SRS inconnu.
+Spécifie un mode d'écriture du système de référence spatiale (SRS) dans la base de données<br/>            si c'est un SRS inconnu.
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 

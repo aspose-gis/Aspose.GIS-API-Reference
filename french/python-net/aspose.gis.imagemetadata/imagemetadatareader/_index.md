@@ -23,16 +23,16 @@ url: /fr/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [save(file_name, format)](#save_file_name_format_5) | Enregistre dans un nouveau fichier car l'original est verrouillé pour les modifications |
 | [save(stream)](#save_stream_6) | Enregistrement des modifications dans un flux séparé |
 | [save(stream, format)](#save_stream_format_7) | Enregistrement des modifications dans un flux séparé |
-| [set_artist(artist)](#set_artist_artist_8) | Enregistrement de la balise EXIF Artist, en ajoutant ou en écrasant les données. |
-| [set_description(description)](#set_description_description_9) | Enregistrement du tag EXIF ImageDescription, ajout ou écrasement des données. |
-| [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Enregistrement des tags EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude et GPSLongitude, ajout ou écrasement des données. |
-| [set_image_size(width, height)](#set_image_size_width_height_11) | Enregistrement des tags EXIF ImageWidth et ImageHeight, ajout ou écrasement des données. |
-| [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Enregistrement du tag EXIF ModifyDate (DataTime), ajout ou écrasement des données. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | Il tente de trouver le tag EXIF Artist, si le tag n'est pas trouvé il renvoie null |
-| [try_get_description(description)](#try_get_description_description_14) | Il tente de trouver le tag EXIF ImageDescription, si le tag n'est pas trouvé il renvoie null |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Il tente de trouver l'ensemble des tags EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, si les tags ne sont pas présents il renvoie null |
-| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Il tente de trouver l'ensemble des tags EXIF ImageWidth et ImageHeight, si les tags ne sont pas présents il renvoie null |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Il tente de trouver le tag EXIF ModifyDate (DataTime), si le tag n'est pas trouvé il renvoie la valeur par défaut de DataTime |
+| [set_artist(artist)](#set_artist_artist_8) | Enregistrement de la balise EXIF Artist, ajout ou écrasement des données. |
+| [set_description(description)](#set_description_description_9) | Enregistrement de la balise EXIF ImageDescription, ajout ou écrasement des données. |
+| [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Enregistrement des balises EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude et GPSLongitude, ajout ou écrasement des données. |
+| [set_image_size(width, height)](#set_image_size_width_height_11) | Enregistrement des balises EXIF ImageWidth et ImageHeight, ajout ou écrasement des données. |
+| [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Enregistrement de la balise EXIF ModifyDate (DataTime), ajout ou écrasement des données. |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | Il tente de trouver la balise EXIF Artist, si la balise n'est pas trouvée elle renvoie null |
+| [try_get_description(description)](#try_get_description_description_14) | Il tente de trouver la balise EXIF ImageDescription, si la balise n'est pas trouvée elle renvoie null |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Il tente de trouver l'ensemble de balises EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, si les balises ne sont pas présentes elle renvoie null |
+| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Il tente de trouver l'ensemble de balises EXIF ImageWidth et ImageHeight, si les balises ne sont pas présentes elle renvoie null |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Il tente de trouver la balise EXIF ModifyDate (DataTime), si la balise n'est pas trouvée elle renvoie la valeur par défaut de DataTime |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -92,7 +92,7 @@ Extrait toutes les balises EXIF prises en charge
 
 | Type | Description |
 | :- | :- |
-| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData qui représente l'ensemble des tags pris en charge |
+| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData qui représente l'ensemble des balises prises en charge |
 
 
 ### Method: save(file_name) {#save_file_name_4}
@@ -164,7 +164,7 @@ Enregistrement des modifications dans un flux séparé
  set_artist(artist) 
 ```
 
-Enregistrement de la balise EXIF Artist, en ajoutant ou en écrasant les données.
+Enregistrement de la balise EXIF Artist, ajout ou écrasement des données.
 
 **Parameters:**
 
@@ -179,7 +179,7 @@ Enregistrement de la balise EXIF Artist, en ajoutant ou en écrasant les donnée
  set_description(description) 
 ```
 
-Enregistrement du tag EXIF ImageDescription, ajout ou écrasement des données.
+Enregistrement de la balise EXIF ImageDescription, ajout ou écrasement des données.
 
 **Parameters:**
 
@@ -194,7 +194,7 @@ Enregistrement du tag EXIF ImageDescription, ajout ou écrasement des données.
  set_geo_location(latitude, longitude) 
 ```
 
-Enregistrement des tags EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude et GPSLongitude, ajout ou écrasement des données.
+Enregistrement des balises EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude et GPSLongitude, ajout ou écrasement des données.
 
 **Parameters:**
 
@@ -210,7 +210,7 @@ Enregistrement des tags EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude et GPS
  set_image_size(width, height) 
 ```
 
-Enregistrement des tags EXIF ImageWidth et ImageHeight, ajout ou écrasement des données.
+Enregistrement des balises EXIF ImageWidth et ImageHeight, ajout ou écrasement des données.
 
 **Parameters:**
 
@@ -226,13 +226,13 @@ Enregistrement des tags EXIF ImageWidth et ImageHeight, ajout ou écrasement des
  set_modify_date(modify_date) 
 ```
 
-Enregistrement du tag EXIF ModifyDate (DataTime), ajout ou écrasement des données.
+Enregistrement de la balise EXIF ModifyDate (DataTime), ajout ou écrasement des données.
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| date_modification | datetime | La date de modification. |
+| modify_date | datetime | La date de modification. |
 
 ### Method: try_get_artist(artist) {#try_get_artist_artist_13}
 
@@ -241,13 +241,13 @@ Enregistrement du tag EXIF ModifyDate (DataTime), ajout ou écrasement des donn�
  try_get_artist(artist) 
 ```
 
-Il tente de trouver le tag EXIF Artist, si le tag n'est pas trouvé il renvoie null
+Il tente de trouver la balise EXIF Artist, si la balise n'est pas trouvée elle renvoie null
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| artiste | String | L'artiste. |
+| artiste | Chaîne | L'artiste. |
 
 **Returns**
 
@@ -263,13 +263,13 @@ Il tente de trouver le tag EXIF Artist, si le tag n'est pas trouvé il renvoie n
  try_get_description(description) 
 ```
 
-Il tente de trouver le tag EXIF ImageDescription, si le tag n'est pas trouvé il renvoie null
+Il tente de trouver la balise EXIF ImageDescription, si la balise n'est pas trouvée elle renvoie null
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| description | String | La description. |
+| description | Chaîne | La description. |
 
 **Returns**
 
@@ -285,7 +285,7 @@ Il tente de trouver le tag EXIF ImageDescription, si le tag n'est pas trouvé il
  try_get_geo_location(geo_location) 
 ```
 
-Il tente de trouver l'ensemble des tags EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, si les tags ne sont pas présents il renvoie null
+Il tente de trouver l'ensemble de balises EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, si les balises ne sont pas présentes elle renvoie null
 
 **Parameters:**
 
@@ -307,7 +307,7 @@ Il tente de trouver l'ensemble des tags EXIF GPSLatitudeRef, GPSLongitudeRef, GP
  try_get_image_size(image_size) 
 ```
 
-Il tente de trouver l'ensemble des tags EXIF ImageWidth et ImageHeight, si les tags ne sont pas présents il renvoie null
+Il tente de trouver l'ensemble de balises EXIF ImageWidth et ImageHeight, si les balises ne sont pas présentes elle renvoie null
 
 **Parameters:**
 
@@ -329,13 +329,13 @@ Il tente de trouver l'ensemble des tags EXIF ImageWidth et ImageHeight, si les t
  try_get_modify_date(modify_date) 
 ```
 
-Il tente de trouver le tag EXIF ModifyDate (DataTime), si le tag n'est pas trouvé il renvoie la valeur par défaut de DataTime
+Il tente de trouver la balise EXIF ModifyDate (DataTime), si la balise n'est pas trouvée elle renvoie la valeur par défaut de DataTime
 
 **Parameters:**
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| date_modification | datetime[] | La date de modification. |
+| modify_date | datetime[] | La date de modification. |
 
 **Returns**
 

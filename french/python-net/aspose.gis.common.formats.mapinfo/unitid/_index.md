@@ -23,12 +23,12 @@ url: /fr/python-net/aspose.gis.common.formats.mapinfo/unitid/
 | POUCE |  |
 | PIED_INTERNATIONAL |  |
 | KILOMÈTRE |  |
-| LIEN |  |
+| MAILLON |  |
 | MÈTRE |  |
 | MILE |  |
 | MILLIMÈTRE |  |
 | MILLE_NAUTIQUE |  |
 | ROD |  |
-| INCONNU |  |
-| PIE_US_DE_SURVEY |  |
+| UNKNOWN |  |
+| US_SURVEY_FOOT |  |
 | YARD |  |

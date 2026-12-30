@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| level | int | r/w | Le niveau de zoom pour charger les tuiles. La valeur par défaut est 3. |
+| niveau | int | r/w | Le niveau de zoom pour charger les tuiles. Valeur par défaut : 3. |
 | url | string | r/w | URL ou chemin vers un fichier. |
 
 

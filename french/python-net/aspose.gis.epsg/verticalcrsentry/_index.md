@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis.epsg/verticalcrsentry/
 | datum_code | int | r |  |
 | nom | string | r |  |
 | unit_code | int | r |  |
-| up | bool | r |  |
+| haut | bool | r |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -55,7 +55,7 @@ Initialise une nouvelle instance de la classe VerticalCrsEntry
 | nom | string |  |
 | unit_code | int |  |
 | datum_code | int |  |
-| up | bool |  |
+| haut | bool |  |
 
 **Returns**
 

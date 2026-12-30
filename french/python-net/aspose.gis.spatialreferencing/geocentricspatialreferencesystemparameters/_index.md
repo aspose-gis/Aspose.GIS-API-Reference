@@ -1,5 +1,5 @@
 ---
-title: "GeocentricSpatialReferenceSystemParameters Classe"
+title: "Classe GeocentricSpatialReferenceSystemParameters"
 type: docs
 weight: 60
 url: /fr/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/
@@ -24,7 +24,7 @@ url: /fr/python-net/aspose.gis.spatialreferencing/geocentricspatialreferencesyst
 | datum | [GeographicDatum](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum) | r/w | Datum du SRS géocentrique. Par défaut, [GeographicDatum.wgs84](/psd/python-net/aspose.gis.spatialreferencing/geographicdatum/). |
 | linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unités à utiliser dans ce SRS. Par défaut, [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
 | nom | string | r/w | Nom du SRS géocentrique. Par défaut, "Unnamed". |
-| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Premier méridien de ce SRS. Par défaut, [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
+| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Méridien principal de ce SRS. Par défaut, [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
 | x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe du SRS géocentrique qui décrit la dimension 'X' (axe qui pointe vers le méridien principal). |
 | y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe du SRS géocentrique qui décrit la dimension 'Y' (axe qui pointe à gauche ou à droite de l'axe X sur le plan équatorial).<br/>            Par défaut, axe avec la direction [AxisDirection.EAST](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |
 | z_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe du SRS géocentrique qui décrit la dimension 'Z' (axe qui pointe vers le pôle nord ou sud).<br/>            Par défaut, axe avec la direction [AxisDirection.NORTH](/psd/python-net/aspose.gis.spatialreferencing/axisdirection/). |

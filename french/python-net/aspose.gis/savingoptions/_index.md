@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis/savingoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Un convertisseur personnalisé pour les attributs.<br/>            Si ce n'est pas <see langword="null" />, il est appelé pour chaque attribut de la couche source et doit le modifier si nécessaire. |
+| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Un convertisseur personnalisé pour les attributs.<br/>            Si ce n'est pas <see langword=\"null\" />, il est appelé pour chaque attribut de la couche source et doit le modifier si nécessaire. |
 | driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Options spécifiques au pilote pour la couche de sortie. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Options spécifiques au pilote pour la couche de sortie. |
 

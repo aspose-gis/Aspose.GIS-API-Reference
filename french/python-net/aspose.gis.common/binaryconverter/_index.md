@@ -1,5 +1,5 @@
 ---
-title: "BinaryConverter Classe"
+title: "Classe BinaryConverter"
 type: docs
 weight: 50
 url: /fr/python-net/aspose.gis.common/binaryconverter/

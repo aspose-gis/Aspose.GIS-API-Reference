@@ -11,5 +11,5 @@ url: /fr/python-net/aspose.gis.formats.esriascii/
 ## **Classes**
 | **Classe** | **Description** |
 | :- | :- |
-| [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | Un pilote pour le format Esri ASCII Grid. |
+| [EsriAsciiDriver](/psd/python-net/aspose.gis.formats.esriascii/esriasciidriver/) | Un pilote pour la grille ASCII Esri. |
 | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions/) | Options spécifiques au pilote pour le format EsriAscii. |

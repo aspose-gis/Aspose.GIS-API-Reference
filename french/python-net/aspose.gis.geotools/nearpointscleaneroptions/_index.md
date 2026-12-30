@@ -1,5 +1,5 @@
 ---
-title: "Classe NearPointsCleanerOptions"
+title: "NearPointsCleanerOptions Classe"
 type: docs
 weight: 130
 url: /fr/python-net/aspose.gis.geotools/nearpointscleaneroptions/
@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Créer une instance avec les champs init par défaut. |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Créer une instance avec les champs d'initialisation par défaut. |
 | [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Créer une copie de l'instance [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -35,7 +35,7 @@ url: /fr/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-Créer une instance avec les champs init par défaut.
+Créer une instance avec les champs d'initialisation par défaut.
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 

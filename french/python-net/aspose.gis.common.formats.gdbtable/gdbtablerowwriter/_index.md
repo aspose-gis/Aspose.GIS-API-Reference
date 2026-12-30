@@ -1,5 +1,5 @@
 ---
-title: "GdbTableRowWriter Classe"
+title: "Classe GdbTableRowWriter"
 type: docs
 weight: 170
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowwriter/

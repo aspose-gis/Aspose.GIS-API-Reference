@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis.common/ellipticarc/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| dans le sens horaire | bool | r |  |
+| horaire | bool | r |  |
 | ellipse | [Ellipse](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse) | r |    |
 | end_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | start_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |

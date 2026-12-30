@@ -27,8 +27,8 @@ url: /fr/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 | coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | stylo | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| x_radius | double | r/w |  |
-| y_radius | double | r/w |  |
+| rayon_x | double | r/w |  |
+| rayon_y | double | r/w |  |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

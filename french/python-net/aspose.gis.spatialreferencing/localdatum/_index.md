@@ -1,5 +1,5 @@
 ---
-title: "LocalDatum Classe"
+title: "Classe LocalDatum"
 type: docs
 weight: 120
 url: /fr/python-net/aspose.gis.spatialreferencing/localdatum/
@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis.spatialreferencing/localdatum/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | datum_type | int | r | Un nombre entier, indiquant la méthode de mesure qui a été utilisée. |
-| epsg_code | int | r | Si l’identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
+| epsg_code | int | r | Si l'identifiant de cet objet est un identifiant EPSG, renvoie son code. Sinon, renvoie -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Identifiant de cet objet identifiable. |
 | nom | string | r | Nom de cet objet. |
 

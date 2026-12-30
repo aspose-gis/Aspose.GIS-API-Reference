@@ -16,13 +16,13 @@ Le type d'une géométrie dans une couche.
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| CIRCULAR_STRING | La géométrie est une [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
-| COMPOUND_CURVE | La géométrie est une [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
+| CIRCULAR_STRING | La géométrie est un [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
+| COMPOUND_CURVE | La géométrie est un [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
 | CURVE_POLYGON | La géométrie est une [ICurvePolygon](/psd/python-net/aspose.gis.geometries/icurvepolygon/). |
 | GEOMETRY_COLLECTION | La géométrie est une [IGeometryCollection](/psd/python-net/aspose.gis.geometries/igeometrycollection/). |
 | LINEAR_RING | La géométrie est une [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/). |
 | LINE_STRING | La géométrie est une [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/). |
-| MIXED | Le type de géométrie est mixte. |
+| MIXTE | Le type de géométrie est mixte. |
 | MULTI_CURVE | La géométrie est une [IMultiCurve](/psd/python-net/aspose.gis.geometries/imulticurve/). |
 | MULTI_LINE_STRING | La géométrie est une [IMultiLineString](/psd/python-net/aspose.gis.geometries/imultilinestring/). |
 | MULTI_POINT | La géométrie est une [IMultiPoint](/psd/python-net/aspose.gis.geometries/imultipoint/). |

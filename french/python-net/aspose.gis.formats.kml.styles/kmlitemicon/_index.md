@@ -20,7 +20,7 @@ url: /fr/python-net/aspose.gis.formats.kml.styles/kmlitemicon/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| href | string | r/w | Spécifie l'emplacement de la ressource sous forme d'URL.<br/>            La valeur par défaut est <see langword=\"null\" /> signifie que le href est nul. |
+| href | string | r/w | Spécifie l'emplacement de la ressource sous forme d'URL.<br/>            La valeur par défaut est <see langword="null" /> signifie que le href est absent. |
 | state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Spécifie l'état actuel du NetworkLink ou du Dossier.<br/>            La valeur par défaut est [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 | sub_state | [KmlItemIconStates](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates) | r/w | Spécifie l'état supplémentaire du NetworkLink ou du Dossier.<br/>            La valeur par défaut est [KmlItemIconStates.NONE](/psd/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/). |
 

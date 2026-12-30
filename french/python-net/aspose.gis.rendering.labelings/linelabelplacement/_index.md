@@ -1,5 +1,5 @@
 ---
-title: "LineLabelPlacement Classe"
+title: "Classe LineLabelPlacement"
 type: docs
 weight: 40
 url: /fr/python-net/aspose.gis.rendering.labelings/linelabelplacement/
@@ -25,7 +25,7 @@ url: /fr/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 | :- | :- | :- | :- |
 | alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Spécifie comment l'étiquette est alignée avec le chemin linéaire. La valeur par défaut est [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
 | max_angle_delta | double | r/w | Lorsqu'il est utilisé avec [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/), définit l'angle maximal en degrés entre deux<br/>            caractères subséquents dans une étiquette courbée. La valeur par défaut est 25. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Le décalage par rapport au chemin linéaire.<br/>            Les valeurs positives décalent vers la gauche de la ligne, les négatives vers la droite. La valeur par défaut est 0. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Le décalage par rapport au chemin linéaire.<br/>            Les valeurs positives décalent vers la gauche de la ligne, les valeurs négatives vers la droite. La valeur par défaut est 0. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

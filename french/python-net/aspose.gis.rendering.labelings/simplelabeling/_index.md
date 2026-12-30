@@ -28,13 +28,13 @@ url: /fr/python-net/aspose.gis.rendering.labelings/simplelabeling/
 | font_family | string | r/w | Famille de police à utiliser pour rendre le texte. La valeur par défaut dépend du système. |
 | font_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Taille du texte. |
 | font_style | [FontStyle](/psd/python-net/aspose.gis.rendering.labelings/fontstyle) | r/w | Style à appliquer au texte. |
-| halo_color | System.Drawing.Color | r/w | Couleur du halo (contour) autour du texte. |
-| halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Taille du halo (contour) autour du texte. |
-| label_attribute | string | r/w | Nom d'attribut à utiliser comme source d'étiquettes. Ignoré si [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) est défini.<br/>            Soit [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) ou [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) doit être défini avant le rendu;<br/>            InvalidOperationException est levée sinon. |
+| halo_color | System.Drawing.Color | r/w | Couleur de l'auréole (trait) autour du texte. |
+| halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Taille de l'auréole (trait) autour du texte. |
+| label_attribute | string | r/w | Nom de l'attribut à utiliser comme source d'étiquettes. Ignoré si [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) est défini.<br/>            Soit [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) ou [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) doit être défini avant le rendu;<br/>            InvalidOperationException est levée sinon. |
 | multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Spécifie le comportement de rendu pour les géométries multiparties. La valeur par défaut est [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
 | null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Obtient une instance de [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Le placement des étiquettes spécifie comment les étiquettes sont positionnées par rapport aux géométries de l'entité. |
-| priorité | int | r/w | Indique la priorité de cette étiquette au cas où elle chevauche une autre étiquette. L'étiquette avec la priorité la plus basse n'est pas rendue.<br/>            La valeur par défaut est 1000. |
+| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Le placement des étiquettes indique comment les étiquettes sont positionnées par rapport aux géométries des entités. |
+| priority | int | r/w | Indique la priorité de cette étiquette en cas de chevauchement avec une autre étiquette. L'étiquette avec une priorité plus basse n'est pas rendue.<br/>            La valeur par défaut est 1000. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -78,7 +78,7 @@ Initialise une nouvelle instance de la classe [SimpleLabeling](/psd/python-net/a
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| other | [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | L'autre [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) dont les données sont copiées. |
+| other | [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | L'autre [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) pour copier les données depuis. |
 
 ### Method: clone() {#clone__1}
 

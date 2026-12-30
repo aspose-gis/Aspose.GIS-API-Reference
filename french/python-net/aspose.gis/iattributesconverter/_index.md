@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis/iattributesconverter/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Ajuste un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) selon les besoins pour la couche cible. |
+| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Ajuste un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) selon les besoins de la couche cible. |
 
 
 ### Method: modify_attribute(attribute, actions) {#modify_attribute_attribute_actions_1}
@@ -26,7 +26,7 @@ url: /fr/python-net/aspose.gis/iattributesconverter/
  modify_attribute(attribute, actions) 
 ```
 
-Ajuste un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) selon les besoins pour la couche cible.
+Ajuste un [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) selon les besoins de la couche cible.
 
 **Parameters:**
 

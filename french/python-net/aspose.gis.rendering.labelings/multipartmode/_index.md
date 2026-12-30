@@ -17,5 +17,5 @@ Spécifie comment les étiquettes sont rendues pour les entités contenant des g
 | **Nom du membre** | **Description** |
 | :- | :- |
 | ALL | Place une étiquette près de chaque partie de la géométrie tant qu'il y a de l'espace près de la partie. |
-| ANY | Place une étiquette pour l'ensemble de la géométrie. |
+| ANY | Place une seule étiquette pour l'ensemble de la géométrie. |
 | LARGEST | Place une étiquette pour la plus grande partie de la géométrie tant qu'il y a de l'espace pour l'étiquette. |

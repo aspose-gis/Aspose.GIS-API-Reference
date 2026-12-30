@@ -1,5 +1,5 @@
 ---
-title: "Énumération GdbTableShapeType"
+title: "GdbTableShapeType Énumération"
 type: docs
 weight: 200
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/

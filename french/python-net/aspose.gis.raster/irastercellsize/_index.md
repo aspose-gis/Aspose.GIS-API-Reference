@@ -1,5 +1,5 @@
 ---
-title: "IRasterCellSize Classe"
+title: "Classe IRasterCellSize"
 type: docs
 weight: 20
 url: /fr/python-net/aspose.gis.raster/irastercellsize/

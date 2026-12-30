@@ -1,5 +1,5 @@
 ---
-title: "RuleBasedSymbolizer Classe"
+title: "Classe RuleBasedSymbolizer"
 type: docs
 weight: 100
 url: /fr/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/

@@ -1,5 +1,5 @@
 ---
-title: "MapTransform Classe"
+title: "Classe MapTransform"
 type: docs
 weight: 70
 url: /fr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/

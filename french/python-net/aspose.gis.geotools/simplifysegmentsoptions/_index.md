@@ -16,7 +16,7 @@ url: /fr/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Créer une instance avec les champs init par défaut. |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Créer une instance avec les champs d'initialisation par défaut. |
 | [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Créer une copie de l'instance [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -35,7 +35,7 @@ url: /fr/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-Créer une instance avec les champs init par défaut.
+Créer une instance avec les champs d'initialisation par défaut.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 

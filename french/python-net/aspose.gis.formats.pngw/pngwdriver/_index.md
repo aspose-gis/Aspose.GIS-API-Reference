@@ -1,5 +1,5 @@
 ---
-title: "PngWDriver Classe"
+title: "Classe PngWDriver"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.formats.pngw/pngwdriver/
@@ -41,7 +41,7 @@ Ouvre une couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 
 **Returns**
 
@@ -63,7 +63,7 @@ Ouvre une couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 
 **Returns**
 
@@ -85,7 +85,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin vers le fichier. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Chemin du fichier. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Options spécifiques au pilote. |
 
 **Returns**
@@ -108,7 +108,7 @@ Ouvre la couche en lecture.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| path | string | Chemin vers le fichier. |
+| path | string | Chemin du fichier. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Options spécifiques au pilote. |
 
 **Returns**

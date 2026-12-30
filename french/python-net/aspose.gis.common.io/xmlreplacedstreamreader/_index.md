@@ -1,5 +1,5 @@
 ---
-title: "XmlReplacedStreamReader Classe"
+title: "Classe XmlReplacedStreamReader"
 type: docs
 weight: 90
 url: /fr/python-net/aspose.gis.common.io/xmlreplacedstreamreader/

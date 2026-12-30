@@ -16,9 +16,9 @@ Une unité de mesure.
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| INCHES | Spécifie les pouces. Un pouce vaut 25,4 millimètres. |
+| POUCES | Spécifie les pouces. Un pouce vaut 25,4 millimètres. |
 | MAP_UNITS | Spécifie les unités cartographiques spécifiques à la référence spatiale. |
 | METERS_ON_EARTH | Spécifie une longueur en mètres réels sur la Terre, quel que soit le [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/). |
-| MILLIMETERS | Spécifie les millimètres. |
+| MILLIMÈTRES | Spécifie les millimètres. |
 | PIXELS | Spécifie les pixels. |
 | POINTS | Spécifie les points. Il y a 72 points dans un pouce. |

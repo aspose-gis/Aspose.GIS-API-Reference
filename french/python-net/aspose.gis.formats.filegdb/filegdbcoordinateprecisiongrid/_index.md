@@ -1,5 +1,5 @@
 ---
-title: "FileGdbCoordinatePrecisionGrid classe"
+title: "FileGdbCoordinatePrecisionGrid Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
@@ -20,13 +20,13 @@ url: /fr/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| m_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée M. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
-| m_scale | Nullable<double> | r/w | Obtient ou définit l'échelle de la coordonnée M. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
-| x_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée X. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
-| xy_scale | Nullable<double> | r/w | Obtient ou définit l'échelle des coordonnées X et Y. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
-| y_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée Y. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
-| z_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée Z. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
-| z_scale | Nullable<double> | r/w | Obtient ou définit l'échelle de la coordonnée Z. Si elle est définie sur <see langword="null" /> la valeur par défaut est utilisée. |
+| m_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée M. Si elle est définie sur <see langword=\"null\" /> la valeur par défaut est utilisée. |
+| m_scale | Nullable<double> | r/w | Obtient ou définit l'échelle de la coordonnée M. Si elle est définie sur <see langword=\"null\" /> la valeur par défaut est utilisée. |
+| x_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée X. Si elle est définie sur <see langword=\"null\" /> la valeur par défaut est utilisée. |
+| xy_scale | Nullable<double> | r/w | Obtient ou définit l'échelle des coordonnées X et Y. Si elle est définie sur <see langword=\"null\" /> la valeur par défaut est utilisée. |
+| y_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée Y. Si elle est définie sur <see langword=\"null\" /> la valeur par défaut est utilisée. |
+| z_origin | Nullable<double> | r/w | Obtient ou définit l'origine de la coordonnée Z. Si elle est définie sur <see langword="null" />, la valeur par défaut est utilisée. |
+| z_scale | Nullable<double> | r/w | Obtient ou définit l'échelle de la coordonnée Z. Si elle est définie sur <see langword="null" />, la valeur par défaut est utilisée. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

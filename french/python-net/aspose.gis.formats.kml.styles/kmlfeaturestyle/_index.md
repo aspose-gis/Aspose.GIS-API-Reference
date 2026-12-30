@@ -1,5 +1,5 @@
 ---
-title: "KmlFeatureStyle Classe"
+title: "Classe KmlFeatureStyle"
 type: docs
 weight: 40
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
@@ -22,11 +22,11 @@ url: /fr/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | Spécifie comment le ballon de description pour les repères est dessiné.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
-| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | Spécifie comment les icônes pour les repères ponctuels sont dessinées.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
-| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | Spécifie comment les étiquettes d'une Feature sont dessinées.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
+| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | Spécifie comment le ballon de description des repères est dessiné.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
+| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | Spécifie comment les icônes des repères ponctuels sont dessinées.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
+| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | Spécifie comment les étiquettes d'un Feature sont dessinées.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
 | line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | Spécifie le style de dessin (couleur, mode de couleur et épaisseur de ligne) pour toute la géométrie de ligne.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
-| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | Spécifie comment une Feature est affichée dans la vue en liste.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
+| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | Spécifie comment un Feature est affiché dans la vue en liste.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Obtient une instance d'un style nul. |
 | polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | Spécifie le style de dessin pour tous les polygones, y compris les extrusions de polygone et les extrusions de ligne.<br/>            Utilisez <see langword=\"null\" /> pour indiquer un style manquant.<br/>            La valeur par défaut est <see langword=\"null\" />. |
 

@@ -1,5 +1,5 @@
 ---
-title: "Classe RTree"
+title: "RTree Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.indexing.rtree/rtree/

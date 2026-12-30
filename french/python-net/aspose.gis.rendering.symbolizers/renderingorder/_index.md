@@ -16,5 +16,5 @@ Détermine l'ordre de rendu.
 ## **Members**
 | **Nom du membre** | **Description** |
 | :- | :- |
-| BY_FEATURES | Rendu de l'entité avec tous les symboliseurs, puis passer à l'entité suivante. |
-| BY_LAYERS | Rendu de toutes les entités avec un symboliseur, puis passer au dessin des entités avec le symboliseur suivant. |
+| BY_FEATURES | Rendre l'entité avec tous les symboliseurs, puis passer à l'entité suivante. |
+| BY_LAYERS | Rendre toutes les entités avec un symboliseur, puis poursuivre le dessin des entités avec le symboliseur suivant. |

@@ -1,5 +1,5 @@
 ---
-title: "Classe PaintLayerOptions"
+title: "PaintLayerOptions Classe"
 type: docs
 weight: 50
 url: /fr/python-net/aspose.gis.painting/paintlayeroptions/
@@ -18,7 +18,7 @@ url: /fr/python-net/aspose.gis.painting/paintlayeroptions/
 | :- | :- | :- | :- |
 | by_default [static] | [PaintLayerOptions](/psd/python-net/aspose.gis.painting/paintlayeroptions) | r |    |
 | crisp_edges | bool | r |  |
-| opacité | double | r |  |
+| opacity | double | r |  |
 | scale_x | double | r |  |
 | scale_y | double | r |  |
 ## **Methods**

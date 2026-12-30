@@ -23,8 +23,8 @@ url: /fr/python-net/aspose.gis.rendering.symbolizers/markercluster/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie le symboliseur de marqueur au centre du cluster. |
-| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie le symboliseur de marqueur pour les points de cluster imbriqués. La valeur par défaut est [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie le symboliseur de marqueur au centre du groupe. |
+| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Spécifie le symboliseur de marqueur pour les points de groupe imbriqués. La valeur par défaut est [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Le [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) ne dessine rien et saute effectivement le rendu d'une géométrie à laquelle il est appliqué. |
 
 
@@ -56,5 +56,5 @@ Initialise une nouvelle instance de la classe [MarkerCluster](/psd/python-net/as
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | L'autre [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) dont les données sont copiées. |
+| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | L'autre [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) dont les données seront copiées. |
 

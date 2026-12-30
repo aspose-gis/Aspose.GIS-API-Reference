@@ -1,5 +1,5 @@
 ---
-title: "BinaryDataReader classe"
+title: "Classe BinaryDataReader"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.common.io/binarydatareader/
@@ -49,7 +49,7 @@ url: /fr/python-net/aspose.gis.common.io/binarydatareader/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| entrée | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -73,7 +73,7 @@ url: /fr/python-net/aspose.gis.common.io/binarydatareader/
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | byte_order | [ByteOrder](/psd/python-net/aspose.gis.common.io/byteorder) |  |
-| input | _io.BufferedRandom |  |
+| entrée | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -96,7 +96,7 @@ url: /fr/python-net/aspose.gis.common.io/binarydatareader/
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| input | _io.BufferedRandom |  |
+| entrée | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

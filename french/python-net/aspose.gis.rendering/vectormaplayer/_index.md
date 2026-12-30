@@ -28,10 +28,10 @@ url: /fr/python-net/aspose.gis.rendering/vectormaplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | La séquence de fonctionnalités représentée par ce <c>VectorMapLayer</c>. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | La séquence d'entités représentée par ce <c>VectorMapLayer</c>. |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | Spécifie les options de déformation de la couche cartographique. |
-| opacité | double | r/w | Opacité de la couche. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Symboliseur à utiliser pour rendre les fonctionnalités de la couche. |
+| opacity | double | r/w | Opacité de la couche. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | Symboliseur à utiliser pour rendre les entités de la couche. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -53,7 +53,7 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence d'entités. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence de caractéristiques. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer) {#VectorMapLayer_features_sequence_symbolizer_2}
 
@@ -68,8 +68,8 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence d'entités. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword=\"null\" />, le symboliseur par défaut sera utilisé. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence de caractéristiques. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword="null" />, le symboliseur par défaut sera utilisé. |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) {#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3}
 
@@ -84,10 +84,10 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence d'entités. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword=\"null\" />, le symboliseur par défaut sera utilisé. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Étiquetage à utiliser pour étiqueter les fonctionnalités de la couche. Si <see langword=\"null\" />, le [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spécifie une valeur pour une référence spatiale source (couche\\séquence) si elle est manquante. La valeur null par défaut sera utilisée. |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Séquence de caractéristiques. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword="null" />, le symboliseur par défaut sera utilisé. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Étiquetage à utiliser pour étiqueter les entités de la couche. Si <see langword="null" />, le [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spécifie une valeur pour une référence spatiale source (couche\séquence) si elle est manquante. La valeur null par défaut sera utilisée. |
 
 ### Constructor: VectorMapLayer(layer, keep_open) {#VectorMapLayer_layer_keep_open_4}
 
@@ -103,7 +103,7 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Couche vectorielle. |
-| keep_open | bool | <see langword=\"true\" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword=\"false\" />. |
+| keep_open | bool | <see langword="true" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, keep_open) {#VectorMapLayer_layer_symbolizer_keep_open_5}
 
@@ -119,8 +119,8 @@ Crée une nouvelle instance.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Couche vectorielle. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword=\"null\" />, le symboliseur par défaut sera utilisé. |
-| keep_open | bool | <see langword=\"true\" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword=\"false\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword="null" />, le symboliseur par défaut sera utilisé. |
+| keep_open | bool | <see langword="true" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6}
 
@@ -136,10 +136,10 @@ Crée une nouvelle instance.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Couche vectorielle. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword=\"null\" />, le symboliseur par défaut sera utilisé. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Étiquetage à utiliser pour étiqueter les fonctionnalités de la couche. Si <see langword=\"null\" />, le [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spécifie une valeur pour une référence spatiale source (couche\\séquence) si elle est manquante. La valeur null par défaut sera utilisée. |
-| keep_open | bool | <see langword=\"true\" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword=\"false\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword="null" />, le symboliseur par défaut sera utilisé. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Étiquetage à utiliser pour étiqueter les entités de la couche. Si <see langword="null" />, le [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Spécifie une valeur pour une référence spatiale source (couche\séquence) si elle est manquante. La valeur null par défaut sera utilisée. |
+| keep_open | bool | <see langword="true" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword="false" />. |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_keep_open_7}
 
@@ -155,9 +155,9 @@ Crée une nouvelle instance.
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Couche vectorielle. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword=\"null\" />, le symboliseur par défaut sera utilisé. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Étiquetage à utiliser pour étiqueter les fonctionnalités de la couche. Si <see langword=\"null\" />, le [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
-| keep_open | bool | <see langword=\"true\" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword=\"false\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symboliseur à utiliser pour rendre la couche. Si <see langword="null" />, le symboliseur par défaut sera utilisé. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Étiquetage à utiliser pour étiqueter les entités de la couche. Si <see langword="null" />, le [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
+| keep_open | bool | <see langword="true" /> pour laisser la couche ouverte après que l'objet [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) soit libéré ; sinon, <see langword="false" />. |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_1}
 
@@ -204,6 +204,6 @@ Importe le style depuis la chaîne Styled Layer Descriptor spécifiée.
 
 | Paramètre | Type | Description |
 | :- | :- | :- |
-| sld | string | Descripteur de couche stylisée. |
+| sld | string | Styled Layer Descriptor. |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Options d'importation. |
 

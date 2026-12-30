@@ -12,4 +12,4 @@ url: /fr/python-net/aspose.gis.formats.sqlserver/
 | **Classe** | **Description** |
 | :- | :- |
 | [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | Un pilote pour la base de données SQL Server. |
-| [SqlServerOptions](/psd/python-net/aspose.gis.formats.sqlserver/sqlserveroptions/) | Options spécifiques au pilote pour le format SqlServer.<br/>            Pour le moment, le pilote ne fournit aucune option personnalisable. |
+| [SqlServerOptions](/psd/python-net/aspose.gis.formats.sqlserver/sqlserveroptions/) | Options spécifiques au pilote pour le format SqlServer.<br/>            Pour le moment, le pilote ne propose aucune option personnalisable. |

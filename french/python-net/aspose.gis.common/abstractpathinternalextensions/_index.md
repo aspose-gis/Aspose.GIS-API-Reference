@@ -33,7 +33,7 @@ url: /fr/python-net/aspose.gis.common/abstractpathinternalextensions/
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| créé | Booléen |  |
+| créé | Boolean |  |
 
 **Returns**
 

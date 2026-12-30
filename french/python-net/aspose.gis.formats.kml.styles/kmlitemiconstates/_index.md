@@ -1,5 +1,5 @@
 ---
-title: "Énumération KmlItemIconStates"
+title: "KmlItemIconStates Enumeration"
 type: docs
 weight: 140
 url: /fr/python-net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -21,5 +21,5 @@ Spécifie l'état actuel d'un kml:NetworkLink ou kml:Folder.
 | FETCHING0 | État de récupération 0. |
 | FETCHING1 | État de récupération 1. |
 | FETCHING2 | État de récupération 2. |
-| AUCUN | Non défini (aucun). |
+| AUCUN | Indéfini (aucun). |
 | OUVRIR | Ouvrir le dossier. |

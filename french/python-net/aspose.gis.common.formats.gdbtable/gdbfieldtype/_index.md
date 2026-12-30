@@ -1,5 +1,5 @@
 ---
-title: "Énumération GdbFieldType"
+title: "GdbFieldType Énumération"
 type: docs
 weight: 190
 url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
@@ -27,5 +27,5 @@ url: /fr/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype/
 | OBJECT_ID |  |
 | RASTER |  |
 | SHAPE |  |
-| CHAÎNE |  |
+| STRING |  |
 | XML |  |

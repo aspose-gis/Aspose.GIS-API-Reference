@@ -1,5 +1,5 @@
 ---
-title: "Énumération FontStyle"
+title: "FontStyle Énumération"
 type: docs
 weight: 90
 url: /fr/python-net/aspose.gis.rendering.labelings/fontstyle/

@@ -20,8 +20,8 @@ url: /fr/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [get_list_of_layers(options)](#get_list_of_layers_options_1) | Obtenir la liste des calques: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
-| [produce_map(options)](#produce_map_options_2) | Produire la carte. |
+| [get_list_of_layers(options)](#get_list_of_layers_options_1) | Obtenir la liste des couches : roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| [produce_map(options)](#produce_map_options_2) | Générer la carte. |
 
 
 ### Constructor: MapLayersGenerator() {#MapLayersGenerator__1}
@@ -40,7 +40,7 @@ Initialise une nouvelle instance de la classe MapLayersGenerator
  get_list_of_layers(options) 
 ```
 
-Obtenir la liste des calques: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
+Obtenir la liste des couches : roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
 
 **Parameters:**
 
@@ -52,7 +52,7 @@ Obtenir la liste des calques: roadLayer, buildingLayer, parkLayer, parkRoadLayer
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.List<VectorLayer> | La liste des calques avec la géométrie générée. |
+| System.Collections.Generic.List<VectorLayer> | La liste des couches avec la géométrie générée. |
 
 
 ### Method: produce_map(options)  [static] {#produce_map_options_2}
@@ -62,7 +62,7 @@ Obtenir la liste des calques: roadLayer, buildingLayer, parkLayer, parkRoadLayer
  produce_map(options) 
 ```
 
-Produire la carte.
+Générer la carte.
 
 **Parameters:**
 

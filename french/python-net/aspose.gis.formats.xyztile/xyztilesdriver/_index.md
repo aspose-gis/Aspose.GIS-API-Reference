@@ -22,7 +22,7 @@ url: /fr/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
-| [open_layer(connection)](#open_layer_connection_1) | Ouvre le jeu de tuiles |
+| [open_layer(connection)](#open_layer_connection_1) | Ouvre l'ensemble de tuiles. |
 
 
 ### Constructor: XyzTilesDriver() {#XyzTilesDriver__1}
@@ -41,7 +41,7 @@ Initialise une nouvelle instance de la classe XyzTilesDriver
  open_layer(connection) 
 ```
 
-Ouvre le jeu de tuiles
+Ouvre l'ensemble de tuiles.
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "Classe MapInfoException"
+title: "MapInfoException Classe"
 type: docs
 weight: 190
 url: /fr/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/

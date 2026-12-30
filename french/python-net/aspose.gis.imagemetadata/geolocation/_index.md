@@ -1,5 +1,5 @@
 ---
-title: "Classe GeoLocation"
+title: "GeoLocation Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.imagemetadata/geolocation/

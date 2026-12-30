@@ -1,5 +1,5 @@
 ---
-title: "MapHeader Classe"
+title: "Classe MapHeader"
 type: docs
 weight: 30
 url: /fr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
@@ -20,30 +20,30 @@ url: /fr/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| block_size | short | r/w |  |
+| taille_bloc | short | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| brushes_count | int | r/w |  |
-| coordinate_precision | byte | r/w |  |
+| nombre_pinceaux | int | r/w |  |
+| precision_coordonnée | byte | r/w |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| coordinate_system_to_distance_units | double | r/w |  |
-| distance_units_code | byte | r/w |  |
-| first_block_size | short | r |  |
-| first_garbage_block_position | int | r/w |  |
-| first_index_block_position | int | r/w |  |
-| first_tool_block_position | int | r/w |  |
-| fonts_count | int | r/w |  |
-| lines_count | int | r/w |  |
-| map_file_version | short | r/w |  |
-| maximal_coordinates_buffer_size | int | r/w |  |
-| maximal_spatial_index_depth | byte | r/w |  |
-| objects_length_array_id | byte | r/w |  |
-| pens_count | int | r/w |  |
-| points_count | int | r/w |  |
-| reflect_x_axis_coordinate | byte | r/w |  |
-| regions_count | int | r/w |  |
-| symbols_count | int | r/w |  |
-| texts_count | int | r/w |  |
-| tool_blocks_count | int | r/w |  |
+| système_coordonnées_vers_unités_distance | double | r/w |  |
+| code_unités_distance | byte | r/w |  |
+| taille_premier_bloc | short | r |  |
+| position_premier_bloc_déchet | int | r/w |  |
+| position_premier_bloc_index | int | r/w |  |
+| position_premier_bloc_outil | int | r/w |  |
+| nombre_polices | int | r/w |  |
+| nombre_lignes | int | r/w |  |
+| version_fichier_carte | short | r/w |  |
+| taille_maximale_buffer_coordonnées | int | r/w |  |
+| profondeur_maximale_index_spatial | byte | r/w |  |
+| id_tableau_longueur_objets | byte | r/w |  |
+| nombre_stylos | int | r/w |  |
+| nombre_points | int | r/w |  |
+| coordonnée_reflexion_axe_x | byte | r/w |  |
+| nombre_régions | int | r/w |  |
+| nombre_symboles | int | r/w |  |
+| nombre_textes | int | r/w |  |
+| nombre_blocs_outil | int | r/w |  |
 | transform | [MapTransform](/psd/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform) | r/w |    |
 
 

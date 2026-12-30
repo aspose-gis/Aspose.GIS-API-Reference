@@ -1,5 +1,5 @@
 ---
-title: "TopoJsonTransform Classe"
+title: "Classe TopoJsonTransform"
 type: docs
 weight: 30
 url: /fr/python-net/aspose.gis.formats.topojson/topojsontransform/

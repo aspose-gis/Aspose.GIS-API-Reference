@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis/drivers/
 | file_gdb [static] | [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | r | Un pilote pour le format ESRI File Geodatabase. |
 | gdal [static] | [GdalDriver](/psd/python-net/aspose.gis.formats.gdal/gdaldriver/) | r | Un pilote pour le format GDAL. |
 | geo_json [static] | [GeoJsonDriver](/psd/python-net/aspose.gis.formats.geojson/geojsondriver/) | r | Un pilote pour le format GeoJSON. |
-| geo_json_seq [static] | [GeoJsonSeqDriver](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqdriver/) | r | Un pilote pour le GeoJsonSeq : séquence de fonctionnalités GeoJSON. |
+| geo_json_seq [static] | [GeoJsonSeqDriver](/psd/python-net/aspose.gis.formats.geojsonseq/geojsonseqdriver/) | r | Un pilote pour le GeoJsonSeq : séquence de fonctionnalités GeoJSON. |
 | geo_package [static] | [GeoPackageDriver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedriver/) | r | Un pilote pour le format GeoPackage. |
 | geo_tiff [static] | [GeoTiffDriver](/psd/python-net/aspose.gis.formats.geotiff/geotiffdriver/) | r | Un pilote pour le format raster GeoTIFF ou TIFF. |
 | gml [static] | [GmlDriver](/psd/python-net/aspose.gis.formats.gml/gmldriver/) | r | Un pilote pour le format GML. |

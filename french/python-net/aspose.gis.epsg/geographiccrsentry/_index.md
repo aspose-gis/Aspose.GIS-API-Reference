@@ -23,7 +23,7 @@ url: /fr/python-net/aspose.gis.epsg/geographiccrsentry/
 | datum_code | int | r |  |
 | obsolète | bool | r |  |
 | nom | string | r |  |
-| three_dimensional | bool | r |  |
+| trois_dimensional | bool | r |  |
 | to_wgs_84_entry_index | int | r |  |
 | unit_code | int | r |  |
 ## **Methods**
@@ -58,7 +58,7 @@ Initialise une nouvelle instance de la classe GeographicCrsEntry
 | to_wgs_84_entry_index | int |  |
 | datum_code | int |  |
 | unit_code | int |  |
-| three_dimensional | bool |  |
+| trois_dimensional | bool |  |
 | obsolète | bool |  |
 
 **Returns**

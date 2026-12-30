@@ -1,5 +1,5 @@
 ---
-title: "Classe LabelPlacement"
+title: "LabelPlacement Classe"
 type: docs
 weight: 10
 url: /fr/python-net/aspose.gis.rendering.labelings/labelplacement/

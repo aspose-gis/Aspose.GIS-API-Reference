@@ -17,5 +17,5 @@ La variante du Well-Known Text
 | **Nom du membre** | **Description** |
 | :- | :- |
 | EXTENDED_POST_GIS | Variante étendue de Well-Known Text conçue par PostGIS qui exporte l’identifiant du système de référence spatiale (code EPSG). |
-| ISO | Well-Known Text conforme à la norme ISO "SQL Multimedia and application packages - Part 3: Spatial" et<br/>            spécification Simple Feature Access, version 1.2. |
+| ISO | Well-Known Text conforme à la norme ISO "SQL Multimedia and application packages - Part 3: Spatial" et<br/>            à la spécification Simple Feature Access, version 1.2. |
 | SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Text conforme à la spécification Simple Feature Access, version 1.1. |

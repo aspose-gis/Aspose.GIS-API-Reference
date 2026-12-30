@@ -1,5 +1,5 @@
 ---
-title: "Énumération PenCapStyle"
+title: "PenCapStyle Énumération"
 type: docs
 weight: 220
 url: /fr/python-net/aspose.gis.painting/pencapstyle/

@@ -22,12 +22,12 @@ url: /fr/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 | :- | :- | :- | :- |
 | axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Ordre des axes. Par défaut, [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
 | base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | SRS géographique de base (SRS auquel la projection est appliquée).<br/>            Vous DEVEZ définir cette propriété à une valeur différente de <see langword=\"null\" /> afin de créer un SRS valide,<br/>            cette propriété n'a aucune valeur par défaut. |
-| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unités à utiliser dans ce SRS. Par défaut, [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| nom | string | r/w | Nom du SRS projeté. Par défaut, \"Unnamed\". |
-| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Identifiant de la méthode de projection. Il n'existe aucune valeur par défaut, vous pouvez définir ce paramètre à une valeur différente de <see langword=\"null\" />,<br/>            si vous souhaitez associer un identifiant à la projection. Si vous le faites, il vous incombe de vous assurer que l'identifiant est cohérent avec le nom de la méthode de projection<br/>            (le nom de la méthode de projection ne changera pas lorsque vous définirez cette propriété). |
-| projection_method_name | string | r/w | Nom de la méthode de projection. Il n’y a pas de valeur par défaut et vous DEVEZ définir ce paramètre sur une valeur différente de <see langword="null" />, car<br/>            le SRS projeté sans nom de projection est inutile. |
-| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe décrivant la dimension X (horizontale). Par défaut, l’axe pointe vers l’est. |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe décrivant la dimension Y (verticale). Par défaut, l’axe pointe vers le nord. |
+| linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Unités à utiliser dans ce SRS. La valeur par défaut est [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
+| nom | string | r/w | Nom du SRS projeté. La valeur par défaut est \"Unnamed\". |
+| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Identifiant de la méthode de projection. Il n'existe aucune valeur par défaut, vous pouvez définir ce paramètre à une valeur différente de <see langword=\"null\" />,<br/>            si vous souhaitez associer un identifiant à la projection. Si vous le faites, il vous revient de garantir que l'identifiant soit cohérent avec le nom de la méthode de projection<br/>            (le nom de la méthode de projection ne changera pas lorsque vous définirez cette propriété). |
+| projection_method_name | string | r/w | Nom de la méthode de projection. Il n'y a pas de valeur par défaut et vous DEVEZ définir ce paramètre à une valeur différente de <see langword=\"null\" />, car<br/>            un SRS projeté sans nom de projection est inutile. |
+| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe décrivant la dimension X (horizontale). Par défaut, axe orienté vers l'est. |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Axe décrivant la dimension Y (verticale). Par défaut, axe orienté vers le nord. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -58,7 +58,7 @@ Ajoute un paramètre de projection à ce SRS. Si un paramètre portant ce nom a 
 | Paramètre | Type | Description |
 | :- | :- | :- |
 | parameter_name | string | Nom du paramètre de projection. |
-| value | double | Valeur du paramètre. L’unité de la valeur doit être dans [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            ou [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) de [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
+| value | double | Valeur du paramètre. L'unité de la valeur doit être dans [ProjectedSpatialReferenceSystemParameters.linear_unit](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/)<br/>            ou [GeographicSpatialReferenceSystem.angular_unit](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/) de [ProjectedSpatialReferenceSystemParameters.base](/psd/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/). |
 
 ### Method: get_projection_parameter(parameter_name) {#get_projection_parameter_parameter_name_2}
 

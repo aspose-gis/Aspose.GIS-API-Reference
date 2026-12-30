@@ -1,5 +1,5 @@
 ---
-title: "OutputBuffer classe"
+title: "OutputBuffer Classe"
 type: docs
 weight: 70
 url: /fr/python-net/aspose.gis.common.io/outputbuffer/
