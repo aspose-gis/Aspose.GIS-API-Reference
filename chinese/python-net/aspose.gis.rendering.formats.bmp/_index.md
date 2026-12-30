@@ -9,6 +9,6 @@ url: /zh/python-net/aspose.gis.rendering.formats.bmp/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **类** | **描述** |
 | :- | :- |
 | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | 一个 [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) 将 [Map](/psd/python-net/aspose.gis.rendering/map/) 渲染为 BMP 文件。 |

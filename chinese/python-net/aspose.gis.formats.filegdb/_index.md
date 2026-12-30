@@ -9,8 +9,8 @@ url: /zh/python-net/aspose.gis.formats.filegdb/
 
 
 ## **Classes**
-| **Class** | **Description** |
+| **类** | **描述** |
 | :- | :- |
 | [FileGdbCoordinatePrecisionGrid](/psd/python-net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/) | FileGDB 图层内的坐标精度网格。 |
-| [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | ESRI 文件地理数据库格式的驱动程序。 |
-| [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions/) | 针对 FileGDB 格式的驱动程序特定选项。 |
+| [FileGdbDriver](/psd/python-net/aspose.gis.formats.filegdb/filegdbdriver/) | 用于 ESRI File Geodatabase 格式的驱动程序。 |
+| [FileGdbOptions](/psd/python-net/aspose.gis.formats.filegdb/filegdboptions/) | FileGDB 格式的驱动程序特定选项。 |
