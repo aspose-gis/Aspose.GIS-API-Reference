@@ -20,15 +20,15 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| block_size | short | r/w |  |
+| block_größe | short | r/w |  |
 | bounding_box | [BoundingBox](/psd/python-net/aspose.gis.common/boundingbox) | r |    |
-| brushes_count | int | r/w |  |
-| coordinate_precision | byte | r/w |  |
+| pinsel_anzahl | int | r/w |  |
+| koordinaten_genauigkeit | byte | r/w |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| coordinate_system_to_distance_units | double | r/w |  |
-| distance_units_code | byte | r/w |  |
-| first_block_size | short | r |  |
-| first_garbage_block_position | int | r/w |  |
+| koordinatensystem_zu_entfernungseinheiten | double | r/w |  |
+| entfernungseinheiten_code | byte | r/w |  |
+| erste_block_größe | short | r |  |
+| erste_ungenutzte_block_position | int | r/w |  |
 | first_index_block_position | int | r/w |  |
 | first_tool_block_position | int | r/w |  |
 | fonts_count | int | r/w |  |

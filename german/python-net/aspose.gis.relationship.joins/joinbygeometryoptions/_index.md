@@ -20,8 +20,8 @@ url: /de/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | r/w | Gibt eine Präfixzeichenfolge für die Namen der verbundenen Attribute an. Standard ist \"joined_\". |
-| Radius | double | r/w | Gibt einen Radius an, um nach der verbundenen Geometrie zu suchen. |
+| joined_attributes_prefix | string | r/w | Gibt einen Präfix-String für die Namen der verknüpften Attribute an. Standard ist "joined_". |
+| Radius | double | r/w | Gibt einen Radius an, um nach der zusammengeführten Geometrie zu suchen. |
 
 
 ### Constructor: JoinByGeometryOptions() {#JoinByGeometryOptions__1}

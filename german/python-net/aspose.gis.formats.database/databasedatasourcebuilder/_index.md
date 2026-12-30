@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | Initialisiert eine neue Instanz der DatabaseDataSourceBuilder Klasse |
+| [DatabaseDataSourceBuilder()](#DatabaseDataSourceBuilder__1) | Initialisiert eine neue Instanz der DatabaseDataSourceBuilder class |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -30,7 +30,7 @@ url: /de/python-net/aspose.gis.formats.database/databasedatasourcebuilder/
  DatabaseDataSourceBuilder() 
 ```
 
-Initialisiert eine neue Instanz der DatabaseDataSourceBuilder Klasse
+Initialisiert eine neue Instanz der DatabaseDataSourceBuilder class
 
 ### Method: from_query(query) {#from_query_query_1}
 
@@ -45,7 +45,7 @@ Konfiguration der Datenquelle für benutzerdefinierte Datenbankabfragen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| query | string | Abfrage‑String. |
+| query | string | Abfragezeichenfolge. |
 
 **Returns**
 

@@ -5,7 +5,7 @@ weight: 130
 url: /de/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 
-Steuert, ob das Element angezeigt oder verborgen wird.
+Steuert, ob das Element angezeigt oder ausgeblendet wird.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -16,5 +16,5 @@ Steuert, ob das Element angezeigt oder verborgen wird.
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| HIDE | Gibt an, das Element auszublenden. |
-| SHOW | Gibt an, das Element anzuzeigen (bekannt als 'default' in der kml-Spezifikation). |
+| HIDE | Gibt an, das Element zu verbergen. |
+| SHOW | Gibt an, das Element anzuzeigen (bekannt als 'default' in der KML-Spezifikation). |

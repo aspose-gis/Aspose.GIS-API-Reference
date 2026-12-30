@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.geotools/stargeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [StarGeneratorOptions()](#StarGeneratorOptions__1) | Erstelle eine Instanz mit Standard-Initialisierungsfeldern. |
+| [StarGeneratorOptions()](#StarGeneratorOptions__1) | Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -24,7 +24,7 @@ url: /de/python-net/aspose.gis.geotools/stargeneratoroptions/
 | maximum_star_vertex | int | r/w | Der maximale äußere Scheitelpunkt der generierten Seite. |
 | minimum_star_vertex | int | r/w | Der minimale äußere Scheitelpunkt der generierten Seite. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Platzierungsmodus in generierten Zellen. |
-| seed | int | r/w | Eine Zahl, die verwendet wird, um den Seed-Wert für eine Sequenz von Pseudo‑Zufallszahlen zu berechnen. |
+| seed | int | r/w | Eine Zahl, die zur Berechnung des Seed-Werts für eine Sequenz von Pseudo‑Zufallszahlen verwendet wird. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -38,7 +38,7 @@ url: /de/python-net/aspose.gis.geotools/stargeneratoroptions/
  StarGeneratorOptions() 
 ```
 
-Erstelle eine Instanz mit Standard-Initialisierungsfeldern.
+Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder.
 
 ### Method: clone() {#clone__1}
 
@@ -53,6 +53,6 @@ Objekt zueinander klonen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Objekt zu einem anderen klonen [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
+| [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Objekt zueinander klonen [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/). |
 
 

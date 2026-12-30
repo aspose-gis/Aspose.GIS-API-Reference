@@ -18,16 +18,16 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MifReader(path)](#MifReader_path_1) | Initialisiert eine neue Instanz der MifReader Klasse |
-| [MifReader(path)](#MifReader_path_2) | Initialisiert eine neue Instanz der MifReader Klasse |
+| [MifReader(path)](#MifReader_path_1) | Initialisiert eine neue Instanz der MifReader Klasse. |
+| [MifReader(path)](#MifReader_path_2) | Initialisiert eine neue Instanz der MifReader Klasse. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Zeichensatzkodierung | System.Text.Encoding | r |  |
+| charset_encoding | System.Text.Encoding | r |  |
 | Spalten | System.Collections.Generic.IReadOnlyList<Column> | r |  |
 | common_graphical_objects_type | Nullable<Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType> | r |  |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| Trennzeichen | char | r |  |
+| delimiter | char | r |  |
 | Version | int | r |  |
 
 
@@ -38,13 +38,13 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
  MifReader(path) 
 ```
 
-Initialisiert eine neue Instanz der MifReader Klasse
+Initialisiert eine neue Instanz der MifReader Klasse.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 ### Constructor: MifReader(path) {#MifReader_path_2}
 
@@ -53,7 +53,7 @@ Initialisiert eine neue Instanz der MifReader Klasse
  MifReader(path) 
 ```
 
-Initialisiert eine neue Instanz der MifReader Klasse
+Initialisiert eine neue Instanz der MifReader Klasse.
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "Polygon Klasse"
+title: "Polygon-Klasse"
 type: docs
 weight: 90
 url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/

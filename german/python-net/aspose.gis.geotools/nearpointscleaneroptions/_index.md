@@ -16,16 +16,16 @@ url: /de/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Erstelle eine Instanz mit Standard-Initialisierungsfeldern. |
-| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Erstelle eine Kopie der Instanz [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder. |
+| [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Kopiere die Instanz [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| distance | double | r/w | Parameter zur Prüfung, ob ein Punkt in der Nähe eines anderen Punktes liegt. Standardwert ist 0. |
+| Abstand | double | r/w | Parameter zur Prüfung, ob ein Punkt in der Nähe eines anderen Punktes liegt. Standardwert ist 0. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [clone()](#clone__1) | Kopie des Objekts erstellen. |
+| [clone()](#clone__1) | Kopiere das Objekt. |
 
 
 ### Constructor: NearPointsCleanerOptions() {#NearPointsCleanerOptions__1}
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-Erstelle eine Instanz mit Standard-Initialisierungsfeldern.
+Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder.
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 
@@ -44,7 +44,7 @@ Erstelle eine Instanz mit Standard-Initialisierungsfeldern.
  NearPointsCleanerOptions(source) 
 ```
 
-Erstelle eine Kopie der Instanz [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
+Kopiere die Instanz [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/).
 
 **Parameters:**
 
@@ -59,12 +59,12 @@ Erstelle eine Kopie der Instanz [NearPointsCleanerOptions](/psd/python-net/aspos
  clone() 
 ```
 
-Kopie des Objekts erstellen.
+Kopiere das Objekt.
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Die Optionskopie. |
+| [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions) | Der Klon der Optionen. |
 
 

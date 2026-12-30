@@ -64,7 +64,7 @@ url: /de/python-net/aspose.gis.indexing.rtree/rtree/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Dateiname | string |  |
+| filename | string |  |
 | options | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions) |  |
 
 **Returns**

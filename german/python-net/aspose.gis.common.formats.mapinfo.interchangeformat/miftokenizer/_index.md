@@ -16,14 +16,14 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MifTokenizer(path)](#MifTokenizer_path_1) | Initialisiert eine neue Instanz der MifTokenizer Klasse |
-| [MifTokenizer(path)](#MifTokenizer_path_2) | Initialisiert eine neue Instanz der MifTokenizer Klasse |
+| [MifTokenizer(path)](#MifTokenizer_path_1) | Initialisiert eine neue Instanz der MifTokenizer-Klasse |
+| [MifTokenizer(path)](#MifTokenizer_path_2) | Initialisiert eine neue Instanz der MifTokenizer-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Kodierung | System.Text.Encoding | r/w |  |
-| zeilennummer | long | r |  |
-| Position | long | r |  |
+| encoding | System.Text.Encoding | r/w |  |
+| line_number | long | r |  |
+| position | long | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -46,13 +46,13 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifTokenizer(path) 
 ```
 
-Initialisiert eine neue Instanz der MifTokenizer Klasse
+Initialisiert eine neue Instanz der MifTokenizer-Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 ### Constructor: MifTokenizer(path) {#MifTokenizer_path_2}
 
@@ -61,7 +61,7 @@ Initialisiert eine neue Instanz der MifTokenizer Klasse
  MifTokenizer(path) 
 ```
 
-Initialisiert eine neue Instanz der MifTokenizer Klasse
+Initialisiert eine neue Instanz der MifTokenizer-Klasse
 
 **Parameters:**
 

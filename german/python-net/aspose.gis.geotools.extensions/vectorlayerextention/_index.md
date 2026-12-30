@@ -17,7 +17,7 @@ url: /de/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 | **Name** | **Beschreibung** |
 | :- | :- |
 | [add_features(layer, geometries)](#add_features_layer_geometries_1) | Features mit generischer Liste hinzufügen. |
-| [read_geometries(layer)](#read_geometries_layer_2) | Nur Geometrien aus dem Layer lesen. |
+| [read_geometries(layer)](#read_geometries_layer_2) | Nur Geometrien aus Ebene lesen. |
 
 
 ### Method: add_features(layer, geometries)  [static] {#add_features_layer_geometries_1}
@@ -33,8 +33,8 @@ Features mit generischer Liste hinzufügen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Der Layer zum Hinzufügen. |
-| geometries | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Eingabegeometrien. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die Ebene zum Hinzufügen. |
+| Geometrien | System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Eingabegeometrien. |
 
 ### Method: read_geometries(layer)  [static] {#read_geometries_layer_2}
 
@@ -43,7 +43,7 @@ Features mit generischer Liste hinzufügen.
  read_geometries(layer) 
 ```
 
-Nur Geometrien aus dem Layer lesen.
+Nur Geometrien aus Ebene lesen.
 
 **Parameters:**
 
@@ -55,6 +55,6 @@ Nur Geometrien aus dem Layer lesen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Die Funktionen. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | Die Features. |
 
 

@@ -20,13 +20,13 @@ url: /de/python-net/aspose.gis.spatialreferencing/identifier/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| authority_name | string | r | Ein Name der Behörde, die eine [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) bereitstellt. |
+| authority_name | string | r | Ein Name der Behörde, die eine [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) bereitgestellt hat. |
 | authority_unique_identifier | string | r | Eine eindeutige Möglichkeit, ein Objekt innerhalb eines [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) darzustellen. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [epsg(epsg_code)](#epsg_epsg_code_1) | Erstellt einen neuen Identifier, der den EPSG-Identifikator mit dem Code <paramref name="epsgCode" /> repräsentiert. |
-| [get_epsg_code()](#get_epsg_code__2) | Wenn dieses Objekt einen gültigen EPSG-Identifikator darstellt (z. B. - Behördenname ist "EPSG" und eindeutige Behördenkennung ist eine ganze Zahl) -<br/>            gib ihn zurück. Andernfalls - gib -1 zurück. |
+| [epsg(epsg_code)](#epsg_epsg_code_1) | Erstellt einen neuen Identifier, der einen EPSG-Identifier mit dem Code <paramref name="epsgCode" /> darstellt. |
+| [get_epsg_code()](#get_epsg_code__2) | Wenn dieses Objekt einen gültigen EPSG-Identifier darstellt (z. B. - Behördenname ist "EPSG" und Behörden‑einzige Kennung ist eine ganze Zahl) -<br/>            gib ihn zurück. Andernfalls - gib -1 zurück. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -52,7 +52,7 @@ Neue Instanz erstellen.
  epsg(epsg_code) 
 ```
 
-Erstellt einen neuen Identifier, der den EPSG-Identifikator mit dem Code <paramref name="epsgCode" /> repräsentiert.
+Erstellt einen neuen Identifier, der einen EPSG-Identifier mit dem Code <paramref name="epsgCode" /> darstellt.
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ Erstellt einen neuen Identifier, der den EPSG-Identifikator mit dem Code <paramr
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Neuer Bezeichner mit [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" und [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            Wenn <paramref name="epsgCode" /> kleiner als 0 ist - gibt <see langword="null" /> zurück; |
+| [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Neuer Identifier mit [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) "EPSG" und [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) <paramref name="epsgCode" />.<br/>            Wenn <paramref name="epsgCode" /> kleiner als 0 ist - gib <see langword="null" /> zurück; |
 
 
 ### Method: get_epsg_code() {#get_epsg_code__2}
@@ -74,12 +74,12 @@ Erstellt einen neuen Identifier, der den EPSG-Identifikator mit dem Code <paramr
  get_epsg_code() 
 ```
 
-Wenn dieses Objekt einen gültigen EPSG-Identifikator darstellt (z. B. - Behördenname ist "EPSG" und eindeutige Behördenkennung ist eine ganze Zahl) -<br/>            gib ihn zurück. Andernfalls - gib -1 zurück.
+Wenn dieses Objekt einen gültigen EPSG-Identifier darstellt (z. B. - Behördenname ist "EPSG" und Behörden‑einzige Kennung ist eine ganze Zahl) -<br/>            gib ihn zurück. Andernfalls - gib -1 zurück.
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| int | EPSG-Bezeichner, der von diesem Objekt repräsentiert wird. Wenn dieses Objekt keinen EPSG-Bezeichner repräsentiert - gibt -1 zurück. |
+| int | EPSG-Identifier, der von diesem Objekt dargestellt wird. Wenn dieses Objekt keinen EPSG-Identifier darstellt - gib -1 zurück. |
 
 

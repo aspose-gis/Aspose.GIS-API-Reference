@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| EPSILON [statisch] | double | r |  |
+| EPSILON [static] | double | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -45,7 +45,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double |  |
+| Wert | double |  |
 | min | double |  |
 | max | double |  |
 
@@ -113,7 +113,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| ein | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -137,7 +137,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| ein | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -161,7 +161,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| ein | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -207,7 +207,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| ein | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 
@@ -231,7 +231,7 @@ url: /de/python-net/aspose.gis.common/numberoperations/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| ein | double |  |
+| a | double |  |
 | b | double |  |
 | epsilon | double |  |
 

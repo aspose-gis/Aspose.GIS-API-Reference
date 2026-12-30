@@ -23,11 +23,11 @@ url: /de/python-net/aspose.gis.raster/rastercellsize/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Höhe | double | r | Berechne die Pixelhöhe. |
-| scale_x | double | r/w | Liest oder setzt die x-Komponente der Pixelbreite (x-Skala). |
-| scale_y | double | r/w | Liest oder setzt die y-Komponente der Pixelhöhe (y-Skala), typischerweise negativ. |
-| skew_x | double | r/w | Liest oder setzt die x-Komponente der Pixelhöhe (x-Schrägstellung). |
-| skew_y | double | r/w | Liest oder setzt die y-Komponente der Pixelbreite (y-Schrägstellung). |
-| width | double | r | Berechne die Pixelbreite. |
+| scale_x | double | r/w | Liest oder setzt die x-Komponente der Pixelbreite (x-scale). |
+| scale_y | double | r/w | Liest oder setzt die y-Komponente der Pixelhöhe (y-scale), typischerweise negativ. |
+| skew_x | double | r/w | Liest oder setzt die x-Komponente der Pixelhöhe (x-skew). |
+| skew_y | double | r/w | Liest oder setzt die y-Komponente der Pixelbreite (y-skew). |
+| Breite | double | r | Berechne die Pixelbreite. |
 
 
 ### Constructor: RasterCellSize() {#RasterCellSize__1}

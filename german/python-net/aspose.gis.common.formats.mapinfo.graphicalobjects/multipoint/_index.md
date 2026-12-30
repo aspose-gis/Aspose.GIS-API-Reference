@@ -1,5 +1,5 @@
 ---
-title: "MultiPoint Klasse"
+title: "MultiPoint-Klasse"
 type: docs
 weight: 60
 url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/
@@ -18,7 +18,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MultiPoint()](#MultiPoint__1) | Initialisiert eine neue Instanz der MultiPoint Klasse |
+| [MultiPoint()](#MultiPoint__1) | Initialisiert eine neue Instanz der MultiPoint-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -38,7 +38,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoin
  MultiPoint() 
 ```
 
-Initialisiert eine neue Instanz der MultiPoint Klasse
+Initialisiert eine neue Instanz der MultiPoint-Klasse
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

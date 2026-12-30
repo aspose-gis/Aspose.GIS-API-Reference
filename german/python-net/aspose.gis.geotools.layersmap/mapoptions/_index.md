@@ -16,15 +16,15 @@ url: /de/python-net/aspose.gis.geotools.layersmap/mapoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MapOptions()](#MapOptions__1) | Initialisiert eine neue Instanz der MapOptions-Klasse |
+| [MapOptions()](#MapOptions__1) | Initialisiert eine neue Instanz der MapOptions Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Hintergrundfarbe der Karte. Standardwert ist System.Drawing.Color.Transparent. |
 | height | int | r/w | Visuelle Höhe der Karte. Standardwert ist 400. Wird verwendet, wenn [MapSizeModes.CUSTOM](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/). |
-| layers | [MapLayerOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions) | r/w | Eine Sammlung von Optionen für Vektorebenen, die durch Aspose.Gis.GeoTools.LayersMap.MapLayerOptions dargestellt werden. |
-| rasters | [MapRasterOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions) | r/w | Eine Sammlung von Optionen für Rasterebenen, die durch Aspose.Gis.GeoTools.LayersMap.MapRasterOptions dargestellt werden. |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | r/w | Renderer zu verwenden. Standardwert ist Aspose.Gis.Rendering.Renders.Jpeg. |
+| layers | [MapLayerOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions) | r/w | Eine Sammlung von Optionen für Vektorlayer, die durch Aspose.Gis.GeoTools.LayersMap.MapLayerOptions dargestellt werden. |
+| rasters | [MapRasterOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions) | r/w | Eine Sammlung von Optionen für Rasterlayer, die durch Aspose.Gis.GeoTools.LayersMap.MapRasterOptions dargestellt werden. |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | r/w | Renderer, der verwendet werden soll. Standardwert ist Aspose.Gis.Rendering.Renders.Jpeg. |
 | size_mode | [MapSizeModes](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes) | r/w | Größenmodus. Standardwert ist [MapSizeModes.AUTO](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) |
 | spatial_reference | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Räumliche Referenz. Standardwert ist Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.WebMercator. |
 | tiles | [MapTilesOptions](/psd/python-net/aspose.gis.geotools.layersmap/maptilesoptions) | r/w | Kacheloptionen. |
@@ -38,5 +38,5 @@ url: /de/python-net/aspose.gis.geotools.layersmap/mapoptions/
  MapOptions() 
 ```
 
-Initialisiert eine neue Instanz der MapOptions-Klasse
+Initialisiert eine neue Instanz der MapOptions Klasse
 

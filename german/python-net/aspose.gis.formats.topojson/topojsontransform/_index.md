@@ -1,5 +1,5 @@
 ---
-title: "TopoJsonTransform Klasse"
+title: "TopoJsonTransform-Klasse"
 type: docs
 weight: 30
 url: /de/python-net/aspose.gis.formats.topojson/topojsontransform/
@@ -21,9 +21,9 @@ url: /de/python-net/aspose.gis.formats.topojson/topojsontransform/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | x_scale | double | r/w | Skalierung, die auf die X-Koordinate angewendet wird. |
-| x_translate | double | r/w | Verschiebung, die auf die X-Koordinate angewendet wird. |
-| y_scale | double | r/w | Skalierung, die auf die Y-Koordinate angewendet wird. |
-| y_translate | double | r/w | Verschiebung, die auf die Y-Koordinate angewendet wird. |
+| x_translate | double | r/w | Übersetzung, die auf die X‑Koordinate angewendet wird. |
+| y_scale | double | r/w | Skalierung, die auf die Y‑Koordinate angewendet wird. |
+| y_translate | double | r/w | Übersetzung, die auf die Y‑Koordinate angewendet wird. |
 
 
 ### Constructor: TopoJsonTransform(x_translate, y_translate, x_scale, y_scale) {#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1}
@@ -39,8 +39,8 @@ Erstelle eine neue Instanz von [TopoJsonTransform](/psd/python-net/aspose.gis.fo
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| x_translate | double | Verschiebung, die auf die X-Koordinate angewendet wird. |
-| y_translate | double | Verschiebung, die auf die Y-Koordinate angewendet wird. |
+| x_translate | double | Übersetzung, die auf die X‑Koordinate angewendet wird. |
+| y_translate | double | Übersetzung, die auf die Y‑Koordinate angewendet wird. |
 | x_scale | double | Skalierung, die auf die X-Koordinate angewendet wird. |
-| y_scale | double | Skalierung, die auf die Y-Koordinate angewendet wird. |
+| y_scale | double | Skalierung, die auf die Y‑Koordinate angewendet wird. |
 

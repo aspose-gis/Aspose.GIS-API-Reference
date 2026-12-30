@@ -20,10 +20,10 @@ url: /de/python-net/aspose.gis.raster/rasterrect/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Höhe | int | r | Ermittelt die Höhe (Zeilenanzahl). |
-| width | int | r | Ermittelt die Breite (Spaltenanzahl). |
-| x | int | r | Ermittelt die Startspalte (x-Koordinate). |
-| y | int | r | Ermittelt die Startzeile (y-Koordinate). |
+| Höhe | int | r | Liefert die Höhe (Zeilenanzahl). |
+| Breite | int | r | Liefert die Breite (Spaltenanzahl). |
+| x | int | r | Liefert die Startspalte (x-Koordinate). |
+| y | int | r | Liefert die Startzeile (y-Koordinate). |
 
 
 ### Constructor: RasterRect(x, y, width, height) {#RasterRect_x_y_width_height_1}
@@ -41,6 +41,6 @@ Erstelle eine Instanz von [RasterRect](/psd/python-net/aspose.gis.raster/rasterr
 | :- | :- | :- |
 | x | int | Die x-Koordinate der oberen linken Ecke (Startspalte). Die Nummerierung beginnt bei 0. |
 | y | int | Die y-Koordinate der oberen linken Ecke (Startzeile). Die Nummerierung beginnt bei 0. |
-| width | int | Der Wert für die Breite (Spaltenanzahl). |
+| Breite | int | Der Wert für die Breite (Spaltenanzahl). |
 | Höhe | int | Der Wert für die Höhe (Zeilenanzahl). |
 

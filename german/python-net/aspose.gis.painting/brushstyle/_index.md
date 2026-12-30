@@ -21,6 +21,6 @@ url: /de/python-net/aspose.gis.painting/brushstyle/
 | DIAGONAL_CROSS_HATCH |  |
 | FORWARD_DIAGONAL_HATCH |  |
 | HORIZONTAL_HATCH |  |
-| KEINE |  |
+| NONE |  |
 | SOLID |  |
 | VERTICAL_HATCH |  |

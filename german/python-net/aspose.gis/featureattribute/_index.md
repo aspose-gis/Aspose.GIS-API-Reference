@@ -1,5 +1,5 @@
 ---
-title: "FeatureAttribute-Klasse"
+title: "FeatureAttribute Klasse"
 type: docs
 weight: 840
 url: /de/python-net/aspose.gis/featureattribute/
@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis/featureattribute/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [FeatureAttribute(name, data_type)](#FeatureAttribute_name_data_type_1) | Initialisiert eine neue Instanz der [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) Klasse. |
-| [FeatureAttribute(name, data_type, can_be_null)](#FeatureAttribute_name_data_type_can_be_null_2) | Initialisiert eine neue Instanz der [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) Klasse. |
+| [FeatureAttribute(name, data_type)](#FeatureAttribute_name_data_type_1) | Initialisiert eine neue Instanz der Klasse [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/). |
+| [FeatureAttribute(name, data_type, can_be_null)](#FeatureAttribute_name_data_type_can_be_null_2) | Initialisiert eine neue Instanz der Klasse [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -27,10 +27,10 @@ url: /de/python-net/aspose.gis/featureattribute/
 | default_value | object | r/w | Liest oder setzt einen Wert für das Attribut, der fehlende Daten anzeigt. |
 | has_custom_default_value | bool | r | Gibt einen Wert zurück, der angibt, ob der vordefinierte Standardwert für dieses Attribut durch einen benutzerdefinierten Wert überschrieben wurde. |
 | is_locked | bool | r | Gibt einen Wert zurück, der angibt, ob dieses Attribut gesperrt ist. |
-| Name | string | r/w | Liest den Namen des Attributs. |
+| name | string | r/w | Liest den Namen des Attributs. |
 | precision | Nullable<int> | r/w | Liest oder setzt die maximale Anzahl von Dezimalstellen, die gespeichert werden sollen. |
 | type_name | string | r/w | Der Typname des Attributs. |
-| width | Nullable<int> | r/w | Liest oder setzt die maximal zulässige Breite der Zeichenrepräsentation des Attributs. |
+| Breite | Nullable<int> | r/w | Liest oder setzt die maximal zulässige Breite der Zeichenrepräsentation des Attributs. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -44,13 +44,13 @@ url: /de/python-net/aspose.gis/featureattribute/
  FeatureAttribute(name, data_type) 
 ```
 
-Initialisiert eine neue Instanz der [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) Klasse.
+Initialisiert eine neue Instanz der Klasse [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/).
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Der Name des Attributs. |
+| name | string | Der Name des Attributs. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Der Datentyp des Attributs. |
 
 ### Constructor: FeatureAttribute(name, data_type, can_be_null) {#FeatureAttribute_name_data_type_can_be_null_2}
@@ -60,13 +60,13 @@ Initialisiert eine neue Instanz der [FeatureAttribute](/psd/python-net/aspose.gi
  FeatureAttribute(name, data_type, can_be_null) 
 ```
 
-Initialisiert eine neue Instanz der [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) Klasse.
+Initialisiert eine neue Instanz der Klasse [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/).
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Der Name des Attributs. |
+| name | string | Der Name des Attributs. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Der Datentyp des Attributs. |
 | can_be_null | bool | <see langword=\"true\" /> wenn diese Instanz null sein kann; andernfalls <see langword=\"false\" />. |
 

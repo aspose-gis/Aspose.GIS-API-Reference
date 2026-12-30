@@ -24,12 +24,12 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/simpleline/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | cap_style | [CapStyle](/psd/python-net/aspose.gis.rendering/capstyle) | r/w | Gibt an, wie Linien an ihren Enden gerendert werden. |
-| Farbe | System.Drawing.Color | r/w | Gibt die dem Linienzug zugewiesene Farbe und Transparenz an. |
-| dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Abstand vom Beginn einer Linie bis zum Anfang eines Strichmusters an. |
-| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Gibt ein Array von Abständen an, das die Längen von abwechselnden Strichen und Lücken<br/>            in gestrichelten Linien bestimmt. |
+| color | System.Drawing.Color | r/w | Gibt die Farbe und Transparenz an, die der Linie zugewiesen wird. |
+| dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Abstand vom Anfang einer Linie bis zum Beginn eines Strichmusters an. |
+| dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Gibt ein Array von Abständen an, das die Längen von abwechselnden Strichen und Lücken<br/>            in gestrichelten Linien definiert. |
 | line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Bestimmt, wie Linien an Schnittpunkten von Liniensegmenten gerendert werden. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Der [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) zeichnet nichts und überspringt effektiv das Rendern einer Geometrie, auf die er angewendet wird. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Versatz von der Originallinie an.<br/>            Für positive Entfernungen liegt der Versatz auf der linken Seite der Eingabelinie (relativ zur Linienrichtung).<br/>            Für negative Entfernungen liegt er auf der rechten Seite. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Versatz von der Originallinie an.<br/>            Bei positivem Abstand liegt der Versatz auf der linken Seite der Eingabelinie (relativ zur Linienrichtung).<br/>            Bei negativem Abstand liegt er auf der rechten Seite. |
 | style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Gibt an, wie die Symbollinien gezeichnet werden sollen. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt die Breite der Linie an. |
 ## **Methods**

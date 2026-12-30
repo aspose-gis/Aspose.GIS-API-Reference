@@ -1,5 +1,5 @@
 ---
-title: "WayLayerGenerator Klasse"
+title: "WayLayerGenerator-Klasse"
 type: docs
 weight: 10
 url: /de/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Instanz von [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) erstellen |
+| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Erstelle eine Instanz von [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /de/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
  WayLayerGenerator(options) 
 ```
 
-Instanz von [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) erstellen
+Erstelle eine Instanz von [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
 
 **Parameters:**
 

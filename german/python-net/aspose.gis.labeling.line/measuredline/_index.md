@@ -20,9 +20,9 @@ url: /de/python-net/aspose.gis.labeling.line/measuredline/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| distance_to_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
+| abstand_zum_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | is_closed | bool | r |  |
-| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
+| Linie | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
 | middle_of_line | double | r |  |
 | segment_lengths | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | total_line_length | double | r |  |
@@ -46,7 +46,7 @@ Initialisiert eine neue Instanz der MeasuredLine Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
+| Linie | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
 
 ### Method: get_point_by_distance(distance_along_line) {#get_point_by_distance_distance_along_line_1}
 

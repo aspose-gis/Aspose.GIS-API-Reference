@@ -5,7 +5,7 @@ weight: 180
 url: /de/python-net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 
-Gibt die Seite an, die vertikal ausgerichtet werden soll.
+Legt die Seite fest, die vertikal ausgerichtet werden soll.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 
@@ -16,6 +16,6 @@ Gibt die Seite an, die vertikal ausgerichtet werden soll.
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| BOTTOM | Gibt an, dass die unteren Seiten ausgerichtet werden |
-| MITTE | Gibt an, dass Zentren ausgerichtet werden. |
+| BOTTOM | Gibt an, dass die unteren Seiten ausgerichtet werden. |
+| CENTER | Gibt an, dass Zentren ausgerichtet werden. |
 | TOP | Gibt an, dass die oberen Seiten ausgerichtet werden. |

@@ -18,11 +18,11 @@ url: /de/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [RuleBasedLabeling()](#RuleBasedLabeling__1) | Initialisiert eine neue Instanz der RuleBasedLabeling-Klasse |
+| [RuleBasedLabeling()](#RuleBasedLabeling__1) | Initialisiert eine neue Instanz der RuleBasedLabeling-Klasse. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Liefert eine Instanz von [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Gibt eine Instanz von [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) zurück. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /de/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
  RuleBasedLabeling() 
 ```
 
-Initialisiert eine neue Instanz der RuleBasedLabeling-Klasse
+Initialisiert eine neue Instanz der RuleBasedLabeling-Klasse.
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -52,7 +52,7 @@ Fügt eine Regel hinzu.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| rule | [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | Hinzu zufügende Regel. |
+| rule | [LabelingRule](/psd/python-net/aspose.gis.rendering.labelings/labelingrule) | Hinzuzufügende Regel. |
 
 ### Method: add_else_rule(labeling) {#add_else_rule_labeling_2}
 

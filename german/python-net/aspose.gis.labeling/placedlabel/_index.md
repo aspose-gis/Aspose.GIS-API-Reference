@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.labeling/placedlabel/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Initialisiert eine neue Instanz der PlacedLabel Klasse |
+| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Initialisiert eine neue Instanz der PlacedLabel-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -31,7 +31,7 @@ url: /de/python-net/aspose.gis.labeling/placedlabel/
  PlacedLabel(label, position_index) 
 ```
 
-Initialisiert eine neue Instanz der PlacedLabel Klasse
+Initialisiert eine neue Instanz der PlacedLabel-Klasse
 
 **Parameters:**
 

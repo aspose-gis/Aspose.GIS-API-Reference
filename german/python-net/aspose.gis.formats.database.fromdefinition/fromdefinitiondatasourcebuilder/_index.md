@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [add_attribute(name, type)](#add_attribute_name_type_1) | Konfiguriert den Namen des Feldes, das Informationen für das Feature‑Attribut enthält. |
-| [build()](#build__2) | Die Methode ruft eine Implementierung von [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) ab. |
+| [add_attribute(name, type)](#add_attribute_name_type_1) | Konfiguriert den Namen des Feldes, das Informationen für das Feature-Attribut enthält. |
+| [build()](#build__2) | Die Methode ruft eine Implementierung von [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
 | [geometry_field(name)](#geometry_field_name_3) | Konfiguriert den Namen des Feldes, aus dem die Geometrie extrahiert wird. |
 | [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Obligatorische Einstellung, die das Verfolgen von Änderungen ermöglicht. |
 
@@ -29,13 +29,13 @@ url: /de/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
  add_attribute(name, type) 
 ```
 
-Konfiguriert den Namen des Feldes, das Informationen für das Feature‑Attribut enthält.
+Konfiguriert den Namen des Feldes, das Informationen für das Feature-Attribut enthält.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Datenbankfeldes für das Attribut. |
+| name | string | Name des Datenbankfeldes für das Attribut. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Datentyp, in den Daten aus der Datenbank konvertiert werden sollen. |
 
 **Returns**
@@ -52,7 +52,7 @@ Konfiguriert den Namen des Feldes, das Informationen für das Feature‑Attribut
  build() 
 ```
 
-Die Methode ruft eine Implementierung von [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) ab.
+Die Methode ruft eine Implementierung von [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/)
 
 **Returns**
 
@@ -74,7 +74,7 @@ Konfiguriert den Namen des Feldes, aus dem die Geometrie extrahiert wird.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Geometriefelds. |
+| name | string | Name des Geometriefeldes. |
 
 **Returns**
 
@@ -96,8 +96,8 @@ Obligatorische Einstellung, die das Verfolgen von Änderungen ermöglicht.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Ein Attribut eines Features, das als eindeutige Identifizierung des Features behandelt wird. |
-| overwrite_same_key | bool | Wenn dieses Flag auf true gesetzt ist, werden neu hinzugefügte Features mit einer eindeutigen Kennung, die bereits in der Ebene vorhanden ist, <br/>            das aktuelle überschrieben, und die Daten werden als aktualisiert gelesen, wenn Unterschiede gefunden werden.<br/>            Andernfalls wird eine Ausnahme ausgelöst. |
+| name | string | Ein Attribut eines Features, das als eindeutige Identifizierung des Features behandelt wird. |
+| overwrite_same_key | bool | Wenn dieses Flag auf true gesetzt ist, dann werden neu hinzugefügte Features mit einem eindeutigen Bezeichner, der bereits in der Ebene vorhanden ist, <br/>            das aktuelle überschrieben, und die Daten werden als aktualisiert gelesen, wenn Unterschiede gefunden werden.<br/>            Andernfalls wird eine Ausnahme ausgelöst. |
 
 **Returns**
 

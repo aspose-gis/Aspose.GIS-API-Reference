@@ -17,7 +17,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Anzahl | int | r |  |
-| Felder | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
+| fields | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
 | gdb_table_version | [GdbTableVersion](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion) | r |    |
 | is_dirty | bool | r |  |
 | next_row_id | int | r |  |
@@ -79,7 +79,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 
@@ -139,7 +139,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 
 **Returns**
 
@@ -161,8 +161,8 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
-| Fehler | String |  |
+| name | string |  |
+| Fehler | Zeichenkette |  |
 
 **Returns**
 
@@ -184,8 +184,8 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
-| Fehler | String |  |
+| name | string |  |
+| Fehler | Zeichenkette |  |
 
 **Returns**
 
@@ -207,7 +207,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 

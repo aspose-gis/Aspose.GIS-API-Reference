@@ -24,7 +24,7 @@ url: /de/python-net/aspose.gis.labeling.line/measuredlinesegment/
 | along_line_end | double | r |  |
 | along_line_start | double | r |  |
 | Winkel | double | r |  |
-| Länge | double | r |  |
+| length | double | r |  |
 
 
 ### Constructor: MeasuredLineSegment(measured_line, start_index, end_index) {#MeasuredLineSegment_measured_line_start_index_end_index_1}

@@ -21,5 +21,5 @@ Gibt einen Strichstil an.
 | DASH_DOT | Gibt abwechselnde Punkte und Striche an. |
 | DASH_DOT_DOT | Gibt eine Strich-Punkt-Punkt-Linie an. |
 | DOT | Gibt eine gepunktete Linie an. |
-| KEINE | Gibt an, dass keine Linie gezeichnet werden soll. |
+| NONE | Gibt an, dass keine Linie gezeichnet werden soll. |
 | SOLID | Gibt eine einfache Linie an. |

@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Hintergrundfarbe |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Wendet den korrekten Symbolisierer auf eine Feature-Geometrie gemäß ihrem Geometrietyp an |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | Wendet den korrekten Symbolisierer auf die Geometrie eines Features entsprechend seinem Geometrietyp an |
 | tile_name_template | string | r/w | Kachelnamenvorlage |
 | tile_size | double | r/w | Größe der Kachel |
 

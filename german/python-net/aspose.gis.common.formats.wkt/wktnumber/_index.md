@@ -18,12 +18,12 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wktnumber/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [WktNumber(value)](#WktNumber_value_1) | Initialisiert eine neue Instanz der WktNumber-Klasse |
+| [WktNumber(value)](#WktNumber_value_1) | Initialisiert eine neue Instanz der WktNumber Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | double | r |  |
+| Wert | double | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -39,13 +39,13 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wktnumber/
  WktNumber(value) 
 ```
 
-Initialisiert eine neue Instanz der WktNumber-Klasse
+Initialisiert eine neue Instanz der WktNumber Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double |  |
+| Wert | double |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

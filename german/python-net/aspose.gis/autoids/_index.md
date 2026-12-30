@@ -17,5 +17,5 @@ IDs automatisch generieren.
 | **Membername** | **Beschreibung** |
 | :- | :- |
 | GUID | Generiere Guid-IDs. |
-| KEINE | Verstecke Auto-IDs. |
+| NONE | Verstecke Auto-IDs. |
 | NUMMER | Erhöhe Nummer-IDs. |

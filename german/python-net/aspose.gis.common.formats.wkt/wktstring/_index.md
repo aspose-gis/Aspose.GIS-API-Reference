@@ -23,7 +23,7 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wktstring/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
-| value | string | r |  |
+| Wert | string | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -45,7 +45,7 @@ Initialisiert eine neue Instanz der WktString-Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | string |  |
+| Wert | string |  |
 
 ### Method: create(wkt)  [static] {#create_wkt_1}
 

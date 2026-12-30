@@ -44,7 +44,7 @@ Initialisiert eine neue Instanz der SymbolTetragon Klasse
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| width | double |  |
+| Breite | double |  |
 | Höhe | double |  |
 | Winkel | double |  |
 | symbol_index | int |  |

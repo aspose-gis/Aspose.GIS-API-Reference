@@ -41,7 +41,7 @@ url: /de/python-net/aspose.gis/rasterdriver/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 
 **Returns**
 
@@ -108,7 +108,7 @@ url: /de/python-net/aspose.gis/rasterdriver/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**

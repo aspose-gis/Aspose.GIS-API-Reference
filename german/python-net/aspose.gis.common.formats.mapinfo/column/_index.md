@@ -1,5 +1,5 @@
 ---
-title: "Column Klasse"
+title: "Spalte Klasse"
 type: docs
 weight: 40
 url: /de/python-net/aspose.gis.common.formats.mapinfo/column/
@@ -16,14 +16,14 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/column/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Column()](#Column__1) | Initialisiert eine neue Instanz der Column-Klasse |
+| [Column()](#Column__1) | Initialisiert eine neue Instanz der Klasse Column |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
-| Name | string | r/w |  |
+| name | string | r/w |  |
 | precision | int | r/w |  |
-| width | int | r/w |  |
+| Breite | int | r/w |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -37,7 +37,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/column/
  Column() 
 ```
 
-Initialisiert eine neue Instanz der Column-Klasse
+Initialisiert eine neue Instanz der Klasse Column
 
 ### Method: get_type(type_name)  [static] {#get_type_type_name_1}
 

@@ -1,5 +1,5 @@
 ---
-title: "ImageMetadataReader Klasse"
+title: "Klasse ImageMetadataReader"
 type: docs
 weight: 30
 url: /de/python-net/aspose.gis.imagemetadata/imagemetadatareader/
@@ -24,15 +24,15 @@ url: /de/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [save(stream)](#save_stream_6) | Speichern von Änderungen in einen separaten Stream |
 | [save(stream, format)](#save_stream_format_7) | Speichern von Änderungen in einen separaten Stream |
 | [set_artist(artist)](#set_artist_artist_8) | Speichern des EXIF-Artist-Tags, Hinzufügen oder Überschreiben der Daten. |
-| [set_description(description)](#set_description_description_9) | Speichern des EXIF ImageDescription-Tags, Hinzufügen oder Überschreiben der Daten. |
-| [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Speichern der EXIF GPSLatitudeRef-, GPSLongitudeRef-, GPSLatitude- und GPSLongitude-Tags, Hinzufügen oder Überschreiben der Daten. |
-| [set_image_size(width, height)](#set_image_size_width_height_11) | Speichern der EXIF ImageWidth- und ImageHeight-Tags, Hinzufügen oder Überschreiben der Daten. |
-| [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Speichern des EXIF ModifyDate (DataTime)-Tags, Hinzufügen oder Überschreiben der Daten. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | Es versucht, den EXIF-Tag Artist zu finden; wenn der Tag nicht gefunden wird, gibt es null zurück. |
-| [try_get_description(description)](#try_get_description_description_14) | Es versucht, den EXIF-Tag ImageDescription zu finden; wenn der Tag nicht gefunden wird, gibt es null zurück. |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Es versucht, das EXIF-Set der Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude und GPSLongitude zu finden; wenn die Tags nicht vorhanden sind, gibt es null zurück. |
+| [set_description(description)](#set_description_description_9) | Speichern des EXIF-ImageDescription-Tags, Hinzufügen oder Überschreiben der Daten. |
+| [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Speichern der EXIF-Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude und GPSLongitude, Hinzufügen oder Überschreiben der Daten. |
+| [set_image_size(width, height)](#set_image_size_width_height_11) | Speichern der EXIF-Tags ImageWidth und ImageHeight, Hinzufügen oder Überschreiben der Daten. |
+| [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Speichern des EXIF-ModifyDate (DataTime)-Tags, Hinzufügen oder Überschreiben der Daten. |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | Es versucht, das EXIF-Tag Artist zu finden; wenn das Tag nicht gefunden wird, gibt es null zurück. |
+| [try_get_description(description)](#try_get_description_description_14) | Es versucht, das EXIF-Tag ImageDescription zu finden; wenn das Tag nicht gefunden wird, gibt es null zurück. |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Es versucht, das EXIF-Set der Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude zu finden; wenn die Tags nicht vorhanden sind, gibt es null zurück. |
 | [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Es versucht, das EXIF-Set der Tags ImageWidth und ImageHeight zu finden; wenn die Tags nicht vorhanden sind, gibt es null zurück. |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Es versucht, den EXIF-Tag ModifyDate (DataTime) zu finden; wenn der Tag nicht gefunden wird, gibt es den Standardwert für DataTime zurück. |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Es versucht, das EXIF-Tag ModifyDate (DataTime) zu finden; wenn das Tag nicht gefunden wird, gibt es den Standardwert von DataTime zurück. |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -54,7 +54,7 @@ Erstellt eine Reader-Instanz für EXIF-Tags
 
 | Typ | Beschreibung |
 | :- | :- |
-| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Instanz des Metadaten-Lesers |
+| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Metadaten-Reader-Instanz |
 
 
 ### Method: get_reader(stream)  [static] {#get_reader_stream_2}
@@ -70,13 +70,13 @@ Erstellt eine Reader-Instanz für EXIF-Tags
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Stream | _io.BufferedRandom | Bilddaten-Quellstream |
+| Stream | _io.BufferedRandom | Bilddaten-Quell-Stream |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Instanz des Metadaten-Lesers |
+| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Metadaten-Reader-Instanz |
 
 
 ### Method: read_data() {#read_data__3}
@@ -92,7 +92,7 @@ Extrahiert alle unterstützten EXIF-Tags
 
 | Typ | Beschreibung |
 | :- | :- |
-| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData, das den Satz unterstützter Tags darstellt |
+| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData, das das Set unterstützter Tags darstellt. |
 
 
 ### Method: save(file_name) {#save_file_name_4}
@@ -139,7 +139,7 @@ Speichern von Änderungen in einen separaten Stream
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Stream | _io.BufferedRandom | Ziel-Stream |
+| Stream | _io.BufferedRandom | Zielstream |
 
 ### Method: save(stream, format) {#save_stream_format_7}
 
@@ -154,7 +154,7 @@ Speichern von Änderungen in einen separaten Stream
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Stream | _io.BufferedRandom | Ziel-Stream |
+| Stream | _io.BufferedRandom | Zielstream |
 | format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Gibt das Format zum Speichern an |
 
 ### Method: set_artist(artist) {#set_artist_artist_8}
@@ -179,7 +179,7 @@ Speichern des EXIF-Artist-Tags, Hinzufügen oder Überschreiben der Daten.
  set_description(description) 
 ```
 
-Speichern des EXIF ImageDescription-Tags, Hinzufügen oder Überschreiben der Daten.
+Speichern des EXIF-ImageDescription-Tags, Hinzufügen oder Überschreiben der Daten.
 
 **Parameters:**
 
@@ -194,7 +194,7 @@ Speichern des EXIF ImageDescription-Tags, Hinzufügen oder Überschreiben der Da
  set_geo_location(latitude, longitude) 
 ```
 
-Speichern der EXIF GPSLatitudeRef-, GPSLongitudeRef-, GPSLatitude- und GPSLongitude-Tags, Hinzufügen oder Überschreiben der Daten.
+Speichern der EXIF-Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude und GPSLongitude, Hinzufügen oder Überschreiben der Daten.
 
 **Parameters:**
 
@@ -210,13 +210,13 @@ Speichern der EXIF GPSLatitudeRef-, GPSLongitudeRef-, GPSLatitude- und GPSLongit
  set_image_size(width, height) 
 ```
 
-Speichern der EXIF ImageWidth- und ImageHeight-Tags, Hinzufügen oder Überschreiben der Daten.
+Speichern der EXIF-Tags ImageWidth und ImageHeight, Hinzufügen oder Überschreiben der Daten.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| width | int | Die Breite. |
+| Breite | int | Die Breite. |
 | Höhe | int | Die Höhe. |
 
 ### Method: set_modify_date(modify_date) {#set_modify_date_modify_date_12}
@@ -226,7 +226,7 @@ Speichern der EXIF ImageWidth- und ImageHeight-Tags, Hinzufügen oder Überschre
  set_modify_date(modify_date) 
 ```
 
-Speichern des EXIF ModifyDate (DataTime)-Tags, Hinzufügen oder Überschreiben der Daten.
+Speichern des EXIF-ModifyDate (DataTime)-Tags, Hinzufügen oder Überschreiben der Daten.
 
 **Parameters:**
 
@@ -241,19 +241,19 @@ Speichern des EXIF ModifyDate (DataTime)-Tags, Hinzufügen oder Überschreiben d
  try_get_artist(artist) 
 ```
 
-Es versucht, den EXIF-Tag Artist zu finden; wenn der Tag nicht gefunden wird, gibt es null zurück.
+Es versucht, das EXIF-Tag Artist zu finden; wenn das Tag nicht gefunden wird, gibt es null zurück.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Künstler | String | Der Künstler. |
+| Künstler | Zeichenkette | Der Künstler. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | True, wenn erfolgreich |
+| bool | Wahr, wenn erfolgreich |
 
 
 ### Method: try_get_description(description) {#try_get_description_description_14}
@@ -263,19 +263,19 @@ Es versucht, den EXIF-Tag Artist zu finden; wenn der Tag nicht gefunden wird, gi
  try_get_description(description) 
 ```
 
-Es versucht, den EXIF-Tag ImageDescription zu finden; wenn der Tag nicht gefunden wird, gibt es null zurück.
+Es versucht, das EXIF-Tag ImageDescription zu finden; wenn das Tag nicht gefunden wird, gibt es null zurück.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Beschreibung | String | Die Beschreibung. |
+| Beschreibung | Zeichenkette | Die Beschreibung. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | True, wenn erfolgreich |
+| bool | Wahr, wenn erfolgreich |
 
 
 ### Method: try_get_geo_location(geo_location) {#try_get_geo_location_geo_location_15}
@@ -285,7 +285,7 @@ Es versucht, den EXIF-Tag ImageDescription zu finden; wenn der Tag nicht gefunde
  try_get_geo_location(geo_location) 
 ```
 
-Es versucht, das EXIF-Set der Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude und GPSLongitude zu finden; wenn die Tags nicht vorhanden sind, gibt es null zurück.
+Es versucht, das EXIF-Set der Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude zu finden; wenn die Tags nicht vorhanden sind, gibt es null zurück.
 
 **Parameters:**
 
@@ -297,7 +297,7 @@ Es versucht, das EXIF-Set der Tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude 
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | True, wenn erfolgreich |
+| bool | Wahr, wenn erfolgreich |
 
 
 ### Method: try_get_image_size(image_size) {#try_get_image_size_image_size_16}
@@ -319,7 +319,7 @@ Es versucht, das EXIF-Set der Tags ImageWidth und ImageHeight zu finden; wenn di
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | True, wenn erfolgreich |
+| bool | Wahr, wenn erfolgreich |
 
 
 ### Method: try_get_modify_date(modify_date) {#try_get_modify_date_modify_date_17}
@@ -329,7 +329,7 @@ Es versucht, das EXIF-Set der Tags ImageWidth und ImageHeight zu finden; wenn di
  try_get_modify_date(modify_date) 
 ```
 
-Es versucht, den EXIF-Tag ModifyDate (DataTime) zu finden; wenn der Tag nicht gefunden wird, gibt es den Standardwert für DataTime zurück.
+Es versucht, das EXIF-Tag ModifyDate (DataTime) zu finden; wenn das Tag nicht gefunden wird, gibt es den Standardwert von DataTime zurück.
 
 **Parameters:**
 
@@ -341,6 +341,6 @@ Es versucht, den EXIF-Tag ModifyDate (DataTime) zu finden; wenn der Tag nicht ge
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | True, wenn erfolgreich |
+| bool | Wahr, wenn erfolgreich |
 
 

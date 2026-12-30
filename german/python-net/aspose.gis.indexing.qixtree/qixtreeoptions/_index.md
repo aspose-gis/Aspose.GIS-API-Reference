@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [QixTreeOptions()](#QixTreeOptions__1) | Initialisiert eine neue Instanz der QixTreeOptions Klasse |
+| [QixTreeOptions()](#QixTreeOptions__1) | Initialisiert eine neue Instanz der QixTreeOptions-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -30,5 +30,5 @@ url: /de/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
  QixTreeOptions() 
 ```
 
-Initialisiert eine neue Instanz der QixTreeOptions Klasse
+Initialisiert eine neue Instanz der QixTreeOptions-Klasse
 

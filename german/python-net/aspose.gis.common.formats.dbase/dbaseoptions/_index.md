@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [DBaseOptions()](#DBaseOptions__1) | Initialisiert eine neue Instanz der DBaseOptions Klasse |
+| [DBaseOptions()](#DBaseOptions__1) | Initialisiert eine neue Instanz der DBaseOptions-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbaseoptions/
  DBaseOptions() 
 ```
 
-Initialisiert eine neue Instanz der DBaseOptions Klasse
+Initialisiert eine neue Instanz der DBaseOptions-Klasse
 

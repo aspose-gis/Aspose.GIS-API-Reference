@@ -18,24 +18,24 @@ url: /de/python-net/aspose.gis.formats.kml.specificfields/kmlnetworklinkinfo/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Liefert die Kind‑Elemente. |
+| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | Gibt die Kinder zurück. |
 | link | [LinkInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/linkinfo) | r/w |    |
-| name_without_prefix | string | r | Gibt den Namen ohne Präfix zurück. |
-| node_name | string | r/w | Liefert oder setzt den Namen. |
-| node_value | string | r/w | Liefert oder setzt den Wert. |
-| Präfix | string | r | Gibt das Präfix zurück. |
+| name_without_prefix | string | r | Ermittelt den Namen ohne Präfix. |
+| node_name | string | r/w | Liest oder setzt den Namen. |
+| node_value | string | r/w | Liest oder setzt den Wert. |
+| Präfix | string | r | Ermittelt das Präfix. |
 | region | [KmlRegionInfo](/psd/python-net/aspose.gis.formats.kml.specificfields/kmlregioninfo) | r/w |    |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
 | [add_child(child)](#add_child_child_1) | Fügt das Kind hinzu. |
 | [as_bool()](#as_bool__2) | Gibt den Wert als bool zurück |
-| [as_double()](#as_double__3) | Gibt den Wert als double zurück |
+| [as_double()](#as_double__3) | Gibt den Wert als double zurück. |
 | [as_int()](#as_int__4) | Gibt den Wert als int zurück. |
 | [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | Findet die XML-Knoten nach dem Namen |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | Liest den Knoten nach Namen aus. Bitte beachten Sie, dass diese Methode den zuerst gefundenen Node zurückgibt.<br/>            Es spielt keine Rolle, auf welcher Ebene er gefunden wird. |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | Liest den Knoten nach Namen. Bitte beachten Sie, dass diese Methode den zuerst gefundenen Node zurückgibt.<br/>            Es spielt keine Rolle, auf welcher Ebene er gefunden wird |
 | [get_node_content()](#get_node_content__7) | Liest den Inhalt des Knotens. |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Liest alle Knoten mit dem angegebenen Namen aus. <br/>            Es spielt keine Rolle, auf welcher Ebene sie gefunden werden. |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | Liest alle Knoten mit dem angegebenen Namen. <br/>            Es spielt keine Rolle, auf welcher Ebene sie gefunden werden |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -66,7 +66,7 @@ Gibt den Wert als bool zurück
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | Der boolesche Wert des Knotens |
+| bool | Der bool-Wert des Knotens |
 
 
 ### Method: as_double() {#as_double__3}
@@ -76,7 +76,7 @@ Gibt den Wert als bool zurück
  as_double() 
 ```
 
-Gibt den Wert als double zurück
+Gibt den Wert als double zurück.
 
 **Returns**
 
@@ -114,7 +114,7 @@ Findet die XML-Knoten nach dem Namen
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Der Name des Knotens |
+| name | string | Der Name des Knotens |
 
 **Returns**
 
@@ -130,13 +130,13 @@ Findet die XML-Knoten nach dem Namen
  get_node_by_name(name) 
 ```
 
-Liest den Knoten nach Namen aus. Bitte beachten Sie, dass diese Methode den zuerst gefundenen Node zurückgibt.<br/>            Es spielt keine Rolle, auf welcher Ebene er gefunden wird.
+Liest den Knoten nach Namen. Bitte beachten Sie, dass diese Methode den zuerst gefundenen Node zurückgibt.<br/>            Es spielt keine Rolle, auf welcher Ebene er gefunden wird
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Der Name des Knotens, den Sie finden möchten. |
+| name | string | Der Name des Knotens, den Sie finden möchten. |
 
 **Returns**
 
@@ -168,7 +168,7 @@ Liest den Inhalt des Knotens.
  get_nodes_by_name(names) 
 ```
 
-Liest alle Knoten mit dem angegebenen Namen aus. <br/>            Es spielt keine Rolle, auf welcher Ebene sie gefunden werden.
+Liest alle Knoten mit dem angegebenen Namen. <br/>            Es spielt keine Rolle, auf welcher Ebene sie gefunden werden
 
 **Parameters:**
 

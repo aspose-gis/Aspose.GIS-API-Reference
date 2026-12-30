@@ -23,13 +23,13 @@ url: /de/python-net/aspose.gis.painting/painterpen/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
-| Farbe | System.Drawing.Color | r |  |
+| color | System.Drawing.Color | r |  |
 | dash_offset | double | r |  |
 | dash_pattern | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) | r |    |
 | no_pen [static] | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r |    |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) | r |    |
-| width | double | r |  |
+| Breite | double | r |  |
 
 
 ### Constructor: PainterPen() {#PainterPen__1}
@@ -54,8 +54,8 @@ Initialisiert eine neue Instanz der PainterPen Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Farbe | System.Drawing.Color |  |
-| width | double |  |
+| color | System.Drawing.Color |  |
+| Breite | double |  |
 | style | [PenStyle](/psd/python-net/aspose.gis.painting/penstyle) |  |
 | line_join | [PenLineJoin](/psd/python-net/aspose.gis.painting/penlinejoin) |  |
 

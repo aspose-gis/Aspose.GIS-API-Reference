@@ -22,7 +22,7 @@ url: /de/python-net/aspose.gis.common/size/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Höhe | double | r |  |
-| width | double | r |  |
+| Breite | double | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -51,7 +51,7 @@ Initialisiert eine neue Instanz der Size-Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| width | double |  |
+| Breite | double |  |
 | Höhe | double |  |
 
 ### Method: to_coordinate() {#to_coordinate__1}

@@ -16,14 +16,14 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| SCHLIESSEN |  |
-| KOMMA |  |
+| CLOSE |  |
+| COMMA |  |
 | DATE_TIME |  |
 | EOF |  |
 | EQUALS |  |
 | UNGÜLTIG |  |
-| SCHLÜSSELWORT |  |
+| KEYWORD |  |
 | NUMMER |  |
-| ÖFFNEN |  |
+| OPEN |  |
 | SEMI_COLON |  |
 | STRING |  |

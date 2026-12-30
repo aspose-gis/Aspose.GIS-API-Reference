@@ -1,5 +1,5 @@
 ---
-title: "Rectangle Klasse"
+title: "Rectangle-Klasse"
 type: docs
 weight: 810
 url: /de/python-net/aspose.gis.common/rectangle/
@@ -30,7 +30,7 @@ url: /de/python-net/aspose.gis.common/rectangle/
 | size | [Size](/psd/python-net/aspose.gis.common/size) | r |    |
 | top_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | top_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| width | double | r |  |
+| Breite | double | r |  |
 | x | double | r |  |
 | y | double | r |  |
 
@@ -75,6 +75,6 @@ Initialisiert eine neue Instanz der Rectangle-Klasse
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| width | double |  |
+| Breite | double |  |
 | Höhe | double |  |
 

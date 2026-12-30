@@ -22,10 +22,10 @@ url: /de/python-net/aspose.gis.rendering/map/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Hintergrundfarbe der Karte. Standard ist . |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | r/w | Gibt die Grenzen der zu rendernden Karte an.<br/>            Wenn auf <see langword="null" /> gesetzt, wird der Umfang während des Renderns berechnet, um alle Geometrien in allen Ebenen einzuschließen. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | r/w | Gibt die Grenzen der zu rendernden Karte an.<br/>            Wenn auf <see langword=\"null\" /> gesetzt, wird der Umfang während des Renderns berechnet, um alle Geometrien in allen Ebenen einzuschließen. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Visuelle Höhe der Karte. |
 | padding | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Abstand an, der zum Umfang hinzugefügt werden soll. |
-| resolution | double | r/w | Auflösung, die zum Rendern dieser Karte und zum Konvertieren zwischen [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) verwendet wird. Standard ist 96. |
+| resolution | double | r/w | Auflösung, die zum Rendern dieser Karte und zum Konvertieren zwischen [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) verwendet wird. Standardwert ist 96. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/) der Karte. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Visuelle Breite der Karte. |
 ## **Methods**
@@ -34,8 +34,8 @@ url: /de/python-net/aspose.gis.rendering/map/
 | [add(features_sequence)](#add_features_sequence_1) | Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
 | [add(features_sequence, symbolizer)](#add_features_sequence_symbolizer_2) | Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
 | [add(features_sequence, symbolizer, labeling)](#add_features_sequence_symbolizer_labeling_3) | Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
-| [add(layer, colorizer, keep_open)](#add_layer_colorizer_keep_open_4) | Erstellt ein [RasterMapLayer](/psd/python-net/aspose.gis.rendering/rastermaplayer/) mit Standard‑Colorizer und fügt es der Karte hinzu. |
-| [add(layer, keep_open)](#add_layer_keep_open_5) | Erstellt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) mit Standard‑Symbolizer und fügt es der Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
+| [add(layer, colorizer, keep_open)](#add_layer_colorizer_keep_open_4) | Erstellt ein [RasterMapLayer](/psd/python-net/aspose.gis.rendering/rastermaplayer/) mit dem Standard-Colorizer und fügt es der Karte hinzu. |
+| [add(layer, keep_open)](#add_layer_keep_open_5) | Erstellt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) mit dem Standard-Symbolizer und fügt es der Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
 | [add(layer, symbolizer, keep_open)](#add_layer_symbolizer_keep_open_6) | Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
 | [add(layer, symbolizer, labeling, default_reference_system, keep_open)](#add_layer_symbolizer_labeling_default_reference_system_keep_open_7) | Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
 | [add(layer, symbolizer, labeling, keep_open)](#add_layer_symbolizer_labeling_keep_open_8) | Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert. |
@@ -98,7 +98,7 @@ Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vec
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Eine Feature‑Sequenz, die durch [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) dargestellt wird. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword=\"null\" />, wird der Standardsymbolisierer verwendet. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword="null" />, wird der Standardsymbolisierer verwendet. |
 
 ### Method: add(features_sequence, symbolizer, labeling) {#add_features_sequence_symbolizer_labeling_3}
 
@@ -114,8 +114,8 @@ Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vec
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Eine Feature‑Sequenz, die durch [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) dargestellt wird. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Beschriftung, die zum Beschriften von Features in der Ebene verwendet wird. Wenn <see langword=\"null\" />, wird [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolizer, der zum Rendern verwendet wird. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Beschriftung, die zum Beschriften von Features in der Ebene verwendet wird. Wenn <see langword="null" />, wird [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
 
 ### Method: add(layer, colorizer, keep_open) {#add_layer_colorizer_keep_open_4}
 
@@ -124,15 +124,15 @@ Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vec
  add(layer, colorizer, keep_open) 
 ```
 
-Erstellt ein [RasterMapLayer](/psd/python-net/aspose.gis.rendering/rastermaplayer/) mit Standard‑Colorizer und fügt es der Karte hinzu.
+Erstellt ein [RasterMapLayer](/psd/python-net/aspose.gis.rendering/rastermaplayer/) mit dem Standard-Colorizer und fügt es der Karte hinzu.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Eine Vektorebene, die durch [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) dargestellt wird. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Ein Colorizer zur Verwendung beim Rendern. Wenn <see langword=\"null\" />, wird der Standard‑Colorizer verwendet. |
-| keep_open | bool | <see langword=\"true\" /> um die Rasterebene nach dem Entsorgen des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen;<br/>            <see langword=\"false\" /> um die Ebene zu entsorgen. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Ein Colorizer, der zum Rendern verwendet wird. Wenn <see langword="null" />, wird der Standard‑Colorizer verwendet. |
+| keep_open | bool | <see langword="true" /> um die Rasterebene nach dem Freigeben des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen;<br/>            <see langword="false" /> um die Ebene freizugeben. |
 
 ### Method: add(layer, keep_open) {#add_layer_keep_open_5}
 
@@ -141,14 +141,14 @@ Erstellt ein [RasterMapLayer](/psd/python-net/aspose.gis.rendering/rastermaplaye
  add(layer, keep_open) 
 ```
 
-Erstellt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) mit Standard‑Symbolizer und fügt es der Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
+Erstellt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) mit dem Standard-Symbolizer und fügt es der Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine Vektorebene, die durch [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) dargestellt wird. |
-| keep_open | bool | <see langword=\"true\" /> um die Vektorebene nach dem Entsorgen des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen;<br/>            <see langword=\"false\" /> um die Ebene zu entsorgen. |
+| keep_open | bool | <see langword="true" /> um die Vektorebene nach dem Freigeben des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen;<br/>            <see langword="false" /> um die Ebene freizugeben. |
 
 ### Method: add(layer, symbolizer, keep_open) {#add_layer_symbolizer_keep_open_6}
 
@@ -164,8 +164,8 @@ Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vec
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine Vektorebene, die durch [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) dargestellt wird. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword=\"null\" />, wird der Standardsymbolisierer verwendet. |
-| keep_open | bool | <see langword=\"true\" /> um die Vektorebene nach dem Entsorgen des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen;<br/>            <see langword=\"false\" /> um die Ebene zu entsorgen. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword="null" />, wird der Standardsymbolisierer verwendet. |
+| keep_open | bool | <see langword="true" /> um die Vektorebene nach dem Freigeben des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen;<br/>            <see langword="false" /> um die Ebene freizugeben. |
 
 ### Method: add(layer, symbolizer, labeling, default_reference_system, keep_open) {#add_layer_symbolizer_labeling_default_reference_system_keep_open_7}
 
@@ -181,10 +181,10 @@ Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vec
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine Vektorebene, die durch [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) dargestellt wird. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword=\"null\" />, wird der Standardsymbolisierer verwendet. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Beschriftung, die zum Beschriften von Features in der Ebene verwendet wird. Wenn <see langword=\"null\" />, wird das Standard‑[NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Gibt einen Wert für eine Quell‑räumliche Referenz (Ebene\\Sequenz) an, falls diese fehlt. Standard‑null wird verwendet. |
-| keep_open | bool | <see langword=\"true\" /> um die Ebene nach dem Entsorgen des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen; andernfalls <see langword=\"false\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword="null" />, wird der Standardsymbolisierer verwendet. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Beschriftung, die zum Beschriften von Features in der Ebene verwendet wird. Wenn <see langword="null" />, wird das Standard‑[NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Gibt einen Wert für eine Quell‑räumliche Referenz (layer\sequence) an, falls diese fehlt. Standardmäßig wird null verwendet. |
+| keep_open | bool | <see langword="true" /> um die Ebene nach dem Freigeben des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen; andernfalls <see langword="false" />. |
 
 ### Method: add(layer, symbolizer, labeling, keep_open) {#add_layer_symbolizer_labeling_keep_open_8}
 
@@ -200,9 +200,9 @@ Erstellt und fügt ein [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vec
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine Vektorebene, die durch [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) dargestellt wird. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword=\"null\" />, wird der Standardsymbolisierer verwendet. |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Beschriftung, die zum Beschriften von Features in der Ebene verwendet wird. Wenn <see langword=\"null\" />, wird das Standard‑[NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
-| keep_open | bool | <see langword=\"true\" /> um die Ebene nach dem Entsorgen des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen; andernfalls <see langword=\"false\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Ein Symbolisierer zur Verwendung beim Rendern. Wenn <see langword="null" />, wird der Standardsymbolisierer verwendet. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | Beschriftung, die zum Beschriften von Features in der Ebene verwendet wird. Wenn <see langword="null" />, wird das Standard‑[NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
+| keep_open | bool | <see langword="true" /> um die Ebene nach dem Freigeben des [Map](/psd/python-net/aspose.gis.rendering/map/)‑Objekts offen zu lassen; andernfalls <see langword="false" />. |
 
 ### Method: add(map_layer) {#add_map_layer_9}
 

@@ -18,8 +18,8 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | Initialisiert eine neue Instanz der MidReader Klasse |
-| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | Initialisiert eine neue Instanz der MidReader Klasse |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_1) | Initialisiert eine neue Instanz der MidReader-Klasse |
+| [MidReader(path, separator, encoding)](#MidReader_path_separator_encoding_2) | Initialisiert eine neue Instanz der MidReader-Klasse |
 
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_1}
@@ -29,15 +29,15 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/midreade
  MidReader(path, separator, encoding) 
 ```
 
-Initialisiert eine neue Instanz der MidReader Klasse
+Initialisiert eine neue Instanz der MidReader-Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 | separator | char |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_2}
 
@@ -46,7 +46,7 @@ Initialisiert eine neue Instanz der MidReader Klasse
  MidReader(path, separator, encoding) 
 ```
 
-Initialisiert eine neue Instanz der MidReader Klasse
+Initialisiert eine neue Instanz der MidReader-Klasse
 
 **Parameters:**
 
@@ -54,5 +54,5 @@ Initialisiert eine neue Instanz der MidReader Klasse
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | separator | char |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 

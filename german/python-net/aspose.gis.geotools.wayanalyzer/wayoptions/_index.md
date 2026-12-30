@@ -16,13 +16,13 @@ url: /de/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [WayOptions(scale)](#WayOptions_scale_1) | Instanz mit Standardoptionen erstellen. |
+| [WayOptions(scale)](#WayOptions_scale_1) | Erstelle eine Instanz mit Standardoptionen. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Zielpunkt des Weges |
 | is_move_only_road | bool | r/w | Finde den Weg nur über die Straße |
-| is_scale_fixed | bool | r | Ist die Skala konstant |
+| is_scale_fixed | bool | r | Ist die Skalierung konstant |
 | Radius | double | r/w | Radius für die Suche |
 | scale | int | r/w | Maßstab der Karte |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | r/w | Startpunkt des Weges |
@@ -39,13 +39,13 @@ url: /de/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/
  WayOptions(scale) 
 ```
 
-Instanz mit Standardoptionen erstellen.
+Erstelle eine Instanz mit Standardoptionen.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| scale | int | die Skalakonstante |
+| scale | int | die Skalierungskonstante |
 
 ### Method: clone() {#clone__1}
 
@@ -60,6 +60,6 @@ Objekt zueinander klonen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Klone das Objekt zu einem anderen [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions) | Objekt zu einem anderen klonen [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/). |
 
 

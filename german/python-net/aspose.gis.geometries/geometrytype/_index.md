@@ -19,10 +19,10 @@ Der Typ einer Geometrie in einer Ebene.
 | CIRCULAR_STRING | Die Geometrie ist ein [ICircularString](/psd/python-net/aspose.gis.geometries/icircularstring/). |
 | COMPOUND_CURVE | Die Geometrie ist ein [ICompoundCurve](/psd/python-net/aspose.gis.geometries/icompoundcurve/). |
 | CURVE_POLYGON | Die Geometrie ist ein [ICurvePolygon](/psd/python-net/aspose.gis.geometries/icurvepolygon/). |
-| GEOMETRY_COLLECTION | Die Geometrie ist ein [IGeometryCollection](/psd/python-net/aspose.gis.geometries/igeometrycollection/). |
+| GEOMETRY_COLLECTION | Die Geometrie ist eine [IGeometryCollection](/psd/python-net/aspose.gis.geometries/igeometrycollection/). |
 | LINEAR_RING | Die Geometrie ist ein [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/). |
 | LINE_STRING | Die Geometrie ist ein [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/). |
-| MIXED | Der Geometrietyp ist gemischt. |
+| GEMISCHT | Der Geometrietyp ist gemischt. |
 | MULTI_CURVE | Die Geometrie ist ein [IMultiCurve](/psd/python-net/aspose.gis.geometries/imulticurve/). |
 | MULTI_LINE_STRING | Die Geometrie ist ein [IMultiLineString](/psd/python-net/aspose.gis.geometries/imultilinestring/). |
 | MULTI_POINT | Die Geometrie ist ein [IMultiPoint](/psd/python-net/aspose.gis.geometries/imultipoint/). |

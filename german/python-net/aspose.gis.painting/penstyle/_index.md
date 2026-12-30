@@ -21,5 +21,5 @@ url: /de/python-net/aspose.gis.painting/penstyle/
 | DASH_DOT |  |
 | DASH_DOT_DOT |  |
 | DOT |  |
-| KEINE |  |
+| NONE |  |
 | SOLID |  |

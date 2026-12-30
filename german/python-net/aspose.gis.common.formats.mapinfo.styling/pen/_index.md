@@ -1,5 +1,5 @@
 ---
-title: "Stiftklasse"
+title: "Pen-Klasse"
 type: docs
 weight: 30
 url: /de/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -16,14 +16,14 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Pen()](#Pen__1) | Initialisiert eine neue Instanz der Stiftklasse |
-| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Initialisiert eine neue Instanz der Stiftklasse |
+| [Pen()](#Pen__1) | Initialisiert eine neue Instanz der Pen-Klasse |
+| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Initialisiert eine neue Instanz der Pen-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
 | Muster | int | r |  |
-| width | int | r |  |
+| Breite | int | r |  |
 
 
 ### Constructor: Pen() {#Pen__1}
@@ -33,7 +33,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen() 
 ```
 
-Initialisiert eine neue Instanz der Stiftklasse
+Initialisiert eine neue Instanz der Pen-Klasse
 
 ### Constructor: Pen(width, pattern, color) {#Pen_width_pattern_color_2}
 
@@ -42,13 +42,13 @@ Initialisiert eine neue Instanz der Stiftklasse
  Pen(width, pattern, color) 
 ```
 
-Initialisiert eine neue Instanz der Stiftklasse
+Initialisiert eine neue Instanz der Pen-Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| width | int |  |
+| Breite | int |  |
 | Muster | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
 

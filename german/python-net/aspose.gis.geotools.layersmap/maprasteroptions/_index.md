@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MapRasterOptions()](#MapRasterOptions__1) | Initialisiert eine neue Instanz der MapRasterOptions-Klasse |
+| [MapRasterOptions()](#MapRasterOptions__1) | Initialisiert eine neue Instanz der MapRasterOptions Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /de/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
  MapRasterOptions() 
 ```
 
-Initialisiert eine neue Instanz der MapRasterOptions-Klasse
+Initialisiert eine neue Instanz der MapRasterOptions Klasse
 

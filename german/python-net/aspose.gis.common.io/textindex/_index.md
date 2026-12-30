@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.common.io/textindex/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | end_of_stream | bool | r |  |
-| Position | long | r/w |  |
+| position | long | r/w |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |

@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.painting/placedcharacter/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [PlacedCharacter()](#PlacedCharacter__1) | Initialisiert eine neue Instanz der PlacedCharacter Klasse |
+| [PlacedCharacter()](#PlacedCharacter__1) | Initialisiert eine neue Instanz der PlacedCharacter class |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
-| rotieren | double | r/w |  |
+| rotate | double | r/w |  |
 | Symbol | char | r/w |  |
 
 
@@ -32,5 +32,5 @@ url: /de/python-net/aspose.gis.painting/placedcharacter/
  PlacedCharacter() 
 ```
 
-Initialisiert eine neue Instanz der PlacedCharacter Klasse
+Initialisiert eine neue Instanz der PlacedCharacter class
 

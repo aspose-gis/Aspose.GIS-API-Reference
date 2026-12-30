@@ -57,7 +57,7 @@ Konfiguration der Datenquelle für benutzerdefinierte Datenbankabfragen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| query | string | Abfrage‑String. |
+| query | string | Abfragezeichenfolge. |
 
 **Returns**
 

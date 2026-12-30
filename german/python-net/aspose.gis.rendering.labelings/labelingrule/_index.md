@@ -1,5 +1,5 @@
 ---
-title: "LabelingRule Klasse"
+title: "LabelingRule‑Klasse"
 type: docs
 weight: 30
 url: /de/python-net/aspose.gis.rendering.labelings/labelingrule/
@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.rendering.labelings/labelingrule/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| is_else_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel eine \"else-rule\" ist. |
-| is_filter_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel eine \"filter-rule\" ist. |
+| is_else_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel "else-rule" ist. |
+| is_filter_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel "filter-rule" ist. |
 | labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | r | Beschriftung, die auf das Feature angewendet wird. |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -38,7 +38,7 @@ Erstellt eine neue Regel, die eine Beschriftung auf das Feature anwendet, wenn e
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | Beschriftung, die angewendet werden soll. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | Zu anzuwendende Beschriftung. |
 
 **Returns**
 

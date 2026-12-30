@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [add_attribute(name, type)](#add_attribute_name_type_1) | Konfiguriert den Namen des Feldes, das Informationen für das Feature‑Attribut enthält. |
+| [add_attribute(name, type)](#add_attribute_name_type_1) | Konfiguriert den Namen des Feldes, das Informationen für das Feature-Attribut enthält. |
 | [as_trackable_for_changes(table_name, identity_attribute, overwrite_same_key, db_func)](#as_trackable_for_changes_table_name_identity_attribute_overwrite_same_key_db_func_2) | Konfigurieren Sie die resultierende Ebene, um Änderungen zu verfolgen, und erstellen Sie eine Datenquelle, um die vorgenommenen Änderungen zu synchronisieren. |
-| [build()](#build__3) | Die Methode ruft eine Implementierung von [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) ab |
+| [build()](#build__3) | Die Methode ruft eine Implementierung von [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) ab. |
 | [geometry_field(name)](#geometry_field_name_4) | Konfiguriert den Namen des Feldes, aus dem die Geometrie extrahiert wird. |
-| [srid_field(name)](#srid_field_name_5) | Konfiguration des Namens des Abfragefeldes, das die Kennung des räumlichen Referenzsystems (srid) enthält. |
-| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Ermöglicht die Konfiguration der Datenquelle zur Verwendung von Drittanbieter-Daten für räumliche Referenzsysteme, wobei die vorinstallierten Daten in der Aspose.GIS-Bibliothek umgangen werden. |
+| [srid_field(name)](#srid_field_name_5) | Konfigurieren des Namens des Abfragefelds, das die Kennung des räumlichen Referenzsystems (srid) enthält. |
+| [use_external_srs_from_query(srs_query)](#use_external_srs_from_query_srs_query_6) | Ermöglicht es Ihnen, die Datenquelle so zu konfigurieren, dass Drittanbieter-Daten des räumlichen Referenzsystems verwendet werden, wobei die vorinstallierten Daten in der Aspose.GIS-Bibliothek umgangen werden. |
 
 
 ### Method: add_attribute(name, type) {#add_attribute_name_type_1}
@@ -31,13 +31,13 @@ url: /de/python-net/aspose.gis.formats.database/databasequerydatasourcebuilder/
  add_attribute(name, type) 
 ```
 
-Konfiguriert den Namen des Feldes, das Informationen für das Feature‑Attribut enthält.
+Konfiguriert den Namen des Feldes, das Informationen für das Feature-Attribut enthält.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Abfragefeldes für das Attribut. |
+| name | string | Name des Abfragefelds für das Attribut. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Datentyp, in den Daten aus der Datenbank konvertiert werden sollen. |
 
 **Returns**
@@ -63,7 +63,7 @@ Konfigurieren Sie die resultierende Ebene, um Änderungen zu verfolgen, und erst
 | table_name | string | Der Name der Tabelle, in der die Änderungen vorgenommen werden. |
 | identity_attribute | string | Ein Attribut eines Features, das als eindeutige Identifizierung des Features behandelt wird. |
 | overwrite_same_key | bool | Wenn dieses Flag auf true gesetzt ist, werden neu hinzugefügte Features mit einer eindeutigen Kennung, die bereits in der Ebene vorhanden ist, überschrieben, und die Daten werden als aktualisiert gelesen, wenn Unterschiede gefunden werden. |
-| db_func | string | Funktion, die in der SQL-Abfrage bereitgestellt wird, um Binärdaten in die geografische Datenrepräsentation der aktuellen Datenbank zu transformieren. |
+| db_func | string | Funktion, die in der SQL‑Abfrage bereitgestellt wird, um Binärdaten in die geografische Datenrepräsentation der aktuellen Datenbank zu transformieren. |
 
 **Returns**
 
@@ -79,13 +79,13 @@ Konfigurieren Sie die resultierende Ebene, um Änderungen zu verfolgen, und erst
  build() 
 ```
 
-Die Methode ruft eine Implementierung von [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) ab
+Die Methode ruft eine Implementierung von [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) ab.
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | Implementierung von [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
+| [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource) | Implementierung des [IDatabaseDataSource](/psd/python-net/aspose.gis.formats.database/idatabasedatasource/) |
 
 
 ### Method: geometry_field(name) {#geometry_field_name_4}
@@ -101,7 +101,7 @@ Konfiguriert den Namen des Feldes, aus dem die Geometrie extrahiert wird.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Geometriefelds. |
+| name | string | Name des Geometriefeldes. |
 
 **Returns**
 
@@ -117,13 +117,13 @@ Konfiguriert den Namen des Feldes, aus dem die Geometrie extrahiert wird.
  srid_field(name) 
 ```
 
-Konfiguration des Namens des Abfragefeldes, das die Kennung des räumlichen Referenzsystems (srid) enthält.
+Konfigurieren des Namens des Abfragefelds, das die Kennung des räumlichen Referenzsystems (srid) enthält.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Abfragefeldes, das die Kennung des räumlichen Referenzsystems enthält. |
+| name | string | Name des Abfragefelds, das die Kennung des räumlichen Referenzsystems enthält. |
 
 **Returns**
 
@@ -139,7 +139,7 @@ Konfiguration des Namens des Abfragefeldes, das die Kennung des räumlichen Refe
  use_external_srs_from_query(srs_query) 
 ```
 
-Ermöglicht die Konfiguration der Datenquelle zur Verwendung von Drittanbieter-Daten für räumliche Referenzsysteme, wobei die vorinstallierten Daten in der Aspose.GIS-Bibliothek umgangen werden.
+Ermöglicht es Ihnen, die Datenquelle so zu konfigurieren, dass Drittanbieter-Daten des räumlichen Referenzsystems verwendet werden, wobei die vorinstallierten Daten in der Aspose.GIS-Bibliothek umgangen werden.
 
 **Parameters:**
 

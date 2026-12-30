@@ -23,11 +23,11 @@ url: /de/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Gibt an, welche Seite einer Beschriftung horizontal mit dem Punktort ausgerichtet wird. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den horizontalen Versatz vom Punktort zum Ankerpunkt der Beschriftung an. |
-| Drehung | double | r/w | Gibt die Drehung der Beschriftung in Grad an. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Gibt an, welche Seite einer Beschriftung vertikal mit dem Punktort ausgerichtet wird. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den vertikalen Versatz vom Punktort zum Ankerpunkt der Beschriftung an. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | Gibt an, welche Seite einer Beschriftung horizontal mit dem Punktstandort ausgerichtet wird. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den horizontalen Versatz vom Punktstandort zum Ankerpunkt der Beschriftung an. |
+| Rotation | double | r/w | Gibt die Drehung der Beschriftung in Grad an. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | Gibt an, welche Seite einer Beschriftung vertikal mit dem Punktstandort ausgerichtet wird. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den vertikalen Versatz vom Punktstandort zum Ankerpunkt der Beschriftung an. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -56,7 +56,7 @@ Erstellt eine neue Instanz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| other | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement) | Das andere [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/) zum Kopieren von Daten. |
+| other | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement) | Das andere [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/), von dem Daten kopiert werden sollen. |
 
 ### Method: clone() {#clone__1}
 

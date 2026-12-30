@@ -16,16 +16,16 @@ url: /de/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Erstelle eine Instanz mit Standard-Initialisierungsfeldern. |
-| [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Kopie der Instanz [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder. |
+| [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Erstellen Sie eine Kopie der Instanz [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| distance | double | r/w | Parameter zur Prüfung, ob ein Punkt in der Nähe eines Liniensegments liegt. Standardwert ist 0. |
+| Abstand | double | r/w | Parameter zur Prüfung, ob ein Punkt in der Nähe eines Liniensegments liegt. Standardwert ist 0. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [clone()](#clone__1) | Kopie des Objekts erstellen. |
+| [clone()](#clone__1) | Kopiere das Objekt. |
 
 
 ### Constructor: SimplifySegmentsOptions() {#SimplifySegmentsOptions__1}
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-Erstelle eine Instanz mit Standard-Initialisierungsfeldern.
+Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 
@@ -44,7 +44,7 @@ Erstelle eine Instanz mit Standard-Initialisierungsfeldern.
  SimplifySegmentsOptions(source) 
 ```
 
-Kopie der Instanz [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/).
+Erstellen Sie eine Kopie der Instanz [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/).
 
 **Parameters:**
 
@@ -59,12 +59,12 @@ Kopie der Instanz [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/
  clone() 
 ```
 
-Kopie des Objekts erstellen.
+Kopiere das Objekt.
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Die Optionskopie. |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions) | Der Klon der Optionen. |
 
 

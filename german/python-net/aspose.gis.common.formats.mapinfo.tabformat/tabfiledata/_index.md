@@ -17,7 +17,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
-| Felder | System.Collections.Generic.IReadOnlyList<Column> | r |  |
+| fields | System.Collections.Generic.IReadOnlyList<Column> | r |  |
 | table_encoding | System.Text.Encoding | r |  |
 | table_type | string | r |  |
 ## **Methods**

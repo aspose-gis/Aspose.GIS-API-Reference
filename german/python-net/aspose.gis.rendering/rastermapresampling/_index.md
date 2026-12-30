@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.rendering/rastermapresampling/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [RasterMapResampling()](#RasterMapResampling__1) | Initialisiert eine neue Instanz der RasterMapResampling Klasse |
+| [RasterMapResampling()](#RasterMapResampling__1) | Initialisiert eine neue Instanz der RasterMapResampling-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Höhe | int | r/w | Gibt die Rasterhöhe auf einer Karte in Pixeln und Spalten an.<br/>            Wenn der Wert auf 0 gesetzt wird, wird die Höhe automatisch berechnet. Der Standardwert ist \"0\". |
-| width | int | r/w | Gibt die Rasterbreite auf einer Karte in Pixeln und Spalten an.<br/>            Wenn der Wert auf 0 gesetzt wird, wird die Breite automatisch berechnet. Der Standardwert ist \"0\". |
+| Höhe | int | r/w | Gibt die Rasterhöhe auf einer Karte in Pixeln und Spalten an.<br/>            Wenn der Wert auf 0 gesetzt ist, wird die Höhe automatisch berechnet. Der Standardwert ist "0". |
+| Breite | int | r/w | Gibt die Rasterbreite auf einer Karte in Pixeln und Spalten an.<br/>            Wenn der Wert auf 0 gesetzt ist, wird die Breite automatisch berechnet. Der Standardwert ist "0". |
 
 
 ### Constructor: RasterMapResampling() {#RasterMapResampling__1}
@@ -31,5 +31,5 @@ url: /de/python-net/aspose.gis.rendering/rastermapresampling/
  RasterMapResampling() 
 ```
 
-Initialisiert eine neue Instanz der RasterMapResampling Klasse
+Initialisiert eine neue Instanz der RasterMapResampling-Klasse
 

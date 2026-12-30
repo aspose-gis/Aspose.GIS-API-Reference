@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis/precisionmodel/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Gibt ein exaktes Präzisionsmodell zurück.<br/>            Laut exaktem Präzisionsmodell sind alle Ziffern eines double‑Werts signifikant. |
+| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Gibt ein exaktes Präzisionsmodell zurück.<br/>            Laut exaktem Präzisionsmodell sind alle Ziffern eines Double-Werts signifikant. |
 | is_exact | bool | r | Ermittelt einen Wert, der angibt, ob dieses Präzisionsmodell exakt ist. |
 | is_rounding | bool | r | Ermittelt einen Wert, der angibt, ob dieses Präzisionsmodell rundet. |
 | significant_digits | int | r | Ermittelt die Anzahl signifikanter Stellen in einem Präzisionsmodell, wenn es rundet. |

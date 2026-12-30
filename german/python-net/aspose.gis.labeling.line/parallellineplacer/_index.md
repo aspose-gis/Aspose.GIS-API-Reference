@@ -39,5 +39,5 @@ Initialisiert eine neue Instanz der ParallelLinePlacer Klasse
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | context | [LinePlacerContext](/psd/python-net/aspose.gis.labeling.line/lineplacercontext) |  |
-| is_parallel | bool |  |
+| ist_parallel | bool |  |
 

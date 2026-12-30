@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphical
 | GRAPHICAL_COLLECTION |  |
 | LINE |  |
 | MULTI_POINT |  |
-| KEINE |  |
+| NONE |  |
 | POINT |  |
 | POLYLINE |  |
 | RECTANGLE |  |

@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 | is_minor | bool | r/w |  |
 | is_point | bool | r/w |  |
 | minor_major_ratio | double | r/w |  |
-| Drehung | double | r/w |  |
+| Rotation | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
 | semi_major_radius | double | r/w |  |
 | start_point_index | int | r/w |  |

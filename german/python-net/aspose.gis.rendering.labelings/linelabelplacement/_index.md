@@ -23,8 +23,8 @@ url: /de/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Gibt an, wie die Beschriftung mit dem linearen Pfad ausgerichtet wird. Standard ist [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
-| max_angle_delta | double | r/w | Wird es zusammen mit [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) verwendet, legt es den maximalen Winkel in Grad zwischen zwei<br/>            aufeinanderfolgenden Zeichen in einer gekrümmten Beschriftung fest. Standard ist 25. |
+| alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Gibt an, wie die Beschriftung mit dem linearen Pfad ausgerichtet ist. Standard ist [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
+| max_angle_delta | double | r/w | Wenn sie zusammen mit [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) verwendet wird, legt sie den maximalen Winkel in Grad zwischen zwei<br/>            aufeinanderfolgenden Zeichen in einer gekrümmten Beschriftung fest. Standard ist 25. |
 | offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Der Versatz vom linearen Pfad.<br/>            Positive Werte verschieben nach links von der Linie, negative nach rechts. Standard ist 0. |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -54,7 +54,7 @@ Erstellt eine neue Instanz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| other | [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement) | Das andere [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement/) zum Kopieren von Daten. |
+| other | [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement) | Die andere [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement/) zum Kopieren von Daten. |
 
 ### Method: clone() {#clone__1}
 

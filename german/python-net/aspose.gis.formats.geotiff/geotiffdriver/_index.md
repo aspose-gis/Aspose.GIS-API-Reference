@@ -43,7 +43,7 @@ url: /de/python-net/aspose.gis.formats.geotiff/geotiffdriver/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 
 **Returns**
 
@@ -110,7 +110,7 @@ url: /de/python-net/aspose.gis.formats.geotiff/geotiffdriver/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [GeoTiffOptions](/psd/python-net/aspose.gis.formats.geotiff/geotiffoptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -156,7 +156,7 @@ url: /de/python-net/aspose.gis.formats.geotiff/geotiffdriver/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**

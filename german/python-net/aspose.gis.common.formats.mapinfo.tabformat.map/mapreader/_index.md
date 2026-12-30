@@ -40,8 +40,8 @@ Initialisiert eine neue Instanz der MapReader Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
-| Kodierung | System.Text.Encoding |  |
+| Pfad | string |  |
+| encoding | System.Text.Encoding |  |
 
 ### Constructor: MapReader(path, encoding) {#MapReader_path_encoding_2}
 
@@ -57,5 +57,5 @@ Initialisiert eine neue Instanz der MapReader Klasse
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 

@@ -24,7 +24,7 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Der [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) zeichnet nichts und überspringt effektiv das Rendern einer Geometrie, auf die er angewendet wird. |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | Bestimmt die Renderreihenfolge.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendert alle Symbolisierer für das Feature, dann zum nächsten Feature fortfahren. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendert alle Features mit dem Symbolisierer, dann zum nächsten Symbolisierer fortfahren. </li><br/>            </ul> |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | r/w | Bestimmt die Renderreihenfolge.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendere alle Symbolisierer für das Feature, dann fahre mit dem nächsten Feature fort. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendere alle Features mit dem Symbolisierer, dann fahre mit dem nächsten Symbolisierer fort. </li><br/>            </ul> |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -53,7 +53,7 @@ Erstellt eine neue Instanz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | Bestimmt die Renderreihenfolge.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendert das Feature mit allen Symbolisierern und fährt dann mit dem nächsten Feature fort. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendert alle Features mit einem Symbolisierer und fährt dann mit dem Zeichnen der Features zum nächsten Symbolisierer fort. </li><br/>            </ul> |
+| rendering_order | [RenderingOrder](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder) | Bestimmt die Renderreihenfolge.<br/>            <ul><br/>            <li>[RenderingOrder.BY_FEATURES](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendere das Feature mit allen Symbolisierern, dann fahre mit dem nächsten Feature fort. </li><br/>            <li>[RenderingOrder.BY_LAYERS](/psd/python-net/aspose.gis.rendering.symbolizers/renderingorder/) -<br/>            rendere alle Features mit einem Symbolisierer, dann fahre mit dem Zeichnen der Features zum nächsten Symbolisierer fort. </li><br/>            </ul> |
 
 ### Method: add(symbolizer) {#add_symbolizer_1}
 

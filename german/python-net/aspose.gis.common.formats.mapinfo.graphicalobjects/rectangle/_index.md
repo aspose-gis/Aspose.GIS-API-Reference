@@ -1,5 +1,5 @@
 ---
-title: "Rectangle Klasse"
+title: "Rectangle-Klasse"
 type: docs
 weight: 110
 url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle/

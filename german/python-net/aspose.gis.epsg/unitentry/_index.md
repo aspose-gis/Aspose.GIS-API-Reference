@@ -22,7 +22,7 @@ url: /de/python-net/aspose.gis.epsg/unitentry/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Faktor | double | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -51,7 +51,7 @@ Initialisiert eine neue Instanz der UnitEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | Faktor | double |  |
 
 ### Method: create(name, factor)  [static] {#create_name_factor_1}
@@ -67,7 +67,7 @@ Initialisiert eine neue Instanz der UnitEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | Faktor | double |  |
 
 **Returns**

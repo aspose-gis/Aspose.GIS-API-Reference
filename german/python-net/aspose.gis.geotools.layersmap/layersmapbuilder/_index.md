@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [LayersMapBuilder()](#LayersMapBuilder__1) | Initialisiert eine neue Instanz der LayersMapBuilder-Klasse |
+| [LayersMapBuilder()](#LayersMapBuilder__1) | Initialisiert eine neue Instanz der LayersMapBuilder Klasse |
 
 
 ### Constructor: LayersMapBuilder() {#LayersMapBuilder__1}
@@ -26,5 +26,5 @@ url: /de/python-net/aspose.gis.geotools.layersmap/layersmapbuilder/
  LayersMapBuilder() 
 ```
 
-Initialisiert eine neue Instanz der LayersMapBuilder-Klasse
+Initialisiert eine neue Instanz der LayersMapBuilder Klasse
 

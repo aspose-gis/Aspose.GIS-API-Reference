@@ -46,7 +46,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Versatz | long |  |
+| offset | long |  |
 
 **Returns**
 
@@ -68,7 +68,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 

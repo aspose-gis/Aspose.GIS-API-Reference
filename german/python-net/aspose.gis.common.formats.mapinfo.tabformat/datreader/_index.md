@@ -37,8 +37,8 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
-| Kodierung | System.Text.Encoding |  |
+| Pfad | string |  |
+| encoding | System.Text.Encoding |  |
 | Spalten | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
@@ -62,7 +62,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 | Spalten | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
@@ -85,8 +85,8 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
-| Kodierung | System.Text.Encoding |  |
+| Pfad | string |  |
+| encoding | System.Text.Encoding |  |
 | Spalten | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**
@@ -110,7 +110,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 | Spalten | System.Collections.Generic.IReadOnlyList<Column> |  |
 
 **Returns**

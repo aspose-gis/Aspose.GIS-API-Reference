@@ -42,5 +42,5 @@ Initialisiert eine neue Instanz der ProjectionException Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Nachricht | string |  |
+| message | string |  |
 

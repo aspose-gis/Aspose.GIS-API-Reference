@@ -16,11 +16,11 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| SCHLIESSEN |  |
-| KOMMA |  |
+| CLOSE |  |
+| COMMA |  |
 | EOF |  |
-| SCHLÜSSELWORT |  |
-| NEUEZEILE |  |
+| KEYWORD |  |
+| NEWLINE |  |
 | NUMMER |  |
-| ÖFFNEN |  |
+| OPEN |  |
 | STRING |  |

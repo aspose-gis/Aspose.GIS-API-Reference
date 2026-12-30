@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [WktWriterOptions()](#WktWriterOptions__1) | Initialisiert eine neue Instanz der WktWriterOptions-Klasse |
+| [WktWriterOptions()](#WktWriterOptions__1) | Initialisiert eine neue Instanz der WktWriterOptions Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -32,5 +32,5 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
  WktWriterOptions() 
 ```
 
-Initialisiert eine neue Instanz der WktWriterOptions-Klasse
+Initialisiert eine neue Instanz der WktWriterOptions Klasse
 

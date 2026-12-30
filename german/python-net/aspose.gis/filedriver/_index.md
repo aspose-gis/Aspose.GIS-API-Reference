@@ -37,8 +37,8 @@ url: /de/python-net/aspose.gis/filedriver/
 | [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_10) | Erstellt das Layer und öffnet es zum Anhängen. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_11) | Erstellt das Layer und öffnet es zum Anhängen. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_12) | Erstellt das Layer und öffnet es zum Anhängen. |
-| [edit_layer(path, options)](#edit_layer_path_options_13) | Öffnet eine Ebene zum Bearbeiten. |
-| [edit_layer(path, options)](#edit_layer_path_options_14) | Öffnet eine Ebene zum Bearbeiten. |
+| [edit_layer(path, options)](#edit_layer_path_options_13) | Öffnet ein Layer zum Bearbeiten. |
+| [edit_layer(path, options)](#edit_layer_path_options_14) | Öffnet ein Layer zum Bearbeiten. |
 | [open_dataset(path)](#open_dataset_path_15) | Öffnet den Datensatz. |
 | [open_dataset(path)](#open_dataset_path_16) | Öffnet den Datensatz. |
 | [open_dataset(path, options)](#open_dataset_path_options_17) | Öffnet den Datensatz. |
@@ -63,7 +63,7 @@ Erstellt einen Datensatz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 
 **Returns**
 
@@ -107,7 +107,7 @@ Erstellt einen Datensatz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -153,7 +153,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 
 **Returns**
 
@@ -197,7 +197,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -243,7 +243,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem. |
 
@@ -291,7 +291,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem. |
 
 **Returns**
@@ -331,13 +331,13 @@ Erstellt das Layer und öffnet es zum Anhängen.
  edit_layer(path, options) 
 ```
 
-Öffnet eine Ebene zum Bearbeiten.
+Öffnet ein Layer zum Bearbeiten.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -354,7 +354,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
  edit_layer(path, options) 
 ```
 
-Öffnet eine Ebene zum Bearbeiten.
+Öffnet ein Layer zum Bearbeiten.
 
 **Parameters:**
 
@@ -383,7 +383,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 
 **Returns**
 
@@ -427,7 +427,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -473,7 +473,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 
 **Returns**
 
@@ -517,7 +517,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**

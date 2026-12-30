@@ -22,7 +22,7 @@ url: /de/python-net/aspose.gis.epsg/projectedcrsentry/
 | :- | :- | :- | :- |
 | axises_orientation | string | r |  |
 | geographic_crs_code | int | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 | projection_method_code | int | r |  |
 | projection_parameters_value_code | int | r |  |
 | unit_code | int | r |  |
@@ -54,7 +54,7 @@ Initialisiert eine neue Instanz der ProjectedCrsEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | geog_crs_code | int |  |
 | unit_code | int |  |
 | projection_method_code | int |  |

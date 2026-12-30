@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.io/bomstream/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [BomStream(stream)](#BomStream_stream_1) | Initialisiert eine neue Instanz der BomStream Klasse |
+| [BomStream(stream)](#BomStream_stream_1) | Initialisiert eine neue Instanz der BomStream-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -30,7 +30,7 @@ url: /de/python-net/aspose.gis.common.io/bomstream/
  BomStream(stream) 
 ```
 
-Initialisiert eine neue Instanz der BomStream Klasse
+Initialisiert eine neue Instanz der BomStream-Klasse
 
 **Parameters:**
 

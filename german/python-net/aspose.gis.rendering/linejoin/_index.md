@@ -1,5 +1,5 @@
 ---
-title: "LineJoin-Aufzählung"
+title: "LineJoin Aufzählung"
 type: docs
 weight: 450
 url: /de/python-net/aspose.gis.rendering/linejoin/

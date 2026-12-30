@@ -28,14 +28,14 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
 | has_m | bool | r/w |  |
 | has_z | bool | r/w |  |
-| is_nullable | bool | r/w |  |
+| ist_nullable | bool | r/w |  |
 | m_origin | double | r/w |  |
 | m_scale | double | r/w |  |
 | m_tolerance | double | r/w |  |
-| Name | string | r/w |  |
+| name | string | r/w |  |
 | srs_wkt | string | r/w |  |
 | unknown_srs_string [static] | string | r |  |
-| width | uint | r/w |  |
+| Breite | uint | r/w |  |
 | x_origin | double | r/w |  |
 | xy_scale | double | r/w |  |
 | xy_tolerance | double | r/w |  |

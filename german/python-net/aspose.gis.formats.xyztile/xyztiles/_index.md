@@ -41,7 +41,7 @@ Erstelle eine Instanz von [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | Eine Verbindung, die Web‑Optionen enthält. |
+| connection | [XyzConnection](/psd/python-net/aspose.gis.formats.xyztile/xyzconnection) | Eine Verbindung, die Weboptionen enthält. |
 
 ### Method: get_tile(zoom, x, y) {#get_tile_zoom_x_y_1}
 
@@ -56,7 +56,7 @@ Lädt die angegebene Kachel.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| zoom | int | Das Zoom‑Level zum Laden von Kacheln. Das höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
+| zoom | int | Der Zoom‑Level zum Laden von Kacheln. Der höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
 | x | int | Eine x‑Spalte einer Kachel. |
 | y | int | Eine y‑Zeile einer Kachel. |
 
@@ -80,10 +80,10 @@ Lädt die angegebene Kachel.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| zoom | int | Das Zoom‑Level zum Laden von Kacheln. Das höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
+| zoom | int | Der Zoom‑Level zum Laden von Kacheln. Der höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
 | x | int | Eine x‑Spalte einer Kachel. |
 | y | int | Eine y‑Zeile einer Kachel. |
-| tile_size | int | Größe der Kacheln, standardmäßig ist sie 256 (dies ist die Standardgröße für Kacheln). |
+| tile_size | int | Größe der Kacheln, standardmäßig ist sie 256 (dies ist der Standard für Kachelgrößen). |
 
 **Returns**
 
@@ -105,14 +105,14 @@ Lädt Kacheln anhand der räumlichen Begrenzungsbox und des Zoom‑Levels.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| zoom | int | Das Zoom‑Level zum Laden von Kacheln. Das höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Die Begrenzungsbox zum Laden von Kacheln. Die räumliche Referenz Wgs84 wird verwendet, falls sie fehlt. |
+| zoom | int | Der Zoom‑Level zum Laden von Kacheln. Der höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Das Begrenzungs‑Rechteck zum Laden von Kacheln. Die räumliche Referenz Wgs84 wird verwendet, falls sie fehlt. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Die Webkacheln. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Die Web‑Kacheln. |
 
 
 ### Method: get_tiles(zoom, extent, tile_size) {#get_tiles_zoom_extent_tile_size_4}
@@ -128,14 +128,14 @@ Lädt Kacheln anhand der räumlichen Begrenzungsbox und des Zoom‑Levels.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| zoom | int | Das Zoom‑Level zum Laden von Kacheln. Das höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Die Begrenzungsbox zum Laden von Kacheln. Die räumliche Referenz Wgs84 wird verwendet, falls sie fehlt. |
-| tile_size | int | Größe der Kacheln, standardmäßig ist sie 256 (dies ist die Standardgröße für Kacheln). |
+| zoom | int | Der Zoom‑Level zum Laden von Kacheln. Der höchste Zoom‑Level ist 0. Die meisten Kachelanbieter haben etwa 22 maximale Zoom‑Levels. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Das Begrenzungs‑Rechteck zum Laden von Kacheln. Die räumliche Referenz Wgs84 wird verwendet, falls sie fehlt. |
+| tile_size | int | Größe der Kacheln, standardmäßig ist sie 256 (dies ist der Standard für Kachelgrößen). |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Die Webkacheln. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Raster.Web.WebTile> | Die Web‑Kacheln. |
 
 

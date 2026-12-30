@@ -1,5 +1,5 @@
 ---
-title: "MapInfoSizes Klasse"
+title: "Klasse MapInfoSizes"
 type: docs
 weight: 200
 url: /de/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MapInfoSizes()](#MapInfoSizes__1) | Initialisiert eine neue Instanz der MapInfoSizes-Klasse |
+| [MapInfoSizes()](#MapInfoSizes__1) | Initialisiert eine neue Instanz der Klasse MapInfoSizes |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -36,5 +36,5 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
  MapInfoSizes() 
 ```
 
-Initialisiert eine neue Instanz der MapInfoSizes-Klasse
+Initialisiert eine neue Instanz der Klasse MapInfoSizes
 

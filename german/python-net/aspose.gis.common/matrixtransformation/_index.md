@@ -28,7 +28,7 @@ url: /de/python-net/aspose.gis.common/matrixtransformation/
 | m12 | double | r/w |  |
 | m21 | double | r/w |  |
 | m22 | double | r/w |  |
-| Drehung | double | r |  |
+| Rotation | double | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |

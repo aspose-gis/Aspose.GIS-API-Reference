@@ -5,7 +5,7 @@ weight: 4420
 url: /de/python-net/aspose.gis/attributedatatype/
 ---
 
-Der Datentyp eines Feature-Attributs.
+Der Datentyp eines Feature‑Attributs.
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 
@@ -16,12 +16,12 @@ Der Datentyp eines Feature-Attributs.
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| BOOLEAN | Boolean (true/false) Wert. |
+| BOOLEAN | Boolescher (true/false) Wert. |
 | DATE | Datumswert. |
-| DATE_TIME | Datum- und Zeitwert. |
+| DATE_TIME | Datum- und Uhrzeitwert. |
 | DOUBLE | Gleitkommazahl mit doppelter Genauigkeit. |
 | GUID | Ein global eindeutiger Bezeichner (GUID). |
-| INTEGER | 32-bit-Ganzzahl. |
-| LONG | 64-bit-Ganzzahl. |
-| STRING | String-Wert. |
+| INTEGER | 32‑Bit‑Ganzzahl. |
+| LONG | 64‑Bit‑Ganzzahl. |
+| STRING | String‑Wert. |
 | TIME | Zeitwert. |

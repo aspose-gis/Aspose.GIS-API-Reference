@@ -16,6 +16,6 @@ url: /de/python-net/aspose.gis.rendering.labelings/labeling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Liefert eine Instanz von [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Gibt eine Instanz von [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) zurück. |
 
 
