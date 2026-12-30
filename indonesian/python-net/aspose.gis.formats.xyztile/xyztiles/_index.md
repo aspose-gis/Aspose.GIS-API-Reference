@@ -1,5 +1,5 @@
 ---
-title: "Kelas XyzTiles"
+title: "XyzTiles Kelas"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.formats.xyztile/xyztiles/
@@ -56,9 +56,9 @@ Memuat ubin yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Kebanyakan penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
-| x | int | Kolom x dari sebuah ubin. |
-| y | int | Baris y dari sebuah ubin. |
+| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Sebagian besar penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
+| x | int | Sebuah kolom x dari ubin. |
+| y | int | Sebuah baris y dari ubin. |
 
 **Returns**
 
@@ -80,10 +80,10 @@ Memuat ubin yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Kebanyakan penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
-| x | int | Kolom x dari sebuah ubin. |
-| y | int | Baris y dari sebuah ubin. |
-| tile_size | int | Ukuran ubin, secara default adalah 256 (ini standar untuk ukuran ubin) |
+| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Sebagian besar penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
+| x | int | Sebuah kolom x dari ubin. |
+| y | int | Sebuah baris y dari ubin. |
+| tile_size | int | Ukuran ubin, secara default adalah 256 (ini standar untuk ukuran ubin). |
 
 **Returns**
 
@@ -105,8 +105,8 @@ Memuat ubin berdasarkan kotak pembatas spasial dan tingkat zoom.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Kebanyakan penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Kotak pembatas untuk memuat ubin. Referensi spasial Wgs84 akan digunakan jika tidak disertakan. |
+| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Sebagian besar penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Kotak pembatas untuk memuat ubin. Referensi spasial Wgs84 akan digunakan jika tidak disediakan. |
 
 **Returns**
 
@@ -128,9 +128,9 @@ Memuat ubin berdasarkan kotak pembatas spasial dan tingkat zoom.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Kebanyakan penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Kotak pembatas untuk memuat ubin. Referensi spasial Wgs84 akan digunakan jika tidak disertakan. |
-| tile_size | int | Ukuran ubin, secara default adalah 256 (ini standar untuk ukuran ubin) |
+| zoom | int | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Sebagian besar penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Kotak pembatas untuk memuat ubin. Referensi spasial Wgs84 akan digunakan jika tidak disediakan. |
+| tile_size | int | Ukuran ubin, secara default adalah 256 (ini standar untuk ukuran ubin). |
 
 **Returns**
 

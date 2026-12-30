@@ -16,13 +16,13 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/rule/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| is_else_rule | bool | r | Mendapatkan nilai yang menunjukkan apakah aturan ini adalah "else-rule". |
-| is_filter_rule | bool | r | Mendapatkan nilai yang menunjukkan apakah aturan ini adalah "filter-rule". |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Simbolizer yang diterapkan pada fitur. |
+| is_else_rule | bool | r | Mengambil nilai yang menunjukkan apakah aturan ini adalah "else-rule". |
+| is_filter_rule | bool | r | Mengambil nilai yang menunjukkan apakah aturan ini adalah "filter-rule". |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Symbolizer yang akan diterapkan pada fitur. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Membuat aturan baru yang menerapkan simbolizer pada fitur setiap kali tidak cocok dengan aturan filter apa pun. |
+| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Membuat aturan baru yang menerapkan symbolizer pada fitur setiap kali tidak cocok dengan aturan filter apa pun. |
 
 
 ### Method: create_else_rule(symbolizer)  [static] {#create_else_rule_symbolizer_1}
@@ -32,13 +32,13 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/rule/
  create_else_rule(symbolizer) 
 ```
 
-Membuat aturan baru yang menerapkan simbolizer pada fitur setiap kali tidak cocok dengan aturan filter apa pun.
+Membuat aturan baru yang menerapkan symbolizer pada fitur setiap kali tidak cocok dengan aturan filter apa pun.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Simbolizer yang diterapkan. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | Symbolizer yang akan diterapkan. |
 
 **Returns**
 

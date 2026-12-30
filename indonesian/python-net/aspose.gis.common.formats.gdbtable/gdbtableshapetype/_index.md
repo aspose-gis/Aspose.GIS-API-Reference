@@ -1,5 +1,5 @@
 ---
-title: "GdbTableShapeType Enumerasi"
+title: "Enumerasi GdbTableShapeType"
 type: docs
 weight: 200
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype/
 | :- | :- |
 | MULTI_PATCH |  |
 | MULTI_POINT |  |
-| NONE |  |
+| TIDAK ADA |  |
 | POINT |  |
 | POLYGON |  |
 | POLYLINE |  |

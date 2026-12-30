@@ -1,5 +1,5 @@
 ---
-title: "Painter Kelas"
+title: "Kelas Painter"
 type: docs
 weight: 60
 url: /id/python-net/aspose.gis.painting/painter/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.painting/painter/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Painter(engine)](#Painter_engine_1) | Menginisialisasi sebuah instance baru dari kelas Painter |
+| [Painter(engine)](#Painter_engine_1) | Menginisialisasi instance baru dari kelas Painter |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -55,7 +55,7 @@ url: /id/python-net/aspose.gis.painting/painter/
  Painter(engine) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas Painter
+Menginisialisasi instance baru dari kelas Painter
 
 **Parameters:**
 

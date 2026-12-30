@@ -1,5 +1,5 @@
 ---
-title: "Kelas Region"
+title: "Region Kelas"
 type: docs
 weight: 120
 url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/

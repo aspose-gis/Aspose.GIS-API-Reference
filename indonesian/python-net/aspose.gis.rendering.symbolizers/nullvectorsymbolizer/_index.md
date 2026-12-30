@@ -1,5 +1,5 @@
 ---
-title: "NullVectorSymbolizer Kelas"
+title: "Kelas NullVectorSymbolizer"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/

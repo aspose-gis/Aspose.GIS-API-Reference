@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.epsg/verticaldatumentry/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [VerticalDatumEntry()](#VerticalDatumEntry__1) | Menginisialisasi sebuah instance baru dari kelas VerticalDatumEntry |
-| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | Menginisialisasi sebuah instance baru dari kelas VerticalDatumEntry |
+| [VerticalDatumEntry()](#VerticalDatumEntry__1) | Menginisialisasi instance baru dari kelas VerticalDatumEntry |
+| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | Menginisialisasi instance baru dari kelas VerticalDatumEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /id/python-net/aspose.gis.epsg/verticaldatumentry/
  VerticalDatumEntry() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas VerticalDatumEntry
+Menginisialisasi instance baru dari kelas VerticalDatumEntry
 
 ### Constructor: VerticalDatumEntry(name) {#VerticalDatumEntry_name_2}
 
@@ -44,7 +44,7 @@ Menginisialisasi sebuah instance baru dari kelas VerticalDatumEntry
  VerticalDatumEntry(name) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas VerticalDatumEntry
+Menginisialisasi instance baru dari kelas VerticalDatumEntry
 
 **Parameters:**
 

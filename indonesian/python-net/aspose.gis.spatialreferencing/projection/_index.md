@@ -1,5 +1,5 @@
 ---
-title: "Kelas Projection"
+title: "Kelas Proyeksi"
 type: docs
 weight: 170
 url: /id/python-net/aspose.gis.spatialreferencing/projection/
@@ -28,8 +28,8 @@ url: /id/python-net/aspose.gis.spatialreferencing/projection/
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [get_parameter_value(name, type)](#get_parameter_value_name_type_1) | Mendapatkan parameter dengan nama yang ditentukan dari proyeksi ini. |
-| [is_equivalent(other)](#is_equivalent_other_2) | Menentukan apakah dua proyeksi setara. Proyeksi yang setara memetakan (longitude, latitude) ke (x, y) dengan cara yang sama.<br/>             |
-| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Mendapatkan parameter dengan nama yang ditentukan dari proyeksi ini. Jika tidak ada parameter tersebut - mengembalikan <see langword=\"null\" />. |
+| [is_equivalent(other)](#is_equivalent_other_2) | Menentukan apakah dua proyeksi setara. Proyeksi yang setara memetakan (longitude, latitude) ke (x, y) dalam <br/> cara yang sama. |
+| [try_get_parameter_value(name, type)](#try_get_parameter_value_name_type_3) | Mendapatkan parameter dengan nama yang ditentukan dari proyeksi ini. Jika tidak ada parameter tersebut - mengembalikan <see langword="null" />. |
 
 
 ### Method: get_parameter_value(name, type) {#get_parameter_value_name_type_1}

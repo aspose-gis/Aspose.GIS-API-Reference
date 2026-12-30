@@ -11,4 +11,4 @@ url: /id/python-net/aspose.gis.rendering.sld/
 ## **Classes**
 | **Kelas** | **Deskripsi** |
 | :- | :- |
-| [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Opsi untuk impor file Styled Layer Descriptor (Sld). |
+| [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | Opsi untuk mengimpor file Styled Layer Descriptor (Sld). |

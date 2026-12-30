@@ -1,5 +1,5 @@
 ---
-title: "Kelas SystemDrawingTextureBrush"
+title: "SystemDrawingTextureBrush Kelas"
 type: docs
 weight: 200
 url: /id/python-net/aspose.gis.painting/systemdrawingtexturebrush/

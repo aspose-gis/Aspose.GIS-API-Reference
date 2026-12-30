@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Menginisialisasi sebuah instance baru dari kelas XmlReplacedStreamReader |
-| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Menginisialisasi sebuah instance baru dari kelas XmlReplacedStreamReader |
+| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Menginisialisasi instance baru dari kelas XmlReplacedStreamReader |
+| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Menginisialisasi instance baru dari kelas XmlReplacedStreamReader |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /id/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
  XmlReplacedStreamReader(stream) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas XmlReplacedStreamReader
+Menginisialisasi instance baru dari kelas XmlReplacedStreamReader
 
 **Parameters:**
 
@@ -46,7 +46,7 @@ Menginisialisasi sebuah instance baru dari kelas XmlReplacedStreamReader
  XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas XmlReplacedStreamReader
+Menginisialisasi instance baru dari kelas XmlReplacedStreamReader
 
 **Parameters:**
 

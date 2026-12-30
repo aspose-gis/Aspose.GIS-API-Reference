@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Point()](#Point__1) | Menginisialisasi instance baru dari kelas Point |
+| [Point()](#Point__1) | Menginisialisasi sebuah instance baru dari kelas Point |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
  Point() 
 ```
 
-Menginisialisasi instance baru dari kelas Point
+Menginisialisasi sebuah instance baru dari kelas Point
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

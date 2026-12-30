@@ -1,5 +1,5 @@
 ---
-title: "Kelas Color"
+title: "Kelas Warna"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/color/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Color()](#Color__1) | Menginisialisasi instance baru dari kelas Color |
-| [Color(r, g, b)](#Color_r_g_b_2) | Menginisialisasi instance baru dari kelas Color |
+| [Color()](#Color__1) | Menginisialisasi sebuah instance baru dari kelas Color |
+| [Color(r, g, b)](#Color_r_g_b_2) | Menginisialisasi sebuah instance baru dari kelas Color |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color() 
 ```
 
-Menginisialisasi instance baru dari kelas Color
+Menginisialisasi sebuah instance baru dari kelas Color
 
 ### Constructor: Color(r, g, b) {#Color_r_g_b_2}
 
@@ -42,7 +42,7 @@ Menginisialisasi instance baru dari kelas Color
  Color(r, g, b) 
 ```
 
-Menginisialisasi instance baru dari kelas Color
+Menginisialisasi sebuah instance baru dari kelas Color
 
 **Parameters:**
 

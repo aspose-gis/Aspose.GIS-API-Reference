@@ -16,12 +16,12 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktype
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| COORDINATES [statis] | short | r |  |
-| GARBAGE [statis] | short | r |  |
-| HEADER [statis] | short | r |  |
-| OBJECTS [statis] | short | r |  |
-| RAW_BIN [statis] | short | r |  |
-| SPATIAL_INDEX [statis] | short | r |  |
-| ALAT [static] | short | r |  |
+| COORDINATES [static] | short | r |  |
+| GARBAGE [static] | short | r |  |
+| HEADER [static] | short | r |  |
+| OBJECTS [static] | short | r |  |
+| RAW_BIN [static] | short | r |  |
+| SPATIAL_INDEX [static] | short | r |  |
+| TOOL [static] | short | r |  |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "MifTokenizer Kelas"
+title: "Kelas MifTokenizer"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/
@@ -52,7 +52,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 ### Constructor: MifTokenizer(path) {#MifTokenizer_path_2}
 
@@ -98,7 +98,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | string |  |
+| deskripsi | string |  |
 
 **Returns**
 
@@ -120,7 +120,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | string |  |
+| deskripsi | string |  |
 
 **Returns**
 
@@ -142,7 +142,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | string |  |
+| deskripsi | string |  |
 
 **Returns**
 
@@ -164,7 +164,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | string |  |
+| deskripsi | string |  |
 
 **Returns**
 
@@ -186,7 +186,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | string |  |
+| deskripsi | string |  |
 
 **Returns**
 
@@ -225,7 +225,7 @@ Menginisialisasi sebuah instance baru dari kelas MifTokenizer
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | expected_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) |  |
-| description | string |  |
+| deskripsi | string |  |
 
 **Returns**
 

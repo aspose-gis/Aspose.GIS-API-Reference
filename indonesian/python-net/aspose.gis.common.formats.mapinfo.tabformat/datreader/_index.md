@@ -1,5 +1,5 @@
 ---
-title: "DatReader Kelas"
+title: "Kelas DatReader"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
@@ -37,7 +37,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 | pengkodean | System.Text.Encoding |  |
 | kolom | System.Collections.Generic.IReadOnlyList<Column> |  |
 
@@ -85,7 +85,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat/datreader/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 | pengkodean | System.Text.Encoding |  |
 | kolom | System.Collections.Generic.IReadOnlyList<Column> |  |
 

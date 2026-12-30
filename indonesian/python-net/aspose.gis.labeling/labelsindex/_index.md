@@ -16,12 +16,12 @@ url: /id/python-net/aspose.gis.labeling/labelsindex/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [LabelsIndex()](#LabelsIndex__1) | Menginisialisasi sebuah instance baru dari kelas LabelsIndex |
+| [LabelsIndex()](#LabelsIndex__1) | Menginisialisasi instance baru dari kelas LabelsIndex |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | jumlah | int | r |  |
-| label | System.Collections.Generic.IEnumerable<PlacedLabel> | r |  |
+| labels | System.Collections.Generic.IEnumerable<PlacedLabel> | r |  |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.labeling/labelsindex/
  LabelsIndex() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas LabelsIndex
+Menginisialisasi instance baru dari kelas LabelsIndex
 
 ### Method: has_intersections(position) {#has_intersections_position_1}
 

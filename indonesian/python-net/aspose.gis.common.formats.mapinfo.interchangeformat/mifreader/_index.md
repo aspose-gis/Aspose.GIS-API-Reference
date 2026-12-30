@@ -1,5 +1,5 @@
 ---
-title: "MifReader Kelas"
+title: "Kelas MifReader"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreader/
@@ -44,7 +44,7 @@ Menginisialisasi sebuah instance baru dari kelas MifReader
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 ### Constructor: MifReader(path) {#MifReader_path_2}
 

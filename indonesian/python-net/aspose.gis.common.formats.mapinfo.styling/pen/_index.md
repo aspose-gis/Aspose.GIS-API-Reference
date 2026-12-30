@@ -1,5 +1,5 @@
 ---
-title: "Kelas Pen"
+title: "Kelas Pena"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Pen()](#Pen__1) | Menginisialisasi instance baru dari kelas Pen |
-| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Menginisialisasi instance baru dari kelas Pen |
+| [Pen()](#Pen__1) | Menginisialisasi sebuah instance baru dari kelas Pen |
+| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Menginisialisasi sebuah instance baru dari kelas Pen |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen() 
 ```
 
-Menginisialisasi instance baru dari kelas Pen
+Menginisialisasi sebuah instance baru dari kelas Pen
 
 ### Constructor: Pen(width, pattern, color) {#Pen_width_pattern_color_2}
 
@@ -42,7 +42,7 @@ Menginisialisasi instance baru dari kelas Pen
  Pen(width, pattern, color) 
 ```
 
-Menginisialisasi instance baru dari kelas Pen
+Menginisialisasi sebuah instance baru dari kelas Pen
 
 **Parameters:**
 

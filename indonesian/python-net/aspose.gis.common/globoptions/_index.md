@@ -1,5 +1,5 @@
 ---
-title: "Kelas GlobOptions"
+title: "GlobOptions Kelas"
 type: docs
 weight: 480
 url: /id/python-net/aspose.gis.common/globoptions/

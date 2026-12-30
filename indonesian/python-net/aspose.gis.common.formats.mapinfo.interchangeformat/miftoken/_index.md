@@ -1,5 +1,5 @@
 ---
-title: "MifToken Kelas"
+title: "Kelas MifToken"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/

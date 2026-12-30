@@ -23,7 +23,7 @@ url: /id/python-net/aspose.gis/featureattributecollection/
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [add(attribute)](#add_attribute_1) | Menambahkan atribut ke koleksi. |
+| [add(attribute)](#add_attribute_1) | Menambahkan atribut ke dalam koleksi. |
 | [contains(name)](#contains_name_2) | Menentukan apakah koleksi atribut berisi atribut dengan nama yang ditentukan. |
 | [index_of(name)](#index_of_name_3) | Mencari atribut dan mengembalikan indeks berbasis nolnya. |
 | lock() | Mengunci koleksi atribut ini untuk mencegah modifikasi lebih lanjut. |
@@ -38,7 +38,7 @@ url: /id/python-net/aspose.gis/featureattributecollection/
  add(attribute) 
 ```
 
-Menambahkan atribut ke koleksi.
+Menambahkan atribut ke dalam koleksi.
 
 **Parameters:**
 
@@ -65,7 +65,7 @@ Menentukan apakah koleksi atribut berisi atribut dengan nama yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika koleksi atribut berisi atribut dengan nama yang ditentukan; jika tidak, <see langword=\"false\" />. |
+| bool | <see langword="true" /> jika koleksi atribut berisi atribut dengan nama yang ditentukan; jika tidak, <see langword="false" />. |
 
 
 ### Method: index_of(name) {#index_of_name_3}

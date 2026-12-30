@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common/idsequence/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [IdSequence(prefix)](#IdSequence_prefix_1) | Menginisialisasi instance baru dari kelas IdSequence |
+| [IdSequence(prefix)](#IdSequence_prefix_1) | Menginisialisasi sebuah instance baru dari kelas IdSequence |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -30,7 +30,7 @@ url: /id/python-net/aspose.gis.common/idsequence/
  IdSequence(prefix) 
 ```
 
-Menginisialisasi instance baru dari kelas IdSequence
+Menginisialisasi sebuah instance baru dari kelas IdSequence
 
 **Parameters:**
 

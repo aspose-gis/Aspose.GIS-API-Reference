@@ -16,13 +16,13 @@ url: /id/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [PointGeneratorOptions()](#PointGeneratorOptions__1) | Buat instance menggunakan opsi default. |
+| [PointGeneratorOptions()](#PointGeneratorOptions__1) | Buat sebuah instance menggunakan opsi default. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | jumlah | int | r/w | Jumlah titik yang akan dibuat. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Mode penempatan dalam sel yang dihasilkan. |
-| seed | int | r/w | Sebuah angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
+| seed | int | r/w | Angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.geotools/pointgeneratoroptions/
  PointGeneratorOptions() 
 ```
 
-Buat instance menggunakan opsi default.
+Buat sebuah instance menggunakan opsi default.
 
 ### Method: clone() {#clone__1}
 

@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common/matrixtransformation/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MatrixTransformation()](#MatrixTransformation__1) | Menginisialisasi sebuah instansi baru dari kelas MatrixTransformation |
+| [MatrixTransformation()](#MatrixTransformation__1) | Menginisialisasi sebuah instance baru dari kelas MatrixTransformation |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -50,7 +50,7 @@ url: /id/python-net/aspose.gis.common/matrixtransformation/
  MatrixTransformation() 
 ```
 
-Menginisialisasi sebuah instansi baru dari kelas MatrixTransformation
+Menginisialisasi sebuah instance baru dari kelas MatrixTransformation
 
 ### Method: clone() {#clone__1}
 

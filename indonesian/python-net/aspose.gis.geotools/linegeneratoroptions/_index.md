@@ -22,7 +22,7 @@ url: /id/python-net/aspose.gis.geotools/linegeneratoroptions/
 | :- | :- | :- | :- |
 | jumlah | int | r/w | Jumlah garis yang akan dibuat. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Mode penempatan dalam sel yang dihasilkan. |
-| seed | int | r/w | Sebuah angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
+| seed | int | r/w | Angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |

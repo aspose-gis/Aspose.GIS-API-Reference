@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [GdbMultiPointShape()](#GdbMultiPointShape__1) | Menginisialisasi instance baru dari kelas GdbMultiPointShape |
+| [GdbMultiPointShape()](#GdbMultiPointShape__1) | Menginisialisasi sebuah instance baru dari kelas GdbMultiPointShape |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -37,5 +37,5 @@ url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbmultipointshape/
  GdbMultiPointShape() 
 ```
 
-Menginisialisasi instance baru dari kelas GdbMultiPointShape
+Menginisialisasi sebuah instance baru dari kelas GdbMultiPointShape
 

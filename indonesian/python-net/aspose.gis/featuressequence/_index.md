@@ -1,5 +1,5 @@
 ---
-title: "FeaturesSequence Kelas"
+title: "Kelas FeaturesSequence"
 type: docs
 weight: 870
 url: /id/python-net/aspose.gis/featuressequence/
@@ -16,12 +16,12 @@ url: /id/python-net/aspose.gis/featuressequence/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Mengambil koleksi atribut khusus untuk fitur dalam [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
+| attributes | [BaseFeatureAttributeCollection](/psd/python-net/aspose.gis/basefeatureattributecollection) | r | Mendapatkan koleksi atribut khusus untuk fitur dalam [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/). |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Mendapatkan sistem referensi spasial dari urutan fitur ini. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [get_extent()](#get_extent__1) | Mendapatkan batas spasial lapisan ini. |
+| [get_extent()](#get_extent__1) | Mendapatkan ekstensi spasial lapisan ini. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_2) | Menyimpan urutan fitur ke lapisan. |
 | [save_to(destination_path, destination_driver)](#save_to_destination_path_destination_driver_3) | Menyimpan urutan fitur ke lapisan. |
 | [save_to(destination_path, destination_driver, options)](#save_to_destination_path_destination_driver_options_4) | Menyimpan urutan fitur ke lapisan. |
@@ -30,14 +30,14 @@ url: /id/python-net/aspose.gis/featuressequence/
 | [where_equal(attribute_name, value)](#where_equal_attribute_name_value_7) | Memilih fitur dengan nilai atribut yang sama dengan nilai yang diberikan. |
 | [where_greater(attribute_name, value)](#where_greater_attribute_name_value_8) | Memilih fitur dengan nilai atribut lebih besar dari nilai yang diberikan. |
 | [where_greater_or_equal(attribute_name, value)](#where_greater_or_equal_attribute_name_value_9) | Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diberikan. |
-| [where_intersects(extent)](#where_intersects_extent_10) | Menyaring fitur berdasarkan cakupan. |
+| [where_intersects(extent)](#where_intersects_extent_10) | Menyaring fitur berdasarkan ekstensi. |
 | [where_intersects(geometry)](#where_intersects_geometry_11) | Menyaring fitur berdasarkan geometri yang diberikan. |
-| [where_intersects(sequence)](#where_intersects_sequence_12) | Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lainnya. |
+| [where_intersects(sequence)](#where_intersects_sequence_12) | Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lain. |
 | [where_not_equal(attribute_name, value)](#where_not_equal_attribute_name_value_13) | Memilih fitur dengan nilai atribut tidak sama dengan nilai yang diberikan. |
 | [where_not_null(attribute_name)](#where_not_null_attribute_name_14) | Memilih fitur dengan atribut tidak sama dengan null. |
 | [where_null(attribute_name)](#where_null_attribute_name_15) | Memilih fitur dengan atribut sama dengan null. |
 | [where_set(attribute_name)](#where_set_attribute_name_16) | Memilih fitur dengan atribut yang diatur. |
-| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Memilih fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan. |
+| [where_smaller(attribute_name, value)](#where_smaller_attribute_name_value_17) | Memilih fitur dengan nilai atribut lebih kecil dari nilai yang diberikan. |
 | [where_smaller_or_equal(attribute_name, value)](#where_smaller_or_equal_attribute_name_value_18) | Memilih fitur dengan nilai atribut lebih kecil atau sama dengan nilai yang diberikan. |
 | [where_unset(attribute_name)](#where_unset_attribute_name_19) | Memilih fitur dimana atribut yang ditentukan tidak diatur. |
 
@@ -49,13 +49,13 @@ url: /id/python-net/aspose.gis/featuressequence/
  get_extent() 
 ```
 
-Mendapatkan batas spasial lapisan ini.
+Mendapatkan ekstensi spasial lapisan ini.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Batas spasial lapisan ini. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ekstensi spasial lapisan ini. |
 
 
 ### Method: save_to(destination_path, destination_driver) {#save_to_destination_path_destination_driver_2}
@@ -154,13 +154,13 @@ Memilih fitur dengan nilai atribut yang sama dengan nilai yang diberikan.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut sama dengan nilai yang diberikan. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut yang sama dengan nilai yang diberikan. |
 
 
 ### Method: where_greater(attribute_name, value) {#where_greater_attribute_name_value_8}
@@ -177,7 +177,7 @@ Memilih fitur dengan nilai atribut lebih besar dari nilai yang diberikan.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
@@ -200,7 +200,7 @@ Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diber
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
@@ -216,13 +216,13 @@ Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diber
  where_intersects(extent) 
 ```
 
-Menyaring fitur berdasarkan cakupan.
+Menyaring fitur berdasarkan ekstensi.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Filter rentang. |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Rentang filter. |
 
 **Returns**
 
@@ -244,7 +244,7 @@ Menyaring fitur berdasarkan geometri yang diberikan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Filter geometri. |
+| geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometri filter. |
 
 **Returns**
 
@@ -260,19 +260,19 @@ Menyaring fitur berdasarkan geometri yang diberikan.
  where_intersects(sequence) 
 ```
 
-Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lainnya.
+Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lain.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur lainnya. |
+| sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Urutan fitur lain. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur yang berpotongan dengan gabungan semua geometri dalam urutan fitur lainnya. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur yang berpotongan dengan gabungan semua geometri dalam urutan fitur lain. |
 
 
 ### Method: where_not_equal(attribute_name, value) {#where_not_equal_attribute_name_value_13}
@@ -289,7 +289,7 @@ Memilih fitur dengan nilai atribut tidak sama dengan nilai yang diberikan.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
@@ -371,20 +371,20 @@ Memilih fitur dengan atribut yang diatur.
  where_smaller(attribute_name, value) 
 ```
 
-Memilih fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan.
+Memilih fitur dengan nilai atribut lebih kecil dari nilai yang diberikan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan. |
+| [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | Fitur dengan nilai atribut lebih kecil dari nilai yang diberikan. |
 
 
 ### Method: where_smaller_or_equal(attribute_name, value) {#where_smaller_or_equal_attribute_name_value_18}
@@ -401,7 +401,7 @@ Memilih fitur dengan nilai atribut lebih kecil atau sama dengan nilai yang diber
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | attribute_name | string | Atribut untuk difilter. |
-| nilai | object | Nilai untuk dibandingkan. |
+| nilai | objek | Nilai untuk dibandingkan. |
 
 **Returns**
 

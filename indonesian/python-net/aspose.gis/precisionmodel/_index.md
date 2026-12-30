@@ -1,5 +1,5 @@
 ---
-title: "PrecisionModel Kelas"
+title: "Kelas PrecisionModel"
 type: docs
 weight: 3200
 url: /id/python-net/aspose.gis/precisionmodel/
@@ -16,14 +16,14 @@ url: /id/python-net/aspose.gis/precisionmodel/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Mengembalikan model presisi tepat.<br/>            Menurut model presisi tepat semua digit dalam nilai double bersifat signifikan. |
-| is_exact | bool | r | Mendapatkan nilai yang menunjukkan apakah model presisi ini tepat. |
-| is_rounding | bool | r | Mendapatkan nilai yang menunjukkan apakah model presisi ini melakukan pembulatan. |
-| significant_digits | int | r | Mendapatkan jumlah digit signifikan dalam model presisi jika model tersebut melakukan pembulatan. |
+| exact [static] | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r | Mengembalikan model presisi tepat.<br/>            Menurut model presisi tepat, semua digit dalam nilai double signifikan. |
+| is_exact | bool | r | Mengambil nilai yang menunjukkan apakah model presisi ini tepat. |
+| is_rounding | bool | r | Mengambil nilai yang menunjukkan apakah model presisi ini melakukan pembulatan. |
+| significant_digits | int | r | Mengambil jumlah digit signifikan dalam model presisi jika melakukan pembulatan. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [rounding(significant_digits)](#rounding_significant_digits_1) | Mengembalikan model presisi pembulatan.<br/>            Menurut model presisi pembulatan hanya sejumlah terbatas digit yang signifikan. |
+| [rounding(significant_digits)](#rounding_significant_digits_1) | Mengembalikan model presisi pembulatan.<br/>            Menurut model presisi pembulatan hanya sejumlah digit terbatas yang signifikan. |
 
 
 ### Method: rounding(significant_digits)  [static] {#rounding_significant_digits_1}
@@ -33,7 +33,7 @@ url: /id/python-net/aspose.gis/precisionmodel/
  rounding(significant_digits) 
 ```
 
-Mengembalikan model presisi pembulatan.<br/>            Menurut model presisi pembulatan hanya sejumlah terbatas digit yang signifikan.
+Mengembalikan model presisi pembulatan.<br/>            Menurut model presisi pembulatan hanya sejumlah digit terbatas yang signifikan.
 
 **Parameters:**
 

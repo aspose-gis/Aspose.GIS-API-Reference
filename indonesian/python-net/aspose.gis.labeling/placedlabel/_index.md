@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.labeling/placedlabel/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Menginisialisasi instance baru dari kelas PlacedLabel |
+| [PlacedLabel(label, position_index)](#PlacedLabel_label_position_index_1) | Menginisialisasi sebuah instance baru dari kelas PlacedLabel |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -31,7 +31,7 @@ url: /id/python-net/aspose.gis.labeling/placedlabel/
  PlacedLabel(label, position_index) 
 ```
 
-Menginisialisasi instance baru dari kelas PlacedLabel
+Menginisialisasi sebuah instance baru dari kelas PlacedLabel
 
 **Parameters:**
 

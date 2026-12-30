@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/axis/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Arah dari sumbu ini. |
+| direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | Arah sumbu ini. |
 | is_east_west_axis | bool | r | Mendeteksi apakah arah sumbu adalah Timur atau Barat. |
 | is_north_south_axis | bool | r | Mendeteksi apakah arah sumbu adalah Utara atau Selatan. |
 | is_other_axis | bool | r | Mendeteksi apakah arah sumbu ini adalah Lainnya. |

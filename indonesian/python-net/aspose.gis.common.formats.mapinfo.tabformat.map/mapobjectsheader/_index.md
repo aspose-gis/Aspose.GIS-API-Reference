@@ -23,7 +23,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 | center_x | int | r/w |  |
 | center_y | int | r/w |  |
 | first_coordinate_block | int | r/w |  |
-| identifier | short | r/w |  |
+| pengidentifikasi | short | r/w |  |
 | last_coordinate_block | int | r/w |  |
 | used_bytes_count | short | r/w |  |
 

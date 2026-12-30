@@ -1,5 +1,5 @@
 ---
-title: "SvgOptions Kelas"
+title: "Kelas SvgOptions"
 type: docs
 weight: 160
 url: /id/python-net/aspose.gis.painting/svgoptions/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.painting/svgoptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [SvgOptions()](#SvgOptions__1) | Menginisialisasi sebuah instance baru dari kelas SvgOptions |
+| [SvgOptions()](#SvgOptions__1) | Menginisialisasi instance baru dari kelas SvgOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -35,5 +35,5 @@ url: /id/python-net/aspose.gis.painting/svgoptions/
  SvgOptions() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas SvgOptions
+Menginisialisasi instance baru dari kelas SvgOptions
 

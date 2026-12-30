@@ -1,5 +1,5 @@
 ---
-title: "Kelas BezierCurve"
+title: "BezierCurve Kelas"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.common/beziercurve/

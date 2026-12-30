@@ -1,5 +1,5 @@
 ---
-title: "Kelas Brush"
+title: "Kelas Kuas"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Brush()](#Brush__1) | Menginisialisasi instance baru dari kelas Brush |
-| [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Menginisialisasi instance baru dari kelas Brush |
+| [Brush()](#Brush__1) | Menginisialisasi sebuah instance baru dari kelas Brush |
+| [Brush(pattern, fore_color, back_color)](#Brush_pattern_fore_color_back_color_2) | Menginisialisasi sebuah instance baru dari kelas Brush |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
  Brush() 
 ```
 
-Menginisialisasi instance baru dari kelas Brush
+Menginisialisasi sebuah instance baru dari kelas Brush
 
 ### Constructor: Brush(pattern, fore_color, back_color) {#Brush_pattern_fore_color_back_color_2}
 
@@ -42,7 +42,7 @@ Menginisialisasi instance baru dari kelas Brush
  Brush(pattern, fore_color, back_color) 
 ```
 
-Menginisialisasi instance baru dari kelas Brush
+Menginisialisasi sebuah instance baru dari kelas Brush
 
 **Parameters:**
 

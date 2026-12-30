@@ -5,7 +5,7 @@ weight: 340
 url: /id/python-net/aspose.gis.geometries/geometrytype/
 ---
 
-Tipe dari sebuah geometri dalam lapisan.
+Tipe geometri dalam lapisan.
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 

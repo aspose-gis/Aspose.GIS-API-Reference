@@ -1,5 +1,5 @@
 ---
-title: "MifTokenType Enumerasi"
+title: "Enumerasi MifTokenType"
 type: docs
 weight: 50
 url: /id/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/
@@ -16,11 +16,11 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| TUTUP |  |
-| KOMA |  |
+| CLOSE |  |
+| COMMA |  |
 | EOF |  |
-| KATA KUNCI |  |
-| BARIS BARU |  |
+| KEYWORD |  |
+| NEWLINE |  |
 | NUMBER |  |
-| OPEN |  |
+| BUKA |  |
 | STRING |  |

@@ -37,7 +37,7 @@ Hasilkan ubin dengan zoom ke direktori output
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Direktori output |
-| zoom | int | Tingkat zoom untuk ubin |
+| zoom | int | Level zoom untuk ubin |
 | extent | [Extent](/psd/python-net/aspose.gis/extent) | Kotak pembatas untuk merender ubin |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Opsi untuk merender ubin |
 
@@ -56,7 +56,7 @@ Hasilkan ubin dengan zoom ke direktori output
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) |  |
 | out_directory | string | Direktori output |
-| zoom | int | Tingkat zoom untuk ubin |
+| zoom | int | Level zoom untuk ubin |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Opsi untuk merender ubin |
 
 ### Method: generate_tiles(layers, out_directory, zoom, extent, options)  [static] {#generate_tiles_layers_out_directory_zoom_extent_options_3}
@@ -72,9 +72,9 @@ Hasilkan ubin dengan zoom ke direktori output
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| layers | System.Collections.Generic.IEnumerable<VectorLayer> | Lapisan input |
+| lapisan | System.Collections.Generic.IEnumerable<VectorLayer> | Lapisan input |
 | out_directory | string | Direktori output |
-| zoom | int | Tingkat zoom untuk ubin |
+| zoom | int | Level zoom untuk ubin |
 | extent | [Extent](/psd/python-net/aspose.gis/extent) | Kotak pembatas untuk merender ubin |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Opsi untuk merender ubin |
 
@@ -91,8 +91,8 @@ Hasilkan ubin dengan zoom ke direktori output
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| layers | System.Collections.Generic.IEnumerable<VectorLayer> | Lapisan input |
+| lapisan | System.Collections.Generic.IEnumerable<VectorLayer> | Lapisan input |
 | out_directory | string | Direktori output |
-| zoom | int | Tingkat zoom untuk ubin |
+| zoom | int | Level zoom untuk ubin |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Opsi untuk merender ubin |
 

@@ -1,5 +1,5 @@
 ---
-title: "Kelas XyzConnection"
+title: "XyzConnection Kelas"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.formats.xyztile/xyzconnection/
@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis.formats.xyztile/xyzconnection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| url | string | r | Templat URL. |
+| url | string | r | Templat Url |
 
 
 ### Constructor: XyzConnection(url_template) {#XyzConnection_url_template_1}

@@ -23,7 +23,7 @@ url: /id/python-net/aspose.gis.common/singlestreampath/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | lokasi | string | r |  |
-| separator | char | r |  |
+| pemisah | char | r |  |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -64,7 +64,7 @@ Menginisialisasi instance baru dari kelas SingleStreamPath
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 
@@ -162,7 +162,7 @@ Menginisialisasi instance baru dari kelas SingleStreamPath
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 

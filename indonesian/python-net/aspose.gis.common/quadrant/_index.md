@@ -1,5 +1,5 @@
 ---
-title: "Quadrant Enumerasi"
+title: "Enumerasi Kuadran"
 type: docs
 weight: 1200
 url: /id/python-net/aspose.gis.common/quadrant/

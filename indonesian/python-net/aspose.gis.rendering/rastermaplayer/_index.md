@@ -23,7 +23,7 @@ url: /id/python-net/aspose.gis.rendering/rastermaplayer/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer yang digunakan untuk merender sel raster. |
-| opasitas | double | r/w | Opasitas lapisan. |
+| opacity | double | r/w | Opasitas lapisan. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Menentukan opsi warp lapisan pada peta. |
 
 

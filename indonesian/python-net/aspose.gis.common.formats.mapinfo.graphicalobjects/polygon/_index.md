@@ -1,5 +1,5 @@
 ---
-title: "Kelas Polygon"
+title: "Polygon Kelas"
 type: docs
 weight: 90
 url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/

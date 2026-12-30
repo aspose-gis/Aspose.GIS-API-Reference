@@ -1,5 +1,5 @@
 ---
-title: "Kelas GeoLocation"
+title: "GeoLocation Kelas"
 type: docs
 weight: 10
 url: /id/python-net/aspose.gis.imagemetadata/geolocation/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.imagemetadata/geolocation/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| latitude | double | r | Lintang dari GeoLocation |
-| longitude | double | r | Bujur dari GeoLocation |
+| garis lintang | double | r | Lintang dari GeoLocation |
+| garis bujur | double | r | Bujur dari GeoLocation |
 
 

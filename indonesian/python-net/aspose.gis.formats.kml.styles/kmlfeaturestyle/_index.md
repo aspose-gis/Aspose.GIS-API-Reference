@@ -1,5 +1,5 @@
 ---
-title: "KmlFeatureStyle Kelas"
+title: "KmlFeatureStyle Class"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
@@ -22,13 +22,13 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | Menentukan bagaimana balon deskripsi untuk placemark digambar.<br/>            Use <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
-| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | Menentukan bagaimana ikon untuk Placemark titik digambar.<br/>            Use <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
-| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | Menentukan bagaimana label dari sebuah Feature digambar.<br/>            Use <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
-| line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | Menentukan gaya gambar (warna, mode warna, dan lebar garis) untuk semua geometri garis.<br/>            Use <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
-| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | Menentukan bagaimana sebuah Feature ditampilkan dalam tampilan daftar.<br/>            Use <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
+| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | Menentukan bagaimana balon deskripsi untuk placemark digambar.<br/>            Gunakan <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
+| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | Menentukan bagaimana ikon untuk Placemark titik digambar.<br/>            Gunakan <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
+| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | Menentukan bagaimana label dari sebuah Feature digambar.<br/>            Gunakan <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
+| line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | Menentukan gaya gambar (warna, mode warna, dan lebar garis) untuk semua geometri garis.<br/>            Gunakan <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
+| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | Menentukan bagaimana sebuah Feature ditampilkan dalam tampilan daftar.<br/>            Gunakan <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Mendapatkan sebuah instance dari gaya null. |
-| polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | Menentukan gaya gambar untuk semua poligon, termasuk ekstrusi poligon dan ekstrusi garis.<br/>            Use <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
+| polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | Menentukan gaya gambar untuk semua poligon, termasuk ekstrusi poligon dan ekstrusi garis.<br/>            Gunakan <see langword="null" /> untuk menunjukkan gaya yang hilang.<br/>            Nilai Default adalah <see langword="null" />. |
 
 
 ### Constructor: KmlFeatureStyle() {#KmlFeatureStyle__1}

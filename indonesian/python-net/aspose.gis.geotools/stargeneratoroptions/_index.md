@@ -24,7 +24,7 @@ url: /id/python-net/aspose.gis.geotools/stargeneratoroptions/
 | maximum_star_vertex | int | r/w | Vertex luar maksimum dari sisi yang dihasilkan. |
 | minimum_star_vertex | int | r/w | Vertex luar minimum dari sisi yang dihasilkan. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Mode penempatan dalam sel yang dihasilkan. |
-| seed | int | r/w | Sebuah angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
+| seed | int | r/w | Angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |

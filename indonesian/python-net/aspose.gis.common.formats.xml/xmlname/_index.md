@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/xmlname/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [XmlName(local_name)](#XmlName_local_name_1) | Menginisialisasi instance baru dari kelas XmlName |
+| [XmlName(local_name)](#XmlName_local_name_1) | Menginisialisasi sebuah instance baru dari kelas XmlName |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/xmlname/
  XmlName(local_name) 
 ```
 
-Menginisialisasi instance baru dari kelas XmlName
+Menginisialisasi sebuah instance baru dari kelas XmlName
 
 **Parameters:**
 

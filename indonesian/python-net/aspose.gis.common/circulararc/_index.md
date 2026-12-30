@@ -16,9 +16,9 @@ url: /id/python-net/aspose.gis.common/circulararc/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [CircularArc()](#CircularArc__1) | Menginisialisasi sebuah instansi baru dari kelas CircularArc |
-| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | Menginisialisasi sebuah instansi baru dari kelas CircularArc |
-| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | Menginisialisasi sebuah instansi baru dari kelas CircularArc |
+| [CircularArc()](#CircularArc__1) | Menginisialisasi sebuah instance baru dari kelas CircularArc |
+| [CircularArc(start, mid, end)](#CircularArc_start_mid_end_2) | Menginisialisasi sebuah instance baru dari kelas CircularArc |
+| [CircularArc(x0, y0, x1, y1, x2, y2)](#CircularArc_x0_y0_x1_y1_x2_y2_3) | Menginisialisasi sebuah instance baru dari kelas CircularArc |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -53,7 +53,7 @@ url: /id/python-net/aspose.gis.common/circulararc/
  CircularArc() 
 ```
 
-Menginisialisasi sebuah instansi baru dari kelas CircularArc
+Menginisialisasi sebuah instance baru dari kelas CircularArc
 
 ### Constructor: CircularArc(start, mid, end) {#CircularArc_start_mid_end_2}
 
@@ -62,7 +62,7 @@ Menginisialisasi sebuah instansi baru dari kelas CircularArc
  CircularArc(start, mid, end) 
 ```
 
-Menginisialisasi sebuah instansi baru dari kelas CircularArc
+Menginisialisasi sebuah instance baru dari kelas CircularArc
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Menginisialisasi sebuah instansi baru dari kelas CircularArc
  CircularArc(x0, y0, x1, y1, x2, y2) 
 ```
 
-Menginisialisasi sebuah instansi baru dari kelas CircularArc
+Menginisialisasi sebuah instance baru dari kelas CircularArc
 
 **Parameters:**
 
@@ -178,7 +178,7 @@ Menginisialisasi sebuah instansi baru dari kelas CircularArc
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| sudut | double |  |
+| angle | double |  |
 
 **Returns**
 

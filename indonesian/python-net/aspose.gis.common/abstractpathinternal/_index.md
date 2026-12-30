@@ -17,7 +17,7 @@ url: /id/python-net/aspose.gis.common/abstractpathinternal/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | lokasi | string | r |  |
-| separator | char | r |  |
+| pemisah | char | r |  |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -43,7 +43,7 @@ url: /id/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 
@@ -141,7 +141,7 @@ url: /id/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
+| path | string |  |
 
 **Returns**
 

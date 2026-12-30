@@ -16,6 +16,6 @@ url: /id/python-net/aspose.gis.rendering/maplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| opasitas | double | r/w | Opasitas lapisan. |
+| opacity | double | r/w | Opasitas lapisan. |
 
 

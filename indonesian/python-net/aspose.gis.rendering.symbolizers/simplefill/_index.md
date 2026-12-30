@@ -1,5 +1,5 @@
 ---
-title: "Kelas SimpleFill"
+title: "SimpleFill Class"
 type: docs
 weight: 110
 url: /id/python-net/aspose.gis.rendering.symbolizers/simplefill/
@@ -29,8 +29,8 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/simplefill/
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkannya. |
 | stroke_color | System.Drawing.Color | r/w | Menentukan warna dan transparansi yang diberikan pada garis. |
 | stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan jarak dari awal garis ke permulaan pola dash. |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Menentukan array jarak yang menentukan panjang dash dan spasi bergantian<br/>            dalam garis putus-putus. |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Menentukan bagaimana garis dirender pada pertemuan segmen garis. |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Menentukan array jarak yang menentukan panjang dash dan spasi bergantian<br/>            pada garis putus-putus. |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Menentukan bagaimana garis dirender pada perpotongan segmen garis. |
 | stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Menentukan bagaimana garis simbol harus digambar. |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan lebar garis. |
 | vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan offset vertikal dari lokasi poligon ke bentuk yang dirender. |
@@ -77,6 +77,6 @@ Menggandakan instance ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill) | Klon dari instance ini. |
+| [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill) | Sebuah klon dari instance ini. |
 
 

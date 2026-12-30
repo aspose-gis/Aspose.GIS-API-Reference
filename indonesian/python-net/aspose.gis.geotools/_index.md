@@ -19,7 +19,7 @@ url: /id/python-net/aspose.gis.geotools/
 | [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/) | Opsi untuk menghapus titik yang terlalu dekat satu sama lain. |
 | [PointGeneratorOptions](/psd/python-net/aspose.gis.geotools/pointgeneratoroptions/) | Opsi untuk menghasilkan titik pada permukaan atau area. |
 | [PolygonGeneratorOptions](/psd/python-net/aspose.gis.geotools/polygongeneratoroptions/) | Opsi untuk menghasilkan garis pada permukaan atau area. |
-| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/) | Opsi untuk Aspose.Gis.GeoTools.GeometryOperations.SimplifySegments(Aspose.Gis.Geometries.IGeometry, Aspose.Gis.GeoTools.SimplifySegmentsOptions). |
+| [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/) | Opsi untuk Aspose.Gis.GeoTools.GeometryOperations.SimplifySegments(Aspose.Gis.Geometries.IGeometry,Aspose.Gis.GeoTools.SimplifySegmentsOptions). |
 | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions/) | Opsi khusus generator untuk [GeoGenerator.produce_polygons(rect, options)](/psd/python-net/aspose.gis.geotools/geogenerator/). |
 ## **Enumerations**
 | **Enumerasi** | **Deskripsi** |

@@ -1,5 +1,5 @@
 ---
-title: "CurvedLinePlacer Kelas"
+title: "Kelas CurvedLinePlacer"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.labeling.line/curvedlineplacer/
@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.labeling.line/curvedlineplacer/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Menginisialisasi sebuah instance baru dari kelas CurvedLinePlacer |
+| [CurvedLinePlacer(context, label_widths)](#CurvedLinePlacer_context_label_widths_1) | Menginisialisasi instance baru dari kelas CurvedLinePlacer |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /id/python-net/aspose.gis.labeling.line/curvedlineplacer/
  CurvedLinePlacer(context, label_widths) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas CurvedLinePlacer
+Menginisialisasi instance baru dari kelas CurvedLinePlacer
 
 **Parameters:**
 

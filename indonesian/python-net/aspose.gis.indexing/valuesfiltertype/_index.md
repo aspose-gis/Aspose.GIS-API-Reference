@@ -1,5 +1,5 @@
 ---
-title: "ValuesFilterType Enumerasi"
+title: "Enumerasi ValuesFilterType"
 type: docs
 weight: 70
 url: /id/python-net/aspose.gis.indexing/valuesfiltertype/

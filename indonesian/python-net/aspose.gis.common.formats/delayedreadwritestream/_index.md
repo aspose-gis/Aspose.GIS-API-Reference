@@ -1,5 +1,5 @@
 ---
-title: "Kelas DelayedReadWriteStream"
+title: "DelayedReadWriteStream Kelas"
 type: docs
 weight: 120
 url: /id/python-net/aspose.gis.common.formats/delayedreadwritestream/

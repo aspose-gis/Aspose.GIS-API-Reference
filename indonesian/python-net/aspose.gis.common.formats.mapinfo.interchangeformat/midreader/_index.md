@@ -35,8 +35,8 @@ Menginisialisasi instance baru dari kelas MidReader
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string |  |
-| separator | char |  |
+| path | string |  |
+| pemisah | char |  |
 | pengkodean | System.Text.Encoding |  |
 
 ### Constructor: MidReader(path, separator, encoding) {#MidReader_path_separator_encoding_2}
@@ -53,6 +53,6 @@ Menginisialisasi instance baru dari kelas MidReader
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| separator | char |  |
+| pemisah | char |  |
 | pengkodean | System.Text.Encoding |  |
 

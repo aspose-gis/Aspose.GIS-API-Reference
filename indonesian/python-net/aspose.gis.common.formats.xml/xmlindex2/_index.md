@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/xmlindex2/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [XmlIndex2(stream)](#XmlIndex2_stream_1) | Menginisialisasi instance baru dari kelas XmlIndex2 |
+| [XmlIndex2(stream)](#XmlIndex2_stream_1) | Menginisialisasi sebuah instance baru dari kelas XmlIndex2 |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/xmlindex2/
  XmlIndex2(stream) 
 ```
 
-Menginisialisasi instance baru dari kelas XmlIndex2
+Menginisialisasi sebuah instance baru dari kelas XmlIndex2
 
 **Parameters:**
 

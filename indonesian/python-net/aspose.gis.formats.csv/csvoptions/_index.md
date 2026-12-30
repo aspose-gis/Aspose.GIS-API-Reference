@@ -22,18 +22,18 @@ url: /id/python-net/aspose.gis.formats.csv/csvoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Nilai default <see langword=\"false\" />. |
-| column_m | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat M.<br/>            Defaultnya adalah <see langword=\"null\" />. |
-| column_wkt | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi Well-Known Text untuk merepresentasikan geometri.<br/>            Defaultnya adalah <see langword=\"null\" />. |
-| column_x | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat X.<br/>            Defaultnya adalah <see langword=\"null\" />. |
-| column_y | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat Y.<br/>            Defaultnya adalah <see langword=\"null\" />. |
-| column_z | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat Z.<br/>            Defaultnya adalah <see langword=\"null\" />. |
-| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Nilai default <see langword=\"false\" />. |
-| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai default <see langword=\"false\" />. |
+| close_linear_ring | bool | r/w | Menentukan apakah menutup [GeometryType.LINEAR_RING](/psd/python-net/aspose.gis.geometries/geometrytype/) yang tidak tertutup dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
+| column_m | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat M.<br/>            Default adalah <see langword=\"null\" />. |
+| column_wkt | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi Well-Known Text untuk merepresentasikan geometri.<br/>            Default adalah <see langword=\"null\" />. |
+| column_x | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat X.<br/>            Default adalah <see langword=\"null\" />. |
+| column_y | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat Y.<br/>            Default adalah <see langword=\"null\" />. |
+| column_z | string | r/w | Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat Z.<br/>            Default adalah <see langword=\"null\" />. |
+| create_midpoints | bool | r/w | Menentukan apakah menambahkan titik baru di tengah setiap segmen geometri. Defaultnya <see langword=\"false\" />. |
+| delete_near_points | bool | r/w | Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Defaultnya <see langword=\"false\" />. |
 | delete_near_points_distance | double | r/w | Menentukan jarak untuk [DriverOptions.delete_near_points](/psd/python-net/aspose.gis/driveroptions/). Nilai default <see langword="0" />. |
-| delimiter | char | r/w | Mendapatkan atau mengatur karakter yang digunakan sebagai pemisah untuk memisahkan nilai.<br/>            Defaultnya adalah ','. |
-| double_quote_escape | char | r/w | Mendapatkan atau mengatur karakter yang digunakan sebagai huruf escape untuk tanda kutip ganda.<br/>            Defaultnya adalah '\"'. |
-| has_attribute_names | bool | r/w | Menentukan apakah baris header dengan nama atribut ada.<br/>            Defaultnya adalah <see langword=\"true\" />. |
+| delimiter | char | r/w | Mendapatkan atau mengatur karakter yang digunakan sebagai pemisah untuk memisahkan nilai.<br/>            Default adalah ','. |
+| double_quote_escape | char | r/w | Mendapatkan atau mengatur karakter yang digunakan sebagai huruf escape untuk tanda kutip ganda.<br/>            Default adalah '\"'. |
+| has_attribute_names | bool | r/w | Menentukan apakah baris header dengan nama atribut ada.<br/>            Default adalah <see langword=\"true\" />. |
 | linearization_tolerance | double | r/w | Toleransi yang digunakan untuk melinierkan geometri kurva. |
 | m_precision_model | [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel) | r/w | Sebuah [PrecisionModel](/psd/python-net/aspose.gis/precisionmodel/) yang akan diterapkan pada koordinat M<br/>            ketika geometri ditambahkan ke [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) atau ketika dibaca dari [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/).<br/>            Nilai default adalah [PrecisionModel.exact](/psd/python-net/aspose.gis/precisionmodel/). |
 | simplify_segments | bool | r/w | Menentukan apakah menghapus titik yang berada pada segmen yang sama di setiap geometri. Nilai default <see langword="false" />. |

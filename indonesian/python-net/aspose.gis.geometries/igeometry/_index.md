@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.geometries/igeometry/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Mendapatkan dimensi topologi dari [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/).<br/>            Jika dimensi tidak diketahui (misalnya untuk GEOMETRYCOLLECTION kosong) [GeometryDimension.POINT](/psd/python-net/aspose.gis.geometries/geometrydimension/) dikembalikan. |
+| dimension | [GeometryDimension](/psd/python-net/aspose.gis.geometries/geometrydimension) | r | Mendapatkan dimensi topologis dari [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/).<br/>            Jika dimensi tidak diketahui (misalnya untuk GEOMETRYCOLLECTION kosong) [GeometryDimension.POINT](/psd/python-net/aspose.gis.geometries/geometrydimension/) dikembalikan. |
 | geometry_type | [GeometryType](/psd/python-net/aspose.gis.geometries/geometrytype) | r | Mendapatkan tipe geometri. |
 | has_curve_geometry | bool | r | Mendapatkan nilai yang menunjukkan apakah geometri ini adalah atau mengandung geometri kurva (bukan linear). |
 | has_m | bool | r | Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat M. |
@@ -39,27 +39,27 @@ url: /id/python-net/aspose.gis.geometries/igeometry/
 | [clone()](#clone__9) | Menggandakan instance ini. |
 | [covered_by(other)](#covered_by_other_10) | Menentukan apakah geometri ini ditutupi oleh geometri yang ditentukan. |
 | [covers(other)](#covers_other_11) | Menentukan apakah geometri ini menutupi geometri yang ditentukan. |
-| [crosses(other)](#crosses_other_12) | Menentukan apakah geometri ini dan geometri yang ditentukan saling memotong. |
+| [crosses(other)](#crosses_other_12) | Menentukan apakah geometri ini dan geometri yang ditentukan bersilangan. |
 | [difference(other)](#difference_other_13) | Mengurangi geometri yang ditentukan dari geometri ini. |
-| [disjoint(other)](#disjoint_other_14) | Menentukan apakah geometri ini terpisah dari geometri yang ditentukan. |
-| [get_area()](#get_area__15) | Menghitung area geometri ini. |
+| [disjoint(other)](#disjoint_other_14) | Menentukan apakah geometri ini tidak beririsan dengan geometri yang ditentukan. |
+| [get_area()](#get_area__15) | Menghitung luas geometri ini. |
 | [get_buffer(distance, quadrant_segments)](#get_buffer_distance_quadrant_segments_16) | Menghitung wilayah buffer di sekitar geometri ini. |
 | [get_centroid()](#get_centroid__17) | Menghitung centroid geometri ini. |
 | [get_convex_hull()](#get_convex_hull__18) | Menghitung convex hull geometri ini. |
 | [get_distance_to(other)](#get_distance_to_other_19) | Menghitung jarak minimum antara geometri ini dan geometri yang ditentukan. |
-| [get_extent()](#get_extent__20) | Menghitung dan mengembalikan batas wilayah geometri ini. |
+| [get_extent()](#get_extent__20) | Menghitung dan mengembalikan batas ekstensi geometri ini. |
 | [get_length()](#get_length__21) | Menghitung panjang geometri ini. |
-| [intersection(other)](#intersection_other_22) | Membangun irisan antara geometri ini dan geometri yang ditentukan. |
-| [intersects(extent)](#intersects_extent_23) | Menentukan apakah geometri ini beririsan dengan batas yang ditentukan. |
-| [intersects(other)](#intersects_other_24) | Menentukan apakah geometri ini dan geometri yang ditentukan beririsan. |
+| [intersection(other)](#intersection_other_22) | Membangun interseksi antara geometri ini dan geometri yang ditentukan. |
+| [intersects(extent)](#intersects_extent_23) | Menentukan apakah geometri ini berpotongan dengan ekstensi yang ditentukan. |
+| [intersects(other)](#intersects_other_24) | Menentukan apakah geometri ini dan geometri yang ditentukan berpotongan. |
 | [overlaps(other)](#overlaps_other_25) | Menentukan apakah geometri ini tumpang tindih dengan geometri yang ditentukan. |
-| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_26) | Menentukan apakah matriks irisan DE-9IM dari geometri ini dan geometri yang ditentukan cocok dengan pola yang diberikan. |
+| [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_26) | Menentukan apakah matriks interseksi DE-9IM dari geometri ini dan geometri yang ditentukan cocok dengan pola yang diberikan. |
 | [replace_polygons_by_lines()](#replace_polygons_by_lines__27) | Mendapatkan poligon yang direpresentasikan sebagai garis dari geometri ini. |
 | [spatially_contains(other)](#spatially_contains_other_28) | Menentukan apakah geometri ini secara spasial mengandung geometri yang ditentukan. |
 | [spatially_equals(other)](#spatially_equals_other_29) | Menentukan apakah geometri ini secara spasial sama dengan geometri yang ditentukan. |
 | [sym_difference(other)](#sym_difference_other_30) | Membangun selisih simetris antara geometri ini dan geometri yang ditentukan. |
-| [to_linear_geometry()](#to_linear_geometry__31) | Mendapatkan versi non-kurva yang kira-kira atau setara dari geometri ini menggunakan <c>tolerance</c> default. |
-| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_32) | Mendapatkan versi non-kurva yang kira-kira atau setara dari geometri ini menggunakan <c>tolerance</c> yang ditentukan. |
+| [to_linear_geometry()](#to_linear_geometry__31) | Menampilkan versi non-kurva yang mendekati atau setara dari geometri ini menggunakan <c>tolerance</c> default. |
+| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_32) | Menampilkan versi non-kurva yang mendekati atau setara dari geometri ini menggunakan <c>tolerance</c> yang ditentukan. |
 | [touches(other)](#touches_other_33) | Menentukan apakah geometri ini dan geometri yang ditentukan bersentuhan. |
 | [union(other)](#union_other_34) | Menggabungkan geometri ini dengan geometri yang ditentukan. |
 | [union(other)](#union_other_35) | Menggabungkan geometri ini dengan geometri yang ditentukan. |
@@ -118,11 +118,11 @@ Ekspor geometri ini ke representasi gambar.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke gambar output. |
+| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Jalur ke gambar keluaran. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Lebar peta. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Tinggi peta. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer yang akan digunakan. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer yang akan digunakan untuk rendering. Jika <see langword=\"null\" />, symbolizer default akan digunakan. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizer yang akan digunakan untuk merender. Jika <see langword="null" />, simbolizer default akan digunakan. |
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_4}
 
@@ -137,11 +137,11 @@ Ekspor geometri ini ke representasi gambar.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| output_path | string | Jalur ke gambar output. |
+| output_path | string | Jalur ke gambar keluaran. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Lebar peta. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Tinggi peta. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer yang akan digunakan. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer yang akan digunakan untuk rendering. Jika <see langword=\"null\" />, symbolizer default akan digunakan. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizer yang akan digunakan untuk merender. Jika <see langword="null" />, simbolizer default akan digunakan. |
 
 ### Method: as_image(width, height, renderer, symbolizer) {#as_image_width_height_renderer_symbolizer_5}
 
@@ -159,7 +159,7 @@ Ekspor geometri ini ke representasi gambar.
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Lebar peta. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Tinggi peta. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer yang akan digunakan. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Symbolizer yang akan digunakan untuk rendering. Jika <see langword=\"null\" />, symbolizer default akan digunakan. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | Simbolizer yang akan digunakan untuk merender. Jika <see langword="null" />, simbolizer default akan digunakan. |
 
 **Returns**
 
@@ -264,7 +264,7 @@ Menentukan apakah geometri ini ditutupi oleh geometri yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini \"spatially covered by\" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially covered by" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: covers(other) {#covers_other_11}
@@ -286,7 +286,7 @@ Menentukan apakah geometri ini menutupi geometri yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini \"spatially covers\" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially covers" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: crosses(other) {#crosses_other_12}
@@ -296,7 +296,7 @@ Menentukan apakah geometri ini menutupi geometri yang ditentukan.
  crosses(other) 
 ```
 
-Menentukan apakah geometri ini dan geometri yang ditentukan saling memotong.
+Menentukan apakah geometri ini dan geometri yang ditentukan bersilangan.
 
 **Parameters:**
 
@@ -308,7 +308,7 @@ Menentukan apakah geometri ini dan geometri yang ditentukan saling memotong.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini \"spatially crosses\" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially crosses" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: difference(other) {#difference_other_13}
@@ -340,7 +340,7 @@ Mengurangi geometri yang ditentukan dari geometri ini.
  disjoint(other) 
 ```
 
-Menentukan apakah geometri ini terpisah dari geometri yang ditentukan.
+Menentukan apakah geometri ini tidak beririsan dengan geometri yang ditentukan.
 
 **Parameters:**
 
@@ -352,7 +352,7 @@ Menentukan apakah geometri ini terpisah dari geometri yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword="true" /> jika geometri ini "spatially disjoint" dari geometri lain. <see langword="false" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially disjoint" dari geometri lain. <see langword="false" /> jika tidak. |
 
 
 ### Method: get_area() {#get_area__15}
@@ -362,7 +362,7 @@ Menentukan apakah geometri ini terpisah dari geometri yang ditentukan.
  get_area() 
 ```
 
-Menghitung area geometri ini.
+Menghitung luas geometri ini.
 
 **Returns**
 
@@ -384,14 +384,14 @@ Menghitung wilayah buffer di sekitar geometri ini.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jarak | double | Lebar wilayah buffer (dalam satuan Spatial Reference). |
-| quadrant_segments | int | Jumlah segmen yang digunakan untuk mendekati kelengkungan 90 derajat.<br/>            Semakin besar angka ini, semakin baik pendekatan kurva yang dihasilkan.<br/>            Default adalah 30. |
+| jarak | double | Lebar wilayah buffer (dalam satuan Referensi Spasial). |
+| quadrant_segments | int | Jumlah segmen yang digunakan untuk mendekati kelengkungan 90 derajat.<br/>            Semakin besar angka ini, semakin baik pendekatan kurva yang dihasilkan.<br/>            Nilai default adalah 30. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang mewakili semua titik yang berada dalam jarak tertentu dari<br/>            geometri ini.<br/>            Tipe hasilnya adalah salah satu dari [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/), [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) atau [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang mewakili semua titik yang berada dalam jarak tertentu dari<br/>            geometri ini.<br/>            Tipe hasilnya bisa berupa [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/), [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) atau [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
 
 
 ### Method: get_centroid() {#get_centroid__17}
@@ -407,7 +407,7 @@ Menghitung centroid geometri ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Centroid dari geometri ini. Jika geometri ini kosong, sebuah titik kosong dikembalikan.<br/>            Centroid sama dengan centroid geometri dengan dimensi tertinggi dalam geometri ini<br/>            (misalnya jika baik titik maupun garis terdapat dalam geometri, hanya garis yang berkontribusi pada centroid). |
+| [IPoint](/psd/python-net/aspose.gis.geometries/ipoint) | Sentroid geometri ini. Jika geometri ini kosong, sebuah titik kosong dikembalikan.<br/>            Sentroid sama dengan sentroid geometri dengan dimensi tertinggi dalam geometri ini<br/>            (misalnya jika titik dan garis keduanya terdapat dalam geometri, hanya garis yang berkontribusi pada sentroid). |
 
 
 ### Method: get_convex_hull() {#get_convex_hull__18}
@@ -423,7 +423,7 @@ Menghitung convex hull geometri ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang mewakili convex hull dari geometri ini.<br/>            Jika geometri ini tidak memiliki titik maka hasilnya adalah [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Jika geometri ini hanya memiliki satu titik maka hasilnya adalah titik tersebut.<br/>            Jika geometri ini hanya memiliki dua titik maka hasilnya adalah [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) dengan titik-titik tersebut.<br/>            Jika geometri ini memiliki tiga atau lebih titik maka hasilnya adalah [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) yang mewakili convex<br/>            hull di sekitar semua titik geometri. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang mewakili convex hull dari geometri ini.<br/>            Jika geometri ini tidak memiliki titik, maka hasilnya adalah [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Jika geometri ini hanya memiliki satu titik, maka hasilnya adalah titik tersebut.<br/>            Jika geometri ini hanya memiliki dua titik, maka hasilnya adalah [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) dengan titik-titik tersebut.<br/>            Jika geometri ini memiliki tiga atau lebih titik, maka hasilnya adalah [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) yang mewakili convex<br/>            hull di sekitar semua titik geometri. |
 
 
 ### Method: get_distance_to(other) {#get_distance_to_other_19}
@@ -445,7 +445,7 @@ Menghitung jarak minimum antara geometri ini dan geometri yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| double | Jika kedua geometri tidak [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/) - jarak antara titik terdekat dari geometri.<br/>            Jika setidaknya satu geometri kosong, -1 dikembalikan. |
+| double | Jika kedua geometri tidak [IGeometry.is_empty](/psd/python-net/aspose.gis.geometries/igeometry/), maka jarak antara titik terdekat dari kedua geometri.<br/>            Jika setidaknya satu geometri kosong, -1 dikembalikan. |
 
 
 ### Method: get_extent() {#get_extent__20}
@@ -455,7 +455,7 @@ Menghitung jarak minimum antara geometri ini dan geometri yang ditentukan.
  get_extent() 
 ```
 
-Menghitung dan mengembalikan batas wilayah geometri ini.
+Menghitung dan mengembalikan batas ekstensi geometri ini.
 
 **Returns**
 
@@ -487,7 +487,7 @@ Menghitung panjang geometri ini.
  intersection(other) 
 ```
 
-Membangun irisan antara geometri ini dan geometri yang ditentukan.
+Membangun interseksi antara geometri ini dan geometri yang ditentukan.
 
 **Parameters:**
 
@@ -509,7 +509,7 @@ Membangun irisan antara geometri ini dan geometri yang ditentukan.
  intersects(extent) 
 ```
 
-Menentukan apakah geometri ini beririsan dengan batas yang ditentukan.
+Menentukan apakah geometri ini berpotongan dengan ekstensi yang ditentukan.
 
 **Parameters:**
 
@@ -521,7 +521,7 @@ Menentukan apakah geometri ini beririsan dengan batas yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini memotong batas; <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini memotong wilayah; <see langword="false" /> sebaliknya. |
 
 
 ### Method: intersects(other) {#intersects_other_24}
@@ -531,7 +531,7 @@ Menentukan apakah geometri ini beririsan dengan batas yang ditentukan.
  intersects(other) 
 ```
 
-Menentukan apakah geometri ini dan geometri yang ditentukan beririsan.
+Menentukan apakah geometri ini dan geometri yang ditentukan berpotongan.
 
 **Parameters:**
 
@@ -543,7 +543,7 @@ Menentukan apakah geometri ini dan geometri yang ditentukan beririsan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini "spatially intersects" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially intersects" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: overlaps(other) {#overlaps_other_25}
@@ -565,7 +565,7 @@ Menentukan apakah geometri ini tumpang tindih dengan geometri yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini "spatially overlaps" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially overlaps" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_26}
@@ -575,20 +575,20 @@ Menentukan apakah geometri ini tumpang tindih dengan geometri yang ditentukan.
  relate(other, intersection_pattern_matrix) 
 ```
 
-Menentukan apakah matriks irisan DE-9IM dari geometri ini dan geometri yang ditentukan cocok dengan pola yang diberikan.
+Menentukan apakah matriks interseksi DE-9IM dari geometri ini dan geometri yang ditentukan cocok dengan pola yang diberikan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri. |
-| intersection_pattern_matrix | string | Pola untuk dicocokkan.<br/>            Ini harus berupa string dengan panjang 9.<br/>            Setiap karakter dalam string mewakili dimensi yang diharapkan dari sebuah perpotongan:<br/>            <ul><br/>            <li>karakter 0 - antara interior geometri.</li><br/>            <li>karakter 1 - antara interior geometri ini dan batas geometri lain.</li><br/>            <li>karakter 2 - antara interior geometri ini dan eksterior geometri lain.</li><br/>            <li>karakter 3 - antara batas geometri ini dan interior geometri lain.</li><br/>            <li>karakter 4 - antara batas-batas geometri.</li><br/>            <li>karakter 5 - antara batas geometri ini dan eksterior geometri lain.</li><br/>            <li>karakter 6 - antara eksterior geometri ini dan interior geometri lain.</li><br/>            <li>karakter 7 - antara eksterior geometri ini dan batas geometri lain.</li><br/>            <li>karakter 8 - antara eksterior geometri.</li><br/>            </ul><br/>            Nilai yang mungkin untuk setiap karakter adalah:<br/>            <ul><br/>            <li>* - nilai apa saja;</li><br/>            <li>F - tidak ada perpotongan;</li><br/>            <li>T - ada perpotongan;</li><br/>            <li>0 - perpotongan titik (mis. titik bersama);</li><br/>            <li>1 - perpotongan garis (mis. segmen garis bersama);</li><br/>            <li>2 - perpotongan area (mis. bagian poligon bersama);</li><br/>            </ul><br/>            Sebagai contoh, pola perpotongan "F0*******" berarti tidak boleh ada perpotongan antara interior geometri dan perpotongan antara batas geometri harus berupa titik.<br/>            Lihat OpenGIS Simple Features Specification untuk detail lebih lanjut tentang pola matriks perpotongan. |
+| intersection_pattern_matrix | string | Polanya untuk dicocokkan.<br/>            Ini harus berupa string dengan panjang 9.<br/>            Setiap karakter dalam string mewakili dimensi yang diharapkan dari sebuah perpotongan:<br/>            <ul><br/>            <li>karakter 0 - antara interior geometri.</li><br/>            <li>karakter 1 - antara interior geometri ini dan batas geometri lain.</li><br/>            <li>karakter 2 - antara interior geometri ini dan eksterior geometri lain.</li><br/>            <li>karakter 3 - antara batas geometri ini dan interior geometri lain.</li><br/>            <li>karakter 4 - antara batas-batas geometri.</li><br/>            <li>karakter 5 - antara batas geometri ini dan eksterior geometri lain.</li><br/>            <li>karakter 6 - antara eksterior geometri ini dan interior geometri lain.</li><br/>            <li>karakter 7 - antara eksterior geometri ini dan batas geometri lain.</li><br/>            <li>karakter 8 - antara eksterior geometri.</li><br/>            </ul><br/>            Nilai yang mungkin untuk setiap karakter adalah:<br/>            <ul><br/>            <li>* - nilai apa saja;</li><br/>            <li>F - tidak ada perpotongan;</li><br/>            <li>T - perpotongan apa saja;</li><br/>            <li>0 - perpotongan titik (mis. titik bersama);</li><br/>            <li>1 - perpotongan garis (mis. segmen garis bersama);</li><br/>            <li>2 - perpotongan area (mis. bagian poligon bersama);</li><br/>            </ul><br/>            Sebagai contoh, pola perpotongan "F0*******" berarti tidak boleh ada perpotongan antara interior geometri<br/>            dan perpotongan antara batas geometri harus berupa titik.<br/>            Lihat OpenGIS Simple Features Specification untuk detail lebih lanjut tentang pola matriks perpotongan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika matriks perpotongan ini cocok dengan pola; <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika matriks perpotongan ini cocok dengan pola; <see langword="false" /> sebaliknya. |
 
 
 ### Method: replace_polygons_by_lines() {#replace_polygons_by_lines__27}
@@ -604,7 +604,7 @@ Mendapatkan poligon yang direpresentasikan sebagai garis dari geometri ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri yang tidak memiliki geometri poligon. Transformasi berikut diterapkan:<br/>            <ul><br/>            <li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) di‑linear-kan<br/>            (diubah menjadi [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/))</li><br/>            <li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) digabungkan menjadi [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)</li><br/>            </ul> |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Suatu geometri yang tidak memiliki geometri poligon. Transformasi berikut diterapkan:<br/>            <ul><br/>            <li> [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) diubah menjadi linear<br/>            (diubah menjadi [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/) )</li><br/>            <li>[GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) digabung menjadi [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)</li><br/>            </ul> |
 
 
 ### Method: spatially_contains(other) {#spatially_contains_other_28}
@@ -626,7 +626,7 @@ Menentukan apakah geometri ini secara spasial mengandung geometri yang ditentuka
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini "spatially contains" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially contains" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: spatially_equals(other) {#spatially_equals_other_29}
@@ -648,7 +648,7 @@ Menentukan apakah geometri ini secara spasial sama dengan geometri yang ditentuk
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini "spatially equals" geometri yang ditentukan. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially equals" geometri yang ditentukan. <see langword="false" /> sebaliknya. |
 
 
 ### Method: sym_difference(other) {#sym_difference_other_30}
@@ -664,13 +664,13 @@ Membangun selisih simetris antara geometri ini dan geometri yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri untuk menghitung selisih simetris dengan. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Suatu geometri untuk menghitung selisih simetris dengan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri yang mewakili selisih simetris antara geometri ini dan argumen. Geometri hasil berisi<br/>            himpunan titik yang ada pada salah satu geometri tetapi tidak ada pada keduanya. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Suatu geometri yang mewakili selisih simetris antara geometri ini dan argumen. Geometri hasil berisi<br/>            himpunan titik yang ada pada salah satu geometri tetapi tidak ada pada keduanya. |
 
 
 ### Method: to_linear_geometry() {#to_linear_geometry__31}
@@ -680,13 +680,13 @@ Membangun selisih simetris antara geometri ini dan geometri yang ditentukan.
  to_linear_geometry() 
 ```
 
-Mendapatkan versi non-kurva yang kira-kira atau setara dari geometri ini menggunakan <c>tolerance</c> default.
+Menampilkan versi non-kurva yang mendekati atau setara dari geometri ini menggunakan <c>tolerance</c> default.
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri yang tidak memiliki geometri kurva. Ini setara dengan <DOM Element: class at 0x2a1791a70d0>.IGeometry.to_linear_geometry()(float) dengan<br/>            toleransi default <c>tolerance</c>. Toleransi default <c>tolerance</c> ditentukan oleh [IGeometry.spatial_reference_system](/psd/python-net/aspose.gis.geometries/igeometry/)<br/>            dari geometri ini:<br/>            <ul><br/>            <li> Untuk SRS terproyeksi, Toleransi adalah 0.001 meter (dalam satuan SRS) </li><br/>            <li> Untuk SRS geografis, Toleransi adalah <c>1e-5</c> derajat (dalam satuan SRS) </li><br/>            <li> Untuk SRS tidak diketahui, Toleransi adalah <c>1e-5</c> </li><br/>            </ul><br/>            Untuk detail lebih lanjut tentang transformasi yang diterapkan, lihat spesifikasi <DOM Element: class at 0x2a1791a70d0>.IGeometry.to_linear_geometry()(float). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang tidak memiliki geometri kurva. Ini adalah ekuivalen dari <DOM Element: class at 0x2a1791a70d0>.IGeometry.to_linear_geometry()(float) dengan<br/>            default <c>tolerance</c>. Tolerance default didefinisikan oleh [IGeometry.spatial_reference_system](/psd/python-net/aspose.gis.geometries/igeometry/)<br/>            dari geometri ini:<br/>            <ul><br/>            <li> Untuk SRS proyeksi, Tolerance adalah 0.001 meter (dalam satuan SRS) </li><br/>            <li> Untuk SRS geografis, Tolerance adalah <c>1e-5</c> derajat (dalam satuan SRS) </li><br/>            <li> Untuk SRS tidak diketahui, Tolerance adalah <c>1e-5</c> </li><br/>            </ul><br/>            Untuk detail lebih lanjut tentang transformasi yang diterapkan, lihat spesifikasi <DOM Element: class at 0x2a1791a70d0>.IGeometry.to_linear_geometry()(float). |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_32}
@@ -696,19 +696,19 @@ Mendapatkan versi non-kurva yang kira-kira atau setara dari geometri ini menggun
  to_linear_geometry(tolerance) 
 ```
 
-Mendapatkan versi non-kurva yang kira-kira atau setara dari geometri ini menggunakan <c>tolerance</c> yang ditentukan.
+Menampilkan versi non-kurva yang mendekati atau setara dari geometri ini menggunakan <c>tolerance</c> yang ditentukan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| tolerance | double | <c>tolerance</c> yang akan digunakan. Hasil dijamin kurang dari <c>tolerance</c> dari geometri melengkung,<br/>            kecuali jumlah titik yang diperlukan untuk melineariskan geometri melebihi maksimum per-kuadran<br/>            yang saat ini sama dengan 10000 titik. |
+| toleransi | double | <c>tolerance</c> yang akan digunakan. Hasilnya dijamin kurang dari <c>tolerance</c> dari<br/>            geometri melengkung, kecuali jumlah titik yang diperlukan untuk melinierkan geometri melebihi maksimum per-kuadran<br/>            yang saat ini sebesar 10000 titik. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri yang tidak memiliki geometri kurva. Transformasi berikut diterapkan:<br/>            <ul><br/>            <li> [GeometryType.CIRCULAR_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/) di-linear-kan<br/>            (diubah menjadi [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/) dengan <paramref name="tolerance" /> yang ditentukan) </li><br/>            <li> [GeometryType.COMPOUND_CURVE](/psd/python-net/aspose.gis.geometries/geometrytype/) digabung menjadi <c>LineString</c> </li><br/>            <li> [GeometryType.CURVE_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) diubah menjadi [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) </li><br/>            <li> [GeometryType.MULTI_CURVE](/psd/python-net/aspose.gis.geometries/geometrytype/) diubah menjadi [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/) </li><br/>            <li> [GeometryType.MULTI_SURFACE](/psd/python-net/aspose.gis.geometries/geometrytype/) diubah menjadi [GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/) </li><br/>            </ul><br/>            Sebagai hasilnya, [IGeometry.has_curve_geometry](/psd/python-net/aspose.gis.geometries/igeometry/) dari geometri output adalah <see langword="false" />. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang tidak memiliki geometri kurva. Transformasi berikut diterapkan:<br/>            <ul><br/>            <li> [GeometryType.CIRCULAR_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s di-linear-kan<br/>            (diubah menjadi [GeometryType.LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s dengan <paramref name="tolerance" /> yang ditentukan) </li><br/>            <li> [GeometryType.COMPOUND_CURVE](/psd/python-net/aspose.gis.geometries/geometrytype/)s digabungkan menjadi <c>LineString</c>s </li><br/>            <li> [GeometryType.CURVE_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s diubah menjadi [GeometryType.POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s </li><br/>            <li> [GeometryType.MULTI_CURVE](/psd/python-net/aspose.gis.geometries/geometrytype/)s diubah menjadi [GeometryType.MULTI_LINE_STRING](/psd/python-net/aspose.gis.geometries/geometrytype/)s </li><br/>            <li> [GeometryType.MULTI_SURFACE](/psd/python-net/aspose.gis.geometries/geometrytype/)s diubah menjadi [GeometryType.MULTI_POLYGON](/psd/python-net/aspose.gis.geometries/geometrytype/)s </li><br/>            </ul><br/>            Sebagai hasilnya, [IGeometry.has_curve_geometry](/psd/python-net/aspose.gis.geometries/igeometry/) dari geometri output adalah <see langword="false" />. |
 
 
 ### Method: touches(other) {#touches_other_33}
@@ -730,7 +730,7 @@ Menentukan apakah geometri ini dan geometri yang ditentukan bersentuhan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini "spatially touches" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially touches" geometri lain. <see langword="false" /> sebaliknya. |
 
 
 ### Method: union(other) {#union_other_34}
@@ -746,13 +746,13 @@ Menggabungkan geometri ini dengan geometri yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri untuk digabungkan dengan. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri untuk digabungkan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri yang mewakili gabungan antara geometri ini dan argumen. Geometri hasil berisi<br/>            himpunan titik yang ada di geometri ini atau di argumen. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang mewakili gabungan antara geometri ini dan argumen. Geometri hasil berisi<br/>            himpunan titik yang ada di geometri ini atau di argumen. |
 
 
 ### Method: union(other) {#union_other_35}
@@ -768,13 +768,13 @@ Menggabungkan geometri ini dengan geometri yang ditentukan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| other | [IGeometry[]](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri untuk digabungkan dengan. |
+| other | [IGeometry[]](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri untuk digabungkan. |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Geometri yang mewakili gabungan antara geometri ini dan argumen. Geometri hasil berisi<br/>            himpunan titik yang ada di geometri ini atau di argumen. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Sebuah geometri yang mewakili gabungan antara geometri ini dan argumen. Geometri hasil berisi<br/>            himpunan titik yang ada di geometri ini atau di argumen. |
 
 
 ### Method: within(extent) {#within_extent_36}
@@ -796,7 +796,7 @@ Menentukan apakah geometri ini berada dalam batas yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini berada dalam batas; <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini berada dalam jangkauan; <see langword="false" /> sebaliknya. |
 
 
 ### Method: within(other) {#within_other_37}
@@ -818,6 +818,6 @@ Menentukan apakah geometri ini berada dalam geometri yang ditentukan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" /> jika geometri ini "spatially within" geometri lain. <see langword=\"false\" /> sebaliknya. |
+| bool | <see langword="true" /> jika geometri ini "spatially within" geometri lain. <see langword="false" /> sebaliknya. |
 
 

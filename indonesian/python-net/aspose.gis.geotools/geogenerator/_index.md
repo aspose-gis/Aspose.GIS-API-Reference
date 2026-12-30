@@ -16,10 +16,10 @@ url: /id/python-net/aspose.gis.geotools/geogenerator/
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Membuat Enumerator ILineString baru dengan sejumlah item acak yang diberikan, semuanya berada dalam rentang tertentu. |
+| [produce_lines(rect, options)](#produce_lines_rect_options_1) | Membuat Enumerator ILineString baru dengan jumlah item acak yang diberikan, semuanya berada dalam rentang yang diberikan. |
 | [produce_points(rect, options)](#produce_points_rect_options_2) | Membuat array titik yang termasuk dalam area yang ditentukan. |
-| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Membuat Enumerator IPolygon baru dengan sejumlah item acak yang diberikan, semuanya berada dalam rentang tertentu. |
-| [produce_stars(rect, options)](#produce_stars_rect_options_4) | Membuat array bintang, semuanya berada dalam rentang tertentu. |
+| [produce_polygons(rect, options)](#produce_polygons_rect_options_3) | Membuat Enumerator IPolygon baru dengan jumlah item acak yang diberikan, semuanya berada dalam rentang yang diberikan. |
+| [produce_stars(rect, options)](#produce_stars_rect_options_4) | Membuat array bintang, semuanya berada dalam rentang yang diberikan. |
 
 
 ### Method: produce_lines(rect, options)  [static] {#produce_lines_rect_options_1}
@@ -29,7 +29,7 @@ url: /id/python-net/aspose.gis.geotools/geogenerator/
  produce_lines(rect, options) 
 ```
 
-Membuat Enumerator ILineString baru dengan sejumlah item acak yang diberikan, semuanya berada dalam rentang tertentu.
+Membuat Enumerator ILineString baru dengan jumlah item acak yang diberikan, semuanya berada dalam rentang yang diberikan.
 
 **Parameters:**
 
@@ -75,7 +75,7 @@ Membuat array titik yang termasuk dalam area yang ditentukan.
  produce_polygons(rect, options) 
 ```
 
-Membuat Enumerator IPolygon baru dengan sejumlah item acak yang diberikan, semuanya berada dalam rentang tertentu.
+Membuat Enumerator IPolygon baru dengan jumlah item acak yang diberikan, semuanya berada dalam rentang yang diberikan.
 
 **Parameters:**
 
@@ -88,7 +88,7 @@ Membuat Enumerator IPolygon baru dengan sejumlah item acak yang diberikan, semua
 
 | Tipe | Deskripsi |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array poligon (lihat enumerasi dari <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array poligon (see enumeration of <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
 
 
 ### Method: produce_stars(rect, options)  [static] {#produce_stars_rect_options_4}
@@ -98,19 +98,19 @@ Membuat Enumerator IPolygon baru dengan sejumlah item acak yang diberikan, semua
  produce_stars(rect, options) 
 ```
 
-Membuat array bintang, semuanya berada dalam rentang tertentu.
+Membuat array bintang, semuanya berada dalam rentang yang diberikan.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | rect | [Extent](/psd/python-net/aspose.gis/extent) | Area yang ditentukan (see <see cref="T:Aspose.Gis.Extent">Extent</see>) |
-| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Opsi pembuatan poligon (lihat <see cref="T:Aspose.Gis.GeoTools.StarGeneratorOptions">StarGeneratorOptions</see>) |
+| options | [StarGeneratorOptions](/psd/python-net/aspose.gis.geotools/stargeneratoroptions) | Opsi pembuatan poligon (see <see cref="T:Aspose.Gis.GeoTools.StarGeneratorOptions">StarGeneratorOptions</see>) |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array bintang (lihat enumerasi dari <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IPolygon> | Array bintang (see enumeration of <see cref="T:Aspose.Gis.Geometries.IPolygon">IPolygon</see>) |
 
 

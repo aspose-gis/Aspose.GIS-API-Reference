@@ -1,5 +1,5 @@
 ---
-title: "Kelas Ellipse"
+title: "Ellipse Kelas"
 type: docs
 weight: 260
 url: /id/python-net/aspose.gis.common/ellipse/

@@ -18,14 +18,14 @@ url: /id/python-net/aspose.gis.labeling/simplelabelposition/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | Menginisialisasi sebuah instance baru dari kelas SimpleLabelPosition |
+| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | Menginisialisasi instance baru dari kelas SimpleLabelPosition |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r |    |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | bounding_tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
-| biaya | double | r |  |
+| cost | double | r |  |
 | rotasi | double | r |  |
 
 
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.labeling/simplelabelposition/
  SimpleLabelPosition(rectangle, rotation, cost) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas SimpleLabelPosition
+Menginisialisasi instance baru dari kelas SimpleLabelPosition
 
 **Parameters:**
 
@@ -44,5 +44,5 @@ Menginisialisasi sebuah instance baru dari kelas SimpleLabelPosition
 | :- | :- | :- |
 | rectangle | [Rectangle](/psd/python-net/aspose.gis.common/rectangle/) |  |
 | rotasi | double |  |
-| biaya | double |  |
+| cost | double |  |
 

@@ -25,7 +25,7 @@ url: /id/python-net/aspose.gis.rendering.labelings/linelabelplacement/
 | :- | :- | :- | :- |
 | alignment | [LineLabelAlignment](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment) | r/w | Menentukan bagaimana label disejajarkan dengan jalur linier. Defaultnya adalah [LineLabelAlignment.PARALLEL](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/). |
 | max_angle_delta | double | r/w | Saat digunakan dengan [LineLabelAlignment.CURVED](/psd/python-net/aspose.gis.rendering.labelings/linelabelalignment/) menetapkan sudut maksimum dalam derajat antara dua<br/>            karakter berurutan dalam label melengkung. Defaultnya adalah 25. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Offset dari jalur linier.<br/>            Nilai positif mengoffset ke kiri garis, nilai negatif ke kanan. Defaultnya adalah 0. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Offset dari jalur linier.<br/>            Nilai positif menggeser ke kiri garis, nilai negatif ke kanan. Defaultnya adalah 0. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
@@ -54,7 +54,7 @@ Membuat instance baru.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| other | [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement) | [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement/) lain untuk menyalin data darinya. |
+| other | [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement) | Yang lain [LineLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/linelabelplacement/) untuk menyalin data darinya. |
 
 ### Method: clone() {#clone__1}
 
@@ -69,6 +69,6 @@ Menggandakan instance ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Klon dari instance ini. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Sebuah klon dari instance ini. |
 
 

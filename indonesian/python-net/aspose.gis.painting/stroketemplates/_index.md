@@ -1,5 +1,5 @@
 ---
-title: "Kelas StrokeTemplates"
+title: "StrokeTemplates Kelas"
 type: docs
 weight: 140
 url: /id/python-net/aspose.gis.painting/stroketemplates/

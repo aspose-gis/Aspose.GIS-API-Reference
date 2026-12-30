@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MapLayerOptions()](#MapLayerOptions__1) | Menginisialisasi sebuah instance baru dari kelas MapLayerOptions |
+| [MapLayerOptions()](#MapLayerOptions__1) | Menginisialisasi instance baru dari kelas MapLayerOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /id/python-net/aspose.gis.geotools.layersmap/maplayeroptions/
  MapLayerOptions() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas MapLayerOptions
+Menginisialisasi instance baru dari kelas MapLayerOptions
 

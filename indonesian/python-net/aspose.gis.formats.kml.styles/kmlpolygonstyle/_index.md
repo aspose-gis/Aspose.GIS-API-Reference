@@ -22,7 +22,7 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| warna | System.Drawing.Color | r/w | Menentukan warna elemen grafis. Nilai default . |
+| color | System.Drawing.Color | r/w | Menentukan warna elemen grafis. Nilai default . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Menentukan mode warna elemen grafis. Nilai Default: normal. |
 | fill | bool | r/w | Menentukan apakah mengisi poligon. Nilai default adalah <see langword="true" />. |
 | outline | bool | r/w | Menentukan apakah memberi garis tepi pada poligon. Nilai default adalah <see langword="true" />. |

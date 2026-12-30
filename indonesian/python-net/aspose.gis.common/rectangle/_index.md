@@ -1,5 +1,5 @@
 ---
-title: "Kelas Rectangle"
+title: "Rectangle Kelas"
 type: docs
 weight: 810
 url: /id/python-net/aspose.gis.common/rectangle/
@@ -22,7 +22,7 @@ url: /id/python-net/aspose.gis.common/rectangle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| luas | double | r |  |
+| area | double | r |  |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | bottom_right | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |

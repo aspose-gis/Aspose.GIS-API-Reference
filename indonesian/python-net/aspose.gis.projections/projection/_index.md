@@ -1,5 +1,5 @@
 ---
-title: "Kelas Projection"
+title: "Kelas Proyeksi"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.projections/projection/
@@ -59,8 +59,8 @@ url: /id/python-net/aspose.gis.projections/projection/
 | :- | :- | :- |
 | easting | double |  |
 | northing | double |  |
-| longitude | float[] |  |
-| latitude | float[] |  |
+| garis bujur | float[] |  |
+| garis lintang | float[] |  |
 
 **Returns**
 
@@ -82,8 +82,8 @@ url: /id/python-net/aspose.gis.projections/projection/
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| longitude | double |  |
-| latitude | double |  |
+| garis bujur | double |  |
+| garis lintang | double |  |
 | easting | float[] |  |
 | northing | float[] |  |
 

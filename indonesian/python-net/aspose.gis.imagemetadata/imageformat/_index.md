@@ -1,5 +1,5 @@
 ---
-title: "Enumerasi ImageFormat"
+title: "ImageFormat Enumerasi"
 type: docs
 weight: 50
 url: /id/python-net/aspose.gis.imagemetadata/imageformat/
@@ -16,12 +16,12 @@ Menentukan format file gambar.
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| BMP | format gambar Bmp |
-| EMF | format gambar Emf |
-| EXIF | format gambar Exif |
-| GIF | format gambar Gif |
-| ICON | format gambar Icon |
-| JPEG | format gambar Jpeg |
+| BMP | Bmp format gambar |
+| EMF | Emf format gambar |
+| EXIF | Exif format gambar |
+| GIF | Gif format gambar |
+| ICON | Icon format gambar |
+| JPEG | Jpeg format gambar |
 | MEMORY_BMP | format gambar MemoryBmp |
 | PNG | format gambar Png |
 | TIFF | format gambar Tiff |

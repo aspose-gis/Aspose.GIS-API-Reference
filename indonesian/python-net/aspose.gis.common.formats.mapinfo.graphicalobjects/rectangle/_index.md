@@ -1,5 +1,5 @@
 ---
-title: "Kelas Rectangle"
+title: "Rectangle Kelas"
 type: docs
 weight: 110
 url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle/

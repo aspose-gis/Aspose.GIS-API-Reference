@@ -1,5 +1,5 @@
 ---
-title: "KmlCoordinate Kelas"
+title: "KmlCoordinate Class"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
@@ -21,9 +21,9 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | x | double | r/w | Komponen X dari sebuah titik. Nilai default adalah 0.5. |
-| x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Satuan di mana nilai X ditentukan. Nilai default adalah [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
+| x_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Unit di mana nilai X ditentukan. Nilai default adalah [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
 | y | double | r/w | Komponen Y dari sebuah titik. Nilai default adalah 0.5. |
-| y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Satuan di mana nilai Y ditentukan. Nilai default adalah [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
+| y_units | [KmlUnits](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits) | r/w | Unit di mana nilai Y ditentukan. Nilai default adalah [KmlUnits.FRACTION](/psd/python-net/aspose.gis.formats.kml.styles/kmlunits/). |
 
 
 ### Constructor: KmlCoordinate() {#KmlCoordinate__1}

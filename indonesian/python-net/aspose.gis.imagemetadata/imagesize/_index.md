@@ -1,5 +1,5 @@
 ---
-title: "Kelas ImageSize"
+title: "ImageSize Class"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.imagemetadata/imagesize/

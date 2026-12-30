@@ -1,5 +1,5 @@
 ---
-title: "Kelas WktString"
+title: "WktString Kelas"
 type: docs
 weight: 50
 url: /id/python-net/aspose.gis.common.formats.wkt/wktstring/

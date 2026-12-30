@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Menginisialisasi instance baru dari kelas XmlQualifiedNamespace |
+| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Menginisialisasi sebuah instance baru dari kelas XmlQualifiedNamespace |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /id/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
  XmlQualifiedNamespace() 
 ```
 
-Menginisialisasi instance baru dari kelas XmlQualifiedNamespace
+Menginisialisasi sebuah instance baru dari kelas XmlQualifiedNamespace
 

@@ -18,7 +18,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Line()](#Line__1) | Menginisialisasi instance baru dari kelas Line |
+| [Line()](#Line__1) | Menginisialisasi sebuah instance baru dari kelas Line |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
  Line() 
 ```
 
-Menginisialisasi instance baru dari kelas Line
+Menginisialisasi sebuah instance baru dari kelas Line
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

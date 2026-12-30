@@ -1,5 +1,5 @@
 ---
-title: "Kelas QueryableLayerExtension"
+title: "QueryableLayerExtension Kelas"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.formats.database.fromdefinition/queryablelayerextension/

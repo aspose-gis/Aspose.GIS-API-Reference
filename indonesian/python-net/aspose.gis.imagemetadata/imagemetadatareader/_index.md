@@ -1,5 +1,5 @@
 ---
-title: "Kelas ImageMetadataReader"
+title: "ImageMetadataReader Class"
 type: docs
 weight: 30
 url: /id/python-net/aspose.gis.imagemetadata/imagemetadatareader/
@@ -16,23 +16,23 @@ url: /id/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [get_reader(file_name)](#get_reader_file_name_1) | Membuat instance pembaca untuk tag EXIF |
-| [get_reader(stream)](#get_reader_stream_2) | Membuat instance pembaca untuk tag EXIF |
+| [get_reader(file_name)](#get_reader_file_name_1) | Membuat instance pembaca untuk tag-tag EXIF |
+| [get_reader(stream)](#get_reader_stream_2) | Membuat instance pembaca untuk tag-tag EXIF |
 | [read_data()](#read_data__3) | Mengekstrak semua tag EXIF yang didukung |
 | [save(file_name)](#save_file_name_4) | Simpan ke file baru karena file asli terkunci untuk perubahan |
 | [save(file_name, format)](#save_file_name_format_5) | Simpan ke file baru karena file asli terkunci untuk perubahan |
 | [save(stream)](#save_stream_6) | Menyimpan perubahan ke aliran terpisah |
 | [save(stream, format)](#save_stream_format_7) | Menyimpan perubahan ke aliran terpisah |
-| [set_artist(artist)](#set_artist_artist_8) | Menyimpan tag EXIF Artist, menambah atau menimpa data. |
+| [set_artist(artist)](#set_artist_artist_8) | Menyimpan tag EXIF Artist, menambahkan atau menimpa data. |
 | [set_description(description)](#set_description_description_9) | Menyimpan tag EXIF ImageDescription, menambahkan atau menimpa data. |
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Menyimpan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, dan GPSLongitude, menambahkan atau menimpa data. |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | Menyimpan tag EXIF ImageWidth dan ImageHeight, menambahkan atau menimpa data. |
 | [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Menyimpan tag EXIF ModifyDate (DataTime), menambahkan atau menimpa data. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | Ia mencoba menemukan tag EXIF Artist, jika tag tidak ditemukan ia mengembalikan null |
-| [try_get_description(description)](#try_get_description_description_14) | Ia mencoba menemukan tag EXIF ImageDescription, jika tag tidak ditemukan ia mengembalikan null |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Ia mencoba menemukan sekumpulan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, jika tag tidak ada ia mengembalikan null |
-| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Ia mencoba menemukan sekumpulan tag EXIF ImageWidth dan ImageHeight, jika tag tidak ada ia mengembalikan null |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Ia mencoba menemukan tag EXIF ModifyDate (DataTime), jika tag tidak ditemukan ia mengembalikan nilai default DataTime |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | Ia mencoba menemukan tag EXIF Artist, jika tag tidak ditemukan maka mengembalikan null |
+| [try_get_description(description)](#try_get_description_description_14) | Ia mencoba menemukan tag EXIF ImageDescription, jika tag tidak ditemukan maka mengembalikan null |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Ia mencoba menemukan sekumpulan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, jika tag tidak ada maka mengembalikan null |
+| [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Ia mencoba menemukan sekumpulan tag EXIF ImageWidth dan ImageHeight, jika tag tidak ada maka mengembalikan null |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Ia mencoba menemukan tag EXIF ModifyDate (DataTime), jika tag tidak ditemukan maka mengembalikan nilai default DataTime |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -42,13 +42,13 @@ url: /id/python-net/aspose.gis.imagemetadata/imagemetadatareader/
  get_reader(file_name) 
 ```
 
-Membuat instance pembaca untuk tag EXIF
+Membuat instance pembaca untuk tag-tag EXIF
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| file_name | string | Nama lengkap file gambar. |
+| file_name | string | Nama lengkap berkas gambar. |
 
 **Returns**
 
@@ -64,7 +64,7 @@ Membuat instance pembaca untuk tag EXIF
  get_reader(stream) 
 ```
 
-Membuat instance pembaca untuk tag EXIF
+Membuat instance pembaca untuk tag-tag EXIF
 
 **Parameters:**
 
@@ -108,7 +108,7 @@ Simpan ke file baru karena file asli terkunci untuk perubahan
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| file_name | string | Nama lengkap file tujuan |
+| file_name | string | Nama lengkap berkas tujuan |
 
 ### Method: save(file_name, format) {#save_file_name_format_5}
 
@@ -123,7 +123,7 @@ Simpan ke file baru karena file asli terkunci untuk perubahan
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| file_name | string | Nama lengkap file tujuan |
+| file_name | string | Nama lengkap berkas tujuan |
 | format | [ImageFormat](/psd/python-net/aspose.gis.imagemetadata/imageformat) | Menentukan format untuk penyimpanan |
 
 ### Method: save(stream) {#save_stream_6}
@@ -164,13 +164,13 @@ Menyimpan perubahan ke aliran terpisah
  set_artist(artist) 
 ```
 
-Menyimpan tag EXIF Artist, menambah atau menimpa data.
+Menyimpan tag EXIF Artist, menambahkan atau menimpa data.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| artist | string | Artis. |
+| seniman | string | Artis. |
 
 ### Method: set_description(description) {#set_description_description_9}
 
@@ -185,7 +185,7 @@ Menyimpan tag EXIF ImageDescription, menambahkan atau menimpa data.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | string | Deskripsi. |
+| deskripsi | string | Deskripsi. |
 
 ### Method: set_geo_location(latitude, longitude) {#set_geo_location_latitude_longitude_10}
 
@@ -200,8 +200,8 @@ Menyimpan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, dan GPSLongitud
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| latitude | double | Lintang. |
-| longitude | double | Bujur. |
+| garis lintang | double | Lintang. |
+| garis bujur | double | Bujur. |
 
 ### Method: set_image_size(width, height) {#set_image_size_width_height_11}
 
@@ -241,13 +241,13 @@ Menyimpan tag EXIF ModifyDate (DataTime), menambahkan atau menimpa data.
  try_get_artist(artist) 
 ```
 
-Ia mencoba menemukan tag EXIF Artist, jika tag tidak ditemukan ia mengembalikan null
+Ia mencoba menemukan tag EXIF Artist, jika tag tidak ditemukan maka mengembalikan null
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| artist | String | Artis. |
+| seniman | String | Artis. |
 
 **Returns**
 
@@ -263,13 +263,13 @@ Ia mencoba menemukan tag EXIF Artist, jika tag tidak ditemukan ia mengembalikan 
  try_get_description(description) 
 ```
 
-Ia mencoba menemukan tag EXIF ImageDescription, jika tag tidak ditemukan ia mengembalikan null
+Ia mencoba menemukan tag EXIF ImageDescription, jika tag tidak ditemukan maka mengembalikan null
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| description | String | Deskripsi. |
+| deskripsi | String | Deskripsi. |
 
 **Returns**
 
@@ -285,7 +285,7 @@ Ia mencoba menemukan tag EXIF ImageDescription, jika tag tidak ditemukan ia meng
  try_get_geo_location(geo_location) 
 ```
 
-Ia mencoba menemukan sekumpulan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, jika tag tidak ada ia mengembalikan null
+Ia mencoba menemukan sekumpulan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude, jika tag tidak ada maka mengembalikan null
 
 **Parameters:**
 
@@ -307,7 +307,7 @@ Ia mencoba menemukan sekumpulan tag EXIF GPSLatitudeRef, GPSLongitudeRef, GPSLat
  try_get_image_size(image_size) 
 ```
 
-Ia mencoba menemukan sekumpulan tag EXIF ImageWidth dan ImageHeight, jika tag tidak ada ia mengembalikan null
+Ia mencoba menemukan sekumpulan tag EXIF ImageWidth dan ImageHeight, jika tag tidak ada maka mengembalikan null
 
 **Parameters:**
 
@@ -329,7 +329,7 @@ Ia mencoba menemukan sekumpulan tag EXIF ImageWidth dan ImageHeight, jika tag ti
  try_get_modify_date(modify_date) 
 ```
 
-Ia mencoba menemukan tag EXIF ModifyDate (DataTime), jika tag tidak ditemukan ia mengembalikan nilai default DataTime
+Ia mencoba menemukan tag EXIF ModifyDate (DataTime), jika tag tidak ditemukan maka mengembalikan nilai default DataTime
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "Kelas StringOperations"
+title: "StringOperations Kelas"
 type: docs
 weight: 870
 url: /id/python-net/aspose.gis.common/stringoperations/

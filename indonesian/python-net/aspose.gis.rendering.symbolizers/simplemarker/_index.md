@@ -32,8 +32,8 @@ url: /id/python-net/aspose.gis.rendering.symbolizers/simplemarker/
 | size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan ukuran penanda. |
 | stroke_color | System.Drawing.Color | r/w | Menentukan warna dan transparansi yang diberikan pada garis. |
 | stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan jarak dari awal garis ke permulaan pola dash. |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Menentukan array jarak yang menentukan panjang dash dan spasi bergantian<br/>            dalam garis putus-putus. |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Menentukan bagaimana garis dirender pada pertemuan segmen garis. |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | Menentukan array jarak yang menentukan panjang dash dan spasi bergantian<br/>            pada garis putus-putus. |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | Menentukan bagaimana garis dirender pada perpotongan segmen garis. |
 | stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | Menentukan bagaimana garis simbol harus digambar. |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Menentukan lebar garis. |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Menentukan sisi mana dari bentuk penanda yang akan disejajarkan secara vertikal dengan lokasi titik. |
@@ -81,6 +81,6 @@ Menggandakan instance ini.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker) | Klon dari instance ini. |
+| [SimpleMarker](/psd/python-net/aspose.gis.rendering.symbolizers/simplemarker) | Sebuah klon dari instance ini. |
 
 

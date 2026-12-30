@@ -1,5 +1,5 @@
 ---
-title: "KmlLineStyle Kelas"
+title: "KmlLineStyle Class"
 type: docs
 weight: 90
 url: /id/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
@@ -22,9 +22,9 @@ url: /id/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| warna | System.Drawing.Color | r/w | Menentukan warna elemen grafis. Nilai default . |
+| color | System.Drawing.Color | r/w | Menentukan warna elemen grafis. Nilai default . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Menentukan mode warna elemen grafis. Nilai Default: normal. |
-| width | double | r/w | Lebar garis, dalam pixel. Nilai Default adalah '1'. |
+| width | double | r/w | Lebar garis, dalam piksel. Nilai Default adalah '1'. |
 
 
 ### Constructor: KmlLineStyle() {#KmlLineStyle__1}

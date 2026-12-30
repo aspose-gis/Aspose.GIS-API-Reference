@@ -1,5 +1,5 @@
 ---
-title: "Enumerasi WktTokenType"
+title: "WktTokenType Enumerasi"
 type: docs
 weight: 110
 url: /id/python-net/aspose.gis.common.formats.wkt/wkttokentype/
@@ -16,14 +16,14 @@ url: /id/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 ## **Members**
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
-| TUTUP |  |
-| KOMA |  |
+| CLOSE |  |
+| COMMA |  |
 | DATE_TIME |  |
 | EOF |  |
 | EQUALS |  |
 | INVALID |  |
-| KATA KUNCI |  |
+| KEYWORD |  |
 | NUMBER |  |
-| OPEN |  |
+| BUKA |  |
 | SEMI_COLON |  |
 | STRING |  |

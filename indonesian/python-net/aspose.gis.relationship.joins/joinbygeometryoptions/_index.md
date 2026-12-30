@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis.relationship.joins/joinbygeometryoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| joined_attributes_prefix | string | r/w | Menentukan string awalan untuk nama atribut yang digabungkan. Default adalah "joined_". |
+| joined_attributes_prefix | string | r/w | Menentukan string awalan untuk nama-nama atribut yang digabungkan. Defaultnya adalah "joined_". |
 | jari-jari | double | r/w | Menentukan radius untuk mencari geometri yang digabungkan. |
 
 

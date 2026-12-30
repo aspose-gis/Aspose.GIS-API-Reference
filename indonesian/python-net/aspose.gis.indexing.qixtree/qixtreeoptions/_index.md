@@ -1,5 +1,5 @@
 ---
-title: "Kelas QixTreeOptions"
+title: "QixTreeOptions Kelas"
 type: docs
 weight: 20
 url: /id/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [QixTreeOptions()](#QixTreeOptions__1) | Menginisialisasi instance baru dari kelas QixTreeOptions |
+| [QixTreeOptions()](#QixTreeOptions__1) | Menginisialisasi sebuah instance baru dari kelas QixTreeOptions |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -30,5 +30,5 @@ url: /id/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
  QixTreeOptions() 
 ```
 
-Menginisialisasi instance baru dari kelas QixTreeOptions
+Menginisialisasi sebuah instance baru dari kelas QixTreeOptions
 

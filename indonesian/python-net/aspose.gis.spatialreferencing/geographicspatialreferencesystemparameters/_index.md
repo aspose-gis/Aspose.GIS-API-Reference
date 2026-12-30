@@ -1,5 +1,5 @@
 ---
-title: "Kelas GeographicSpatialReferenceSystemParameters"
+title: "GeographicSpatialReferenceSystemParameters Class"
 type: docs
 weight: 90
 url: /id/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/
@@ -26,7 +26,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesyst
 | latitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Sumbu yang menggambarkan lintang. Default adalah sumbu dengan arah utara. |
 | longitude_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Sumbu yang menggambarkan bujur. Default adalah sumbu dengan arah timur. |
 | nama | string | r/w | Nama SRS geografis. Default adalah "Unnamed". |
-| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Meridian utama dari SRS ini. Defaultnya [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
+| prime_meridian | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r/w | Meridian utama dari SRS ini. Default adalah [PrimeMeridian.greenwich](/psd/python-net/aspose.gis.spatialreferencing/primemeridian/). |
 
 
 ### Constructor: GeographicSpatialReferenceSystemParameters() {#GeographicSpatialReferenceSystemParameters__1}

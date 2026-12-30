@@ -1,5 +1,5 @@
 ---
-title: "Kelas GeometryOperations"
+title: "GeometryOperations Kelas"
 type: docs
 weight: 40
 url: /id/python-net/aspose.gis.geotools/geometryoperations/
@@ -17,14 +17,14 @@ url: /id/python-net/aspose.gis.geotools/geometryoperations/
 | **Name** | **Deskripsi** |
 | :- | :- |
 | [build_centerline(polygon)](#build_centerline_polygon_1) | Bangun diagram garis tengah untuk poligon |
-| [build_centerline(sites)](#build_centerline_sites_2) | Bangun diagram garis tengah untuk koleksi titik (situs) |
+| [build_centerline(sites)](#build_centerline_sites_2) | Bangun diagram garis tengah untuk kumpulan titik (situs) |
 | [close_linear_ring(geometry)](#close_linear_ring_geometry_3) | Menutup segmen geometris dalam cincin jika diperlukan. |
 | [create_midpoints(geometry)](#create_midpoints_geometry_4) | Buat titik tengah dengan menambahkan titik baru di tengah setiap segmen. |
 | [delete_near_points(geometry, options)](#delete_near_points_geometry_options_5) | Hapus titik yang terlalu dekat satu sama lain. |
 | [extract_geometry_collection(layer)](#extract_geometry_collection_layer_6) | Ekstrak koleksi geometri dari lapisan |
-| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Dapatkan Panjang garis tengah |
-| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Dapatkan Panjang garis tengah |
-| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Bangun diagram "Voronoi" untuk koleksi titik (situs) |
+| [get_centerline_length(polygon)](#get_centerline_length_polygon_7) | Dapatkan Panjang Garis Tengah |
+| [get_centerline_length(sites)](#get_centerline_length_sites_8) | Dapatkan Panjang Garis Tengah |
+| [make_voronoi_graph(sites)](#make_voronoi_graph_sites_9) | Bangun diagram "Voronoi" untuk kumpulan titik (situs) |
 | [order_geometry_collection(geometry)](#order_geometry_collection_geometry_10) | Urutkan koleksi geometri berdasarkan tipe menjadi empat koleksi (titik, garis, poligon, dan tipe lainnya) |
 | [simplify_segments(geometry, options)](#simplify_segments_geometry_options_11) | Hapus titik yang berada pada segmen yang sama. |
 
@@ -58,7 +58,7 @@ Bangun diagram garis tengah untuk poligon
  build_centerline(sites) 
 ```
 
-Bangun diagram garis tengah untuk koleksi titik (situs)
+Bangun diagram garis tengah untuk kumpulan titik (situs)
 
 **Parameters:**
 
@@ -153,13 +153,13 @@ Ekstrak koleksi geometri dari lapisan
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan input |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan masukan |
 
 **Returns**
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Koleksi berisi semua geometri lapisan input |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Koleksi berisi semua geometri dari lapisan masukan |
 
 
 ### Method: get_centerline_length(polygon)  [static] {#get_centerline_length_polygon_7}
@@ -169,7 +169,7 @@ Ekstrak koleksi geometri dari lapisan
  get_centerline_length(polygon) 
 ```
 
-Dapatkan Panjang garis tengah
+Dapatkan Panjang Garis Tengah
 
 **Parameters:**
 
@@ -191,7 +191,7 @@ Dapatkan Panjang garis tengah
  get_centerline_length(sites) 
 ```
 
-Dapatkan Panjang garis tengah
+Dapatkan Panjang Garis Tengah
 
 **Parameters:**
 
@@ -213,7 +213,7 @@ Dapatkan Panjang garis tengah
  make_voronoi_graph(sites) 
 ```
 
-Bangun diagram "Voronoi" untuk koleksi titik (situs)
+Bangun diagram "Voronoi" untuk kumpulan titik (situs)
 
 **Parameters:**
 

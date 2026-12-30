@@ -23,12 +23,12 @@ url: /id/python-net/aspose.gis/featureattribute/
 | :- | :- | :- | :- |
 | can_be_null | bool | r/w | Mendapatkan nilai yang menunjukkan apakah instance ini dapat bernilai null. |
 | can_be_unset | bool | r/w | Mendapatkan atau mengatur nilai yang menunjukkan apakah nilai untuk atribut ini dapat diabaikan. |
-| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Mendapatkan tipe data dari atribut. |
-| default_value | object | r/w | Mendapatkan atau mengatur nilai untuk atribut, yang menunjukkan data yang hilang. |
+| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Mendapatkan tipe data atribut. |
+| default_value | objek | r/w | Mendapatkan atau mengatur nilai untuk atribut, yang menunjukkan data yang hilang. |
 | has_custom_default_value | bool | r | Mendapatkan nilai yang menunjukkan apakah nilai default yang telah ditentukan untuk atribut ini telah ditimpa dengan nilai khusus. |
 | is_locked | bool | r | Mendapatkan nilai yang menunjukkan apakah atribut ini terkunci. |
 | nama | string | r/w | Mendapatkan nama atribut. |
-| precision | Nullable<int> | r/w | Mendapatkan atau mengatur jumlah maksimum digit desimal yang disimpan. |
+| presisi | Nullable<int> | r/w | Mendapatkan atau mengatur jumlah maksimum digit desimal yang disimpan. |
 | type_name | string | r/w | Nama tipe dari atribut. |
 | width | Nullable<int> | r/w | Mendapatkan atau mengatur lebar maksimum yang diizinkan untuk representasi karakter dari atribut. |
 ## **Methods**
@@ -51,7 +51,7 @@ Menginisialisasi instance baru dari kelas [FeatureAttribute](/psd/python-net/asp
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | nama | string | Nama atribut. |
-| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Tipe data dari atribut. |
+| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Tipe data atribut. |
 
 ### Constructor: FeatureAttribute(name, data_type, can_be_null) {#FeatureAttribute_name_data_type_can_be_null_2}
 
@@ -67,6 +67,6 @@ Menginisialisasi instance baru dari kelas [FeatureAttribute](/psd/python-net/asp
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | nama | string | Nama atribut. |
-| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Tipe data dari atribut. |
-| can_be_null | bool | <see langword=\"true\" /> jika instance ini dapat null; jika tidak, <see langword=\"false\" />. |
+| data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Tipe data atribut. |
+| can_be_null | bool | <see langword="true" /> jika instance ini dapat bernilai null; jika tidak, <see langword="false" />. |
 

@@ -22,7 +22,7 @@ url: /id/python-net/aspose.gis.spatialreferencing/localdatum/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| datum_type | int | r | Sebuah angka bulat, menunjukkan metode pengukuran yang telah digunakan. |
+| tipe_datum | int | r | Sebuah bilangan bulat, yang menunjukkan metode pengukuran yang telah digunakan. |
 | epsg_code | int | r | Jika pengenal objek ini adalah pengenal EPSG - kembalikan kodenya. Jika tidak - kembalikan -1. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Pengenal objek yang dapat diidentifikasi ini. |
 | nama | string | r | Nama objek ini. |
@@ -42,6 +42,6 @@ Buat instance baru.
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
 | nama | string | nama datum. |
-| datum_type | int | angka bulat, mewakili tipe datum. |
+| tipe_datum | int | bilangan bulat, yang mewakili tipe datum. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | pengidentifikasi datum. |
 

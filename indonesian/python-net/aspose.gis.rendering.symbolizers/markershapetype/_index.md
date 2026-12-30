@@ -17,8 +17,8 @@ Jenis bentuk penanda.
 | **Nama anggota** | **Deskripsi** |
 | :- | :- |
 | CIRCLE | Bentuk lingkaran. |
-| CROSS | Bentuk silang. |
+| CROSS | Bentuk salib. |
 | SQUARE | Bentuk persegi. |
 | STAR | Bentuk bintang. |
-| TRIANGLE | Triangle shape. |
+| TRIANGLE | Bentuk segitiga. |
 | X | Bentuk huruf 'X'. |

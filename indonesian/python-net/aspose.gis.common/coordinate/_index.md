@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.common/coordinate/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [Coordinate()](#Coordinate__1) | Menginisialisasi instance baru dari kelas Coordinate |
-| [Coordinate(x, y)](#Coordinate_x_y_2) | Menginisialisasi instance baru dari kelas Coordinate |
+| [Coordinate()](#Coordinate__1) | Menginisialisasi sebuah instance baru dari kelas Coordinate |
+| [Coordinate(x, y)](#Coordinate_x_y_2) | Menginisialisasi sebuah instance baru dari kelas Coordinate |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /id/python-net/aspose.gis.common/coordinate/
  Coordinate() 
 ```
 
-Menginisialisasi instance baru dari kelas Coordinate
+Menginisialisasi sebuah instance baru dari kelas Coordinate
 
 ### Constructor: Coordinate(x, y) {#Coordinate_x_y_2}
 
@@ -49,7 +49,7 @@ Menginisialisasi instance baru dari kelas Coordinate
  Coordinate(x, y) 
 ```
 
-Menginisialisasi instance baru dari kelas Coordinate
+Menginisialisasi sebuah instance baru dari kelas Coordinate
 
 **Parameters:**
 

@@ -1,5 +1,5 @@
 ---
-title: "GdbTableVersion Enumerasi"
+title: "Enumerasi GdbTableVersion"
 type: docs
 weight: 210
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion/

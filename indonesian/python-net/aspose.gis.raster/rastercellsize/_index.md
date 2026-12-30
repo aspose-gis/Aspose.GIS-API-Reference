@@ -23,10 +23,10 @@ url: /id/python-net/aspose.gis.raster/rastercellsize/
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | tinggi | double | r | Hitung tinggi piksel. |
-| scale_x | double | r/w | Mendapatkan atau mengatur komponen x lebar piksel (skala-x). |
-| scale_y | double | r/w | Mendapatkan atau mengatur komponen y tinggi piksel (skala-y), biasanya negatif. |
-| skew_x | double | r/w | Mendapatkan atau mengatur komponen x tinggi piksel (skew-x). |
-| skew_y | double | r/w | Mendapatkan atau mengatur komponen y lebar piksel (skew-y). |
+| scale_x | double | r/w | Mendapatkan atau mengatur komponen-x lebar piksel (x-scale). |
+| scale_y | double | r/w | Mendapatkan atau mengatur komponen-y tinggi piksel (y-scale), biasanya negatif. |
+| skew_x | double | r/w | Mendapatkan atau mengatur komponen-x tinggi piksel (x-skew). |
+| skew_y | double | r/w | Mendapatkan atau mengatur komponen-y lebar piksel (y-skew). |
 | width | double | r | Hitung lebar piksel. |
 
 

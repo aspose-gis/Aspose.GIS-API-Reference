@@ -18,4 +18,4 @@ Menentukan bagaimana label dirender untuk fitur yang berisi geometri multipart.
 | :- | :- |
 | ALL | Menempatkan label di dekat setiap bagian geometri selama ada ruang di dekat bagian tersebut. |
 | ANY | Menempatkan satu label untuk seluruh geometri. |
-| LARGEST | Menempatkan label untuk bagian terbesar geometri selama ada ruang untuk label tersebut. |
+| LARGEST | Menempatkan label untuk bagian terbesar dari geometri selama ada ruang untuk label. |

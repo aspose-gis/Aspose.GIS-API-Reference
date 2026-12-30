@@ -18,24 +18,24 @@ url: /id/python-net/aspose.gis/dataset/
 | :- | :- | :- | :- |
 | can_create_layers | bool | r | Mendapatkan nilai yang menunjukkan apakah dataset ini dapat membuat lapisan vektor. |
 | can_remove_layers | bool | r | Mendapatkan nilai yang menunjukkan apakah dataset ini dapat menghapus lapisan vektor. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Mendapatkan [Dataset.driver](/psd/python-net/aspose.gis/dataset/) yang menginstansiasi dataset ini. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Mendapatkan [Dataset.driver] yang menginstansiasi dataset ini. |
 | layers_count | int | r | Mendapatkan jumlah lapisan dalam dataset ini. |
 ## **Methods**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [create(path, driver)](#create_path_driver_1) | Membuat sebuah dataset. |
-| [create(path, driver)](#create_path_driver_2) | Membuat sebuah dataset. |
-| [create(path, driver, options)](#create_path_driver_options_3) | Membuat sebuah dataset. |
-| [create(path, driver, options)](#create_path_driver_options_4) | Membuat sebuah dataset. |
-| [create_layer()](#create_layer__5) | Membuat lapisan vektor baru dan membukanya untuk menambahkan. |
-| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk menambahkan. |
-| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk menambahkan. |
-| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Membuat lapisan vektor baru dan membukanya untuk menambahkan. |
-| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Membuat lapisan vektor baru dan membukanya untuk menambahkan. |
+| [create(path, driver)](#create_path_driver_1) | Membuat dataset. |
+| [create(path, driver)](#create_path_driver_2) | Membuat dataset. |
+| [create(path, driver, options)](#create_path_driver_options_3) | Membuat dataset. |
+| [create(path, driver, options)](#create_path_driver_options_4) | Membuat dataset. |
+| [create_layer()](#create_layer__5) | Membuat lapisan vektor baru dan membukanya untuk penambahan. |
+| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk penambahan. |
+| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk penambahan. |
+| [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Membuat lapisan vektor baru dan membukanya untuk penambahan. |
+| [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Membuat lapisan vektor baru dan membukanya untuk penambahan. |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Membuka lapisan dengan nama yang ditentukan untuk penyuntingan. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Membuka lapisan dengan nama yang ditentukan untuk penyuntingan. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Mendapatkan nama lapisan pada indeks yang ditentukan. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Periksa apakah dataset saat ini memiliki lapisan dengan nama tertentu. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_13) | Periksa apakah dataset saat ini memiliki lapisan dengan nama tertentu |
 | [open(path, driver)](#open_path_driver_14) | Membuka dataset. |
 | [open(path, driver)](#open_path_driver_15) | Membuka dataset. |
 | [open(path, driver, options)](#open_path_driver_options_16) | Membuka dataset. |
@@ -44,7 +44,7 @@ url: /id/python-net/aspose.gis/dataset/
 | [open_layer_at(index, options)](#open_layer_at_index_options_19) | Membuka lapisan pada indeks yang ditentukan untuk membaca. |
 | [remove_layer(name)](#remove_layer_name_20) | Menghapus lapisan vektor dengan nama yang ditentukan. |
 | [remove_layer_at(index)](#remove_layer_at_index_21) | Menghapus lapisan vektor pada indeks yang ditentukan. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Mengganti nama lapisan dalam dataset |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_22) | Ganti nama lapisan dalam dataset |
 
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
@@ -54,13 +54,13 @@ url: /id/python-net/aspose.gis/dataset/
  create(path, driver) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 
 **Returns**
@@ -77,7 +77,7 @@ Membuat sebuah dataset.
  create(path, driver) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
@@ -100,13 +100,13 @@ Membuat sebuah dataset.
  create(path, driver, options) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
@@ -124,7 +124,7 @@ Membuat sebuah dataset.
  create(path, driver, options) 
 ```
 
-Membuat sebuah dataset.
+Membuat dataset.
 
 **Parameters:**
 
@@ -148,7 +148,7 @@ Membuat sebuah dataset.
  create_layer() 
 ```
 
-Membuat lapisan vektor baru dan membukanya untuk menambahkan.
+Membuat lapisan vektor baru dan membukanya untuk penambahan.
 
 **Returns**
 
@@ -164,7 +164,7 @@ Membuat lapisan vektor baru dan membukanya untuk menambahkan.
  create_layer(name, options, spatial_reference_system) 
 ```
 
-Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk menambahkan.
+Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk penambahan.
 
 **Parameters:**
 
@@ -188,7 +188,7 @@ Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk men
  create_layer(name, spatial_reference_system) 
 ```
 
-Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk menambahkan.
+Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk penambahan.
 
 **Parameters:**
 
@@ -211,7 +211,7 @@ Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk men
  create_layer(options, spatial_reference_system) 
 ```
 
-Membuat lapisan vektor baru dan membukanya untuk menambahkan.
+Membuat lapisan vektor baru dan membukanya untuk penambahan.
 
 **Parameters:**
 
@@ -234,7 +234,7 @@ Membuat lapisan vektor baru dan membukanya untuk menambahkan.
  create_layer(spatial_reference_system) 
 ```
 
-Membuat lapisan vektor baru dan membukanya untuk menambahkan.
+Membuat lapisan vektor baru dan membukanya untuk penambahan.
 
 **Parameters:**
 
@@ -262,7 +262,7 @@ Membuka lapisan dengan nama yang ditentukan untuk penyuntingan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nama | string | Nama lapisan yang akan disunting. |
+| nama | string | Nama lapisan yang akan diedit. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi pembukaan. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistem referensi spasial untuk geometri baru. |
 
@@ -270,7 +270,7 @@ Membuka lapisan dengan nama yang ditentukan untuk penyuntingan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan yang dibuka untuk penyuntingan. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan dibuka untuk penyuntingan. |
 
 
 ### Method: edit_layer_at(index, options, spatial_reference_system) {#edit_layer_at_index_options_spatial_reference_system_11}
@@ -286,7 +286,7 @@ Membuka lapisan dengan nama yang ditentukan untuk penyuntingan.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| index | int | Indeks lapisan yang akan disunting. |
+| index | int | Indeks lapisan yang akan diedit. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi pembukaan. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Sistem referensi spasial untuk geometri baru. |
 
@@ -294,7 +294,7 @@ Membuka lapisan dengan nama yang ditentukan untuk penyuntingan.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan yang dibuka untuk penyuntingan. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan dibuka untuk penyuntingan. |
 
 
 ### Method: get_layer_name(index) {#get_layer_name_index_12}
@@ -326,7 +326,7 @@ Mendapatkan nama lapisan pada indeks yang ditentukan.
  has_layer_with_name(name) 
 ```
 
-Periksa apakah dataset saat ini memiliki lapisan dengan nama tertentu.
+Periksa apakah dataset saat ini memiliki lapisan dengan nama tertentu
 
 **Parameters:**
 
@@ -338,7 +338,7 @@ Periksa apakah dataset saat ini memiliki lapisan dengan nama tertentu.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| bool | <see langword=\"true\" />, jika dataset memiliki lapisan dengan nama ini; jika tidak, <see langword=\"false\" /> |
+| bool | <see langword=\"true\" />, jika dataset memiliki lapisan dengan nama ini; sebaliknya, <see langword=\"false\" /> |
 
 
 ### Method: open(path, driver)  [static] {#open_path_driver_14}
@@ -354,7 +354,7 @@ Membuka dataset.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 
 **Returns**
@@ -400,7 +400,7 @@ Membuka dataset.
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| jalur | string | Jalur ke dataset. |
+| path | string | Jalur ke dataset. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Driver yang akan digunakan. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Opsi khusus driver. |
 
@@ -455,7 +455,7 @@ Membuka lapisan dengan nama yang ditentukan untuk membaca.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan yang dibuka untuk membaca. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan dibuka untuk membaca. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_19}
@@ -478,7 +478,7 @@ Membuka lapisan pada indeks yang ditentukan untuk membaca.
 
 | Tipe | Deskripsi |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan yang dibuka untuk membaca. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Lapisan dibuka untuk membaca. |
 
 
 ### Method: remove_layer(name) {#remove_layer_name_20}
@@ -518,7 +518,7 @@ Menghapus lapisan vektor pada indeks yang ditentukan.
  rename_layer(current_name, new_name) 
 ```
 
-Mengganti nama lapisan dalam dataset
+Ganti nama lapisan dalam dataset
 
 **Parameters:**
 

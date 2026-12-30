@@ -16,8 +16,8 @@ url: /id/python-net/aspose.gis.epsg/projectionparametervalueentry/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | Menginisialisasi sebuah instance baru dari kelas ProjectionParameterValueEntry |
-| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | Menginisialisasi sebuah instance baru dari kelas ProjectionParameterValueEntry |
+| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | Menginisialisasi instance baru dari kelas ProjectionParameterValueEntry |
+| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | Menginisialisasi instance baru dari kelas ProjectionParameterValueEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /id/python-net/aspose.gis.epsg/projectionparametervalueentry/
  ProjectionParameterValueEntry() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas ProjectionParameterValueEntry
+Menginisialisasi instance baru dari kelas ProjectionParameterValueEntry
 
 ### Constructor: ProjectionParameterValueEntry(parameter_code, value) {#ProjectionParameterValueEntry_parameter_code_value_2}
 
@@ -45,7 +45,7 @@ Menginisialisasi sebuah instance baru dari kelas ProjectionParameterValueEntry
  ProjectionParameterValueEntry(parameter_code, value) 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas ProjectionParameterValueEntry
+Menginisialisasi instance baru dari kelas ProjectionParameterValueEntry
 
 **Parameters:**
 

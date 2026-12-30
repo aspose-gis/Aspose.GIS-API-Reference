@@ -183,7 +183,7 @@ Mengembalikan sebuah instance baru dari <c>Measurement</c> yang mewakili panjang
 
 | Parameter | Tipe | Deskripsi |
 | :- | :- | :- |
-| nilai | double | Jumlah titik. |
+| nilai | double | Jumlah poin. |
 
 **Returns**
 

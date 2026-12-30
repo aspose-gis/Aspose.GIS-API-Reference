@@ -1,5 +1,5 @@
 ---
-title: "PaintingExtensions Kelas"
+title: "Kelas PaintingExtensions"
 type: docs
 weight: 100
 url: /id/python-net/aspose.gis.painting/paintingextensions/

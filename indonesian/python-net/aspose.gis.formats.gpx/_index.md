@@ -11,5 +11,5 @@ url: /id/python-net/aspose.gis.formats.gpx/
 ## **Classes**
 | **Kelas** | **Deskripsi** |
 | :- | :- |
-| [GpxDriver](/psd/python-net/aspose.gis.formats.gpx/gpxdriver/) | Sebuah driver untuk format GPX. |
+| [GpxDriver](/psd/python-net/aspose.gis.formats.gpx/gpxdriver/) | Driver untuk format GPX. |
 | [GpxOptions](/psd/python-net/aspose.gis.formats.gpx/gpxoptions/) | Opsi khusus driver untuk format GPX. |

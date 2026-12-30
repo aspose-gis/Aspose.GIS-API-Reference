@@ -1,5 +1,5 @@
 ---
-title: "GdbCurveSegmentType Enumerasi"
+title: "Enumerasi GdbCurveSegmentType"
 type: docs
 weight: 180
 url: /id/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype/

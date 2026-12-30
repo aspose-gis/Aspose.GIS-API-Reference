@@ -1,5 +1,5 @@
 ---
-title: "Kelas MapInfoSizes"
+title: "MapInfoSizes Kelas"
 type: docs
 weight: 200
 url: /id/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MapInfoSizes()](#MapInfoSizes__1) | Menginisialisasi instance baru dari kelas MapInfoSizes |
+| [MapInfoSizes()](#MapInfoSizes__1) | Menginisialisasi sebuah instance baru dari kelas MapInfoSizes |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -36,5 +36,5 @@ url: /id/python-net/aspose.gis.common.formats.mapinfo/mapinfosizes/
  MapInfoSizes() 
 ```
 
-Menginisialisasi instance baru dari kelas MapInfoSizes
+Menginisialisasi sebuah instance baru dari kelas MapInfoSizes
 

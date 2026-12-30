@@ -16,7 +16,7 @@ url: /id/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Buat instance menggunakan opsi default. |
+| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Buat sebuah instance menggunakan opsi default. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /id/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
  MapGeneratorOptions() 
 ```
 
-Buat instance menggunakan opsi default.
+Buat sebuah instance menggunakan opsi default.
 
 ### Method: clone() {#clone__1}
 

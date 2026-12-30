@@ -20,7 +20,7 @@ url: /id/python-net/aspose.gis/savingoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
-| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Konverter khusus untuk atribut.<br/>            Jika tidak <see langword="null" />, ia dipanggil untuk setiap atribut dari lapisan sumber dan diharapkan mengubahnya jika diperlukan. |
+| attributes_converter | [IAttributesConverter](/psd/python-net/aspose.gis/iattributesconverter) | r/w | Konverter khusus untuk atribut.<br/>            Jika tidak <see langword="null" />, ia dipanggil untuk setiap atribut lapisan sumber dan diharapkan mengubahnya bila diperlukan. |
 | driver_options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | r/w | Opsi khusus driver untuk lapisan output. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Opsi khusus driver untuk lapisan output. |
 

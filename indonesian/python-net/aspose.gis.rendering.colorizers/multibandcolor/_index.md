@@ -18,14 +18,14 @@ url: /id/python-net/aspose.gis.rendering.colorizers/multibandcolor/
 ## **Constructors**
 | **Name** | **Deskripsi** |
 | :- | :- |
-| [MultiBandColor()](#MultiBandColor__1) | Menginisialisasi sebuah instance baru dari kelas [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) class. |
+| [MultiBandColor()](#MultiBandColor__1) | Menginisialisasi instance baru dari kelas [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Deskripsi** |
 | :- | :- | :- | :- |
 | alpha_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Menentukan komponen alfa untuk raster kami. |
 | blue_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Menentukan komponen biru untuk raster kami. |
 | green_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Menentukan komponen hijau untuk raster kami. |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan proses rendering sel yang diterapkannya. |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan perenderan sel yang diterapkannya. |
 | red_band | [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor) | r/w | Menentukan komponen merah untuk raster kami. |
 
 
@@ -36,5 +36,5 @@ url: /id/python-net/aspose.gis.rendering.colorizers/multibandcolor/
  MultiBandColor() 
 ```
 
-Menginisialisasi sebuah instance baru dari kelas [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/) class.
+Menginisialisasi instance baru dari kelas [MultiBandColor](/psd/python-net/aspose.gis.rendering.colorizers/multibandcolor/).
 

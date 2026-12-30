@@ -18,4 +18,4 @@ Mode ukuran peta untuk [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.la
 | :- | :- |
 | AUTO | Ukuran peta otomatis. |
 | CUSTOM | Gunakan ukuran dari opsi [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) dan [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |
-| NONE | Mode Ukuran Tidak Dikenal. |
+| TIDAK ADA | Mode Ukuran Tidak Dikenal. |

@@ -1,5 +1,5 @@
 ---
-title: "Kelas LabelsPlacer"
+title: "LabelsPlacer Kelas"
 type: docs
 weight: 90
 url: /id/python-net/aspose.gis.labeling/labelsplacer/
