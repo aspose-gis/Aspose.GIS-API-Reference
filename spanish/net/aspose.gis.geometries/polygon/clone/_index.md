@@ -1,7 +1,7 @@
 ---
-title: Polygon.Clone
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Polygon método. Clona esta instancia.
+title: "Polygon.Clone"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Polygon. Clona esta instancia"
 type: docs
 weight: 100
 url: /es/net/aspose.gis.geometries/polygon/clone/
@@ -14,15 +14,15 @@ Clona esta instancia.
 public override Geometry Clone()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-El clon de esta instancia.
+El clon de esta instancia
 
 ### Ver también
 
 * class [Geometry](../../geometry/)
 * class [Polygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../polygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

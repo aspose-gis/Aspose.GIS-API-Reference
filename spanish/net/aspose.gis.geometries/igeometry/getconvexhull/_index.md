@@ -1,27 +1,27 @@
 ---
-title: IGeometry.GetConvexHull
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IGeometry método. Calcula el casco convexo de esta geometría.
+title: "IGeometry.GetConvexHull"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "IGeometry método. Calcula la envolvente convexa de esta geometría"
 type: docs
 weight: 220
 url: /es/net/aspose.gis.geometries/igeometry/getconvexhull/
 ---
 ## IGeometry.GetConvexHull method
 
-Calcula el casco convexo de esta geometría.
+Calcula la envolvente convexa de esta geometría.
 
 ```csharp
 public IGeometry GetConvexHull()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Una geometría que representa un casco convexo de esta geometría. Si esta geometría no tiene puntos, el resultado es[`Null`](../../geometry/null/) . Si esta geometría tiene solo un punto, el resultado es este punto. Si esta geometría tiene solo dos puntos, el resultado es[`ILineString`](../../ilinestring/) con los puntos. Si esta geometría tiene tres o más puntos entonces el resultado es[`ILinearRing`](../../ilinearring/) que representa un casco convexo alrededor de todos los puntos de geometría.
+Una geometría que representa una envolvente convexa de esta geometría. Si esta geometría no tiene puntos, el resultado es [`Null`](../../geometry/null/). Si esta geometría tiene solo un punto, el resultado es ese punto. Si esta geometría tiene solo dos puntos, el resultado es [`ILineString`](../../ilinestring/) con los puntos. Si esta geometría tiene tres o más puntos, el resultado es [`ILinearRing`](../../ilinearring/) que representa una envolvente convexa alrededor de todos los puntos de la geometría.
 
 ### Ver también
 
 * interface [IGeometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../igeometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

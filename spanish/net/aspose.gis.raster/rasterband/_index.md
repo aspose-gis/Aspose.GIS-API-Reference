@@ -1,14 +1,14 @@
 ---
-title: Class RasterBand
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Raster.RasterBand clase. Contiene datos sobre un ráster Band.
+title: "Clase RasterBand"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Raster.RasterBand. Contiene datos sobre una banda raster"
 type: docs
-weight: 1360
+weight: 3800
 url: /es/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
 
-Contiene datos sobre un ráster Band.
+Contiene datos sobre una banda raster.
 
 ```csharp
 public class RasterBand : IRasterBand
@@ -18,7 +18,7 @@ public class RasterBand : IRasterBand
 
 | Nombre | Descripción |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Crear una instancia de`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Crea una instancia de `RasterBand`. |
 
 ## Propiedades
 
@@ -35,7 +35,7 @@ public class RasterBand : IRasterBand
 ### Ver también
 
 * interface [IRasterBand](../irasterband/)
-* espacio de nombres [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

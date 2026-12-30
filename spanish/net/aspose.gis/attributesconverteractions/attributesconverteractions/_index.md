@@ -1,14 +1,14 @@
 ---
-title: AttributesConverterActions.AttributesConverterActions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: AttributesConverterActions constructor. Constructor predeterminado
+title: "AttributesConverterActions.AttributesConverterActions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor AttributesConverterActions. El constructor predeterminado"
 type: docs
 weight: 10
 url: /es/net/aspose.gis/attributesconverteractions/attributesconverteractions/
 ---
 ## AttributesConverterActions constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public AttributesConverterActions()
@@ -17,7 +17,7 @@ public AttributesConverterActions()
 ### Ver también
 
 * class [AttributesConverterActions](../)
-* espacio de nombres [Aspose.Gis](../../attributesconverteractions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

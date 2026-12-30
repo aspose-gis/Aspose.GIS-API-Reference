@@ -1,7 +1,7 @@
 ---
-title: Measurement.Zero
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Measurement propiedad. Una medida de longitud cero.
+title: "Measurement.Zero"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Measurement. Una medida de longitud cero"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering/measurement/zero/
@@ -17,7 +17,7 @@ public static Measurement Zero { get; }
 ### Ver también
 
 * struct [Measurement](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../measurement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

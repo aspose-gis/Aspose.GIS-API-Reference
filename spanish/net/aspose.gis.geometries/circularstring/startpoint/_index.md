@@ -1,7 +1,7 @@
 ---
-title: CircularString.StartPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CircularString propiedad. Devuelve una copia del punto inicial de la curva.
+title: "CircularString.StartPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "CircularString propiedad. Devuelve una copia del punto inicial de la curva"
 type: docs
 weight: 110
 url: /es/net/aspose.gis.geometries/circularstring/startpoint/
@@ -24,7 +24,7 @@ public override IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../circularstring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

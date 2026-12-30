@@ -1,14 +1,14 @@
 ---
-title: Point.SpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Point propiedad. Obtiene SpatialReferenceSystem de esta instancia. Esta propiedad se puedenull  es SpatialReferenceSystem es desconocido. La asignación de un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas solo cambiará la referencia.
+title: "Point.SpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Point. Obtiene el SpatialReferenceSystem de esta instancia. Esta propiedad puede ser nula si el SpatialReferenceSystem es desconocido. Asignar un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia."
 type: docs
 weight: 70
 url: /es/net/aspose.gis.geometries/point/spatialreferencesystem/
 ---
 ## Point.SpatialReferenceSystem property
 
-Obtiene SpatialReferenceSystem de esta instancia. Esta propiedad se puede`null` , es SpatialReferenceSystem es desconocido. La asignación de un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia.
+Obtiene el SpatialReferenceSystem de esta instancia. Esta propiedad puede ser `null`, si el SpatialReferenceSystem es desconocido. Asignar un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Point](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../point/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

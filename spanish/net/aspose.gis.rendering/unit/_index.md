@@ -1,9 +1,9 @@
 ---
-title: Enum Unit
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Unit enumeración. Una unidad de medida.
+title: "Enumeración Unit"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Enumeración Aspose.Gis.Rendering.Unit. Una unidad de medida"
 type: docs
-weight: 1990
+weight: 4440
 url: /es/net/aspose.gis.rendering/unit/
 ---
 ## Unit enumeration
@@ -19,15 +19,15 @@ public enum Unit
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
 | Pixels | `0` | Especifica píxeles. |
-| Points | `1` | Especifica puntos. Hay 72 puntos en pulgadas. |
+| Points | `1` | Especifica puntos. Hay 72 puntos en una pulgada. |
 | Millimeters | `2` | Especifica milímetros. |
-| Inches | `3` | Especifica pulgadas. Una pulgada son 25,4 milímetros. |
-| MapUnits | `4` | Especifica unidades de mapa específicas de referencia espacial. |
-| MetersOnEarth | `5` | Especifica una longitud en metros reales en la Tierra independientemente de cuál sea la[`SpatialReferenceSystem`](../map/spatialreferencesystem/) . |
+| Inches | `3` | Especifica pulgadas. Una pulgada es 25.4 milímetros. |
+| MapUnits | `4` | Especifica unidades de mapa específicas de la referencia espacial. |
+| MetersOnEarth | `5` | Especifica una longitud en metros reales en la Tierra sin importar cuál es el [`SpatialReferenceSystem`](../map/spatialreferencesystem/). |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

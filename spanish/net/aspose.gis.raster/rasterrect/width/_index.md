@@ -1,14 +1,14 @@
 ---
-title: RasterRect.Width
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterRect propiedad. Obtiene ancho recuento de columnas.
+title: "RasterRect.Width"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterRect. Obtiene el número de columnas de ancho"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-Obtiene ancho (recuento de columnas).
+Obtiene el ancho (recuento de columnas).
 
 ```csharp
 public int Width { get; }
@@ -17,7 +17,7 @@ public int Width { get; }
 ### Ver también
 
 * class [RasterRect](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterrect/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

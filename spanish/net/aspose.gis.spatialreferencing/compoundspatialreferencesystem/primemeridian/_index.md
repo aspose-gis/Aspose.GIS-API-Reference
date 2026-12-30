@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundSpatialReferenceSystem propiedad. Devuelve el primer meridiano de este SRS. Si ambosHead yTail tener el primer meridiano  devolver el primer meridiano de la cabeza.
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad CompoundSpatialReferenceSystem. Devuelve el meridiano principal de este SRS. Si tanto Head como Tail tienen meridiano principal, devuelve el meridiano principal de Head"
 type: docs
 weight: 100
 url: /es/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-Devuelve el primer meridiano de este SRS. Si ambos[`Head`](../head/) y[`Tail`](../tail/) tener el primer meridiano - devolver el primer meridiano de la cabeza.
+Devuelve el meridiano principal de este SRS. Si tanto [`Head`](../head/) como [`Tail`](../tail/) tienen meridiano principal, devuelve el meridiano principal de Head.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

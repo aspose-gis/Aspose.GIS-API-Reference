@@ -1,9 +1,9 @@
 ---
-title: Class License
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.License clase. Proporciona métodos para licenciar el componente.
+title: "Clase License"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.License. Proporciona métodos para licenciar el componente"
 type: docs
-weight: 1270
+weight: 3410
 url: /es/net/aspose.gis/license/
 ---
 ## License class
@@ -18,7 +18,7 @@ public class License
 
 | Nombre | Descripción |
 | --- | --- |
-| [License](license/)() | Constructor predeterminado |
+| [License](license/)() | Inicializa una nueva instancia de esta clase. |
 
 ## Métodos
 
@@ -27,9 +27,9 @@ public class License
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | Licencia el componente. |
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | Licencia el componente. |
 
-### Ejemplos
+## Ejemplos
 
-En este ejemplo, se intentará encontrar un archivo de licencia llamado MyLicense.lic en la carpeta que contiene el componente, en la carpeta que contiene el conjunto de llamada, en la carpeta del conjunto de entrada y luego en el recursos incrustados del ensamblado que llama.
+En este ejemplo, se intentará encontrar un archivo de licencia llamado MyLicense.lic en la carpeta que contiene el componente, en la carpeta que contiene el ensamblado que llama, en la carpeta del ensamblado de entrada y luego en los recursos incrustados del ensamblado que llama.
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
+el archivo jar del componente:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
 ### Ver también
 
-* espacio de nombres [Aspose.Gis](../../aspose.gis/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

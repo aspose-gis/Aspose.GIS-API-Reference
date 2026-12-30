@@ -1,9 +1,9 @@
 ---
-title: Geometry.Null
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry propiedad. Obtiene una instancia de geometría nula.
+title: "Geometry.Null"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Geometry. Obtiene una instancia de geometría nula"
 type: docs
-weight: 450
+weight: 460
 url: /es/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
@@ -18,7 +18,7 @@ public static IGeometry Null { get; }
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

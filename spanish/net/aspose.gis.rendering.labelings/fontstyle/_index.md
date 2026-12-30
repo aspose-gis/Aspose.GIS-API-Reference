@@ -1,9 +1,9 @@
 ---
-title: Enum FontStyle
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Labelings.FontStyle enumeración. Especifica el estilo que se aplicará al texto.
+title: "Enumeración FontStyle"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Enumeración Aspose.Gis.Rendering.Labelings.FontStyle. Especifica el estilo que se aplicará al texto"
 type: docs
-weight: 1600
+weight: 4050
 url: /es/net/aspose.gis.rendering.labelings/fontstyle/
 ---
 ## FontStyle enumeration
@@ -27,7 +27,7 @@ public enum FontStyle
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Drivers.XyzTiles
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Drivers propiedad. Un controlador para el mapa web en mosaico como OpenStreetMaps Google Maps etc.
+title: "Drivers.XyzTiles"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Drivers. Un controlador para mapas web en mosaico como OpenStreetMaps, Google Maps, etc."
 type: docs
-weight: 190
+weight: 260
 url: /es/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-Un controlador para el mapa web en mosaico como OpenStreetMaps, Google Maps, etc.
+Un controlador para mapas web en mosaico como OpenStreetMaps, Google Maps, etc.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
@@ -18,7 +18,7 @@ public static XyzTilesDriver XyzTiles { get; }
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* espacio de nombres [Aspose.Gis](../../drivers/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

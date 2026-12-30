@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ConversionOptions propiedad. Sistema de referencia espacial para asignar a la capa de destino.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad ConversionOptions. Sistema de referencia espacial para asignar a la capa de destino"
 type: docs
 weight: 40
 url: /es/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 ---
 ## ConversionOptions.DestinationSpatialReferenceSystem property
 
-Sistema de referencia espacial para asignar a la capa de destino.
+Sistema de referencia espacial a asignar a la capa de destino.
 
 ```csharp
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* espacio de nombres [Aspose.Gis](../../conversionoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

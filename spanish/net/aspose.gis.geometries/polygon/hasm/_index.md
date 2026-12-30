@@ -1,7 +1,7 @@
 ---
-title: Polygon.HasM
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Polygon propiedad. Obtiene un valor que indica si esta instancia tiene coordenada M.
+title: "Polygon.HasM"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Polygon. Obtiene un valor que indica si esta instancia tiene coordenada M"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geometries/polygon/hasm/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia tiene coordenada M.
 public override bool HasM { get; set; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia tiene coordenada M; de lo contrario,`false` .
+`true` si esta instancia tiene coordenada M; de lo contrario, `false`.
 
 ### Ver también
 
 * class [Polygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../polygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

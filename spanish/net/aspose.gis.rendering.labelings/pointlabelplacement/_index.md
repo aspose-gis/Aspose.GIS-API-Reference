@@ -1,14 +1,14 @@
 ---
-title: Class PointLabelPlacement
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Labelings.PointLabelPlacement clase. La colocación de etiquetas de puntos coloca las etiquetas cerca de los centros geométricos.
+title: "Clase PointLabelPlacement"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Labelings.PointLabelPlacement. La colocación de etiquetas de puntos coloca etiquetas cerca del centro de las geometrías."
 type: docs
-weight: 1680
+weight: 4130
 url: /es/net/aspose.gis.rendering.labelings/pointlabelplacement/
 ---
 ## PointLabelPlacement class
 
-La colocación de etiquetas de puntos coloca las etiquetas cerca de los centros geométricos.
+La colocación de etiquetas en puntos coloca etiquetas cerca del centro de las geometrías.
 
 ```csharp
 public class PointLabelPlacement : LabelPlacement
@@ -26,10 +26,10 @@ public class PointLabelPlacement : LabelPlacement
 | Nombre | Descripción |
 | --- | --- |
 | [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Especifica qué lado de una etiqueta se alineará horizontalmente con la ubicación del punto. |
-| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Especifica el desplazamiento horizontal desde la ubicación de un punto hasta el punto de anclaje de las etiquetas. |
+| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Especifica el desplazamiento horizontal desde la ubicación del punto hasta el punto de anclaje de la etiqueta. |
 | [Rotation](../../aspose.gis.rendering.labelings/pointlabelplacement/rotation/) { get; set; } | Especifica la rotación de la etiqueta en grados. |
 | [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Especifica qué lado de una etiqueta se alineará verticalmente con la ubicación del punto. |
-| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Especifica el desplazamiento vertical desde la ubicación de un punto hasta el punto de anclaje de las etiquetas. |
+| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Especifica el desplazamiento vertical desde la ubicación del punto hasta el punto de anclaje de la etiqueta. |
 
 ## Métodos
 
@@ -40,7 +40,7 @@ public class PointLabelPlacement : LabelPlacement
 ### Ver también
 
 * class [LabelPlacement](../labelplacement/)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

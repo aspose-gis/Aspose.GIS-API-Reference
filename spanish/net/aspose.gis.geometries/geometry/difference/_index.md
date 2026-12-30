@@ -1,7 +1,7 @@
 ---
-title: Geometry.Difference
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Resta una geometría especificada de esta geometría.
+title: "Geometry.Difference"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Resta una geometría especificada de esta geometría"
 type: docs
 weight: 180
 url: /es/net/aspose.gis.geometries/geometry/difference/
@@ -14,27 +14,27 @@ Resta una geometría especificada de esta geometría.
 public IGeometry Difference(IGeometry other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | IGeometry | Una geometría para restar. |
+| otro | IGeometry | Una geometría a restar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Una geometría que representa una diferencia de esta geometría y un argumento. La geometría resultante contiene conjunto de puntos presente en esta geometría pero no presente en un argumento.
+Una geometría que representa la diferencia entre esta geometría y un argumento. La geometría resultante contiene el conjunto de puntos que están presentes en esta geometría pero no en el argumento.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | *other* es`null`. |
-| ArgumentException | Una de las geometrías no es válida por lo que no se puede finalizar la operación. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de geometrías no son equivalentes. Puede utilizar[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir geometrías al mismo sistema de referencia espacial . |
+| ArgumentNullException | *other* es null. |
+| ArgumentException | Una de las geometrías es inválida de tal manera que la operación no puede completarse. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de las geometrías no son equivalentes. Puede usar [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir las geometrías al mismo sistema de referencia espacial. |
 
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

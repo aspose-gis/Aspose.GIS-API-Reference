@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Item
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeatureAttributeCollection propiedad. Obtiene o establece elFeatureAttribute en el índice especificado.
+title: "FeatureAttributeCollection.Item"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "FeatureAttributeCollection propiedad. Obtiene o establece el FeatureAttribute en el índice especificado"
 type: docs
 weight: 30
 url: /es/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-Obtiene o establece el[`FeatureAttribute`](../../featureattribute/) en el índice especificado.
+Obtiene o establece el [`FeatureAttribute`](../../featureattribute/) en el índice especificado.
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
@@ -16,9 +16,9 @@ public FeatureAttribute this[int index] { get; set; }
 
 | Parámetro | Descripción |
 | --- | --- |
-| index | El índice de base cero del atributo que se va a obtener o establecer. |
+| índice | El índice basado en cero del atributo a obtener o establecer. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El atributo en el índice especificado.
 
@@ -33,14 +33,14 @@ El atributo en el índice especificado.
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* espacio de nombres [Aspose.Gis](../../featureattributecollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-Obtiene o establece el[`FeatureAttribute`](../../featureattribute/) con un nombre especificado.
+Obtiene o establece el [`FeatureAttribute`](../../featureattribute/) con un nombre especificado.
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
@@ -48,23 +48,23 @@ public FeatureAttribute this[string name] { get; }
 
 | Parámetro | Descripción |
 | --- | --- |
-| name | Nombre de los atributos. |
+| nombre | Nombre de los atributos. |
 
-### Valor_devuelto
+### Valor devuelto
 
-El atributo con el nombre especificado, o`null` si no se encuentra.
+El atributo con el nombre especificado, o `null` si no se encuentra.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El nombre del atributo es`null`. |
+| ArgumentNullException | El nombre del atributo es `null`. |
 
 ### Ver también
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* espacio de nombres [Aspose.Gis](../../featureattributecollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

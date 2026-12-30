@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.SpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterLayer propiedad. Obtiene un sistema de referencia espacial de raster. Puede sernull si es desconocido.
+title: "RasterLayer.SpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterLayer. Obtiene un sistema de referencia espacial del raster. Puede ser nulo si es desconocido"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.raster/rasterlayer/spatialreferencesystem/
 ---
 ## RasterLayer.SpatialReferenceSystem property
 
-Obtiene un sistema de referencia espacial de raster. Puede ser`null` si es desconocido.
+Obtiene un sistema de referencia espacial del raster. Puede ser `null` si es desconocido.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
@@ -18,7 +18,7 @@ public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [RasterLayer](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

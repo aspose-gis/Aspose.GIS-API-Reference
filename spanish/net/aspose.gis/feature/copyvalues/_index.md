@@ -1,41 +1,41 @@
 ---
-title: Feature.CopyValues
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Feature método. Copia valores de atributos de otra característica.
+title: "Feature.CopyValues"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Feature. Copia los valores de los atributos de otra entidad"
 type: docs
 weight: 20
 url: /es/net/aspose.gis/feature/copyvalues/
 ---
 ## Feature.CopyValues method
 
-Copia valores de atributos de otra característica.
+Copia los valores de los atributos de otra característica.
 
 ```csharp
 public void CopyValues(Feature inputFeature)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| inputFeature | Feature | La función desde la que copiar valores. |
+| inputFeature | Feature | La entidad de la cual copiar los valores. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 | ArgumentException | El atributo con este nombre no existe en esta capa. |
 | InvalidOperationException | El atributo no está bloqueado. |
-| InvalidOperationException | El valor de entrada es nulo y el atributo en esta función no puede ser nulo. |
-| [GisException](../../gisexception/) | Un atributo tiene el mismo nombre pero diferentes tipos de datos en las características. |
+| InvalidOperationException | El valor de entrada es nulo y el atributo en esta entidad no puede ser nulo. |
+| [GisException](../../gisexception/) | Un atributo tiene el mismo nombre pero diferentes tipos de datos en las entidades. |
 
-### Observaciones
+## Observaciones
 
-Este método solo copia atributos con nombres coincidentes.
+Este método solo copia los atributos con nombres coincidentes.
 
 ### Ver también
 
 * class [Feature](../)
-* espacio de nombres [Aspose.Gis](../../feature/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

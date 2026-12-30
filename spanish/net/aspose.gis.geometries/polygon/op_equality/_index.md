@@ -1,7 +1,7 @@
 ---
-title: Polygon.op_Equality
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Polygon método. Implementa el operador .
+title: "Polygon.op_Equality"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Polygon. Implementa el operador"
 type: docs
 weight: 170
 url: /es/net/aspose.gis.geometries/polygon/op_equality/
@@ -14,19 +14,19 @@ Implementa el operador ==.
 public static bool operator ==(Polygon a, Polygon b)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | a | Polygon | La instancia A. |
 | b | Polygon | La instancia B. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El resultado del operador.
 
 ### Ver también
 
 * class [Polygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../polygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

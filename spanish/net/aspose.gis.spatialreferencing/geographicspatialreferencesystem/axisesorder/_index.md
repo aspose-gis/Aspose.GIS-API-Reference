@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.AxisesOrder
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeographicSpatialReferenceSystem propiedad. Orden de los ejes en este SRS. Si este SRS no es válido y tiene direcciones de ejes incorrectasInvalid se devuelve.
+title: "GeographicSpatialReferenceSystem.AxisesOrder"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "GeographicSpatialReferenceSystem propiedad. Orden de ejes en este SRS. Si este SRS no es válido y tiene direcciones de ejes incorrectas se devuelve Invalid"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/axisesorder/
 ---
 ## GeographicSpatialReferenceSystem.AxisesOrder property
 
-Orden de los ejes en este SRS. Si este SRS no es válido y tiene direcciones de ejes incorrectas,Invalid se devuelve.
+Orden de los ejes en este SRS. Si este SRS no es válido y tiene direcciones de ejes incorrectas, se devuelve Invalid.
 
 ```csharp
 public abstract GeographicAxisesOrder AxisesOrder { get; }
@@ -18,7 +18,7 @@ public abstract GeographicAxisesOrder AxisesOrder { get; }
 
 * enum [GeographicAxisesOrder](../../geographicaxisesorder/)
 * class [GeographicSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

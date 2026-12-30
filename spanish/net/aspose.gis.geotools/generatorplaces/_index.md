@@ -1,14 +1,14 @@
 ---
-title: Enum GeneratorPlaces
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.GeoTools.GeneratorPlaces enumeración. Describe los lugares de objetos que utiliza elGeoGenerator .
+title: "Enumeración GeneratorPlaces"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Enumeración Aspose.Gis.GeoTools.GeneratorPlaces. Describe los lugares de objetos utilizados por el GeoGenerator"
 type: docs
-weight: 770
+weight: 2450
 url: /es/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-Describe los lugares de objetos que utiliza el[`GeoGenerator`](../geogenerator/) .
+Describe los lugares de objetos utilizados por el [`GeoGenerator`](../geogenerator/).
 
 ```csharp
 public enum GeneratorPlaces
@@ -18,12 +18,12 @@ public enum GeneratorPlaces
 
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
-| Random | `0` | Lugares por azar. |
-| Regular | `1` | Plazas en centros |
+| Random | `0` | Lugares aleatorios. |
+| Regular | `1` | Lugares en centros |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

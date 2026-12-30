@@ -1,40 +1,40 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystem método. Crea la transformación a partir de estoSistema de referencia espacial a otroSistema de referencia espacial .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método SpatialReferenceSystem. Crea una transformación desde este SpatialReferenceSystem a otro SpatialReferenceSystem"
 type: docs
 weight: 180
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-Crea la transformación a partir de esto`Sistema de referencia espacial` a otro`Sistema de referencia espacial` .
+Crea una transformación de este `SpatialReferenceSystem` a otro `SpatialReferenceSystem`.
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Otro`Sistema de referencia espacial`. |
+| targetSrs | SpatialReferenceSystem | Otro `SpatialReferenceSystem`. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Transformación de este`Sistema de referencia espacial` a otro`Sistema de referencia espacial`.
+Transformación desde este `SpatialReferenceSystem` a otro `SpatialReferenceSystem`.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| NotSupportedException | Transformación entre este`Sistema de referencia espacial` y el argumento no es compatible. Esto puede suceder porque una de las proyecciones no es compatible o uno de los sistemas no es compatible.[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) o [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | No se pudo crear la transformación debido a parámetros incorrectos dentro`Sistema de referencia espacial` . |
+| NotSupportedException | La transformación entre este `SpatialReferenceSystem` y el argumento no está soportada. Esto puede ocurrir porque una de las proyecciones no es compatible, o uno de los sistemas es [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) o [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). |
+| [TransformationException](../../transformationexception/) | La transformación no se pudo crear debido a parámetros incorrectos dentro de `SpatialReferenceSystem`. |
 
 ### Ver también
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

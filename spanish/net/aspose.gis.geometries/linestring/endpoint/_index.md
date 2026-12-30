@@ -1,7 +1,7 @@
 ---
-title: LineString.EndPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LineString propiedad. Devuelve una copia del punto final de la curva.
+title: "LineString.EndPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad LineString. Devuelve una copia del punto final de la curva"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/linestring/endpoint/
@@ -24,7 +24,7 @@ public override IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../linestring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

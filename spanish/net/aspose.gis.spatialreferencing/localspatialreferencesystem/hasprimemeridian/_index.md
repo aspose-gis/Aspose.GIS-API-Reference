@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.HasPrimeMeridian
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LocalSpatialReferenceSystem propiedad. Devolucionesfalse  ya que el SRS local no tiene el primer meridiano.
+title: "LocalSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "LocalSpatialReferenceSystem propiedad. Devuelve false ya que el SRS Local no tiene meridiano principal"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasprimemeridian/
 ---
 ## LocalSpatialReferenceSystem.HasPrimeMeridian property
 
-Devoluciones`false` , ya que el SRS local no tiene el primer meridiano.
+Devuelve `false`, ya que el SRS local no tiene meridiano principal.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
@@ -17,7 +17,7 @@ public override bool HasPrimeMeridian { get; }
 ### Ver también
 
 * class [LocalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

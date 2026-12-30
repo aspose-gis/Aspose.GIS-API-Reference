@@ -1,7 +1,7 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileDriver método. Determina si el sistema de referencia espacial especificado es compatible con el controlador.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FileDriver. Determina si el sistema de referencia espacial especificado es compatible con el controlador"
 type: docs
 weight: 100
 url: /es/net/aspose.gis/filedriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Determina si el sistema de referencia espacial especificado es compatible con el
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador. `null` se considera compatible con cualquier controlador.
+Valor booleano que indica si el sistema de referencia espacial especificado es compatible con el controlador. `null` se considera compatible con cualquier controlador.
 
-### Observaciones
+## Observaciones
 
-Si el sistema de referencia espacial no es compatible y lo pasa a[`CreateLayer`](../createlayer/) método, aNotSupportedException será lanzado.
+Si el sistema de referencia espacial no es compatible y lo pasa al método [`CreateLayer`](../createlayer/), se lanzará una NotSupportedException.
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

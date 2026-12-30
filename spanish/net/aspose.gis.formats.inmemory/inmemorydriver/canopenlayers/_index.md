@@ -1,7 +1,7 @@
 ---
-title: InMemoryDriver.CanOpenLayers
-second_title: Referencia de API de Aspose.GIS para .NET
-description: InMemoryDriver propiedad. Obtiene un valor que indica si este controlador puede abrir capas vectoriales.
+title: "InMemoryDriver.CanOpenLayers"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad InMemoryDriver. Obtiene un valor que indica si este controlador puede abrir capas vectoriales."
 type: docs
 weight: 30
 url: /es/net/aspose.gis.formats.inmemory/inmemorydriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si este controlador puede abrir capas vectoriales.
 public override bool CanOpenLayers { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` , si este controlador puede abrir capas vectoriales; de lo contrario,`false` .
+`true`, si este controlador puede abrir capas vectoriales; de lo contrario, `false`.
 
 ### Ver también
 
 * class [InMemoryDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

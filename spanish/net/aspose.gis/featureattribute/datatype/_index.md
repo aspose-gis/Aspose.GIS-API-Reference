@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeatureAttribute propiedad. Obtiene el tipo de datos del atributo.
+title: "FeatureAttribute.DataType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad FeatureAttribute. Obtiene el tipo de datos del atributo"
 type: docs
 weight: 40
 url: /es/net/aspose.gis/featureattribute/datatype/
@@ -14,7 +14,7 @@ Obtiene el tipo de datos del atributo.
 public AttributeDataType DataType { get; set; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El tipo de datos del atributo.
 
@@ -28,7 +28,7 @@ El tipo de datos del atributo.
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* espacio de nombres [Aspose.Gis](../../featureattribute/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

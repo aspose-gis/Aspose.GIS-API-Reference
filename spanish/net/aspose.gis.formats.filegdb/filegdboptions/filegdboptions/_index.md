@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.FileGdbOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileGdbOptions constructor. Crear nueva instancia.
+title: "FileGdbOptions.FileGdbOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor FileGdbOptions. Crear una nueva instancia"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.formats.filegdb/filegdboptions/filegdboptions/
 ---
 ## FileGdbOptions constructor
 
-Crear nueva instancia.
+Crear una nueva instancia.
 
 ```csharp
 public FileGdbOptions()
@@ -17,7 +17,7 @@ public FileGdbOptions()
 ### Ver también
 
 * class [FileGdbOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

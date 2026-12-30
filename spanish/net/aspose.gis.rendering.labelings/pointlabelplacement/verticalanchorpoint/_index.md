@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.VerticalAnchorPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PointLabelPlacement propiedad. Especifica qué lado de una etiqueta se alineará verticalmente con la ubicación del punto.
+title: "PointLabelPlacement.VerticalAnchorPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad PointLabelPlacement. Especifica qué lado de una etiqueta se alineará verticalmente con la ubicación del punto"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../../aspose.gis.rendering.symbolizers/verticalanchor/)
 * class [PointLabelPlacement](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

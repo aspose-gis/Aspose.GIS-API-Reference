@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.ConversionOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ConversionOptions constructor. Constructor predeterminado
+title: "ConversionOptions.ConversionOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor ConversionOptions. El constructor predeterminado."
 type: docs
 weight: 10
 url: /es/net/aspose.gis/conversionoptions/conversionoptions/
 ---
 ## ConversionOptions constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public ConversionOptions()
@@ -17,7 +17,7 @@ public ConversionOptions()
 ### Ver también
 
 * class [ConversionOptions](../)
-* espacio de nombres [Aspose.Gis](../../conversionoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

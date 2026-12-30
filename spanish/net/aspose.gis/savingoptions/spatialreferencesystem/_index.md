@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SavingOptions propiedad. Opciones específicas del controlador para la capa de salida.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SavingOptions. Opciones específicas del controlador para la capa de salida"
 type: docs
 weight: 40
 url: /es/net/aspose.gis/savingoptions/spatialreferencesystem/
@@ -14,15 +14,15 @@ Opciones específicas del controlador para la capa de salida.
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Observaciones
+## Observaciones
 
-Si no se especifica`SpatialReferenceSystem` de la secuencia de características de entrada.
+Si no se especifica, se utiliza el `SpatialReferenceSystem` de la secuencia de características de entrada.
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* espacio de nombres [Aspose.Gis](../../savingoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class JpegRenderer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer clase. ARenderer que rindeMap en archivo JPEG.
+title: "Clase JpegRenderer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer. Un renderizador que renderiza el mapa en un archivo JPEG."
 type: docs
-weight: 1570
+weight: 4020
 url: /es/net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 ---
 ## JpegRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) que rinde[`Map`](../../aspose.gis.rendering/map/) en archivo JPEG.
+Un [`Renderer`](../../aspose.gis.rendering/renderer/) que renderiza [`Map`](../../aspose.gis.rendering/map/) en un archivo JPEG.
 
 ```csharp
 public class JpegRenderer : Renderer
@@ -18,13 +18,13 @@ public class JpegRenderer : Renderer
 
 | Nombre | Descripción |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Renderiza mapa. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Renderiza mapa. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Renderiza el mapa. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Renderiza el mapa. |
 
 ### Ver también
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* espacio de nombres [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
+* assembly [Aspose.GIS](../../)
 
 

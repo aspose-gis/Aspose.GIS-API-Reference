@@ -1,14 +1,14 @@
 ---
-title: GmlOptions.GmlOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GmlOptions constructor. Crear nueva instancia.
+title: "GmlOptions.GmlOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor GmlOptions. Crea una nueva instancia"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.formats.gml/gmloptions/gmloptions/
 ---
 ## GmlOptions constructor
 
-Crear nueva instancia.
+Crear una nueva instancia.
 
 ```csharp
 public GmlOptions()
@@ -17,7 +17,7 @@ public GmlOptions()
 ### Ver también
 
 * class [GmlOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

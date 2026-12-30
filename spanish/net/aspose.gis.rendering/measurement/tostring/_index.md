@@ -1,27 +1,27 @@
 ---
-title: Measurement.ToString
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Measurement método. Devuelve esta instancia convertida en cadena.
+title: "Measurement.ToString"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Measurement. Devuelve esta instancia convertida a cadena"
 type: docs
 weight: 110
 url: /es/net/aspose.gis.rendering/measurement/tostring/
 ---
 ## Measurement.ToString method
 
-Devuelve esta instancia convertida en cadena.
+Devuelve esta instancia convertida a cadena.
 
 ```csharp
 public override string ToString()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Representación de cadena de esta instancia.
+Representación en cadena de esta instancia.
 
 ### Ver también
 
 * struct [Measurement](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../measurement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

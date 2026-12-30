@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.IsCompound
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundSpatialReferenceSystem propiedad. Devolucionestrue .
+title: "CompoundSpatialReferenceSystem.IsCompound"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad CompoundSpatialReferenceSystem. Devuelve true"
 type: docs
 weight: 90
 url: /es/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/iscompound/
 ---
 ## CompoundSpatialReferenceSystem.IsCompound property
 
-Devoluciones`true` .
+Devuelve `true`.
 
 ```csharp
 public override bool IsCompound { get; }
@@ -17,7 +17,7 @@ public override bool IsCompound { get; }
 ### Ver también
 
 * class [CompoundSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

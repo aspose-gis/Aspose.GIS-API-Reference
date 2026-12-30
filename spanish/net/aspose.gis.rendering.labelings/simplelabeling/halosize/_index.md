@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleLabeling propiedad. Tamaño del halo trazo alrededor del texto.
+title: "SimpleLabeling.HaloSize"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de SimpleLabeling. Tamaño del trazo del halo alrededor del texto"
 type: docs
 weight: 90
 url: /es/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
@@ -24,7 +24,7 @@ public Measurement HaloSize { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

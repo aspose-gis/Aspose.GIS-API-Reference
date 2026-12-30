@@ -1,7 +1,7 @@
 ---
-title: MultiSurface.GeometryType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MultiSurface propiedad. Obtiene el tipo de la geometría.
+title: "MultiSurface.GeometryType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MultiSurface. Obtiene el tipo de la geometría"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/multisurface/geometrytype/
@@ -14,7 +14,7 @@ Obtiene el tipo de la geometría.
 public override GeometryType GeometryType { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El tipo de la geometría.
 
@@ -22,7 +22,7 @@ El tipo de la geometría.
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiSurface](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../multisurface/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

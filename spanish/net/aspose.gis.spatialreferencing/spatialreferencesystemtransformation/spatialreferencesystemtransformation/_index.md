@@ -1,37 +1,37 @@
 ---
-title: SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystemTransformation constructor. Crea nueva instancia.
+title: "SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor SpatialReferenceSystemTransformation. Crea una nueva instancia."
 type: docs
 weight: 10
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation constructor
 
-Crea nueva instancia.
+Crea una nueva instancia.
 
 ```csharp
 public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs, 
     SpatialReferenceSystem targetSrs)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| sourceSrs | SpatialReferenceSystem | Fuente[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
-| targetSrs | SpatialReferenceSystem | Objetivo[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
+| sourceSrs | SpatialReferenceSystem | Origen [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
+| targetSrs | SpatialReferenceSystem | Destino [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| NotSupportedException | No se admite la transformación entre sistemas de referencia espacial dados. |
-| [TransformationException](../../transformationexception/) | No se pudo crear la transformación debido a parámetros incorrectos dentro de SRS. |
+| NotSupportedException | La transformación entre los sistemas de referencia espacial dados no está soportada. |
+| [TransformationException](../../transformationexception/) | La transformación no se pudo crear debido a parámetros incorrectos dentro del SRS. |
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

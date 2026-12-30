@@ -1,9 +1,9 @@
 ---
-title: Drivers.TopoJson
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Drivers propiedad. Un controlador para el formato TopoJSON.
+title: "Drivers.TopoJson"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Drivers. Un controlador para el formato TopoJSON"
 type: docs
-weight: 180
+weight: 240
 url: /es/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
@@ -18,7 +18,7 @@ public static TopoJsonDriver TopoJson { get; }
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* espacio de nombres [Aspose.Gis](../../drivers/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

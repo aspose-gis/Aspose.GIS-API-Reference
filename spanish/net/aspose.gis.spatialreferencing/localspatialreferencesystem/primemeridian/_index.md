@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.PrimeMeridian
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LocalSpatialReferenceSystem propiedad. LanzaInvalidOperationException  ya que el SRS local no tiene el primer meridiano.
+title: "LocalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad LocalSpatialReferenceSystem. Lanza InvalidOperationException ya que el SRS local no tiene meridiano principal"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.spatialreferencing/localspatialreferencesystem/primemeridian/
 ---
 ## LocalSpatialReferenceSystem.PrimeMeridian property
 
-LanzaInvalidOperationException , ya que el SRS local no tiene el primer meridiano.
+Lanza InvalidOperationException, ya que el SRS local no tiene meridiano principal.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [LocalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

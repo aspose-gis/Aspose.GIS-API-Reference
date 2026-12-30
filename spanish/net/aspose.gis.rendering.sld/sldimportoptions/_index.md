@@ -1,9 +1,9 @@
 ---
-title: Class SldImportOptions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Sld.SldImportOptions clase. Opciones para la importación del archivo Styled Layer Descriptor Sld.
+title: "Clase SldImportOptions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Sld.SldImportOptions. Opciones para la importación del archivo Styled Layer Descriptor (Sld)"
 type: docs
-weight: 1790
+weight: 4240
 url: /es/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
@@ -18,17 +18,17 @@ public class SldImportOptions
 
 | Nombre | Descripción |
 | --- | --- |
-| [SldImportOptions](sldimportoptions/)() | Constructor predeterminado |
+| [SldImportOptions](sldimportoptions/)() | El constructor predeterminado. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Determina si Aspose.GIS puede cargar fuentes desde Internet. Si se establece en`false` los esquemas con URI absolutos que no comiencen con 'file://' no se cargarán. El valor predeterminado es`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Determina si Aspose.GIS puede cargar fuentes desde Internet. Si se establece en `false`, los esquemas con URIs absolutas que no comiencen con 'file://' no se cargarán. El valor predeterminado es `false`. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

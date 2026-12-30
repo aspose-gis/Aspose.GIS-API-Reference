@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.NestedMarker
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MarkerCluster propiedad. Especifica el símbolo de marcador para puntos de clúster anidados. El valor predeterminado esNull.
+title: "MarkerCluster.NestedMarker"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MarkerCluster. Especifica el simbolizador de marcador para puntos de clúster anidados. El valor predeterminado es Null"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.rendering.symbolizers/markercluster/nestedmarker/
 ---
 ## MarkerCluster.NestedMarker property
 
-Especifica el símbolo de marcador para puntos de clúster anidados. El valor predeterminado es[`Null`](../../vectorsymbolizer/null/).
+Especifica el simbolizador de marcador para puntos de clúster anidados. El valor predeterminado es [`Null`](../../vectorsymbolizer/null/).
 
 ```csharp
 public VectorSymbolizer NestedMarker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer NestedMarker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

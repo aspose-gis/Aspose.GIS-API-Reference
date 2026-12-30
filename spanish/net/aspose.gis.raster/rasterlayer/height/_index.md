@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Height
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterLayer propiedad. Obtiene la altura del ráster en píxeles. También se conoce como recuento de filas.
+title: "RasterLayer.Height"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterLayer. Obtiene la altura del raster en píxeles. También se conoce como recuento de filas"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.raster/rasterlayer/height/
 ---
 ## RasterLayer.Height property
 
-Obtiene la altura del ráster en píxeles. También se conoce como recuento de filas.
+Obtiene la altura del raster en píxeles. También se conoce como recuento de filas.
 
 ```csharp
 public abstract int Height { get; }
@@ -17,7 +17,7 @@ public abstract int Height { get; }
 ### Ver también
 
 * class [RasterLayer](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

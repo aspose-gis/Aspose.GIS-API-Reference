@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Rotation
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterImageMarker propiedad. Especifica la rotación del símbolo sobre su punto central en grados decimales. Los valores positivos indican rotación en el sentido de las agujas del reloj los valores negativos indican rotación en sentido antihorario.
+title: "RasterImageMarker.Rotation"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de RasterImageMarker. Especifica la rotación del símbolo alrededor de su punto central en grados decimales. Los valores positivos indican rotación en sentido horario, los valores negativos indican rotación en sentido antihorario."
 type: docs
 weight: 70
 url: /es/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/
 ---
 ## RasterImageMarker.Rotation property
 
-Especifica la rotación del símbolo sobre su punto central, en grados decimales. Los valores positivos indican rotación en el sentido de las agujas del reloj, los valores negativos indican rotación en sentido antihorario.
+Especifica la rotación del símbolo alrededor de su punto central, en grados decimales. Los valores positivos indican rotación en sentido horario, los valores negativos indican rotación en sentido antihorario.
 
 ```csharp
 public double Rotation { get; set; }
@@ -17,7 +17,7 @@ public double Rotation { get; set; }
 ### Ver también
 
 * class [RasterImageMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

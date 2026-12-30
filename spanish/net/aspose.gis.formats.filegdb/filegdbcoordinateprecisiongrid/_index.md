@@ -1,9 +1,9 @@
 ---
-title: Class FileGdbCoordinatePrecisionGrid
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid clase. Una cuadrícula de precisión de coordenadas dentro de una capa FileGDB.
+title: "Clase FileGdbCoordinatePrecisionGrid"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid clase. Una cuadrícula de precisión de coordenadas dentro de una capa FileGDB"
 type: docs
-weight: 250
+weight: 1840
 url: /es/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ---
 ## FileGdbCoordinatePrecisionGrid class
@@ -18,29 +18,29 @@ public sealed class FileGdbCoordinatePrecisionGrid
 
 | Nombre | Descripción |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | Constructor predeterminado |
+| [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | El constructor predeterminado. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | Obtiene o establece el origen de la coordenada M. Si se establece en`null` se usa el predeterminado. |
-| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | Obtiene o establece la escala de la coordenada M. Si se establece en`null` se usa el predeterminado. |
-| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | Obtiene o establece el origen de la coordenada X. Si se establece en`null` se usa el predeterminado. |
-| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | Obtiene o establece la escala de las coordenadas X e Y. Si se establece en`null` se usa el predeterminado. |
-| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Obtiene o establece el origen de la coordenada Y. Si se establece en`null` se usa el predeterminado. |
-| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Obtiene o establece el origen de la coordenada Z. Si se establece en`null` se usa el predeterminado. |
-| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Obtiene o establece la escala de la coordenada Z. Si se establece en`null` se usa el predeterminado. |
+| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | Obtiene o establece el origen de la coordenada M. Si se establece en `null`, se usa el valor predeterminado. |
+| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | Obtiene o establece la escala de la coordenada M. Si se establece en `null`, se usa el valor predeterminado. |
+| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | Obtiene o establece el origen de la coordenada X. Si se establece en `null` se usa el valor predeterminado. |
+| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | Obtiene o establece la escala de las coordenadas X e Y. Si se establece en `null` se usa el valor predeterminado. |
+| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Obtiene o establece el origen de la coordenada Y. Si se establece en `null` se usa el valor predeterminado. |
+| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Obtiene o establece el origen de la coordenada Z. Si se establece en `null` se usa el valor predeterminado. |
+| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Obtiene o establece la escala de la coordenada Z. Si se establece en `null` se usa el valor predeterminado. |
 
 ## Métodos
 
 | Nombre | Descripción |
 | --- | --- |
-| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Crea nuevo`FileGdbCoordinatePrecisionGrid` tal que todos los valores dentro de un rectángulo son representables. |
+| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Crea un nuevo `FileGdbCoordinatePrecisionGrid` de modo que todos los valores dentro de un rectángulo sean representables. |
 
-### Observaciones
+## Observaciones
 
-La cuadrícula de precisión de coordenadas define el dominio válido y la resolución de las coordenadas en la capa FileGDB. Origen define la Ruta para coordinar la cuadrícula de precisión en el espacio. La escala define la resolución (cuanto mayor es la escala , más precisos se escriben los valores). La cuadrícula de precisión especifica el rango válido de valores para las coordenadas: Cada coordenada en el[`VectorLayer`](../../aspose.gis/vectorlayer/)deben estar dentro de este rango. Las coordenadas que están fuera del rango pueden causar errores de lectura más adelante y ArcGIS las procesará incorrectamente. Si no especifica ninguna propiedad (manténgalas`null` ) se utilizarán los valores predeterminados. Los valores predeterminados dependen de[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) del[`VectorLayer`](../../aspose.gis/vectorlayer/) . Para geográfica[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) los valores predeterminados son: Para proyectado[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) los valores predeterminados son: donde`XYTolerancia` ,`Tolerancia Z` y`MTolerancia` son valores de[`FileGdbOptions`](../filegdboptions/) .
+La cuadrícula de precisión de coordenadas define el dominio válido y la resolución de las coordenadas en la capa FileGDB. Origen define la ruta a la cuadrícula de precisión de coordenadas en el espacio. Escala define la resolución (cuanto mayor es la escala, más precisos son los valores escritos). La cuadrícula de precisión especifica el rango válido de valores para las coordenadas:
 
 ```csharp
 XMin = XOrigin
@@ -53,6 +53,8 @@ ZMax = ZOrigin + 9e+15 / ZScale
 MMax = MOrigin + 9e+15 / MScale
 ```
 
+Cada coordenada en el [`VectorLayer`](../../aspose.gis/vectorlayer/) debe estar dentro de este rango. Las coordenadas que estén fuera del rango pueden causar errores de lectura más adelante y serán procesadas incorrectamente por ArcGIS. Si no especifica ninguna propiedad (déjelas `null`) se usarán los valores predeterminados. Los valores predeterminados dependen del [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) del [`VectorLayer`](../../aspose.gis/vectorlayer/). Para los [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) geográficos los valores predeterminados son:
+
 ```csharp
 XOrigin = -400
 YOrigin = -400
@@ -62,6 +64,8 @@ XYScale = 1e9
 ZScale  = 1 / ZTolerance * 10
 MScale  = 1 / MTolerance * 10
 ```
+
+Para los [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) proyectados los valores predeterminados son:
 
 ```csharp
 XOrigin = -2147483647
@@ -73,9 +77,11 @@ ZScale  = 1 / ZTolerance  * 10
 MScale  = 1 / MTolerance  * 10
 ```
 
+donde `XYTolerance`, `ZTolerance` y `MTolerance` son valores de [`FileGdbOptions`](../filegdboptions/).
+
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
+* assembly [Aspose.GIS](../../)
 
 

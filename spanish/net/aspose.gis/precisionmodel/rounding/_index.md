@@ -1,24 +1,24 @@
 ---
-title: PrecisionModel.Rounding
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PrecisionModel método. Devuelve un modelo de precisión de redondeo. De acuerdo con el modelo de precisión de redondeo solo un número limitado de dígitos son significativos.
+title: "PrecisionModel.Rounding"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método PrecisionModel. Devuelve un modelo de precisión de redondeo. Según el modelo de precisión de redondeo, solo un número limitado de dígitos es significativo"
 type: docs
 weight: 20
 url: /es/net/aspose.gis/precisionmodel/rounding/
 ---
 ## PrecisionModel.Rounding method
 
-Devuelve un modelo de precisión de redondeo. De acuerdo con el modelo de precisión de redondeo, solo un número limitado de dígitos son significativos.
+Devuelve un modelo de precisión de redondeo. Según el modelo de precisión de redondeo, solo un número limitado de dígitos son significativos.
 
 ```csharp
 public static PrecisionModel Rounding(int significantDigits)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | significantDigits | Int32 | Número de dígitos significativos. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Modelo de precisión de redondeo.
 
@@ -28,9 +28,9 @@ Modelo de precisión de redondeo.
 | --- | --- |
 | ArgumentOutOfRangeException | El número de dígitos significativos es menor que 0 o mayor que 15. |
 
-### Observaciones
+## Observaciones
 
-Cuando se aplica a una coordenada, el siguiente código se usa para reducir la precisión:
+Al aplicarse a una coordenada, se utiliza el siguiente código para reducir la precisión:
 
 ```csharp
 double rounded = Math.Round(value, significantDigits);
@@ -39,7 +39,7 @@ double rounded = Math.Round(value, significantDigits);
 ### Ver también
 
 * class [PrecisionModel](../)
-* espacio de nombres [Aspose.Gis](../../precisionmodel/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

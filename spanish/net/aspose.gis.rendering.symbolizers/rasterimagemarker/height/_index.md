@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Height
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterImageMarker propiedad. Especifica la altura del marcador.
+title: "RasterImageMarker.Height"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de RasterImageMarker. Especifica la altura del marcador."
 type: docs
 weight: 30
 url: /es/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
@@ -24,7 +24,7 @@ public Measurement Height { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

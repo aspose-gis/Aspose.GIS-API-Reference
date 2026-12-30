@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.ObjectIdFieldName
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileGdbOptions propiedad. Nombre del campo ID de objeto.
+title: "FileGdbOptions.ObjectIdFieldName"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad FileGdbOptions. Nombre del campo de ID de objeto"
 type: docs
-weight: 60
+weight: 90
 url: /es/net/aspose.gis.formats.filegdb/filegdboptions/objectidfieldname/
 ---
 ## FileGdbOptions.ObjectIdFieldName property
 
-Nombre del campo ID de objeto.
+Nombre del campo ID del objeto.
 
 ```csharp
 public string ObjectIdFieldName { get; set; }
@@ -18,16 +18,16 @@ public string ObjectIdFieldName { get; set; }
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El valor no es un nombre de campo válido. Un nombre de campo válido debe:  No seas`null` y no vacíoComience con letra latina o guión bajoContener solo letras latinas, dígitos o guiones bajos |
+| ArgumentException | El valor no es un nombre de campo válido. Un nombre de campo válido debe: No ser `null` y no estar vacío; comenzar con una letra latina o guión bajo; contener solo letras latinas, dígitos o guiones bajos |
 
-### Observaciones
+## Observaciones
 
-Esta es una opción de creación y no afecta la lectura. Define el nombre del campo de ID de objeto (columna). Por defecto es "OBJECTID". Si algún atributo en[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) tiene un nombre igual al valor de esta propiedad, entonces se cambia el nombre de este atributo.
+Esta es una opción de creación y no afecta la lectura ni la edición. Define el nombre del campo de ID de objeto (columna). El valor predeterminado es "OBJECTID". Si algún atributo en [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) tiene un nombre igual al valor de esta propiedad, entonces ese atributo se renombrará.
 
 ### Ver también
 
 * class [FileGdbOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

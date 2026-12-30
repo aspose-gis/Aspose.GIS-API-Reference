@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.CanOpenLayers
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CsvDriver propiedad. Obtiene un valor que indica si este controlador puede abrir capas vectoriales.
+title: "CsvDriver.CanOpenLayers"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad CsvDriver. Obtiene un valor que indica si este controlador puede abrir capas vectoriales"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.formats.csv/csvdriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si este controlador puede abrir capas vectoriales.
 public override bool CanOpenLayers { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` , si este controlador puede abrir capas vectoriales; de lo contrario,`false` .
+`true`, si este controlador puede abrir capas vectoriales; de lo contrario, `false`.
 
 ### Ver también
 
 * class [CsvDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

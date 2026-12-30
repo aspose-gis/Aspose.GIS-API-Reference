@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.Convert
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer método. Convierte una capa a un formato diferente.
+title: "VectorLayer.Convert"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VectorLayer. Convierte una capa a un formato diferente."
 type: docs
-weight: 200
+weight: 220
 url: /es/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
@@ -15,25 +15,25 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
     FileDriver destinationDriver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| sourcePath | String | Ruta a la capa que se convertirá. |
+| sourcePath | String | Ruta a la capa que será convertida. |
 | sourceDriver | FileDriver | El controlador de formato para la capa de origen. |
-| destinationPath | String | Ruta a la capa que se creará como resultado de la conversión. |
+| destinationPath | String | Ruta a la capa que será creada como resultado de la conversión. |
 | destinationDriver | FileDriver | El controlador de formato para la capa de destino. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | Cualquiera de los caminos es`null`. |
+| ArgumentNullException | Alguna de las rutas es `null`. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -46,26 +46,26 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
     AbstractPath destinationPath, FileDriver destinationDriver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Ruta a la capa que se convertirá. |
+| sourcePath | AbstractPath | Ruta a la capa que será convertida. |
 | sourceDriver | FileDriver | El controlador de formato para la capa de origen. |
-| destinationPath | AbstractPath | Ruta a la capa que se creará como resultado de la conversión. |
+| destinationPath | AbstractPath | Ruta a la capa que será creada como resultado de la conversión. |
 | destinationDriver | FileDriver | El controlador de formato para la capa de destino. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | Cualquiera de los caminos es`null`. |
+| ArgumentNullException | Alguna de las rutas es `null`. |
 
 ### Ver también
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -78,32 +78,32 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
     FileDriver destinationDriver, ConversionOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| sourcePath | String | Ruta a la capa que se convertirá. |
+| sourcePath | String | Ruta a la capa que será convertida. |
 | sourceDriver | FileDriver | El controlador de formato para la capa de origen. |
-| destinationPath | String | Ruta a la capa que se creará como resultado de la conversión. |
+| destinationPath | String | Ruta a la capa que será creada como resultado de la conversión. |
 | destinationDriver | FileDriver | El controlador de formato para la capa de destino. |
-| options | ConversionOptions | Opciones para el procedimiento de conversión. |
+| opciones | ConversionOptions | Opciones para el procedimiento de conversión. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | Cualquiera de los caminos es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al leer o escribir la función en/desde el archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | Sistema de referencia espacial especificado en*options* no es compatible con*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La transformación de la geometría de entidades del sistema de referencia espacial de origen al sistema de referencia espacial de destino falló. |
+| ArgumentNullException | Alguna de las rutas es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al leer o escribir la característica desde/hacia el archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El sistema de referencia espacial especificado en *options* no es compatible con *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La transformación de la geometría de las características del sistema de referencia espacial de origen al sistema de referencia espacial de destino falló. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -116,24 +116,24 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
     AbstractPath destinationPath, FileDriver destinationDriver, ConversionOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Ruta a la capa que se convertirá. |
+| sourcePath | AbstractPath | Ruta a la capa que será convertida. |
 | sourceDriver | FileDriver | El controlador de formato para la capa de origen. |
-| destinationPath | AbstractPath | Ruta a la capa que se creará como resultado de la conversión. |
+| destinationPath | AbstractPath | Ruta a la capa que será creada como resultado de la conversión. |
 | destinationDriver | FileDriver | El controlador de formato para la capa de destino. |
-| options | ConversionOptions | Opciones para el procedimiento de conversión. |
+| opciones | ConversionOptions | Opciones para el procedimiento de conversión. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | Cualquiera de los caminos es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al leer o escribir la función en/desde el archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | Sistema de referencia espacial especificado en*options* no es compatible con*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La transformación de la geometría de entidades del sistema de referencia espacial de origen al sistema de referencia espacial de destino falló. |
+| ArgumentNullException | Alguna de las rutas es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al leer o escribir la característica desde/hacia el archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El sistema de referencia espacial especificado en *options* no es compatible con *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La transformación de la geometría de las características del sistema de referencia espacial de origen al sistema de referencia espacial de destino falló. |
 
 ### Ver también
 
@@ -141,7 +141,7 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

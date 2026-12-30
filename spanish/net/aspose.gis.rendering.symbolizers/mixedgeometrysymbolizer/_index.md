@@ -1,14 +1,14 @@
 ---
-title: Class MixedGeometrySymbolizer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer clase. Aplica el símbolo correcto a una geometría de entidad según su tipo de geometría.
+title: "Clase MixedGeometrySymbolizer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer. Aplica el simbolizador correcto a la geometría de una entidad según su tipo de geometría"
 type: docs
-weight: 1880
+weight: 4330
 url: /es/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer class
 
-Aplica el símbolo correcto a una geometría de entidad según su tipo de geometría.
+Aplica el simbolizador correcto a la geometría de una característica según su tipo de geometría.
 
 ```csharp
 public class MixedGeometrySymbolizer : VectorSymbolizer
@@ -18,24 +18,24 @@ public class MixedGeometrySymbolizer : VectorSymbolizer
 
 | Nombre | Descripción |
 | --- | --- |
-| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Constructor predeterminado |
+| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Crea una nueva instancia. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Especifica un símbolo que se utilizará para geometrías de línea en la capa. |
-| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Especifica un símbolo que se utilizará para geometrías de puntos en la capa. |
-| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Especifica un símbolo para usar con geometrías de polígonos en la capa. |
+| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Especifica un simbolizador para usar con geometrías de línea en la capa. |
+| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Especifica un simbolizador para usar con geometrías de punto en la capa. |
+| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Especifica un simbolizador para usar con geometrías de polígono en la capa. |
 
-### Observaciones
+## Observaciones
 
-Esto es útil para capas del tipo de geometría mixta o para capas que contienen colecciones de geometría.
+Esto es útil para capas del tipo de geometría Mixed o para capas que contienen colecciones de geometrías.
 
 ### Ver también
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

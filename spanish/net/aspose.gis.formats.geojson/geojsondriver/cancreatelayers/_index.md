@@ -1,7 +1,7 @@
 ---
-title: GeoJsonDriver.CanCreateLayers
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeoJsonDriver propiedad. Obtiene un valor que indica si este controlador puede crear capas vectoriales.
+title: "GeoJsonDriver.CanCreateLayers"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GeoJsonDriver. Obtiene un valor que indica si este controlador puede crear capas vectoriales"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.formats.geojson/geojsondriver/cancreatelayers/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si este controlador puede crear capas vectoriales.
 public override bool CanCreateLayers { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` , si este controlador puede crear capas vectoriales; de lo contrario,`false` .
+`true`, si este controlador puede crear capas vectoriales; de lo contrario, `false`.
 
 ### Ver también
 
 * class [GeoJsonDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

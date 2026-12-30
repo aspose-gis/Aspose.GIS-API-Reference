@@ -1,14 +1,14 @@
 ---
-title: Drivers.OsmXml
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Drivers propiedad. Un controlador para el formato XML de OSM.
+title: "Drivers.OsmXml"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Drivers. Un controlador para el formato OSM XML"
 type: docs
-weight: 140
+weight: 180
 url: /es/net/aspose.gis/drivers/osmxml/
 ---
 ## Drivers.OsmXml property
 
-Un controlador para el formato XML de OSM.
+Un controlador para el formato OSM XML.
 
 ```csharp
 public static OsmXmlDriver OsmXml { get; }
@@ -18,7 +18,7 @@ public static OsmXmlDriver OsmXml { get; }
 
 * class [OsmXmlDriver](../../../aspose.gis.formats.osmxml/osmxmldriver/)
 * class [Drivers](../)
-* espacio de nombres [Aspose.Gis](../../drivers/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

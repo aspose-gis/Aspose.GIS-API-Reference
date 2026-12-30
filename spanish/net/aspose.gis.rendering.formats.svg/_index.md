@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Svg
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.Svg El espacio de nombres proporciona clases para trabajar con formato SVG.
+title: "Aspose.Gis.Rendering.Formats.Svg"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "El espacio de nombres Aspose.Gis.Formats.Svg proporciona clases para trabajar con el formato SVG"
 type: docs
-weight: 330
+weight: 710
 url: /es/net/aspose.gis.rendering.formats.svg/
 ---
-`Aspose.Gis.Formats.Svg` El espacio de nombres proporciona clases para trabajar con formato SVG.
+`Aspose.Gis.Formats.Svg` namespace proporciona clases para trabajar con el formato SVG.
 
 ## Clases
 
 | Clase | Descripción |
 | --- | --- |
-| [SvgRenderer](./svgrenderer/) | A[`Renderer`](../aspose.gis.rendering/renderer/) que rinde[`Map`](../aspose.gis.rendering/map/) en archivo SVG. |
+| [SvgRenderer](./svgrenderer/) | Un [`Renderer`](../aspose.gis.rendering/renderer/) que renderiza un [`Map`](../aspose.gis.rendering/map/) en un archivo SVG. |
 
 

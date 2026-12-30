@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.GetUnit
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VerticalSpatialReferenceSystem método. ObtenerUnitde dimensión.
+title: "VerticalSpatialReferenceSystem.GetUnit"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VerticalSpatialReferenceSystem. Obtiene la unidad de la dimensión"
 type: docs
 weight: 110
 url: /es/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getunit/
 ---
 ## VerticalSpatialReferenceSystem.GetUnit method
 
-Obtener[`Unit`](../../unit/)de dimensión.
+Obtiene [`Unit`](../../unit/) de la dimensión.
 
 ```csharp
 public override Unit GetUnit(int dimension)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| dimension | Int32 | Número de dimensión. |
+| dimensión | Int32 | Número de dimensión. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Unidad de dimensión.
 
@@ -26,13 +26,13 @@ Unidad de dimensión.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* es menor que 0 o mayor o igual a[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensión* es menor que 0 o mayor o igual a [`DimensionsCount`](../dimensionscount/) |
 
 ### Ver también
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

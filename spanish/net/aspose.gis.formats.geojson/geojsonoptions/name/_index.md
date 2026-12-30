@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.Name
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeoJsonOptions propiedad. Nombre a nivel de colección de entidades para la creación de capas
+title: "GeoJsonOptions.Name"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GeoJsonOptions. Nombre a nivel de colección de características para la creación de capas"
 type: docs
 weight: 80
 url: /es/net/aspose.gis.formats.geojson/geojsonoptions/name/
 ---
 ## GeoJsonOptions.Name property
 
-Nombre a nivel de colección de entidades (para la creación de capas)
+Nombre a nivel de colección de características (para la creación de capas)
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Ver también
 
 * class [GeoJsonOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

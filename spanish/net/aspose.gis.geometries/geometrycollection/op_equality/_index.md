@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.op_Equality
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection método. Implementa el operador .
+title: "GeometryCollection.op_Equality"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeometryCollection. Implementa el operador"
 type: docs
 weight: 230
 url: /es/net/aspose.gis.geometries/geometrycollection/op_equality/
@@ -14,19 +14,19 @@ Implementa el operador ==.
 public static bool operator ==(GeometryCollection a, GeometryCollection b)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | a | GeometryCollection | La instancia A. |
 | b | GeometryCollection | La instancia B. |
 
-### Valor_devuelto
+### Valor devuelto
 
 El resultado del operador.
 
 ### Ver también
 
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

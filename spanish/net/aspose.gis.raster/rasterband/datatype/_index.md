@@ -1,7 +1,7 @@
 ---
-title: RasterBand.DataType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterBand propiedad. Obtiene el tipo de valores almacenados en cada celda.
+title: "`RasterBand.DataType`"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterBand. Obtiene el tipo de valores almacenados en cada celda"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.raster/rasterband/datatype/
@@ -18,7 +18,7 @@ public BandTypes DataType { get; }
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterband/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,26 +1,26 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeaturesSequence método. Selecciona entidades con conjunto de atributos.
+title: "FeaturesSequence.WhereSet"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FeaturesSequence. Selecciona entidades con el atributo establecido"
 type: docs
-weight: 140
+weight: 150
 url: /es/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Selecciona entidades con conjunto de atributos.
+Selecciona las características con atributo establecido.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| attributeName | String | Atributo por el que filtrar. |
+| attributeName | String | Atributo por el cual filtrar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Entidades con un valor de atributo establecido.
+Entidades con valor de atributo establecido.
 
 ### Excepciones
 
@@ -31,7 +31,7 @@ Entidades con un valor de atributo establecido.
 ### Ver también
 
 * class [FeaturesSequence](../)
-* espacio de nombres [Aspose.Gis](../../featuressequence/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

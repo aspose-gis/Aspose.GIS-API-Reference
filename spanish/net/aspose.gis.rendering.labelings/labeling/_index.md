@@ -1,14 +1,14 @@
 ---
-title: Class Labeling
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Labelings.Labeling clase. La clase raíz abstracta para etiquetado clases que describen cómo colocar etiquetas en entidades.
+title: "Clase Labeling"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Labelings.Labeling. La clase raíz abstracta para las clases de etiquetado que describen cómo colocar etiquetas en las entidades."
 type: docs
-weight: 1620
+weight: 4070
 url: /es/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
 
-La clase raíz abstracta para etiquetado, clases que describen cómo colocar etiquetas en entidades.
+La clase raíz abstracta para los etiquetados, clases que describen cómo colocar etiquetas en las características.
 
 ```csharp
 public abstract class Labeling
@@ -18,11 +18,11 @@ public abstract class Labeling
 
 | Nombre | Descripción |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Obtiene una instancia de[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Obtiene una instancia de [`NullLabeling`](../nulllabeling/). |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

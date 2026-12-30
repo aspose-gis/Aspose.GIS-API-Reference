@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.IsEquivalent
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LocalSpatialReferenceSystem método. Detecta si este SRS es equivalente a otro SRS. .
+title: "LocalSpatialReferenceSystem.IsEquivalent"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "LocalSpatialReferenceSystem método. Detecta si este SRS es equivalente a otro SRS."
 type: docs
 weight: 120
 url: /es/net/aspose.gis.spatialreferencing/localspatialreferencesystem/isequivalent/
 ---
 ## LocalSpatialReferenceSystem.IsEquivalent method
 
-Detecta si este SRS es equivalente a otro SRS. .
+Detecta si este SRS es equivalente a otro SRS.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Otros SRS. |
+| otro | SpatialReferenceSystem | Otro SRS. |
 
-### Valor_devuelto
+### Valor devuelto
 
 valor bool, que indica si este SRS es equivalente a otro SRS.
 
@@ -26,7 +26,7 @@ valor bool, que indica si este SRS es equivalente a otro SRS.
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [LocalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

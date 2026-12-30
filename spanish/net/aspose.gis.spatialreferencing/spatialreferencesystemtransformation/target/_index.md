@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Target
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystemTransformation propiedad. Sistema de referencia espacial objetivo.
+title: "SpatialReferenceSystemTransformation.Target"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SpatialReferenceSystemTransformation. Sistema de referencia espacial de destino"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/
 ---
 ## SpatialReferenceSystemTransformation.Target property
 
-Sistema de referencia espacial objetivo.
+Sistema de referencia espacial de destino.
 
 ```csharp
 public SpatialReferenceSystem Target { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Target { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

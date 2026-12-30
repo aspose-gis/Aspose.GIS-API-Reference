@@ -1,31 +1,31 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LinearRing método. Determina si el anillo tiene cuerda en el sentido de las agujas del reloj.
+title: "LinearRing.IsClockwise"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método LinearRing. Determina si el anillo tiene un giro horario"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Determina si el anillo tiene cuerda en el sentido de las agujas del reloj.
+Determina si el anillo tiene un enrollamiento en sentido horario.
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si es en el sentido de las agujas del reloj; de lo contrario`false`.
+`true` si es horario; de lo contrario `false`.
 
-### Observaciones
+## Observaciones
 
-Si el anillo lineal no es válido (por ejemplo, se interseca a sí mismo), el resultado de la función no está definido.
+Si el anillo lineal no es válido (por ejemplo, se intersecta a sí mismo), entonces el resultado de la función es indefinido.
 
 ### Ver también
 
 * class [LinearRing](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../linearring/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

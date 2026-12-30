@@ -1,14 +1,14 @@
 ---
-title: Class AttributesConverterActions
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.AttributesConverterActions clase. Acciones opcionales con atributos de la capa de destino.
+title: "Clase AttributesConverterActions"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.AttributesConverterActions. Acciones opcionales con los atributos de la capa de destino"
 type: docs
 weight: 30
 url: /es/net/aspose.gis/attributesconverteractions/
 ---
 ## AttributesConverterActions class
 
-Acciones opcionales con atributos de la capa de destino.
+Acciones opcionales con los atributos de la capa de destino.
 
 ```csharp
 public class AttributesConverterActions
@@ -18,17 +18,17 @@ public class AttributesConverterActions
 
 | Nombre | Descripción |
 | --- | --- |
-| [AttributesConverterActions](attributesconverteractions/)() | Constructor predeterminado |
+| [AttributesConverterActions](attributesconverteractions/)() | El constructor predeterminado. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Conjuntos`true` para excluir el atributo de la capa de destino. El valor inicial es`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Establece `true` para excluir el atributo de la capa de destino. El valor inicial es `false`. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis](../../aspose.gis/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

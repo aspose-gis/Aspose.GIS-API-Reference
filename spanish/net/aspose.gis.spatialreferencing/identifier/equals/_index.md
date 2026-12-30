@@ -1,7 +1,7 @@
 ---
-title: Identifier.Equals
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Identifier método. Determina si el objeto especificado es igual al objeto actual.
+title: "Identifier.Equals"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Identifier. Determina si el objeto especificado es igual al objeto actual"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.spatialreferencing/identifier/equals/
@@ -14,19 +14,19 @@ Determina si el objeto especificado es igual al objeto actual.
 public override bool Equals(object obj)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | obj | Object | El objeto a comparar con el objeto actual. |
 
-### Valor_devuelto
+### Valor devuelto
 
-true si el objeto especificado es igual al objeto actual; en caso contrario, falso.
+true si el objeto especificado es igual al objeto actual; de lo contrario, false.
 
 ### Ver también
 
 * class [Identifier](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../identifier/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Indica si el objeto actual es igual a otro objeto del mismo tipo.
 public bool Equals(Identifier other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | Identifier | Un objeto para comparar con este objeto. |
+| otro | Identificador | Un objeto para comparar con este objeto. |
 
-### Valor_devuelto
+### Valor devuelto
 
-verdadero si el objeto actual es igual al*other* parámetro; en caso contrario, falso.
+true si el objeto actual es igual al parámetro *other*; de lo contrario, false.
 
 ### Ver también
 
 * class [Identifier](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../identifier/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

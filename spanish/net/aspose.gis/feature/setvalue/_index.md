@@ -1,7 +1,7 @@
 ---
-title: Feature.SetValue
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Feature método. Establece un nuevo valor de un atributo.
+title: "Feature.SetValue"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Feature. Establece un nuevo valor de un atributo"
 type: docs
 weight: 100
 url: /es/net/aspose.gis/feature/setvalue/
@@ -18,27 +18,27 @@ public void SetValue<T>(string attributeName, T value)
 | --- | --- |
 | T | El tipo del valor. |
 | attributeName | El nombre del atributo. |
-| value | El valor del atributo. |
+| valor | El valor del atributo. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El nombre del atributo es`null`. |
+| ArgumentNullException | El nombre del atributo es `null`. |
 | ArgumentException | El atributo con este nombre no existe en esta capa. |
 | InvalidOperationException | El atributo no está bloqueado. |
-| InvalidCastException | El tipo del valor no implementaIConvertible. |
+| InvalidCastException | El tipo del valor no implementa IConvertible. |
 | FormatException | La conversión falló porque el valor tiene un formato incorrecto. |
 | OverflowException | La conversión falló debido a un desbordamiento. |
 
-### Observaciones
+## Observaciones
 
 Este método convierte el valor automáticamente al tipo del atributo.
 
 ### Ver también
 
 * class [Feature](../)
-* espacio de nombres [Aspose.Gis](../../feature/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

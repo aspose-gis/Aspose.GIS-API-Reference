@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.ZAttribute
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GpxOptions propiedad. Determina qué atributo GPX se exportará como coordenada Z de waypoints puntos de ruta y puntos de track. Sinull ningún atributo se exportará como coordenada Z. El valor predeterminado es ele. Los valores posibles son nombres de todos los atributos XML GPX que se pueden representar como dobles por ejemplo velocidad magvar altura geoide etc. 
+title: "GpxOptions.ZAttribute"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GpxOptions. Determina qué atributo GPX se exportará como coordenada Z de los puntos de ruta, puntos de ruta y puntos de seguimiento. Si es null, no se exportará ningún atributo como coordenada Z. El valor predeterminado es ele. Los valores posibles son los nombres de todos los atributos XML de GPX que pueden representarse como double, por ejemplo speed, magvar, geoidheight, etc."
 type: docs
 weight: 50
 url: /es/net/aspose.gis.formats.gpx/gpxoptions/zattribute/
 ---
 ## GpxOptions.ZAttribute property
 
-Determina qué atributo GPX se exportará como coordenada 'Z' de waypoints, puntos de ruta y puntos de track. Si`null` ningún atributo se exportará como coordenada 'Z'. El valor predeterminado es "ele". Los valores posibles son nombres de todos los atributos XML GPX que se pueden representar como dobles (por ejemplo, "velocidad", "magvar", "altura geoide", etc. )
+Determina qué atributo GPX se exportará como coordenada 'Z' de los puntos de referencia, puntos de ruta y puntos de seguimiento. Si `null` - ningún atributo se exportará como coordenada 'Z'. Por defecto es "ele". Los valores posibles son los nombres de todos los atributos XML de GPX que pueden representarse como doble (p. ej., "speed", "magvar", "geoidheight", etc.)
 
 ```csharp
 public string ZAttribute { get; set; }
@@ -17,7 +17,7 @@ public string ZAttribute { get; set; }
 ### Ver también
 
 * class [GpxOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

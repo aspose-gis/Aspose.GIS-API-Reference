@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.SpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection propiedad. Obtiene SpatialReferenceSystem de esta instancia. Esta propiedad se puedenull  es SpatialReferenceSystem es desconocido. La asignación de un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas solo cambiará la referencia.
+title: "GeometryCollection.SpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GeometryCollection. Obtiene el SpatialReferenceSystem de esta instancia. Esta propiedad puede ser nula si el SpatialReferenceSystem es desconocido. Asignar un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas; solo cambiará la referencia."
 type: docs
 weight: 100
 url: /es/net/aspose.gis.geometries/geometrycollection/spatialreferencesystem/
 ---
 ## GeometryCollection.SpatialReferenceSystem property
 
-Obtiene SpatialReferenceSystem de esta instancia. Esta propiedad se puede`null` , es SpatialReferenceSystem es desconocido. La asignación de un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia.
+Obtiene el SpatialReferenceSystem de esta instancia. Esta propiedad puede ser `null`, si el SpatialReferenceSystem es desconocido. Asignar un nuevo SpatialReferenceSystem no realizará ninguna transformación de coordenadas, solo cambiará la referencia.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

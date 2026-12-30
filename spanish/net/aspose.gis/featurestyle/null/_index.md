@@ -1,7 +1,7 @@
 ---
-title: FeatureStyle.Null
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeatureStyle propiedad. Obtiene una instancia de estilo nulo.
+title: "FeatureStyle.Null"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad FeatureStyle. Obtiene una instancia del estilo nulo"
 type: docs
 weight: 10
 url: /es/net/aspose.gis/featurestyle/null/
@@ -18,7 +18,7 @@ public static IFeatureStyle Null { get; }
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* espacio de nombres [Aspose.Gis](../../featurestyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

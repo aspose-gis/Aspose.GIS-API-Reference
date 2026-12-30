@@ -1,32 +1,32 @@
 ---
-title: Measurement.op_Multiply
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Measurement método. Multiplica medida por factor.
+title: "Measurement.op_Multiply"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Measurement. Multiplica la medida por un factor."
 type: docs
 weight: 140
 url: /es/net/aspose.gis.rendering/measurement/op_multiply/
 ---
 ## Measurement Multiply operator
 
-Multiplica medida por factor.
+Multiplica la medida por un factor.
 
 ```csharp
 public static Measurement operator *(Measurement measurement, double factor)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| measurement | Measurement | Medida para multiplicar. |
-| factor | Double | Factor para dividir. |
+| measurement | Medida | Medida a multiplicar. |
+| factor | Double | Factor por el cual dividir. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Una medida con[`Value`](../value/) multiplicado por factor.
+Una medida con [`Value`](../value/) multiplicada por el factor.
 
 ### Ver también
 
 * struct [Measurement](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../measurement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

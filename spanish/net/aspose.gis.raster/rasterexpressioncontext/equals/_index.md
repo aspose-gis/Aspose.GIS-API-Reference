@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterExpressionContext método. Indica si el objeto actual es igual a otro objeto del mismo tipo.
+title: "RasterExpressionContext.Equals"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método RasterExpressionContext. Indica si el objeto actual es igual a otro objeto del mismo tipo"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -14,19 +14,19 @@ Indica si el objeto actual es igual a otro objeto del mismo tipo.
 public bool Equals(RasterExpressionContext other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | RasterExpressionContext | Un objeto para comparar con este objeto. |
+| otro | RasterExpressionContext | Un objeto para comparar con este objeto. |
 
-### Valor_devuelto
+### Valor devuelto
 
-verdadero si el objeto actual es igual al*other* parámetro; en caso contrario, falso.
+true si el objeto actual es igual al parámetro *other*; de lo contrario, false.
 
 ### Ver también
 
 * struct [RasterExpressionContext](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Indica si esta instancia y un objeto especificado son iguales.
 public override bool Equals(object obj)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | obj | Object | El objeto a comparar con la instancia actual. |
 
-### Valor_devuelto
+### Valor devuelto
 
-cierto si*obj* y esta instancia son del mismo tipo y representan el mismo valor; en caso contrario, falso.
+true si *obj* y esta instancia son del mismo tipo y representan el mismo valor; de lo contrario, false.
 
 ### Ver también
 
 * struct [RasterExpressionContext](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

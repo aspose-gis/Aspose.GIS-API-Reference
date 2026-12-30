@@ -1,7 +1,7 @@
 ---
-title: TopoJsonTransform.YScale
-second_title: Referencia de API de Aspose.GIS para .NET
-description: TopoJsonTransform propiedad. Escala a aplicar a la coordenada Y.
+title: "TopoJsonTransform.YScale"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad TopoJsonTransform. Escalar para aplicar a la coordenada Y"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.formats.topojson/topojsontransform/yscale/
@@ -17,7 +17,7 @@ public double YScale { get; set; }
 ### Ver también
 
 * class [TopoJsonTransform](../)
-* espacio de nombres [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

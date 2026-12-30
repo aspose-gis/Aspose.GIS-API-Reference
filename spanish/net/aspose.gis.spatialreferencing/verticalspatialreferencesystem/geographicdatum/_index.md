@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VerticalSpatialReferenceSystem propiedad. LanzaInvalidOperationException  ya que Vertical SRS no tiene datum geográfico.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de VerticalSpatialReferenceSystem. Lanza InvalidOperationException ya que Vertical SRS no tiene datum geográfico"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-LanzaInvalidOperationException , ya que Vertical SRS no tiene datum geográfico.
+Lanza InvalidOperationException, ya que el SRS vertical no tiene datum geográfico.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

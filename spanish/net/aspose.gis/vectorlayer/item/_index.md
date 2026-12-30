@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer propiedad. Obtiene elFeature en el índice especificado.
+title: "VectorLayer.Item"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VectorLayer. Obtiene el Feature en el índice especificado."
 type: docs
 weight: 70
 url: /es/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Obtiene el[`Feature`](../../feature/) en el índice especificado.
+Obtiene el [`Feature`](../../feature/) en el índice especificado.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,11 +16,11 @@ public virtual Feature this[int index] { get; }
 
 | Parámetro | Descripción |
 | --- | --- |
-| index | El índice de la función. |
+| índice | El índice de la feature. |
 
-### El valor de la propiedad
+### Property Value
 
-El[`Feature`](../../feature/) .
+El [`Feature`](../../feature/).
 
 ### Excepciones
 
@@ -28,14 +28,14 @@ El[`Feature`](../../feature/) .
 | --- | --- |
 | InvalidOperationException | se lanza si la capa se abre solo para escritura. |
 | ArgumentOutOfRangeException | El índice está fuera de rango. |
-| [GisException](../../gisexception/) | Error al leer la característica del archivo. |
-| IOException | Se produjo un error de E/S. |
+| [GisException](../../gisexception/) | Error al leer la entidad del archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

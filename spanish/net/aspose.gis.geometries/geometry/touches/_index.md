@@ -1,48 +1,50 @@
 ---
-title: Geometry.Touches
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Determina si esta geometría y una geometría específica se tocan.
+title: "Geometry.Touches"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Determina si esta geometría y una geometría especificada se tocan"
 type: docs
-weight: 420
+weight: 430
 url: /es/net/aspose.gis.geometries/geometry/touches/
 ---
 ## Geometry.Touches method
 
-Determina si esta geometría y una geometría específica se tocan.
+Determina si esta geometría y una geometría especificada se tocan.
 
 ```csharp
 public bool Touches(IGeometry other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | IGeometry | Una geometría. |
+| otro | IGeometry | Una geometría. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si esta geometría "toca espacialmente" otra geometría.`false` de lo contrario.
+`true` si esta geometría \"espacialmente toca\" otra geometría. `false` de lo contrario.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
-| ArgumentException | Una de las geometrías no es válida por lo que no se puede finalizar la operación. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de geometrías no son equivalentes. Puede utilizar[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir geometrías al mismo sistema de referencia espacial . |
+| ArgumentNullException | El argumento es `null`. |
+| ArgumentException | Una de las geometrías es inválida de tal manera que la operación no puede completarse. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de las geometrías no son equivalentes. Puede usar [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir las geometrías al mismo sistema de referencia espacial. |
 
-### Observaciones
+## Observaciones
 
-Este método comprueba si las geometrías se tocan entre sí en términos de la matriz de intersección DE-9IM. Dos geometrías se tocan si tienen al menos un punto límite en común, pero ningún punto interior. Es decir: dos[`LineString`](../../linestring/)se tocan si comparten un punto final, pero no comparten un segmento, dos polígonos se tocan si comparten parte del anillo exterior o interior, pero sus interiores no se superponen. Este método es equivalente a: Consulte la Especificación de funciones simples de OpenGIS para obtener más detalles sobre DE-9IM y la relación "toques espaciales".
+Este método prueba si las geometrías se tocan entre sí en términos de la matriz de intersección DE-9IM. Dos geometrías se tocan entre sí si tienen al menos un punto de frontera en común, pero ningún punto interior. Es decir: dos [`LineString`](../../linestring/) se tocan entre sí si comparten un extremo, pero no comparten un segmento; dos polígonos se tocan entre sí si comparten parte del anillo exterior o interior, pero sus interiores no se superponen. Este método es equivalente a:
 
 ```csharp
 this.Relate(other, "FT*******") || this.Relate(other, "F**T*****") || this.Relate(other, "F***T****");
 ```
 
+Consulte la especificación OpenGIS Simple Features para obtener más detalles sobre la matriz DE-9IM y la relación "spatially touches".
+
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

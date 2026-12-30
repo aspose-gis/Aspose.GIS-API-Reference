@@ -1,37 +1,37 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Referencia de API de Aspose.GIS para .NET
-description: AbstractPath método. Crea unAbstractPath que representa una ubicación en el sistema de archivos local.
+title: "AbstractPath.FromLocalPath"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método AbstractPath. Crea un AbstractPath que representa una ubicación en el sistema de archivos local"
 type: docs
 weight: 10
 url: /es/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-Crea un[`AbstractPath`](../) que representa una ubicación en el sistema de archivos local.
+Crea un [`AbstractPath`](../) que representa una ubicación en el sistema de archivos local.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Una ruta en el sistema de archivos local, como`"C:\\archivo.shp"` o`"D:\\directorio\\"`. |
+| ruta | String | Una ruta en el sistema de archivos local, como `"C:\\file.shp"` o `"D:\\directory\\"`. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Un[`AbstractPath`](../) que representa la ubicación definida por el*path* .
+Un [`AbstractPath`](../) que representa la ubicación definida por la *ruta*.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 
 ### Ver también
 
 * class [AbstractPath](../)
-* espacio de nombres [Aspose.Gis](../../abstractpath/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

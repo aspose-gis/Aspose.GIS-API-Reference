@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundSpatialReferenceSystem propiedad. Primer subyacente SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad CompoundSpatialReferenceSystem. Primer SRS subyacente."
 type: docs
 weight: 80
 url: /es/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
 ---
 ## CompoundSpatialReferenceSystem.Head property
 
-Primer subyacente SRS.
+Primer SRS subyacente.
 
 ```csharp
 public SpatialReferenceSystem Head { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Head { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

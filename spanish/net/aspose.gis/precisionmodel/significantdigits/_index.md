@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.SignificantDigits
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PrecisionModel propiedad. Obtiene un número de dígitos significativos en un modelo de precisión si se está redondeando.
+title: "PrecisionModel.SignificantDigits"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad PrecisionModel. Obtiene un número de dígitos significativos en un modelo de precisión si está redondeando"
 type: docs
 weight: 50
 url: /es/net/aspose.gis/precisionmodel/significantdigits/
 ---
 ## PrecisionModel.SignificantDigits property
 
-Obtiene un número de dígitos significativos en un modelo de precisión si se está redondeando.
+Obtiene el número de dígitos significativos en un modelo de precisión si es de redondeo.
 
 ```csharp
 public abstract int SignificantDigits { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-Número de dígitos significativos si se trata de un modelo de precisión redondeado. -1 si se trata de un modelo de precisión exacta.
+Número de dígitos significativos si este es un modelo de precisión redondeado. -1 si este es un modelo de precisión exacto.
 
 ### Ver también
 
 * class [PrecisionModel](../)
-* espacio de nombres [Aspose.Gis](../../precisionmodel/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

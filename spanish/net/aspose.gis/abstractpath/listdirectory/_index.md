@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: Referencia de API de Aspose.GIS para .NET
-description: AbstractPath método. Devuelve las rutas ubicadas dentro de esteruta abstracta  si es un directorio.
+title: "AbstractPath.ListDirectory"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método AbstractPath. Devuelve rutas ubicadas dentro de este AbstractPath si es un directorio"
 type: docs
 weight: 110
 url: /es/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-Devuelve las rutas ubicadas dentro de este`ruta abstracta` , si es un directorio.
+Devuelve rutas ubicadas dentro de este `AbstractPath`, si es un directorio.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Caminos ubicados dentro de este`ruta abstracta` .
+Rutas ubicadas dentro de este `AbstractPath`.
 
 ### Ver también
 
 * class [AbstractPath](../)
-* espacio de nombres [Aspose.Gis](../../abstractpath/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

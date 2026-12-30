@@ -1,14 +1,14 @@
 ---
-title: KmlListStyle.ItemIcons
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlListStyle propiedad. Icono utilizado en la vista de lista que refleja el estado de una carpeta o búsqueda de enlace. El valor predeterminado esnull significa que los iconos son ninguno.
+title: "KmlListStyle.ItemIcons"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad KmlListStyle. Icono usado en la vista de Lista que refleja el estado de una carpeta o enlace. El valor predeterminado es null, lo que significa que no hay iconos"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.formats.kml.styles/kmlliststyle/itemicons/
 ---
 ## KmlListStyle.ItemIcons property
 
-Icono utilizado en la vista de lista que refleja el estado de una carpeta o búsqueda de enlace. El valor predeterminado es`null` significa que los iconos son ninguno.
+Icono usado en la vista de lista que refleja el estado de una obtención de Folder o Link. El valor predeterminado es `null` significa que no hay iconos.
 
 ```csharp
 public IReadOnlyList<KmlItemIcon> ItemIcons { get; set; }
@@ -18,7 +18,7 @@ public IReadOnlyList<KmlItemIcon> ItemIcons { get; set; }
 
 * class [KmlItemIcon](../../kmlitemicon/)
 * class [KmlListStyle](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

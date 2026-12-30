@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MapGeneratorOptions propiedad. Altura del mapa recuento de filas.
+title: "MapGeneratorOptions.Height"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MapGeneratorOptions. Altura del número de filas del mapa"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
@@ -17,7 +17,7 @@ public int Height { get; set; }
 ### Ver también
 
 * class [MapGeneratorOptions](../)
-* espacio de nombres [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

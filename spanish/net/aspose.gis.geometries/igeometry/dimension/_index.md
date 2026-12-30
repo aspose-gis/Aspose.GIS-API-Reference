@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Dimension
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IGeometry propiedad. Obtiene la dimensión topológica de esteIGeometry . Si se desconoce la dimensión por ejemplo para una GEOMETRYCOLLECTION vacíaPoint se devuelve.
+title: "IGeometry.Dimension"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad IGeometry. Obtiene la dimensión topológica de este IGeometry. Si la dimensión es desconocida, por ejemplo para una GEOMETRYCOLLECTION vacía, se devuelve Point"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/igeometry/dimension/
 ---
 ## IGeometry.Dimension property
 
-Obtiene la dimensión topológica de este[`IGeometry`](../) . Si se desconoce la dimensión (por ejemplo, para una GEOMETRYCOLLECTION vacía)Point se devuelve.
+Obtiene la dimensión topológica de este [`IGeometry`](../). Si la dimensión es desconocida (por ejemplo para una GEOMETRYCOLLECTION vacía) se devuelve Point.
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * interface [IGeometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../igeometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

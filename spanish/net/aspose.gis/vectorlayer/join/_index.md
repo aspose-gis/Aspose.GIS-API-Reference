@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.Join
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer método. Une una capa a la capa actual.
+title: "VectorLayer.Join"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VectorLayer. Une una capa a la capa actual"
 type: docs
-weight: 140
+weight: 150
 url: /es/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
@@ -14,12 +14,12 @@ Une una capa a la capa actual.
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| layer | VectorLayer | Una capa para unir. |
-| options | JoinOptions | Parámetros de unión. |
+| capa | VectorLayer | Una capa para unir. |
+| opciones | JoinOptions | Parámetros de unión. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una nueva capa como resultado de unir dos capas.
 
@@ -33,7 +33,7 @@ Una nueva capa como resultado de unir dos capas.
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

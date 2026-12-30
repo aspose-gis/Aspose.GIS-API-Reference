@@ -1,7 +1,7 @@
 ---
-title: Curve.ToEditable
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Curve método. Obtiene una copia editable de esta geometría.
+title: "Curve.ToEditable"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Curve. Obtiene una copia editable de esta geometría"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.geometries/curve/toeditable/
@@ -14,14 +14,14 @@ Obtiene una copia editable de esta geometría.
 public Curve ToEditable()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
 ### Ver también
 
 * class [Curve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../curve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

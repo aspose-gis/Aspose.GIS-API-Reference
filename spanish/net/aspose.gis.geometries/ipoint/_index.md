@@ -1,14 +1,14 @@
 ---
-title: Interface IPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Geometries.IPoint interfaz. Una sola ubicación en el espacio de coordenadas.
+title: "Interfaz IPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Aspose.Gis.Geometries.IPoint interfaz. Una única ubicación en el espacio de coordenadas"
 type: docs
-weight: 1090
+weight: 2870
 url: /es/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-Una sola ubicación en el espacio de coordenadas.
+Una única ubicación en el espacio de coordenadas.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry
@@ -32,7 +32,7 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 ### Ver también
 
 * interface [IGeometry](../igeometry/)
-* espacio de nombres [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

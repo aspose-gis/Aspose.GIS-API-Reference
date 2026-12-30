@@ -1,14 +1,14 @@
 ---
-title: KmlPolygonStyle.KmlPolygonStyle
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlPolygonStyle constructor. Constructor predeterminado
+title: "KmlPolygonStyle.KmlPolygonStyle"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor KmlPolygonStyle. El constructor predeterminado"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/kmlpolygonstyle/
 ---
 ## KmlPolygonStyle constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public KmlPolygonStyle()
@@ -17,7 +17,7 @@ public KmlPolygonStyle()
 ### Ver también
 
 * class [KmlPolygonStyle](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

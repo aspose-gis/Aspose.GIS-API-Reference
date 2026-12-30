@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.MAttribute
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GpxOptions propiedad. Determina qué atributo GPX se exportará como coordenada M de waypoints puntos de ruta y puntos de seguimiento. El comportamiento es el mismo conZAttribute  por defecto esnull .
+title: "GpxOptions.MAttribute"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GpxOptions. Determina qué atributo GPX se exportará como coordenada M de los puntos de ruta, puntos de ruta y puntos de seguimiento. El comportamiento es el mismo que con ZAttribute, el valor predeterminado es null."
 type: docs
 weight: 20
 url: /es/net/aspose.gis.formats.gpx/gpxoptions/mattribute/
 ---
 ## GpxOptions.MAttribute property
 
-Determina qué atributo GPX se exportará como coordenada 'M' de waypoints, puntos de ruta y puntos de seguimiento. El comportamiento es el mismo con[`ZAttribute`](../zattribute/) , por defecto es`null` .
+Determina qué atributo GPX se exportará como coordenada 'M' de los puntos de ruta, puntos de ruta y puntos de seguimiento. El comportamiento es el mismo que con [`ZAttribute`](../zattribute/), el valor predeterminado es `null`.
 
 ```csharp
 public string MAttribute { get; set; }
@@ -18,7 +18,7 @@ public string MAttribute { get; set; }
 
 * property [ZAttribute](../zattribute/)
 * class [GpxOptions](../)
-* espacio de nombres [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

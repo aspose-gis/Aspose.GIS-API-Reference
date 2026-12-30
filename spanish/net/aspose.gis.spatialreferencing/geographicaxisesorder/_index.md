@@ -1,9 +1,9 @@
 ---
-title: Enum GeographicAxisesOrder
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.SpatialReferencing.GeographicAxisesOrder enumeración. Representa el orden de los ejes en el SRS geográfico.
+title: "Enumeración GeographicAxisesOrder"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Enumeración Aspose.Gis.SpatialReferencing.GeographicAxisesOrder. Representa el orden de los ejes en el SRS geográfico"
 type: docs
-weight: 2110
+weight: 4560
 url: /es/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
@@ -18,13 +18,13 @@ public enum GeographicAxisesOrder
 
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
-| Invalid | `-1` | El SRS geográfico no es válido y no se puede determinar el orden de los ejes. |
+| Invalid | `-1` | El SRS geográfico es inválido y no se puede determinar el orden de los ejes. |
 | LongitudeLatitude | `0` | El orden es (Longitud, Latitud). |
 | LatitudeLongitude | `1` | El orden es (Latitud, Longitud). |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LatitudeAxis
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeographicSpatialReferenceSystemParameters propiedad. Eje que describe la latitud. El valor predeterminado es el eje con dirección norte.
+title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GeographicSpatialReferenceSystemParameters. Eje que describe la latitud. El valor predeterminado es un eje con dirección norte"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LatitudeAxis property
 
-Eje que describe la latitud. El valor predeterminado es el eje con dirección norte.
+Eje que describe la latitud. Por defecto es un eje con dirección norte.
 
 ```csharp
 public Axis LatitudeAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis LatitudeAxis { get; set; }
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | Lanzado desde el colocador si la dirección del eje no esNorth oSouth . |
+| ArgumentException | Lanzado desde el setter si la dirección del eje no es Norte o Sur. |
 
 ### Ver también
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

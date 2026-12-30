@@ -1,9 +1,9 @@
 ---
-title: Interface ICurvePolygon
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Geometries.ICurvePolygon interfaz. Una superficie plana definida por 1 límite exterior y 0 o más límites interiores.
+title: "Interfaz ICurvePolygon"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.Geometries.ICurvePolygon. Una superficie plana definida por 1 límite exterior y 0 o más límites interiores."
 type: docs
-weight: 990
+weight: 2770
 url: /es/net/aspose.gis.geometries/icurvepolygon/
 ---
 ## ICurvePolygon interface
@@ -30,7 +30,7 @@ public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
 ### Ver también
 
 * interface [ISurface](../isurface/)
-* espacio de nombres [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

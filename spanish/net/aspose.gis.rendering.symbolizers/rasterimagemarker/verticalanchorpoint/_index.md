@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.VerticalAnchorPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterImageMarker propiedad. Especifica qué lado de la forma de un marcador se alineará verticalmente con la ubicación del punto.
+title: "RasterImageMarker.VerticalAnchorPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de RasterImageMarker. Especifica qué lado de la forma del marcador se alineará verticalmente con la ubicación del punto."
 type: docs
 weight: 80
 url: /es/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/
 ---
 ## RasterImageMarker.VerticalAnchorPoint property
 
-Especifica qué lado de la forma de un marcador se alineará verticalmente con la ubicación del punto.
+Especifica qué lado de una forma de marcador se alineará verticalmente con la ubicación del punto.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [RasterImageMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

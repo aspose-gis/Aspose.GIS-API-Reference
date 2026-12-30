@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: WarpOptions propiedad. Especifica la referencia espacial de destino. Si se establece ennull  se utiliza la referencia espacial predeterminada o de origen.
+title: "WarpOptions.TargetSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad WarpOptions. Especifica la referencia espacial objetivo. Si se establece en null, se usa la referencia espacial predeterminada o de origen."
 type: docs
 weight: 70
 url: /es/net/aspose.gis.raster/warpoptions/targetspatialreferencesystem/
 ---
 ## WarpOptions.TargetSpatialReferenceSystem property
 
-Especifica la referencia espacial de destino. Si se establece en`null` , se utiliza la referencia espacial predeterminada o de origen.
+Especifica la referencia espacial objetivo. Si se establece en `null`, se utiliza la referencia espacial predeterminada o de origen.
 
 ```csharp
 public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* espacio de nombres [Aspose.Gis.Raster](../../warpoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

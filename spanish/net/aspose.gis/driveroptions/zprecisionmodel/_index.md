@@ -1,14 +1,14 @@
 ---
-title: DriverOptions.ZPrecisionModel
-second_title: Referencia de API de Aspose.GIS para .NET
-description: DriverOptions propiedad. APrecisionModel que se aplicará a la coordenada Z cuando se agreguen geometrías a laVectorLayer o cuando se leen de laVectorLayer . El valor predeterminado esExact .
+title: "DriverOptions.ZPrecisionModel"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad DriverOptions. Un PrecisionModel que se aplicará a la coordenada Z cuando las geometrías se añadan al VectorLayer o cuando se lean del VectorLayer. El valor predeterminado es Exact"
 type: docs
 weight: 120
 url: /es/net/aspose.gis/driveroptions/zprecisionmodel/
 ---
 ## DriverOptions.ZPrecisionModel property
 
-A[`PrecisionModel`](../../precisionmodel/) que se aplicará a la coordenada Z cuando se agreguen geometrías a la[`VectorLayer`](../../vectorlayer/) o cuando se leen de la[`VectorLayer`](../../vectorlayer/) . El valor predeterminado es[`Exact`](../../precisionmodel/exact/) .
+Un [`PrecisionModel`](../../precisionmodel/) que se aplicará a la coordenada Z cuando las geometrías se añadan al [`VectorLayer`](../../vectorlayer/) o cuando se lean del [`VectorLayer`](../../vectorlayer/). El valor predeterminado es [`Exact`](../../precisionmodel/exact/).
 
 ```csharp
 public PrecisionModel ZPrecisionModel { get; set; }
@@ -18,7 +18,7 @@ public PrecisionModel ZPrecisionModel { get; set; }
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* espacio de nombres [Aspose.Gis](../../driveroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

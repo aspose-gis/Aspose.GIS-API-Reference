@@ -1,7 +1,7 @@
 ---
-title: Geometry.Overlaps
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Determina si esta geometría se superpone con una geometría especificada.
+title: "Geometry.Overlaps"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Determina si esta geometría se superpone con una geometría especificada"
 type: docs
 weight: 290
 url: /es/net/aspose.gis.geometries/geometry/overlaps/
@@ -14,39 +14,43 @@ Determina si esta geometría se superpone con una geometría especificada.
 public bool Overlaps(IGeometry other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | IGeometry | Una geometría. |
+| otro | IGeometry | Una geometría. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si esta geometría se "superpone espacialmente" a otra geometría.`false` de lo contrario.
+`true` si esta geometría "se superpone espacialmente" con otra geometría. `false` de lo contrario.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
-| ArgumentException | Una de las geometrías no es válida por lo que no se puede finalizar la operación. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de geometrías no son equivalentes. Puede utilizar[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir geometrías al mismo sistema de referencia espacial . |
+| ArgumentNullException | El argumento es `null`. |
+| ArgumentException | Una de las geometrías es inválida de tal manera que la operación no puede completarse. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de las geometrías no son equivalentes. Puede usar [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir las geometrías al mismo sistema de referencia espacial. |
 
-### Observaciones
+## Observaciones
 
-Este método comprueba si las geometrías se superponen en términos de la matriz de intersección DE-9IM. Dos geometrías se superponen si tienen algunos puntos interiores en común, pero no todos, y la intersección de las geometrías tiene la misma dimensión que las geometrías mismas. Para dosPoint geometrías o dosSurface geometrías este método es equivalente a: Para dosLine geometrías este método es equivalente a: Para dos geometrías con diferente[`Dimension`](../../igeometry/dimension/) este método siempre regresa`false`. Consulte la Especificación de características simples de OpenGIS para obtener más detalles sobre DE-9IM y la relación de "superposición espacial".
+Este método prueba si las geometrías se superponen según la matriz de intersección DE-9IM. Dos geometrías se superponen si comparten algunos, pero no todos, los puntos interiores y la intersección de las geometrías tiene la misma dimensión que las propias geometrías. Para dos geometrías Point o dos geometrías Surface este método es equivalente a:
 
 ```csharp
 this.Relate(other, "T*T***T**");
 ```
 
+Para dos geometrías Line este método es equivalente a:
+
 ```csharp
 this.Relate(other, "1*T***T**");
 ```
+
+Para dos geometrías con una [`Dimension`](../../igeometry/dimension/) no igual, este método siempre devuelve `false`. Consulte la OpenGIS Simple Features Specification para más detalles sobre la matriz DE-9IM y la relación "se superpone espacialmente".
 
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

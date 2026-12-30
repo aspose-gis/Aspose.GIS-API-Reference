@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.MapInfoInterchange
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Formats.MapInfoInterchange El espacio de nombres proporciona clases para trabajar con MapInfo Interchange Format.
+title: "Aspose.Gis.Formats.MapInfoInterchange"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "El espacio de nombres Aspose.Gis.Formats.MapInfoInterchange proporciona clases para trabajar con el formato MapInfo Interchange."
 type: docs
-weight: 140
+weight: 370
 url: /es/net/aspose.gis.formats.mapinfointerchange/
 ---
-`Aspose.Gis.Formats.MapInfoInterchange` El espacio de nombres proporciona clases para trabajar con MapInfo Interchange Format.
+`Aspose.Gis.Formats.MapInfoInterchange` namespace proporciona clases para trabajar con el formato MapInfo Interchange.
 
 ## Clases
 
 | Clase | Descripción |
 | --- | --- |
-| [MapInfoInterchangeDriver](./mapinfointerchangedriver/) | Un controlador para MapInfo Interchange Format. |
-| [MapInfoInterchangeOptions](./mapinfointerchangeoptions/) | Opciones específicas del controlador para el formato de intercambio de MapInfo. |
+| [MapInfoInterchangeDriver](./mapinfointerchangedriver/) | Un controlador para el MapInfo Interchange Format. |
+| [MapInfoInterchangeOptions](./mapinfointerchangeoptions/) | Opciones específicas del controlador para el formato MapInfo Interchange. |
 
 

@@ -1,7 +1,7 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeographicSpatialReferenceSystem propiedad. Unidad utilizada para dimensiones angulares en este SRS.
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "GeographicSpatialReferenceSystem propiedad. Unidad usada para dimensiones angulares en este SRS"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

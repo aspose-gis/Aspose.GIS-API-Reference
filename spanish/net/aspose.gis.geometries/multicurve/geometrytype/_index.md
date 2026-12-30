@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.GeometryType
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MultiCurve propiedad. Obtiene el tipo de la geometría.
+title: "MultiCurve.GeometryType"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MultiCurve. Obtiene el tipo de la geometría"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/multicurve/geometrytype/
@@ -14,7 +14,7 @@ Obtiene el tipo de la geometría.
 public override GeometryType GeometryType { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El tipo de la geometría.
 
@@ -22,7 +22,7 @@ El tipo de la geometría.
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../multicurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

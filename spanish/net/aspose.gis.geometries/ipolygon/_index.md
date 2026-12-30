@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Geometries.IPolygon interfaz. AICurvePolygon cuyos límites están definidos por anillos lineales.
+title: "Interfaz IPolygon"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.Geometries.IPolygon. Un IPolygon cuyas fronteras están definidas por anillos lineales"
 type: docs
-weight: 1100
+weight: 2880
 url: /es/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/) cuyos límites están definidos por anillos lineales.
+Un `IPolygon` cuyas fronteras están definidas por anillos lineales.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -30,7 +30,7 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 ### Ver también
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* espacio de nombres [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

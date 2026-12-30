@@ -1,41 +1,41 @@
 ---
-title: Extent.GetTransformed
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Extent método. Devuelve una nueva extensión en la especificadaSpatialReferenceSystem que contiene esta extensión.
+title: "Extent.GetTransformed"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Extent. Devuelve un nuevo extent en el SpatialReferenceSystem especificado que contiene este extent"
 type: docs
 weight: 150
 url: /es/net/aspose.gis/extent/gettransformed/
 ---
 ## Extent.GetTransformed method
 
-Devuelve una nueva extensión en la especificada[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) que contiene esta extensión.
+Devuelve un nuevo extent en el [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) especificado que contiene este extent.
 
 ```csharp
 public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) para transformar a. |
+| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) al que transformar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-El resultado de la transformación hasta el SRS especificado.
+El resultado de transformar este extent al SRS especificado.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null` . |
-| NotSupportedException | No se admite la transformación al SRS proporcionado. |
+| ArgumentNullException | El argumento es `null`. |
+| NotSupportedException | La transformación al SRS proporcionado no está soportada. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La transformación falló. |
-| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de esta medida es`null` . |
+| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de esta extensión es `null`. |
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* espacio de nombres [Aspose.Gis](../../extent/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

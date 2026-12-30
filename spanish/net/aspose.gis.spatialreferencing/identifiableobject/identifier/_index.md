@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Identifier
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IdentifiableObject propiedad. Identificador de este objeto identificable.
+title: "IdentifiableObject.Identifier"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad IdentifiableObject. Identificador de este objeto identificable"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.spatialreferencing/identifiableobject/identifier/
@@ -18,7 +18,7 @@ public Identifier Identifier { get; }
 
 * class [Identifier](../../identifier/)
 * class [IdentifiableObject](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

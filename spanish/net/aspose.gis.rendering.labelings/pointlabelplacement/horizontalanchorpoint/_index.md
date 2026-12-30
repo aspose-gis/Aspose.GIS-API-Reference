@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.HorizontalAnchorPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PointLabelPlacement propiedad. Especifica qué lado de una etiqueta se alineará horizontalmente con la ubicación del punto.
+title: "PointLabelPlacement.HorizontalAnchorPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad PointLabelPlacement. Especifica qué lado de una etiqueta se alineará horizontalmente con la ubicación del punto"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../../aspose.gis.rendering.symbolizers/horizontalanchor/)
 * class [PointLabelPlacement](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

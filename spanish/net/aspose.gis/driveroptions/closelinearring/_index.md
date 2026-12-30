@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.CloseLinearRing
-second_title: Referencia de API de Aspose.GIS para .NET
-description: DriverOptions propiedad. Determina si cerrar un no cerradoLinearRing en cada geometría. Predeterminado afalse .
+title: "DriverOptions.CloseLinearRing"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad DriverOptions. Determina si cerrar un LinearRing sin cerrar en cada geometría. El valor predeterminado es false."
 type: docs
 weight: 10
 url: /es/net/aspose.gis/driveroptions/closelinearring/
 ---
 ## DriverOptions.CloseLinearRing property
 
-Determina si cerrar un no cerradoLinearRing en cada geometría. Predeterminado a`false` .
+Determina si cerrar un LinearRing sin cerrar en cada geometría. El valor predeterminado es `false`.
 
 ```csharp
 public bool CloseLinearRing { get; set; }
 ```
 
-### Observaciones
+## Observaciones
 
 Esta es una opción de apertura - no afecta la creación.
 
 ### Ver también
 
 * class [DriverOptions](../)
-* espacio de nombres [Aspose.Gis](../../driveroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterRect.Height
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterRect propiedad. Obtiene la altura recuento de filas.
+title: "RasterRect.Height"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterRect. Obtiene el número de filas de altura"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.raster/rasterrect/height/
@@ -17,7 +17,7 @@ public int Height { get; }
 ### Ver también
 
 * class [RasterRect](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterrect/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

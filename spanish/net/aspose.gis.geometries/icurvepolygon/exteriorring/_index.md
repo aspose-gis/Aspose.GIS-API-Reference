@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.ExteriorRing
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ICurvePolygon propiedad. Obtiene el anillo exterior.
+title: "ICurvePolygon.ExteriorRing"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad ICurvePolygon. Obtiene el anillo exterior"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/icurvepolygon/exteriorring/
@@ -14,7 +14,11 @@ Obtiene el anillo exterior.
 public ICurve ExteriorRing { get; }
 ```
 
-### El valor de la propiedad
+### Valor devuelto
+
+El anillo exterior.
+
+### Property Value
 
 El anillo exterior.
 
@@ -22,7 +26,7 @@ El anillo exterior.
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../icurvepolygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

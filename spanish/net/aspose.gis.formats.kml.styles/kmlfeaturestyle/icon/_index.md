@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.Icon
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlFeatureStyle propiedad. Especifica cómo se dibujan los iconos para las marcas de posición de puntos. Usonull para indicar que falta un estilo. El valor predeterminado esnull .
+title: "KmlFeatureStyle.Icon"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad KmlFeatureStyle. Especifica cómo se dibujan los íconos para los marcadores de posición de punto. Use null para indicar un estilo faltante. El valor predeterminado es null"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/
 ---
 ## KmlFeatureStyle.Icon property
 
-Especifica cómo se dibujan los iconos para las marcas de posición de puntos. Uso`null` para indicar que falta un estilo. El valor predeterminado es`null` .
+Especifica cómo se dibujan los íconos para los marcadores de posición de punto. Use `null` para indicar un estilo ausente. El valor predeterminado es `null`.
 
 ```csharp
 public KmlIconStyle Icon { get; set; }
@@ -18,7 +18,7 @@ public KmlIconStyle Icon { get; set; }
 
 * class [KmlIconStyle](../../kmliconstyle/)
 * class [KmlFeatureStyle](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

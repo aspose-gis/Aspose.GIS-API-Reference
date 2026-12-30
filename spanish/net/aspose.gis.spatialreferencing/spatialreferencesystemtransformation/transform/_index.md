@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.Transform
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystemTransformation método. Transforma la geometría del sistema de referencia espacial de origen al sistema de referencia espacial de destino.
+title: "SpatialReferenceSystemTransformation.Transform"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método SpatialReferenceSystemTransformation. Transforma la geometría del sistema de referencia espacial de origen al sistema de referencia espacial de destino"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
@@ -14,11 +14,11 @@ Transforma la geometría del sistema de referencia espacial de origen al sistema
 public Geometry Transform(IGeometry geometry)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| geometry | IGeometry | Geometría para transformar. |
+| geometría | IGeometry | Geometría a transformar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Nueva geometría en el sistema de referencia espacial de destino.
 
@@ -26,8 +26,8 @@ Nueva geometría en el sistema de referencia espacial de destino.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | La geometría es`null` . |
-| ArgumentException | Geometrías[`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) no es`null` y no equivale a [`Source`](../source/) |
+| ArgumentNullException | La geometría es `null`. |
+| ArgumentException | Las geometrías [`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) no son `null` y no son equivalentes a [`Source`](../source/) |
 | [TransformationException](../../transformationexception/) | La transformación falló. |
 
 ### Ver también
@@ -35,7 +35,7 @@ Nueva geometría en el sistema de referencia espacial de destino.
 * class [Geometry](../../../aspose.gis.geometries/geometry/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SpatialReferenceSystemTransformation](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

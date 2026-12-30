@@ -1,7 +1,7 @@
 ---
-title: Map.Item
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Map propiedad. Obtiene la capa en el índice especificado.
+title: "Map.Item"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Map. Obtiene la capa en el índice especificado"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.rendering/map/item/
@@ -16,9 +16,9 @@ public MapLayer this[int index] { get; }
 
 | Parámetro | Descripción |
 | --- | --- |
-| index | El índice de la capa a obtener. |
+| índice | El índice de la capa a obtener. |
 
-### Valor_devuelto
+### Valor devuelto
 
 La capa en el índice especificado.
 
@@ -32,7 +32,7 @@ La capa en el índice especificado.
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../map/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

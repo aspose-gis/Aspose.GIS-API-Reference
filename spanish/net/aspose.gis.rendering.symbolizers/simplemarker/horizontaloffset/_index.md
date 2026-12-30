@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.HorizontalOffset
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleMarker propiedad. Especifica el desfase horizontal desde una ubicación de punto hasta el punto de anclaje de la forma.
+title: "SimpleMarker.HorizontalOffset"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleMarker. Especifica el desplazamiento horizontal desde la ubicación de un punto hasta el punto de anclaje de la forma"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.rendering.symbolizers/simplemarker/horizontaloffset/
 ---
 ## SimpleMarker.HorizontalOffset property
 
-Especifica el desfase horizontal desde una ubicación de punto hasta el punto de anclaje de la forma.
+Especifica el desplazamiento horizontal desde la ubicación de un punto hasta el punto de anclaje de la forma.
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IPolygon.ToEditable
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IPolygon método. Obtiene una copia editable de esta geometría.
+title: "IPolygon.ToEditable"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método IPolygon. Obtiene una copia editable de esta geometría"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.geometries/ipolygon/toeditable/
@@ -14,7 +14,7 @@ Obtiene una copia editable de esta geometría.
 public Polygon ToEditable()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Una copia editable de esta geometría.
 
@@ -22,7 +22,7 @@ Una copia editable de esta geometría.
 
 * class [Polygon](../../polygon/)
 * interface [IPolygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../ipolygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

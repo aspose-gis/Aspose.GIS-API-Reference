@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.Clone
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PointLabelPlacement método. Clona esta instancia.
+title: "PointLabelPlacement.Clone"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método PointLabelPlacement. Clona esta instancia"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.rendering.labelings/pointlabelplacement/clone/
@@ -14,15 +14,15 @@ Clona esta instancia.
 public override LabelPlacement Clone()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Un clon de esta instancia.
+Una copia de esta instancia.
 
 ### Ver también
 
 * class [LabelPlacement](../../labelplacement/)
 * class [PointLabelPlacement](../)
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IRasterCellSize.Height
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IRasterCellSize propiedad. Obtiene la altura de la celda o píxel siempre positiva.
+title: "`IRasterCellSize.Height`"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad IRasterCellSize. Obtiene la altura de la celda o píxel, siempre positiva"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.raster/irastercellsize/height/
@@ -17,7 +17,7 @@ public double Height { get; }
 ### Ver también
 
 * interface [IRasterCellSize](../)
-* espacio de nombres [Aspose.Gis.Raster](../../irastercellsize/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

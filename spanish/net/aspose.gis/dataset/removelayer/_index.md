@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Dataset método. Elimina la capa vectorial con el nombre especificado.
+title: "Dataset.RemoveLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Dataset. Elimina la capa vectorial con el nombre especificado"
 type: docs
-weight: 130
+weight: 150
 url: /es/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
@@ -14,23 +14,23 @@ Elimina la capa vectorial con el nombre especificado.
 public virtual void RemoveLayer(string name)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| name | String | Nombre de la capa |
+| nombre | String | Nombre de la capa |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
 | ArgumentException | No se encontró ninguna capa con el nombre especificado. |
-| NotSupportedException | No se admite la eliminación de capas. |
-| IOException | Se produjo un error de E/S. |
+| NotSupportedException | La eliminación de capas no está soportada. |
+| IOException | Ocurrió un error de E/S. |
 | [GisException](../../gisexception/) | Error al eliminar la capa. |
 
 ### Ver también
 
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

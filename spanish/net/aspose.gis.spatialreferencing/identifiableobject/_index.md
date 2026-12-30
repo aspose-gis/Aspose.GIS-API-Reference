@@ -1,14 +1,14 @@
 ---
-title: Class IdentifiableObject
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.SpatialReferencing.IdentifiableObject clase. Representa un objeto que puede tener código y nombre EPSG.
+title: "Clase IdentifiableObject"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.SpatialReferencing.IdentifiableObject. Representa un objeto que podría tener un código EPSG y un nombre."
 type: docs
-weight: 2150
+weight: 4600
 url: /es/net/aspose.gis.spatialreferencing/identifiableobject/
 ---
 ## IdentifiableObject class
 
-Representa un objeto que puede tener código y nombre EPSG.
+Representa un objeto que puede tener un código EPSG y un nombre.
 
 ```csharp
 public class IdentifiableObject
@@ -18,7 +18,7 @@ public class IdentifiableObject
 
 | Nombre | Descripción |
 | --- | --- |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Si el identificador de este objeto es un identificador EPSG, devuelva su código. De lo contrario, devuelva -1. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Si el identificador de este objeto es un identificador EPSG, devuelve su código. De lo contrario, devuelve -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identificador de este objeto identificable. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Nombre de este objeto. |
 
@@ -30,7 +30,7 @@ public class IdentifiableObject
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

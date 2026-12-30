@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Osgb36
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystem propiedad. Sistema de referencia espacial OSGB 36 EPSG4277.
+title: "SpatialReferenceSystem.Osgb36"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SpatialReferenceSystem. Sistema de referencia espacial OSGB 36 EPSG4277"
 type: docs
 weight: 290
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36/
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Osgb36 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

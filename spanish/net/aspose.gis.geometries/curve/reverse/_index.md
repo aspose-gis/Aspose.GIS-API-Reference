@@ -1,7 +1,7 @@
 ---
-title: Curve.Reverse
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Curve método. Invierte esta curva.
+title: "Curve.Reverse"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Curve. Invierte esta curva"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.geometries/curve/reverse/
@@ -17,7 +17,7 @@ public abstract void Reverse()
 ### Ver también
 
 * class [Curve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../curve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

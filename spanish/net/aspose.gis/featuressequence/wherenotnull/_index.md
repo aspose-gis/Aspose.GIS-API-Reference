@@ -1,26 +1,26 @@
 ---
-title: FeaturesSequence.WhereNotNull
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeaturesSequence método. Selecciona entidades con atributo distinto de nulo.
+title: "FeaturesSequence.WhereNotNull"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FeaturesSequence. Selecciona características con atributo distinto a null"
 type: docs
-weight: 120
+weight: 130
 url: /es/net/aspose.gis/featuressequence/wherenotnull/
 ---
 ## FeaturesSequence.WhereNotNull method
 
-Selecciona entidades con atributo distinto de nulo.
+Selecciona las características cuyo atributo no es nulo.
 
 ```csharp
 public virtual FeaturesSequence WhereNotNull(string attributeName)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| attributeName | String | Atributo por el que filtrar. |
+| attributeName | String | Atributo por el cual filtrar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-Entidades con valor de atributo distinto de nulo.
+Características con valor de atributo distinto a null.
 
 ### Excepciones
 
@@ -31,7 +31,7 @@ Entidades con valor de atributo distinto de nulo.
 ### Ver también
 
 * class [FeaturesSequence](../)
-* espacio de nombres [Aspose.Gis](../../featuressequence/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

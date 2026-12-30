@@ -1,29 +1,29 @@
 ---
-title: Axis.Axis
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Axis constructor. Crea nueva instancia.
+title: "Axis.Axis"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor Axis. Crea una nueva instancia"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.spatialreferencing/axis/axis/
 ---
 ## Axis constructor
 
-Crea nueva instancia.
+Crea una nueva instancia.
 
 ```csharp
 public Axis(string name, AxisDirection direction)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| name | String | Nombre del eje. |
-| direction | AxisDirection | Dirección del eje. |
+| nombre | String | Nombre del eje. |
+| dirección | AxisDirection | Dirección del eje. |
 
 ### Ver también
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../axis/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

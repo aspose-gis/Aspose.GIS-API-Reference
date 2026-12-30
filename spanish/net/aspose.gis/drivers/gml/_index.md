@@ -1,9 +1,9 @@
 ---
-title: Drivers.Gml
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Drivers propiedad. Un controlador para el formato GML.
+title: "Drivers.Gml"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Drivers. Un controlador para el formato GML"
 type: docs
-weight: 80
+weight: 100
 url: /es/net/aspose.gis/drivers/gml/
 ---
 ## Drivers.Gml property
@@ -18,7 +18,7 @@ public static GmlDriver Gml { get; }
 
 * class [GmlDriver](../../../aspose.gis.formats.gml/gmldriver/)
 * class [Drivers](../)
-* espacio de nombres [Aspose.Gis](../../drivers/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

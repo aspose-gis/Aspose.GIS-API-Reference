@@ -1,14 +1,14 @@
 ---
-title: Enum MultipartMode
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Labelings.MultipartMode enumeración. Especifica cómo se representan las etiquetas para entidades que contienen geometrías multiparte.
+title: "Enum MultipartMode"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Enum Aspose.Gis.Rendering.Labelings.MultipartMode. Especifica cómo se renderizan las etiquetas para las entidades que contienen geometrías multipartes."
 type: docs
-weight: 1660
+weight: 4110
 url: /es/net/aspose.gis.rendering.labelings/multipartmode/
 ---
 ## MultipartMode enumeration
 
-Especifica cómo se representan las etiquetas para entidades que contienen geometrías multiparte.
+Especifica cómo se renderizan las etiquetas para las entidades que contienen geometrías multipartes.
 
 ```csharp
 public enum MultipartMode
@@ -20,11 +20,11 @@ public enum MultipartMode
 | --- | --- | --- |
 | All | `0` | Coloca una etiqueta cerca de cada parte de la geometría siempre que haya espacio cerca de la parte. |
 | Any | `1` | Coloca una etiqueta para toda la geometría. |
-| Largest | `2` | Coloca una etiqueta para la mayor parte de la geometría siempre que haya espacio para la etiqueta. |
+| Largest | `2` | Coloca una etiqueta para la parte más grande de la geometría siempre que haya espacio para la etiqueta. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

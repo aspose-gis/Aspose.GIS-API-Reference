@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.Seed
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PointGeneratorOptions propiedad. Un número utilizado para calcular el valor inicial de una secuencia de números pseudoaleatorios.
+title: "PointGeneratorOptions.Seed"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad de PointGeneratorOptions. Un número usado para calcular el valor semilla de una secuencia de números pseudoaleatorios"
 type: docs
 weight: 40
 url: /es/net/aspose.gis.geotools/pointgeneratoroptions/seed/
 ---
 ## PointGeneratorOptions.Seed property
 
-Un número utilizado para calcular el valor inicial de una secuencia de números pseudoaleatorios.
+Un número usado para calcular el valor semilla para una secuencia de números pseudoaleatorios.
 
 ```csharp
 public int Seed { get; set; }
@@ -17,7 +17,7 @@ public int Seed { get; set; }
 ### Ver también
 
 * class [PointGeneratorOptions](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

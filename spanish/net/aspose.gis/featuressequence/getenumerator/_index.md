@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.GetEnumerator
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FeaturesSequence método. Devuelve un enumerador que itera a través de la colección.
+title: "FeaturesSequence.GetEnumerator"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FeaturesSequence. Devuelve un enumerador que recorre la colección"
 type: docs
 weight: 30
 url: /es/net/aspose.gis/featuressequence/getenumerator/
@@ -14,9 +14,9 @@ Devuelve un enumerador que itera a través de la colección.
 public abstract IEnumerator<Feature> GetEnumerator()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Un enumerador que se puede usar para iterar a través de la colección.
+Un enumerador que puede usarse para iterar a través de la colección.
 
 ### Excepciones
 
@@ -28,7 +28,7 @@ Un enumerador que se puede usar para iterar a través de la colección.
 
 * class [Feature](../../feature/)
 * class [FeaturesSequence](../)
-* espacio de nombres [Aspose.Gis](../../featuressequence/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

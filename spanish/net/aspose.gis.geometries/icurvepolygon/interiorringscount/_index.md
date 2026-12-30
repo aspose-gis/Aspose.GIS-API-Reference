@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ICurvePolygon propiedad. Obtiene el número de anillos interiores.
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad ICurvePolygon. Obtiene el número de anillos interiores"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ Obtiene el número de anillos interiores.
 public int InteriorRingsCount { get; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
 El número de anillos interiores.
 
 ### Ver también
 
 * interface [ICurvePolygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../icurvepolygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

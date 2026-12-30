@@ -1,7 +1,7 @@
 ---
-title: KmlAbstractColorStyle.ColorMode
-second_title: Referencia de API de Aspose.GIS para .NET
-description: KmlAbstractColorStyle propiedad. Especifica el modo de color del elemento gráfico. Valor predeterminado normal.
+title: "KmlAbstractColorStyle.ColorMode"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad KmlAbstractColorStyle. Especifica el modo de color del elemento gráfico. Valor predeterminado normal"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/
@@ -18,7 +18,7 @@ public KmlColorModes ColorMode { get; set; }
 
 * enum [KmlColorModes](../../kmlcolormodes/)
 * class [KmlAbstractColorStyle](../)
-* espacio de nombres [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

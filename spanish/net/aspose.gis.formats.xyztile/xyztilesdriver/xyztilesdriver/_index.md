@@ -1,14 +1,14 @@
 ---
-title: XyzTilesDriver.XyzTilesDriver
-second_title: Referencia de API de Aspose.GIS para .NET
-description: XyzTilesDriver constructor. Constructor predeterminado
+title: "XyzTilesDriver.XyzTilesDriver"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor de XyzTilesDriver. El constructor predeterminado"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/
 ---
 ## XyzTilesDriver constructor
 
-Constructor predeterminado
+El constructor predeterminado.
 
 ```csharp
 public XyzTilesDriver()
@@ -17,7 +17,7 @@ public XyzTilesDriver()
 ### Ver también
 
 * class [XyzTilesDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

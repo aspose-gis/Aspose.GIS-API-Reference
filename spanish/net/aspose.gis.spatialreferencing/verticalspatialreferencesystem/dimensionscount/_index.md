@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.DimensionsCount
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VerticalSpatialReferenceSystem propiedad. Devuelve 1 ya que el SRS vertical siempre es unidimensional.
+title: "VerticalSpatialReferenceSystem.DimensionsCount"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VerticalSpatialReferenceSystem. Devuelve 1 ya que el SRS vertical siempre es unidimensional"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/dimensionscount/
@@ -17,7 +17,7 @@ public override int DimensionsCount { get; }
 ### Ver también
 
 * class [VerticalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

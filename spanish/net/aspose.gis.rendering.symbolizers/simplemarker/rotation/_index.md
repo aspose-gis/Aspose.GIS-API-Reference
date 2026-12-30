@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.Rotation
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleMarker propiedad. Especifica la rotación del símbolo sobre su punto central en grados decimales. Los valores positivos indican rotación en el sentido de las agujas del reloj los valores negativos indican rotación en sentido antihorario.
+title: "SimpleMarker.Rotation"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleMarker. Especifica la rotación del símbolo alrededor de su punto central en grados decimales. Los valores positivos indican rotación en sentido horario, los valores negativos indican rotación en sentido antihorario"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.rendering.symbolizers/simplemarker/rotation/
 ---
 ## SimpleMarker.Rotation property
 
-Especifica la rotación del símbolo sobre su punto central, en grados decimales. Los valores positivos indican rotación en el sentido de las agujas del reloj, los valores negativos indican rotación en sentido antihorario.
+Especifica la rotación del símbolo alrededor de su punto central, en grados decimales. Los valores positivos indican rotación en sentido horario, los valores negativos indican rotación en sentido antihorario.
 
 ```csharp
 public double Rotation { get; set; }
@@ -17,7 +17,7 @@ public double Rotation { get; set; }
 ### Ver también
 
 * class [SimpleMarker](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

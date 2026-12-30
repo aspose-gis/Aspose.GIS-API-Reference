@@ -1,7 +1,7 @@
 ---
-title: WarpOptions.DefaultSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: WarpOptions propiedad. Especifica un valor para una referencia espacial de origen si falta.
+title: "WarpOptions.DefaultSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad WarpOptions. Especifica un valor para una referencia espacial de origen si falta."
 type: docs
 weight: 40
 url: /es/net/aspose.gis.raster/warpoptions/defaultspatialreferencesystem/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DefaultSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* espacio de nombres [Aspose.Gis.Raster](../../warpoptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

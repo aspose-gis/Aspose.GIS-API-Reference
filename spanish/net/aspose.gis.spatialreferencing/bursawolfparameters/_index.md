@@ -1,14 +1,14 @@
 ---
-title: Class BursaWolfParameters
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.SpatialReferencing.BursaWolfParameters clase. Clase que contiene parámetros de fórmula BursaWolf para transformar a otro dato.
+title: "Clase BursaWolfParameters"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.SpatialReferencing.BursaWolfParameters. Clase que contiene los parámetros de la fórmula BursaWolf para transformar a otro datum"
 type: docs
-weight: 2050
+weight: 4500
 url: /es/net/aspose.gis.spatialreferencing/bursawolfparameters/
 ---
 ## BursaWolfParameters class
 
-Clase que contiene parámetros de fórmula Bursa-Wolf para transformar a otro dato.
+Clase que contiene los parámetros de la fórmula Bursa-Wolf para transformar a otro datum.
 
 ```csharp
 public class BursaWolfParameters : IEquatable<BursaWolfParameters>
@@ -18,18 +18,18 @@ public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 
 | Nombre | Descripción |
 | --- | --- |
-| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Crea una nueva instancia de`BursaWolfParameters` . |
-| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Crea una nueva instancia de`BursaWolfParameters` . |
+| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Crea una nueva instancia de `BursaWolfParameters`. |
+| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Crea una nueva instancia de `BursaWolfParameters`. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | Valor especial, que indica que se desconocen los parámetros. |
+| static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | Valor especial, que indica que los parámetros son desconocidos. |
 | [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Dx en metros. |
 | [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Dy en metros. |
 | [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Dz en metros. |
-| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Determinar si esta instancia es[`Null`](./null/) . |
+| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Determine si esta instancia es [`Null`](./null/). |
 | [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Rx en segundos. |
 | [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Ry en segundos. |
 | [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Rz en segundos. |
@@ -47,7 +47,7 @@ public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

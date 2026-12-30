@@ -1,7 +1,7 @@
 ---
-title: IGeometry.SpatiallyEquals
-second_title: Referencia de API de Aspose.GIS para .NET
-description: IGeometry método. Determina si esta geometría es espacialmente igual a una geometría especificada.
+title: "IGeometry.SpatiallyEquals"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "IGeometry método. Determina si esta geometría es espacialmente igual a una geometría especificada"
 type: docs
 weight: 320
 url: /es/net/aspose.gis.geometries/igeometry/spatiallyequals/
@@ -14,34 +14,36 @@ Determina si esta geometría es espacialmente igual a una geometría especificad
 public bool SpatiallyEquals(IGeometry other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | IGeometry | Una geometría. |
+| otro | IGeometry | Una geometría. |
 
-### Valor_devuelto
+### Valor devuelto
 
-`true` si esta geometría "espacialmente es igual" a la geometría especificada.`false` de lo contrario.
+`true` si esta geometría \"espacialmente igual\" a la geometría especificada. `false` de lo contrario.
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento es`null`. |
-| ArgumentException | Una de las geometrías no es válida por lo que no se puede finalizar la operación. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de geometrías no son equivalentes. Puede utilizar[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir geometrías al mismo sistema de referencia espacial . |
+| ArgumentNullException | El argumento es `null`. |
+| ArgumentException | Una de las geometrías es inválida de tal manera que la operación no puede completarse. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de las geometrías no son equivalentes. Puedes usar [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) para convertir las geometrías al mismo sistema de referencia espacial. |
 
-### Observaciones
+## Observaciones
 
-Este método prueba la igualdad en términos de la matriz de intersección DE-9IM. No depende del orden de los componentes (por ejemplo, el orden de los anillos interiores en el polígono), los valores Z y M. Básicamente, prueba que dos geometrías ocupan el mismo "espacio" cuando se proyectan en un espacio bidimensional. Este método es equivalente a: Consulte la Especificación de características simples de OpenGIS para obtener más detalles sobre DE-9IM.
+Este método prueba la igualdad en términos de la matriz de intersección DE-9IM. No depende del orden de los componentes (p. ej., orden de los anillos interiores en un polígono), valores Z y M. Básicamente, verifica que dos geometrías ocupen el mismo \"espacio\" cuando se proyectan en un espacio bidimensional. Este método es equivalente a:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
+Consulte la especificación OpenGIS Simple Features para obtener más detalles sobre DE-9IM.
+
 ### Ver también
 
 * interface [IGeometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../igeometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

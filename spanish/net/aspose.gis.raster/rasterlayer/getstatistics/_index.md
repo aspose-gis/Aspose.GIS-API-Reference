@@ -1,25 +1,25 @@
 ---
-title: RasterLayer.GetStatistics
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterLayer método. Calcula estadísticas de resumen que consisten en recuento suma media min max.
+title: "RasterLayer.GetStatistics"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método RasterLayer. Calcula estadísticas resumidas que consisten en recuento, suma, media, mínimo y máximo"
 type: docs
 weight: 160
 url: /es/net/aspose.gis.raster/rasterlayer/getstatistics/
 ---
 ## RasterLayer.GetStatistics method
 
-Calcula estadísticas de resumen que consisten en recuento, suma, media, min, max.
+Calcula estadísticas resumidas que consisten en recuento, suma, media, mínimo, máximo.
 
 ```csharp
 public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue = true)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| bandIndex | Int32 | El índice de la banda. La numeración comienza desde 0. |
-| excludeNodataValue | Boolean | Permite excluir valores 'nodata'. Si 'excludeNodataValue' se establece en falso, se consideran todos los píxeles. |
+| bandIndex | Int32 | El índice de la banda. La numeración comienza en 0. |
+| excludeNodataValue | Booleano | Permite excluir valores 'nodata'. Si 'excludeNodataValue' está configurado a false, entonces se consideran todos los píxeles. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Las estadísticas resumidas.
 
@@ -27,7 +27,7 @@ Las estadísticas resumidas.
 
 * class [RasterStatistics](../../rasterstatistics/)
 * class [RasterLayer](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

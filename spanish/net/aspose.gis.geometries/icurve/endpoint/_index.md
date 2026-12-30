@@ -1,7 +1,7 @@
 ---
-title: ICurve.EndPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: ICurve propiedad. Devuelve una copia del punto final de la curva.
+title: "ICurve.EndPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad ICurve. Devuelve una copia del punto final de la curva"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/icurve/endpoint/
@@ -24,7 +24,7 @@ public IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../icurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: InMemoryDriver.SupportsSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: InMemoryDriver método. Determina si el sistema de referencia espacial especificado es compatible con el controlador.
+title: "InMemoryDriver.SupportsSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método InMemoryDriver. Determina si el sistema de referencia espacial especificado es compatible con el controlador."
 type: docs
 weight: 60
 url: /es/net/aspose.gis.formats.inmemory/inmemorydriver/supportsspatialreferencesystem/
@@ -14,23 +14,19 @@ Determina si el sistema de referencia espacial especificado es compatible con el
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador.
-
-### Observaciones
-
-Para EsriJson, el único sistema de referencia espacial admitido es WGS84.
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Dataset.Open
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Dataset método. Abre el conjunto de datos.
+title: "Dataset.Open"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Dataset. Abre el conjunto de datos"
 type: docs
 weight: 20
 url: /es/net/aspose.gis/dataset/open/
@@ -14,29 +14,29 @@ Abre el conjunto de datos.
 public static Dataset Open(string path, FileDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al conjunto de datos. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | String | Ruta al conjunto de datos. |
+| controlador | FileDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../).
+Una instancia de [`Dataset`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,30 +48,30 @@ Abre el conjunto de datos.
 public static Dataset Open(AbstractPath path, FileDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al conjunto de datos. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | AbstractPath | Ruta al conjunto de datos. |
+| controlador | FileDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../).
+Una instancia de [`Dataset`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,32 +83,32 @@ Abre el conjunto de datos.
 public static Dataset Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al conjunto de datos. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al conjunto de datos. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../).
+Una instancia de [`Dataset`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,24 +120,24 @@ Abre el conjunto de datos.
 public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al conjunto de datos. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al conjunto de datos. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../).
+Una instancia de [`Dataset`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
@@ -145,8 +145,8 @@ una instancia de[`Dataset`](../).
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -158,29 +158,29 @@ Abre el conjunto de datos.
 public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| connection | IDbConnection | Conexión abierta a la base de datos. |
-| driver | DatabaseDriver | Conductor a utilizar. |
+| conexión | IDbConnection | Conexión abierta a la base de datos. |
+| controlador | DatabaseDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../).
+Una instancia de [`Dataset`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* espacio de nombres [Aspose.Gis](../../dataset/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

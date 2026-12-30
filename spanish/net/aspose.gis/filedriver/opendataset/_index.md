@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Referencia de API de Aspose.GIS para .NET
-description: FileDriver método. Abre el conjunto de datos.
+title: "FileDriver.OpenDataset"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método FileDriver. Abre el conjunto de datos"
 type: docs
 weight: 80
 url: /es/net/aspose.gis/filedriver/opendataset/
@@ -14,29 +14,29 @@ Abre el conjunto de datos.
 public Dataset OpenDataset(string path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al conjunto de datos. |
+| ruta | String | Ruta al conjunto de datos. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../dataset/).
+Una instancia de [`Dataset`](../../dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,30 +48,30 @@ Abre el conjunto de datos.
 public Dataset OpenDataset(AbstractPath path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al conjunto de datos. |
+| ruta | AbstractPath | Ruta al conjunto de datos. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../dataset/).
+Una instancia de [`Dataset`](../../dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,32 +83,32 @@ Abre el conjunto de datos.
 public Dataset OpenDataset(string path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al conjunto de datos. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al conjunto de datos. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../dataset/).
+Una instancia de [`Dataset`](../../dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,24 +120,24 @@ Abre el conjunto de datos.
 public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al conjunto de datos. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al conjunto de datos. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`Dataset`](../../dataset/).
+Una instancia de [`Dataset`](../../dataset/).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| ArgumentNullException | el camino es`null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| ArgumentNullException | La ruta es `null`. |
 | [GisException](../../gisexception/) | Error al leer el conjunto de datos. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El controlador no puede abrir conjuntos de datos (ver [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Ver también
 
@@ -145,7 +145,7 @@ una instancia de[`Dataset`](../../dataset/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espacio de nombres [Aspose.Gis](../../filedriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

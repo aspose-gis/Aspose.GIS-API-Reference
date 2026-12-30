@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Add
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection método. Agrega la geometría especificada a la colección.
+title: "GeometryCollection.Add"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeometryCollection. Añade la geometría especificada a la colección"
 type: docs
 weight: 110
 url: /es/net/aspose.gis.geometries/geometrycollection/add/
@@ -14,23 +14,23 @@ Agrega la geometría especificada a la colección.
 public void Add(IGeometry geometry)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| geometry | IGeometry | La geometría a agregar. |
+| geometría | IGeometry | La geometría a agregar. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 | ArgumentException | La colección no acepta geometrías de este tipo. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de esta geometría y[`SpatialReferenceSystem`](../spatialreferencesystem/) de argumento son ambos not `null` y no son iguales entre si. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de esta geometría y [`SpatialReferenceSystem`](../spatialreferencesystem/) del argumento no son `null` y no son iguales entre sí.` |
 
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

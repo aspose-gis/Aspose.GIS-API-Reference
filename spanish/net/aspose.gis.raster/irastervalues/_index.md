@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterValues
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Raster.IRasterValues interfaz. Proporciona acceso a los valores de las bandas ráster.
+title: "Interfaz IRasterValues"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.Raster.IRasterValues. Proporciona acceso a los valores de las bandas raster"
 type: docs
-weight: 1350
+weight: 3790
 url: /es/net/aspose.gis.raster/irastervalues/
 ---
 ## IRasterValues interface
 
-Proporciona acceso a los valores de las bandas ráster.
+Proporciona acceso a los valores de las bandas raster.
 
 ```csharp
 public interface IRasterValues
@@ -18,27 +18,27 @@ public interface IRasterValues
 
 | Nombre | Descripción |
 | --- | --- |
-| [Item](../../aspose.gis.raster/irastervalues/item/) { get; } | Obtiene el valor de la banda como`double` tipo. |
+| [Item](../../aspose.gis.raster/irastervalues/item/) { get; } | Obtiene el valor de la banda como tipo `double`. |
 
 ## Métodos
 
 | Nombre | Descripción |
 | --- | --- |
-| [AsBoolean](../../aspose.gis.raster/irastervalues/asboolean/)(int) | Convierte los datos de banda especificados en un`bool` valor. |
-| [AsByte](../../aspose.gis.raster/irastervalues/asbyte/)(int) | Convierte los datos de banda especificados en un`byte` valor. |
-| [AsDouble](../../aspose.gis.raster/irastervalues/asdouble/)(int) | Convierte los datos de banda especificados en un`double` valor. |
-| [AsFloat](../../aspose.gis.raster/irastervalues/asfloat/)(int) | Convierte los datos de banda especificados en un`float` valor. |
-| [AsInteger](../../aspose.gis.raster/irastervalues/asinteger/)(int) | Convierte los datos de banda especificados en un`int` valor. |
-| [AsLong](../../aspose.gis.raster/irastervalues/aslong/)(int) | Convierte los datos de banda especificados en un`long` valor. |
-| [AsRawBits](../../aspose.gis.raster/irastervalues/asrawbits/)() | Obtener bits sin procesar de todos los valores de las bandas. |
-| [AsShort](../../aspose.gis.raster/irastervalues/asshort/)(int) | Convierte los datos de banda especificados en un`short` valor. |
+| [AsBoolean](../../aspose.gis.raster/irastervalues/asboolean/)(int) | Convierte los datos de la banda especificada a un valor `bool`. |
+| [AsByte](../../aspose.gis.raster/irastervalues/asbyte/)(int) | Convierte los datos de la banda especificada a un valor `byte`. |
+| [AsDouble](../../aspose.gis.raster/irastervalues/asdouble/)(int) | Convierte los datos de la banda especificada a un valor `double`. |
+| [AsFloat](../../aspose.gis.raster/irastervalues/asfloat/)(int) | Convierte los datos de la banda especificada a un valor `float`. |
+| [AsInteger](../../aspose.gis.raster/irastervalues/asinteger/)(int) | Convierte los datos de la banda especificada a un valor `int`. |
+| [AsLong](../../aspose.gis.raster/irastervalues/aslong/)(int) | Convierte los datos de la banda especificada a un valor `long`. |
+| [AsRawBits](../../aspose.gis.raster/irastervalues/asrawbits/)() | Obtiene los bits sin procesar de los valores de todas las bandas. |
+| [AsShort](../../aspose.gis.raster/irastervalues/asshort/)(int) | Convierte los datos de la banda especificada a un valor `short`. |
 | [EqualsNoData](../../aspose.gis.raster/irastervalues/equalsnodata/)(int) | Comprueba si el valor representa fondo o 'sin datos' en la banda especificada. |
 | [GetDataType](../../aspose.gis.raster/irastervalues/getdatatype/)(int) | Obtiene el tipo de valores. |
-| [IsNull](../../aspose.gis.raster/irastervalues/isnull/)(int) | Comprueba si el valor del ráster está establecido en la banda especificada. |
+| [IsNull](../../aspose.gis.raster/irastervalues/isnull/)(int) | Comprueba si el valor raster está establecido en la banda especificada. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

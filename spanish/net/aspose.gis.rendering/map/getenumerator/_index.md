@@ -1,7 +1,7 @@
 ---
-title: Map.GetEnumerator
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Map método. Devuelve un enumerador que itera a través de las capas del mapa.
+title: "Map.GetEnumerator"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Map. Devuelve un enumerador que recorre las capas del mapa"
 type: docs
 weight: 130
 url: /es/net/aspose.gis.rendering/map/getenumerator/
@@ -14,15 +14,15 @@ Devuelve un enumerador que itera a través de las capas del mapa.
 public IEnumerator<MapLayer> GetEnumerator()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Un enumerador que se puede usar para iterar a través de las capas en el mapa.
+Un enumerador que puede usarse para iterar a través de las capas del mapa.
 
 ### Ver también
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../map/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

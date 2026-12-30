@@ -1,7 +1,7 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeoConvert método. Devuelve la posición calculada como una cadena en el formato especificado.
+title: "GeoConvert.AsPointText"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método GeoConvert. Devuelve la posición calculada como una cadena en el formato especificado."
 type: docs
 weight: 10
 url: /es/net/aspose.gis/geoconvert/aspointtext/
@@ -14,13 +14,13 @@ Devuelve la posición calculada como una cadena en el formato especificado.
 public static string AsPointText(double latitude, double longitude, PointFormats format)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| latitude | Double | Posición de latitud. |
-| longitude | Double | Posición de longitud. |
-| format | PointFormats | Formato del resultado. |
+| latitud | Double | Latitud de la posición. |
+| longitud | Double | Longitud de la posición. |
+| formato | PointFormats | Formato del resultado. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Posición como cadena.
 
@@ -28,8 +28,8 @@ Posición como cadena.
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* espacio de nombres [Aspose.Gis](../../geoconvert/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,12 +41,12 @@ Devuelve la posición calculada como una cadena en el formato especificado.
 public static string AsPointText(IPoint point, PointFormats format)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| point | IPoint | Objeto IPoint. |
-| format | PointFormats | Formato del resultado. |
+| punto | IPoint | Objeto IPoint. |
+| formato | PointFormats | Formato del resultado. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Posición como cadena.
 
@@ -55,7 +55,7 @@ Posición como cadena.
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* espacio de nombres [Aspose.Gis](../../geoconvert/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

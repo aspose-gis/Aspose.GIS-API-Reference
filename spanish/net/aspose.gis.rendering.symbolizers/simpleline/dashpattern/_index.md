@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.DashPattern
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SimpleLine propiedad. Especifica una matriz de distancias que especifica las longitudes de guiones y espacios alternos en líneas discontinuas.
+title: "SimpleLine.DashPattern"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SimpleLine. Especifica una matriz de distancias que indica las longitudes de guiones y espacios alternados en líneas punteadas"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.rendering.symbolizers/simpleline/dashpattern/
 ---
 ## SimpleLine.DashPattern property
 
-Especifica una matriz de distancias que especifica las longitudes de guiones y espacios alternos en líneas discontinuas.
+Especifica una matriz de distancias que indica las longitudes de guiones y espacios alternados en líneas punteadas.
 
 ```csharp
 public IEnumerable<Measurement> DashPattern { get; set; }
@@ -18,7 +18,7 @@ public IEnumerable<Measurement> DashPattern { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

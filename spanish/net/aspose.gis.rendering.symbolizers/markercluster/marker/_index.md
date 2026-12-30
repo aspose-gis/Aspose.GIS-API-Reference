@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.Marker
-second_title: Referencia de API de Aspose.GIS para .NET
-description: MarkerCluster propiedad. Especifica el símbolo del marcador en el centro del clúster.
+title: "MarkerCluster.Marker"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad MarkerCluster. Especifica el simbolizador de marcadores en el centro del clúster"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 ---
 ## MarkerCluster.Marker property
 
-Especifica el símbolo del marcador en el centro del clúster.
+Especifica el simbolizador de marcador en el centro del clúster.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* espacio de nombres [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

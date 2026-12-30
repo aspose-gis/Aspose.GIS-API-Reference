@@ -1,22 +1,22 @@
 ---
-title: Geometry.RoundZ
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Redondea la coordenada Z a un número específico de dígitos fraccionarios.
+title: "Geometry.RoundZ"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Redondea la coordenada Z a un número especificado de dígitos fraccionarios"
 type: docs
 weight: 340
 url: /es/net/aspose.gis.geometries/geometry/roundz/
 ---
 ## Geometry.RoundZ method
 
-Redondea la coordenada Z a un número específico de dígitos fraccionarios.
+Redondea la coordenada Z a un número especificado de dígitos fraccionarios.
 
 ```csharp
 public void RoundZ(int digits)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| digits | Int32 | Número de dígitos fraccionarios. |
+| dígitos | Int32 | Número de dígitos fraccionarios. |
 
 ### Excepciones
 
@@ -27,7 +27,7 @@ public void RoundZ(int digits)
 ### Ver también
 
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

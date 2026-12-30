@@ -1,14 +1,14 @@
 ---
-title: Class MultiBandColor
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor clase. El colorizador multibanda especifica los componentes rojo verde y azul para un ráster.
+title: "Clase MultiBandColor"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Rendering.Colorizers.MultiBandColor. El colorizador multibanda especifica los componentes rojo, verde y azul para un ráster"
 type: docs
-weight: 1510
+weight: 3960
 url: /es/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-El colorizador multibanda especifica los componentes rojo, verde y azul para un ráster.
+El colorizador multibanda especifica los componentes rojo, verde y azul para un raster.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -18,13 +18,13 @@ public class MultiBandColor : RasterColorizer
 
 | Nombre | Descripción |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Constructor predeterminado |
+| [MultiBandColor](multibandcolor/)() | Inicializa una nueva instancia de la clase `MultiBandColor`. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Especifica el componente alfa de nuestro ráster. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Especifica el componente alfa para nuestro ráster. |
 | [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Especifica el componente azul para nuestro ráster. |
 | [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Especifica el componente verde para nuestro ráster. |
 | [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Especifica el componente rojo para nuestro ráster. |
@@ -32,7 +32,7 @@ public class MultiBandColor : RasterColorizer
 ### Ver también
 
 * class [RasterColorizer](../rastercolorizer/)
-* espacio de nombres [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

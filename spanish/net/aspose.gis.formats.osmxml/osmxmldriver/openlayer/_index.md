@@ -1,7 +1,7 @@
 ---
-title: OsmXmlDriver.OpenLayer
-second_title: Referencia de API de Aspose.GIS para .NET
-description: OsmXmlDriver método. Abre una capa para lectura.
+title: "OsmXmlDriver.OpenLayer"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método OsmXmlDriver. Abre una capa para leer"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.formats.osmxml/osmxmldriver/openlayer/
@@ -14,22 +14,22 @@ Abre una capa para lectura.
 public VectorLayer OpenLayer(string path, OsmXmlOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| options | OsmXmlOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| opciones | OsmXmlOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ver también
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,14 +41,14 @@ Abre una capa para lectura.
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ver también
 
@@ -56,8 +56,8 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [OsmXmlDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -69,14 +69,14 @@ Abre una capa para lectura.
 public VectorLayer OpenLayer(AbstractPath path, OsmXmlOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| options | OsmXmlOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| opciones | OsmXmlOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Una instancia de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ver también
 
@@ -84,7 +84,7 @@ una instancia de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

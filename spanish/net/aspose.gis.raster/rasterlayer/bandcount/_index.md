@@ -1,27 +1,27 @@
 ---
-title: RasterLayer.BandCount
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterLayer propiedad. Obtiene el número de bandas en la capa ráster.
+title: "RasterLayer.BandCount"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterLayer. Obtiene el número de bandas en la capa raster"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.raster/rasterlayer/bandcount/
 ---
 ## RasterLayer.BandCount property
 
-Obtiene el número de bandas en la capa ráster.
+Obtiene el número de bandas en la capa raster.
 
 ```csharp
 public abstract int BandCount { get; }
 ```
 
-### Observaciones
+## Observaciones
 
-Un ráster de banda única siempre devuelve el valor '1'.
+Un raster de una sola banda siempre devuelve el valor '1'.
 
 ### Ver también
 
 * class [RasterLayer](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterStatistics.Count
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterStatistics propiedad. Número de celdas o píxeles contados para las estadísticas de resumen.
+title: "RasterStatistics.Count"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterStatistics. Número de celdas o píxeles contados para las estadísticas resumidas"
 type: docs
 weight: 10
 url: /es/net/aspose.gis.raster/rasterstatistics/count/
 ---
 ## RasterStatistics.Count property
 
-Número de celdas o píxeles contados para las estadísticas de resumen.
+Número de celdas o píxeles contados para las estadísticas resumidas.
 
 ```csharp
 public double? Count { get; }
@@ -17,7 +17,7 @@ public double? Count { get; }
 ### Ver también
 
 * class [RasterStatistics](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterstatistics/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

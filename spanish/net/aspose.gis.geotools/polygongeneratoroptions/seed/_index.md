@@ -1,14 +1,14 @@
 ---
-title: PolygonGeneratorOptions.Seed
-second_title: Referencia de API de Aspose.GIS para .NET
-description: PolygonGeneratorOptions propiedad. Un número utilizado para calcular el valor inicial de una secuencia de números pseudoaleatorios.
+title: "PolygonGeneratorOptions.Seed"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad PolygonGeneratorOptions. Un número usado para calcular el valor semilla de una secuencia de números pseudoaleatorios"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.geotools/polygongeneratoroptions/seed/
 ---
 ## PolygonGeneratorOptions.Seed property
 
-Un número utilizado para calcular el valor inicial de una secuencia de números pseudoaleatorios.
+Un número usado para calcular el valor semilla para una secuencia de números pseudoaleatorios.
 
 ```csharp
 public int Seed { get; set; }
@@ -17,7 +17,7 @@ public int Seed { get; set; }
 ### Ver también
 
 * class [PolygonGeneratorOptions](../)
-* espacio de nombres [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Geometry.FromBinary
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Geometry método. Crea una geometría a partir de su representación en Binario conocido.
+title: "Geometry.FromBinary"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método Geometry. Crea una geometría a partir de su representación WellKnown Binary"
 type: docs
-weight: 460
+weight: 470
 url: /es/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Crea una geometría a partir de su representación en Binario conocido.
+Crea una geometría a partir de su representación Well-Known Binary.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| wkb | Byte[] | Conocido Representación binaria de una geometría. |
+| wkb | Byte[] | Representación Well-Known Binary de una geometría. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una geometría representada por el argumento.
 
@@ -27,32 +27,32 @@ Una geometría representada por el argumento.
 | excepción | condición |
 | --- | --- |
 | ArgumentNullException | El argumento es nulo. |
-| NotSupportedException | El argumento representa una geometría de tipo no compatible. |
-| FormatException | El argumento no es un binario conocido válido. |
+| NotSupportedException | El argumento representa una geometría de tipo no soportado. |
+| FormatException | El argumento no es un Well-Known Binary válido. |
 
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Crea una geometría a partir de su representación en Binario conocido.
+Crea una geometría a partir de su representación Well-Known Binary.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| wkb | Byte[] | Conocido Representación binaria de una geometría. |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistema de Referencia Espacial que se asignará a la geometría. |
+| wkb | Byte[] | Representación Well-Known Binary de una geometría. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial que se asignará a la geometría. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una geometría representada por el argumento.
 
@@ -61,19 +61,19 @@ Una geometría representada por el argumento.
 | excepción | condición |
 | --- | --- |
 | ArgumentNullException | El argumento es nulo. |
-| NotSupportedException | El argumento representa una geometría de tipo no compatible. |
-| FormatException | El argumento no es un binario conocido válido. |
+| NotSupportedException | El argumento representa una geometría de tipo no soportado. |
+| FormatException | El argumento no es un Well-Known Binary válido. |
 
-### Observaciones
+## Observaciones
 
-Si hay bytes adicionales después de la geometría aFormatException se lanza una excepción.
+Si hay bytes adicionales después de la geometría se lanza una excepción FormatException.
 
 ### Ver también
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometry/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

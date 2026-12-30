@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.SupportsSpatialReferenceSystem
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CsvDriver método. Determina si el sistema de referencia espacial especificado es compatible con el controlador.
+title: "CsvDriver.SupportsSpatialReferenceSystem"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método CsvDriver. Determina si el sistema de referencia espacial especificado es compatible con el controlador"
 type: docs
 weight: 70
 url: /es/net/aspose.gis.formats.csv/csvdriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Determina si el sistema de referencia espacial especificado es compatible con el
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Valor booleano, que indica si el sistema de referencia espacial especificado es compatible con el controlador.
 
-### Observaciones
+## Observaciones
 
-Para CSV, el único sistema de referencia espacial admitido es WGS84.
+Para CSV, el único sistema de referencia espacial compatible es WGS84.
 
 ### Ver también
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* espacio de nombres [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

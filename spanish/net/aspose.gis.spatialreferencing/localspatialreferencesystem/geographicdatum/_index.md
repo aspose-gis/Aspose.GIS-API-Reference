@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.GeographicDatum
-second_title: Referencia de API de Aspose.GIS para .NET
-description: LocalSpatialReferenceSystem propiedad. LanzaInvalidOperationException ya que el SRS Local no tiene dato geográfico.
+title: "LocalSpatialReferenceSystem.GeographicDatum"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "LocalSpatialReferenceSystem propiedad. Lanza InvalidOperationException ya que el SRS Local no tiene datum geográfico"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.spatialreferencing/localspatialreferencesystem/geographicdatum/
 ---
 ## LocalSpatialReferenceSystem.GeographicDatum property
 
-LanzaInvalidOperationException ya que el SRS Local no tiene dato geográfico.
+Lanza InvalidOperationException, ya que el SRS local no tiene datum geográfico.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [LocalSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

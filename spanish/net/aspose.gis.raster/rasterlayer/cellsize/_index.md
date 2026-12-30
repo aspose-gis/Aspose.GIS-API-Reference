@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.CellSize
-second_title: Referencia de API de Aspose.GIS para .NET
-description: RasterLayer propiedad. Obtiene el tamaño de celda o píxel del ráster.
+title: "RasterLayer.CellSize"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad RasterLayer. Obtiene el tamaño de celda o píxel del raster"
 type: docs
 weight: 30
 url: /es/net/aspose.gis.raster/rasterlayer/cellsize/
 ---
 ## RasterLayer.CellSize property
 
-Obtiene el tamaño de celda o píxel del ráster.
+Obtiene el tamaño de celda o píxel del raster.
 
 ```csharp
 public abstract IRasterCellSize CellSize { get; }
@@ -18,7 +18,7 @@ public abstract IRasterCellSize CellSize { get; }
 
 * interface [IRasterCellSize](../../irastercellsize/)
 * class [RasterLayer](../)
-* espacio de nombres [Aspose.Gis.Raster](../../rasterlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

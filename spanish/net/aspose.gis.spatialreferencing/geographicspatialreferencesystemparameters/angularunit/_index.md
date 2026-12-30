@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AngularUnit
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeographicSpatialReferenceSystemParameters propiedad. Unidades a utilizar en este SRS. El valor predeterminado esDegree .
+title: "GeographicSpatialReferenceSystemParameters.AngularUnit"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad GeographicSpatialReferenceSystemParameters. Unidades a usar en este SRS. El valor predeterminado es Degree"
 type: docs
 weight: 20
 url: /es/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/
 ---
 ## GeographicSpatialReferenceSystemParameters.AngularUnit property
 
-Unidades a utilizar en este SRS. El valor predeterminado es[`Degree`](../../unit/degree/) .
+Unidades a usar en este SRS. El valor predeterminado es [`Degree`](../../unit/degree/).
 
 ```csharp
 public Unit AngularUnit { get; set; }
@@ -18,7 +18,7 @@ public Unit AngularUnit { get; set; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

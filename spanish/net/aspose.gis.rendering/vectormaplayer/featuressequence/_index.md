@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.FeaturesSequence
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorMapLayer propiedad. La secuencia de características representada por esteVectorMapaCapa .
+title: "VectorMapLayer.FeaturesSequence"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad VectorMapLayer. La secuencia de características representada por este VectorMapLayer."
 type: docs
 weight: 20
 url: /es/net/aspose.gis.rendering/vectormaplayer/featuressequence/
 ---
 ## VectorMapLayer.FeaturesSequence property
 
-La secuencia de características representada por este`VectorMapaCapa` .
+La secuencia de características representada por este `VectorMapLayer`.
 
 ```csharp
 public FeaturesSequence FeaturesSequence { get; }
@@ -18,7 +18,7 @@ public FeaturesSequence FeaturesSequence { get; }
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../vectormaplayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

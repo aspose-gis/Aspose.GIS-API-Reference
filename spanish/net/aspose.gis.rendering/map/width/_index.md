@@ -1,7 +1,7 @@
 ---
-title: Map.Width
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Map propiedad. Ancho visual del mapa.
+title: "Map.Width"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Map. Ancho visual del mapa"
 type: docs
 weight: 100
 url: /es/net/aspose.gis.rendering/map/width/
@@ -18,14 +18,14 @@ public Measurement Width { get; set; }
 
 | excepción | condición |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) del valor esMapUnits oMetersOnEarth . |
+| ArgumentException | [`Unit`](../../measurement/unit/) del valor es MapUnits o MetersOnEarth. |
 | ArgumentOutOfRangeException | El valor es negativo o cero. |
 
 ### Ver también
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* espacio de nombres [Aspose.Gis.Rendering](../../map/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

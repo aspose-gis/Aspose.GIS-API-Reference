@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPoint
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Geometries.IMultiPoint interfaz. AIMultiPoint es unidimensionalIGeometryCollection cuyos elementos sonIPoint s.
+title: "Interfaz IMultiPoint"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Interfaz Aspose.Gis.Geometries.IMultiPoint. Un IMultiPoint es una IGeometryCollection unidimensional cuyos elementos son IPoints"
 type: docs
-weight: 1060
+weight: 2840
 url: /es/net/aspose.gis.geometries/imultipoint/
 ---
 ## IMultiPoint interface
 
-A`IMultiPoint` es unidimensional[`IGeometryCollection`](../igeometrycollection/) cuyos elementos son[`IPoint`](../ipoint/) s.
+Un `IMultiPoint` es una [`IGeometryCollection`](../igeometrycollection/) unidimensional cuyos elementos son [`IPoint`](../ipoint/)s.
 
 ```csharp
 public interface IMultiPoint : IGeometryCollection
@@ -23,7 +23,7 @@ public interface IMultiPoint : IGeometryCollection
 ### Ver también
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* espacio de nombres [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

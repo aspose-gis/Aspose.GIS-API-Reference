@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Referencia de API de Aspose.GIS para .NET
-description: AbstractPath método. Devuelve el nombre del archivo y la extensión de esteAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método AbstractPath. Devuelve el nombre de archivo y la extensión de este AbstractPath"
 type: docs
 weight: 80
 url: /es/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-Devuelve el nombre del archivo y la extensión de este[`AbstractPath`](../) .
+Devuelve el nombre de archivo y la extensión de este [`AbstractPath`](../).
 
 ```csharp
 public string GetFileName()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
-Los caracteres después del último[`Separator`](../separator/) personaje en el[`Location`](../location/) . Si el último carácter es el[`Separator`](../separator/) carácter, se devuelve una cadena vacía. Si no hay [`Separator`](../separator/) personajes en el[`Location`](../location/) , el[`Location`](../location/) se devuelve sí mismo .
+Los caracteres después del último carácter [`Separator`](../separator/) en la [`Location`](../location/). Si el último carácter es el carácter [`Separator`](../separator/), se devuelve una cadena vacía. Si no hay caracteres [`Separator`](../separator/) en la [`Location`](../location/), se devuelve la propia [`Location`](../location/).
 
-### Ejemplos
+## Ejemplos
 
-Para un`ruta abstracta` con[`Location`](../location/) igual a`"/directorio/archivo.txt"` y[`Separator`](../separator/) igual a`/'` , este método devuelve`"archivo.txt"` .
+Para un `AbstractPath` con [`Location`](../location/) igual a \"/directory/file.txt\" y [`Separator`](../separator/) igual a '/', este método devuelve \"file.txt\".
 
 ### Ver también
 
 * class [AbstractPath](../)
-* espacio de nombres [Aspose.Gis](../../abstractpath/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

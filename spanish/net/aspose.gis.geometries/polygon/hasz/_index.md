@@ -1,7 +1,7 @@
 ---
-title: Polygon.HasZ
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Polygon propiedad. Obtiene un valor que indica si esta instancia tiene coordenada Z.
+title: "Polygon.HasZ"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad Polygon. Obtiene un valor que indica si esta instancia tiene coordenada Z"
 type: docs
 weight: 50
 url: /es/net/aspose.gis.geometries/polygon/hasz/
@@ -14,14 +14,14 @@ Obtiene un valor que indica si esta instancia tiene coordenada Z.
 public override bool HasZ { get; set; }
 ```
 
-### El valor de la propiedad
+### Property Value
 
-`true` si esta instancia tiene coordenada Z; de lo contrario,`false` .
+`true` si esta instancia tiene coordenada Z; de lo contrario, `false`.
 
 ### Ver también
 
 * class [Polygon](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../polygon/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

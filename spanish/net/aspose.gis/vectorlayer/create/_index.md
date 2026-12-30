@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Create
-second_title: Referencia de API de Aspose.GIS para .NET
-description: VectorLayer método. Crea la capa y la abre para agregar nuevas características.
+title: "VectorLayer.Create"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Método VectorLayer. Crea la capa y la abre para agregar nuevas features"
 type: docs
 weight: 10
 url: /es/net/aspose.gis/vectorlayer/create/
@@ -14,12 +14,12 @@ Crea la capa y la abre para agregar nuevas características.
 public static VectorLayer Create(string path, FileDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | String | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo escritura.
 
@@ -27,17 +27,17 @@ Una capa de solo escritura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al escribir la función en el archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentNullException | La ruta es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al escribir la entidad en el archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,13 +49,13 @@ Crea la capa y la abre para agregar nuevas características.
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo escritura.
 
@@ -63,18 +63,18 @@ Una capa de solo escritura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al escribir la función en el archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentNullException | La ruta es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al escribir la entidad en el archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -86,12 +86,12 @@ Crea la capa y la abre para agregar nuevas características.
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | AbstractPath | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo escritura.
 
@@ -99,18 +99,18 @@ Una capa de solo escritura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al escribir la función en el archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentNullException | La ruta es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al escribir la entidad en el archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,13 +122,13 @@ Crea la capa y la abre para agregar nuevas características.
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 
-### Valor_devuelto
+### Valor devuelto
 
 Una capa de solo escritura.
 
@@ -136,10 +136,10 @@ Una capa de solo escritura.
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al escribir la función en el archivo. |
-| IOException | Se produjo un error de E/S. |
+| ArgumentNullException | La ruta es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al escribir la entidad en el archivo. |
+| IOException | Ocurrió un error de E/S. |
 
 ### Ver también
 
@@ -147,76 +147,76 @@ Una capa de solo escritura.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, SpatialReferenceSystem) {#create_7}
 
-Crea la capa y la abre para agregarla.
+Crea la capa y la abre para agregar.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | String | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../).
+Una instancia de [`VectorLayer`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer o escribir la función en/desde el archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Usar[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer o escribir la característica desde/hacia el archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Use [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
 
 ### Ver también
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, SpatialReferenceSystem) {#create_3}
 
-Crea la capa y la abre para agregarla.
+Crea la capa y la abre para agregar.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
+| ruta | AbstractPath | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../).
+Una instancia de [`VectorLayer`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| [GisException](../../gisexception/) | Error al leer o escribir la función en/desde el archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Usar[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
+| ArgumentNullException | La ruta es `null`. |
+| [GisException](../../gisexception/) | Error al leer o escribir la característica desde/hacia el archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Use [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
 
 ### Ver también
 
@@ -224,40 +224,40 @@ una instancia de[`VectorLayer`](../).
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_6}
 
-Crea la capa y la abre para agregarla.
+Crea la capa y la abre para agregar.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | String | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | String | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../).
+Una instancia de [`VectorLayer`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al leer o escribir la función en/desde el archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Usar[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
+| ArgumentNullException | La ruta es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al leer o escribir la característica desde/hacia el archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Use [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
 
 ### Ver también
 
@@ -265,40 +265,40 @@ una instancia de[`VectorLayer`](../).
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_2}
 
-Crea la capa y la abre para agregarla.
+Crea la capa y la abre para agregar.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | AbstractPath | Ruta al archivo. |
-| driver | FileDriver | Conductor a utilizar. |
-| options | DriverOptions | Opciones específicas del conductor. |
+| ruta | AbstractPath | Ruta al archivo. |
+| controlador | FileDriver | Controlador a usar. |
+| opciones | DriverOptions | Opciones específicas del controlador. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema de referencia espacial. |
 
-### Valor_devuelto
+### Valor devuelto
 
-una instancia de[`VectorLayer`](../).
+Una instancia de [`VectorLayer`](../).
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el camino es`null`. |
-| ArgumentException | El objeto de opciones tiene un tipo incorrecto para este controlador. |
-| [GisException](../../gisexception/) | Error al leer o escribir la función en/desde el archivo. |
-| IOException | Se produjo un error de E/S. |
-| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Usar[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
+| ArgumentNullException | La ruta es `null`. |
+| ArgumentException | El objeto Options tiene un tipo incorrecto para este controlador. |
+| [GisException](../../gisexception/) | Error al leer o escribir la característica desde/hacia el archivo. |
+| IOException | Ocurrió un error de E/S. |
+| NotSupportedException | El sistema de referencia espacial no es compatible con el controlador. Use [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) para verificar si el sistema de referencia espacial es compatible. |
 
 ### Ver también
 
@@ -307,7 +307,7 @@ una instancia de[`VectorLayer`](../).
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* espacio de nombres [Aspose.Gis](../../vectorlayer/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

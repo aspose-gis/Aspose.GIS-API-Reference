@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.CompoundCurve
-second_title: Referencia de API de Aspose.GIS para .NET
-description: CompoundCurve constructor. Inicializa una nueva instancia delCompoundCurve clase.
+title: "CompoundCurve.CompoundCurve"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Constructor CompoundCurve. Inicializa una nueva instancia de la clase CompoundCurve."
 type: docs
 weight: 10
 url: /es/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-Inicializa una nueva instancia del[`CompoundCurve`](../) clase.
+Inicializa una nueva instancia de la clase [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve()
@@ -17,62 +17,62 @@ public CompoundCurve()
 ### Ver también
 
 * class [CompoundCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../compoundcurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Inicializa una nueva instancia del[`CompoundCurve`](../) clase.
+Inicializa una nueva instancia de la clase [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| curves | IEnumerable`1 | La colección de curvas. |
+| curvas | IEnumerable`1 | La colección de curvas. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | El argumento o cualquiera de sus elementos es`null`. |
-| ArgumentException | Hay al menos dos sistemas de referencia espacial no nulos que no son iguales entre sí. |
+| ArgumentNullException | El argumento o cualquiera de sus elementos es `null`. |
+| ArgumentException | Existen al menos dos sistemas de referencia espacial no nulos que no son iguales entre sí. |
 
 ### Ver también
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../compoundcurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-Inicializa una nueva instancia del[`CompoundCurve`](../) clase.
+Inicializa una nueva instancia de la clase [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| other | ICompoundCurve | La otra línea para copiar datos. |
+| otro | ICompoundCurve | La otra línea de la cual copiar datos. |
 
 ### Excepciones
 
 | excepción | condición |
 | --- | --- |
-| ArgumentNullException | el argumento es`null`. |
+| ArgumentNullException | El argumento es `null`. |
 
 ### Ver también
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../compoundcurve/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

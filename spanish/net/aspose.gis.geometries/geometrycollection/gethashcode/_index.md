@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GetHashCode
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeometryCollection método. Sirve como la función hash predeterminada.
+title: "GeometryCollection.GetHashCode"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "GeometryCollection método. Sirve como la función hash predeterminada"
 type: docs
 weight: 160
 url: /es/net/aspose.gis.geometries/geometrycollection/gethashcode/
@@ -14,14 +14,14 @@ Sirve como la función hash predeterminada.
 public override int GetHashCode()
 ```
 
-### Valor_devuelto
+### Valor devuelto
 
 Un código hash para el objeto actual.
 
 ### Ver también
 
 * class [GeometryCollection](../)
-* espacio de nombres [Aspose.Gis.Geometries](../../geometrycollection/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

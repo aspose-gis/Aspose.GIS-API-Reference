@@ -1,9 +1,9 @@
 ---
-title: Class Driver
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Driver clase. Una clase base para controladores de datos GIS.
+title: "Clase Driver"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Driver. Una clase base para controladores de datos GIS"
 type: docs
-weight: 90
+weight: 1440
 url: /es/net/aspose.gis/driver/
 ---
 ## Driver class
@@ -16,7 +16,7 @@ public abstract class Driver
 
 ### Ver también
 
-* espacio de nombres [Aspose.Gis](../../aspose.gis/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

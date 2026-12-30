@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Referencia de API de Aspose.GIS para .NET
-description: Aspose.Gis.Metered clase. Proporciona métodos para configurar la clave medida.
+title: "Clase Metered"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Clase Aspose.Gis.Metered. Proporciona métodos para establecer la clave medida"
 type: docs
-weight: 1280
+weight: 3420
 url: /es/net/aspose.gis/metered/
 ---
 ## Metered class
 
-Proporciona métodos para configurar la clave medida.
+Proporciona métodos para establecer la clave de medición.
 
 ```csharp
 public class Metered
@@ -18,14 +18,14 @@ public class Metered
 
 | Nombre | Descripción |
 | --- | --- |
-| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Obtiene crédito de consumo |
+| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Obtiene el crédito de consumo |
 | static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Obtiene el tamaño del archivo de consumo |
 | static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Elimina la licencia configurada previamente |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Establece claves públicas y privadas medidas |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Establece la clave pública y privada medida |
 
-### Ejemplos
+## Ejemplos
 
-En este ejemplo, se intentará establecer una clave pública y privada medidas
+En este ejemplo, se intentará establecer la clave pública y privada medida
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
+el archivo jar del componente:
+
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
 ### Ver también
 
-* espacio de nombres [Aspose.Gis](../../aspose.gis/)
-* asamblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

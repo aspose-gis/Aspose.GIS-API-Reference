@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsLocal
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystem propiedad. Devuelve este SRS convertido aLocalSpatialReferenceSystem . UsoType para saber si la conversión es posible.
+title: "SpatialReferenceSystem.AsLocal"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "Propiedad SpatialReferenceSystem. Devuelve este SRS convertido a LocalSpatialReferenceSystem. Use Type para averiguar si la conversión es posible"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/
 ---
 ## SpatialReferenceSystem.AsLocal property
 
-Devuelve este SRS convertido a[`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . Uso[`Type`](../type/) para saber si la conversión es posible.
+Devuelve este SRS convertido a [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). Use [`Type`](../type/) para averiguar si la conversión es posible.
 
 ```csharp
 public virtual LocalSpatialReferenceSystem AsLocal { get; }
@@ -24,7 +24,7 @@ public virtual LocalSpatialReferenceSystem AsLocal { get; }
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

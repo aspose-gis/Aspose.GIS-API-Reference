@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.HasPrimeMeridian
-second_title: Referencia de API de Aspose.GIS para .NET
-description: GeographicSpatialReferenceSystem propiedad. Devolucionestrue  ya que el SRS geográfico siempre tiene el primer meridiano.
+title: "GeographicSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "GeographicSpatialReferenceSystem propiedad. Devuelve true ya que los SRS geográficos siempre tienen meridiano principal"
 type: docs
 weight: 60
 url: /es/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/hasprimemeridian/
 ---
 ## GeographicSpatialReferenceSystem.HasPrimeMeridian property
 
-Devoluciones`true` , ya que el SRS geográfico siempre tiene el primer meridiano.
+Devuelve `true`, ya que los SRS geográficos siempre tienen meridiano principal.
 
 ```csharp
 public bool HasPrimeMeridian { get; }
@@ -17,7 +17,7 @@ public bool HasPrimeMeridian { get; }
 ### Ver también
 
 * class [GeographicSpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

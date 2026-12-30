@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Wgs72
-second_title: Referencia de API de Aspose.GIS para .NET
-description: SpatialReferenceSystem propiedad. Sistema de referencia espacial WGS 72 EPSG4322.
+title: "SpatialReferenceSystem.Wgs72"
+second_title: "Referencia de la API de Aspose.GIS para .NET"
+description: "SpatialReferenceSystem property. Sistema de referencia espacial WGS 72 EPSG4322"
 type: docs
 weight: 320
 url: /es/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs72/
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Wgs72 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* espacio de nombres [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* asamblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 
