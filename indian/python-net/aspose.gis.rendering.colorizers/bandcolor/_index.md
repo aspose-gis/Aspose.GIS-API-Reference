@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/bandcolor/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [BandColor()](#BandColor__1) | एक नया उदाहरण प्रारंभ करता है [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) क्लास का। |
+| [BandColor()](#BandColor__1) | एक नया इंस्टेंस प्रारंभ करता है [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) क्लास का। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| band_index | इंट | r/w | बैंड का सूचकांक निर्दिष्ट करता है। क्रमांकन 0 से शुरू होता है। |
+| band_index | int | r/w | बैंड का इंडेक्स निर्दिष्ट करता है। क्रमांक 0 से शुरू होता है। |
 | max | double | r/w | अधिकतम मान निर्दिष्ट करता है। |
 | min | double | r/w | न्यूनतम मान निर्दिष्ट करता है। |
 
@@ -32,5 +32,5 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/bandcolor/
  BandColor() 
 ```
 
-एक नया उदाहरण प्रारंभ करता है [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) क्लास का।
+एक नया इंस्टेंस प्रारंभ करता है [BandColor](/psd/python-net/aspose.gis.rendering.colorizers/bandcolor/) क्लास का।
 

@@ -1,5 +1,5 @@
 ---
-title: "HorizontalAnchor एन्यूमरेशन"
+title: "HorizontalAnchor एन्उमरेशन"
 type: docs
 weight: 150
 url: /hi/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
@@ -16,6 +16,6 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| CENTER | निर्दिष्ट करता है कि केंद्र संरेखित किए जाएंगे। |
-| LEFT | निर्दिष्ट करता है कि बाएँ पक्ष संरेखित किए जाएंगे। |
-| RIGHT | निर्दिष्ट करता है कि दाएँ पक्ष संरेखित किए जाएंगे। |
+| केंद्र | निर्दिष्ट करता है कि केंद्र संरेखित किए जाएंगे। |
+| बाएँ | निर्दिष्ट करता है कि बाएँ पक्ष संरेखित किए जाएंगे। |
+| दाएँ | निर्दिष्ट करता है कि दाएँ पक्ष संरेखित किए जाएंगे। |

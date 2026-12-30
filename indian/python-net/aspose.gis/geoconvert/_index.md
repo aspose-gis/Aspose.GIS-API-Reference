@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis/geoconvert/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | निर्दिष्ट प्रारूप में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है। |
-| [as_point_text(point, format)](#as_point_text_point_format_2) | निर्दिष्ट प्रारूप में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है। |
-| [parse_point_text(text)](#parse_point_text_text_3) | स्ट्रिंग जिसमें निर्देशांक हैं, उसे IPoint ऑब्जेक्ट में परिवर्तित करता है। |
-| [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | स्ट्रिंग जिसमें निर्देशांक हैं, उसे IPoint ऑब्जेक्ट में परिवर्तित करता है। एक रिटर्न वैल्यू यह दर्शाती है कि रूपांतरण सफल हुआ या विफल। |
+| [as_point_text(latitude, longitude, format)](#as_point_text_latitude_longitude_format_1) | निर्धारित फ़ॉर्मेट में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है। |
+| [as_point_text(point, format)](#as_point_text_point_format_2) | निर्धारित फ़ॉर्मेट में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है। |
+| [parse_point_text(text)](#parse_point_text_text_3) | निर्देशांक वाली स्ट्रिंग को IPoint ऑब्जेक्ट में परिवर्तित करता है। |
+| [try_parse_point_text(text, point)](#try_parse_point_text_text_point_4) | निर्देशांक वाली स्ट्रिंग को IPoint ऑब्जेक्ट में परिवर्तित करता है। एक रिटर्न वैल्यू यह दर्शाती है कि परिवर्तन सफल हुआ या विफल। |
 
 
 ### Method: as_point_text(latitude, longitude, format)  [static] {#as_point_text_latitude_longitude_format_1}
@@ -29,7 +29,7 @@ url: /hi/python-net/aspose.gis/geoconvert/
  as_point_text(latitude, longitude, format) 
 ```
 
-निर्दिष्ट प्रारूप में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है।
+निर्धारित फ़ॉर्मेट में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है।
 
 **Parameters:**
 
@@ -37,13 +37,13 @@ url: /hi/python-net/aspose.gis/geoconvert/
 | :- | :- | :- |
 | अक्षांश | double | स्थिति अक्षांश। |
 | देशांतर | double | स्थिति देशांतर। |
-| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | परिणाम का प्रारूप। |
+| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | परिणाम का फ़ॉर्मेट। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | स्थिति स्ट्रिंग के रूप में। |
+| स्ट्रिंग | स्थिति स्ट्रिंग के रूप में। |
 
 
 ### Method: as_point_text(point, format)  [static] {#as_point_text_point_format_2}
@@ -53,20 +53,20 @@ url: /hi/python-net/aspose.gis/geoconvert/
  as_point_text(point, format) 
 ```
 
-निर्दिष्ट प्रारूप में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है।
+निर्धारित फ़ॉर्मेट में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | point | [IPoint](/psd/python-net/aspose.gis.geometries/ipoint/) | IPoint ऑब्जेक्ट। |
-| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | परिणाम का प्रारूप। |
+| format | [PointFormats](/psd/python-net/aspose.gis/pointformats) | परिणाम का फ़ॉर्मेट। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | स्थिति स्ट्रिंग के रूप में। |
+| स्ट्रिंग | स्थिति स्ट्रिंग के रूप में। |
 
 
 ### Method: parse_point_text(text)  [static] {#parse_point_text_text_3}
@@ -76,13 +76,13 @@ url: /hi/python-net/aspose.gis/geoconvert/
  parse_point_text(text) 
 ```
 
-स्ट्रिंग जिसमें निर्देशांक हैं, उसे IPoint ऑब्जेक्ट में परिवर्तित करता है।
+निर्देशांक वाली स्ट्रिंग को IPoint ऑब्जेक्ट में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string | परिवर्तित करने के लिए निर्देशांक वाली स्ट्रिंग।<br/>            स्ट्रिंग में दोनों अक्षांश और देशांतर निर्देशांक होने चाहिए।<br/>            निर्देशांक को whitespace, कॉमा या सेमीकोलन द्वारा अलग किया जाना चाहिए। |
+| text | स्ट्रिंग | परिवर्तित करने के लिए निर्देशांक वाली स्ट्रिंग।<br/>            स्ट्रिंग में अक्षांश और देशांतर दोनों निर्देशांक होने चाहिए।<br/>            निर्देशांक को व्हाइटस्पेस, कॉमा या सेमीकोलन द्वारा अलग किया जाना चाहिए। |
 
 **Returns**
 
@@ -98,19 +98,19 @@ url: /hi/python-net/aspose.gis/geoconvert/
  try_parse_point_text(text, point) 
 ```
 
-स्ट्रिंग जिसमें निर्देशांक हैं, उसे IPoint ऑब्जेक्ट में परिवर्तित करता है। एक रिटर्न वैल्यू यह दर्शाती है कि रूपांतरण सफल हुआ या विफल।
+निर्देशांक वाली स्ट्रिंग को IPoint ऑब्जेक्ट में परिवर्तित करता है। एक रिटर्न वैल्यू यह दर्शाती है कि परिवर्तन सफल हुआ या विफल।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string | परिवर्तित करने के लिए निर्देशांक वाली स्ट्रिंग।<br/>            स्ट्रिंग में दोनों अक्षांश और देशांतर निर्देशांक होने चाहिए।<br/>            निर्देशांक को whitespace, कॉमा या सेमीकोलन द्वारा अलग किया जाना चाहिए। |
-| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | जब यह मेथड रिटर्न करता है, तो इसमें पार्स किए गए निर्देशांक वाला IPoint ऑब्जेक्ट होता है, यदि रूपांतरण सफल हुआ, अन्यथा यदि रूपांतरण विफल हुआ तो null। |
+| text | स्ट्रिंग | परिवर्तित करने के लिए निर्देशांक वाली स्ट्रिंग।<br/>            स्ट्रिंग में अक्षांश और देशांतर दोनों निर्देशांक होने चाहिए।<br/>            निर्देशांक को व्हाइटस्पेस, कॉमा या सेमीकोलन द्वारा अलग किया जाना चाहिए। |
+| point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | जब यह मेथड रिटर्न करता है, तो इसमें पार्स किए गए निर्देशांक वाला IPoint ऑब्जेक्ट होता है, यदि परिवर्तन सफल हुआ, अन्यथा परिवर्तन विफल होने पर null। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | यदि टेक्स्ट सफलतापूर्वक पार्स हुआ हो तो True, अन्यथा False। |
+| bool | यदि टेक्स्ट सफलतापूर्वक पार्स हुआ तो True, अन्यथा False। |
 
 

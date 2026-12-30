@@ -1,5 +1,5 @@
 ---
-title: "Pen क्लास"
+title: "पेन क्लास"
 type: docs
 weight: 30
 url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Pen()](#Pen__1) | Pen क्लास का नया उदाहरण प्रारंभ करता है |
-| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Pen क्लास का नया उदाहरण प्रारंभ करता है |
+| [Pen()](#Pen__1) | Pen क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
+| [Pen(width, pattern, color)](#Pen_width_pattern_color_2) | Pen क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| पैटर्न | इंट | r |  |
-| width | इंट | r |  |
+| पैटर्न | int | r |  |
+| width | int | r |  |
 
 
 ### Constructor: Pen() {#Pen__1}
@@ -33,7 +33,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/pen/
  Pen() 
 ```
 
-Pen क्लास का नया उदाहरण प्रारंभ करता है
+Pen क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Constructor: Pen(width, pattern, color) {#Pen_width_pattern_color_2}
 
@@ -42,13 +42,13 @@ Pen क्लास का नया उदाहरण प्रारंभ �
  Pen(width, pattern, color) 
 ```
 
-Pen क्लास का नया उदाहरण प्रारंभ करता है
+Pen क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| width | इंट |  |
-| पैटर्न | इंट |  |
+| width | int |  |
+| पैटर्न | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
 

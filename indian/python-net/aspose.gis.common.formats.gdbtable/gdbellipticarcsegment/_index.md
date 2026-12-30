@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | GdbEllipticArcSegment क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [GdbEllipticArcSegment()](#GdbEllipticArcSegment__1) | GdbEllipticArcSegment क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | कोण | double | r/w |  |
 | angle_delta | double | r/w |  |
@@ -31,14 +31,14 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
 | is_complete | bool | r/w |  |
 | is_counter_clockwise | bool | r/w |  |
 | is_empty | bool | r/w |  |
-| is_line | bool | r/w |  |
-| is_minor | bool | r/w |  |
-| is_point | bool | r/w |  |
+| रेखा_है | bool | r/w |  |
+| छोटा_है | bool | r/w |  |
+| बिंदु_है | bool | r/w |  |
 | minor_major_ratio | double | r/w |  |
 | रोटेशन | double | r/w |  |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
 | semi_major_radius | double | r/w |  |
-| start_point_index | इंट | r/w |  |
+| start_point_index | int | r/w |  |
 
 
 ### Constructor: GdbEllipticArcSegment() {#GdbEllipticArcSegment__1}
@@ -48,5 +48,5 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbellipticarcsegment/
  GdbEllipticArcSegment() 
 ```
 
-GdbEllipticArcSegment क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
+GdbEllipticArcSegment क्लास का नया उदाहरण प्रारंभ करता है
 

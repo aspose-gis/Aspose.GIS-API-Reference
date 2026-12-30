@@ -16,9 +16,9 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markershapetype/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| CIRCLE | Circle आकार। |
-| CROSS | Cross आकार। |
-| SQUARE | Square आकार। |
-| STAR | Star आकार। |
-| TRIANGLE | Triangle आकार। |
+| CIRCLE | वृत्त आकार। |
+| CROSS | क्रॉस आकार। |
+| SQUARE | वर्ग आकार। |
+| STAR | तारा आकार। |
+| TRIANGLE | त्रिभुज आकार। |
 | X | 'X' अक्षर आकार। |

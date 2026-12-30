@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.labeling.line/parallellineplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | ParallelLinePlacer क्लास का नया उदाहरण प्रारंभ करता है। |
+| [ParallelLinePlacer(context, is_parallel)](#ParallelLinePlacer_context_is_parallel_1) | ParallelLinePlacer क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | accumulate_candidates(candidates, line) |  |
 
@@ -32,7 +32,7 @@ url: /hi/python-net/aspose.gis.labeling.line/parallellineplacer/
  ParallelLinePlacer(context, is_parallel) 
 ```
 
-ParallelLinePlacer क्लास का नया उदाहरण प्रारंभ करता है।
+ParallelLinePlacer क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 

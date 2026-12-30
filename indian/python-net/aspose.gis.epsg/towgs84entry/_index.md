@@ -14,21 +14,21 @@ url: /hi/python-net/aspose.gis.epsg/towgs84entry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [ToWgs84Entry()](#ToWgs84Entry__1) | ToWgs84Entry क्लास का नया उदाहरण आरंभ करता है |
+| [ToWgs84Entry()](#ToWgs84Entry__1) | ToWgs84Entry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| dx | float | r |  |
-| dy | float | r |  |
-| dz | float | r |  |
-| rx | float | r |  |
-| ry | float | r |  |
-| rz | float | r |  |
-| स्केल | float | r |  |
+| dx | फ़्लोट | r |  |
+| dy | फ़्लोट | r |  |
+| dz | फ़्लोट | r |  |
+| rx | फ़्लोट | r |  |
+| ry | फ़्लोट | r |  |
+| rz | फ़्लोट | r |  |
+| स्केल | फ़्लोट | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(dx, dy, dz, rx, ry, rz, scale)](#create_dx_dy_dz_rx_ry_rz_scale_1) |    |
 
@@ -40,7 +40,7 @@ url: /hi/python-net/aspose.gis.epsg/towgs84entry/
  ToWgs84Entry() 
 ```
 
-ToWgs84Entry क्लास का नया उदाहरण आरंभ करता है
+ToWgs84Entry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Method: create(dx, dy, dz, rx, ry, rz, scale)  [static] {#create_dx_dy_dz_rx_ry_rz_scale_1}
 
@@ -55,13 +55,13 @@ ToWgs84Entry क्लास का नया उदाहरण आरंभ �
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| dx | float |  |
-| dy | float |  |
-| dz | float |  |
-| rx | float |  |
-| ry | float |  |
-| rz | float |  |
-| स्केल | float |  |
+| dx | फ़्लोट |  |
+| dy | फ़्लोट |  |
+| dz | फ़्लोट |  |
+| rx | फ़्लोट |  |
+| ry | फ़्लोट |  |
+| rz | फ़्लोट |  |
+| स्केल | फ़्लोट |  |
 
 **Returns**
 

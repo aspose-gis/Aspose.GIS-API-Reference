@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/datum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Datum()](#Datum__1) | Datum क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [Datum()](#Datum__1) | Datum class का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ellipsoid_id | byte | r/w |  |
 | has_datum_parameters | bool | r/w |  |
@@ -40,5 +40,5 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/datum/
  Datum() 
 ```
 
-Datum क्लास का एक नया उदाहरण प्रारंभ करता है
+Datum class का एक नया उदाहरण प्रारंभ करता है
 

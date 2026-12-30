@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.common/singlestreampath/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | SingleStreamPath क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [SingleStreamPath(stream)](#SingleStreamPath_stream_1) | SingleStreamPath क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| स्थान | string | r |  |
-| separator | चर | r |  |
+| location | स्ट्रिंग | r |  |
+| separator | char | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [combine(path)](#combine_path_1) |    |
 | delete() |  |
@@ -43,13 +43,13 @@ url: /hi/python-net/aspose.gis.common/singlestreampath/
  SingleStreamPath(stream) 
 ```
 
-SingleStreamPath क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
+SingleStreamPath क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| स्ट्रीम | _io.BufferedRandom |  |
+| stream | _io.BufferedRandom |  |
 
 ### Method: combine(path) {#combine_path_1}
 
@@ -64,7 +64,7 @@ SingleStreamPath क्लास का नया इंस्टेंस इ�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 
@@ -102,7 +102,7 @@ SingleStreamPath क्लास का नया इंस्टेंस इ�
 
 | प्रकार | विवरण |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<AbstractPathInternal) |  |
+| System.Collections.Generic.IEnumerable<AbstractPathInternal> |  |
 
 
 ### Method: open(access) {#open_access_4}
@@ -140,7 +140,7 @@ SingleStreamPath क्लास का नया इंस्टेंस इ�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| new_extension | string |  |
+| new_extension | स्ट्रिंग |  |
 
 **Returns**
 
@@ -162,7 +162,7 @@ SingleStreamPath क्लास का नया इंस्टेंस इ�
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 

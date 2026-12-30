@@ -14,25 +14,25 @@ url: /hi/python-net/aspose.gis.rendering/measurement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [Measurement()](#Measurement__1) | Measurement क्लास का नया उदाहरण प्रारंभ करता है |
 | [Measurement(value, unit)](#Measurement_value_unit_2) | नया इंस्टेंस बनाता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | एक माप इकाई। |
 | मान | double | r | एक संख्या जो माप की लंबाई दर्शाती है। |
 | zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | शून्य लंबाई का माप। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [inches(value)](#inches_value_1) | एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो इंच में लंबाई दर्शाता है। |
-| [map_units(value)](#map_units_value_2) | एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो मानचित्रों के स्पैशियल रेफ़रेंस इकाइयों में लंबाई दर्शाता है। |
-| [meters_on_earth(value)](#meters_on_earth_value_3) | एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो पृथ्वी पर मीटर में लंबाई दर्शाता है। |
-| [millimeters(value)](#millimeters_value_4) | एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो मिलीमीटर में लंबाई दर्शाता है। |
-| [pixels(value)](#pixels_value_5) | एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो पिक्सेल में लंबाई दर्शाता है। |
-| [points(value)](#points_value_6) | एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो पॉइंट्स में लंबाई दर्शाता है। |
+| [inches(value)](#inches_value_1) | इंच में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है। |
+| [map_units(value)](#map_units_value_2) | मानचित्रों के स्पैशियल रेफरेंस इकाइयों में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है। |
+| [meters_on_earth(value)](#meters_on_earth_value_3) | पृथ्वी पर मीटर में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है। |
+| [millimeters(value)](#millimeters_value_4) | मिलीमीटर में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है। |
+| [pixels(value)](#pixels_value_5) | पिक्सेल में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है। |
+| [points(value)](#points_value_6) | पॉइंट्स में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है। |
 
 
 ### Constructor: Measurement() {#Measurement__1}
@@ -67,7 +67,7 @@ Measurement क्लास का नया उदाहरण प्रार�
  inches(value) 
 ```
 
-एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो इंच में लंबाई दर्शाता है।
+इंच में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है।
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Measurement क्लास का नया उदाहरण प्रार�
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया इंस्टेंस। |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया उदाहरण। |
 
 
 ### Method: map_units(value)  [static] {#map_units_value_2}
@@ -89,7 +89,7 @@ Measurement क्लास का नया उदाहरण प्रार�
  map_units(value) 
 ```
 
-एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो मानचित्रों के स्पैशियल रेफ़रेंस इकाइयों में लंबाई दर्शाता है।
+मानचित्रों के स्पैशियल रेफरेंस इकाइयों में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है।
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ Measurement क्लास का नया उदाहरण प्रार�
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया इंस्टेंस। |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया उदाहरण। |
 
 
 ### Method: meters_on_earth(value)  [static] {#meters_on_earth_value_3}
@@ -111,7 +111,7 @@ Measurement क्लास का नया उदाहरण प्रार�
  meters_on_earth(value) 
 ```
 
-एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो पृथ्वी पर मीटर में लंबाई दर्शाता है।
+पृथ्वी पर मीटर में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है।
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ Measurement क्लास का नया उदाहरण प्रार�
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया इंस्टेंस। |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया उदाहरण। |
 
 
 ### Method: millimeters(value)  [static] {#millimeters_value_4}
@@ -133,7 +133,7 @@ Measurement क्लास का नया उदाहरण प्रार�
  millimeters(value) 
 ```
 
-एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो मिलीमीटर में लंबाई दर्शाता है।
+मिलीमीटर में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है।
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ Measurement क्लास का नया उदाहरण प्रार�
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया इंस्टेंस। |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया उदाहरण। |
 
 
 ### Method: pixels(value)  [static] {#pixels_value_5}
@@ -155,7 +155,7 @@ Measurement क्लास का नया उदाहरण प्रार�
  pixels(value) 
 ```
 
-एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो पिक्सेल में लंबाई दर्शाता है।
+पिक्सेल में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है।
 
 **Parameters:**
 
@@ -167,7 +167,7 @@ Measurement क्लास का नया उदाहरण प्रार�
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया इंस्टेंस। |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया उदाहरण। |
 
 
 ### Method: points(value)  [static] {#points_value_6}
@@ -177,18 +177,18 @@ Measurement क्लास का नया उदाहरण प्रार�
  points(value) 
 ```
 
-एक नया <c>Measurement</c> इंस्टेंस लौटाता है जो पॉइंट्स में लंबाई दर्शाता है।
+पॉइंट्स में लंबाई दर्शाने वाला <c>Measurement</c> का नया उदाहरण लौटाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| मान | double | बिंदुओं की संख्या। |
+| मान | double | पॉइंट्स की संख्या। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया इंस्टेंस। |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | <c>Measurement</c> क्लास का नया उदाहरण। |
 
 

@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.geotools/linegeneratoroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [LineGeneratorOptions()](#LineGeneratorOptions__1) | डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक उदाहरण बनाएं। |
+| [LineGeneratorOptions()](#LineGeneratorOptions__1) | डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| गिनती | इंट | r/w | बनाने के लिए रेखाओं की संख्या। |
-| place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | उत्पन्न कोशिकाओं में रखने का मोड। |
-| seed | इंट | r/w | एक संख्या जिसका उपयोग क्रमबद्ध छद्म-यादृच्छिक संख्याओं के लिए बीज मान की गणना करने में किया जाता है। |
+| गणना | int | r/w | बनाने के लिए रेखाओं की संख्या। |
+| place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | जनरेट किए गए कोशिकाओं में प्लेसिंग मोड। |
+| बीज | int | r/w | एक संख्या जिसका उपयोग छद्म-रैंडम संख्याओं की श्रृंखला के लिए बीज मान की गणना करने में किया जाता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clone()](#clone__1) | ऑब्जेक्ट को एक दूसरे में क्लोन करें। |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.geotools/linegeneratoroptions/
  LineGeneratorOptions() 
 ```
 
-डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक उदाहरण बनाएं।
+डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं।
 
 ### Method: clone() {#clone__1}
 

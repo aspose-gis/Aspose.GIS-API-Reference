@@ -16,7 +16,7 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [VectorMapLayer(features_sequence)](#VectorMapLayer_features_sequence_1) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है। |
 | [VectorMapLayer(features_sequence, symbolizer)](#VectorMapLayer_features_sequence_symbolizer_2) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है। |
@@ -26,18 +26,18 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | [VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open)](#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6) | नया इंस्टेंस बनाता है। |
 | [VectorMapLayer(layer, symbolizer, labeling, keep_open)](#VectorMapLayer_layer_symbolizer_labeling_keep_open_7) | नया इंस्टेंस बनाता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | इस <c>VectorMapLayer</c> द्वारा दर्शाया गया फीचर अनुक्रम। |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | मानचित्र लेयर के वार्प विकल्प निर्दिष्ट करता है। |
-| opacity | double | r/w | लेयर की अपारदर्शिता। |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | लेयर के फीचर्स को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। |
+| features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | r | इस <c>VectorMapLayer</c> द्वारा प्रतिनिधित्व किया गया फीचर्स सीक्वेंस। |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | r/w | मैप लेयर के वार्प विकल्प निर्दिष्ट करता है। |
+| अपारदर्शिता | double | r/w | लेयर की अपारदर्शिता। |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | r/w | लेयर के फीचर्स को रेंडर करने के लिए उपयोग करने वाला सिम्बोलाइज़र। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [import_sld(path, options)](#import_sld_path_options_1) | निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से स्टाइल आयात करता है। |
-| [import_sld(path, options)](#import_sld_path_options_2) | निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से स्टाइल आयात करता है। |
-| [import_sld_from_string(sld, options)](#import_sld_from_string_sld_options_3) | निर्दिष्ट Styled Layer Descriptor स्ट्रिंग से स्टाइल आयात करता है। |
+| [import_sld(path, options)](#import_sld_path_options_1) | निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से शैली आयात करता है। |
+| [import_sld(path, options)](#import_sld_path_options_2) | निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से शैली आयात करता है। |
+| [import_sld_from_string(sld, options)](#import_sld_from_string_sld_options_3) | निर्दिष्ट Styled Layer Descriptor स्ट्रिंग से शैली आयात करता है। |
 
 
 ### Constructor: VectorMapLayer(features_sequence) {#VectorMapLayer_features_sequence_1}
@@ -69,7 +69,7 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | फ़ीचर अनुक्रम। |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग करने वाला सिम्बोलाइज़र। यदि <see langword="null" />, डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
 
 ### Constructor: VectorMapLayer(features_sequence, symbolizer, labeling, default_reference_system) {#VectorMapLayer_features_sequence_symbolizer_labeling_default_reference_system_3}
 
@@ -85,9 +85,9 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | features_sequence | [FeaturesSequence](/psd/python-net/aspose.gis/featuressequence) | फ़ीचर अनुक्रम। |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | यदि स्रोत स्पैशियल रेफ़रेंस (लेयर\\सीक्वेंस) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट null उपयोग किया जाएगा। |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग करने वाला सिम्बोलाइज़र। यदि <see langword="null" />, डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | लेयर में फीचर्स को लेबल करने के लिए उपयोग करने वाला लेबलिंग। यदि <see langword="null" />, डिफ़ॉल्ट [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | यदि स्रोत स्पेशियल रेफ़रेंस (लेयर\सीक्वेंस) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट null उपयोग किया जाएगा। |
 
 ### Constructor: VectorMapLayer(layer, keep_open) {#VectorMapLayer_layer_keep_open_4}
 
@@ -103,7 +103,7 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | वेक्टर लेयर। |
-| keep_open | bool | <see langword=\"true\" /> लेयर को खुला रखने के लिए जब [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट नष्ट हो जाए; अन्यथा, <see langword=\"false\" />। |
+| keep_open | bool | <see langword=\"true\" /> का उपयोग करके लेयर को [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट डिस्पोज़ होने के बाद खुला छोड़ें; अन्यथा, <see langword=\"false\" />। |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, keep_open) {#VectorMapLayer_layer_symbolizer_keep_open_5}
 
@@ -119,8 +119,8 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | वेक्टर लेयर। |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
-| keep_open | bool | <see langword=\"true\" /> लेयर को खुला रखने के लिए जब [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट नष्ट हो जाए; अन्यथा, <see langword=\"false\" />। |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग करने वाला सिम्बोलाइज़र। यदि <see langword="null" />, डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
+| keep_open | bool | <see langword=\"true\" /> का उपयोग करके लेयर को [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट डिस्पोज़ होने के बाद खुला छोड़ें; अन्यथा, <see langword=\"false\" />। |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, default_reference_system, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_default_reference_system_keep_open_6}
 
@@ -136,10 +136,10 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | वेक्टर लेयर। |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
-| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | यदि स्रोत स्पैशियल रेफ़रेंस (लेयर\\सीक्वेंस) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट null उपयोग किया जाएगा। |
-| keep_open | bool | <see langword=\"true\" /> लेयर को खुला रखने के लिए जब [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट नष्ट हो जाए; अन्यथा, <see langword=\"false\" />। |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग करने वाला सिम्बोलाइज़र। यदि <see langword="null" />, डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | लेयर में फीचर्स को लेबल करने के लिए उपयोग करने वाला लेबलिंग। यदि <see langword="null" />, डिफ़ॉल्ट [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| default_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | यदि स्रोत स्पेशियल रेफ़रेंस (लेयर\सीक्वेंस) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट null उपयोग किया जाएगा। |
+| keep_open | bool | <see langword=\"true\" /> का उपयोग करके लेयर को [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट डिस्पोज़ होने के बाद खुला छोड़ें; अन्यथा, <see langword=\"false\" />। |
 
 ### Constructor: VectorMapLayer(layer, symbolizer, labeling, keep_open) {#VectorMapLayer_layer_symbolizer_labeling_keep_open_7}
 
@@ -155,9 +155,9 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | वेक्टर लेयर। |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि <see langword=\"null\" />, तो डिफ़ॉल्ट [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
-| keep_open | bool | <see langword=\"true\" /> लेयर को खुला रखने के लिए जब [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट नष्ट हो जाए; अन्यथा, <see langword=\"false\" />। |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/) | लेयर को रेंडर करने के लिए उपयोग करने वाला सिम्बोलाइज़र। यदि <see langword="null" />, डिफ़ॉल्ट सिम्बोलाइज़र उपयोग किया जाएगा। |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling/) | लेयर में फीचर्स को लेबल करने के लिए उपयोग करने वाला लेबलिंग। यदि <see langword="null" />, डिफ़ॉल्ट [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| keep_open | bool | <see langword=\"true\" /> का उपयोग करके लेयर को [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) ऑब्जेक्ट डिस्पोज़ होने के बाद खुला छोड़ें; अन्यथा, <see langword=\"false\" />। |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_1}
 
@@ -166,13 +166,13 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
  import_sld(path, options) 
 ```
 
-निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से स्टाइल आयात करता है।
+निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से शैली आयात करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | Styled Layer Descriptor फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | Styled Layer Descriptor फ़ाइल का पथ। |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | आयात विकल्प। |
 
 ### Method: import_sld(path, options) {#import_sld_path_options_2}
@@ -182,7 +182,7 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
  import_sld(path, options) 
 ```
 
-निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से स्टाइल आयात करता है।
+निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से शैली आयात करता है।
 
 **Parameters:**
 
@@ -198,12 +198,12 @@ url: /hi/python-net/aspose.gis.rendering/vectormaplayer/
  import_sld_from_string(sld, options) 
 ```
 
-निर्दिष्ट Styled Layer Descriptor स्ट्रिंग से स्टाइल आयात करता है।
+निर्दिष्ट Styled Layer Descriptor स्ट्रिंग से शैली आयात करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| sld | string | स्टाइल्ड लेयर डिस्क्रिप्टर। |
+| sld | स्ट्रिंग | Styled Layer Descriptor। |
 | options | [SldImportOptions](/psd/python-net/aspose.gis.rendering.sld/sldimportoptions/) | आयात विकल्प। |
 

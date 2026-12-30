@@ -1,5 +1,5 @@
 ---
-title: "MarkerLine क्लास"
+title: "मार्करलाइन क्लास"
 type: docs
 weight: 40
 url: /hi/python-net/aspose.gis.rendering.symbolizers/markerline/
@@ -16,19 +16,19 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markerline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MarkerLine()](#MarkerLine__1) | क्लास [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) का नया उदाहरण आरंभ करता है। |
-| [MarkerLine(other)](#MarkerLine_other_2) | क्लास [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) का नया उदाहरण आरंभ करता है। |
+| [MarkerLine()](#MarkerLine__1) | नए इंस्टेंस को इनिशियलाइज़ करता है [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) क्लास का। |
+| [MarkerLine(other)](#MarkerLine_other_2) | नए इंस्टेंस को इनिशियलाइज़ करता है [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) क्लास का। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | रेखा के साथ मार्करों के बीच अंतराल निर्दिष्ट करता है। |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | रेखा के साथ मार्कर सिम्बोलाइज़र निर्दिष्ट करता है। |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को छोड़ देता है जिस पर यह लागू किया गया है। |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मूल रेखा से ऑफसेट निर्दिष्ट करता है।<br/>            सकारात्मक दूरी के लिए ऑफसेट इनपुट रेखा के बाएँ पक्ष में होगा (रेखा दिशा के सापेक्ष)।<br/>            नकारात्मक दूरी के लिए यह दाएँ पक्ष में होगा। |
-| offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | पहले मार्कर के लिए रेखा के साथ ऑफ़सेट निर्दिष्ट करता है। |
-| rotate_markers | bool | r/w | निर्दिष्ट करता है कि क्या मार्करों को रेखा के साथ घुमाया जाना चाहिए। |
+| interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | लाइन के साथ मार्करों के बीच अंतराल निर्दिष्ट करता है। |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लाइन के साथ मार्कर सिम्बोलाइज़र निर्दिष्ट करता है। |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | यह [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को स्किप करता है जिस पर यह लागू किया गया है। |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मूल रेखा से ऑफसेट निर्दिष्ट करता है।<br/>            सकारात्मक दूरी के लिए ऑफसेट इनपुट रेखा के बाएँ पक्ष पर होगा (रेखा दिशा के सापेक्ष)।<br/>            नकारात्मक दूरी के लिए यह दाएँ पक्ष पर होगा। |
+| offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | पहले मार्कर के लिए लाइन के साथ ऑफ़सेट निर्दिष्ट करता है। |
+| rotate_markers | bool | r/w | निर्दिष्ट करता है कि क्या मार्करों को लाइन के साथ घुमाया जाना चाहिए। |
 
 
 ### Constructor: MarkerLine() {#MarkerLine__1}
@@ -38,7 +38,7 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markerline/
  MarkerLine() 
 ```
 
-क्लास [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) का नया उदाहरण आरंभ करता है।
+नए इंस्टेंस को इनिशियलाइज़ करता है [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) क्लास का।
 
 ### Constructor: MarkerLine(other) {#MarkerLine_other_2}
 
@@ -47,11 +47,11 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/markerline/
  MarkerLine(other) 
 ```
 
-क्लास [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) का नया उदाहरण आरंभ करता है।
+नए इंस्टेंस को इनिशियलाइज़ करता है [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) क्लास का।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | डेटा कॉपी करने के लिए अन्य [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/)। |
+| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | डेटा कॉपी करने के लिए दूसरा [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/)। |
 

@@ -1,5 +1,5 @@
 ---
-title: "GdbTableRowWriter क्लास"
+title: "GdbTableRowWriter वर्ग"
 type: docs
 weight: 170
 url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowwriter/
@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablerowwriter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | field_description | [GdbFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription) | r |    |
 | has_field | bool | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | write_binary(bytes) |  |
 | write_date_time(date_time) |  |

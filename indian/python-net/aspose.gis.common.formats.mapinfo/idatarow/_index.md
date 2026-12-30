@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| fields_count | इंट | r |  |
-| row_number | इंट | r |  |
+| fields_count | int | r |  |
+| row_number | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [is_null(field_index)](#is_null_field_index_1) |    |
 | [read_character(field_index)](#read_character_field_index_2) |    |
@@ -47,7 +47,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -69,13 +69,13 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: read_date(field_index) {#read_date_field_index_3}
@@ -91,7 +91,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -113,7 +113,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -135,7 +135,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -157,7 +157,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -179,13 +179,13 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: read_large_integer(field_index) {#read_large_integer_field_index_8}
@@ -201,13 +201,13 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग |  |
+| long |  |
 
 
 ### Method: read_logical(field_index) {#read_logical_field_index_9}
@@ -223,7 +223,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -245,7 +245,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 
@@ -267,7 +267,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/idatarow/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| field_index | इंट |  |
+| field_index | int |  |
 
 **Returns**
 

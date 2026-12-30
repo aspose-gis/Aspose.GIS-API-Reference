@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.labeling.line/symboltetragon/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | SymbolTetragon क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [SymbolTetragon(x, y, width, height, angle, symbol_index)](#SymbolTetragon_x_y_width_height_angle_symbol_index_1) | SymbolTetragon क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | कोण | double | r |  |
-| symbol_index | इंट | r |  |
+| symbol_index | int | r |  |
 | tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | translate(delta) |  |
 
@@ -36,7 +36,7 @@ url: /hi/python-net/aspose.gis.labeling.line/symboltetragon/
  SymbolTetragon(x, y, width, height, angle, symbol_index) 
 ```
 
-SymbolTetragon क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है
+SymbolTetragon क्लास का नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
@@ -47,5 +47,5 @@ SymbolTetragon क्लास की एक नई इंस्टेंस क
 | width | double |  |
 | ऊँचाई | double |  |
 | कोण | double |  |
-| symbol_index | इंट |  |
+| symbol_index | int |  |
 

@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [KmlIconResource()](#KmlIconResource__1) | KmlIconResource क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
+| [KmlIconResource()](#KmlIconResource__1) | KmlIconResource क्लास का नया इंस्टेंस प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| href | string | r/w | संसाधन स्थान को URL के रूप में निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान <see langword="null" /> है, जिसका अर्थ है href कोई नहीं है। |
+| href | स्ट्रिंग | r/w | संसाधन स्थान को URL के रूप में निर्दिष्ट करता है।<br/>            डिफ़ॉल्ट मान <see langword=\"null\" /> है, जिसका अर्थ है href कोई नहीं है। |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}
@@ -30,5 +30,5 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmliconresource/
  KmlIconResource() 
 ```
 
-KmlIconResource क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है।
+KmlIconResource क्लास का नया इंस्टेंस प्रारंभ करता है
 

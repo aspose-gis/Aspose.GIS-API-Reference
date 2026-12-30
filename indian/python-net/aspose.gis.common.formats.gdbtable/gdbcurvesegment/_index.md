@@ -14,9 +14,9 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | segment_type | [GdbCurveSegmentType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbcurvesegmenttype) | r |    |
-| start_point_index | इंट | r/w |  |
+| start_point_index | int | r/w |  |
 
 

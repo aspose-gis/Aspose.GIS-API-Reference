@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | निर्दिष्ट बैंड डेटा को <see langword="bool" /> मान में परिवर्तित करता है। |
-| [as_byte(band_index)](#as_byte_band_index_2) | निर्दिष्ट बैंड डेटा को <see langword="byte" /> मान में परिवर्तित करता है। |
-| [as_double(band_index)](#as_double_band_index_3) | निर्दिष्ट बैंड डेटा को <see langword="double" /> मान में परिवर्तित करता है। |
-| [as_float(band_index)](#as_float_band_index_4) | निर्दिष्ट बैंड डेटा को <see langword="float" /> मान में परिवर्तित करता है। |
-| [as_integer(band_index)](#as_integer_band_index_5) | निर्दिष्ट बैंड डेटा को <see langword="int" /> मान में परिवर्तित करता है। |
-| [as_long(band_index)](#as_long_band_index_6) | निर्दिष्ट बैंड डेटा को <see langword="long" /> मान में परिवर्तित करता है। |
-| [as_short(band_index)](#as_short_band_index_7) | निर्दिष्ट बैंड डेटा को <see langword="short" /> मान में परिवर्तित करता है। |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | जाँचता है कि मान निर्दिष्ट बैंड में पृष्ठभूमि या 'कोई डेटा नहीं' को दर्शाता है या नहीं। |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | निर्दिष्ट बैंड डेटा को एक <see langword=\"bool\" /> मान में परिवर्तित करता है। |
+| [as_byte(band_index)](#as_byte_band_index_2) | निर्दिष्ट बैंड डेटा को एक <see langword=\"byte\" /> मान में परिवर्तित करता है। |
+| [as_double(band_index)](#as_double_band_index_3) | निर्दिष्ट बैंड डेटा को एक <see langword=\"double\" /> मान में परिवर्तित करता है। |
+| [as_float(band_index)](#as_float_band_index_4) | निर्दिष्ट बैंड डेटा को एक <see langword=\"float\" /> मान में परिवर्तित करता है। |
+| [as_integer(band_index)](#as_integer_band_index_5) | निर्दिष्ट बैंड डेटा को एक <see langword=\"int\" /> मान में परिवर्तित करता है। |
+| [as_long(band_index)](#as_long_band_index_6) | निर्दिष्ट बैंड डेटा को एक <see langword=\"long\" /> मान में परिवर्तित करता है। |
+| [as_short(band_index)](#as_short_band_index_7) | निर्दिष्ट बैंड डेटा को <see langword=\"short\" /> मान में परिवर्तित करता है। |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | जाँचता है कि मान निर्दिष्ट बैंड में पृष्ठभूमि या 'कोई डेटा नहीं' का प्रतिनिधित्व करता है या नहीं। |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | मानों का प्रकार प्राप्त करता है। |
 | [is_null(band_index)](#is_null_band_index_10) | जाँचता है कि रास्टर मान निर्दिष्ट बैंड में सेट है या नहीं। |
 
@@ -35,13 +35,13 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="bool" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को एक <see langword=\"bool\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
@@ -57,13 +57,13 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_byte(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="byte" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को एक <see langword=\"byte\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
@@ -79,13 +79,13 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_double(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="double" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को एक <see langword=\"double\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
@@ -101,19 +101,19 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_float(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="float" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को एक <see langword=\"float\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| float | परिवर्तित मान। |
+| फ़्लोट | परिवर्तित मान। |
 
 
 ### Method: as_integer(band_index) {#as_integer_band_index_5}
@@ -123,19 +123,19 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_integer(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="int" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को एक <see langword=\"int\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट | परिवर्तित मान। |
+| int | परिवर्तित मान। |
 
 
 ### Method: as_long(band_index) {#as_long_band_index_6}
@@ -145,19 +145,19 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_long(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="long" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को एक <see langword=\"long\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग | परिवर्तित मान। |
+| long | परिवर्तित मान। |
 
 
 ### Method: as_short(band_index) {#as_short_band_index_7}
@@ -167,13 +167,13 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  as_short(band_index) 
 ```
 
-निर्दिष्ट बैंड डेटा को <see langword="short" /> मान में परिवर्तित करता है।
+निर्दिष्ट बैंड डेटा को <see langword=\"short\" /> मान में परिवर्तित करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
@@ -189,19 +189,19 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
  equals_no_data(band_index) 
 ```
 
-जाँचता है कि मान निर्दिष्ट बैंड में पृष्ठभूमि या 'कोई डेटा नहीं' को दर्शाता है या नहीं।
+जाँचता है कि मान निर्दिष्ट बैंड में पृष्ठभूमि या 'कोई डेटा नहीं' का प्रतिनिधित्व करता है या नहीं।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | 'सही' लौटाएँ यदि यह पृष्ठभूमि या 'कोई डेटा नहीं' को दर्शाता है। |
+| bool | 'true' लौटाएँ यदि यह पृष्ठभूमि या 'कोई डेटा नहीं' का प्रतिनिधित्व करता है। |
 
 
 ### Method: get_data_type(band_index) {#get_data_type_band_index_9}
@@ -217,7 +217,7 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
@@ -239,12 +239,12 @@ url: /hi/python-net/aspose.gis.raster/irastervalues/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| band_index | इंट | बैंड का सूचकांक। क्रमांक 0 से शुरू होता है। |
+| band_index | int | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | 'गलत' लौटाएँ यदि मौजूद नहीं है। |
+| bool | यदि मौजूद नहीं है तो 'false' लौटाएँ। |
 
 

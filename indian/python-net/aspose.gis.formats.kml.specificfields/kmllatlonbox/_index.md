@@ -16,31 +16,31 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | बच्चों को प्राप्त करता है। |
-| पूर्व | double | r/w | 'LatLonBox' नोड का पूर्व। |
-| max_altitude | Nullable<double> | r/w | 'LatLonBox' नोड का MaxAltitude। |
-| min_altitude | Nullable<double> | r/w | 'LatLonBox' नोड का MinAltitude। |
-| name_without_prefix | string | r | प्रिफिक्स के बिना नाम प्राप्त करता है। |
-| node_name | string | r/w | नाम को प्राप्त करता है या सेट करता है। |
-| node_value | string | r/w | मान को प्राप्त करता है या सेट करता है। |
-| उत्तर | double | r/w | 'LatLonBox' नोड का उत्तर। |
-| उपसर्ग | string | r | उपसर्ग प्राप्त करता है। |
-| रोटेशन | Nullable<double> | r/w | 'LatLonBox' नोड का Rotation। |
-| दक्षिण | double | r/w | 'LatLonBox' नोड का दक्षिण। |
-| पश्चिम | double | r/w | 'LatLonBox' नोड का पश्चिम। |
+| children | [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | r | संतानों को प्राप्त करता है। |
+| पूर्व | double | r/w | 'LatLonBox' नोड के पूर्व में। |
+| max_altitude | Nullable<double> | r/w | MaxAltitude का 'LatLonBox' नोड। |
+| min_altitude | Nullable<double> | r/w | MinAltitude का 'LatLonBox' नोड। |
+| name_without_prefix | स्ट्रिंग | r | प्रिफिक्स के बिना नाम प्राप्त करता है। |
+| node_name | स्ट्रिंग | r/w | नाम को प्राप्त करता है या सेट करता है। |
+| node_value | स्ट्रिंग | r/w | मान को प्राप्त करता है या सेट करता है। |
+| उत्तरी | double | r/w | 'LatLonBox' नोड के उत्तरी भाग। |
+| प्रिफिक्स | स्ट्रिंग | r | प्रिफिक्स प्राप्त करता है। |
+| रोटेशन | Nullable<double> | r/w | Rotation का 'LatLonBox' नोड। |
+| दक्षिणी | double | r/w | 'LatLonBox' नोड के दक्षिणी भाग। |
+| पश्चिमी | double | r/w | 'LatLonBox' नोड के पश्चिमी भाग। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [add_child(child)](#add_child_child_1) | बच्चे को जोड़ता है। |
-| [as_bool()](#as_bool__2) | मान को बूल में कास्ट करके लौटाता है |
-| [as_double()](#as_double__3) | मान को डबल में कास्ट करके लौटाता है। |
-| [as_int()](#as_int__4) | इंट में कास्ट किया गया मान लौटाता है। |
-| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | नाम द्वारा XML नोड्स खोजता है। |
-| [get_node_by_name(name)](#get_node_by_name_name_6) | नाम से नोड प्राप्त करता है। कृपया ध्यान दें, यह मेथड पहला पाया गया Node लौटाएगा।<br/>            स्तर कोई भी हो, यह पाया जाएगा |
+| [add_child(child)](#add_child_child_1) | संतान को जोड़ता है। |
+| [as_bool()](#as_bool__2) | मान को bool में कास्ट करके लौटाता है। |
+| [as_double()](#as_double__3) | मान को double में कास्ट करके लौटाता है। |
+| [as_int()](#as_int__4) | मान को int में कास्ट करके लौटाता है। |
+| [find_nodes_by_name(name)](#find_nodes_by_name_name_5) | नाम द्वारा XML नोड्स खोजता है |
+| [get_node_by_name(name)](#get_node_by_name_name_6) | नाम द्वारा नोड को प्राप्त करता है। कृपया ध्यान दें, यह विधि पहला मिला हुआ Node लौटाएगी।<br/>            यह मायने नहीं रखता कि यह किस स्तर पर पाया गया है। |
 | [get_node_content()](#get_node_content__7) | नोड की सामग्री प्राप्त करता है। |
-| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | निर्दिष्ट नाम वाले सभी नोड्स प्राप्त करता है। <br/>            स्तर कोई भी हो, यह पाया जाएगा |
+| [get_nodes_by_name(names)](#get_nodes_by_name_names_8) | निर्दिष्ट नाम वाले सभी नोड्स को प्राप्त करता है। <br/>            यह मायने नहीं रखता कि यह किस स्तर पर पाया गया है। |
 
 
 ### Method: add_child(child) {#add_child_child_1}
@@ -50,7 +50,7 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  add_child(child) 
 ```
 
-बच्चे को जोड़ता है।
+संतान को जोड़ता है।
 
 **Parameters:**
 
@@ -65,7 +65,7 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  as_bool() 
 ```
 
-मान को बूल में कास्ट करके लौटाता है
+मान को bool में कास्ट करके लौटाता है।
 
 **Returns**
 
@@ -81,7 +81,7 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  as_double() 
 ```
 
-मान को डबल में कास्ट करके लौटाता है।
+मान को double में कास्ट करके लौटाता है।
 
 **Returns**
 
@@ -97,13 +97,13 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  as_int() 
 ```
 
-इंट में कास्ट किया गया मान लौटाता है।
+मान को int में कास्ट करके लौटाता है।
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट | नोड का इंट मान |
+| int | नोड का इंट मान |
 
 
 ### Method: find_nodes_by_name(name) {#find_nodes_by_name_name_5}
@@ -113,19 +113,19 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  find_nodes_by_name(name) 
 ```
 
-नाम द्वारा XML नोड्स खोजता है।
+नाम द्वारा XML नोड्स खोजता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | नोड का नाम |
+| नाम | स्ट्रिंग | नोड का नाम |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | नाम द्वारा XML नोड्स की सरणी। |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | नाम द्वारा XML नोड्स की एरे |
 
 
 ### Method: get_node_by_name(name) {#get_node_by_name_name_6}
@@ -135,19 +135,19 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  get_node_by_name(name) 
 ```
 
-नाम से नोड प्राप्त करता है। कृपया ध्यान दें, यह मेथड पहला पाया गया Node लौटाएगा।<br/>            स्तर कोई भी हो, यह पाया जाएगा
+नाम द्वारा नोड को प्राप्त करता है। कृपया ध्यान दें, यह विधि पहला मिला हुआ Node लौटाएगी।<br/>            यह मायने नहीं रखता कि यह किस स्तर पर पाया गया है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | आपके द्वारा खोजे जाने वाले नोड का नाम। |
+| नाम | स्ट्रिंग | वह नोड जिसका आप खोज करना चाहते हैं, उसका नाम। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [NodeLink](/psd/python-net/aspose.gis/nodelink) | NodeLink API के साथ पाया गया नोड |
+| [NodeLink](/psd/python-net/aspose.gis/nodelink) | NodeLink API के साथ मिला नोड |
 
 
 ### Method: get_node_content() {#get_node_content__7}
@@ -163,7 +163,7 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string | नोड की सामग्री |
+| स्ट्रिंग | नोड की सामग्री |
 
 
 ### Method: get_nodes_by_name(names) {#get_nodes_by_name_names_8}
@@ -173,18 +173,18 @@ url: /hi/python-net/aspose.gis.formats.kml.specificfields/kmllatlonbox/
  get_nodes_by_name(names) 
 ```
 
-निर्दिष्ट नाम वाले सभी नोड्स प्राप्त करता है। <br/>            स्तर कोई भी हो, यह पाया जाएगा
+निर्दिष्ट नाम वाले सभी नोड्स को प्राप्त करता है। <br/>            यह मायने नहीं रखता कि यह किस स्तर पर पाया गया है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | नाम। |
+| नाम | स्ट्रिंग | नाम। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | पाए गए नोड्स की एरे। |
+| [NodeLink[]](/psd/python-net/aspose.gis/nodelink) | मिले हुए नोड्स की एरे। |
 
 

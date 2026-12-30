@@ -14,19 +14,19 @@ url: /hi/python-net/aspose.gis.common/coordinate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Coordinate()](#Coordinate__1) | Coordinate क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [Coordinate(x, y)](#Coordinate_x_y_2) | Coordinate क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [Coordinate()](#Coordinate__1) | Coordinate क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [Coordinate(x, y)](#Coordinate_x_y_2) | Coordinate क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | max_value [static] | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_value [static] | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | x | double | r |  |
 | y | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [compare_to(other)](#compare_to_other_1) |    |
 | [distance_to(other)](#distance_to_other_2) |    |
@@ -40,7 +40,7 @@ url: /hi/python-net/aspose.gis.common/coordinate/
  Coordinate() 
 ```
 
-Coordinate क्लास का एक नया उदाहरण प्रारंभ करता है
+Coordinate क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है
 
 ### Constructor: Coordinate(x, y) {#Coordinate_x_y_2}
 
@@ -49,7 +49,7 @@ Coordinate क्लास का एक नया उदाहरण प्र�
  Coordinate(x, y) 
 ```
 
-Coordinate क्लास का एक नया उदाहरण प्रारंभ करता है
+Coordinate क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
@@ -77,7 +77,7 @@ Coordinate क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: distance_to(other) {#distance_to_other_2}

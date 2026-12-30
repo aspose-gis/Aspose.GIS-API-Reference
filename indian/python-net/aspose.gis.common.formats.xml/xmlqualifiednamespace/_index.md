@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | XmlQualifiedNamespace क्लास का नया उदाहरण आरंभ करता है |
+| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | XmlQualifiedNamespace क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| उपसर्ग | string | r/w |  |
-| uri | string | r/w |  |
+| प्रिफिक्स | स्ट्रिंग | r/w |  |
+| uri | स्ट्रिंग | r/w |  |
 
 
 ### Constructor: XmlQualifiedNamespace() {#XmlQualifiedNamespace__1}
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
  XmlQualifiedNamespace() 
 ```
 
-XmlQualifiedNamespace क्लास का नया उदाहरण आरंभ करता है
+XmlQualifiedNamespace क्लास का एक नया उदाहरण प्रारंभ करता है
 

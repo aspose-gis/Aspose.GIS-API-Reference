@@ -16,20 +16,20 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Arc()](#Arc__1) | Arc क्लास का नया उदाहरण प्रारंभ करता है |
+| [Arc()](#Arc__1) | Arc क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ellipse_coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | ellipse_coordinate2 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
-| समाप्ति_कोण | double | r/w |  |
+| end_angle | double | r/w |  |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | पेन | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
-| प्रारंभ_कोण | double | r/w |  |
+| start_angle | double | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -41,7 +41,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/
  Arc() 
 ```
 
-Arc क्लास का नया उदाहरण प्रारंभ करता है
+Arc क्लास का नया उदाहरण आरंभ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -56,6 +56,6 @@ Arc क्लास का नया उदाहरण प्रारंभ �
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

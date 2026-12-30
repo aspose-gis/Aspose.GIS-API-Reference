@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [MixedGeometrySymbolizer()](#MixedGeometrySymbolizer__1) | नया इंस्टेंस बनाता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लेयर में रेखा ज्यामितियों के लिए उपयोग करने वाला सिम्बोलाइज़र निर्दिष्ट करता है। |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को छोड़ देता है जिस पर यह लागू किया गया है। |
-| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लेयर में बिंदु ज्यामितियों के लिए उपयोग करने वाला सिम्बोलाइज़र निर्दिष्ट करता है। |
-| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लेयर में बहुभुज ज्यामितियों के लिए उपयोग करने वाला सिम्बोलाइज़र निर्दिष्ट करता है। |
+| line_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लेयर में लाइन ज्यामितियों के लिए उपयोग करने वाले सिम्बोलाइज़र को निर्दिष्ट करता है। |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | यह [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को स्किप करता है जिस पर यह लागू किया गया है। |
+| point_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लेयर में पॉइंट ज्यामितियों के लिए उपयोग करने वाले सिम्बोलाइज़र को निर्दिष्ट करता है। |
+| polygon_symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | लेयर में पॉलीगॉन ज्यामितियों के लिए उपयोग करने वाले सिम्बोलाइज़र को निर्दिष्ट करता है। |
 
 
 ### Constructor: MixedGeometrySymbolizer() {#MixedGeometrySymbolizer__1}

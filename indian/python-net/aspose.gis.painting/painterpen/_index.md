@@ -1,5 +1,5 @@
 ---
-title: "PainterPen वर्ग"
+title: "PainterPen क्लास"
 type: docs
 weight: 80
 url: /hi/python-net/aspose.gis.painting/painterpen/
@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.painting/painterpen/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PainterPen()](#PainterPen__1) | PainterPen वर्ग की नई इंस्टेंस को प्रारंभ करता है |
-| [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | PainterPen वर्ग की नई इंस्टेंस को प्रारंभ करता है |
-| [PainterPen(options)](#PainterPen_options_3) | PainterPen वर्ग की नई इंस्टेंस को प्रारंभ करता है |
+| [PainterPen()](#PainterPen__1) | PainterPen क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [PainterPen(color, width, style, line_join)](#PainterPen_color_width_style_line_join_2) | PainterPen क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [PainterPen(options)](#PainterPen_options_3) | PainterPen क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | cap_style | [PenCapStyle](/psd/python-net/aspose.gis.painting/pencapstyle) | r |    |
 | रंग | System.Drawing.Color | r |  |
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.painting/painterpen/
  PainterPen() 
 ```
 
-PainterPen वर्ग की नई इंस्टेंस को प्रारंभ करता है
+PainterPen क्लास का एक नया उदाहरण प्रारंभ करता है
 
 ### Constructor: PainterPen(color, width, style, line_join) {#PainterPen_color_width_style_line_join_2}
 
@@ -48,7 +48,7 @@ PainterPen वर्ग की नई इंस्टेंस को प्र�
  PainterPen(color, width, style, line_join) 
 ```
 
-PainterPen वर्ग की नई इंस्टेंस को प्रारंभ करता है
+PainterPen क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ PainterPen वर्ग की नई इंस्टेंस को प्र�
  PainterPen(options) 
 ```
 
-PainterPen वर्ग की नई इंस्टेंस को प्रारंभ करता है
+PainterPen क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 

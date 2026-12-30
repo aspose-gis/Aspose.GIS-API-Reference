@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.formats.database.dataediting/databaseeditabledata
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [build()](#build__1) | कॉन्फ़िगर करता है और बनाता है [IDatabaseEditableDataSource](/psd/python-net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/) |
 

@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.labeling.line/lineplacercontext/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [LinePlacerContext()](#LinePlacerContext__1) | LinePlacerContext क्लास का नया उदाहरण प्रारंभ करता है। |
+| [LinePlacerContext()](#LinePlacerContext__1) | LinePlacerContext क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | candidates_limit | double | r/w |  |
 | label_height | double | r/w |  |
@@ -35,5 +35,5 @@ url: /hi/python-net/aspose.gis.labeling.line/lineplacercontext/
  LinePlacerContext() 
 ```
 
-LinePlacerContext क्लास का नया उदाहरण प्रारंभ करता है।
+LinePlacerContext क्लास का नया उदाहरण प्रारंभ करता है
 

@@ -16,25 +16,25 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RasterImageMarker(image_path)](#RasterImageMarker_image_path_1) | नए [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का एक नया उदाहरण आरंभ करता है। |
-| [RasterImageMarker(image_path)](#RasterImageMarker_image_path_2) | नए [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का एक नया उदाहरण आरंभ करता है। |
-| [RasterImageMarker(other)](#RasterImageMarker_other_3) | नए [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का एक नया उदाहरण आरंभ करता है। |
+| [RasterImageMarker(image_path)](#RasterImageMarker_image_path_1) | नया उदाहरण प्रारंभ करता है [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का। |
+| [RasterImageMarker(image_path)](#RasterImageMarker_image_path_2) | नया उदाहरण प्रारंभ करता है [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का। |
+| [RasterImageMarker(other)](#RasterImageMarker_other_3) | नया उदाहरण प्रारंभ करता है [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मार्कर की ऊँचाई निर्दिष्ट करता है। |
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | निर्दिष्ट करता है कि मार्कर आकार का कौन सा पक्ष बिंदु स्थान के साथ क्षैतिज रूप से संरेखित होगा। |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से आकार एंकर बिंदु तक का क्षैतिज ऑफसेट निर्दिष्ट करता है। |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को छोड़ देता है जिस पर यह लागू किया गया है। |
-| opacity | double | r/w | लेयर की अपारदर्शिता। डिफ़ॉल्ट मान 1.0 है। |
-| रोटेशन | double | r/w | प्रतीक के केंद्र बिंदु के चारों ओर घूर्णन को दशमलव डिग्री में निर्दिष्ट करता है.<br/>            सकारात्मक मान घड़ी की दिशा में घूर्णन दर्शाते हैं, नकारात्मक मान घड़ी की विपरीत दिशा में घूर्णन दर्शाते हैं। |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से आकार एंकर बिंदु तक क्षैतिज ऑफसेट निर्दिष्ट करता है। |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | यह [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को स्किप करता है जिस पर यह लागू किया गया है। |
+| अपारदर्शिता | double | r/w | लेयर की अपारदर्शिता। डिफ़ॉल्ट मान 1.0 है। |
+| रोटेशन | double | r/w | प्रतीक के केंद्र बिंदु के बारे में उसकी घूर्णन को दशमलव डिग्री में निर्दिष्ट करता है।<br/>            सकारात्मक मान घड़ी की दिशा में घूर्णन दर्शाते हैं, नकारात्मक मान विपरीत दिशा में घूर्णन दर्शाते हैं। |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | निर्दिष्ट करता है कि मार्कर आकार का कौन सा पक्ष बिंदु स्थान के साथ लंबवत रूप से संरेखित होगा। |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से आकार एंकर बिंदु तक का लंबवत ऑफसेट निर्दिष्ट करता है। |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से आकार एंकर बिंदु तक लंबवत ऑफसेट निर्दिष्ट करता है। |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | मार्कर की चौड़ाई निर्दिष्ट करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clone()](#clone__1) | इस उदाहरण की प्रतिलिपि बनाता है। |
 
@@ -46,13 +46,13 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
  RasterImageMarker(image_path) 
 ```
 
-नए [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का एक नया उदाहरण आरंभ करता है।
+नया उदाहरण प्रारंभ करता है [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| image_path | string | फ़ाइल का पथ। |
+| image_path | स्ट्रिंग | फ़ाइल का पथ। |
 
 ### Constructor: RasterImageMarker(image_path) {#RasterImageMarker_image_path_2}
 
@@ -61,7 +61,7 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
  RasterImageMarker(image_path) 
 ```
 
-नए [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का एक नया उदाहरण आरंभ करता है।
+नया उदाहरण प्रारंभ करता है [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का।
 
 **Parameters:**
 
@@ -76,13 +76,13 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
  RasterImageMarker(other) 
 ```
 
-नए [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का एक नया उदाहरण आरंभ करता है।
+नया उदाहरण प्रारंभ करता है [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) क्लास का।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | अन्य [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) से डेटा कॉपी करने के लिए। |
+| other | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | डेटा कॉपी करने के लिए अन्य [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) |
 
 ### Method: clone() {#clone__1}
 

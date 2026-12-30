@@ -16,18 +16,18 @@ url: /hi/python-net/aspose.gis.painting/solidpainterbrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SolidPainterBrush()](#SolidPainterBrush__1) | SolidPainterBrush क्लास का एक नया उदाहरण आरंभ करता है |
-| [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | SolidPainterBrush क्लास का एक नया उदाहरण आरंभ करता है |
+| [SolidPainterBrush()](#SolidPainterBrush__1) | SolidPainterBrush क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [SolidPainterBrush(color, style)](#SolidPainterBrush_color_style_2) | SolidPainterBrush क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | रंग | System.Drawing.Color | r |  |
 | no_brush [static] | [SolidPainterBrush](/psd/python-net/aspose.gis.painting/solidpainterbrush) | r |    |
 | style | [BrushStyle](/psd/python-net/aspose.gis.painting/brushstyle) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.painting/solidpainterbrush/
  SolidPainterBrush() 
 ```
 
-SolidPainterBrush क्लास का एक नया उदाहरण आरंभ करता है
+SolidPainterBrush क्लास का एक नया उदाहरण प्रारंभ करता है
 
 ### Constructor: SolidPainterBrush(color, style) {#SolidPainterBrush_color_style_2}
 
@@ -48,7 +48,7 @@ SolidPainterBrush क्लास का एक नया उदाहरण आ
  SolidPainterBrush(color, style) 
 ```
 
-SolidPainterBrush क्लास का एक नया उदाहरण आरंभ करता है
+SolidPainterBrush क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
@@ -70,6 +70,6 @@ SolidPainterBrush क्लास का एक नया उदाहरण आ
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

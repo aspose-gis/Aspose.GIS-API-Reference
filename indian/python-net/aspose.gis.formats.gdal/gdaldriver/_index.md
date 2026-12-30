@@ -16,25 +16,25 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| can_create_datasets | bool | r | इस driver द्वारा datasets बनाये जा सकते हैं या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
-| can_create_layers | bool | r | इस driver द्वारा vector layers बनाये जा सकते हैं या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
-| can_open_datasets | bool | r | इस driver द्वारा datasets खोले जा सकते हैं या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
-| can_open_layers | bool | r | इस driver द्वारा vector layers खोले जा सकते हैं या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
+| can_create_datasets | bool | r | यह ड्राइवर डेटासेट बना सकता है या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
+| can_create_layers | bool | r | यह ड्राइवर वेक्टर लेयर बना सकता है या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
+| can_open_datasets | bool | r | यह ड्राइवर डेटासेट खोल सकता है या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
+| can_open_layers | bool | r | यह ड्राइवर वेक्टर लेयर खोल सकता है या नहीं, यह दर्शाने वाला मान प्राप्त करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [create_dataset(path)](#create_dataset_path_1) | एक dataset बनाता है। |
-| [create_dataset(path)](#create_dataset_path_2) | एक dataset बनाता है। |
-| [create_dataset(path, options)](#create_dataset_path_options_3) | एक dataset बनाता है। |
-| [create_dataset(path, options)](#create_dataset_path_options_4) | एक dataset बनाता है। |
+| [create_dataset(path)](#create_dataset_path_1) | एक डेटासेट बनाता है। |
+| [create_dataset(path)](#create_dataset_path_2) | एक डेटासेट बनाता है। |
+| [create_dataset(path, options)](#create_dataset_path_options_3) | एक डेटासेट बनाता है। |
+| [create_dataset(path, options)](#create_dataset_path_options_4) | एक डेटासेट बनाता है। |
 | [create_layer(path)](#create_layer_path_5) | लेयर बनाता है और उसे जोड़ने के लिए खोलता है। |
 | [create_layer(path)](#create_layer_path_6) | लेयर बनाता है और उसे जोड़ने के लिए खोलता है। |
 | [create_layer(path, options)](#create_layer_path_options_7) | लेयर बनाता है और उसे जोड़ने के लिए खोलता है। |
 | [create_layer(path, options)](#create_layer_path_options_8) | लेयर बनाता है और उसे जोड़ने के लिए खोलता है। |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_9) | एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए उसे खोलता है। |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_10) | एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए उसे खोलता है। |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_9) | एक लेयर बनाता है और नई सुविधाएँ जोड़ने के लिए इसे खोलता है। |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_10) | एक लेयर बनाता है और नई सुविधाएँ जोड़ने के लिए इसे खोलता है। |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_11) | लेयर बनाता है और उसे जोड़ने के लिए खोलता है। |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_12) | लेयर बनाता है और उसे जोड़ने के लिए खोलता है। |
 | [edit_layer(path, options)](#edit_layer_path_options_13) | संपादन के लिए एक लेयर खोलता है। |
@@ -48,7 +48,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 | [open_layer(path, options)](#open_layer_path_options_21) | पढ़ने के लिए एक लेयर खोलता है। |
 | [open_layer(path, options)](#open_layer_path_options_22) | पढ़ने के लिए एक लेयर खोलता है। |
 | [open_layer(path, options)](#open_layer_path_options_23) | पढ़ने के लिए एक लेयर खोलता है। |
-| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_24) | निर्धारित करता है कि निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं। |
+| [supports_spatial_reference_system(spatial_reference_system)](#supports_spatial_reference_system_spatial_reference_system_24) | निर्धारित करता है कि निर्दिष्ट स्पेशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं। |
 
 
 ### Method: create_dataset(path) {#create_dataset_path_1}
@@ -58,13 +58,13 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  create_dataset(path) 
 ```
 
-एक dataset बनाता है।
+एक डेटासेट बनाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | डेटासेट का पथ। |
+| पथ | स्ट्रिंग | डेटासेट का पथ। |
 
 **Returns**
 
@@ -80,7 +80,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  create_dataset(path) 
 ```
 
-एक dataset बनाता है।
+एक डेटासेट बनाता है।
 
 **Parameters:**
 
@@ -102,13 +102,13 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  create_dataset(path, options) 
 ```
 
-एक dataset बनाता है।
+एक डेटासेट बनाता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | डेटासेट का पथ। |
+| पथ | स्ट्रिंग | डेटासेट का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
@@ -125,7 +125,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  create_dataset(path, options) 
 ```
 
-एक dataset बनाता है।
+एक डेटासेट बनाता है।
 
 **Parameters:**
 
@@ -154,7 +154,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 
 **Returns**
 
@@ -198,7 +198,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
@@ -238,7 +238,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए उसे खोलता है।
+एक लेयर बनाता है और नई सुविधाएँ जोड़ने के लिए इसे खोलता है।
 
 **Parameters:**
 
@@ -246,7 +246,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | फ़ाइल का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पैशियल रेफ़रेंस सिस्टम। |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पेशियल रेफ़रेंस सिस्टम। |
 
 **Returns**
 
@@ -262,15 +262,15 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  create_layer(path, options, spatial_reference_system) 
 ```
 
-एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए उसे खोलता है।
+एक लेयर बनाता है और नई सुविधाएँ जोड़ने के लिए इसे खोलता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पैशियल रेफ़रेंस सिस्टम। |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पेशियल रेफ़रेंस सिस्टम। |
 
 **Returns**
 
@@ -292,8 +292,8 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पैशियल रेफ़रेंस सिस्टम। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पेशियल रेफ़रेंस सिस्टम। |
 
 **Returns**
 
@@ -316,7 +316,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | फ़ाइल का पथ। |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पैशियल रेफ़रेंस सिस्टम। |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पेशियल रेफ़रेंस सिस्टम। |
 
 **Returns**
 
@@ -338,7 +338,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
@@ -384,7 +384,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | डेटासेट का पथ। |
+| पथ | स्ट्रिंग | डेटासेट का पथ। |
 
 **Returns**
 
@@ -428,7 +428,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | डेटासेट का पथ। |
+| पथ | स्ट्रिंग | डेटासेट का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
@@ -474,7 +474,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 
 **Returns**
 
@@ -518,7 +518,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 | options | [GdalOptions](/psd/python-net/aspose.gis.formats.gdal/gdaloptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
@@ -564,7 +564,7 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string | फ़ाइल का पथ। |
+| पथ | स्ट्रिंग | फ़ाइल का पथ। |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | ड्राइवर-विशिष्ट विकल्प। |
 
 **Returns**
@@ -581,18 +581,18 @@ url: /hi/python-net/aspose.gis.formats.gdal/gdaldriver/
  supports_spatial_reference_system(spatial_reference_system) 
 ```
 
-निर्धारित करता है कि निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं।
+निर्धारित करता है कि निर्दिष्ट स्पेशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पैशियल रेफ़रेंस सिस्टम। |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | स्पेशियल रेफ़रेंस सिस्टम। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| bool | बूलियन मान, जो दर्शाता है कि निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं। |
+| bool | बूलियन मान, जो दर्शाता है कि निर्दिष्ट स्पेशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं। |
 
 

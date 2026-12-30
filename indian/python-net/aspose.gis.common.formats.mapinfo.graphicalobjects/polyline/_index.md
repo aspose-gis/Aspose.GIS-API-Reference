@@ -16,18 +16,18 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Polyline()](#Polyline__1) | Polyline क्लास का नया उदाहरण आरंभ करता है |
+| [Polyline()](#Polyline__1) | Polyline क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | रेखाएँ | System.Collections.Generic.List<System.Collections.Generic.List<Coordinate>> | r/w |  |
 | पेन | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | स्मूद | bool | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/
  Polyline() 
 ```
 
-Polyline क्लास का नया उदाहरण आरंभ करता है
+Polyline क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -54,6 +54,6 @@ Polyline क्लास का नया उदाहरण आरंभ कर
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

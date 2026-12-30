@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RoundedRectangle()](#RoundedRectangle__1) | RoundedRectangle क्लास का नया उदाहरण आरंभ करता है |
+| [RoundedRectangle()](#RoundedRectangle__1) | RoundedRectangle क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ब्रश | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | coordinate1 | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
@@ -30,7 +30,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
 | x_radius | double | r/w |  |
 | y_radius | double | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -42,7 +42,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedre
  RoundedRectangle() 
 ```
 
-RoundedRectangle क्लास का नया उदाहरण आरंभ करता है
+RoundedRectangle क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -57,6 +57,6 @@ RoundedRectangle क्लास का नया उदाहरण आरं�
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [BPlusTreeOptions()](#BPlusTreeOptions__1) | BPlusTreeOptions क्लास की नई इंस्टेंस को प्रारंभ करता है। |
+| [BPlusTreeOptions()](#BPlusTreeOptions__1) | BPlusTreeOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| cache_size | इंट | r/w |  |
-| dirty_nodes_capacity | इंट | r/w |  |
-| max_values_per_node | इंट | r/w |  |
+| cache_size | int | r/w |  |
+| dirty_nodes_capacity | int | r/w |  |
+| max_values_per_node | int | r/w |  |
 
 
 ### Constructor: BPlusTreeOptions() {#BPlusTreeOptions__1}
@@ -32,5 +32,5 @@ url: /hi/python-net/aspose.gis.indexing.bplustree/bplustreeoptions/
  BPlusTreeOptions() 
 ```
 
-BPlusTreeOptions क्लास की नई इंस्टेंस को प्रारंभ करता है।
+BPlusTreeOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 

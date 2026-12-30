@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | TrackingXmlReader क्लास का नया उदाहरण आरंभ करता है |
+| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | TrackingXmlReader क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| file_offset | लॉन्ग | r |  |
-| line_number | इंट | r |  |
-| line_position | इंट | r |  |
+| file_offset | long | r |  |
+| line_number | int | r |  |
+| line_position | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [has_line_info()](#has_line_info__1) |    |
 
@@ -36,13 +36,13 @@ url: /hi/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
  TrackingXmlReader(stream, dispose_stream) 
 ```
 
-TrackingXmlReader क्लास का नया उदाहरण आरंभ करता है
+TrackingXmlReader क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| स्ट्रीम | _io.BufferedRandom |  |
+| stream | _io.BufferedRandom |  |
 | dispose_stream | bool |  |
 
 ### Method: has_line_info() {#has_line_info__1}

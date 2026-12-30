@@ -1,11 +1,11 @@
 ---
-title: "CapStyle एनेमरेशन"
+title: "CapStyle एन्यूमरेशन"
 type: docs
 weight: 410
 url: /hi/python-net/aspose.gis.rendering/capstyle/
 ---
 
-निर्दिष्ट करता है कि लाइनों के अंत में कैसे रेंडर किया जाता है।
+निर्देश देता है कि लाइनों के अंत में कैसे रेंडर किया जाता है।
 
 **Module:** [aspose.gis.rendering](/psd/python-net/aspose.gis.rendering/)
 
@@ -16,6 +16,6 @@ url: /hi/python-net/aspose.gis.rendering/capstyle/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| BUTT | तीखा वर्गीय किनारा। |
+| BUTT | तीखा वर्गाकार किनारा। |
 | ROUND | गोल किनारा। |
-| SQUARE | थोड़ा लम्बा वर्गीय किनारा। |
+| SQUARE | थोड़ा लंबा वर्ग किनारा। |

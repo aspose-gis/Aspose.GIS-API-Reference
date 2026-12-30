@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapLayersGenerator()](#MapLayersGenerator__1) | MapLayersGenerator क्लास का नया इंस्टेंस आरंभ करता है |
+| [MapLayersGenerator()](#MapLayersGenerator__1) | MapLayersGenerator class की नई इंस्टेंस को प्रारंभ करता है |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [get_list_of_layers(options)](#get_list_of_layers_options_1) | परतों की सूची प्राप्त करें: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| [get_list_of_layers(options)](#get_list_of_layers_options_1) | लेयर्स की सूची प्राप्त करें: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
 | [produce_map(options)](#produce_map_options_2) | मानचित्र उत्पन्न करें। |
 
 
@@ -31,7 +31,7 @@ url: /hi/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
  MapLayersGenerator() 
 ```
 
-MapLayersGenerator क्लास का नया इंस्टेंस आरंभ करता है
+MapLayersGenerator class की नई इंस्टेंस को प्रारंभ करता है
 
 ### Method: get_list_of_layers(options)  [static] {#get_list_of_layers_options_1}
 
@@ -40,19 +40,19 @@ MapLayersGenerator क्लास का नया इंस्टेंस आ
  get_list_of_layers(options) 
 ```
 
-परतों की सूची प्राप्त करें: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
+लेयर्स की सूची प्राप्त करें: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer.
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| options | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | मानचित्र जनरेटर विकल्प। |
+| options | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | मैप जेनरेटर विकल्प। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| System.Collections.Generic.List<VectorLayer> | उत्पन्न ज्यामिति वाली परतों की सूची। |
+| System.Collections.Generic.List<VectorLayer> | जनरेटेड ज्योमेट्री वाली लेयर्स की सूची। |
 
 
 ### Method: produce_map(options)  [static] {#produce_map_options_2}
@@ -68,7 +68,7 @@ MapLayersGenerator क्लास का नया इंस्टेंस आ
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| options | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | मानचित्र जनरेटर विकल्प। |
+| options | [MapGeneratorOptions](/psd/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions) | मैप जेनरेटर विकल्प। |
 
 **Returns**
 

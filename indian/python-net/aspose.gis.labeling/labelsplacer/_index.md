@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.labeling/labelsplacer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | LabelsPlacer क्लास का नया उदाहरण आरंभ करता है |
-| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | LabelsPlacer क्लास का नया उदाहरण आरंभ करता है |
+| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | LabelsPlacer क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | LabelsPlacer क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | add_label_to_place(label) |  |
 | add_label_to_place(text, style, positions) |  |
@@ -33,7 +33,7 @@ url: /hi/python-net/aspose.gis.labeling/labelsplacer/
  LabelsPlacer(bounding_rectangle) 
 ```
 
-LabelsPlacer क्लास का नया उदाहरण आरंभ करता है
+LabelsPlacer क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
@@ -48,7 +48,7 @@ LabelsPlacer क्लास का नया उदाहरण आरंभ �
  LabelsPlacer(x_min, y_min, x_max, y_max) 
 ```
 
-LabelsPlacer क्लास का नया उदाहरण आरंभ करता है
+LabelsPlacer क्लास का एक नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 

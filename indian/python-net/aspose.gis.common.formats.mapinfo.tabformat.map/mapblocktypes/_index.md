@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapblocktype
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| COORDINATES [स्थैतिक] | short | r |  |
-| GARBAGE [स्थैतिक] | short | r |  |
-| HEADER [स्थैतिक] | short | r |  |
-| OBJECTS [स्थैतिक] | short | r |  |
-| RAW_BIN [स्थैतिक] | short | r |  |
-| SPATIAL_INDEX [स्थैतिक] | short | r |  |
-| उपकरण [static] | short | r |  |
+| COORDINATES [static] | short | r |  |
+| GARBAGE [static] | short | r |  |
+| HEADER [static] | short | r |  |
+| OBJECTS [static] | short | r |  |
+| RAW_BIN [static] | short | r |  |
+| SPATIAL_INDEX [static] | short | r |  |
+| TOOL [static] | short | r |  |
 
 

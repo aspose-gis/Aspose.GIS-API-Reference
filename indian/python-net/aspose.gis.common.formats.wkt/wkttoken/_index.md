@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wkttoken/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [WktToken()](#WktToken__1) | WktToken क्लास का एक नया उदाहरण प्रारंभ करता है |
-| [WktToken(type, text, position)](#WktToken_type_text_position_2) | WktToken क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [WktToken()](#WktToken__1) | WktToken क्लास का एक नया उदाहरण आरंभ करता है |
+| [WktToken(type, text, position)](#WktToken_type_text_position_2) | WktToken क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| स्थिति | इंट | r |  |
-| text | string | r |  |
+| स्थिति | int | r |  |
+| text | स्ट्रिंग | r |  |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [is_keyword_with_text(text)](#is_keyword_with_text_text_1) |    |
 
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wkttoken/
  WktToken() 
 ```
 
-WktToken क्लास का एक नया उदाहरण प्रारंभ करता है
+WktToken क्लास का एक नया उदाहरण आरंभ करता है
 
 ### Constructor: WktToken(type, text, position) {#WktToken_type_text_position_2}
 
@@ -46,15 +46,15 @@ WktToken क्लास का एक नया उदाहरण प्रा
  WktToken(type, text, position) 
 ```
 
-WktToken क्लास का एक नया उदाहरण प्रारंभ करता है
+WktToken क्लास का एक नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) |  |
-| text | string |  |
-| स्थिति | इंट |  |
+| text | स्ट्रिंग |  |
+| स्थिति | int |  |
 
 ### Method: is_keyword_with_text(text) {#is_keyword_with_text_text_1}
 
@@ -69,7 +69,7 @@ WktToken क्लास का एक नया उदाहरण प्रा
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 

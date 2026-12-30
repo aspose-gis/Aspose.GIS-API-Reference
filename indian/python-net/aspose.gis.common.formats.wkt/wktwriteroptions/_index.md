@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [WktWriterOptions()](#WktWriterOptions__1) | WktWriterOptions क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [WktWriterOptions()](#WktWriterOptions__1) | WktWriterOptions क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | dispose_writer | bool | r/w |  |
 | force_uppercase_keywords | bool | r/w |  |
@@ -32,5 +32,5 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktwriteroptions/
  WktWriterOptions() 
 ```
 
-WktWriterOptions क्लास का एक नया उदाहरण प्रारंभ करता है
+WktWriterOptions क्लास का एक नया उदाहरण आरंभ करता है
 

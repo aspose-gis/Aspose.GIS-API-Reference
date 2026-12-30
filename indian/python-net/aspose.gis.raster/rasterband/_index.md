@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.raster/rasterband/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RasterBand(data_type)](#RasterBand_data_type_1) | एक instance बनाएं [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) का। |
+| [RasterBand(data_type)](#RasterBand_data_type_1) | एक उदाहरण बनाएं [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/). |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | r | प्रत्येक सेल में संग्रहीत मानों का प्रकार प्राप्त करता है। |
 
@@ -32,11 +32,11 @@ url: /hi/python-net/aspose.gis.raster/rasterband/
  RasterBand(data_type) 
 ```
 
-एक instance बनाएं [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/) का।
+एक उदाहरण बनाएं [RasterBand](/psd/python-net/aspose.gis.raster/rasterband/).
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | प्रत्येक पिक्सेल या सेल में संग्रहीत मानों के प्रकार और आकार को निर्दिष्ट करता है। |
+| data_type | [BandTypes](/psd/python-net/aspose.gis.raster/bandtypes) | प्रत्येक पिक्सेल या सेल में संग्रहीत मानों का प्रकार और आकार निर्दिष्ट करता है। |
 

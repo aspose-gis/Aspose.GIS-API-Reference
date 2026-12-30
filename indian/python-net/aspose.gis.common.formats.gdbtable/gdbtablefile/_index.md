@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| गिनती | इंट | r |  |
+| गणना | int | r |  |
 | फ़ील्ड्स | System.Collections.Generic.IReadOnlyList<GdbFieldDescription> | r |  |
 | gdb_table_version | [GdbTableVersion](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableversion) | r |    |
 | is_dirty | bool | r |  |
-| next_row_id | इंट | r |  |
+| next_row_id | int | r |  |
 | object_id_field | [GdbFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription) | r |    |
 | shape_field | [GdbShapeFieldDescription](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription) | r |    |
 | shape_type | [GdbTableShapeType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbtableshapetype) | r/w |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | add_field(field) |  |
 | [add_row(row)](#add_row_row_1) |    |
@@ -63,7 +63,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: create(path)  [static] {#create_path_2}
@@ -79,7 +79,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 
@@ -139,7 +139,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 
 **Returns**
 
@@ -161,8 +161,8 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| त्रुटि | String |  |
+| नाम | स्ट्रिंग |  |
+| त्रुटि | स्ट्रिंग |  |
 
 **Returns**
 
@@ -184,8 +184,8 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| त्रुटि | String |  |
+| नाम | स्ट्रिंग |  |
+| त्रुटि | स्ट्रिंग |  |
 
 **Returns**
 
@@ -207,7 +207,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 
@@ -251,7 +251,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| row_id | इंट |  |
+| row_id | int |  |
 
 **Returns**
 
@@ -273,7 +273,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtablefile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| row_index | इंट |  |
+| row_index | int |  |
 
 **Returns**
 

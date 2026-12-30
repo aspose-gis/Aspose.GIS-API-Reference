@@ -14,21 +14,21 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MifToken()](#MifToken__1) | MifToken क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [MifToken()](#MifToken__1) | MifToken क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | close [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
 | comma [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
 | eof [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
 | newline [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
 | open [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
-| text | string | r |  |
+| text | स्ट्रिंग | r |  |
 | token_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [is_keyword(keyword)](#is_keyword_keyword_1) |    |
 | [keyword(text)](#keyword_text_2) |    |
@@ -43,7 +43,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifToken() 
 ```
 
-MifToken क्लास का एक नया उदाहरण प्रारंभ करता है
+MifToken क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 ### Method: is_keyword(keyword) {#is_keyword_keyword_1}
 
@@ -58,7 +58,7 @@ MifToken क्लास का एक नया उदाहरण प्रा
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| कीवर्ड | string |  |
+| कीवर्ड | स्ट्रिंग |  |
 
 **Returns**
 
@@ -80,7 +80,7 @@ MifToken क्लास का एक नया उदाहरण प्रा
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 
@@ -102,7 +102,7 @@ MifToken क्लास का एक नया उदाहरण प्रा
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 
@@ -124,7 +124,7 @@ MifToken क्लास का एक नया उदाहरण प्रा
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 

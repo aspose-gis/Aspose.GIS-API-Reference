@@ -14,12 +14,12 @@ url: /hi/python-net/aspose.gis.common.io/binarydatawriter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | base_stream | _io.BufferedRandom | r |  |
 | is_little_endian | bool | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [big_endian(output, leave_open)](#big_endian_output_leave_open_1) |    |
 | [little_endian(output, leave_open)](#little_endian_output_leave_open_2) |    |
@@ -49,7 +49,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatawriter/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| आउटपुट | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**
@@ -72,7 +72,7 @@ url: /hi/python-net/aspose.gis.common.io/binarydatawriter/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| output | _io.BufferedRandom |  |
+| आउटपुट | _io.BufferedRandom |  |
 | leave_open | bool |  |
 
 **Returns**

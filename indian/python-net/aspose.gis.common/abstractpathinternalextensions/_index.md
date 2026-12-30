@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.common/abstractpathinternalextensions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create_or_open(path, created)](#create_or_open_path_created_1) |    |
 

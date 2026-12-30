@@ -14,10 +14,10 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GdbTableException()](#GdbTableException__1) | GdbTableException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
-| [GdbTableException(message)](#GdbTableException_message_2) | GdbTableException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [GdbTableException()](#GdbTableException__1) | GdbTableException क्लास का नया उदाहरण प्रारंभ करता है |
+| [GdbTableException(message)](#GdbTableException_message_2) | GdbTableException क्लास का नया उदाहरण प्रारंभ करता है |
 
 
 ### Constructor: GdbTableException() {#GdbTableException__1}
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableexception/
  GdbTableException() 
 ```
 
-GdbTableException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
+GdbTableException क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Constructor: GdbTableException(message) {#GdbTableException_message_2}
 
@@ -36,11 +36,11 @@ GdbTableException क्लास की नई इंस्टेंस को 
  GdbTableException(message) 
 ```
 
-GdbTableException क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
+GdbTableException क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| संदेश | string |  |
+| संदेश | स्ट्रिंग |  |
 

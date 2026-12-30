@@ -16,15 +16,15 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [KmlLineStyle()](#KmlLineStyle__1) | KmlLineStyle क्लास का नया उदाहरण आरंभ करता है। |
+| [KmlLineStyle()](#KmlLineStyle__1) | KmlLineStyle क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | रंग | System.Drawing.Color | r/w | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | ग्राफिक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal. |
-| width | double | r/w | रेखा की चौड़ाई, पिक्सेल में। डिफ़ॉल्ट मान '1' है। |
+| width | double | r/w | लाइन की चौड़ाई, पिक्सेल में। डिफ़ॉल्ट मान '1' है। |
 
 
 ### Constructor: KmlLineStyle() {#KmlLineStyle__1}
@@ -34,5 +34,5 @@ url: /hi/python-net/aspose.gis.formats.kml.styles/kmllinestyle/
  KmlLineStyle() 
 ```
 
-KmlLineStyle क्लास का नया उदाहरण आरंभ करता है।
+KmlLineStyle क्लास का नया उदाहरण आरंभ करता है
 

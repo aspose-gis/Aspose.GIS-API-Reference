@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.indexing.rtree/rtree/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | is_new | bool | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | insert(data_extent, data_id) |  |
 | [nearest_candidate_to(point)](#nearest_candidate_to_point_1) |    |
@@ -64,7 +64,7 @@ url: /hi/python-net/aspose.gis.indexing.rtree/rtree/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| filename | string |  |
+| filename | स्ट्रिंग |  |
 | options | [RTreeOptions](/psd/python-net/aspose.gis.indexing.rtree/rtreeoptions) |  |
 
 **Returns**
@@ -88,7 +88,7 @@ url: /hi/python-net/aspose.gis.indexing.rtree/rtree/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal/) |  |
-| max_values_per_node | इंट |  |
+| max_values_per_node | int |  |
 
 **Returns**
 
@@ -133,7 +133,7 @@ url: /hi/python-net/aspose.gis.indexing.rtree/rtree/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| max_values_per_node | इंट |  |
+| max_values_per_node | int |  |
 
 **Returns**
 

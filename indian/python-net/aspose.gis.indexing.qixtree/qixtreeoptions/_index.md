@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [QixTreeOptions()](#QixTreeOptions__1) | QixTreeOptions क्लास का नया उदाहरण प्रारंभ करता है |
+| [QixTreeOptions()](#QixTreeOptions__1) | QixTreeOptions क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| cache_size | इंट | r/w |  |
+| cache_size | int | r/w |  |
 
 
 ### Constructor: QixTreeOptions() {#QixTreeOptions__1}
@@ -30,5 +30,5 @@ url: /hi/python-net/aspose.gis.indexing.qixtree/qixtreeoptions/
  QixTreeOptions() 
 ```
 
-QixTreeOptions क्लास का नया उदाहरण प्रारंभ करता है
+QixTreeOptions क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है
 

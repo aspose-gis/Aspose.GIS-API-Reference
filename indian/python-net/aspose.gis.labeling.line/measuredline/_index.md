@@ -14,20 +14,20 @@ url: /hi/python-net/aspose.gis.labeling.line/measuredline/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [MeasuredLine(line)](#MeasuredLine_line_1) | MeasuredLine क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | distance_to_segment | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | is_closed | bool | r |  |
-| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
+| लाइन | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> | r |  |
 | middle_of_line | double | r |  |
 | segment_lengths | System.Collections.Generic.IReadOnlyList<double> | r |  |
 | total_line_length | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_point_by_distance(distance_along_line)](#get_point_by_distance_distance_along_line_1) |    |
 | [get_segment_index(distance_along_line)](#get_segment_index_distance_along_line_2) |    |
@@ -46,7 +46,7 @@ MeasuredLine क्लास का एक नया इंस्टेंस �
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| line | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
+| लाइन | System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate> |  |
 
 ### Method: get_point_by_distance(distance_along_line) {#get_point_by_distance_distance_along_line_1}
 
@@ -89,6 +89,6 @@ MeasuredLine क्लास का एक नया इंस्टेंस �
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

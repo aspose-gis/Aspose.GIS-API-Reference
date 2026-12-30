@@ -16,26 +16,26 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/simplefill/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [SimpleFill()](#SimpleFill__1) | नया इंस्टेंस बनाता है। |
-| [SimpleFill(other)](#SimpleFill_other_2) | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) क्लास का नया उदाहरण प्रारंभ करता है। |
+| [SimpleFill(other)](#SimpleFill_other_2) | नए [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | fill_color | System.Drawing.Color | r/w | भरण के लिए रंग और पारदर्शिता निर्दिष्ट करता है। |
 | fill_style | [FillStyle](/psd/python-net/aspose.gis.rendering/fillstyle) | r/w | भरण शैली निर्दिष्ट करता है। |
 | horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | एक बिंदु स्थान से रेंडर किए गए आकार तक क्षैतिज ऑफसेट निर्दिष्ट करता है। |
-| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को छोड़ देता है जिस पर यह लागू किया गया है। |
+| null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | यह [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) कुछ नहीं बनाता और प्रभावी रूप से उस ज्योमेट्री की रेंडरिंग को स्किप करता है जिस पर यह लागू किया गया है। |
 | stroke_color | System.Drawing.Color | r/w | रेखा को दिया गया रंग और पारदर्शिता निर्दिष्ट करता है। |
 | stroke_dash_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | रेखा की शुरुआत से डैश पैटर्न की शुरुआत तक की दूरी निर्दिष्ट करता है। |
-| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | एक दूरीयों की सरणी निर्दिष्ट करता है जो वैकल्पिक डैश और स्पेस की लंबाइयों को निर्दिष्ट करती है<br/>            डैश वाली रेखाओं में। |
-| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | निर्धारित करता है कि रेखाएँ रेखा खंडों के प्रतिच्छेदन पर कैसे रेंडर की जाती हैं। |
-| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | निर्दिष्ट करता है कि प्रतीक रेखाएँ कैसे खींची जानी चाहिए। |
+| stroke_dash_pattern | System.Collections.Generic.IEnumerable<Measurement> | r/w | एक एरे ऑफ़ दूरी निर्दिष्ट करता है जो वैकल्पिक डैश और स्पेस की लंबाई को निर्धारित करता है<br/>            डैश्ड लाइनों में। |
+| stroke_line_join | [LineJoin](/psd/python-net/aspose.gis.rendering/linejoin) | r/w | निर्धारित करता है कि रेखा खंडों के छेद पर रेखाएँ कैसे रेंडर की जाती हैं। |
+| stroke_style | [StrokeStyle](/psd/python-net/aspose.gis.rendering/strokestyle) | r/w | सिंबल रेखाओं को कैसे खींचा जाना चाहिए, यह निर्दिष्ट करता है। |
 | stroke_width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | रेखा की चौड़ाई निर्दिष्ट करता है। |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बहुभुज स्थान से रेंडर की गई आकृति तक का लंबवत ऑफसेट निर्दिष्ट करता है। |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | एक बहुभुज स्थान से रेंडर किए गए आकार तक ऊर्ध्वाधर ऑफसेट निर्दिष्ट करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clone()](#clone__1) | इस उदाहरण की प्रतिलिपि बनाता है। |
 
@@ -56,13 +56,13 @@ url: /hi/python-net/aspose.gis.rendering.symbolizers/simplefill/
  SimpleFill(other) 
 ```
 
-[SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) क्लास का नया उदाहरण प्रारंभ करता है।
+नए [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill) | अन्य [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) जिससे डेटा कॉपी किया जाता है। |
+| other | [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill) | डेटा कॉपी करने के लिए अन्य [SimpleFill](/psd/python-net/aspose.gis.rendering.symbolizers/simplefill/) |
 
 ### Method: clone() {#clone__1}
 

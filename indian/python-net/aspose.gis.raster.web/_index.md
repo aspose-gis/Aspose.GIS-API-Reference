@@ -12,4 +12,4 @@ url: /hi/python-net/aspose.gis.raster.web/
 | **क्लास** | **विवरण** |
 | :- | :- |
 | [WebTile](/psd/python-net/aspose.gis.raster.web/webtile/) | एब्स्ट्रैक्ट वेब टाइल मॉडल। |
-| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | वेब टाइल्स तक पहुंच प्रदान करता है। |
+| [WebTiles](/psd/python-net/aspose.gis.raster.web/webtiles/) | वेब टाइल्स तक पहुँच प्रदान करता है। |

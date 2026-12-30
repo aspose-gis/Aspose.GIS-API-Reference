@@ -16,16 +16,16 @@ url: /hi/python-net/aspose.gis.spatialreferencing/localdatum/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | नया उदाहरण बनाएं। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| datum_type | इंट | r | एक पूर्णांक संख्या, जो उपयोग किए गए मापन विधि को दर्शाती है। |
-| epsg_code | इंट | r | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - तो उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| डेटम_प्रकार | int | r | एक पूर्णांक संख्या, जो उपयोग की गई मापन विधि को दर्शाती है। |
+| epsg_code | int | r | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | इस पहचाने जाने योग्य वस्तु का पहचानकर्ता। |
-| नाम | string | r | इस वस्तु का नाम। |
+| नाम | स्ट्रिंग | r | इस वस्तु का नाम। |
 
 
 ### Constructor: LocalDatum(name, datum_type, identifier) {#LocalDatum_name_datum_type_identifier_1}
@@ -41,7 +41,7 @@ url: /hi/python-net/aspose.gis.spatialreferencing/localdatum/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | डेटम का नाम। |
-| datum_type | इंट | पूर्णांक संख्या, जो डेटम के प्रकार को दर्शाती है। |
+| नाम | स्ट्रिंग | डेटम का नाम। |
+| डेटम_प्रकार | int | पूर्णांक संख्या, जो डेटम के प्रकार को दर्शाती है। |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | डेटम का पहचानकर्ता। |
 

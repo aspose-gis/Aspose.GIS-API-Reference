@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | coordinate_system | [CoordinateSystem](/psd/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem) | r |    |
 | फ़ील्ड्स | System.Collections.Generic.IReadOnlyList<Column> | r |  |
-| table_encoding | System.Text.Encoding | r |  |
-| table_type | string | r |  |
+| टेबल_एन्कोडिंग | System.Text.Encoding | r |  |
+| टेबल_टाइप | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [read(tab_file_path)](#read_tab_file_path_1) |    |
 | [read(tab_path)](#read_tab_path_2) |    |
@@ -40,7 +40,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat/tabfiledata/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| tab_file_path | string |  |
+| टैब_फ़ाइल_पाथ | स्ट्रिंग |  |
 
 **Returns**
 

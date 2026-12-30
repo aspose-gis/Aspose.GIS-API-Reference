@@ -14,20 +14,20 @@ url: /hi/python-net/aspose.gis.painting/paintengineoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PaintEngineOptions()](#PaintEngineOptions__1) | PaintEngineOptions क्लास का एक नया उदाहरण आरंभ करता है |
+| [PaintEngineOptions()](#PaintEngineOptions__1) | PaintEngineOptions क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w |  |
-| ऊँचाई | इंट | r/w |  |
-| रिज़ॉल्यूशन | इंट | r/w |  |
-| width | इंट | r/w |  |
+| ऊँचाई | int | r/w |  |
+| रिज़ॉल्यूशन | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [clone()](#clone__1) | वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है। |
+| [clone()](#clone__1) | वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है। |
 
 
 ### Constructor: PaintEngineOptions() {#PaintEngineOptions__1}
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.painting/paintengineoptions/
  PaintEngineOptions() 
 ```
 
-PaintEngineOptions क्लास का एक नया उदाहरण आरंभ करता है
+PaintEngineOptions क्लास का एक नया उदाहरण प्रारंभ करता है
 
 ### Method: clone() {#clone__1}
 
@@ -46,7 +46,7 @@ PaintEngineOptions क्लास का एक नया उदाहरण �
  clone() 
 ```
 
-वर्तमान इंस्टेंस की एक प्रति बनाकर नया ऑब्जेक्ट बनाता है।
+वर्तमान उदाहरण की एक प्रति के रूप में नया ऑब्जेक्ट बनाता है।
 
 **Returns**
 

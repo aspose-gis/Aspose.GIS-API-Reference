@@ -1,5 +1,5 @@
 ---
-title: "XyzTilesDriver क्लास"
+title: "XyzTilesDriver वर्ग"
 type: docs
 weight: 30
 url: /hi/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver क्लास का नया इंस्टेंस प्रारंभ करता है। |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | XyzTilesDriver वर्ग का एक नया उदाहरण आरंभ करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [open_layer(connection)](#open_layer_connection_1) | टाइल्स सेट को खोलता है। |
 
@@ -32,7 +32,7 @@ url: /hi/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-XyzTilesDriver क्लास का नया इंस्टेंस प्रारंभ करता है।
+XyzTilesDriver वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 
@@ -53,6 +53,6 @@ XyzTilesDriver क्लास का नया इंस्टेंस प्�
 
 | प्रकार | विवरण |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles) | एक उदाहरण [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/). |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles) | एक उदाहरण [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) का। |
 
 

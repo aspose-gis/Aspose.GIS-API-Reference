@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.epsg/verticaldatumentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [VerticalDatumEntry()](#VerticalDatumEntry__1) | VerticalDatumEntry क्लास का नया उदाहरण प्रारंभ करता है |
 | [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | VerticalDatumEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| नाम | string | r |  |
+| नाम | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name)](#create_name_1) |    |
 
@@ -50,7 +50,7 @@ VerticalDatumEntry क्लास का नया उदाहरण प्र
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 
 ### Method: create(name)  [static] {#create_name_1}
 
@@ -65,7 +65,7 @@ VerticalDatumEntry क्लास का नया उदाहरण प्र
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 
 **Returns**
 

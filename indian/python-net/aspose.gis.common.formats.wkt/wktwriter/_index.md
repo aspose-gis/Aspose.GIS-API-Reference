@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktwriter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | options | [WktWriterOptions](/psd/python-net/aspose.gis.common.formats.wkt/wktwriteroptions) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | write_composite_end() |  |
 | write_composite_start(composite_value_name) |  |

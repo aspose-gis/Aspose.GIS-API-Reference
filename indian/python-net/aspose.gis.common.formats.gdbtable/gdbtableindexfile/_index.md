@@ -14,19 +14,19 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| ब्लॉक्स_गणना | इंट | r |  |
-| अंतिम_पंक्ति_आईडी | इंट | r |  |
-| next_row_id | इंट | r |  |
-| ब्लॉक_में_ऑफ़सेट_की_संख्या | इंट | r |  |
+| blocks_count | int | r |  |
+| last_row_id | int | r |  |
+| next_row_id | int | r |  |
+| number_of_offsets_in_block | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [add(offset)](#add_offset_1) |    |
 | [create(path)](#create_path_2) |    |
 | [create(path)](#create_path_3) |    |
-| हटाएँ(row_id) |  |
+| delete(row_id) |  |
 | [get_offset(row_id)](#get_offset_row_id_4) |    |
 | [is_block_present(block_number)](#is_block_present_block_number_5) |    |
 | [open(path)](#open_path_6) |    |
@@ -46,13 +46,13 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| ऑफ़सेट | लॉन्ग |  |
+| ऑफ़सेट | long |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: create(path)  [static] {#create_path_2}
@@ -68,7 +68,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 
@@ -112,13 +112,13 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| row_id | इंट |  |
+| row_id | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| लॉन्ग |  |
+| long |  |
 
 
 ### Method: is_block_present(block_number) {#is_block_present_block_number_5}
@@ -134,7 +134,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| ब्लॉक_संख्या | इंट |  |
+| block_number | int |  |
 
 **Returns**
 
@@ -156,7 +156,7 @@ url: /hi/python-net/aspose.gis.common.formats.gdbtable/gdbtableindexfile/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| path | string |  |
+| पथ | स्ट्रिंग |  |
 
 **Returns**
 

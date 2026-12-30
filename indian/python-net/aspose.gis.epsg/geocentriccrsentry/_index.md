@@ -14,17 +14,17 @@ url: /hi/python-net/aspose.gis.epsg/geocentriccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | GeocentricCrsEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| datum_code | इंट | r |  |
-| नाम | string | r |  |
-| unit_code | इंट | r |  |
+| datum_code | int | r |  |
+| नाम | स्ट्रिंग | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, unit_code, datum_code)](#create_name_unit_code_datum_code_1) |    |
 
@@ -51,9 +51,9 @@ GeocentricCrsEntry क्लास का नया उदाहरण प्र
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| unit_code | इंट |  |
-| datum_code | इंट |  |
+| नाम | स्ट्रिंग |  |
+| unit_code | int |  |
+| datum_code | int |  |
 
 **Returns**
 

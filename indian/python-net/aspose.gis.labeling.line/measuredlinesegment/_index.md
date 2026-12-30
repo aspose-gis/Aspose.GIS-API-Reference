@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.labeling.line/measuredlinesegment/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [MeasuredLineSegment(measured_line, start_index, end_index)](#MeasuredLineSegment_measured_line_start_index_end_index_1) | MeasuredLineSegment क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | along_line_center | double | r |  |
 | along_line_end | double | r |  |
@@ -41,6 +41,6 @@ MeasuredLineSegment क्लास का एक नया इंस्टे�
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | measured_line | [MeasuredLine](/psd/python-net/aspose.gis.labeling.line/measuredline) |  |
-| start_index | इंट |  |
-| end_index | इंट |  |
+| start_index | int |  |
+| end_index | int |  |
 

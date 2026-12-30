@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common/ellipse/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | Ellipse क्लास का नया उदाहरण प्रारंभ करता है |
+| [Ellipse(center, x_radius, y_radius, rotation)](#Ellipse_center_x_radius_y_radius_rotation_1) | Ellipse क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | रोटेशन | double | r |  |
 | x_radius | double | r |  |
 | y_radius | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_angle(coordinate)](#get_angle_coordinate_1) |    |
 | [get_arc(start, end, clockwise)](#get_arc_start_end_clockwise_2) |    |
@@ -40,7 +40,7 @@ url: /hi/python-net/aspose.gis.common/ellipse/
  Ellipse(center, x_radius, y_radius, rotation) 
 ```
 
-Ellipse क्लास का नया उदाहरण प्रारंभ करता है
+Ellipse क्लास का नया उदाहरण आरंभ करता है
 
 **Parameters:**
 

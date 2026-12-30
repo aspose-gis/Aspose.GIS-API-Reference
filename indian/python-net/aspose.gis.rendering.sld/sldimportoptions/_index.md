@@ -14,13 +14,13 @@ url: /hi/python-net/aspose.gis.rendering.sld/sldimportoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SldImportOptions()](#SldImportOptions__1) | SldImportOptions क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [SldImportOptions()](#SldImportOptions__1) | SldImportOptions क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | निर्धारित करता है कि क्या Aspose.GIS को इंटरनेट से स्रोत लोड करने की अनुमति है।<br/>            यदि इसे <see langword="false" /> पर सेट किया जाता है, तो उन स्कीमा को लोड नहीं किया जाएगा जिनके पूर्ण URI 'file://' से शुरू नहीं होते।<br/>            डिफ़ॉल्ट है <see langword="false" />। |
+| load_internet_resources | bool | r/w | निर्धारित करता है कि क्या Aspose.GIS को इंटरनेट से स्रोत लोड करने की अनुमति है।<br/>            यदि इसे <see langword="false" /> पर सेट किया जाता है, तो उन स्कीमा को लोड नहीं किया जाएगा जिनके पूर्ण URI 'file://' से शुरू नहीं होते हैं।<br/>            डिफ़ॉल्ट <see langword="false" /> है। |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}
@@ -30,5 +30,5 @@ url: /hi/python-net/aspose.gis.rendering.sld/sldimportoptions/
  SldImportOptions() 
 ```
 
-SldImportOptions क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
+SldImportOptions क्लास का एक नया उदाहरण प्रारंभ करता है
 

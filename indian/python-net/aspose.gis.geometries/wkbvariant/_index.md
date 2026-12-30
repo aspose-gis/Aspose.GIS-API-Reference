@@ -5,7 +5,7 @@ weight: 350
 url: /hi/python-net/aspose.gis.geometries/wkbvariant/
 ---
 
-वेल-नॉन् बाइनरी का संस्करण
+Well-Known Binary का संस्करण
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 
@@ -16,6 +16,6 @@ url: /hi/python-net/aspose.gis.geometries/wkbvariant/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| EXTENDED_POST_GIS | PostGIS द्वारा डिज़ाइन किया गया विस्तारित Well-Known Binary वैरिएंट जो Spatial Reference System पहचानकर्ता (EPSG कोड) को निर्यात करता है। |
+| EXTENDED_POST_GIS | Extended Well-Known Binary वैरिएंट PostGIS द्वारा डिज़ाइन किया गया है जो Spatial Reference System पहचानकर्ता (EPSG कोड) निर्यात करता है। |
 | ISO | Well-Known Binary ISO मानक "SQL Multimedia and application packages - Part 3: Spatial" के अनुरूप है और<br/>            Simple Feature Access विनिर्देश, संस्करण 1.2। |
-| SIMPLE_FEATURE_ACCESS_OUTDATED | Simple Feature Access विनिर्देश, संस्करण 1.1 के अनुरूप Well-Known Binary। |
+| SIMPLE_FEATURE_ACCESS_OUTDATED | Simple Feature Access विनिर्देशन के अनुरूप Well-Known Binary, संस्करण 1.1. |

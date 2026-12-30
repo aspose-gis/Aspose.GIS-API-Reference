@@ -16,18 +16,18 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Point()](#Point__1) | Point क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [Point()](#Point__1) | Point क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r/w |    |
 | graphical_object_type | [GraphicalObjectType](/psd/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype) | r |    |
 | प्रतीक | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol> | r/w |  |
 | symbol_id | byte | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/
  Point() 
 ```
 
-Point क्लास का एक नया उदाहरण प्रारंभ करता है
+Point क्लास का एक नया उदाहरण आरंभ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -54,6 +54,6 @@ Point क्लास का एक नया उदाहरण प्रार
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

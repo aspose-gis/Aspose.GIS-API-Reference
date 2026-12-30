@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapRasterOptions()](#MapRasterOptions__1) | MapRasterOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
+| [MapRasterOptions()](#MapRasterOptions__1) | MapRasterOptions class का नया उदाहरण प्रारंभ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | लेयर स्पैशियल रेफ़रेंस के लिए मान निर्दिष्ट करता है। |
-| pixel_per_column | इंट | r/w | पिक्सेल में रास्टर की चौड़ाई। |
-| pixel_per_row | इंट | r/w | पिक्सेल में रास्टर की ऊँचाई। |
+| pixel_per_column | int | r/w | रास्टर की चौड़ाई पिक्सेल में। |
+| pixel_per_row | int | r/w | रास्टर की ऊँचाई पिक्सेल में। |
 | raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | रास्टर लेयर। |
 
 
@@ -33,5 +33,5 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
  MapRasterOptions() 
 ```
 
-MapRasterOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
+MapRasterOptions class का नया उदाहरण प्रारंभ करता है।
 

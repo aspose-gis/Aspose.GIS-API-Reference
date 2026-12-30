@@ -14,10 +14,10 @@ url: /hi/python-net/aspose.gis/gisexception/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GisException()](#GisException__1) | एक नया उदाहरण प्रारंभ करता है [GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का। |
-| [GisException(message)](#GisException_message_2) | एक नया उदाहरण प्रारंभ करता है [GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का। |
+| [GisException()](#GisException__1) | [GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+| [GisException(message)](#GisException_message_2) | [GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-एक नया उदाहरण प्रारंभ करता है [GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का।
+[GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,11 +36,11 @@ url: /hi/python-net/aspose.gis/gisexception/
  GisException(message) 
 ```
 
-एक नया उदाहरण प्रारंभ करता है [GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का।
+[GisException](/psd/python-net/aspose.gis/gisexception/) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| संदेश | string | त्रुटि का वर्णन करने वाला संदेश। |
+| संदेश | स्ट्रिंग | त्रुटि का वर्णन करने वाला संदेश। |
 

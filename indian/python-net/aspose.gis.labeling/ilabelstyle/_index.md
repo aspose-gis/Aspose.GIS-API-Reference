@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.labeling/ilabelstyle/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [measure_text(text)](#measure_text_text_1) |    |
 | [measure_text_characters(text)](#measure_text_characters_text_2) |    |
@@ -33,7 +33,7 @@ url: /hi/python-net/aspose.gis.labeling/ilabelstyle/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 
@@ -55,7 +55,7 @@ url: /hi/python-net/aspose.gis.labeling/ilabelstyle/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 
 **Returns**
 

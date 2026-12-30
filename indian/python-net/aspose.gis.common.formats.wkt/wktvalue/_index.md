@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktvalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_hash_code()](#get_hash_code__2) |    |
@@ -38,7 +38,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | स्ट्रिंग |  |
 
 **Returns**
 
@@ -60,7 +60,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: to_string() {#to_string__3}
@@ -76,6 +76,6 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktvalue/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 

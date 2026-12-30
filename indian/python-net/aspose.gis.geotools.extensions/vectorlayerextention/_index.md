@@ -14,9 +14,9 @@ url: /hi/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [add_features(layer, geometries)](#add_features_layer_geometries_1) | जेनेरिक सूची का उपयोग करके फीचर्स जोड़ें। |
+| [add_features(layer, geometries)](#add_features_layer_geometries_1) | जनरिक सूची का उपयोग करके फीचर्स जोड़ें। |
 | [read_geometries(layer)](#read_geometries_layer_2) | लेयर से केवल ज्यामितियों को पढ़ें। |
 
 
@@ -27,7 +27,7 @@ url: /hi/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
  add_features(layer, geometries) 
 ```
 
-जेनेरिक सूची का उपयोग करके फीचर्स जोड़ें।
+जनरिक सूची का उपयोग करके फीचर्स जोड़ें।
 
 **Parameters:**
 
@@ -49,12 +49,12 @@ url: /hi/python-net/aspose.gis.geotools.extensions/vectorlayerextention/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | लेयर को पढ़ने के लिए. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | लेयर को पढ़ने के लिए। |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | फ़ीचर. |
+| System.Collections.Generic.IEnumerable<Aspose.Gis.Geometries.IGeometry> | विशेषताएँ। |
 
 

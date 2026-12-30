@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingadapter/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| string_format [static] | System.Drawing.StringFormat | r |  |
+| string_format [स्थैतिक] | System.Drawing.StringFormat | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [convert_brush(brush)](#convert_brush_brush_1) |    |
 | [convert_coordinate(coordinate)](#convert_coordinate_coordinate_2) |    |
@@ -155,7 +155,7 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingadapter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | फ़ॉन्ट | System.Drawing.Font |  |
-| value_in_design_units | इंट |  |
+| value_in_design_units | int |  |
 
 **Returns**
 
@@ -222,7 +222,7 @@ url: /hi/python-net/aspose.gis.painting/systemdrawingadapter/
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
 | ग्राफ़िक्स | System.Drawing.Graphics |  |
-| text | string |  |
+| text | स्ट्रिंग |  |
 | फ़ॉन्ट | System.Drawing.Font |  |
 
 **Returns**

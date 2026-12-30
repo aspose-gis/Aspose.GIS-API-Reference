@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis.rendering/renderers/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | bmp [static] | [BmpRenderer](/psd/python-net/aspose.gis.rendering.formats.bmp/bmprenderer/) | r | एक रेंडरर जो BMP फ़ॉर्मेट में रेंडर करता है। |
 | jpeg [static] | [JpegRenderer](/psd/python-net/aspose.gis.rendering.formats.jpeg/jpegrenderer/) | r | एक रेंडरर जो JPEG फ़ॉर्मेट में रेंडर करता है। |

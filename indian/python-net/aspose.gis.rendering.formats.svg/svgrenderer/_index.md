@@ -16,10 +16,10 @@ url: /hi/python-net/aspose.gis.rendering.formats.svg/svgrenderer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [render(map, output_path)](#render_map_output_path_1) | नक्शा रेंडर करता है। |
-| [render(map, output_path)](#render_map_output_path_2) | नक्शा रेंडर करता है। |
+| [render(map, output_path)](#render_map_output_path_1) | मानचित्र रेंडर करता है. |
+| [render(map, output_path)](#render_map_output_path_2) | मानचित्र रेंडर करता है. |
 
 
 ### Method: render(map, output_path) {#render_map_output_path_1}
@@ -29,14 +29,14 @@ url: /hi/python-net/aspose.gis.rendering.formats.svg/svgrenderer/
  render(map, output_path) 
 ```
 
-नक्शा रेंडर करता है।
+मानचित्र रेंडर करता है.
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| map | [Map](/psd/python-net/aspose.gis.rendering/map) | रेंडर करने के लिए नक्शा। |
-| output_path | string | आउटपुट फ़ाइल का पथ। |
+| map | [Map](/psd/python-net/aspose.gis.rendering/map) | रेंडर करने के लिए मानचित्र. |
+| output_path | स्ट्रिंग | आउटपुट फ़ाइल का पथ. |
 
 ### Method: render(map, output_path) {#render_map_output_path_2}
 
@@ -45,12 +45,12 @@ url: /hi/python-net/aspose.gis.rendering.formats.svg/svgrenderer/
  render(map, output_path) 
 ```
 
-नक्शा रेंडर करता है।
+मानचित्र रेंडर करता है.
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| map | [Map](/psd/python-net/aspose.gis.rendering/map) | रेंडर करने के लिए नक्शा। |
-| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | आउटपुट फ़ाइल का पथ। |
+| map | [Map](/psd/python-net/aspose.gis.rendering/map) | रेंडर करने के लिए मानचित्र. |
+| output_path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | आउटपुट फ़ाइल का पथ. |
 

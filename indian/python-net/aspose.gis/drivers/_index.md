@@ -14,7 +14,7 @@ url: /hi/python-net/aspose.gis/drivers/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | bmp_w [static] | [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | r | BmpW रास्टर फ़ॉर्मेट के लिए एक ड्राइवर। |
 | csv [static] | [CsvDriver](/psd/python-net/aspose.gis.formats.csv/csvdriver/) | r | CSV फ़ॉर्मेट के लिए एक ड्राइवर। |
@@ -41,7 +41,7 @@ url: /hi/python-net/aspose.gis/drivers/
 | sql_server [static] | [SqlServerDriver](/psd/python-net/aspose.gis.formats.sqlserver/sqlserverdriver/) | r | SQL Server डेटाबेस के लिए एक ड्राइवर। |
 | tiff_w [static] | [TiffWDriver](/psd/python-net/aspose.gis.formats.tiffw/tiffwdriver/) | r | TiffW रास्टर फ़ॉर्मेट के लिए एक ड्राइवर। |
 | topo_json [static] | [TopoJsonDriver](/psd/python-net/aspose.gis.formats.topojson/topojsondriver/) | r | TopoJSON फ़ॉर्मेट के लिए एक ड्राइवर। |
-| world_raster [static] | [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | r | वर्ल्ड फ़ाइल वाले raster.formats के लिए एक ड्राइवर |
-| xyz_tiles [static] | [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | r | OpenStreetMaps, Google Maps आदि जैसी टाइल्ड वेब मैप के लिए एक ड्राइवर। |
+| world_raster [static] | [WorldRasterDriver](/psd/python-net/aspose.gis.formats.worldfile/worldrasterdriver/) | r | वर्ल्ड फ़ाइल के साथ raster.formats के लिए एक ड्राइवर |
+| xyz_tiles [static] | [XyzTilesDriver](/psd/python-net/aspose.gis.formats.xyztile/xyztilesdriver/) | r | OpenStreetMaps, Google Maps आदि जैसे टाइल्ड वेब मैप के लिए एक ड्राइवर। |
 
 

@@ -1,5 +1,5 @@
 ---
-title: "PaintEngineState वर्ग"
+title: "PaintEngineState क्लास"
 type: docs
 weight: 30
 url: /hi/python-net/aspose.gis.painting/paintenginestate/
@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.painting/paintenginestate/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [PaintEngineState()](#PaintEngineState__1) | PaintEngineState वर्ग की नई इंस्टेंस को प्रारंभ करता है |
+| [PaintEngineState()](#PaintEngineState__1) | PaintEngineState क्लास का एक नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | brush | [PainterBrush](/psd/python-net/aspose.gis.painting/painterbrush) | r/w |    |
 | फ़ॉन्ट | System.Drawing.Font | r/w |  |
@@ -30,7 +30,7 @@ url: /hi/python-net/aspose.gis.painting/paintenginestate/
 | pen | [PainterPen](/psd/python-net/aspose.gis.painting/painterpen) | r/w |    |
 | transformation | [MatrixTransformation](/psd/python-net/aspose.gis.common/matrixtransformation/) | r/w |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | rotate(cos, sin) |  |
 | rotate(degrees) |  |
@@ -45,5 +45,5 @@ url: /hi/python-net/aspose.gis.painting/paintenginestate/
  PaintEngineState() 
 ```
 
-PaintEngineState वर्ग की नई इंस्टेंस को प्रारंभ करता है
+PaintEngineState क्लास का एक नया उदाहरण प्रारंभ करता है
 

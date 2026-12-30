@@ -16,9 +16,9 @@ url: /hi/python-net/aspose.gis.rendering.colorizers/nullcolorizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | <c>NullColorizer</c> का एक उदाहरण प्राप्त करता है। |
-| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर यह लागू किया जाता है। |
+| instance [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | एक <c>NullColorizer</c> का इंस्टेंस प्राप्त करता है। |
+| null [static] | [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer) | r | यह [NullColorizer](/psd/python-net/aspose.gis.rendering.colorizers/nullcolorizer/) कुछ नहीं बनाता है और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को छोड़ देता है जिन पर इसे लागू किया जाता है। |
 
 

@@ -14,11 +14,11 @@ url: /hi/python-net/aspose.gis.formats.topojson/topojsontransform/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [TopoJsonTransform(x_translate, y_translate, x_scale, y_scale)](#TopoJsonTransform_x_translate_y_translate_x_scale_y_scale_1) | नया उदाहरण बनाएं [TopoJsonTransform](/psd/python-net/aspose.gis.formats.topojson/topojsontransform/). |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | x_scale | double | r/w | X निर्देशांक पर लागू करने के लिए स्केल। |
 | x_translate | double | r/w | X निर्देशांक पर लागू करने के लिए अनुवाद। |

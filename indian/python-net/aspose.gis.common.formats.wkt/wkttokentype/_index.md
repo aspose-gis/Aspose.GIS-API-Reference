@@ -1,5 +1,5 @@
 ---
-title: "WktTokenType एन्यूमरेशन"
+title: "WktTokenType एनेमरेशन"
 type: docs
 weight: 110
 url: /hi/python-net/aspose.gis.common.formats.wkt/wkttokentype/
@@ -23,7 +23,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wkttokentype/
 | EQUALS |  |
 | अमान्य |  |
 | कीवर्ड |  |
-| NUMBER |  |
+| संख्या |  |
 | खोलें |  |
 | SEMI_COLON |  |
 | STRING |  |

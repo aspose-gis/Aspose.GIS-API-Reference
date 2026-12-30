@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.geotools/generatortilesrenderoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | GeneratorTilesRenderOptions क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [GeneratorTilesRenderOptions()](#GeneratorTilesRenderOptions__1) | GeneratorTilesRenderOptions क्लास का नया इंस्टेंस प्रारंभ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | r/w | पृष्ठभूमि रंग |
-| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | भौगोलिक प्रकार के अनुसार feature geometry पर सही symbolizer लागू करता है |
-| tile_name_template | string | r/w | टाइल नाम टेम्पलेट |
+| background_color | System.Drawing.Color | r/w | बैकग्राउंड रंग |
+| geometry_symbolizer | [MixedGeometrySymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/) | r/w | फ़ीचर ज्योमेट्री के प्रकार के अनुसार सही सिम्बोलाइज़र लागू करता है |
+| tile_name_template | स्ट्रिंग | r/w | टाइल नाम टेम्पलेट |
 | tile_size | double | r/w | टाइल का आकार |
 
 
@@ -33,5 +33,5 @@ url: /hi/python-net/aspose.gis.geotools/generatortilesrenderoptions/
  GeneratorTilesRenderOptions() 
 ```
 
-GeneratorTilesRenderOptions क्लास का एक नया उदाहरण प्रारंभ करता है
+GeneratorTilesRenderOptions क्लास का नया इंस्टेंस प्रारंभ करता है।
 

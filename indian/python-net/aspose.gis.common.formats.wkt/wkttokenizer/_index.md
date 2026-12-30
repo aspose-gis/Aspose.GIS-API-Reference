@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [WktTokenizer(text)](#WktTokenizer_text_1) | WktTokenizer क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [WktTokenizer(text)](#WktTokenizer_text_1) | WktTokenizer क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | current_token | [WktToken](/psd/python-net/aspose.gis.common.formats.wkt/wkttoken) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | extract_next_token() |  |
 
@@ -34,11 +34,11 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wkttokenizer/
  WktTokenizer(text) 
 ```
 
-WktTokenizer क्लास का एक नया उदाहरण प्रारंभ करता है
+WktTokenizer क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| text | string |  |
+| text | स्ट्रिंग |  |
 

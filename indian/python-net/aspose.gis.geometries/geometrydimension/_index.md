@@ -5,7 +5,7 @@ weight: 330
 url: /hi/python-net/aspose.gis.geometries/geometrydimension/
 ---
 
-[Geometry](/psd/python-net/aspose.gis.geometries/geometry/) की टोपोलॉजिकल आयाम।
+[Geometry](/psd/python-net/aspose.gis.geometries/geometry/) का टोपोलॉजिकल आयाम।
 
 **Module:** [aspose.gis.geometries](/psd/python-net/aspose.gis.geometries/)
 

@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapObjectsHeader()](#MapObjectsHeader__1) | MapObjectsHeader क्लास का नया उदाहरण प्रारंभ करता है |
+| [MapObjectsHeader()](#MapObjectsHeader__1) | MapObjectsHeader क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| केंद्र_x | इंट | r/w |  |
-| केंद्र_y | इंट | r/w |  |
-| पहला_निर्देशांक_ब्लॉक | इंट | r/w |  |
+| center_x | int | r/w |  |
+| center_y | int | r/w |  |
+| first_coordinate_block | int | r/w |  |
 | पहचानकर्ता | short | r/w |  |
-| अंतिम_निर्देशांक_ब्लॉक | इंट | r/w |  |
-| उपयोग_की_गई_बाइट्स_की_संख्या | short | r/w |  |
+| last_coordinate_block | int | r/w |  |
+| used_bytes_count | short | r/w |  |
 
 
 ### Constructor: MapObjectsHeader() {#MapObjectsHeader__1}
@@ -35,5 +35,5 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjectshe
  MapObjectsHeader() 
 ```
 
-MapObjectsHeader क्लास का नया उदाहरण प्रारंभ करता है
+MapObjectsHeader क्लास का एक नया उदाहरण आरंभ करता है
 

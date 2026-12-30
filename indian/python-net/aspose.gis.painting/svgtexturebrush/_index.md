@@ -16,15 +16,15 @@ url: /hi/python-net/aspose.gis.painting/svgtexturebrush/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | SvgTextureBrush क्लास का नया उदाहरण आरंभ करता है |
+| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | SvgTextureBrush क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| url_pattern_id | string | r |  |
+| url_pattern_id | स्ट्रिंग | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -36,13 +36,13 @@ url: /hi/python-net/aspose.gis.painting/svgtexturebrush/
  SvgTextureBrush(url_pattern_id) 
 ```
 
-SvgTextureBrush क्लास का नया उदाहरण आरंभ करता है
+SvgTextureBrush क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| url_pattern_id | string |  |
+| url_pattern_id | स्ट्रिंग |  |
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -57,6 +57,6 @@ SvgTextureBrush क्लास का नया उदाहरण आरंभ
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

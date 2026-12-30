@@ -14,21 +14,21 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/mapoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapOptions()](#MapOptions__1) | MapOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
+| [MapOptions()](#MapOptions__1) | MapOptions class का नया उदाहरण प्रारंभ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | r/w | मानचित्र की पृष्ठभूमि रंग। डिफ़ॉल्ट System.Drawing.Color.Transparent है। |
-| height | int | r/w | मानचित्र की दृश्य ऊँचाई। डिफ़ॉल्ट 400 है। जब [MapSizeModes.CUSTOM](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) उपयोग किया जाता है। |
-| layers | [MapLayerOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions) | r/w | Aspose.Gis.GeoTools.LayersMap.MapLayerOptions द्वारा प्रस्तुत वेक्टर लेयर्स के विकल्पों का संग्रह। |
-| rasters | [MapRasterOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions) | r/w | Aspose.Gis.GeoTools.LayersMap.MapRasterOptions द्वारा प्रस्तुत रास्टर लेयर्स के विकल्पों का संग्रह। |
-| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | r/w | उपयोग करने के लिए रेंडरर। डिफ़ॉल्ट Aspose.Gis.Rendering.Renders.Jpeg है। |
-| size_mode | [MapSizeModes](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes) | r/w | आकार मोड। डिफ़ॉल्ट [MapSizeModes.AUTO](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) है। |
-| spatial_reference | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | स्पैशियल रेफ़रेंस। डिफ़ॉल्ट Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.WebMercator है। |
+| background_color | System.Drawing.Color | r/w | मानचित्र की पृष्ठभूमि रंग। डिफ़ॉल्ट रूप से System.Drawing.Color.Transparent। |
+| height | int | r/w | मानचित्र की दृश्य ऊँचाई। डिफ़ॉल्ट 400। उपयोग किया जाता है जब [MapSizeModes.CUSTOM](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/)। |
+| layers | [MapLayerOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maplayeroptions) | r/w | Aspose.Gis.GeoTools.LayersMap.MapLayerOptions द्वारा दर्शाए जाने वाले वेक्टर लेयर्स के विकल्पों का संग्रह। |
+| rasters | [MapRasterOptions[]](/psd/python-net/aspose.gis.geotools.layersmap/maprasteroptions) | r/w | Aspose.Gis.GeoTools.LayersMap.MapRasterOptions द्वारा दर्शाए जाने वाले रास्टर लेयर्स के विकल्पों का संग्रह। |
+| renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | r/w | उपयोग करने के लिए रेंडरर। डिफ़ॉल्ट Aspose.Gis.Rendering.Renders.Jpeg। |
+| size_mode | [MapSizeModes](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes) | r/w | साइज़ मोड। डिफ़ॉल्ट [MapSizeModes.AUTO](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) |
+| spatial_reference | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | स्पैशियल रेफ़रेंस। डिफ़ॉल्ट Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.WebMercator। |
 | tiles | [MapTilesOptions](/psd/python-net/aspose.gis.geotools.layersmap/maptilesoptions) | r/w | टाइल्स विकल्प। |
-| width | int | r/w | मानचित्र की दृश्य चौड़ाई। डिफ़ॉल्ट 400 है। जब [MapSizeModes.CUSTOM](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/) उपयोग किया जाता है। |
+| width | int | r/w | मानचित्र की दृश्य चौड़ाई। डिफ़ॉल्ट 400। उपयोग किया जाता है जब [MapSizeModes.CUSTOM](/psd/python-net/aspose.gis.geotools.layersmap/mapsizemodes/)। |
 
 
 ### Constructor: MapOptions() {#MapOptions__1}
@@ -38,5 +38,5 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/mapoptions/
  MapOptions() 
 ```
 
-MapOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
+MapOptions class का नया उदाहरण प्रारंभ करता है।
 

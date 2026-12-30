@@ -16,13 +16,13 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| गिनती | इंट | r |  |
-| नाम | string | r |  |
+| गणना | int | r |  |
+| नाम | स्ट्रिंग | r |  |
 | parent | [WktCompositeValue](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) | r |    |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(wkt)](#create_wkt_1) |    |
 | [get_composite_value(index)](#get_composite_value_index_2) |    |
@@ -56,7 +56,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| wkt | string |  |
+| wkt | स्ट्रिंग |  |
 
 **Returns**
 
@@ -78,7 +78,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
+| index | int |  |
 
 **Returns**
 
@@ -100,8 +100,8 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
-| expected_name | string |  |
+| index | int |  |
+| expected_name | स्ट्रिंग |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other_names | string |  |
+| other_names | स्ट्रिंग |  |
 
 **Returns**
 
@@ -145,8 +145,8 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| regular_name | string |  |
-| other_name | string |  |
+| regular_name | स्ट्रिंग |  |
+| other_name | स्ट्रिंग |  |
 
 **Returns**
 
@@ -168,13 +168,13 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| value_name | string |  |
+| value_name | स्ट्रिंग |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: get_double(index) {#get_double_index_7}
@@ -190,7 +190,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
+| index | int |  |
 
 **Returns**
 
@@ -212,7 +212,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: get_integer(index) {#get_integer_index_9}
@@ -228,13 +228,13 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
+| index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: get_keyword(index) {#get_keyword_index_10}
@@ -250,13 +250,13 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
+| index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: get_or_default_integer(index, default_value) {#get_or_default_integer_index_default_value_11}
@@ -272,14 +272,14 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
-| default_value | इंट |  |
+| index | int |  |
+| default_value | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 
 ### Method: get_string(index) {#get_string_index_12}
@@ -295,13 +295,13 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
+| index | int |  |
 
 **Returns**
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: to_string() {#to_string__13}
@@ -317,7 +317,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 
 ### Method: try_get_composite_value(index, expected_name, output) {#try_get_composite_value_index_expected_name_output_14}
@@ -333,8 +333,8 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
-| expected_name | string |  |
+| index | int |  |
+| expected_name | स्ट्रिंग |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -357,7 +357,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
+| index | int |  |
 | output | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -380,7 +380,7 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| value_name | string |  |
+| value_name | स्ट्रिंग |  |
 | value | [WktCompositeValue[]](/psd/python-net/aspose.gis.common.formats.wkt/wktcompositevalue) |  |
 
 **Returns**
@@ -403,8 +403,8 @@ url: /hi/python-net/aspose.gis.common.formats.wkt/wktcompositevalue/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| index | इंट |  |
-| output | float[] |  |
+| index | int |  |
+| आउटपुट | float[] |  |
 
 **Returns**
 

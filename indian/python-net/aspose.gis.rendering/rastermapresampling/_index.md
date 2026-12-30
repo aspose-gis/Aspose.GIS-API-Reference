@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.rendering/rastermapresampling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [RasterMapResampling()](#RasterMapResampling__1) | RasterMapResampling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है |
+| [RasterMapResampling()](#RasterMapResampling__1) | RasterMapResampling क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| ऊँचाई | इंट | r/w | मानचित्र पर पिक्सेल और कॉलम में रास्टर ऊँचाई को निर्दिष्ट करता है।<br/>            यदि मान 0 पर सेट किया जाता है, तो ऊँचाई स्वतः गणना की जाती है। डिफ़ॉल्ट मान "0" है। |
-| width | इंट | r/w | मानचित्र पर पिक्सेल और कॉलम में रास्टर चौड़ाई को निर्दिष्ट करता है।<br/>            यदि मान 0 पर सेट किया जाता है, तो चौड़ाई स्वतः गणना की जाती है। डिफ़ॉल्ट मान "0" है। |
+| ऊँचाई | int | r/w | मानचित्र पर पिक्सेल और कॉलम में रास्टर ऊँचाई को निर्दिष्ट करता है।<br/>            यदि मान 0 पर सेट किया जाता है, तो ऊँचाई स्वचालित रूप से गणना की जाती है। डिफ़ॉल्ट मान "0" है। |
+| width | int | r/w | मानचित्र पर पिक्सेल और कॉलम में रास्टर चौड़ाई को निर्दिष्ट करता है।<br/>            यदि मान 0 पर सेट किया जाता है, तो चौड़ाई स्वचालित रूप से गणना की जाती है। डिफ़ॉल्ट मान "0" है। |
 
 
 ### Constructor: RasterMapResampling() {#RasterMapResampling__1}
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.rendering/rastermapresampling/
  RasterMapResampling() 
 ```
 
-RasterMapResampling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है
+RasterMapResampling क्लास का नया उदाहरण प्रारंभ करता है
 

@@ -1,11 +1,11 @@
 ---
-title: "GeneratorPlaces एन्यूमरेशन"
+title: "GeneratorPlaces एनीमरेशन"
 type: docs
 weight: 210
 url: /hi/python-net/aspose.gis.geotools/generatorplaces/
 ---
 
-[GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) द्वारा उपयोग किए गए ऑब्जेक्ट स्थानों का वर्णन करता है।
+ऑब्जेक्ट स्थानों को [GeoGenerator](/psd/python-net/aspose.gis.geotools/geogenerator/) द्वारा उपयोग करके वर्णित करता है।
 
 **Module:** [aspose.gis.geotools](/psd/python-net/aspose.gis.geotools/)
 
@@ -16,5 +16,5 @@ url: /hi/python-net/aspose.gis.geotools/generatorplaces/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| RANDOM | स्थानों को यादृच्छिक रूप से। |
+| RANDOM | रैंडम द्वारा स्थान। |
 | REGULAR | केंद्रों में स्थान |

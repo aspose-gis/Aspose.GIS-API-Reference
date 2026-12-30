@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/column/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Column()](#Column__1) | Column क्लास का एक नया उदाहरण आरंभ करता है |
+| [Column()](#Column__1) | Column क्लास का एक नया इंस्टेंस प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | column_type | [ColumnType](/psd/python-net/aspose.gis.common.formats.mapinfo/columntype) | r/w |    |
-| नाम | string | r/w |  |
-| precision | इंट | r/w |  |
-| width | इंट | r/w |  |
+| नाम | स्ट्रिंग | r/w |  |
+| precision | int | r/w |  |
+| width | int | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_type(type_name)](#get_type_type_name_1) |    |
 
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo/column/
  Column() 
 ```
 
-Column क्लास का एक नया उदाहरण आरंभ करता है
+Column क्लास का एक नया इंस्टेंस प्रारंभ करता है
 
 ### Method: get_type(type_name)  [static] {#get_type_type_name_1}
 
@@ -52,7 +52,7 @@ Column क्लास का एक नया उदाहरण आरंभ �
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| type_name | string |  |
+| type_name | स्ट्रिंग |  |
 
 **Returns**
 

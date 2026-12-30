@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.labeling.line/compoundlabelposition/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | CompoundLabelPosition क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है |
+| [CompoundLabelPosition(parts, cost)](#CompoundLabelPosition_parts_cost_1) | CompoundLabelPosition क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | लागत | double | r |  |
@@ -34,7 +34,7 @@ url: /hi/python-net/aspose.gis.labeling.line/compoundlabelposition/
  CompoundLabelPosition(parts, cost) 
 ```
 
-CompoundLabelPosition क्लास की एक नई इंस्टेंस को इनिशियलाइज़ करता है
+CompoundLabelPosition क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 

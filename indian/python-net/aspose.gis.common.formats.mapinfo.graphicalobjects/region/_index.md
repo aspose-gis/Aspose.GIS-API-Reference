@@ -16,11 +16,11 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Region()](#Region__1) | Region क्लास का नया उदाहरण प्रारंभ करता है |
+| [Region()](#Region__1) | Region क्लास का नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | ब्रश | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Brush> | r/w |  |
 | केंद्र | Nullable<Coordinate> | r/w |  |
@@ -28,7 +28,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
 | पेन | Nullable<Aspose.Gis.Common.Formats.MapInfo.Styling.Pen> | r/w |  |
 | बहुभुज | System.Collections.Generic.List<Polygon> | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [get_hash_code()](#get_hash_code__1) |    |
 
@@ -40,7 +40,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/
  Region() 
 ```
 
-Region क्लास का नया उदाहरण प्रारंभ करता है
+Region क्लास का नया उदाहरण आरंभ करता है
 
 ### Method: get_hash_code() {#get_hash_code__1}
 
@@ -55,6 +55,6 @@ Region क्लास का नया उदाहरण प्रारंभ
 
 | प्रकार | विवरण |
 | :- | :- |
-| इंट |  |
+| int |  |
 
 

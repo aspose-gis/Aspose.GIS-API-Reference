@@ -14,20 +14,20 @@ url: /hi/python-net/aspose.gis.epsg/geographiccrsentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [GeographicCrsEntry()](#GeographicCrsEntry__1) | GeographicCrsEntry क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [GeographicCrsEntry()](#GeographicCrsEntry__1) | GeographicCrsEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| datum_code | इंट | r |  |
-| अप्रचलित | bool | r |  |
-| नाम | string | r |  |
-| त्रि-आयामी | bool | r |  |
-| to_wgs_84_entry_index | इंट | r |  |
-| unit_code | इंट | r |  |
+| datum_code | int | r |  |
+| अवमानित | bool | r |  |
+| नाम | स्ट्रिंग | r |  |
+| three_dimensional | bool | r |  |
+| to_wgs_84_entry_index | int | r |  |
+| unit_code | int | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)](#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1) |    |
 
@@ -39,7 +39,7 @@ url: /hi/python-net/aspose.gis.epsg/geographiccrsentry/
  GeographicCrsEntry() 
 ```
 
-GeographicCrsEntry क्लास का एक नया उदाहरण प्रारंभ करता है
+GeographicCrsEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Method: create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)  [static] {#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1}
 
@@ -54,12 +54,12 @@ GeographicCrsEntry क्लास का एक नया उदाहरण �
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
-| to_wgs_84_entry_index | इंट |  |
-| datum_code | इंट |  |
-| unit_code | इंट |  |
-| त्रि-आयामी | bool |  |
-| अप्रचलित | bool |  |
+| नाम | स्ट्रिंग |  |
+| to_wgs_84_entry_index | int |  |
+| datum_code | int |  |
+| unit_code | int |  |
+| three_dimensional | bool |  |
+| अवमानित | bool |  |
 
 **Returns**
 

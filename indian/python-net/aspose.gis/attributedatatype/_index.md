@@ -1,11 +1,11 @@
 ---
-title: "AttributeDataType एन्यूमरेशन"
+title: "AttributeDataType एनीमरेशन"
 type: docs
 weight: 4420
 url: /hi/python-net/aspose.gis/attributedatatype/
 ---
 
-फ़ीचर गुण का डेटा प्रकार।
+फ़ीचर एट्रिब्यूट का डेटा टाइप।
 
 **Module:** [aspose.gis](/psd/python-net/aspose.gis/)
 
@@ -16,7 +16,7 @@ url: /hi/python-net/aspose.gis/attributedatatype/
 ## **Members**
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
-| BOOLEAN | बूलियन (सही/गलत) मान। |
+| BOOLEAN | Boolean (true/false) मान। |
 | DATE | तारीख मान। |
 | DATE_TIME | तारीख और समय मान। |
 | DOUBLE | डबल-प्रेसिशन वास्तविक संख्या। |
@@ -24,4 +24,4 @@ url: /hi/python-net/aspose.gis/attributedatatype/
 | INTEGER | 32-बिट पूर्णांक। |
 | LONG | 64-बिट पूर्णांक। |
 | STRING | स्ट्रिंग मान। |
-| TIME | समय मान। |
+| समय | समय मान। |

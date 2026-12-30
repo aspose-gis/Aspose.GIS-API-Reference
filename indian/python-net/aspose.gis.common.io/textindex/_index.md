@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.common.io/textindex/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | TextIndex क्लास का एक नया उदाहरण प्रारंभ करता है |
+| [TextIndex(stream, buffer_size)](#TextIndex_stream_buffer_size_1) | TextIndex क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | end_of_stream | bool | r |  |
-| स्थिति | लॉन्ग | r/w |  |
+| स्थिति | long | r/w |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [read_line()](#read_line__1) |    |
 
@@ -35,14 +35,14 @@ url: /hi/python-net/aspose.gis.common.io/textindex/
  TextIndex(stream, buffer_size) 
 ```
 
-TextIndex क्लास का एक नया उदाहरण प्रारंभ करता है
+TextIndex क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| स्ट्रीम | _io.BufferedRandom |  |
-| buffer_size | इंट |  |
+| stream | _io.BufferedRandom |  |
+| buffer_size | int |  |
 
 ### Method: read_line() {#read_line__1}
 
@@ -57,6 +57,6 @@ TextIndex क्लास का एक नया उदाहरण प्र�
 
 | प्रकार | विवरण |
 | :- | :- |
-| string |  |
+| स्ट्रिंग |  |
 
 

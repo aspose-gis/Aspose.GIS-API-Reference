@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.epsg/ellipsoidentry/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [EllipsoidEntry()](#EllipsoidEntry__1) | EllipsoidEntry क्लास का नया उदाहरण आरंभ करता है |
-| [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | EllipsoidEntry क्लास का नया उदाहरण आरंभ करता है |
+| [EllipsoidEntry()](#EllipsoidEntry__1) | EllipsoidEntry क्लास का नया उदाहरण प्रारंभ करता है |
+| [EllipsoidEntry(name, semi_major_axis, inverse_flattening)](#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2) | EllipsoidEntry क्लास का नया उदाहरण प्रारंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | inverse_flattening | double | r |  |
-| नाम | string | r |  |
+| नाम | स्ट्रिंग | r |  |
 | semi_major_axis | double | r |  |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [create(name, semi_major_axis, inverse_flattening)](#create_name_semi_major_axis_inverse_flattening_1) |    |
 
@@ -37,7 +37,7 @@ url: /hi/python-net/aspose.gis.epsg/ellipsoidentry/
  EllipsoidEntry() 
 ```
 
-EllipsoidEntry क्लास का नया उदाहरण आरंभ करता है
+EllipsoidEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 ### Constructor: EllipsoidEntry(name, semi_major_axis, inverse_flattening) {#EllipsoidEntry_name_semi_major_axis_inverse_flattening_2}
 
@@ -46,13 +46,13 @@ EllipsoidEntry क्लास का नया उदाहरण आरंभ 
  EllipsoidEntry(name, semi_major_axis, inverse_flattening) 
 ```
 
-EllipsoidEntry क्लास का नया उदाहरण आरंभ करता है
+EllipsoidEntry क्लास का नया उदाहरण प्रारंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 | semi_major_axis | double |  |
 | inverse_flattening | double |  |
 
@@ -69,7 +69,7 @@ EllipsoidEntry क्लास का नया उदाहरण आरंभ 
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string |  |
+| नाम | स्ट्रिंग |  |
 | semi_major_axis | double |  |
 | inverse_flattening | double |  |
 

@@ -14,14 +14,14 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapTilesOptions()](#MapTilesOptions__1) | MapTilesOptions क्लास की नई इंस्टेंस को प्रारंभ करता है। |
+| [MapTilesOptions()](#MapTilesOptions__1) | MapTilesOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| level | इंट | r/w | टाइल्स लोड करने के लिए ज़ूम लेवल। डिफ़ॉल्ट 3 है। |
-| url | string | r/w | फ़ाइल के लिए URL या पथ। |
+| लेवल | int | r/w | टाइल्स लोड करने के लिए ज़ूम लेवल। डिफ़ॉल्ट 3 है। |
+| url | स्ट्रिंग | r/w | फ़ाइल का URL या पाथ। |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}
@@ -31,5 +31,5 @@ url: /hi/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
  MapTilesOptions() 
 ```
 
-MapTilesOptions क्लास की नई इंस्टेंस को प्रारंभ करता है।
+MapTilesOptions क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 

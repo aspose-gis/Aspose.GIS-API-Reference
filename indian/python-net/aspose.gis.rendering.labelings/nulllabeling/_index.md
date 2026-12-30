@@ -16,9 +16,9 @@ url: /hi/python-net/aspose.gis.rendering.labelings/nulllabeling/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | एक इंस्टेंस प्राप्त करता है [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | एक इंस्टेंस प्राप्त करता है [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
+| instance [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | एक इंस्टेंस प्राप्त करता है [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) का। |
+| null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | एक इंस्टेंस प्राप्त करता है [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/) का। |
 
 

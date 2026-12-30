@@ -16,20 +16,20 @@ url: /hi/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [PointLabelPlacement()](#PointLabelPlacement__1) | नया इंस्टेंस बनाता है। |
 | [PointLabelPlacement(other)](#PointLabelPlacement_other_2) | नया इंस्टेंस बनाता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/) | r/w | निर्दिष्ट करता है कि लेबल का कौन सा पक्ष बिंदु स्थान के साथ क्षैतिज रूप से संरेखित होगा। |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से लेबल के एंकर पॉइंट तक क्षैतिज ऑफसेट निर्दिष्ट करता है। |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से लेबल के एंकर पॉइंट तक क्षैतिज ऑफ़सेट निर्दिष्ट करता है। |
 | रोटेशन | double | r/w | लेबल का रोटेशन डिग्री में निर्दिष्ट करता है। |
 | vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor/) | r/w | निर्दिष्ट करता है कि लेबल का कौन सा पक्ष बिंदु स्थान के साथ लंबवत रूप से संरेखित होगा। |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से लेबल के एंकर पॉइंट तक लंबवत ऑफसेट निर्दिष्ट करता है। |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | बिंदु स्थान से लेबल के एंकर पॉइंट तक लंबवत ऑफ़सेट निर्दिष्ट करता है। |
 ## **Methods**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [clone()](#clone__1) | इस उदाहरण की प्रतिलिपि बनाता है। |
 
@@ -56,7 +56,7 @@ url: /hi/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| other | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement) | डेटा कॉपी करने के लिए दूसरा [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/). |
+| other | [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement) | डेटा कॉपी करने के लिए अन्य [PointLabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/pointlabelplacement/)। |
 
 ### Method: clone() {#clone__1}
 

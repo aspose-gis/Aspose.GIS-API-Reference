@@ -1,5 +1,5 @@
 ---
-title: "अक्ष वर्ग"
+title: "Axis क्लास"
 type: docs
 weight: 10
 url: /hi/python-net/aspose.gis.spatialreferencing/axis/
@@ -14,18 +14,18 @@ url: /hi/python-net/aspose.gis.spatialreferencing/axis/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
 | [Axis(name, direction)](#Axis_name_direction_1) | नया इंस्टेंस बनाता है। |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | r | इस अक्ष की दिशा। |
-| is_east_west_axis | bool | r | पता लगाता है कि अक्ष की दिशा पूर्व है या पश्चिम। |
-| is_north_south_axis | bool | r | पता लगाता है कि अक्ष की दिशा उत्तर है या दक्षिण। |
+| is_east_west_axis | bool | r | पता लगाता है कि अक्ष की दिशा पूर्व या पश्चिम है। |
+| is_north_south_axis | bool | r | पता लगाता है कि अक्ष की दिशा उत्तर या दक्षिण है। |
 | is_other_axis | bool | r | पता लगाता है कि इस अक्ष की दिशा अन्य है। |
-| is_up_down_axis | bool | r | पता लगाता है कि अक्ष की दिशा ऊपर है या नीचे। |
-| नाम | string | r | इस अक्ष का नाम। |
+| is_up_down_axis | bool | r | पता लगाता है कि अक्ष की दिशा ऊपर या नीचे है। |
+| नाम | स्ट्रिंग | r | इस अक्ष का नाम। |
 
 
 ### Constructor: Axis(name, direction) {#Axis_name_direction_1}
@@ -41,6 +41,6 @@ url: /hi/python-net/aspose.gis.spatialreferencing/axis/
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| नाम | string | अक्ष का नाम। |
+| नाम | स्ट्रिंग | अक्ष का नाम। |
 | direction | [AxisDirection](/psd/python-net/aspose.gis.spatialreferencing/axisdirection) | अक्ष की दिशा। |
 

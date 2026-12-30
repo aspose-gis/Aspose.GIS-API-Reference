@@ -1,5 +1,5 @@
 ---
-title: "MapObjectTypeCodes एन्यूमरेशन"
+title: "MapObjectTypeCodes एनेमरेशन"
 type: docs
 weight: 80
 url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttypecodes/
@@ -17,7 +17,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 | **सदस्य नाम** | **विवरण** |
 | :- | :- |
 | ARC |  |
-| संग्रह |  |
+| COLLECTION |  |
 | CUSTOM_POINT |  |
 | ELLIPSE |  |
 | FONT_POINT |  |

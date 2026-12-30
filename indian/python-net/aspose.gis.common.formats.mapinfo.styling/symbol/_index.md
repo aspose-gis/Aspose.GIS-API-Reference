@@ -1,5 +1,5 @@
 ---
-title: "Symbol क्लास"
+title: "सिम्बॉल क्लास"
 type: docs
 weight: 40
 url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
@@ -14,16 +14,16 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [Symbol()](#Symbol__1) | Symbol क्लास का नया उदाहरण प्रारंभ करता है |
-| [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Symbol क्लास का नया उदाहरण प्रारंभ करता है |
+| [Symbol()](#Symbol__1) | Symbol क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
+| [Symbol(shape, color, size)](#Symbol_shape_color_size_2) | Symbol क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| आकार | इंट | r |  |
-| आकार | इंट | r |  |
+| आकार | int | r |  |
+| आकार | int | r |  |
 
 
 ### Constructor: Symbol() {#Symbol__1}
@@ -33,7 +33,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
  Symbol() 
 ```
 
-Symbol क्लास का नया उदाहरण प्रारंभ करता है
+Symbol क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 ### Constructor: Symbol(shape, color, size) {#Symbol_shape_color_size_2}
 
@@ -42,13 +42,13 @@ Symbol क्लास का नया उदाहरण प्रारंभ
  Symbol(shape, color, size) 
 ```
 
-Symbol क्लास का नया उदाहरण प्रारंभ करता है
+Symbol क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| आकार | इंट |  |
+| आकार | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| आकार | इंट |  |
+| आकार | int |  |
 

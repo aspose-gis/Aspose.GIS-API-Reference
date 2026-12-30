@@ -14,15 +14,15 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
 **Aspose.PSD Version:** 25.9.0
 
 ## **Constructors**
-| **नाम** | **विवरण** |
+| **Name** | **विवरण** |
 | :- | :- |
-| [MapCoordinatesSection()](#MapCoordinatesSection__1) | MapCoordinatesSection क्लास का नया उदाहरण प्रारंभ करता है |
-| [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | MapCoordinatesSection क्लास का नया उदाहरण प्रारंभ करता है |
+| [MapCoordinatesSection()](#MapCoordinatesSection__1) | MapCoordinatesSection क्लास का एक नया उदाहरण आरंभ करता है |
+| [MapCoordinatesSection(coordinates_count, holes_count)](#MapCoordinatesSection_coordinates_count_holes_count_2) | MapCoordinatesSection क्लास का एक नया उदाहरण आरंभ करता है |
 ## **Properties**
-| **नाम** | **प्रकार** | **पहुँच** | **विवरण** |
+| **Name** | **Type** | **Access** | **विवरण** |
 | :- | :- | :- | :- |
-| coordinates_count | इंट | r |  |
-| holes_count | इंट | r |  |
+| coordinates_count | int | r |  |
+| holes_count | int | r |  |
 
 
 ### Constructor: MapCoordinatesSection() {#MapCoordinatesSection__1}
@@ -32,7 +32,7 @@ url: /hi/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
  MapCoordinatesSection() 
 ```
 
-MapCoordinatesSection क्लास का नया उदाहरण प्रारंभ करता है
+MapCoordinatesSection क्लास का एक नया उदाहरण आरंभ करता है
 
 ### Constructor: MapCoordinatesSection(coordinates_count, holes_count) {#MapCoordinatesSection_coordinates_count_holes_count_2}
 
@@ -41,12 +41,12 @@ MapCoordinatesSection क्लास का नया उदाहरण प्
  MapCoordinatesSection(coordinates_count, holes_count) 
 ```
 
-MapCoordinatesSection क्लास का नया उदाहरण प्रारंभ करता है
+MapCoordinatesSection क्लास का एक नया उदाहरण आरंभ करता है
 
 **Parameters:**
 
 | पैरामीटर | प्रकार | विवरण |
 | :- | :- | :- |
-| coordinates_count | इंट |  |
-| holes_count | इंट |  |
+| coordinates_count | int |  |
+| holes_count | int |  |
 
