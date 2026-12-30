@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetDistanceTo
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Beräknar det minsta avståndet mellan denna geometri och en specificerad geometri.
+title: "IGeometry.GetDistanceTo"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Beräknar det minsta avståndet mellan denna geometri och en specificerad geometri"
 type: docs
 weight: 230
 url: /sv/net/aspose.gis.geometries/igeometry/getdistanceto/
@@ -16,23 +16,23 @@ public double GetDistanceTo(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri att hitta avstånd till. |
+| annan | IGeometry | En geometri att beräkna avstånd till. |
 
 ### Returvärde
 
-Om båda geometrierna inte är det[`IsEmpty`](../isempty/) - ett avstånd mellan de närmaste punkterna i geometrierna. Om minst en geometri är tom returneras -1.
+Om båda geometrierna inte är [`IsEmpty`](../isempty/) - ett avstånd mellan de närmaste punkterna i geometrierna. Om minst en geometri är tom returneras -1.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Enum MultipartMode
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Labelings.MultipartMode uppräkning. Anger hur etiketter renderas för funktioner som innehåller flerdelade geometrier.
+title: "Enum MultipartMode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Labelings.MultipartMode-enum. Anger hur etiketter renderas för funktioner som innehåller multipart-geometrier"
 type: docs
-weight: 1660
+weight: 4110
 url: /sv/net/aspose.gis.rendering.labelings/multipartmode/
 ---
 ## MultipartMode enumeration
 
-Anger hur etiketter renderas för funktioner som innehåller flerdelade geometrier.
+Anger hur etiketter renderas för funktioner som innehåller multipart-geometrier.
 
 ```csharp
 public enum MultipartMode
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
 | All | `0` | Placerar en etikett nära varje del av geometrin så länge det finns utrymme nära delen. |
-| Any | `1` | Placerar en etikett för hela geometrin. |
-| Largest | `2` | Placerar en etikett för den största delen av geometrin så länge det finns plats för etiketten. |
+| Any | `1` | Placera en etikett för hela geometrin. |
+| Largest | `2` | Placera en etikett för den största delen av geometrin så länge det finns utrymme för etiketten. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

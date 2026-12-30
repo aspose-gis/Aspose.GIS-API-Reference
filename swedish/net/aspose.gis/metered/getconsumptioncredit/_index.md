@@ -1,14 +1,14 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Aspose.GIS för .NET API Referens
-description: Metered metod. Får konsumtionskredit
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Metered metod. Hämtar förbrukningskredit"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/metered/getconsumptioncredit/
 ---
 ## Metered.GetConsumptionCredit method
 
-Får konsumtionskredit
+Hämtar konsumtionskredit
 
 ```csharp
 public static decimal GetConsumptionCredit()
@@ -16,12 +16,12 @@ public static decimal GetConsumptionCredit()
 
 ### Returvärde
 
-konsumtionsmängd
+förbrukningskvantitet
 
 ### Se även
 
 * class [Metered](../)
-* namnutrymme [Aspose.Gis](../../metered/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

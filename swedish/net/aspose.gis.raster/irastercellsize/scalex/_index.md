@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.ScaleX
-second_title: Aspose.GIS för .NET API Referens
-description: IRasterCellSize fast egendom. Får xkomponenten av cellen eller pixelbredd xskala.
+title: "IRasterCellSize.ScaleX"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IRasterCellSize egenskap. Hämtar x-komponenten av cellens eller pixelns bredd xscale"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.raster/irastercellsize/scalex/
 ---
 ## IRasterCellSize.ScaleX property
 
-Får x-komponenten av cellen eller pixelbredd (x-skala).
+Hämtar x-komponenten av cellens eller pixelns bredd (x-skala).
 
 ```csharp
 public double ScaleX { get; }
@@ -17,7 +17,7 @@ public double ScaleX { get; }
 ### Se även
 
 * interface [IRasterCellSize](../)
-* namnutrymme [Aspose.Gis.Raster](../../irastercellsize/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Väljer funktioner med attributuppsättning.
+title: "FeaturesSequence.WhereSet"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence method. Väljer funktioner med attribut satt"
 type: docs
-weight: 140
+weight: 150
 url: /sv/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Väljer funktioner med attributuppsättning.
+Väljer objekt med attribut satt.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
@@ -16,22 +16,22 @@ public virtual FeaturesSequence WhereSet(string attributeName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attributeName | String | Attribut att filtrera efter. |
+| attributeName | String | Attribut att filtrera på. |
 
 ### Returvärde
 
-Funktioner med inställt attributvärde.
+Funktioner med satt attributvärde.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Inget attribut med ett sådant namn finns i denna funktionssekvens. |
+| ArgumentException | Inget attribut med sådant namn finns i denna features-sekvens. |
 
 ### Se även
 
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

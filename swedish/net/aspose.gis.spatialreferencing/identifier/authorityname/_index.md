@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityName
-second_title: Aspose.GIS för .NET API Referens
-description: Identifier fast egendom. Ett namn på auktoritet som gav enAuthorityUniqueIdentifier .
+title: "Identifier.AuthorityName"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Identifier property. Ett namn på authority som gav ett AuthorityUniqueIdentifier"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.spatialreferencing/identifier/authorityname/
 ---
 ## Identifier.AuthorityName property
 
-Ett namn på auktoritet som gav en[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) .
+Ett namn på authority, som gav ett [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/).
 
 ```csharp
 public string AuthorityName { get; }
 ```
 
-### Exempel
+## Exempel
 
 EPSG
 
 ### Se även
 
 * class [Identifier](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../identifier/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

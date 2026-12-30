@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Teckensnittsfamilj att använda för att rendera text. Standard är systemberoende värde.
+title: "SimpleLabeling.FontFamily"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Typsnittsfamilj att använda för att rendera text. Standardvärdet beror på systemet"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-Teckensnittsfamilj att använda för att rendera text. Standard är systemberoende värde.
+Typsnittsfamilj som används för att rendera text. Standardvärdet är systemberoende.
 
 ```csharp
 public string FontFamily { get; set; }
@@ -16,14 +16,14 @@ public string FontFamily { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Join
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Sammanfogar ett lager med det aktuella lagret.
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer metod. Ansluter ett lager till det aktuella lagret"
 type: docs
-weight: 140
+weight: 150
 url: /sv/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Sammanfogar ett lager med det aktuella lagret.
+Förenar ett lager med det aktuella lagret.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
@@ -16,24 +16,24 @@ public VectorLayer Join(VectorLayer layer, JoinOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| layer | VectorLayer | Ett lager att sammanfoga. |
-| options | JoinOptions | Anslut parametrar. |
+| lager | VectorLayer | Ett lager att ansluta. |
+| alternativ | JoinOptions | Anslutningsparametrar. |
 
 ### Returvärde
 
-Ett nytt lager som ett resultat av sammanfogning två lager.
+Ett nytt lager som resultat av att förena två lager.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är ogiltigt. |
+| ArgumentNullException | Argumentet är null. |
 
 ### Se även
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

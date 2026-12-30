@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.Reverse
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundCurve metod. Vänder om dettaCompoundCurve . Det vill säga  omvänd ordning av kurvorna och varje kurva inuti denna sammansatta kurva.
+title: "CompoundCurve.Reverse"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundCurve-metod. Vänder på detta CompoundCurve. Det innebär att kurvorna får omvänd ordning och varje kurva inuti detta sammansatta kurva."
 type: docs
 weight: 170
 url: /sv/net/aspose.gis.geometries/compoundcurve/reverse/
 ---
 ## CompoundCurve.Reverse method
 
-Vänder om detta[`CompoundCurve`](../) . Det vill säga - omvänd ordning av kurvorna och varje kurva inuti denna sammansatta kurva.
+Vänder på detta [`CompoundCurve`](../). Det innebär - omvänd ordning av kurvor och varje kurva inuti detta sammansatta kurva.
 
 ```csharp
 public override void Reverse()
@@ -17,7 +17,7 @@ public override void Reverse()
 ### Se även
 
 * class [CompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../compoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

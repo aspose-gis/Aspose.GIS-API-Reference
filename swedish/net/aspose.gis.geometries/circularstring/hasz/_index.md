@@ -1,27 +1,27 @@
 ---
-title: CircularString.HasZ
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString fast egendom. Får ett värde som indikerar om denna instans har Zkoordinat.
+title: "CircularString.HasZ"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString egenskap. Hämtar ett värde som indikerar om detta objekt har Z-koordinat"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.geometries/circularstring/hasz/
 ---
 ## CircularString.HasZ property
 
-Får ett värde som indikerar om denna instans har Z-koordinat.
+Hämtar ett värde som anger om detta objekt har Z-koordinat.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har Z-koordinat; annat,`false` .
+`true` om detta objekt har Z-koordinat; annars `false`.
 
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

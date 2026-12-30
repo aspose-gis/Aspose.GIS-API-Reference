@@ -1,14 +1,14 @@
 ---
-title: Axis.IsUpDownAxis
-second_title: Aspose.GIS för .NET API Referens
-description: Axis fast egendom. Detekterar om axelriktningen är uppåt eller nedåt.
+title: "Axis.IsUpDownAxis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Axis egenskap. Upptäcker om axelns riktning är upp eller ner"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.spatialreferencing/axis/isupdownaxis/
 ---
 ## Axis.IsUpDownAxis property
 
-Detekterar om axelriktningen är uppåt eller nedåt.
+Detekterar om axelns riktning är upp eller ner.
 
 ```csharp
 public bool IsUpDownAxis { get; }
@@ -17,7 +17,7 @@ public bool IsUpDownAxis { get; }
 ### Se även
 
 * class [Axis](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../axis/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

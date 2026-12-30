@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoTiff
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för rasterformatet GeoTIFF eller TIFF.
+title: "Drivers.GeoTiff"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för GeoTIFF- eller TIFF-rasterformat"
 type: docs
-weight: 70
+weight: 90
 url: /sv/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
@@ -18,7 +18,7 @@ public static GeoTiffDriver GeoTiff { get; }
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

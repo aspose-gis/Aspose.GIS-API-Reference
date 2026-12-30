@@ -1,14 +1,14 @@
 ---
-title: Metered.ResetMeteredKey
-second_title: Aspose.GIS för .NET API Referens
-description: Metered metod. Tar bort tidigare installationslicens
+title: "Metered.ResetMeteredKey"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Metered metod. Tar bort tidigare konfigurerad licens"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/metered/resetmeteredkey/
 ---
 ## Metered.ResetMeteredKey method
 
-Tar bort tidigare installationslicens
+Tar bort tidigare konfigurerad licens
 
 ```csharp
 public static void ResetMeteredKey()
@@ -17,7 +17,7 @@ public static void ResetMeteredKey()
 ### Se även
 
 * class [Metered](../)
-* namnutrymme [Aspose.Gis](../../metered/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Byt utFeature vid angivet index.
+title: "VectorLayer.ReplaceAt"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer-metod. Ersätt Feature på det angivna indexet"
 type: docs
-weight: 170
+weight: 190
 url: /sv/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-Byt ut[`Feature`](../../feature/) vid angivet index.
+Ersätt [`Feature`](../../feature/) på det angivna indexet.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
@@ -16,22 +16,22 @@ public virtual void ReplaceAt(int index, Feature feature)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | Int32 | Funktionens index. |
-| feature | Feature | Funktionen att ställa in. |
+| index | Int32 | Indexet för feature. |
+| feature | Feature | Feature att sätta. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | kastas om lagret inte är redigerbart. |
-| ArgumentOutOfRangeException | Index är utanför intervallet. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

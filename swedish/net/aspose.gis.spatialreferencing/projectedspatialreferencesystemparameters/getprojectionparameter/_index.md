@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystemParameters metod. Hämtar projektionsparameter med angivet namn.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystemParameters-metod. Hämtar projektionparameter med angivet namn"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-Hämtar projektionsparameter med angivet namn.
+Hämtar projektionparameter med angivet namn.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
@@ -20,11 +20,11 @@ public double GetProjectionParameter(string parameterName)
 
 ### Returvärde
 
-Värde för projektionsparameter.
+Värde för projektionparameter.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentNullException | Parameternamnet är null. |
 | InvalidOperationException | Parameter med sådant namn är inte inställd. |
@@ -32,7 +32,7 @@ Värde för projektionsparameter.
 ### Se även
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FileDriver.CreateDataset
-second_title: Aspose.GIS för .NET API Referens
-description: FileDriver metod. Skapar en datauppsättning.
+title: "FileDriver.CreateDataset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileDriver-metod. Skapar en datamängd"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/filedriver/createdataset/
 ---
 ## CreateDataset(string) {#createdataset_2}
 
-Skapar en datauppsättning.
+Skapar ett dataset.
 
 ```csharp
 public Dataset CreateDataset(string path)
@@ -16,34 +16,34 @@ public Dataset CreateDataset(string path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
+| sökväg | String | Sökväg till datamängden. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att skapa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Datauppsättningen finns redan. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid skapande av datamängden. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Datamängden finns redan. |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(AbstractPath) {#createdataset}
 
-Skapar en datauppsättning.
+Skapar ett dataset.
 
 ```csharp
 public Dataset CreateDataset(AbstractPath path)
@@ -51,35 +51,35 @@ public Dataset CreateDataset(AbstractPath path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att skapa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Datauppsättningen finns redan. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid skapande av datamängden. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Datamängden finns redan. |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(string, DriverOptions) {#createdataset_3}
 
-Skapar en datauppsättning.
+Skapar ett dataset.
 
 ```csharp
 public Dataset CreateDataset(string path, DriverOptions options)
@@ -87,37 +87,37 @@ public Dataset CreateDataset(string path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till datamängden. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att skapa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Datauppsättningen finns redan. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid skapande av datamängden. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Datamängden finns redan. |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(AbstractPath, DriverOptions) {#createdataset_1}
 
-Skapar en datauppsättning.
+Skapar ett dataset.
 
 ```csharp
 public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
@@ -125,23 +125,23 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att skapa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | Datauppsättningen finns redan. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid skapande av datamängden. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Datamängden finns redan. |
 
 ### Se även
 
@@ -149,7 +149,7 @@ Ett exempel på[`Dataset`](../../dataset/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

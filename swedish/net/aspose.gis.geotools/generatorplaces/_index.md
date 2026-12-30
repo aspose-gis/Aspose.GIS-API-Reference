@@ -1,29 +1,29 @@
 ---
-title: Enum GeneratorPlaces
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.GeoTools.GeneratorPlaces uppräkning. Beskriver objektplatserna med hjälp avGeoGenerator .
+title: "Enum GeneratorPlaces"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.GeoTools.GeneratorPlaces enum. Beskriver objektplaceringarna som används av GeoGenerator"
 type: docs
-weight: 770
+weight: 2450
 url: /sv/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-Beskriver objektplatserna med hjälp av[`GeoGenerator`](../geogenerator/) .
+Beskriver objektplaceringarna som används av [`GeoGenerator`](../geogenerator/).
 
 ```csharp
 public enum GeneratorPlaces
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| Random | `0` | Platser slumpmässigt. |
-| Regular | `1` | Platser i centra |
+| Random | `0` | Placeringar slumpmässigt. |
+| Regular | `1` | Placeringar i centrum |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

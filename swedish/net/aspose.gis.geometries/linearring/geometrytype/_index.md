@@ -1,20 +1,20 @@
 ---
-title: LinearRing.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: LinearRing fast egendom. Hämtar typen av geometri.
+title: "LinearRing.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LinearRing egenskap. Hämtar typ av geometrin"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/linearring/geometrytype/
 ---
 ## LinearRing.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [LinearRing](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linearring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

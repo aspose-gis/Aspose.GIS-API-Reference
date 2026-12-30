@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.MapInfoInterchange
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.MapInfoInterchange namnområdet tillhandahåller klasser för att arbeta med MapInfo Interchange Format.
+title: "Aspose.Gis.Formats.MapInfoInterchange"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.MapInfoInterchange namespace tillhandahåller klasser för att arbeta med MapInfo Interchange Format"
 type: docs
-weight: 140
+weight: 370
 url: /sv/net/aspose.gis.formats.mapinfointerchange/
 ---
-`Aspose.Gis.Formats.MapInfoInterchange` namnområdet tillhandahåller klasser för att arbeta med MapInfo Interchange Format.
+`Aspose.Gis.Formats.MapInfoInterchange` namnrymd tillhandahåller klasser för att arbeta med MapInfo Interchange‑format.
 
 ## Klasser
 

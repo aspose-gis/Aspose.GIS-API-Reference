@@ -1,33 +1,33 @@
 ---
-title: FeatureAttribute.CanBeNull
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute fast egendom. Får ett värde som indikerar om denna instans kan vara null.
+title: "FeatureAttribute.CanBeNull"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute egenskap. Hämtar ett värde som indikerar om den här instansen kan vara null"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/featureattribute/canbenull/
 ---
 ## FeatureAttribute.CanBeNull property
 
-Får ett värde som indikerar om denna instans kan vara null.
+Hämtar ett värde som indikerar om den här instansen kan vara null.
 
 ```csharp
 public bool CanBeNull { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans kan vara null; annat,`false` .
+`true` om den här instansen kan vara null; annars `false`.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Attributet är låst. |
 
 ### Se även
 
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class GeographicSpatialReferenceSystemParameters
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters klass. Parametrar för att skapa geografiska SRS. Parametrar har rimliga standardinställningar så du måste bara tilldela några av dem. Om du tilldelarnull för valfri parameter kommer ett standardvärde att användas.
+title: "Klass GeographicSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters-klass. Parametrar för att skapa geografiskt SRS. Parametrarna har rimliga standardvärden så du behöver bara tilldela några av dem. Om du tilldelar null till någon parameter kommer ett standardvärde att användas."
 type: docs
-weight: 2140
+weight: 4590
 url: /sv/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/
 ---
 ## GeographicSpatialReferenceSystemParameters class
 
-Parametrar för att skapa geografiska SRS. Parametrar har rimliga standardinställningar, så du måste bara tilldela några av dem. Om du tilldelar`null` för valfri parameter kommer ett standardvärde att användas.
+Parametrar för att skapa ett geografiskt SRS. Parametrarna har rimliga standardvärden, så du behöver bara tilldela några av dem. Om du tilldelar `null` till någon parameter kommer ett standardvärde att användas.
 
 ```csharp
 public class GeographicSpatialReferenceSystemParameters
@@ -16,25 +16,25 @@ public class GeographicSpatialReferenceSystemParameters
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [GeographicSpatialReferenceSystemParameters](geographicspatialreferencesystemparameters/)() | Default_Constructor |
+| [GeographicSpatialReferenceSystemParameters](geographicspatialreferencesystemparameters/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | Enheter som ska användas i denna SRS. Standard är[`Degree`](../unit/degree/) . |
-| [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | Axlarnas ordning. Standard tillLongitudeLatitude . |
-| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | Datum för geografisk SRS. Standard är[`Wgs84`](../geographicdatum/wgs84/) . |
-| [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | Axel som beskriver latitud. Standard är axel med nordlig riktning. |
-| [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | Axel som beskriver longitud. Standard är axel med östlig riktning. |
-| [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | Namn på geografisk SRS. Standard är "Unamed". |
-| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | Primmeridianen för denna SRS. Standard är[`Greenwich`](../primemeridian/greenwich/) . |
+| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | Enheter som ska användas i detta SRS. Standard är [`Degree`](../unit/degree/). |
+| [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | Ordning på axlar. Standard är LongitudeLatitude. |
+| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | Datum för geografiskt SRS. Standard är [`Wgs84`](../geographicdatum/wgs84/). |
+| [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | Axel som beskriver latitud. Standard är en axel med norriktning. |
+| [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | Axel som beskriver longitud. Standard är en axel med östlig riktning. |
+| [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | Namn på geografiskt SRS. Standard är "Unnamed". |
+| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | Primär meridian för detta SRS. Standard är [`Greenwich`](../primemeridian/greenwich/). |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Sld namnområdet tillhandahåller klasser för att konfigurera SLDimport.
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Sld namespace tillhandahåller klasser för att konfigurera SLD-import"
 type: docs
-weight: 350
+weight: 730
 url: /sv/net/aspose.gis.rendering.sld/
 ---
-`Aspose.Gis.Rendering.Sld` namnområdet tillhandahåller klasser för att konfigurera SLD-import.
+`Aspose.Gis.Rendering.Sld` namnutrymme tillhandahåller klasser för att konfigurera SLD-import.
 
 ## Klasser
 

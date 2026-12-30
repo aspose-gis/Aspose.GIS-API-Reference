@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsExact
-second_title: Aspose.GIS för .NET API Referens
-description: PrecisionModel fast egendom. Får ett värde som indikerar om denna precisionsmodell är exakt.
+title: "PrecisionModel.IsExact"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PrecisionModel egenskap. Hämtar ett värde som indikerar om denna precisionmodell är exakt"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/precisionmodel/isexact/
 ---
 ## PrecisionModel.IsExact property
 
-Får ett värde som indikerar om denna precisionsmodell är exakt.
+Hämtar ett värde som indikerar om denna precisionmodell är exakt.
 
 ```csharp
 public bool IsExact { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna precisionsmodell är exakt;`false` annat.
+`true` om denna precisionmodell är exakt; `false` annars.
 
 ### Se även
 
 * class [PrecisionModel](../)
-* namnutrymme [Aspose.Gis](../../precisionmodel/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

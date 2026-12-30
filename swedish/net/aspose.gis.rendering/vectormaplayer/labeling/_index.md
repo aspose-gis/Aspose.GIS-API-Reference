@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.Labeling
-second_title: Aspose.GIS för .NET API Referens
-description: VectorMapLayer fast egendom. Anger förvrängningsalternativ för kartlagret.
+title: "VectorMapLayer.Labeling"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorMapLayer egenskap. Anger warp-alternativ för kartlagret"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering/vectormaplayer/labeling/
 ---
 ## VectorMapLayer.Labeling property
 
-Anger förvrängningsalternativ för kartlagret.
+Anger warp‑alternativ för kartlagret.
 
 ```csharp
 public Labeling Labeling { get; set; }
@@ -18,7 +18,7 @@ public Labeling Labeling { get; set; }
 
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../vectormaplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

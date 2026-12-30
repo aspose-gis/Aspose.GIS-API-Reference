@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.op_Equality
-second_title: Aspose.GIS för .NET API Referens
-description: BursaWolfParameters metod. Implementerar operatorn .
+title: "BursaWolfParameters.op_Equality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "BursaWolfParameters metod. Implementerar operatorn"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.spatialreferencing/bursawolfparameters/op_equality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [BursaWolfParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

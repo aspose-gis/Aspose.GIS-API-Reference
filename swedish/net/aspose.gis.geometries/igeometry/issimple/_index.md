@@ -1,14 +1,14 @@
 ---
-title: IGeometry.IsSimple
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry fast egendom. Får ett värde som indikerar om denna instans är enkel ur SFAsynpunkt.
+title: "IGeometry.IsSimple"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-egenskap. Hämtar ett värde som indikerar om detta objekt är enkelt ur SFA:s synvinkel"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.geometries/igeometry/issimple/
 ---
 ## IGeometry.IsSimple property
 
-Får ett värde som indikerar om denna instans är enkel ur SFA-synpunkt.
+Hämtar ett värde som anger om detta objekt är enkelt ur SFA:s synpunkt.
 
 ```csharp
 public bool IsSimple { get; }
@@ -17,7 +17,7 @@ public bool IsSimple { get; }
 ### Se även
 
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

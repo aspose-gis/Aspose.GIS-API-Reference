@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.Name
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute fast egendom. Hämtar namnet på attributet.
+title: "FeatureAttribute.Name"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute egenskap. Hämtar namnet på attributet"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis/featureattribute/name/
@@ -14,21 +14,21 @@ Hämtar namnet på attributet.
 public string Name { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Namnet på attributet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
+| ArgumentNullException | Attributnamnet är `null`. |
 | InvalidOperationException | Attributet är låst. |
 
 ### Se även
 
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

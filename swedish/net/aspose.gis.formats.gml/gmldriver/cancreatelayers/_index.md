@@ -1,27 +1,27 @@
 ---
-title: GmlDriver.CanCreateLayers
-second_title: Aspose.GIS för .NET API Referens
-description: GmlDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+title: "GmlDriver.CanCreateLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GmlDriver‑egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.gml/gmldriver/cancreatelayers/
 ---
 ## GmlDriver.CanCreateLayers property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa vektorlager; annat,`false` .
+`true`, om denna drivrutin kan skapa vektorlager; annars, `false`.
 
 ### Se även
 
 * class [GmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

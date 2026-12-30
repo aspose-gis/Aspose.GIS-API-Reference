@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Width
-second_title: Aspose.GIS för .NET API Referens
-description: RasterImageMarker fast egendom. Anger markörens bredd.
+title: "RasterImageMarker.Width"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterImageMarker‑egenskap. Anger markörens bredd."
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
@@ -16,7 +16,7 @@ public Measurement Width { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Värdet är mindre än noll. |
 
@@ -24,7 +24,7 @@ public Measurement Width { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

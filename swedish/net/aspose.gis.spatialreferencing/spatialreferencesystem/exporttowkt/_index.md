@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.ExportToWkt
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Returnerar representation av denna SRS som WKTsträng. ResultatWKTsträngen matchar OGC 01009specifikationen vanligtvis kallad WKT1.
+title: "SpatialReferenceSystem.ExportToWkt"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Returnerar en representation av detta SRS som en WKT-sträng. Den resulterande WKT-strängen kommer att följa OGC 01009-specifikationen som vanligtvis kallas WKT1."
 type: docs
 weight: 190
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/
 ---
 ## SpatialReferenceSystem.ExportToWkt method
 
-Returnerar representation av denna SRS som WKT-sträng. Resultat-WKT-strängen matchar OGC 01-009-specifikationen, vanligtvis kallad "WKT1".
+Returnerar representation av detta SRS som en WKT-sträng. Resultat‑WKT‑strängen kommer att följa OGC 01-009-specifikationen, vanligtvis benämnd "WKT1".
 
 ```csharp
 public string ExportToWkt()
@@ -16,18 +16,18 @@ public string ExportToWkt()
 
 ### Returvärde
 
-WKT representation av denna SRS.
+WKT-representation av detta SRS.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | Denna SRS-representation skulle innehållaNaN ,PositiveInfinity ellerNegativeInfinity . |
+| InvalidOperationException | Denna SRS-representation kan innehålla NaN, PositiveInfinity eller NegativeInfinity. |
 
 ### Se även
 
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

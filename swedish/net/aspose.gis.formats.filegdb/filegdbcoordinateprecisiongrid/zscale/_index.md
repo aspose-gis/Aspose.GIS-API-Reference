@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZScale
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbCoordinatePrecisionGrid fast egendom. Hämtar eller ställer in skalan för Zkoordinaten. Om inställt pånull standarden används.
+title: "FileGdbCoordinatePrecisionGrid.ZScale"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbCoordinatePrecisionGrid‑egenskap. Hämtar eller anger skalan för Z‑koordinaten. Om den sätts till null används standardvärdet."
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZScale property
 
-Hämtar eller ställer in skalan för Z-koordinaten. Om inställt på`null` standarden används.
+Hämtar eller anger skalan för Z-koordinaten. Om den sätts till `null` används standardvärdet.
 
 ```csharp
 public double? ZScale { get; set; }
@@ -16,18 +16,18 @@ public double? ZScale { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är inte positivt. |
 
-### Anmärkningar
+## Anmärkningar
 
-Standardvärdet är`ZScale = 1 / ZTolerance * 10` .
+Standardvärdet är `ZScale = 1 / ZTolerance * 10`.
 
 ### Se även
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

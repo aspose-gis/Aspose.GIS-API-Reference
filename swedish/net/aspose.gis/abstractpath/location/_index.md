@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.Location
-second_title: Aspose.GIS för .NET API Referens
-description: AbstractPath fast egendom. Får en strängrepresentation av platsen för dennaAbstractPath .
+title: "AbstractPath.Location"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "AbstractPath-egenskap. Hämtar en strängrepresentation av platsen för detta AbstractPath"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/abstractpath/location/
 ---
 ## AbstractPath.Location property
 
-Får en strängrepresentation av platsen för denna`AbstractPath` .
+Hämtar en strängrepresentation av platsen för detta `AbstractPath`.
 
 ```csharp
 public abstract string Location { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Vilka två som helst[`AbstractPath`](../) är det lika`Location` pekar på samma fil eller katalog. Strängrepresentationen måste användas[`Separator`](../separator/) för att separera katalognivåer. Som ett exempel, för det lokala filsystemet är en plats en filsystemssökväg, för Azure-blobbar kan det vara en sökväg till bloben i en blob-behållare.
+Alla två [`AbstractPath`](../) som har samma `Location` pekar på samma fil eller katalog. Strängrepresentationen måste använda [`Separator`](../separator/) för att separera katalognivåer. Som exempel är en plats i det lokala filsystemet en filsökväg, för Azure‑blobbar kan det vara en sökväg till blobben inom en blobbehållare.
 
 ### Se även
 
 * class [AbstractPath](../)
-* namnutrymme [Aspose.Gis](../../abstractpath/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

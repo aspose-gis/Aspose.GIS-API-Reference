@@ -1,36 +1,36 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering namnområdet tillhandahåller klasser för att rendera kartor.
+title: "Aspose.Gis.Rendering"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering namespace tillhandahåller klasser för att rendera kartor"
 type: docs
-weight: 280
+weight: 660
 url: /sv/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Rendering` namnområdet tillhandahåller klasser för att rendera kartor.
+`Aspose.Gis.Rendering` namnrymd tillhandahåller klasser för att rendera kartor.
 
 ## Klasser
 
 | Klass | Beskrivning |
 | --- | --- |
-| [Map](./map/) | Karta är en samling lager som kan renderas ovanpå varandra via[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | A`MapLayer` är en basklass för lager inuti[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | Ett lager inuti[`Map`](../aspose.gis.rendering/map/) som representerar ett rasterlagerdata. |
-| [RasterMapResampling](./rastermapresampling/) | Den här klassen beskriver hur man samplar om ett rasterlager när man renderar en karta. |
+| [Map](./map/) | Map är en samling lager som kan renderas ovanpå varandra via [`Renderer`](../aspose.gis.rendering/renderer/). |
+| [MapLayer](./maplayer/) | En `MapLayer` är en basklass för lager inuti [`Map`](../aspose.gis.rendering/map/). |
+| [RasterMapLayer](./rastermaplayer/) | Ett lager i [`Map`](../aspose.gis.rendering/map/) som representerar rasterlagrets data. |
+| [RasterMapResampling](./rastermapresampling/) | Denna klass beskriver hur man samplar om ett rasterlager vid rendering av en karta. |
 | [Renderer](./renderer/) | En basklass för renderare. |
-| [Renderers](./renderers/) | Renderers för alla format som stöds. |
-| [VectorMapLayer](./vectormaplayer/) | Ett lager inuti[`Map`](../aspose.gis.rendering/map/) som representerar ett vektorlagerdata. |
-## Strukturer
+| [Renderers](./renderers/) | Renderare för alla stödda format. |
+| [VectorMapLayer](./vectormaplayer/) | Ett lager i [`Map`](../aspose.gis.rendering/map/) som representerar vektorlagerdata. |
+## Structures
 
-| Strukturera | Beskrivning |
+| Struktur | Beskrivning |
 | --- | --- |
-| [Measurement](./measurement/) | Ett tal som indikerar ett renderingsmått. |
+| [Measurement](./measurement/) | Ett tal som indikerar en renderingsmätning. |
 ## Uppräkning
 
 | Uppräkning | Beskrivning |
 | --- | --- |
-| [CapStyle](./capstyle/) | Anger hur linjer renderas i ändarna. |
+| [CapStyle](./capstyle/) | Anger hur linjer renderas i sina ändar. |
 | [FillStyle](./fillstyle/) | Anger ett fyllningsmönster. |
-| [LineJoin](./linejoin/) | Bestämmer hur linjer renderas vid skärningspunkter mellan linjesegment. |
+| [LineJoin](./linejoin/) | Bestämmer hur linjer renderas vid korsningar av linjesegment. |
 | [StrokeStyle](./strokestyle/) | Anger en linjestil. |
 | [Unit](./unit/) | En måttenhet. |
 

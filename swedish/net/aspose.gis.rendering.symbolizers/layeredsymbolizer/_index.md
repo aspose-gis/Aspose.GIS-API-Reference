@@ -1,14 +1,14 @@
 ---
-title: Class LayeredSymbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer klass. En symboliserare som återger flera andra symboliserare.
+title: "Klass LayeredSymbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer-klass. En symboliserare som renderar flera andra symboliserare"
 type: docs
-weight: 1830
+weight: 4280
 url: /sv/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ---
 ## LayeredSymbolizer class
 
-En symboliserare som återger flera andra symboliserare.
+En symbolizer som renderar flera andra symbolizers.
 
 ```csharp
 public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolizer>
@@ -16,30 +16,30 @@ public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolize
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [LayeredSymbolizer](layeredsymbolizer/#constructor)() | Skapar ny instans. |
 | [LayeredSymbolizer](layeredsymbolizer/#constructor_1)(RenderingOrder) | Skapar ny instans. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Får antalet symboliserar. |
+| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Hämtar antalet symboliserare. |
 | [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Hämtar symboliseraren vid det angivna indexet. |
-| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Bestämmer renderingsordningen. ByFeatures - rendera alla symboliserar för funktionen, fortsätt sedan till nästa funktion.ByLayers - rendera alla funktioner med symbolizern, fortsätt sedan till nästa symbolizer. |
+| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Bestämmer renderingsordningen. ByFeatures – rendera alla symboliserare för funktionen, fortsätt sedan till nästa funktion. ByLayers – rendera alla funktioner med symboliseraren, fortsätt sedan till nästa symboliserare. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Lägger till den angivna symboliseraren. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Returnerar en uppräkning som itererar genom samlingen. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Returnerar en enumerator som itererar genom samlingen. |
 
 ### Se även
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

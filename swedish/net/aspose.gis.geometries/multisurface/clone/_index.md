@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: MultiSurface metod. Klonar den här instansen.
+title: "MultiSurface.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiSurface-metod. Klonar denna instans"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/multisurface/clone/
 ---
 ## MultiSurface.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [MultiSurface](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multisurface/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

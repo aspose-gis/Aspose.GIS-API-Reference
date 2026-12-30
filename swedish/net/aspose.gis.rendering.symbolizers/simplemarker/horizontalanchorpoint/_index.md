@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.HorizontalAnchorPoint
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleMarker fast egendom. Anger vilken sida av en markörform som kommer att justeras horisontellt med punktplatsen.
+title: "SimpleMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleMarker egenskap. Anger vilken sida av en markörform som ska justeras horisontellt med punktens position"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/
 ---
 ## SimpleMarker.HorizontalAnchorPoint property
 
-Anger vilken sida av en markörform som kommer att justeras horisontellt med punktplatsen.
+Anger vilken sida av en markörform som ska justeras horisontellt med punktens position.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

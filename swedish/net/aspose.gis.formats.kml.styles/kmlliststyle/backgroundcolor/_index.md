@@ -1,14 +1,14 @@
 ---
-title: KmlListStyle.BackgroundColor
-second_title: Aspose.GIS för .NET API Referens
-description: KmlListStyle fast egendom. Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet ärWhite .
+title: "KmlListStyle.BackgroundColor"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlListStyle property. Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet är Vit"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/
 ---
 ## KmlListStyle.BackgroundColor property
 
-Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet ärWhite .
+Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet är Vit.
 
 ```csharp
 public Color BackgroundColor { get; set; }
@@ -17,7 +17,7 @@ public Color BackgroundColor { get; set; }
 ### Se även
 
 * class [KmlListStyle](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

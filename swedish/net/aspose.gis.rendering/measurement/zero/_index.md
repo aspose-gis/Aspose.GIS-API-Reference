@@ -1,14 +1,14 @@
 ---
-title: Measurement.Zero
-second_title: Aspose.GIS för .NET API Referens
-description: Measurement fast egendom. Ett mått på noll längd.
+title: "Measurement.Zero"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Measurement-egenskap. En mätning av noll längd"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering/measurement/zero/
 ---
 ## Measurement.Zero property
 
-Ett mått på noll längd.
+En mätning med noll längd.
 
 ```csharp
 public static Measurement Zero { get; }
@@ -17,7 +17,7 @@ public static Measurement Zero { get; }
 ### Se även
 
 * struct [Measurement](../)
-* namnutrymme [Aspose.Gis.Rendering](../../measurement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

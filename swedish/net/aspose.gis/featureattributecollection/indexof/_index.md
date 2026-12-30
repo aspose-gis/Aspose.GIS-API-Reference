@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttributeCollection metod. Söker efter attributet och returnerar dess nollbaserade index.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttributeCollection metod. Söker efter attributet och returnerar dess nollbaserade index"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis/featureattributecollection/indexof/
@@ -16,22 +16,22 @@ public int IndexOf(string name)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namn på attributet. |
+| namn | String | Namnet på attributet. |
 
 ### Returvärde
 
-Det nollbaserade indexet för attributet i samlingen, om det hittas; annars –1.
+Det nollbaserade indexet för attributet inom samlingen, om det hittas; annars –1.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
+| ArgumentNullException | Attributnamnet är `null`. |
 
 ### Se även
 
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

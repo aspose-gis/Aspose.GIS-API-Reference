@@ -1,7 +1,7 @@
 ---
-title: Point.op_Inequality
-second_title: Aspose.GIS för .NET API Referens
-description: Point metod. Implementerar operatorn .
+title: "Point.op_Inequality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Point metod. Implementerar operatorn"
 type: docs
 weight: 170
 url: /sv/net/aspose.gis.geometries/point/op_inequality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

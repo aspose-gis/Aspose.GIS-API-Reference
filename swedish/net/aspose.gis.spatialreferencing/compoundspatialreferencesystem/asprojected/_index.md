@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Returnera projicerad representation av denna SRS. Om denna sammansatta SRS verkligen representerar en projicerad SRS kommer resultatet att vara tredimensionell projicerad SRS med X Y höjddimensioner. Annars kommer ett undantag att skapas.
+title: "CompoundSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Returnera den projicerade representationen av detta SRS. Om detta sammansatta SRS faktiskt representerar ett projicerat SRS blir resultatet ett tredimensionellt projicerat SRS med X‑Y‑höjddimensioner. Annars kommer ett undantag att kastas."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asprojected/
 ---
 ## CompoundSpatialReferenceSystem.AsProjected property
 
-Returnera projicerad representation av denna SRS. Om denna sammansatta SRS verkligen representerar en projicerad SRS, kommer resultatet att vara tredimensionell projicerad SRS (med X, Y, höjddimensioner). Annars kommer ett undantag att skapas.
+Returnera projicerad representation av detta SRS. Om detta sammansatta SRS faktiskt representerar ett projicerat SRS blir resultatet ett tredimensionellt projicerat SRS (med X-, Y- och höjddimensioner). Annars kastas ett undantag.
 
 ```csharp
 public override ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -18,7 +18,7 @@ public override ProjectedSpatialReferenceSystem AsProjected { get; }
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

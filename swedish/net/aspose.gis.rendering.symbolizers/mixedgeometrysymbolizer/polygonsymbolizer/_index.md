@@ -1,14 +1,14 @@
 ---
-title: MixedGeometrySymbolizer.PolygonSymbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: MixedGeometrySymbolizer fast egendom. Anger en symboliserare som ska användas för polygongeometrier i lagret.
+title: "MixedGeometrySymbolizer.PolygonSymbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MixedGeometrySymbolizer egenskap. Anger en symbolizer att använda för polygongeometrier i lagret"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PolygonSymbolizer property
 
-Anger en symboliserare som ska användas för polygongeometrier i lagret.
+Anger en symbolizer att använda för polygongeometrier i lagret.
 
 ```csharp
 public VectorSymbolizer PolygonSymbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer PolygonSymbolizer { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

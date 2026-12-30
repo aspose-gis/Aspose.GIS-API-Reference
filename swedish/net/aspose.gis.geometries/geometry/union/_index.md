@@ -1,14 +1,14 @@
 ---
-title: Geometry.Union
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Förenar denna geometri och en specificerad geometri.
+title: "Geometry.Union"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-metod. Förenar denna geometri och en specificerad geometri"
 type: docs
-weight: 430
+weight: 440
 url: /sv/net/aspose.gis.geometries/geometry/union/
 ---
 ## Geometry.Union method
 
-Förenar denna geometri och en specificerad geometri.
+Förenar den här geometrin och en angiven geometri.
 
 ```csharp
 public IGeometry Union(IGeometry other)
@@ -16,25 +16,25 @@ public IGeometry Union(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri att förena sig med. |
+| annan | IGeometry | En geometri att förena med. |
 
 ### Returvärde
 
-En geometri som representerar en förening av denna geometri och ett argument. Resultatgeometrin innehåller punktuppsättning som finns i denna geometri eller i ett argument.
+En geometri som representerar en union av denna geometri och ett argument. Resultatgeometrin innehåller en punktmängd som finns i denna geometri eller i ett argument.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | *other* är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | *other* är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
 ### Se även
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

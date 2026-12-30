@@ -1,27 +1,27 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Aspose.GIS för .NET API Referens
-description: MultiCurve fast egendom. Bestämmer om denna kurva är stängd.
+title: "MultiCurve.IsClosed"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiCurve property. Bestämmer om denna kurva är sluten"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/multicurve/isclosed/
 ---
 ## MultiCurve.IsClosed property
 
-Bestämmer om denna kurva är stängd.
+Bestämmer om denna kurva är sluten.
 
 ```csharp
 public virtual bool IsClosed { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans är stängd; annat,`false` .
+`true` om denna instans är sluten; annars `false`.
 
 ### Se även
 
 * class [MultiCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multicurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

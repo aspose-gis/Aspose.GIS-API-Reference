@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Raster
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Raster namnområdet tillhandahåller klasser för att arbeta med rasterformat.
+title: "Aspose.Gis.Raster"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Raster-namnområdet tillhandahåller klasser för att arbeta med rasterformat"
 type: docs
-weight: 250
+weight: 630
 url: /sv/net/aspose.gis.raster/
 ---
-`Aspose.Gis.Raster` namnområdet tillhandahåller klasser för att arbeta med rasterformat.
+`Aspose.Gis.Raster` namnrymd tillhandahåller klasser för att arbeta med rasterformat.
 
 ## Klasser
 
@@ -15,22 +15,22 @@ url: /sv/net/aspose.gis.raster/
 | [RasterBand](./rasterband/) | Innehåller data om ett rasterband. |
 | [RasterCellSize](./rastercellsize/) | Beskriver storleken, skalan och rotationen av en rastercell på en karta. |
 | [RasterLayer](./rasterlayer/) | Representerar ett rasterlager. |
-| [RasterReadExpression](./rasterreadexpression/) | Representerar en delegat, vilket är läsuttryck. |
-| [RasterRect](./rasterrect/) | Block med rasterceller. |
-| [RasterStatistics](./rasterstatistics/) | Statistiken för alla rasterlager. |
+| [RasterReadExpression](./rasterreadexpression/) | Representerar en delegat som läser ett uttryck. |
+| [RasterRect](./rasterrect/) | Block av rasterceller. |
+| [RasterStatistics](./rasterstatistics/) | Statistiken för ett rasterlager. |
 | [WarpOptions](./warpoptions/) | Alternativ för rasterförvrängning. |
-## Strukturer
+## Structures
 
-| Strukturera | Beskrivning |
+| Struktur | Beskrivning |
 | --- | --- |
-| [RasterExpressionContext](./rasterexpressioncontext/) | Den här klassen beskriver värdekontexten när den läser raster ett band. |
+| [RasterExpressionContext](./rasterexpressioncontext/) | Denna klass beskriver värdekontexten när den läser ett rasterband. |
 ## Gränssnitt
 
 | Gränssnitt | Beskrivning |
 | --- | --- |
 | [IRasterBand](./irasterband/) | Innehåller metadata om ett rasterband. |
 | [IRasterCellSize](./irastercellsize/) | Beskriver storleken, skalan och rotationen av en rastercell på en karta. |
-| [IRasterValues](./irastervalues/) | Ger tillgång till värdena för rasterband. |
+| [IRasterValues](./irastervalues/) | Tillhandahåller åtkomst till värdena i rasterband. |
 ## Uppräkning
 
 | Uppräkning | Beskrivning |

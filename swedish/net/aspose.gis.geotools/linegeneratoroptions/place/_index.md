@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Place
-second_title: Aspose.GIS för .NET API Referens
-description: LineGeneratorOptions fast egendom. Placera läge i genererade celler.
+title: "LineGeneratorOptions.Place"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineGeneratorOptions egenskap. Placeringstillstånd i genererade celler"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geotools/linegeneratoroptions/place/
 ---
 ## LineGeneratorOptions.Place property
 
-Placera läge i genererade celler.
+Placeringstillstånd i genererade celler.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [LineGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

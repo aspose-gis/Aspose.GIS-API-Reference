@@ -1,14 +1,14 @@
 ---
-title: Feature.SetValueNull
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Anger värdet för attributet tillnull .
+title: "Feature.SetValueNull"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature-metod. Anger attributets värde till null"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis/feature/setvaluenull/
 ---
 ## Feature.SetValueNull method
 
-Anger värdet för attributet till`null` .
+Sätter attributets värde till `null`.
 
 ```csharp
 public void SetValueNull(string attributeName)
@@ -20,17 +20,17 @@ public void SetValueNull(string attributeName)
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidOperationException | Värdet på detta attribut kan inte vara Null. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
-| ArgumentNullException | Attributnamnet är`null`. |
+| InvalidOperationException | Värdet för detta attribut kan inte vara Null. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
+| ArgumentNullException | Attributnamnet är `null`. |
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

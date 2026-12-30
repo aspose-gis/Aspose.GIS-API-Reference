@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Base
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystemParameters fast egendom. Geografisk bas SRS SRS som projektionen tillämpas på. Du MÅSTE ställa in den här egenskapen till att intenull värde för att skapa giltig SRS den här egenskapen har ingen standard.
+title: "ProjectedSpatialReferenceSystemParameters.Base"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystemParameters egenskap. Basgeografiskt SRS som projektionen tillämpas på. Du MÅSTE sätta denna egenskap till ett icke‑null‑värde för att skapa ett giltigt SRS; denna egenskap har inget standardvärde."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Base property
 
-Geografisk bas SRS (SRS som projektionen tillämpas på). Du MÅSTE ställa in den här egenskapen till att inte`null` värde för att skapa giltig SRS, den här egenskapen har ingen standard.
+Basgeografiskt SRS (SRS som projektionen appliceras på). Du MÅSTE sätta denna egenskap till ett icke‑`null`‑värde för att skapa ett giltigt SRS, denna egenskap har inget standardvärde.
 
 ```csharp
 public GeographicSpatialReferenceSystem Base { get; set; }
@@ -18,7 +18,7 @@ public GeographicSpatialReferenceSystem Base { get; set; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSmallerOrEqual
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Väljer funktioner med ett attributvärde som är mindre eller lika med det angivna värdet.
+title: "FeaturesSequence.WhereSmallerOrEqual"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence-metod. Väljer funktioner med attributvärde som är mindre än eller lika med det angivna värdet"
 type: docs
-weight: 160
+weight: 170
 url: /sv/net/aspose.gis/featuressequence/wheresmallerorequal/
 ---
 ## FeaturesSequence.WhereSmallerOrEqual&lt;T&gt; method
 
-Väljer funktioner med ett attributvärde som är mindre eller lika med det angivna värdet.
+Väljer objekt med attributvärde mindre än eller lika med det angivna värdet.
 
 ```csharp
 public virtual FeaturesSequence WhereSmallerOrEqual<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereSmallerOrEqual<T>(string attributeName, T v
 
 | Parameter | Beskrivning |
 | --- | --- |
-| T | Typ av värde att jämföra mot. |
-| attributeName | Attribut att filtrera efter. |
-| value | Värde att jämföra mot. |
+| T | Typ av värde att jämföra med. |
+| attributeName | Attribut att filtrera på. |
+| värde | Värde att jämföra med. |
 
 ### Returvärde
 
-Funktioner med attributvärde mindre eller lika med det angivna värdet.
+Funktioner med attributvärde som är mindre än eller lika med det angivna värdet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Inget attribut med ett sådant namn finns i denna funktionssekvens. |
+| ArgumentException | Inget attribut med sådant namn finns i denna features-sekvens. |
 
 ### Se även
 
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

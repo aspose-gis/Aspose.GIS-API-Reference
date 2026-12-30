@@ -1,7 +1,7 @@
 ---
-title: InMemoryDriver.OpenLayer
-second_title: Aspose.GIS för .NET API Referens
-description: InMemoryDriver metod. Öppnar ett lager för läsning.
+title: "InMemoryDriver.OpenLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "InMemoryDriver-metod. Öppnar ett lager för läsning"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.inmemory/inmemorydriver/openlayer/
@@ -16,12 +16,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
@@ -29,7 +29,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [InMemoryDriver](../)
-* namnutrymme [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Drivers.Kml
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för KMLformatet.
+title: "Drivers.Kml"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för KML-format"
 type: docs
-weight: 110
+weight: 150
 url: /sv/net/aspose.gis/drivers/kml/
 ---
 ## Drivers.Kml property
@@ -18,7 +18,7 @@ public static KmlDriver Kml { get; }
 
 * class [KmlDriver](../../../aspose.gis.formats.kml/kmldriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

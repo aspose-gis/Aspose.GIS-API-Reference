@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.Count
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection fast egendom. Får antalet geometrier i den här samlingen.
+title: "GeometryCollection.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection egenskap. Hämtar antalet geometrier i denna samling"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/geometrycollection/count/
 ---
 ## GeometryCollection.Count property
 
-Får antalet geometrier i den här samlingen.
+Hämtar antalet geometrier i denna samling.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Antalet om geometrier.
+Antalet geometrier.
 
 ### Se även
 
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

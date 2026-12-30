@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystem fast egendom. Enhet som används för vinkelvärden i denna SRS och för vinkelparametrar förProjection . Matchar vinkelenheten förBase .
+title: "ProjectedSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystem egenskap. Enhet som används för vinkelförhållanden i detta SRS och för vinkelför parametrar av Projection. Matchar vinkel enheten för Base"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/
 ---
 ## ProjectedSpatialReferenceSystem.AngularUnit property
 
-Enhet, som används för vinkelvärden i denna SRS och för vinkelparametrar för[`Projection`](../projection/) . Matchar vinkelenheten för[`Base`](../base/) .
+Enhet som används för vinkelförhållanden i detta SRS och för vinkelför parametrar av [`Projection`](../projection/). Matchar vinkel enheten för [`Base`](../base/).
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

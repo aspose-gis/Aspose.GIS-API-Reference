@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS för .NET API Referens
-description: VerticalSpatialReferenceSystem fast egendom. KastarInvalidOperationException  eftersom Vertical SRS inte har geografiskt datum.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VerticalSpatialReferenceSystem-egenskap. Kastar InvalidOperationException eftersom Vertical SRS inte har geografisk datum"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-KastarInvalidOperationException , eftersom Vertical SRS inte har geografiskt datum.
+Kastar InvalidOperationException, eftersom Vertikalt SRS inte har geografiskt datum.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

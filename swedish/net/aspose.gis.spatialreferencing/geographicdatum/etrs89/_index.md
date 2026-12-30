@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.Etrs89
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicDatum fast egendom. ETRS 89 datum.
+title: "GeographicDatum.Etrs89"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicDatum egenskap. ETRS 89 datum"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/geographicdatum/etrs89/
 ---
 ## GeographicDatum.Etrs89 property
 
-ETRS 89 datum.
+ETRS 89-datum.
 
 ```csharp
 public static GeographicDatum Etrs89 { get; }
@@ -17,7 +17,7 @@ public static GeographicDatum Etrs89 { get; }
 ### Se även
 
 * class [GeographicDatum](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

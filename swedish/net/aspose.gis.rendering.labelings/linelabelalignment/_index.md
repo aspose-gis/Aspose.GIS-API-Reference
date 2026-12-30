@@ -1,22 +1,22 @@
 ---
-title: Enum LineLabelAlignment
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Labelings.LineLabelAlignment uppräkning. Anger hur etiketten är justerad med linjen.
+title: "Enum LineLabelAlignment"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelAlignment enum. Anger hur etiketten är justerad med linjen."
 type: docs
-weight: 1640
+weight: 4090
 url: /sv/net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 ## LineLabelAlignment enumeration
 
-Anger hur etiketten är justerad med linjen.
+Specificerar hur etiketten är justerad med linjen.
 
 ```csharp
 public enum LineLabelAlignment
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
 | Horizontal | `0` | Ingen justering. Etiketten är horisontell. |
 | Parallel | `1` | Etiketten är parallell med linjen. |
@@ -24,7 +24,7 @@ public enum LineLabelAlignment
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

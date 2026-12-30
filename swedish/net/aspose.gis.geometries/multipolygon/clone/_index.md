@@ -1,14 +1,14 @@
 ---
-title: MultiPolygon.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: MultiPolygon metod. Klonar den här instansen.
+title: "MultiPolygon.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiPolygon-metod. Klonar denna instans"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/multipolygon/clone/
 ---
 ## MultiPolygon.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [MultiPolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multipolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

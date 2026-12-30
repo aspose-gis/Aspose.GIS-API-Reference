@@ -1,7 +1,7 @@
 ---
-title: ShapefileDriver.EditLayer
-second_title: Aspose.GIS för .NET API Referens
-description: ShapefileDriver metod. Öppnar ett lager för redigering.
+title: "ShapefileDriver.EditLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ShapefileDriver metod. Öppnar ett lager för redigering"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
@@ -16,21 +16,21 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Det gick inte att läsa funktionen från filen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Fel vid läsning av objektet från filen. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
@@ -38,8 +38,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,20 +53,20 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | ShapefileOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | ShapefileOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,12 +80,12 @@ public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | ShapefileOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | ShapefileOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
@@ -93,7 +93,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

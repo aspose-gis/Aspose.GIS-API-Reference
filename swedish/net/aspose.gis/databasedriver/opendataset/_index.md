@@ -1,7 +1,7 @@
 ---
-title: DatabaseDriver.OpenDataset
-second_title: Aspose.GIS för .NET API Referens
-description: DatabaseDriver metod. Öppnar datasetet.
+title: "DatabaseDriver.OpenDataset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "DatabaseDriver metod. Öppnar datasetet."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/databasedriver/opendataset/
@@ -16,25 +16,25 @@ public abstract Dataset OpenDataset(IDbConnection connection)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| connection | IDbConnection | Öppnad anslutning till databasen. |
+| anslutning | IDbConnection | Öppnad anslutning till databasen. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Anslutningen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentNullException | Anslutningen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [DatabaseDriver](../)
-* namnutrymme [Aspose.Gis](../../databasedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

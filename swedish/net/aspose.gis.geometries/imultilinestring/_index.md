@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiLineString
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.IMultiLineString gränssnitt. AMultiLineString är en endimensionellGeometryCollection vars element ärLineString s.
+title: "Gränssnitt IMultiLineString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.IMultiLineString-gränssnitt. En MultiLineString är en endimensionell GeometryCollection vars element är LineStrings"
 type: docs
-weight: 1050
+weight: 2830
 url: /sv/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-A[`MultiLineString`](../multilinestring/) är en endimensionell[`GeometryCollection`](../geometrycollection/) vars element är[`LineString`](../linestring/) s.
+En [`MultiLineString`](../multilinestring/) är en endimensionell [`GeometryCollection`](../geometrycollection/) vars element är [`LineString`](../linestring/)s.
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
@@ -16,14 +16,14 @@ public interface IMultiLineString : IMultiCurve
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
 ### Se även
 
 * interface [IMultiCurve](../imulticurve/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

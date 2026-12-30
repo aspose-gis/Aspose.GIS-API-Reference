@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicSpatialReferenceSystemParameters byggare. Default_Constructor
+title: "GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicSpatialReferenceSystemParameters konstruktor. Standardkonstruktorn"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/geographicspatialreferencesystemparameters/
 ---
 ## GeographicSpatialReferenceSystemParameters constructor
 
-Default_Constructor
+Standardkonstruktören.
 
 ```csharp
 public GeographicSpatialReferenceSystemParameters()
@@ -17,7 +17,7 @@ public GeographicSpatialReferenceSystemParameters()
 ### Se även
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

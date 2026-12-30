@@ -1,28 +1,28 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: Aspose.GIS för .NET API Referens
-description: DatabaseDriverOptions fast egendom. Bestämmer hur de okända geometriernas SRS för databasen ska hanteras när de läggs till i lagret. Standardvärdet ärThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "DatabaseDriverOptions-egenskapen. Bestämmer hur den okända geometrins SRS för databasen ska hanteras när den läggs till lagret. Standardvärdet är ThrowException"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-Bestämmer hur de okända geometriernas SRS för databasen ska hanteras när de läggs till i lagret. Standardvärdet ärThrowException .
+Bestämmer hur den okända geometriens SRS för databasen ska hanteras när de läggs till i lagret. Standardvärdet är ThrowException.
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Detta är ett skapande alternativ - det påverkar inte öppningen.
+Detta är ett skapandealternativ - det påverkar inte öppning.
 
 ### Se även
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* namnutrymme [Aspose.Gis](../../databasedriveroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Extent.op_Inequality
-second_title: Aspose.GIS för .NET API Referens
-description: Extent metod. Implementerar operatorn .
+title: "Extent.op_Inequality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent‑metod. Implementerar !=‑operatorn"
 type: docs
 weight: 240
 url: /sv/net/aspose.gis/extent/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(Extent left, Extent right)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| left | Extent | Första argumentet. |
-| right | Extent | Andra argumentet. |
+| vänster | Utbredning | Första argumentet. |
+| höger | Utbredning | Andra argumentet. |
 
 ### Returvärde
 
-Värde som indikerar om argument inte är lika.
+Värde som indikerar om argumenten inte är lika.
 
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

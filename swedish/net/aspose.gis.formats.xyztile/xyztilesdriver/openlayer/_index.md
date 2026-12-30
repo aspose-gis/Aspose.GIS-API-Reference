@@ -1,14 +1,14 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Aspose.GIS för .NET API Referens
-description: XyzTilesDriver metod. Öppnar brickuppsättningen.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "XyzTilesDriver‑metod. Öppnar tile‑uppsättningen."
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
 ---
 ## XyzTilesDriver.OpenLayer method
 
-Öppnar brickuppsättningen.
+Öppnar tiles‑uppsättningen.
 
 ```csharp
 public XyzTiles OpenLayer(XyzConnection connection)
@@ -16,24 +16,24 @@ public XyzTiles OpenLayer(XyzConnection connection)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| connection | XyzConnection | En anslutning för XyzTiles-formatet. |
+| anslutning | XyzConnection | En anslutning för XyzTiles-formatet. |
 
 ### Returvärde
 
-Ett exempel på[`XyzTiles`](../../xyztiles/).
+En instans av [`XyzTiles`](../../xyztiles/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Anslutningen är`null`. |
+| ArgumentNullException | Anslutningen är `null`. |
 
 ### Se även
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* namnutrymme [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

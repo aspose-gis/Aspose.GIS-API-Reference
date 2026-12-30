@@ -1,14 +1,14 @@
 ---
-title: Drivers.EsriAscii
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för Esri AscII rasterformat.
+title: "Drivers.EsriAscii"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för Esri AscII rasterformatet"
 type: docs
-weight: 20
+weight: 30
 url: /sv/net/aspose.gis/drivers/esriascii/
 ---
 ## Drivers.EsriAscii property
 
-En drivrutin för Esri AscII rasterformat.
+En drivrutin för rasterformatet Esri AscII.
 
 ```csharp
 public static EsriAsciiDriver EsriAscii { get; }
@@ -18,7 +18,7 @@ public static EsriAsciiDriver EsriAscii { get; }
 
 * class [EsriAsciiDriver](../../../aspose.gis.formats.esriascii/esriasciidriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

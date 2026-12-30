@@ -1,34 +1,38 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon fast egendom. Får den yttre ringen.
+title: "Polygon.ExteriorRing"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-egenskap. Hämtar den yttre ringen."
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/polygon/exteriorring/
 ---
 ## Polygon.ExteriorRing property
 
-Får den yttre ringen.
+Hämtar den yttre ringen.
 
 ```csharp
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### Fastighetsvärde
+### Returvärde
 
-Den yttre ringen.
+Den yttre ringen. Den returnerar [`ILinearRing`](../../ilinearring/).
+
+### Property Value
+
+Den yttre ringen. Den returnerar [`ILinearRing`](../../ilinearring/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av denna geometri och[`SpatialReferenceSystem`](../spatialreferencesystem/) av argument är båda inte`null` och är inte lika med varandra. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för denna geometri och [`SpatialReferenceSystem`](../spatialreferencesystem/) för argumentet är båda inte `null` och är inte lika varandra. |
 
 ### Se även
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

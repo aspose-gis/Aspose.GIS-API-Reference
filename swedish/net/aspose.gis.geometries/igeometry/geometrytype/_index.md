@@ -1,20 +1,20 @@
 ---
-title: IGeometry.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry fast egendom. Hämtar typen av geometri.
+title: "IGeometry.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-egenskap. Hämtar geometrins typ"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/igeometry/geometrytype/
 ---
 ## IGeometry.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

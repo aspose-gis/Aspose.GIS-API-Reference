@@ -1,14 +1,14 @@
 ---
-title: Surface.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: Surface metod. Får en redigerbar kopia av denna geometri.
+title: "Surface.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Surface-metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/surface/toeditable/
 ---
 ## Surface.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public Surface ToEditable()
@@ -21,7 +21,7 @@ En redigerbar kopia av denna geometri.
 ### Se även
 
 * class [Surface](../)
-* namnutrymme [Aspose.Gis.Geometries](../../surface/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

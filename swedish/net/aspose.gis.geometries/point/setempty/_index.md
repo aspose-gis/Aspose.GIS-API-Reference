@@ -1,14 +1,14 @@
 ---
-title: Point.SetEmpty
-second_title: Aspose.GIS för .NET API Referens
-description: Point metod. gör dettaGeometry tomt.
+title: "Point.SetEmpty"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Point metod. Gör denna geometri tom"
 type: docs
 weight: 140
 url: /sv/net/aspose.gis.geometries/point/setempty/
 ---
 ## Point.SetEmpty method
 
-gör detta[`Geometry`](../../geometry/) tomt.
+Gör denna [`Geometry`](../../geometry/) tom.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

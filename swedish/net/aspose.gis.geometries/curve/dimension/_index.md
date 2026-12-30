@@ -1,14 +1,14 @@
 ---
-title: Curve.Dimension
-second_title: Aspose.GIS för .NET API Referens
-description: Curve fast egendom. Får den topologiska dimensionen av dettaGeometry .
+title: "Curve.Dimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Curve‑egenskapen. Hämtar den topologiska dimensionen för denna Geometri"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/curve/dimension/
 ---
 ## Curve.Dimension property
 
-Får den topologiska dimensionen av detta[`Geometry`](../../geometry/) .
+Hämtar den topologiska dimensionen för denna [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Curve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

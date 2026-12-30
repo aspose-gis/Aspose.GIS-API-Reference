@@ -1,20 +1,20 @@
 ---
-title: CircularString.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString fast egendom. Hämtar typen av geometri.
+title: "CircularString.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString egenskap. Hämtar geometrins typ"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/circularstring/geometrytype/
 ---
 ## CircularString.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

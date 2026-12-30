@@ -1,9 +1,9 @@
 ---
-title: Class RasterDriver
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.RasterDriver klass. En drivrutin för ett specifikt rasterbaserat format.
+title: "Klass RasterDriver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.RasterDriver-klass. En drivrutin för ett specifikt rasterbaserat format"
 type: docs
-weight: 1460
+weight: 3900
 url: /sv/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
@@ -16,13 +16,13 @@ public abstract class RasterDriver : Driver
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Får ett värde som indikerar om den här drivrutinen kan öppna rasterlager. |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Hämtar ett värde som indikerar om den här drivrutinen kan öppna rasterlager. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | Öppnar lagret för läsning. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | Öppnar lagret för läsning. |
@@ -32,7 +32,7 @@ public abstract class RasterDriver : Driver
 ### Se även
 
 * class [Driver](../driver/)
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

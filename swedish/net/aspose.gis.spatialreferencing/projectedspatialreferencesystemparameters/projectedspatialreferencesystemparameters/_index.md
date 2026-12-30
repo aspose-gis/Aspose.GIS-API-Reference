@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystemParameters byggare. Default_Constructor
+title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystemParameters-konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters constructor
 
-Default_Constructor
+Skapar ny instans.
 
 ```csharp
 public ProjectedSpatialReferenceSystemParameters()
@@ -17,7 +17,7 @@ public ProjectedSpatialReferenceSystemParameters()
 ### Se även
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

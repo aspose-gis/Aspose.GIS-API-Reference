@@ -1,14 +1,14 @@
 ---
-title: PolygonGeneratorOptions.Seed
-second_title: Aspose.GIS för .NET API Referens
-description: PolygonGeneratorOptions fast egendom. Ett tal som används för att beräkna startvärdet för en sekvens av pseudoslumptal.
+title: "PolygonGeneratorOptions.Seed"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PolygonGeneratorOptions egenskap. Ett tal som används för att beräkna frövärdet för en sekvens av pseudorandomiserade tal"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.geotools/polygongeneratoroptions/seed/
 ---
 ## PolygonGeneratorOptions.Seed property
 
-Ett tal som används för att beräkna startvärdet för en sekvens av pseudoslumptal.
+Ett tal som används för att beräkna frövärdet för en sekvens av pseudoslumpmässiga tal.
 
 ```csharp
 public int Seed { get; set; }
@@ -17,7 +17,7 @@ public int Seed { get; set; }
 ### Se även
 
 * class [PolygonGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

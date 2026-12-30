@@ -1,14 +1,14 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: Aspose.GIS för .NET API Referens
-description: XyzConnection byggare. Skapa en ny instans avXyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "XyzConnection konstruktor. Skapa en ny instans av XyzConnection"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-Skapa en ny instans av[`XyzConnection`](../) .
+Skapa en ny instans av [`XyzConnection`](../).
 
 ```csharp
 public XyzConnection(string urlTemplate)
@@ -16,12 +16,12 @@ public XyzConnection(string urlTemplate)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| urlTemplate | String | URL-mall för webbadress till servern. Den här mallen innehåller {z}, {x} och {y} platshållare. |
+| urlTemplate | String | Tile server URL‑mall. Denna mall innehåller platshållarna {z}, {x} och {y}. |
 
 ### Se även
 
 * class [XyzConnection](../)
-* namnutrymme [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.FileGdb
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.FileGdbnamnutrymme tillhandahåller klasser för att arbeta med ESRI File Geodatabas format.
+title: "Aspose.Gis.Formats.FileGdb"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.FileGdb-namespace tillhandahåller klasser för att arbeta med ESRI File Geodatabase-formatet"
 type: docs
-weight: 50
+weight: 250
 url: /sv/net/aspose.gis.formats.filegdb/
 ---
-`Aspose.Gis.Formats.FileGdb`namnutrymme tillhandahåller klasser för att arbeta med ESRI File Geodatabas format.
+`Aspose.Gis.Formats.FileGdb` namnrymd tillhandahåller klasser för att arbeta med ESRI File Geodatabase‑format.
 
 ## Klasser
 
 | Klass | Beskrivning |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | Ett koordinatprecisionsrutnät inuti ett FileGDB-lager. |
+| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | Ett koordinatprecisionrutnät inuti ett FileGDB-lager. |
 | [FileGdbDriver](./filegdbdriver/) | En drivrutin för ESRI File Geodatabase-formatet. |
-| [FileGdbOptions](./filegdboptions/) | Drivrutinsspecifika alternativ för FileGDB-format. |
+| [FileGdbOptions](./filegdboptions/) | Drivrutinsspecifika alternativ för FileGDB-formatet. |
 
 

@@ -1,7 +1,7 @@
 ---
-title: JoinOptions.JoinOptions
-second_title: Aspose.GIS för .NET API Referens
-description: JoinOptions byggare. Skapa en ny instans.
+title: "JoinOptions.JoinOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "JoinOptions-konstruktor. Skapa en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
@@ -17,7 +17,7 @@ public JoinOptions()
 ### Se även
 
 * class [JoinOptions](../)
-* namnutrymme [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

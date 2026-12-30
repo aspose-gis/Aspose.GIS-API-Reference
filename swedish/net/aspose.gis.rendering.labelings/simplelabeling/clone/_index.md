@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling metod. Klonar den här instansen.
+title: "SimpleLabeling.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-metod. Klonar detta objekt."
 type: docs
 weight: 150
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/clone/
 ---
 ## SimpleLabeling.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public SimpleLabeling Clone()
@@ -21,7 +21,7 @@ En klon av denna instans.
 ### Se även
 
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

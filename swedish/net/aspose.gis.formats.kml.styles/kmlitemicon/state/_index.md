@@ -1,14 +1,14 @@
 ---
-title: KmlItemIcon.State
-second_title: Aspose.GIS för .NET API Referens
-description: KmlItemIcon fast egendom. Anger aktuell status för NetworkLink eller Folder. Standardvärdet ärNone .
+title: "KmlItemIcon.State"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlItemIcon egenskap. Anger det aktuella tillståndet för NetworkLink eller mapp. Standardvärdet är None"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.kml.styles/kmlitemicon/state/
 ---
 ## KmlItemIcon.State property
 
-Anger aktuell status för NetworkLink eller Folder. Standardvärdet ärNone .
+Anger det aktuella tillståndet för NetworkLink eller mapp. Standardvärdet är None.
 
 ```csharp
 public KmlItemIconStates State { get; set; }
@@ -18,7 +18,7 @@ public KmlItemIconStates State { get; set; }
 
 * enum [KmlItemIconStates](../../kmlitemiconstates/)
 * class [KmlItemIcon](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

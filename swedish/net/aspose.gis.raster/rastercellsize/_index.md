@@ -1,9 +1,9 @@
 ---
-title: Class RasterCellSize
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Raster.RasterCellSize klass. Beskriver storleken skalan och rotationen av en rastercell på en karta.
+title: "Klass RasterCellSize"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Raster.RasterCellSize-klass. Beskriver storleksskalan och rotationen för en rastercell på en karta"
 type: docs
-weight: 1370
+weight: 3810
 url: /sv/net/aspose.gis.raster/rastercellsize/
 ---
 ## RasterCellSize class
@@ -16,31 +16,31 @@ public class RasterCellSize : IRasterCellSize
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | Default_Constructor |
+| [RasterCellSize](rastercellsize/)() | Skapa en instans av `RasterCellSize`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Beräkna pixelhöjden. |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Hämtar eller ställer in x-komponenten av pixelbredden (x-skalan). |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Hämtar eller ställer in y-komponenten för pixelhöjden (y-skalan), vanligtvis negativ. |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Hämtar eller ställer in x-komponenten av pixelhöjden (x-skev). |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Hämtar eller ställer in y-komponenten av pixelbredden (y-skev). |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Hämtar eller anger x-komponenten av pixelbredden (x-skala). |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Hämtar eller anger y-komponenten av pixelhöjden (y-skala), vanligtvis negativ. |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Hämtar eller anger x-komponenten av pixelhöjden (x-skev). |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Hämtar eller anger y-komponenten av pixelbredden (y-skev). |
 | [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Beräkna pixelbredden. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | Returnerar en sträng som representerar det aktuella objektet. |
 
 ### Se även
 
 * interface [IRasterCellSize](../irastercellsize/)
-* namnutrymme [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

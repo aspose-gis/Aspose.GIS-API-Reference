@@ -1,14 +1,14 @@
 ---
-title: Map.Resolution
-second_title: Aspose.GIS för .NET API Referens
-description: Map fast egendom. Upplösning som ska användas för att rendera denna karta och för att konvertera mellanMeasurement . Standard är 96.
+title: "Map.Resolution"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Map-egenskap. Upplösning som ska användas för att rendera den här kartan och för att konvertera mellan Measurement. Standardvärdet är 96."
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.rendering/map/resolution/
 ---
 ## Map.Resolution property
 
-Upplösning som ska användas för att rendera denna karta och för att konvertera mellan[`Measurement`](../../measurement/) . Standard är 96.
+Upplösning som ska användas för att rendera den här kartan och för att konvertera mellan [`Measurement`](../../measurement/). Standardvärdet är 96.
 
 ```csharp
 public double Resolution { get; set; }
@@ -16,14 +16,14 @@ public double Resolution { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är negativt eller lika med 0. |
 
 ### Se även
 
 * class [Map](../)
-* namnutrymme [Aspose.Gis.Rendering](../../map/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: Aspose.GIS för .NET API Referens
-description: KmlBalloonStyle fast egendom. Styr om ballongen visas eller döljs. Standardvärdet ärShow
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlBalloonStyle egenskap. Styr om ballongen visas eller döljs. Standardvärdet är Visa"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-Styr om ballongen visas eller döljs. Standardvärdet ärShow
+Styr om ballongen visas eller döljs. Standardvärdet är Visa
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
@@ -18,7 +18,7 @@ public KmlDisplayModes DisplayMode { get; set; }
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.MinimumStarVertex
-second_title: Aspose.GIS för .NET API Referens
-description: StarGeneratorOptions fast egendom. Minsta yttre vertex på den genererade sidan.
+title: "StarGeneratorOptions.MinimumStarVertex"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "StarGeneratorOptions egenskap. Den minsta yttre vertexen för den genererade sidan"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/
 ---
 ## StarGeneratorOptions.MinimumStarVertex property
 
-Minsta yttre vertex på den genererade sidan.
+Den minsta yttre hörnet på den genererade sidan.
 
 ```csharp
 public int MinimumStarVertex { get; set; }
@@ -17,7 +17,7 @@ public int MinimumStarVertex { get; set; }
 ### Se även
 
 * class [StarGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

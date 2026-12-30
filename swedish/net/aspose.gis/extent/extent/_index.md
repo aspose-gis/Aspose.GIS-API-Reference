@@ -1,7 +1,7 @@
 ---
-title: Extent.Extent
-second_title: Aspose.GIS för .NET API Referens
-description: Extent byggare. Skapar ny instans.
+title: "Extent.Extent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/extent/extent/
@@ -17,8 +17,8 @@ public Extent()
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,14 +32,14 @@ public Extent(SpatialReferenceSystem srs)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) förknippas med denna omfattning. Kan vara`null` för att indikera att SRS är okänd. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associerad med detta område. Kan vara `null` för att indikera att SRS är okänt. |
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -55,15 +55,15 @@ public Extent(double xMin, double yMin, double xMax, double yMax, SpatialReferen
 | --- | --- | --- |
 | xMin | Double | Minsta X-värde. |
 | yMin | Double | Minsta Y-värde. |
-| xMax | Double | Maximalt X-värde. |
-| yMax | Double | Maximalt Y-värde. |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) förknippas med denna omfattning. Kan vara`null` för att indikera att SRS är okänd. |
+| xMax | Double | Största X-värde. |
+| yMax | Double | Största Y-värde. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associerad med detta område. Kan vara `null` för att indikera att SRS är okänt. |
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

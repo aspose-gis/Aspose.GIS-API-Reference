@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Aspose.GIS för .NET API Referens
-description: MultiSurface byggare. Initierar en ny instans avMultiSurface class.
+title: "MultiSurface.MultiSurface"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiSurface-konstruktor. Initierar en ny instans av MultiSurface-klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-Initierar en ny instans av[`MultiSurface`](../) class.
+Initierar en ny instans av [`MultiSurface`](../)-klassen.
 
 ```csharp
 public MultiSurface()
@@ -17,7 +17,7 @@ public MultiSurface()
 ### Se även
 
 * class [MultiSurface](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multisurface/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

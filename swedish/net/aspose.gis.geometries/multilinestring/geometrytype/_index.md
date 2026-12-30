@@ -1,20 +1,20 @@
 ---
-title: MultiLineString.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: MultiLineString fast egendom. Hämtar typen av geometri.
+title: "MultiLineString.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiLineString-egenskap. Hämtar typen av geometri"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/multilinestring/geometrytype/
 ---
 ## MultiLineString.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiLineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multilinestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

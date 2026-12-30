@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.AsInMemory
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Skapa en lagerklon som InMemoryformat.
+title: "VectorLayer.AsInMemory"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer metod. Skapa en lagerklon i InMemory-formatet"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis/vectorlayer/asinmemory/
 ---
 ## VectorLayer.AsInMemory method
 
-Skapa en lagerklon som InMemory-format.
+Skapa ett lagerklon som InMemory-format.
 
 ```csharp
 public VectorLayer AsInMemory()
@@ -16,12 +16,12 @@ public VectorLayer AsInMemory()
 
 ### Returvärde
 
-InMemory Layer.
+InMemory-lagret.
 
 ### Se även
 
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

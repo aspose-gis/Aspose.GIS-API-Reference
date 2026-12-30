@@ -1,31 +1,31 @@
 ---
-title: GmlOptions.SchemaLocation
-second_title: Aspose.GIS för .NET API Referens
-description: GmlOptions fast egendom. Mellanslagsseparerad lista med URIpar. Första URI i varje par är en URI för namnutrymmet andra URI är ett sökväg till XMLschema för namnutrymmet. Om satt tillnull GmlDriver kommer att försöka läsa schemaLocation från rotelementet i dokumentet. Standard ärnull .
+title: "GmlOptions.SchemaLocation"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GmlOptions egenskap. Blankstegsseparerad lista med URI-par. Första URI:n i varje par är en URI för namnrymden, andra URI:n är en sökväg till XML-schemat för namnrymden. Om den är satt till null kommer GmlDriver att försöka läsa schemaLocation från dokumentets rottag. Standardvärdet är null"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.gml/gmloptions/schemalocation/
 ---
 ## GmlOptions.SchemaLocation property
 
-Mellanslagsseparerad lista med URI-par. Första URI i varje par är en URI för namnutrymmet, andra URI är ett sökväg till XML-schema för namnutrymmet. Om satt till`null` ,[`GmlDriver`](../../gmldriver/) kommer att försöka läsa schemaLocation från rotelementet i dokumentet. Standard är`null` .
+Blankstegsseparerad lista med URI-par. Första URI:n i varje par är en URI för namnrymden, andra URI:n är en sökväg till XML-schemat för namnrymden. Om den är satt till `null`, [`GmlDriver`](../../gmldriver/) kommer att försöka läsa schemaLocation från dokumentets rottag. Standardvärdet är `null`.
 
 ```csharp
 public string SchemaLocation { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Aspose.GIS använder XML-schema för GML-fil för att skapa[`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) Som standard extraheras schemaplatsen från attributet schemaLocation. Om det inte finns något sådant attribut eller om det pekar på en ogiltig plats kommer Aspose.GIS inte att läsa GML-filen. I det här fallet - ställ in det här alternativet så att Aspose.GIS kan ladda schema.
+Aspose.GIS använder XML-schemat för GML-filen för att skapa [`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/). Som standard extraheras schemalokationen från schemaLocation-attributet. Om ett sådant attribut saknas eller pekar på en ogiltig plats, kommer Aspose.GIS att misslyckas med att läsa GML-filen. I så fall - sätt detta alternativ så att Aspose.GIS kan ladda schemat.
 
-### Exempel
+## Exempel
 
 "http://site.com/namespace http://site.com/schema.xsd"
 
 ### Se även
 
 * class [GmlOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

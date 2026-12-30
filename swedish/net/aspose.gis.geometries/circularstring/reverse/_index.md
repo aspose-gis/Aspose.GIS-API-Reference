@@ -1,14 +1,14 @@
 ---
-title: CircularString.Reverse
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString metod. Omvänd ordning på punkterna i dettaCircularString .
+title: "CircularString.Reverse"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString metod. Vänder ordningen på punkterna i denna CircularString"
 type: docs
 weight: 170
 url: /sv/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-Omvänd ordning på punkterna i detta[`CircularString`](../) .
+Vänder ordningen på punkterna i denna [`CircularString`](../).
 
 ```csharp
 public override void Reverse()
@@ -17,7 +17,7 @@ public override void Reverse()
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

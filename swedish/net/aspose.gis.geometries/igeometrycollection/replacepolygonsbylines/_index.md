@@ -1,14 +1,14 @@
 ---
-title: IGeometryCollection.ReplacePolygonsByLines
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometryCollection metod. Får polygoner representerade som linjer i denna geometri.
+title: "IGeometryCollection.ReplacePolygonsByLines"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometryCollection‑metoden. Hämtar polygoner representerade som linjer i denna geometri"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/
 ---
 ## IGeometryCollection.ReplacePolygonsByLines method
 
-Får polygoner representerade som linjer i denna geometri.
+Hämtar polygoner som representeras som linjer i den här geometrin.
 
 ```csharp
 public IGeometryCollection ReplacePolygonsByLines()
@@ -16,18 +16,18 @@ public IGeometryCollection ReplacePolygonsByLines()
 
 ### Returvärde
 
-En geometri som inte har några polygongeometrier. Följande transformation tillämpas: Polygon s är linearized (omvandlas tillLineStrings)MultiPolygon s ansluts tillMultiLineStrings
+En geometri som inte har polygongeometrier. Följande transformationer tillämpas: Polygoner linjäriseras (omvandlas till LineString‑objekt) MultiPolygoner slås samman till MultiLineString‑objekt
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
 ### Se även
 
 * interface [IGeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Driver
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer fast egendom. FårDriver som instansierade det här lagret.
+title: "VectorLayer.Driver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer-egenskap. Hämtar Driver som skapade detta lager"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/vectorlayer/driver/
 ---
 ## VectorLayer.Driver property
 
-Får`Driver` som instansierade det här lagret.
+Hämtar `Driver` som skapade detta lager.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

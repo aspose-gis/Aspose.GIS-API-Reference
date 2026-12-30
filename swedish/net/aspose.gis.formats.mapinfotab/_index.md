@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.MapInfoTab
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.MapInfoTab namnutrymme tillhandahåller klasser för att arbeta med MapInfo Tabformat.
+title: "Aspose.Gis.Formats.MapInfoTab"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.MapInfoTab namnutrymme tillhandahåller klasser för att arbeta med MapInfo Tab-format"
 type: docs
-weight: 150
+weight: 380
 url: /sv/net/aspose.gis.formats.mapinfotab/
 ---
-`Aspose.Gis.Formats.MapInfoTab` namnutrymme tillhandahåller klasser för att arbeta med MapInfo Tab-format.
+`Aspose.Gis.Formats.MapInfoTab` namnrymd tillhandahåller klasser för att arbeta med MapInfo Tab-format.
 
 ## Klasser
 

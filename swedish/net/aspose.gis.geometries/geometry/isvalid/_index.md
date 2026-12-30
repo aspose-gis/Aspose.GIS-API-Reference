@@ -1,14 +1,14 @@
 ---
-title: Geometry.IsValid
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry fast egendom. Får ett värde som indikerar om denna instans är giltig.
+title: "Geometry.IsValid"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-egenskap. Hämtar ett värde som indikerar om denna instans är giltig"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.geometries/geometry/isvalid/
 ---
 ## Geometry.IsValid property
 
-Får ett värde som indikerar om denna instans är giltig.
+Hämtar ett värde som anger om detta objekt är giltigt.
 
 ```csharp
 public bool IsValid { get; }
@@ -17,7 +17,7 @@ public bool IsValid { get; }
 ### Se även
 
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

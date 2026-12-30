@@ -1,9 +1,9 @@
 ---
-title: Class SldImportOptions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Sld.SldImportOptions klass. Alternativ för import av Styled Layer Descriptorfil Sld.
+title: "Klass SldImportOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Sld.SldImportOptions klass. Alternativ för import av Styled Layer Descriptor-filen Sld"
 type: docs
-weight: 1790
+weight: 4240
 url: /sv/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
@@ -16,19 +16,19 @@ public class SldImportOptions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [SldImportOptions](sldimportoptions/)() | Default_Constructor |
+| [SldImportOptions](sldimportoptions/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Avgör om Aspose.GIS tillåts ladda källor från Internet. Om inställt på`false` scheman med absoluta URI:er som inte börjar med 'file://' skulle inte laddas. Standard är`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Bestämmer om Aspose.GIS får ladda källor från Internet. Om den är `false` kommer scheman med absoluta URI:er som inte börjar med 'file://' inte att laddas. Standard är `false`. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

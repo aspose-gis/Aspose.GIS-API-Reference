@@ -1,14 +1,14 @@
 ---
-title: MixedGeometrySymbolizer.PointSymbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: MixedGeometrySymbolizer fast egendom. Anger en symboliserare som ska användas för punktgeometrier i lagret.
+title: "MixedGeometrySymbolizer.PointSymbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MixedGeometrySymbolizer egenskap. Anger en symbolizer att använda för punktgeometrier i lagret"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PointSymbolizer property
 
-Anger en symboliserare som ska användas för punktgeometrier i lagret.
+Anger en symbolizer att använda för punktgeometrier i lagret.
 
 ```csharp
 public VectorSymbolizer PointSymbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer PointSymbolizer { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

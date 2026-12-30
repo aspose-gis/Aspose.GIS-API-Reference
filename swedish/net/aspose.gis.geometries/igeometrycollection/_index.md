@@ -1,14 +1,14 @@
 ---
-title: Interface IGeometryCollection
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.IGeometryCollection gränssnitt. AIGeometryCollection är enIGeometry som är en samling av en eller flera geometrier.
+title: "Gränssnitt IGeometryCollection"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.IGeometryCollection-gränssnitt. En IGeometryCollection är en IGeometry som är en samling av en eller flera geometrier."
 type: docs
-weight: 1010
+weight: 2790
 url: /sv/net/aspose.gis.geometries/igeometrycollection/
 ---
 ## IGeometryCollection interface
 
-A`IGeometryCollection` är en[`IGeometry`](../igeometry/) som är en samling av en eller flera geometrier.
+En `IGeometryCollection` är en [`IGeometry`](../igeometry/) som är en samling av en eller flera geometrier.
 
 ```csharp
 public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeometryCollection>, 
@@ -17,25 +17,25 @@ public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeome
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Får antalet geometrier i den här samlingen. |
-| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Får en[`IGeometry`](../igeometry/) vid angivet index. |
+| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Hämtar antalet geometrier i denna samling. |
+| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Hämtar en [`IGeometry`](../igeometry/) på det angivna indexet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Hittar en punkt som garanterat finns på en av ytorna i denna samling. |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Får polygoner representerade som linjer i denna geometri. |
-| [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Får en redigerbar kopia av denna geometri. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Får ungefärlig eller likvärdig icke-kurv version av denna geometri med standard`tolerans` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Får ungefärlig eller likvärdig icke-kurv version av denna geometri med den angivna`tolerans` . |
+| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Hittar en punkt som garanterat ligger på en av ytorna i denna samling. |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Hämtar polygoner som representeras som linjer i den här geometrin. |
+| [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med standard `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med den angivna `tolerance`. |
 
 ### Se även
 
 * interface [IGeometry](../igeometry/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.MapLayer klass. AMapLayer är en basklass för lager inutiMap.
+title: "Klass MapLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.MapLayer-klass. En MapLayer är en basklass för lager i Map"
 type: docs
-weight: 1730
+weight: 4180
 url: /sv/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-A`MapLayer` är en basklass för lager inuti[`Map`](../map/).
+En `MapLayer` är en basklass för lager i [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -16,19 +16,19 @@ public abstract class MapLayer : IDisposable
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opacitet för lagret. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Förfogar över resurser. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Frigör resurser. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

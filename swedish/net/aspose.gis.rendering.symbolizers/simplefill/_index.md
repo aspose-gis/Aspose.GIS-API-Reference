@@ -1,14 +1,14 @@
 ---
-title: Class SimpleFill
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Symbolizers.SimpleFill klass. Enkel polygonsymboliserare.
+title: "Klass SimpleFill"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Symbolizers.SimpleFill-klass. Enkel polygon-symboliserare"
 type: docs
-weight: 1940
+weight: 4390
 url: /sv/net/aspose.gis.rendering.symbolizers/simplefill/
 ---
 ## SimpleFill class
 
-Enkel polygonsymboliserare.
+Enkel polygon-symbolizer.
 
 ```csharp
 public class SimpleFill : VectorSymbolizer
@@ -16,37 +16,37 @@ public class SimpleFill : VectorSymbolizer
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [SimpleFill](simplefill/#constructor)() | Skapar ny instans. |
-| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Initierar en ny instans av`SimpleFill` class. |
+| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Initierar en ny instans av klassen `SimpleFill`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | En återuppringning som används för att konfigurera denna symboliserare innan en funktion renderas. |
-| [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Anger färg och genomskinlighet för fyllning. |
+| [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Anger färgen och transparensen för fyllning. |
 | [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Anger fyllningsstilen. |
 | [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Anger horisontell förskjutning från en punktposition till den renderade formen. |
-| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Anger färg och transparens som ges till linjen. |
+| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Anger färgen och transparensen som ges till linjen. |
 | [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Anger avståndet från början av en linje till början av ett streckmönster. |
-| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Anger en matris med avstånd som anger längden på omväxlande streck och mellanslag med streckade linjer. |
-| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Bestämmer hur linjer renderas vid skärningspunkten mellan linjesegment. |
-| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Anger hur symbollinjerna ska ritas. |
+| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Anger en array av avstånd som specificerar längderna på alternerande streck och mellanslag i streckade linjer. |
+| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Bestämmer hur linjer renderas vid korsning av linjesegment. |
+| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Anger hur symbol‑linjerna ska ritas. |
 | [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplefill/strokewidth/) { get; set; } | Anger linjens bredd. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Anger vertikal offset från en polygonplats till den renderade formen. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Anger vertikal förskjutning från en polygonposition till den renderade formen. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Klonar den här instansen. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Klonar detta objekt. |
 
 ### Se även
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

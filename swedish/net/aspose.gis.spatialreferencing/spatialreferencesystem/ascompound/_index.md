@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem fast egendom. Returnerar denna SRS konverterad tillCompoundSpatialReferenceSystem . AnvändIsCompound för att ta reda på om konvertering är möjlig.
+title: "SpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-egenskap. Returnerar detta SRS konverterat till CompoundSpatialReferenceSystem. Använd IsCompound för att ta reda på om konvertering är möjlig"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/
 ---
 ## SpatialReferenceSystem.AsCompound property
 
-Returnerar denna SRS konverterad till[`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/) . Använd[`IsCompound`](../iscompound/) för att ta reda på om konvertering är möjlig.
+Returnerar detta SRS konverterat till [`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/). Använd [`IsCompound`](../iscompound/) för att ta reda på om konvertering är möjlig.
 
 ```csharp
 public virtual CompoundSpatialReferenceSystem AsCompound { get; }
@@ -16,7 +16,7 @@ public virtual CompoundSpatialReferenceSystem AsCompound { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Konvertering är inte möjlig. |
 
@@ -24,7 +24,7 @@ public virtual CompoundSpatialReferenceSystem AsCompound { get; }
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

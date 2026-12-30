@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleFill metod. Klonar den här instansen.
+title: "SimpleFill.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleFill‑metod. Klonar denna instans."
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.rendering.symbolizers/simplefill/clone/
 ---
 ## SimpleFill.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public SimpleFill Clone()
@@ -21,7 +21,7 @@ En klon av denna instans.
 ### Se även
 
 * class [SimpleFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

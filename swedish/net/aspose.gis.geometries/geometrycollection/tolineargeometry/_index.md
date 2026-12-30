@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.ToLinearGeometry
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection metod. Får ungefärlig eller likvärdig ickekurv version av denna geometri med standardtolerans .
+title: "GeometryCollection.ToLinearGeometry"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection-metod. Hämtar en ungefärlig eller motsvarande icke-kurvversion av denna geometri med standardtoleransen"
 type: docs
 weight: 220
 url: /sv/net/aspose.gis.geometries/geometrycollection/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-Får ungefärlig eller likvärdig icke-kurv version av denna geometri med standard`tolerans` .
+Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med standard `tolerance`.
 
 ```csharp
 public IGeometryCollection ToLinearGeometry()
@@ -16,11 +16,11 @@ public IGeometryCollection ToLinearGeometry()
 
 ### Returvärde
 
-En geometri som inte har några kurvgeometrier. Detta är motsvarigheten till[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) with default`tolerans` . Standard`tolerans` s värde är beroende av[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) av denna geometri:  För projicerad SRS är toleransen 0,001 meter (i SRS-enheter) För geografisk SRS Tolerans är`1e-5` grader (i SRS-enheter) För okänd SRS Tolerans är`1e-5` Se mer information om vilka transformationer som tillämpas[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) specifikation.
+En geometri som saknar kurvgeometrier. Detta är motsvarigheten till [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) med standard-`tolerance`. Standard-`tolerance`s värde beror på [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) för denna geometri:  För projicerade SRS är toleransen 0,001 meter (i SRS-enheter)  För geografiska SRS är toleransen `1e-5` grader (i SRS-enheter)  För okända SRS är toleransen `1e-5`  För mer detaljer om vilka transformationer som tillämpas, se specifikationen för [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Denna geometri är ogiltig på ett sådant sätt att operationen inte kan slutföras. |
 
@@ -28,14 +28,14 @@ En geometri som inte har några kurvgeometrier. Detta är motsvarigheten till[`T
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-Får ungefärlig eller likvärdig icke-kurv version av denna geometri med den angivna`tolerans` .
+Hämtar en ungefärlig eller ekvivalent icke-kurvversion av denna geometri med den angivna `tolerance`.
 
 ```csharp
 public IGeometryCollection ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IGeometryCollection ToLinearGeometry(double tolerance)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| tolerance | Double | Den`tolerans`att använda. Resultatet blir garanterat mindre än`tolerans` bort från den krökta geometrin. |
+| tolerans | Double | Den `tolerance` som ska användas. Resultatet garanteras vara mindre än `tolerance` från den kurviga geometrin. |
 
 ### Returvärde
 
-En geometri som inte har några kurvgeometrier. Följande transformationer tillämpas: CircularString s är linearized (omvandlas tillLineString s med specificerad*tolerance* )CompoundCurve s ansluts till`LineString` sCurvePolygon s förvandlas tillPolygon sMultiCurve s förvandlas tillMultiCurve sMultiSurface s förvandlas tillMultiPolygon s Som ett resultat[`HasCurveGeometry`](../../igeometry/hascurvegeometry/) av utgångsgeometrin är`false` .
+En geometri som saknar kurvgeometrier. Följande transformationer tillämpas: CircularStrings linjäriseras (omvandlas till LineStrings med angiven *tolerance*), CompoundCurves slås ihop till `LineString`s, CurvePolygons omvandlas till Polygons, MultiCurves omvandlas till MultiCurves, MultiSurfaces omvandlas till MultiPolygons. Som resultat är [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) för utdata-geometrin `false`.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolerans` är mindre än eller lika med`0` . |
+| ArgumentOutOfRangeException | `tolerance` är mindre än eller lika med `0`. |
 | InvalidOperationException | Denna geometri är ogiltig på ett sådant sätt att operationen inte kan slutföras. |
 
 ### Se även
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

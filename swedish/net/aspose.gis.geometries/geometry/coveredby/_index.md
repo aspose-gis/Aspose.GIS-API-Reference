@@ -1,7 +1,7 @@
 ---
-title: Geometry.CoveredBy
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Bestämmer om denna geometri täcks av en specificerad geometri.
+title: "Geometry.CoveredBy"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-metod. Bestämmer om denna geometri täcks av en specificerad geometri"
 type: docs
 weight: 150
 url: /sv/net/aspose.gis.geometries/geometry/coveredby/
@@ -16,23 +16,23 @@ public bool CoveredBy(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri. |
+| annan | IGeometry | En geometri. |
 
 ### Returvärde
 
-`true`om denna geometri är "spatialt täckt av" en annan geometri.`false` annars.
+`true` om denna geometri är \"rumsligt täckt av\" en annan geometri. `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod testar om en geometri täcks av en annan i termer av DE-9IM skärningsmatris. Denna metod motsvarar:
+Denna metod testar om en geometri täcks av en annan i termer av DE-9IM-intersectionsmatrisen. Denna metod är ekvivalent med:
 
 ```csharp
 other.Covers(this);
@@ -44,7 +44,7 @@ other.Covers(this);
 * method [Covers](../../igeometry/covers/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.X
-second_title: Aspose.GIS för .NET API Referens
-description: Point fast egendom. Hämtar eller ställer in ett värde för xkoordinaten.
+title: "Point.X"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Point egenskap. Hämtar eller anger ett värde för x-koordinaten"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.geometries/point/x/
 ---
 ## Point.X property
 
-Hämtar eller ställer in ett värde för x-koordinaten.
+Hämtar eller anger ett värde för x-koordinaten.
 
 ```csharp
 public double X { get; set; }
@@ -17,7 +17,7 @@ public double X { get; set; }
 ### Se även
 
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

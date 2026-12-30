@@ -1,9 +1,9 @@
 ---
-title: Class Renderer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Renderer klass. En basklass för renderare.
+title: "Klass Renderer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Renderer klass. En basklass för renderare"
 type: docs
-weight: 1770
+weight: 4220
 url: /sv/net/aspose.gis.rendering/renderer/
 ---
 ## Renderer class
@@ -16,14 +16,14 @@ public abstract class Renderer
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Återger kartan. |
-| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Återger kartan. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Renderar karta. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Renderar karta. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: Aspose.GIS för .NET API Referens
-description: NearPointsCleanerOptions byggare. Skapa en instans med initfält som standard.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "NearPointsCleanerOptions‑konstruktorn. Skapar en instans med init‑fält som standard"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
@@ -17,14 +17,14 @@ public NearPointsCleanerOptions()
 ### Se även
 
 * class [NearPointsCleanerOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-Skapa kopia av instans[`NearPointsCleanerOptions`](../) .
+Skapa en kopia av instansen [`NearPointsCleanerOptions`](../).
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
@@ -32,12 +32,12 @@ public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | Källobjektet. |
+| källa | NearPointsCleanerOptions | Källobjektet. |
 
 ### Se även
 
 * class [NearPointsCleanerOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

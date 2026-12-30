@@ -1,0 +1,47 @@
+---
+title: "Klass Ellipse"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Ellipse klass."
+type: docs
+weight: 570
+url: /sv/net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/
+---
+## Ellipse class
+
+```csharp
+public class Ellipse : GraphicalObject, IEquatable<Ellipse>
+```
+
+## Konstruktörer
+
+| Namn | Beskrivning |
+| --- | --- |
+| [Ellipse](ellipse/)() | Standardkonstruktören. |
+
+## Egenskaper
+
+| Namn | Beskrivning |
+| --- | --- |
+| [Brush](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/brush/) { get; set; } |  |
+| [Coordinate1](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/coordinate1/) { get; set; } |  |
+| [Coordinate2](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/coordinate2/) { get; set; } |  |
+| override [GraphicalObjectType](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/graphicalobjecttype/) { get; } |  |
+| [Pen](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/pen/) { get; set; } |  |
+
+## Metoder
+
+| Namn | Beskrivning |
+| --- | --- |
+| [Equals](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/equals/#equals)(Ellipse) |  |
+| override [Equals](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/equals/#equals_1)(object) |  |
+| override [GetHashCode](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/gethashcode/)() |  |
+| [operator ==](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/op_equality/) |  |
+| [operator !=](../../aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/op_inequality/) |  |
+
+### Se även
+
+* class [GraphicalObject](../graphicalobject/)
+* namespace [Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects](../../aspose.gis.common.formats.mapinfo.graphicalobjects/)
+* assembly [Aspose.GIS](../../)
+
+

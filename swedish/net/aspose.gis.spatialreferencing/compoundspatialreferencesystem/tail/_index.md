@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.Tail
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Andra underliggande SRS.
+title: "CompoundSpatialReferenceSystem.Tail"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Andra underliggande SRS"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/tail/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Tail { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

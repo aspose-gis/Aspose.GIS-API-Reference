@@ -1,0 +1,22 @@
+---
+title: "WktWriter.Options"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "WktWriter egenskap."
+type: docs
+weight: 20
+url: /sv/net/aspose.gis.common.formats.wkt/wktwriter/options/
+---
+## WktWriter.Options property
+
+```csharp
+public WktWriterOptions Options { get; }
+```
+
+### Se även
+
+* class [WktWriterOptions](../../wktwriteroptions/)
+* class [WktWriter](../)
+* namespace [Aspose.Gis.Common.Formats.Wkt](../../wktwriter/)
+* assembly [Aspose.GIS](../../../)
+
+

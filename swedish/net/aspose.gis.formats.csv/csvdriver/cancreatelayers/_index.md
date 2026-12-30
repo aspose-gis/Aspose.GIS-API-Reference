@@ -1,27 +1,27 @@
 ---
-title: CsvDriver.CanCreateLayers
-second_title: Aspose.GIS för .NET API Referens
-description: CsvDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+title: "CsvDriver.CanCreateLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvDriver egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.csv/csvdriver/cancreatelayers/
 ---
 ## CsvDriver.CanCreateLayers property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa vektorlager; annat,`false` .
+`true`, om denna drivrutin kan skapa vektorlager; annars, `false`.
 
 ### Se även
 
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

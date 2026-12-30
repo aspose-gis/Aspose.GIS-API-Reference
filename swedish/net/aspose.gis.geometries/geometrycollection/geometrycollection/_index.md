@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection byggare. Initierar en ny instans avGeometryCollection class.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection konstruktor. Initierar en ny instans av klassen GeometryCollection"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-Initierar en ny instans av[`GeometryCollection`](../) class.
+Initierar en ny instans av klassen [`GeometryCollection`](../).
 
 ```csharp
 public GeometryCollection()
@@ -17,7 +17,7 @@ public GeometryCollection()
 ### Se även
 
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

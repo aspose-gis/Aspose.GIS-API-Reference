@@ -1,14 +1,14 @@
 ---
-title: Dataset.Driver
-second_title: Aspose.GIS för .NET API Referens
-description: Dataset fast egendom. FårDriver som instansierade denna datauppsättning.
+title: "Dataset.Driver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Dataset-egenskap. Hämtar den Driver som skapade detta dataset"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-Får`Driver` som instansierade denna datauppsättning.
+Hämtar `Driver` som skapade detta dataset.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* namnutrymme [Aspose.Gis](../../dataset/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

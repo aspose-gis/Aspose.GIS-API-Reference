@@ -1,27 +1,27 @@
 ---
-title: Extent.IsValid
-second_title: Aspose.GIS för .NET API Referens
-description: Extent fast egendom. Avgör om dettaExtent är giltig.
+title: "Extent.IsValid"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent‑egenskap. Avgör om detta Extent är giltigt"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/extent/isvalid/
 ---
 ## Extent.IsValid property
 
-Avgör om detta[`Extent`](../) är giltig.
+Avgör om detta [`Extent`](../) är giltigt.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-En giltig omfattning har icke-negativ[`Width`](../width/) och[`Height`](../height/) . Dessutom är inte alla dess värden`NaN` och finita.
+Ett giltigt extent har icke‑negativ [`Width`](../width/) och [`Height`](../height/). Dessutom är alla dess värden varken `NaN` och är ändliga.
 
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

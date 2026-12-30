@@ -1,14 +1,14 @@
 ---
-title: Class Renderers
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Renderers klass. Renderers för alla format som stöds.
+title: "Klass Renderers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Renderers-klass. Renderare för alla stödda format"
 type: docs
-weight: 1780
+weight: 4230
 url: /sv/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
 
-Renderers för alla format som stöds.
+Renderare för alla stödda format.
 
 ```csharp
 public static class Renderers
@@ -16,16 +16,16 @@ public static class Renderers
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | En renderare som renderar till BMP-formatet. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | En renderare som renderar till JPEG-format. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | En renderare som renderar till PNG-format. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | En renderare som renderar till SVG-format. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | En renderare som renderar till JPEG-formatet. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | En renderare som renderar till PNG-formatet. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | En renderare som renderar till SVG-formatet. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

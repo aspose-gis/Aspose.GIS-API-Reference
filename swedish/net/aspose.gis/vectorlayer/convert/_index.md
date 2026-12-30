@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.Convert
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Konvertera ett lager till ett annat format.
+title: "VectorLayer.Convert"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer metod. Konvertera ett lager till ett annat format"
 type: docs
-weight: 200
+weight: 220
 url: /sv/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
@@ -17,23 +17,23 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| sourcePath | String | Sökväg till lagret som kommer att konverteras. |
-| sourceDriver | FileDriver | Formatdrivrutinen för källlagret. |
-| destinationPath | String | Sökväg till lagret som skapas som ett resultat av konverteringen. |
+| sourcePath | String | Sökväg till lagret som ska konverteras. |
+| sourceDriver | FileDriver | Formatdrivrutinen för källagret. |
+| destinationPath | String | Sökväg till lagret som kommer att skapas som resultat av konverteringen. |
 | destinationDriver | FileDriver | Formatdrivrutinen för destinationslagret. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Endera av vägarna är`null`. |
+| ArgumentNullException | Någon av sökvägarna är `null`. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,24 +48,24 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Sökväg till lagret som kommer att konverteras. |
-| sourceDriver | FileDriver | Formatdrivrutinen för källlagret. |
-| destinationPath | AbstractPath | Sökväg till lagret som skapas som ett resultat av konverteringen. |
+| sourcePath | AbstractPath | Sökväg till lagret som ska konverteras. |
+| sourceDriver | FileDriver | Formatdrivrutinen för källagret. |
+| destinationPath | AbstractPath | Sökväg till lagret som kommer att skapas som resultat av konverteringen. |
 | destinationDriver | FileDriver | Formatdrivrutinen för destinationslagret. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Endera av vägarna är`null`. |
+| ArgumentNullException | Någon av sökvägarna är `null`. |
 
 ### Se även
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,30 +80,30 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| sourcePath | String | Sökväg till lagret som kommer att konverteras. |
-| sourceDriver | FileDriver | Formatdrivrutinen för källlagret. |
-| destinationPath | String | Sökväg till lagret som skapas som ett resultat av konverteringen. |
+| sourcePath | String | Sökväg till lagret som ska konverteras. |
+| sourceDriver | FileDriver | Formatdrivrutinen för källagret. |
+| destinationPath | String | Sökväg till lagret som kommer att skapas som resultat av konverteringen. |
 | destinationDriver | FileDriver | Formatdrivrutinen för destinationslagret. |
-| options | ConversionOptions | Alternativ för konverteringsproceduren. |
+| alternativ | ConversionOptions | Alternativ för konverteringsproceduren. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Endera av vägarna är`null`. |
+| ArgumentNullException | Någon av sökvägarna är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Rumsligt referenssystem specificerat i*options* stöds inte av*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation av funktioners geometri från källans rumsliga referenssystem till det rumsliga referenssystemet för målet misslyckades. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Det rumsliga referenssystemet som anges i *options* stöds inte av *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation av geometrin för funktionerna från källans rumsliga referenssystem till målens rumsliga referenssystem misslyckades. |
 
 ### Se även
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -118,22 +118,22 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Sökväg till lagret som kommer att konverteras. |
-| sourceDriver | FileDriver | Formatdrivrutinen för källlagret. |
-| destinationPath | AbstractPath | Sökväg till lagret som skapas som ett resultat av konverteringen. |
+| sourcePath | AbstractPath | Sökväg till lagret som ska konverteras. |
+| sourceDriver | FileDriver | Formatdrivrutinen för källagret. |
+| destinationPath | AbstractPath | Sökväg till lagret som kommer att skapas som resultat av konverteringen. |
 | destinationDriver | FileDriver | Formatdrivrutinen för destinationslagret. |
-| options | ConversionOptions | Alternativ för konverteringsproceduren. |
+| alternativ | ConversionOptions | Alternativ för konverteringsproceduren. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Endera av vägarna är`null`. |
+| ArgumentNullException | Någon av sökvägarna är `null`. |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Rumsligt referenssystem specificerat i*options* stöds inte av*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation av funktioners geometri från källans rumsliga referenssystem till det rumsliga referenssystemet för målet misslyckades. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Det rumsliga referenssystemet som anges i *options* stöds inte av *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation av geometrin för funktionerna från källans rumsliga referenssystem till målens rumsliga referenssystem misslyckades. |
 
 ### Se även
 
@@ -141,7 +141,7 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GetUnit
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. HämtaUnitav dimension.
+title: "SpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Hämta enhet för dimensionen."
 type: docs
 weight: 210
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/getunit/
 ---
 ## SpatialReferenceSystem.GetUnit method
 
-Hämta[`Unit`](../../unit/)av dimension.
+Hämta [`Unit`](../../unit/) för dimension.
 
 ```csharp
 public abstract Unit GetUnit(int dimension)
@@ -20,19 +20,19 @@ public abstract Unit GetUnit(int dimension)
 
 ### Returvärde
 
-Måttenhet.
+Enhet för dimension.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större eller lika med[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större än eller lika med [`DimensionsCount`](../dimensionscount/) |
 
 ### Se även
 
 * class [Unit](../../unit/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

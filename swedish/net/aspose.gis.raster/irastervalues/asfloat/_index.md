@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsFloat
-second_title: Aspose.GIS för .NET API Referens
-description: IRasterValues metod. Konverterar specificerad banddata till enfloat värde.
+title: "IRasterValues.AsFloat"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IRasterValues‑metoden. Konverterar den angivna banddata till ett float‑värde"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.raster/irastervalues/asfloat/
 ---
 ## IRasterValues.AsFloat method
 
-Konverterar specificerad banddata till en`float` värde.
+Konverterar den angivna banddata till ett `float`-värde.
 
 ```csharp
 public float AsFloat(int bandIndex = 0)
@@ -16,7 +16,7 @@ public float AsFloat(int bandIndex = 0)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| bandIndex | Int32 | Bandets index. Numrering börjar från 0. |
+| bandIndex | Int32 | Indexet för bandet. Numreringen börjar från 0. |
 
 ### Returvärde
 
@@ -25,7 +25,7 @@ Det konverterade värdet.
 ### Se även
 
 * interface [IRasterValues](../)
-* namnutrymme [Aspose.Gis.Raster](../../irastervalues/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

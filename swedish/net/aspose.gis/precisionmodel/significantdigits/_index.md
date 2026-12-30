@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.SignificantDigits
-second_title: Aspose.GIS för .NET API Referens
-description: PrecisionModel fast egendom. Får ett antal signifikanta siffror i en precisionsmodell om den är avrundad.
+title: "PrecisionModel.SignificantDigits"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PrecisionModel egenskap. Hämtar antalet signifikanta siffror i en precisionmodell om den är avrundad"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/precisionmodel/significantdigits/
 ---
 ## PrecisionModel.SignificantDigits property
 
-Får ett antal signifikanta siffror i en precisionsmodell om den är avrundad.
+Hämtar antalet signifikanta siffror i en precisionmodell om den avrundar.
 
 ```csharp
 public abstract int SignificantDigits { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Antal signifikanta siffror om detta är en avrundad precisionsmodell. -1 om detta är en exakt precisionsmodell.
+Antal signifikanta siffror om detta är en avrundad precisionmodell. -1 om detta är en exakt precisionmodell.
 
 ### Se även
 
 * class [PrecisionModel](../)
-* namnutrymme [Aspose.Gis](../../precisionmodel/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

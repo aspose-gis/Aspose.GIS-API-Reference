@@ -1,14 +1,14 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions klass. Alternativ förSimplifySegments .
+title: "Klass SimplifySegmentsOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.GeoTools.SimplifySegmentsOptions-klass. Alternativ för SimplifySegments"
 type: docs
-weight: 860
+weight: 2620
 url: /sv/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-Alternativ för[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+Alternativ för [`SimplifySegments`](../geometryoperations/simplifysegments/).
 
 ```csharp
 public class SimplifySegmentsOptions
@@ -16,26 +16,26 @@ public class SimplifySegmentsOptions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Skapa en instans med init-fält som standard. |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Skapa kopia av instans`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Skapa en kopia av instansen `SimplifySegmentsOptions`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Parameter för kontroll är punkt nära linjesegmentet. Standardvärdet är 0. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Skapa kopia av objektet. |
+| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Skapa en kopia av objektet. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

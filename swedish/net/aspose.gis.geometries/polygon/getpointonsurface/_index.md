@@ -1,14 +1,14 @@
 ---
-title: Polygon.GetPointOnSurface
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon metod. Hittar en punkt som garanterat finns på denna polygon.
+title: "Polygon.GetPointOnSurface"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-metod. Hittar en punkt som garanterat ligger på denna polygon."
 type: docs
 weight: 140
 url: /sv/net/aspose.gis.geometries/polygon/getpointonsurface/
 ---
 ## Polygon.GetPointOnSurface method
 
-Hittar en punkt som garanterat finns på denna polygon.
+Hittar en punkt som garanterat ligger på denna polygon.
 
 ```csharp
 public override IPoint GetPointOnSurface()
@@ -16,19 +16,19 @@ public override IPoint GetPointOnSurface()
 
 ### Returvärde
 
-En punkt på denna polygon. En tom punkt om denna polygon inte har något inre.
+En punkt på denna polygon. En tom punkt om polygonen saknar innersida.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | Polygon är ogiltig på ett sådant sätt att operationen inte kan slutföras. |
+| InvalidOperationException | Polygon är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

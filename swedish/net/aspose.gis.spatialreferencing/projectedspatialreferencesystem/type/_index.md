@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Type
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystem fast egendom. ReturnerarProjected .
+title: "ProjectedSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystem egenskap. Returnerar Projected"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-ReturnerarProjected .
+Returnerar Projected.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [ProjectedSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenDatasets
-second_title: Aspose.GIS för .NET API Referens
-description: FileDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan öppna datauppsättningar.
+title: "FileDriver.CanOpenDatasets"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileDriver-egenskap. Hämtar ett värde som indikerar om denna drivrutin kan öppna dataset."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/filedriver/canopendatasets/
 ---
 ## FileDriver.CanOpenDatasets property
 
-Får ett värde som indikerar om den här drivrutinen kan öppna datauppsättningar.
+Hämtar ett värde som indikerar om denna drivrutin kan öppna dataset.
 
 ```csharp
 public virtual bool CanOpenDatasets { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan öppna datauppsättningar; annat,`false` .
+`true` om denna drivrutin kan öppna dataset; annars `false`.
 
 ### Se även
 
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

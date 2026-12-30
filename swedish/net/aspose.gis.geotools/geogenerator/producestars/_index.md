@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Aspose.GIS för .NET API Referens
-description: GeoGenerator metod. Skapar en rad stjärnor alla inom en given omfattning.
+title: "GeoGenerator.ProduceStars"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoGenerator metod. Skapar en array av stjärnor, alla inom ett givet omfång"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Skapar en rad stjärnor, alla inom en given omfattning.
+Skapar en array av stjärnor, alla inom ett angivet omfång.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
@@ -16,21 +16,21 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Extent | Specificerat område (se[`Utsträckning`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Alternativ för att skapa polygoner (se[`StarGeneratorOptions`](../../stargeneratoroptions/)) |
+| rect | Extent | Specificerat område (se [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Polygon‑skapandealternativ (se [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
 ### Returvärde
 
-Array av stjärnor (se uppräkning av[`Ipolygon`](../../../aspose.gis.geometries/ipolygon/))
+Array av stjärnor (se uppräkning av [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Antal stjärnor måste vara rivjärn än en. |
-| NullReferenceException | Omfattning måste ha ett värde (inte vara NULL) |
-| ArgumentException | Minsta och största längder måste vara olika och större än 3 |
-| ArgumentException | Den maximala längden måste vara större än den minsta |
+| ArgumentOutOfRangeException | Antalet stjärnor måste vara större än ett. |
+| NullReferenceException | Omfång måste ha ett värde (får inte vara NULL) |
+| ArgumentException | Det minsta och största längden måste vara olika och större än 3 |
+| ArgumentException | Den största längden måste vara större än den minsta |
 
 ### Se även
 
@@ -38,7 +38,7 @@ Array av stjärnor (se uppräkning av[`Ipolygon`](../../../aspose.gis.geometries
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../geogenerator/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

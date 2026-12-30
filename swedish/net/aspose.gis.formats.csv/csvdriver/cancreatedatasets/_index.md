@@ -1,27 +1,27 @@
 ---
-title: CsvDriver.CanCreateDatasets
-second_title: Aspose.GIS för .NET API Referens
-description: CsvDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+title: "CsvDriver.CanCreateDatasets"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvDriver egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa datamängder"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.csv/csvdriver/cancreatedatasets/
 ---
 ## CsvDriver.CanCreateDatasets property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa datauppsättningar; annat,`false` .
+`true`, om denna drivrutin kan skapa dataset; annars, `false`.
 
 ### Se även
 
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

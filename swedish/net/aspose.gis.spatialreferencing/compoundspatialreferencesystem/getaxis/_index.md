@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem metod. HämtaAxis som beskriver dimension.
+title: "CompoundSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem metod. Hämta Axis som beskriver dimensionen."
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/getaxis/
 ---
 ## CompoundSpatialReferenceSystem.GetAxis method
 
-Hämta[`Axis`](../../axis/) som beskriver dimension.
+Hämta [`Axis`](../../axis/) som beskriver dimension.
 
 ```csharp
 public override Axis GetAxis(int dimension)
@@ -24,15 +24,15 @@ Axel som beskriver dimension.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större eller lika med[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* är mindre än 0 eller större än eller lika med [`DimensionsCount`](../dimensionscount/) |
 
 ### Se även
 
 * class [Axis](../../axis/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

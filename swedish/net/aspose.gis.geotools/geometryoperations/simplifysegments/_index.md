@@ -1,9 +1,9 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryOperations metod. Ta bort punkter som ligger på samma segment.
+title: "GeometryOperations.SimplifySegments"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryOperations metod. Ta bort punkter som ligger på samma segment"
 type: docs
-weight: 50
+weight: 90
 url: /sv/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
@@ -16,19 +16,19 @@ public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOpt
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri för att ta bort extra punkt |
-| options | SimplifySegmentsOptions | Alternativ för att ta bort extra punkt |
+| geometri | IGeometry | Geometri för att ta bort extra punkt |
+| alternativ | SimplifySegmentsOptions | Alternativ för att ta bort extra punkt |
 
 ### Returvärde
 
-Geometrin efter borttagning av extra punkt
+Geometrin efter att ha tagit bort extra punkt
 
 ### Se även
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../geometryoperations/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

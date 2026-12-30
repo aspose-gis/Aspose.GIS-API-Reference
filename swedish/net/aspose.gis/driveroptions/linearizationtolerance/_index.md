@@ -1,7 +1,7 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Aspose.GIS för .NET API Referens
-description: DriverOptions fast egendom. En tolerans att använda för att linjärisera kurvgeometrier.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "DriverOptions egenskap. Ett toleransvärde att använda för att linjärisera kurvgeometrier"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/driveroptions/linearizationtolerance/
@@ -14,18 +14,18 @@ En tolerans att använda för att linjärisera kurvgeometrier.
 public double LinearizationTolerance { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Toleransen att övergå till[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) innan du lägger till geometrier.
+Toleransen att skicka till [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) innan geometrier läggs till.
 
-### Anmärkningar
+## Anmärkningar
 
-Detta är ett skapande alternativ - det påverkar inte öppning. Om drivrutinen inte stöder icke-linjära geometrier linjäriseras de automatiskt. Den här egenskapen anger ett argument till[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) metod som används för linjärisering.
+Detta är ett skapandealternativ - det påverkar inte öppning. Om drivrutinen inte stöder icke‑linjära geometrier linjäriseras de automatiskt. Denna egenskap specificerar ett argument till [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/)‑metoden som används för linjärisering.
 
 ### Se även
 
 * class [DriverOptions](../)
-* namnutrymme [Aspose.Gis](../../driveroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

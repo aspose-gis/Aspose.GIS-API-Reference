@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttributeCollection metod. Lägger till ett attribut till samlingen.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttributeCollection-metoden. Lägger till ett attribut i samlingen"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/featureattributecollection/add/
 ---
 ## FeatureAttributeCollection.Add method
 
-Lägger till ett attribut till samlingen.
+Lägger till ett attribut i samlingen.
 
 ```csharp
 public void Add(FeatureAttribute attribute)
@@ -16,13 +16,13 @@ public void Add(FeatureAttribute attribute)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Attributet att lägga till. |
+| attribut | FeatureAttribute | Attributet att lägga till. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributet är`null`. |
+| ArgumentNullException | Attributet är `null`. |
 | InvalidOperationException | Samlingen är låst. |
 | ArgumentException | Ett attribut med samma namn finns redan i samlingen. |
 
@@ -30,7 +30,7 @@ public void Add(FeatureAttribute attribute)
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

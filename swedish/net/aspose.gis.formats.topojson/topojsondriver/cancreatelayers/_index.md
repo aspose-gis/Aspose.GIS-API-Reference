@@ -1,27 +1,27 @@
 ---
-title: TopoJsonDriver.CanCreateLayers
-second_title: Aspose.GIS för .NET API Referens
-description: TopoJsonDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+title: "TopoJsonDriver.CanCreateLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "TopoJsonDriver-egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.topojson/topojsondriver/cancreatelayers/
 ---
 ## TopoJsonDriver.CanCreateLayers property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa vektorlager; annat,`false` .
+`true`, om denna drivrutin kan skapa vektorlager; annars, `false`.
 
 ### Se även
 
 * class [TopoJsonDriver](../)
-* namnutrymme [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

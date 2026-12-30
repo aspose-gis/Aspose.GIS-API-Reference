@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Storleken på gloria strecken runt text.
+title: "SimpleLabeling.HaloSize"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Storlek på halo-strecket runt texten"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-Storleken på gloria (strecken) runt text.
+Storleken på halo (kontur) runt texten.
 
 ```csharp
 public Measurement HaloSize { get; set; }
@@ -16,7 +16,7 @@ public Measurement HaloSize { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Värdet är negativt. |
 
@@ -24,7 +24,7 @@ public Measurement HaloSize { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

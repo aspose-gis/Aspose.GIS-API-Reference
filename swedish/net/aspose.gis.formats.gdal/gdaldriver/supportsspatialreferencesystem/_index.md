@@ -1,14 +1,14 @@
 ---
-title: GdalDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: GdalDriver metod. Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+title: "GdalDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GdalDriver metod. Bestämmer om angivet rumsligt referenssystem stöds av drivrutinen"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.formats.gdal/gdaldriver/supportsspatialreferencesystem/
 ---
 ## GdalDriver.SupportsSpatialReferenceSystem method
 
-Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+Bestämmer om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,13 +16,13 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Booleskt värde, som indikerar om specificerat rumsligt referenssystem stöds av föraren.
+Booleskt värde som indikerar om angivet spatial referenssystem stöds av drivrutinen.
 
-### Anmärkningar
+## Anmärkningar
 
 För GDAL är det enda stödda rumsliga referenssystemet WGS84.
 
@@ -30,7 +30,7 @@ För GDAL är det enda stödda rumsliga referenssystemet WGS84.
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GdalDriver](../)
-* namnutrymme [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

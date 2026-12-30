@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Dimension
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry fast egendom. Får den topologiska dimensionen av dettaIGeometry . Om dimensionen är okänd t.ex. för en tom GEOMETRYCOLLECTIONPoint returneras.
+title: "IGeometry.Dimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-egenskap. Hämtar den topologiska dimensionen för detta IGeometry. Om dimensionen är okänd, t.ex. för en tom GEOMETRYCOLLECTION, returneras Point"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/igeometry/dimension/
 ---
 ## IGeometry.Dimension property
 
-Får den topologiska dimensionen av detta[`IGeometry`](../) . Om dimensionen är okänd (t.ex. för en tom GEOMETRYCOLLECTION)Point returneras.
+Hämtar den topologiska dimensionen för detta [`IGeometry`](../). Om dimensionen är okänd (t.ex. för en tom GEOMETRYCOLLECTION) returneras Point.
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

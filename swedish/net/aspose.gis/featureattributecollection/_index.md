@@ -1,14 +1,14 @@
 ---
-title: Class FeatureAttributeCollection
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.FeatureAttributeCollection klass. AFeatureAttributeCollection definierar vilka attribut som är tillgängliga för enFeature .
+title: "Klass FeatureAttributeCollection"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.FeatureAttributeCollection-klass. En FeatureAttributeCollection definierar vilka attribut som är tillgängliga för ett Feature"
 type: docs
-weight: 150
+weight: 1640
 url: /sv/net/aspose.gis/featureattributecollection/
 ---
 ## FeatureAttributeCollection class
 
-A`FeatureAttributeCollection` definierar vilka attribut som är tillgängliga för en[`Feature`](../feature/) .
+En `FeatureAttributeCollection` definierar vilka attribut som är tillgängliga för en [`Feature`](../feature/).
 
 ```csharp
 public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
@@ -16,20 +16,20 @@ public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | Får antalet attribut i en[`Feature`](../feature/) . |
-| [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | Får ett värde som indikerar om denna attributsamling är låst. |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | Hämtar eller ställer in[`FeatureAttribute`](../featureattribute/) vid angivet index. |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | Hämtar eller ställer in[`FeatureAttribute`](../featureattribute/) med ett angivet namn. |
+| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | Hämtar antalet attribut i en [`Feature`](../feature/). |
+| [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | Hämtar ett värde som indikerar om denna attributsamling är låst. |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | Hämtar eller anger [`FeatureAttribute`](../featureattribute/) på det angivna indexet. |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | Hämtar eller anger [`FeatureAttribute`](../featureattribute/) med ett specificerat namn. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Add](../../aspose.gis/featureattributecollection/add/)(FeatureAttribute) | Lägger till ett attribut till samlingen. |
+| [Add](../../aspose.gis/featureattributecollection/add/)(FeatureAttribute) | Lägger till ett attribut i samlingen. |
 | [Contains](../../aspose.gis/featureattributecollection/contains/)(string) | Bestämmer om attributsamlingen innehåller ett attribut med det angivna namnet. |
-| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | Returnerar en uppräkning som itererar genom samlingen. |
+| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | Returnerar en enumerator som itererar genom samlingen. |
 | [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | Söker efter attributet och returnerar dess nollbaserade index. |
 | [Lock](../../aspose.gis/featureattributecollection/lock/)() | Låser denna attributsamling för att förhindra ytterligare ändringar. |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove)(int) | Tar bort attributet från samlingen. |
@@ -38,7 +38,7 @@ public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
 ### Se även
 
 * class [FeatureAttribute](../featureattribute/)
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.Placement
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Etikettplacering anger hur etiketter placeras i förhållande till objektets geometrier.
+title: "SimpleLabeling.Placement"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Etikettplacering anger hur etiketter placeras i förhållande till funktionernas geometrier"
 type: docs
 weight: 130
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/placement/
@@ -18,7 +18,7 @@ public LabelPlacement Placement { get; set; }
 
 * class [LabelPlacement](../../labelplacement/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

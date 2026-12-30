@@ -1,7 +1,7 @@
 ---
-title: Axis.Direction
-second_title: Aspose.GIS för .NET API Referens
-description: Axis fast egendom. Riktning för denna axel.
+title: "Axis.Direction"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Axis egenskap. Riktning för denna axel"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/axis/direction/
@@ -18,7 +18,7 @@ public AxisDirection Direction { get; }
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../axis/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

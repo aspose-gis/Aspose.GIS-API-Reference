@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.HorizontalInterval
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerPatternFill fast egendom. Anger det horisontella intervallet mellan markörer.
+title: "MarkerPatternFill.HorizontalInterval"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerPatternFill-egenskap. Anger det horisontella intervallet mellan markörer."
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterval/
@@ -18,7 +18,7 @@ public Measurement HorizontalInterval { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Drivers.GeoJson
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för GeoJSONformatet.
+title: "Drivers.GeoJson"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers-egenskap. En drivrutin för GeoJSON-formatet."
 type: docs
-weight: 60
+weight: 70
 url: /sv/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
 
-En drivrutin för GeoJSON-formatet.
+En drivrutin för GeoJSON‑formatet.
 
 ```csharp
 public static GeoJsonDriver GeoJson { get; }
@@ -18,7 +18,7 @@ public static GeoJsonDriver GeoJson { get; }
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

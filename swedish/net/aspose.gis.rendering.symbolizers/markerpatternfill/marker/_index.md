@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.Marker
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerPatternFill fast egendom. Anger markörsymbolen för fyllning.
+title: "MarkerPatternFill.Marker"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerPatternFill-egenskap. Anger markörsymboliseraren för fyllning."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.symbolizers/markerpatternfill/marker/
 ---
 ## MarkerPatternFill.Marker property
 
-Anger markörsymbolen för fyllning.
+Anger markörsymboliseraren för fyllning.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerPatternFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

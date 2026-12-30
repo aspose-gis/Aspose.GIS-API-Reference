@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Seed
-second_title: Aspose.GIS för .NET API Referens
-description: LineGeneratorOptions fast egendom. Ett tal som används för att beräkna startvärdet för en sekvens av pseudoslumptal.
+title: "LineGeneratorOptions.Seed"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineGeneratorOptions egenskap. Ett tal som används för att beräkna frövärdet för en sekvens av pseudorandomiserade tal"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geotools/linegeneratoroptions/seed/
 ---
 ## LineGeneratorOptions.Seed property
 
-Ett tal som används för att beräkna startvärdet för en sekvens av pseudoslumptal.
+Ett tal som används för att beräkna frövärdet för en sekvens av pseudoslumpmässiga tal.
 
 ```csharp
 public int Seed { get; set; }
@@ -17,7 +17,7 @@ public int Seed { get; set; }
 ### Se även
 
 * class [LineGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

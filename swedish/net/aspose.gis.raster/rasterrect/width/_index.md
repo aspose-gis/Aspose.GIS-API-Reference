@@ -1,14 +1,14 @@
 ---
-title: RasterRect.Width
-second_title: Aspose.GIS för .NET API Referens
-description: RasterRect fast egendom. Får bredd kolumner räknas.
+title: "RasterRect.Width"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterRect egenskap. Hämtar antalet kolumner i bredden"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-Får bredd (kolumner räknas).
+Hämtar bredd (kolumnantal).
 
 ```csharp
 public int Width { get; }
@@ -17,7 +17,7 @@ public int Width { get; }
 ### Se även
 
 * class [RasterRect](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterrect/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

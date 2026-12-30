@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPolygon
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.IMultiPolygon gränssnitt. AIMultiPolygon är en endimensionell IGeometryCollection vars element ärIPolygon s.
+title: "Gränssnitt IMultiPolygon"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.IMultiPolygon-gränssnitt. En IMultiPolygon är en endimensionell IGeometryCollection vars element är IPolygons."
 type: docs
-weight: 1070
+weight: 2850
 url: /sv/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-A`IMultiPolygon` är en endimensionell [`IGeometryCollection`](../igeometrycollection/) vars element är[`IPolygon`](../ipolygon/) s.
+En `IMultiPolygon` är en endimensionell [`IGeometryCollection`](../igeometrycollection/) vars element är [`IPolygon`](../ipolygon/)er.
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
@@ -16,14 +16,14 @@ public interface IMultiPolygon : IMultiSurface
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
 ### Se även
 
 * interface [IMultiSurface](../imultisurface/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

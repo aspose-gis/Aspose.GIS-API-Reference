@@ -1,30 +1,30 @@
 ---
-title: Enum GeographicAxisesOrder
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferencing.GeographicAxisesOrder uppräkning. Representerar axelordningen i geografisk SRS.
+title: "Enum GeographicAxisesOrder"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferencing.GeographicAxisesOrder enum. Representerar ordning av axlar i geografiskt SRS"
 type: docs
-weight: 2110
+weight: 4560
 url: /sv/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
 
-Representerar axelordningen i geografisk SRS.
+Representerar ordning av axlar i geografiskt SRS.
 
 ```csharp
 public enum GeographicAxisesOrder
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| Invalid | `-1` | Geografisk SRS är ogiltigt och axelordningen kan inte fastställas. |
-| LongitudeLatitude | `0` | Ordningen är (longitud, latitud). |
-| LatitudeLongitude | `1` | Ordningen är (latitud, longitud). |
+| Invalid | `-1` | Geografiskt SRS är ogiltigt och axelordning kan inte bestämmas. |
+| LongitudeLatitude | `0` | Ordningen är (Longitude, Latitude). |
+| LatitudeLongitude | `1` | Ordningen är (Latitude, Longitude). |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface IAttributesConverter
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.IAttributesConverter gränssnitt. En anpassad omvandlare för lagerattribut.
+title: "Gränssnitt IAttributesConverter"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.IAttributesConverter‑gränssnitt. En anpassad konverterare för lagerattribut"
 type: docs
-weight: 1250
+weight: 3030
 url: /sv/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-En anpassad omvandlare för lagerattribut.
+En anpassad konverterare för lagerattribut.
 
 ```csharp
 public interface IAttributesConverter
@@ -16,13 +16,13 @@ public interface IAttributesConverter
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Justerar en[`FeatureAttribute`](../featureattribute/) efter behov för mållagret. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Justerar en [`FeatureAttribute`](../featureattribute/) efter behov för mål‑lagret. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

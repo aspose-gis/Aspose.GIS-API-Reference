@@ -1,14 +1,14 @@
 ---
-title: Extent.Height
-second_title: Aspose.GIS för .NET API Referens
-description: Extent fast egendom. Omfattningens höjd.
+title: "Extent.Height"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-egenskap. Höjd på området"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/extent/height/
 ---
 ## Extent.Height property
 
-Omfattningens höjd.
+Höjd på avgränsningen.
 
 ```csharp
 public double Height { get; }
@@ -17,7 +17,7 @@ public double Height { get; }
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

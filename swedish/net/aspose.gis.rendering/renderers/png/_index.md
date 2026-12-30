@@ -1,14 +1,14 @@
 ---
-title: Renderers.Png
-second_title: Aspose.GIS för .NET API Referens
-description: Renderers fast egendom. En renderare som renderar till PNGformat.
+title: "Renderers.Png"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Renderers-egenskap. En renderare som renderar till PNG-formatet"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering/renderers/png/
 ---
 ## Renderers.Png property
 
-En renderare som renderar till PNG-format.
+En renderare som renderar till PNG-formatet.
 
 ```csharp
 public static PngRenderer Png { get; }
@@ -18,7 +18,7 @@ public static PngRenderer Png { get; }
 
 * class [PngRenderer](../../../aspose.gis.rendering.formats.png/pngrenderer/)
 * class [Renderers](../)
-* namnutrymme [Aspose.Gis.Rendering](../../renderers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

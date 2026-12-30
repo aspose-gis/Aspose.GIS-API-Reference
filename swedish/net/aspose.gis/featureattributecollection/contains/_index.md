@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Contains
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttributeCollection metod. Bestämmer om attributsamlingen innehåller ett attribut med det angivna namnet.
+title: "FeatureAttributeCollection.Contains"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttributeCollection metod. Avgör om attributsamlingen innehåller ett attribut med det angivna namnet"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis/featureattributecollection/contains/
@@ -16,22 +16,22 @@ public bool Contains(string name)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namn på attributet. |
+| namn | String | Namnet på attributet. |
 
 ### Returvärde
 
-`true`om attributsamlingen innehåller och attribut med det angivna namnet; annat,`false` .
+`true` om attributsamlingen innehåller ett attribut med det angivna namnet; annars `false`.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [FeatureAttributeCollection](../)
-* namnutrymme [Aspose.Gis](../../featureattributecollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

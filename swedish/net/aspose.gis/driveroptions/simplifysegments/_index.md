@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegments
-second_title: Aspose.GIS för .NET API Referens
-description: DriverOptions fast egendom. Bestämmer om raderingspunkter som ligger på samma segment i varje geometri. Standard tillfalse .
+title: "DriverOptions.SimplifySegments"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "DriverOptions-egenskap. Bestämmer om punkter som ligger på samma segment i varje geometri ska tas bort. Standardvärdet är falskt."
 type: docs
 weight: 70
 url: /sv/net/aspose.gis/driveroptions/simplifysegments/
 ---
 ## DriverOptions.SimplifySegments property
 
-Bestämmer om raderingspunkter som ligger på samma segment i varje geometri. Standard till`false` .
+Bestämmer om punkter som ligger på samma segment ska tas bort i varje geometri. Standardvärde är `false`.
 
 ```csharp
 public bool SimplifySegments { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
 Detta är ett öppningsalternativ - det påverkar inte skapandet.
 
 ### Se även
 
 * class [DriverOptions](../)
-* namnutrymme [Aspose.Gis](../../driveroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

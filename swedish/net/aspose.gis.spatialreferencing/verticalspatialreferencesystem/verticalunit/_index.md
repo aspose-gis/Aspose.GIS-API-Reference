@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalUnit
-second_title: Aspose.GIS för .NET API Referens
-description: VerticalSpatialReferenceSystem fast egendom. Enhet som används i denna SRS.
+title: "VerticalSpatialReferenceSystem.VerticalUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VerticalSpatialReferenceSystem-egenskap. Enhet som används i detta SRS"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticalunit/
 ---
 ## VerticalSpatialReferenceSystem.VerticalUnit property
 
-Enhet som används i denna SRS.
+Enhet som används i detta SRS.
 
 ```csharp
 public Unit VerticalUnit { get; }
@@ -18,7 +18,7 @@ public Unit VerticalUnit { get; }
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

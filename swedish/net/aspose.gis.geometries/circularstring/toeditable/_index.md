@@ -1,14 +1,14 @@
 ---
-title: CircularString.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString metod. Får en redigerbar kopia av denna geometri.
+title: "CircularString.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 190
 url: /sv/net/aspose.gis.geometries/circularstring/toeditable/
 ---
 ## CircularString.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public CircularString ToEditable()
@@ -21,7 +21,7 @@ En redigerbar kopia av denna geometri.
 ### Se även
 
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

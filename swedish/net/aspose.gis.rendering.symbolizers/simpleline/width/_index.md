@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Width
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLine fast egendom. Anger linjens bredd.
+title: "SimpleLine.Width"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLine property. Anger linjens bredd"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.rendering.symbolizers/simpleline/width/
@@ -18,7 +18,7 @@ public Measurement Width { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS för .NET API Referens
-description: LocalSpatialReferenceSystem metod. Detekterar om denna SRS är likvärdig med annan SRS. .
+title: "LocalSpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LocalSpatialReferenceSystem metod. Detekterar om detta SRS är ekvivalent med ett annat SRS."
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.spatialreferencing/localspatialreferencesystem/isequivalent/
 ---
 ## LocalSpatialReferenceSystem.IsEquivalent method
 
-Detekterar om denna SRS är likvärdig med annan SRS. .
+Detekterar om detta SRS är ekvivalent med ett annat SRS. .
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
@@ -16,17 +16,17 @@ public override bool IsEquivalent(SpatialReferenceSystem other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Övriga SRS. |
+| annan | SpatialReferenceSystem | Annat SRS. |
 
 ### Returvärde
 
-bool-värde, som indikerar om detta SRS är ekvivalent med andra SRS.
+bool‑värde, som indikerar om detta SRS är ekvivalent med ett annat SRS.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [LocalSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

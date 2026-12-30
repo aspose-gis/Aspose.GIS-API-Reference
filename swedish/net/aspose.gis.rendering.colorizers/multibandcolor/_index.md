@@ -1,14 +1,14 @@
 ---
-title: Class MultiBandColor
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor klass. Multiband Colorizer anger röda gröna och blå komponenter för ett raster.
+title: "Klass MultiBandColor"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Colorizers.MultiBandColor-klass. Multiband-färgningsverktyg specificerar röd, grön och blå komponenter för ett raster"
 type: docs
-weight: 1510
+weight: 3960
 url: /sv/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Multiband Colorizer anger röda, gröna och blå komponenter för ett raster.
+Multiband‑colorizer specificerar röd, grön och blå komponenter för ett raster.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -16,13 +16,13 @@ public class MultiBandColor : RasterColorizer
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Default_Constructor |
+| [MultiBandColor](multibandcolor/)() | Initierar en ny instans av klassen `MultiBandColor`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Anger alfakomponenten för vårt raster. |
 | [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Anger den blå komponenten för vårt raster. |
@@ -32,7 +32,7 @@ public class MultiBandColor : RasterColorizer
 ### Se även
 
 * class [RasterColorizer](../rastercolorizer/)
-* namnutrymme [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

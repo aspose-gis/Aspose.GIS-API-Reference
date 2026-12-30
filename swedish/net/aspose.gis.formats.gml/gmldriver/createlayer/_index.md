@@ -1,7 +1,7 @@
 ---
-title: GmlDriver.CreateLayer
-second_title: Aspose.GIS för .NET API Referens
-description: GmlDriver metod. Skapar ett lager och öppnar det för att lägga till nya funktioner.
+title: "GmlDriver.CreateLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GmlDriver‑metod. Skapar ett lager och öppnar det för att lägga till nya funktioner"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.gml/gmldriver/createlayer/
@@ -16,16 +16,16 @@ public VectorLayer CreateLayer(string path, GmlOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | GmlOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | GmlOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -34,8 +34,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GmlOptions](../../gmloptions/)
 * class [GmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,17 +50,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -71,8 +71,8 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -87,20 +87,20 @@ public VectorLayer CreateLayer(string path, GmlOptions options,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | GmlOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | GmlOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
-| NotSupportedException | Det rumsliga referenssystemet stöds inte av föraren. |
+| NotSupportedException | Spatial referenssystem stöds inte av drivrutinen. |
 
 ### Se även
 
@@ -108,7 +108,7 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [GmlOptions](../../gmloptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

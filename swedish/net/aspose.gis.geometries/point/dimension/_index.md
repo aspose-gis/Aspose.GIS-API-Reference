@@ -1,14 +1,14 @@
 ---
-title: Point.Dimension
-second_title: Aspose.GIS för .NET API Referens
-description: Point fast egendom. Får den topologiska dimensionen av dettaGeometry .
+title: "Point.Dimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Point-egenskap. Hämtar den topologiska dimensionen av denna Geometri"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/point/dimension/
 ---
 ## Point.Dimension property
 
-Får den topologiska dimensionen av detta[`Geometry`](../../geometry/) .
+Hämtar den topologiska dimensionen för denna [`Geometry`](../../geometry/).
 
 ```csharp
 public override GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public override GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Point](../)
-* namnutrymme [Aspose.Gis.Geometries](../../point/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

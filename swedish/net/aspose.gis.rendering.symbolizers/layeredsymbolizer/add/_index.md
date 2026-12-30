@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Add
-second_title: Aspose.GIS för .NET API Referens
-description: LayeredSymbolizer metod. Lägger till den angivna symboliseraren.
+title: "LayeredSymbolizer.Add"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LayeredSymbolizer‑metod. Lägger till den angivna symbolisatorn."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
@@ -16,13 +16,13 @@ public void Add(VectorSymbolizer symbolizer)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Symboliseraren att lägga till. |
+| symbolizer | VectorSymbolizer | Symbolisatorn att lägga till. |
 
 ### Se även
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LocalDatum.LocalDatum
-second_title: Aspose.GIS för .NET API Referens
-description: LocalDatum byggare. Skapa ny instans.
+title: "LocalDatum.LocalDatum"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LocalDatum-konstruktor. Skapa en ny instans."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/localdatum/localdatum/
@@ -16,15 +16,15 @@ public LocalDatum(string name, int datumType, Identifier identifier = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | namn på datum. |
-| datumType | Int32 | heltal, som representerar typen av datum. |
-| identifier | Identifier | identifierare för datum. |
+| namn | String | namn på datum. |
+| datumType | Int32 | heltal som representerar datumtyp. |
+| identifierare | Identifierare | identifierare för datum. |
 
 ### Se även
 
 * class [Identifier](../../identifier/)
 * class [LocalDatum](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

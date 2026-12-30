@@ -1,27 +1,27 @@
 ---
-title: TopoJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS för .NET API Referens
-description: TopoJsonOptions fast egendom. Hämtar eller ställer in en sträng som används för att separera komponenter av kapslade attribut. Standard är _.
+title: "TopoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "TopoJsonOptions-egenskap. Hämtar eller anger en sträng som används för att separera komponenter i nästlade attribut. Standard är _"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.formats.topojson/topojsonoptions/nestedpropertiesseparator/
 ---
 ## TopoJsonOptions.NestedPropertiesSeparator property
 
-Hämtar eller ställer in en sträng som används för att separera komponenter av kapslade attribut. Standard är "_".
+Hämtar eller anger en sträng som används för att separera komponenter i nästlade attribut. Standard är "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Detta är ett läsalternativ - det påverkar inte skrivandet.
+Detta är ett läsalternativ – det påverkar inte skrivning.
 
 ### Se även
 
 * class [TopoJsonOptions](../)
-* namnutrymme [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

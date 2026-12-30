@@ -1,7 +1,7 @@
 ---
-title: MultiBandColor.BlueBand
-second_title: Aspose.GIS för .NET API Referens
-description: MultiBandColor fast egendom. Anger den blå komponenten för vårt raster.
+title: "MultiBandColor.BlueBand"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiBandColor egenskap. Anger den blå komponenten för vår raster"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.colorizers/multibandcolor/blueband/
@@ -18,7 +18,7 @@ public BandColor BlueBand { get; set; }
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* namnutrymme [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

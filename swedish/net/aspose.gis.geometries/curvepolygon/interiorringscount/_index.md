@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon fast egendom. Får antalet invändiga ringar.
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon egenskap. Hämtar antalet inre ringar"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 ---
 ## CurvePolygon.InteriorRingsCount property
 
-Får antalet invändiga ringar.
+Hämtar antalet inre ringar.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-Antalet invändiga ringar.
+Antalet inre ringar.
 
 ### Se även
 
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

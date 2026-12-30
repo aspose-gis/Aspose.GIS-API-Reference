@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: Aspose.GIS för .NET API Referens
-description: GeoGenerator metod. Skapar en ny ILineString Enumerator med ett givet antal slumpmässiga objekt alla inom en given omfattning.
+title: "GeoGenerator.ProduceLines"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoGenerator-metod. Skapar en ny ILineString‑enumerator med ett givet antal slumpmässiga objekt, alla inom ett givet omfång"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-Skapar en ny ILineString Enumerator med ett givet antal slumpmässiga objekt, alla inom en given omfattning.
+Skapar en ny ILineString Enumerator med ett angivet antal slumpmässiga objekt, alla inom ett angivet omfång.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
@@ -16,19 +16,19 @@ public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOp
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Extent | Specificerat område (se[`Utsträckning`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | Alternativ för att skapa linjer (se[`LineGeneratorOptions`](../../linegeneratoroptions/)) |
+| rect | Extent | Specificerat område (se [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | Alternativ för linjeskapande (se [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
 ### Returvärde
 
-Array av linjer (se uppräkning av[`ILineString`](../../../aspose.gis.geometries/ilinestring/))
+Array av linjer (se uppräkning av [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Antalet rader måste vara rivjärn än en. |
-| NullReferenceException | Omfattning måste ha ett värde (inte vara NULL) |
+| ArgumentOutOfRangeException | Antalet linjer måste vara större än ett. |
+| NullReferenceException | Omfång måste ha ett värde (får inte vara NULL) |
 
 ### Se även
 
@@ -36,7 +36,7 @@ Array av linjer (se uppräkning av[`ILineString`](../../../aspose.gis.geometries
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../geogenerator/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

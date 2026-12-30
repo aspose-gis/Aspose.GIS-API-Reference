@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection metod. Tar bort den angivna geometrin från samlingen.
+title: "GeometryCollection.RemoveAt"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection metod. Tar bort den angivna geometrin från samlingen"
 type: docs
 weight: 180
 url: /sv/net/aspose.gis.geometries/geometrycollection/removeat/
@@ -16,18 +16,18 @@ public void RemoveAt(int index)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | Int32 | Index för den geometri som ska tas bort. |
+| index | Int32 | Index för geometrin som ska tas bort. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Index är utanför intervallet. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
 
 ### Se även
 
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

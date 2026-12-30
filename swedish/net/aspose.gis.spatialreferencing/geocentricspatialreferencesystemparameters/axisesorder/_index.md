@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS för .NET API Referens
-description: GeocentricSpatialReferenceSystemParameters fast egendom. Axlarnas ordning. Standard tillXYZ .
+title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeocentricSpatialReferenceSystemParameters-egenskap. Ordning på axlarna. Standard är XYZ"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystemParameters.AxisesOrder property
 
-Axlarnas ordning. Standard tillXYZ .
+Ordning av axlar. Standard är XYZ.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public GeocentricAxisesOrder AxisesOrder { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Kastas in setter när argument inte är en giltig enum-medlem. |
+| ArgumentException | Kastas i settern när argumentet inte är en giltig enum‑medlem. |
 
 ### Se även
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

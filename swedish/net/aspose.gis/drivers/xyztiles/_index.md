@@ -1,14 +1,14 @@
 ---
-title: Drivers.XyzTiles
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för den sida vid sida webbkartan som OpenStreetMaps Google Maps etc.
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för den kaklade webbkartan som OpenStreetMaps, Google Maps etc"
 type: docs
-weight: 190
+weight: 260
 url: /sv/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-En drivrutin för den sida vid sida webbkartan som OpenStreetMaps, Google Maps, etc.
+En drivrutin för den kaklade webbkartan, som OpenStreetMaps, Google Maps osv.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
@@ -18,7 +18,7 @@ public static XyzTilesDriver XyzTiles { get; }
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

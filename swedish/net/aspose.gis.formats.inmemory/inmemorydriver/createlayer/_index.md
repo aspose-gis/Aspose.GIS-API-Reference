@@ -1,7 +1,7 @@
 ---
-title: InMemoryDriver.CreateLayer
-second_title: Aspose.GIS för .NET API Referens
-description: InMemoryDriver metod. Skapar ett lager och öppnar det för att lägga till nya funktioner.
+title: "InMemoryDriver.CreateLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "InMemoryDriver-metod. Skapar ett lager och öppnar det för att lägga till nya funktioner"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
@@ -17,17 +17,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | DriverOptions | Förarspecifika alternativ. |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Lagret finns redan. |
 
@@ -38,8 +38,60 @@ Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* namnutrymme [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(FeaturesSequence) {#createlayer_5}
+
+Skapar ett lager från en sekvens av funktioner och öppnar det för att lägga till nya funktioner.
+
+```csharp
+public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
+```
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| featuresSequence | FeaturesSequence | Funktionsekvens. |
+
+### Returvärde
+
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Se även
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [FeaturesSequence](../../../aspose.gis/featuressequence/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(SpatialReferenceSystem) {#createlayer_6}
+
+Skapar ett lager och öppnar det för att lägga till nya funktioner.
+
+```csharp
+public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
+
+### Returvärde
+
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Se även
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,13 +105,13 @@ public VectorLayer CreateLayer()
 
 ### Returvärde
 
-Ett exempel på[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+En instans av [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Se även
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [InMemoryDriver](../)
-* namnutrymme [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

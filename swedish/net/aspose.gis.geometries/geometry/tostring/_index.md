@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToString
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Returnerar en sträng som representerar det aktuella objektet.
+title: "Geometry.ToString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-metod. Returnerar en sträng som representerar det aktuella objektet"
 type: docs
 weight: 410
 url: /sv/net/aspose.gis.geometries/geometry/tostring/
@@ -21,7 +21,7 @@ En sträng som representerar det aktuella objektet.
 ### Se även
 
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

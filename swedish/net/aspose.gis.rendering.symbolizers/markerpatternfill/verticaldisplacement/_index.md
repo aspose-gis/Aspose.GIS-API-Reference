@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.VerticalDisplacement
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerPatternFill fast egendom. Anger den vertikala offseten för markörer i jämn vertikal linje.
+title: "MarkerPatternFill.VerticalDisplacement"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerPatternFill-egenskap. Anger det vertikala förskjutet för markörer i jämna vertikala rader."
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticaldisplacement/
 ---
 ## MarkerPatternFill.VerticalDisplacement property
 
-Anger den vertikala offseten för markörer i jämn vertikal linje.
+Anger den vertikala förskjutningen för markörer i jämna vertikala rader.
 
 ```csharp
 public Measurement VerticalDisplacement { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalDisplacement { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

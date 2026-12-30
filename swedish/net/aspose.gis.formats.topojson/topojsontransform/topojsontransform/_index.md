@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: Aspose.GIS för .NET API Referens
-description: TopoJsonTransform byggare. Skapa ny instans avTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "TopoJsonTransform-konstruktor. Skapa en ny instans av TopoJsonTransform"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-Skapa ny instans av[`TopoJsonTransform`](../) .
+Skapa en ny instans av [`TopoJsonTransform`](../).
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
@@ -16,21 +16,21 @@ public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, do
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| xTranslate | Double | Översätt för att tillämpa på X-koordinat. |
-| yTranslate | Double | Översätt för att tillämpa på Y-koordinat. |
-| xScale | Double | Skala för att tillämpa på X-koordinaten. |
-| yScale | Double | Skala för att tillämpa på Y-koordinaten. |
+| xTranslate | Double | Translatera att tillämpa på X-koordinaten. |
+| yTranslate | Double | Translatera att tillämpa på Y-koordinaten. |
+| xScale | Double | Skala att tillämpa på X-koordinaten. |
+| yScale | Double | Skala att tillämpa på Y-koordinaten. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | En av skalorna är lika med 0. |
 
 ### Se även
 
 * class [TopoJsonTransform](../)
-* namnutrymme [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

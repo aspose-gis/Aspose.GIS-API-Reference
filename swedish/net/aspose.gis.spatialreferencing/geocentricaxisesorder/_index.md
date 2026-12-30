@@ -1,24 +1,24 @@
 ---
-title: Enum GeocentricAxisesOrder
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder uppräkning. Representerar axelordningen i geocentrisk SRS.
+title: "Enum GeocentricAxisesOrder"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder enum. Representerar ordning av axlar i geocentrisk SRS"
 type: docs
-weight: 2080
+weight: 4530
 url: /sv/net/aspose.gis.spatialreferencing/geocentricaxisesorder/
 ---
 ## GeocentricAxisesOrder enumeration
 
-Representerar axelordningen i geocentrisk SRS.
+Representerar ordning av axlar i geocentriskt SRS.
 
 ```csharp
 public enum GeocentricAxisesOrder
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| Invalid | `-1` | Geocentrisk SRS är ogiltigt och axelordningen kan inte fastställas. |
+| Invalid | `-1` | Geocentrisk SRS är ogiltig och axelordning kan inte bestämmas. |
 | XYZ | `0` | Ordningen är X, Y, Z. |
 | XZY | `1` | Ordningen är X, Z, Y. |
 | YXZ | `2` | Ordningen är Y, X, Z. |
@@ -28,7 +28,7 @@ public enum GeocentricAxisesOrder
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

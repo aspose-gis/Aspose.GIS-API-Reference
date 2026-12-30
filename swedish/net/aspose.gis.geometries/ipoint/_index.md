@@ -1,14 +1,14 @@
 ---
-title: Interface IPoint
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.IPoint gränssnitt. En enda plats i koordinatutrymmet.
+title: "Gränssnitt IPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.IPoint-gränssnitt. En enda plats i koordinatrymden"
 type: docs
-weight: 1090
+weight: 2870
 url: /sv/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-En enda plats i koordinatutrymmet.
+En enskild plats i koordinatrymden.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry
@@ -16,23 +16,23 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Hämtar m-koordinaten. |
-| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Får x-koordinaten. |
+| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Hämtar x-koordinaten. |
 | [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Hämtar y-koordinaten. |
 | [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Hämtar z-koordinaten. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
 ### Se även
 
 * interface [IGeometry](../igeometry/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

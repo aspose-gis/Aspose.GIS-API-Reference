@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasCurveGeometry
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry fast egendom. Får ett värde som indikerar om denna geometri är eller innehåller kurvgeometri ej linjär.
+title: "Geometry.HasCurveGeometry"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry-egenskap. Hämtar ett värde som indikerar om denna geometri är eller innehåller kurvformad, icke‑linjär geometri."
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/geometry/hascurvegeometry/
 ---
 ## Geometry.HasCurveGeometry property
 
-Får ett värde som indikerar om denna geometri är eller innehåller kurvgeometri (ej linjär).
+Hämtar ett värde som anger om denna geometri är eller innehåller kurvgeometri (inte linjär).
 
 ```csharp
 public virtual bool HasCurveGeometry { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`false` om denna geometri och alla geometrier den innehåller är linjära; annat,`true` .
+`false` om denna geometri och alla geometrier den innehåller är linjära; annars `true`.
 
 ### Se även
 
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

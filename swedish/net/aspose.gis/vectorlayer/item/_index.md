@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer fast egendom. FårFeature vid angivet index.
+title: "VectorLayer.Item"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer egenskap. Hämtar Feature på angivet index"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Får[`Feature`](../../feature/) vid angivet index.
+Hämtar [`Feature`](../../feature/) på angivet index.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,26 +16,26 @@ public virtual Feature this[int index] { get; }
 
 | Parameter | Beskrivning |
 | --- | --- |
-| index | Funktionens index. |
+| index | Indexet för feature. |
 
-### Fastighetsvärde
+### Property Value
 
-Den[`Feature`](../../feature/) .
+Den [`Feature`](../../feature/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | kastas om lagret öppnas skrivbara. |
-| ArgumentOutOfRangeException | Index är utanför intervallet. |
-| [GisException](../../gisexception/) | Det gick inte att läsa funktionen från filen. |
-| IOException | Ett I/O-fel uppstod. |
+| InvalidOperationException | kastas om lagret öppnas skriv‑endast. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
+| [GisException](../../gisexception/) | Fel vid läsning av objektet från filen. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

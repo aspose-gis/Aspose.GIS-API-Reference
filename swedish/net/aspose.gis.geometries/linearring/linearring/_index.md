@@ -1,14 +1,14 @@
 ---
-title: LinearRing.LinearRing
-second_title: Aspose.GIS för .NET API Referens
-description: LinearRing byggare. Initierar en ny instans avLinearRing class.
+title: "LinearRing.LinearRing"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LinearRing konstruktor. Initierar en ny instans av LinearRing‑klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/linearring/linearring/
 ---
 ## LinearRing() {#constructor}
 
-Initierar en ny instans av[`LinearRing`](../) class.
+Initierar en ny instans av [`LinearRing`](../)‑klassen.
 
 ```csharp
 public LinearRing()
@@ -17,14 +17,14 @@ public LinearRing()
 ### Se även
 
 * class [LinearRing](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linearring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(ILineString) {#constructor_1}
 
-Initierar en ny instans av[`LinearRing`](../) class.
+Initierar en ny instans av [`LinearRing`](../)‑klassen.
 
 ```csharp
 public LinearRing(ILineString other)
@@ -32,26 +32,26 @@ public LinearRing(ILineString other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | ILineString | Den andra raden att kopiera data från. |
+| annan | ILineString | Den andra linjen att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * interface [ILineString](../../ilinestring/)
 * class [LinearRing](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linearring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Initierar en ny instans av[`LinearRing`](../) class.
+Initierar en ny instans av [`LinearRing`](../)‑klassen.
 
 ```csharp
 public LinearRing(IEnumerable<IPoint> collection)
@@ -59,19 +59,19 @@ public LinearRing(IEnumerable<IPoint> collection)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Samlingen av poäng. |
+| samling | IEnumerable`1 | Samlingen av punkter. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [LinearRing](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linearring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

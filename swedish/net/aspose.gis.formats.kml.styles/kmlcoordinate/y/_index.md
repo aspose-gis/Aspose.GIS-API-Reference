@@ -1,14 +1,14 @@
 ---
-title: KmlCoordinate.Y
-second_title: Aspose.GIS för .NET API Referens
-description: KmlCoordinate fast egendom. Ykomponenten i en punkt. Standardvärdet är 05.
+title: "KmlCoordinate.Y"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlCoordinate egenskap. Y-komponenten för en punkt. Standardvärde är 0.5"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.formats.kml.styles/kmlcoordinate/y/
 ---
 ## KmlCoordinate.Y property
 
-Y-komponenten i en punkt. Standardvärdet är 0,5.
+Y‑komponenten för en punkt. Standardvärdet är 0.5.
 
 ```csharp
 public double Y { get; set; }
@@ -17,7 +17,7 @@ public double Y { get; set; }
 ### Se även
 
 * class [KmlCoordinate](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

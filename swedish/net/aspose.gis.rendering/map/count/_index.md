@@ -1,7 +1,7 @@
 ---
-title: Map.Count
-second_title: Aspose.GIS för .NET API Referens
-description: Map fast egendom. Hämtar antalet lager i kartan.
+title: "Map.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Map-egenskap. Hämtar antalet lager i kartan."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering/map/count/
@@ -21,7 +21,7 @@ Antalet lager i kartan.
 ### Se även
 
 * class [Map](../)
-* namnutrymme [Aspose.Gis.Rendering](../../map/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

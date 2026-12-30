@@ -1,14 +1,14 @@
 ---
-title: Feature.GetValuesDump
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Returnerar värdena för alla attribut i en array. Överväg att användaGetValues metod för att undvika ytterligare minnesallokering.
+title: "Feature.GetValuesDump"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature‑metod. Returnerar värdena för alla attribut i en array. Överväg att använda GetValues‑metoden för att undvika extra minnesallokering."
 type: docs
 weight: 60
 url: /sv/net/aspose.gis/feature/getvaluesdump/
 ---
 ## Feature.GetValuesDump method
 
-Returnerar värdena för alla attribut i en array. Överväg att använda[`GetValues`](../getvalues/) metod för att undvika ytterligare minnesallokering.
+Returnerar värdena för alla attribut i en array. Överväg att använda [`GetValues`](../getvalues/)‑metoden för att undvika extra minnesallokering.
 
 ```csharp
 public object[] GetValuesDump(object defaultValue = null)
@@ -16,27 +16,27 @@ public object[] GetValuesDump(object defaultValue = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| defaultValue | Object | Värdet som ska returneras om attributvärdet saknas (ej inställt). Standardvärdet är`null`. Överväg att använda 'DBNull.Value' för att separera 'unset' och '`null` värden. |
+| defaultValue | Object | Värdet att returnera om attributvärdet saknas (ej satt). Standardvärdet är `null`. Överväg att använda 'DBNull.Value' för att skilja mellan 'ej satt' och '`null`'-värden. |
 
 ### Returvärde
 
-En ny array som attributvärdena ska kopieras till.
+En ny array att kopiera attributvärdena till.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 | InvalidOperationException | Attributet är inte låst. |
 
-### Anmärkningar
+## Anmärkningar
 
-Funktionens värdeattribut kopieras till värdematrisen som skickas som en parameter. För attribut med unset värde returneras den angivna 'unsetValue'-parametern.
+Värdeattributen för funktionen kopieras till värdearrayen som skickas som parameter. För attribut med odefinierat värde returneras den angivna 'unsetValue'-parametern.
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

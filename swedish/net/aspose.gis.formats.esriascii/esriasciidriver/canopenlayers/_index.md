@@ -1,27 +1,27 @@
 ---
-title: EsriAsciiDriver.CanOpenLayers
-second_title: Aspose.GIS för .NET API Referens
-description: EsriAsciiDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan öppna rasterlager.
+title: "EsriAsciiDriver.CanOpenLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "EsriAsciiDriver-egenskap. Hämtar ett värde som indikerar om den här drivrutinen kan öppna rasterlager"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/
 ---
 ## EsriAsciiDriver.CanOpenLayers property
 
-Får ett värde som indikerar om den här drivrutinen kan öppna rasterlager.
+Hämtar ett värde som indikerar om den här drivrutinen kan öppna rasterlager.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan öppna rasterlager; annat,`false` .
+`true`, om denna drivrutin kan öppna rasterlager; annars, `false`.
 
 ### Se även
 
 * class [EsriAsciiDriver](../)
-* namnutrymme [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

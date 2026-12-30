@@ -1,14 +1,14 @@
 ---
-title: Geometry.SetEmpty
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. gör dettaGeometry tomt.
+title: "Geometry.SetEmpty"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometry metod. Gör denna Geometry tom"
 type: docs
 weight: 350
 url: /sv/net/aspose.gis.geometries/geometry/setempty/
 ---
 ## Geometry.SetEmpty method
 
-gör detta[`Geometry`](../) tomt.
+Gör denna [`Geometry`](../) tom.
 
 ```csharp
 public virtual void SetEmpty()
@@ -17,7 +17,7 @@ public virtual void SetEmpty()
 ### Se även
 
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

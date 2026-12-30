@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CanCreateLayers
-second_title: Aspose.GIS för .NET API Referens
-description: MapInfoInterchangeDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+title: "MapInfoInterchangeDriver.CanCreateLayers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MapInfoInterchangeDriver egenskap. Hämtar ett värde som indikerar om den här drivrutinen kan skapa vektorlager"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/cancreatelayers/
 ---
 ## MapInfoInterchangeDriver.CanCreateLayers property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa vektorlager.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa vektorlager.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa vektorlager; annat,`false` .
+`true`, om denna drivrutin kan skapa vektorlager; annars, `false`.
 
 ### Se även
 
 * class [MapInfoInterchangeDriver](../)
-* namnutrymme [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

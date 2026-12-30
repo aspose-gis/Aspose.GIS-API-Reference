@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.AsGeocentric
-second_title: Aspose.GIS för .NET API Referens
-description: GeocentricSpatialReferenceSystem fast egendom. Returnera detta.
+title: "GeocentricSpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeocentricSpatialReferenceSystem egenskap. Returnerar detta"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asgeocentric/
@@ -17,7 +17,7 @@ public override GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ### Se även
 
 * class [GeocentricSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

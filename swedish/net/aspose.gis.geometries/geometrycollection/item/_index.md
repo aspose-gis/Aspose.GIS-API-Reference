@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Item
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection fast egendom. Får enIGeometry vid angivet index.
+title: "GeometryCollection.Item"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection egenskap. Hämtar en IGeometry på det angivna indexet"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.geometries/geometrycollection/item/
 ---
 ## GeometryCollection indexer
 
-Får en[`IGeometry`](../../igeometry/) vid angivet index.
+Hämtar en [`IGeometry`](../../igeometry/) på det angivna indexet.
 
 ```csharp
 public IGeometry this[int index] { get; }
@@ -18,21 +18,21 @@ public IGeometry this[int index] { get; }
 | --- | --- |
 | index | Indexet. |
 
-### Fastighetsvärde
+### Property Value
 
-Den[`IGeometry`](../../igeometry/) .
+Den [`IGeometry`](../../igeometry/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Index är utanför intervallet. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
 
 ### Se även
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

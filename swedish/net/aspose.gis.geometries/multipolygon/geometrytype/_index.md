@@ -1,20 +1,20 @@
 ---
-title: MultiPolygon.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: MultiPolygon fast egendom. Hämtar typen av geometri.
+title: "MultiPolygon.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiPolygon-egenskap. Hämtar geometrins typ"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/multipolygon/geometrytype/
 ---
 ## MultiPolygon.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multipolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

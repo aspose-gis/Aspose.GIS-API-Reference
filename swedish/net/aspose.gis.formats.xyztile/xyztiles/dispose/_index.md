@@ -1,14 +1,14 @@
 ---
-title: XyzTiles.Dispose
-second_title: Aspose.GIS för .NET API Referens
-description: XyzTiles metod. Utför programdefinierade uppgifter associerade med att frigöra släppa eller återställa ohanterade resurser.
+title: "XyzTiles.Dispose"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "XyzTiles‑metod. Utför applikationsdefinierade uppgifter som är relaterade till att frigöra, släppa eller återställa ohanterade resurser."
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.xyztile/xyztiles/dispose/
 ---
 ## XyzTiles.Dispose method
 
-Utför programdefinierade uppgifter associerade med att frigöra, släppa eller återställa ohanterade resurser.
+Utför applikationsdefinierade uppgifter som är relaterade till att frigöra, släppa eller återställa ohanterade resurser.
 
 ```csharp
 public override void Dispose()
@@ -17,7 +17,7 @@ public override void Dispose()
 ### Se även
 
 * class [XyzTiles](../)
-* namnutrymme [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

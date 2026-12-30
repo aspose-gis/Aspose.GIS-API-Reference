@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Crop
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer metod. Beskär rasterlagret med en formform och bandmask.
+title: "RasterLayer.Crop"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer-metod. Beskär rasterlagret med en form och bandmask"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-Beskär rasterlagret med en formform (och bandmask).
+Beskär rasterlagret med en form (och bandmask).
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
@@ -16,28 +16,28 @@ public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri representerade formen. |
-| masks | Double[] | Mask för gröda lager |
+| geometri | IGeometry | Geometri representerade formen. |
+| masker | Double[] | Mask för beskärningslager |
 
 ### Returvärde
 
-Det beskurna rasterlagret. Om inga korsningar hittas återkommer`null`.
+Det beskurna rasterlagret. Om inga korsningar hittas returneras `null`.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument kan inte vara null. Parameternamn: geometri. |
-| NotSupportedException | Argument kan inte skilja sig från polygon eller yta. Parameternamn: geometri. |
-| InvalidOperationException | Det ursprungliga lagret kan inte vara ett annat CropRasterLayer. |
+| ArgumentNullException | Argumentet får inte vara null. Parameternamn: geometry. |
+| NotSupportedException | Argumentet får inte vara annorlunda än polygon eller yta. Parameternamn: geometry. |
+| InvalidOperationException | Ursprungslagret får inte vara en annan CropRasterLayer. |
 | [GisException](../../../aspose.gis/gisexception/) | Fel vid beskärning av lagret. |
 
 ### Se även
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,22 +51,22 @@ public RasterLayer Crop(double[] masks)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| masks | Double[] | Mask för gröda lager |
+| masker | Double[] | Mask för beskärningslager |
 
 ### Returvärde
 
-Det beskurna rasterlagret. Om inga korsningar hittas återkommer`null`.
+Det beskurna rasterlagret. Om inga korsningar hittas returneras `null`.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException |  |
 
 ### Se även
 
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

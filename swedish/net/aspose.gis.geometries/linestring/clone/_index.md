@@ -1,14 +1,14 @@
 ---
-title: LineString.Clone
-second_title: Aspose.GIS för .NET API Referens
-description: LineString metod. Klonar den här instansen.
+title: "LineString.Clone"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineString metod. Klonar detta objekt"
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.geometries/linestring/clone/
 ---
 ## LineString.Clone method
 
-Klonar den här instansen.
+Klonar detta objekt.
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ Klonen av denna instans
 
 * class [Geometry](../../geometry/)
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

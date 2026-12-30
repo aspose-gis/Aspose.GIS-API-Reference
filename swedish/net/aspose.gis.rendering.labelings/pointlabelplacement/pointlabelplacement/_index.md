@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Aspose.GIS för .NET API Referens
-description: PointLabelPlacement byggare. Skapar ny instans.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PointLabelPlacement-konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
@@ -17,8 +17,8 @@ public PointLabelPlacement()
 ### Se även
 
 * class [PointLabelPlacement](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,18 +32,18 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | PointLabelPlacement | Den andra[`PointLabelPlacement`](../) att kopiera data från. |
+| other | PointLabelPlacement | Den andra [`PointLabelPlacement`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [PointLabelPlacement](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

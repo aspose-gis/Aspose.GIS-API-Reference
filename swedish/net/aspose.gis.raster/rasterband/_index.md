@@ -1,9 +1,9 @@
 ---
-title: Class RasterBand
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Raster.RasterBand klass. Innehåller data om ett rasterband.
+title: "Klass RasterBand"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Raster.RasterBand-klass. Innehåller data om ett raster Band"
 type: docs
-weight: 1360
+weight: 3800
 url: /sv/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
@@ -16,26 +16,26 @@ public class RasterBand : IRasterBand
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Skapa en instans av`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Skapa en instans av `RasterBand`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Får typ av värden lagrade i varje cell. |
+| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Hämtar typen av värden som lagras i varje cell. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Returnerar en sträng som representerar det aktuella objektet. |
 
 ### Se även
 
 * interface [IRasterBand](../irasterband/)
-* namnutrymme [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Measurement.Pixels
-second_title: Aspose.GIS för .NET API Referens
-description: Measurement metod. Returnerar en ny instans avMått som representerar längden i pixlar.
+title: "Measurement.Pixels"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Mätningsmetod. Returnerar en ny instans av Measurement som representerar längd i pixlar"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.rendering/measurement/pixels/
 ---
 ## Measurement.Pixels method
 
-Returnerar en ny instans av`Mått` som representerar längden i pixlar.
+Returnerar en ny instans av `Measurement` som representerar längd i pixlar.
 
 ```csharp
 public static Measurement Pixels(double value)
@@ -16,16 +16,16 @@ public static Measurement Pixels(double value)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| value | Double | Antal pixlar. |
+| värde | Double | Antal pixlar. |
 
 ### Returvärde
 
-Ny instans av`Mått` klass.
+Ny instans av `Measurement`-klassen.
 
 ### Se även
 
 * struct [Measurement](../)
-* namnutrymme [Aspose.Gis.Rendering](../../measurement/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

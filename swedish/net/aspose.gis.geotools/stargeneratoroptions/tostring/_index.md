@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.ToString
-second_title: Aspose.GIS för .NET API Referens
-description: StarGeneratorOptions metod. Returnerar en sträng som representerar det aktuella objektet.
+title: "StarGeneratorOptions.ToString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "StarGeneratorOptions metod. Returnerar en sträng som representerar det aktuella objektet"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.geotools/stargeneratoroptions/tostring/
@@ -21,7 +21,7 @@ En sträng som representerar det aktuella objektet.
 ### Se även
 
 * class [StarGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Drivers.Shapefile
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för Shapefileformatet.
+title: "Drivers.Shapefile"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för Shapefile-formatet"
 type: docs
-weight: 160
+weight: 210
 url: /sv/net/aspose.gis/drivers/shapefile/
 ---
 ## Drivers.Shapefile property
@@ -18,7 +18,7 @@ public static ShapefileDriver Shapefile { get; }
 
 * class [ShapefileDriver](../../../aspose.gis.formats.shapefile/shapefiledriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

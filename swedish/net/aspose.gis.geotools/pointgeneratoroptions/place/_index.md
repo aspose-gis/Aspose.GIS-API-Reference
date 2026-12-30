@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: Aspose.GIS för .NET API Referens
-description: PointGeneratorOptions fast egendom. Placera läge i genererade celler.
+title: "PointGeneratorOptions.Place"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "PointGeneratorOptions egenskap. Placeringstillstånd i genererade celler"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geotools/pointgeneratoroptions/place/
 ---
 ## PointGeneratorOptions.Place property
 
-Placera läge i genererade celler.
+Placeringstillstånd i genererade celler.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

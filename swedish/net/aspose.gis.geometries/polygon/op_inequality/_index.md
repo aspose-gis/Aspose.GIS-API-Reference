@@ -1,7 +1,7 @@
 ---
-title: Polygon.op_Inequality
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon metod. Implementerar operatorn .
+title: "Polygon.op_Inequality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-metod. Implementerar operatorn"
 type: docs
 weight: 180
 url: /sv/net/aspose.gis.geometries/polygon/op_inequality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

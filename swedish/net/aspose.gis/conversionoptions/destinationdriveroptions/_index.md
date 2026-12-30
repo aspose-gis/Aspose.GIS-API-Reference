@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationDriverOptions
-second_title: Aspose.GIS för .NET API Referens
-description: ConversionOptions fast egendom. Drivrutinsspecifika alternativ för destinationslagret.
+title: "ConversionOptions.DestinationDriverOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ConversionOptions-egenskap. Drivrutinsspecifika alternativ för destinationslagret"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/conversionoptions/destinationdriveroptions/
 ---
 ## ConversionOptions.DestinationDriverOptions property
 
-Drivrutinsspecifika alternativ för destinationslagret.
+Drivrutinsspecifika alternativ för destinationsskiktet.
 
 ```csharp
 public DriverOptions DestinationDriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions DestinationDriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* namnutrymme [Aspose.Gis](../../conversionoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

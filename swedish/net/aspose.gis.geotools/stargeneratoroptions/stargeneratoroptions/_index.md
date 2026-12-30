@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.StarGeneratorOptions
-second_title: Aspose.GIS för .NET API Referens
-description: StarGeneratorOptions byggare. Default_Constructor
+title: "StarGeneratorOptions.StarGeneratorOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "StarGeneratorOptions konstruktor. Skapa en instans med init-fält som standard"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-Default_Constructor
+Skapa en instans med init-fält som standard.
 
 ```csharp
 public StarGeneratorOptions()
@@ -17,7 +17,7 @@ public StarGeneratorOptions()
 ### Se även
 
 * class [StarGeneratorOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

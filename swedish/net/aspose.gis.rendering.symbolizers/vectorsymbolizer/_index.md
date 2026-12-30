@@ -1,14 +1,14 @@
 ---
-title: Class VectorSymbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer klass. Den abstrakta rotklassen för symboliserarna som återger vektoregenskaper.
+title: "Klass VectorSymbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer-klass. Den abstrakta rotklassen för symboliserarna som renderar vektorfunktioner"
 type: docs
-weight: 1970
+weight: 4420
 url: /sv/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/
 ---
 ## VectorSymbolizer class
 
-Den abstrakta rotklassen för symboliserarna som återger vektoregenskaper.
+Den abstrakta rotklassen för symbolizers som renderar vektorfunktioner.
 
 ```csharp
 public abstract class VectorSymbolizer
@@ -16,13 +16,13 @@ public abstract class VectorSymbolizer
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | Den[`NullVectorSymbolizer`](../nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över renderingen av en geometri som den tillämpas på. |
+| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | Den [`NullVectorSymbolizer`](../nullvectorsymbolizer/) ritar ingenting och hoppar effektivt över rendering av en geometri som den tillämpas på. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ICurve.EndPoint
-second_title: Aspose.GIS för .NET API Referens
-description: ICurve fast egendom. Returnerar en kopia av kurvans slutpunkt.
+title: "ICurve.EndPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ICurve egenskap. Returnerar en kopia av kurvans slutpunkt"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/icurve/endpoint/
@@ -16,7 +16,7 @@ public IPoint EndPoint { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Geometrin är tom. |
 
@@ -24,7 +24,7 @@ public IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../icurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

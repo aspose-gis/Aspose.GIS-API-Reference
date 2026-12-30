@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetExtent
-second_title: Aspose.GIS för .NET API Referens
-description: WarpOptions fast egendom. Anger gränserna för rasterlagret till warp. Om satt tillnull  omfattningen beräknas under skevning för att inkludera alla celler från raster.
+title: "WarpOptions.TargetExtent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "WarpOptions-egenskap. Anger gränserna för rasterlagret som ska transformeras. Om den är satt till null beräknas omfattningen under transformationen för att inkludera alla celler från raster."
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.raster/warpoptions/targetextent/
 ---
 ## WarpOptions.TargetExtent property
 
-Anger gränserna för rasterlagret till warp. Om satt till`null` , omfattningen beräknas under skevning för att inkludera alla celler från raster.
+Anger gränserna för rasterlagret som ska förvrängas. Om den är satt till `null` beräknas omfattningen under förvrängningen för att inkludera alla celler från raster.
 
 ```csharp
 public Extent TargetExtent { get; set; }
@@ -18,7 +18,7 @@ public Extent TargetExtent { get; set; }
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WarpOptions](../)
-* namnutrymme [Aspose.Gis.Raster](../../warpoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

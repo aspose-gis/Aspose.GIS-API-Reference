@@ -1,26 +1,26 @@
 ---
-title: VectorLayer.Add
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Lägger till en ny funktion i lagret om det stöds avVectorLayer sDriver .
+title: "VectorLayer.Add"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer‑metod. Lägger till ett nytt objekt i lagret om det stöds av VectorLayers Driver."
 type: docs
 weight: 80
 url: /sv/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-Lägger till en ny funktion i lagret, om det stöds av[`VectorLayer`](../) s[`Driver`](../driver/) .
+Lägger till ett nytt objekt i lagret, om det stöds av [`VectorLayer`](../)'s [`Driver`](../driver/).
 
 ```csharp
-public void Add(Feature feature)
+public virtual void Add(Feature feature)
 ```
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| feature | Feature | Funktionen att lägga till. |
+| feature | Feature | Objektet som ska läggas till. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | kastas om lagret är skrivskyddat. |
 
@@ -28,14 +28,14 @@ public void Add(Feature feature)
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-Lägger till en ny funktion med den angivna stilen till lagret, om det stöds av[`VectorLayer`](../) s[`Driver`](../driver/) .
+Lägger till ett nytt objekt med den angivna stilen i lagret, om det stöds av [`VectorLayer`](../)'s [`Driver`](../driver/).
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
@@ -43,23 +43,23 @@ public virtual void Add(Feature feature, IFeatureStyle style)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| feature | Feature | Funktionen att lägga till. |
-| style | IFeatureStyle | Funktionsstilen. Använda sig av`null` för att indikera saknad stil. |
+| feature | Feature | Objektet som ska läggas till. |
+| style | IFeatureStyle | Objektstilen. Använd `null` för att ange att stilen saknas. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | kastas om lagret inte stöder stilar eller om lagret är skrivskyddat. |
-| InvalidOperationException | kastas om de redigerbara lagren inte stöder stilar. |
-| ArgumentException | kastas om stilen inte matchar förartypen. |
+| InvalidOperationException | kastas om lagret inte stödjer stilar eller om lagret är skrivskyddat. |
+| InvalidOperationException | kastas om de redigerbara lagren inte stödjer stilar. |
+| ArgumentException | kastas om stilen inte matchar drivrutinens typ. |
 
 ### Se även
 
 * class [Feature](../../feature/)
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

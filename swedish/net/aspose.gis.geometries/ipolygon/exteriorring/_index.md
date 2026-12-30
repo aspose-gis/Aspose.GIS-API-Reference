@@ -1,20 +1,24 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Aspose.GIS för .NET API Referens
-description: IPolygon fast egendom. Får den yttre ringen.
+title: "IPolygon.ExteriorRing"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IPolygon‑egenskap. Hämtar den yttre ringen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/ipolygon/exteriorring/
 ---
 ## IPolygon.ExteriorRing property
 
-Får den yttre ringen.
+Hämtar den yttre ringen.
 
 ```csharp
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Fastighetsvärde
+### Returvärde
+
+Den yttre ringen.
+
+### Property Value
 
 Den yttre ringen.
 
@@ -22,7 +26,7 @@ Den yttre ringen.
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../ipolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

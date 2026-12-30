@@ -1,14 +1,14 @@
 ---
-title: Class FileGdbCoordinatePrecisionGrid
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid klass. Ett koordinatprecisionsrutnät inuti ett FileGDBlager.
+title: "Klass FileGdbCoordinatePrecisionGrid"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid-klass. Ett koordinatprecisionnät i ett FileGDB-lager"
 type: docs
-weight: 250
+weight: 1840
 url: /sv/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ---
 ## FileGdbCoordinatePrecisionGrid class
 
-Ett koordinatprecisionsrutnät inuti ett FileGDB-lager.
+Ett koordinatprecisionrutnät inuti ett FileGDB-lager.
 
 ```csharp
 public sealed class FileGdbCoordinatePrecisionGrid
@@ -16,31 +16,31 @@ public sealed class FileGdbCoordinatePrecisionGrid
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | Default_Constructor |
+| [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | Hämtar eller ställer in ursprunget för M-koordinaten. Om inställt på`null` standarden används. |
-| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | Hämtar eller ställer in skalan för M-koordinaten. Om inställt på`null` standarden används. |
-| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | Hämtar eller ställer in ursprunget för X-koordinaten. Om inställt på`null` standarden används. |
-| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | Hämtar eller ställer in skalan för X- och Y-koordinater. Om inställt på`null` standarden används. |
-| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Hämtar eller ställer in ursprunget för Y-koordinaten. Om inställt på`null` standarden används. |
-| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Hämtar eller ställer in ursprunget för Z-koordinaten. Om inställt på`null` standarden används. |
-| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Hämtar eller ställer in skalan för Z-koordinaten. Om inställt på`null` standarden används. |
+| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | Hämtar eller anger ursprunget för M-koordinaten. Om den är satt till `null` används standardvärdet. |
+| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | Hämtar eller anger skalan för M-koordinaten. Om den är satt till `null` används standardvärdet. |
+| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | Hämtar eller anger ursprunget för X-koordinaten. Om den sätts till `null` används standardvärdet. |
+| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | Hämtar eller anger skalan för X- och Y-koordinaterna. Om den sätts till `null` används standardvärdet. |
+| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Hämtar eller anger ursprunget för Y-koordinaten. Om den sätts till `null` används standardvärdet. |
+| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Hämtar eller anger ursprunget för Z-koordinaten. Om den sätts till `null` används standardvärdet. |
+| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Hämtar eller anger skalan för Z-koordinaten. Om den sätts till `null` används standardvärdet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Skapar nytt`FileGdbCoordinatePrecisionGrid` så att alla värden inom en rektangel är representerbara. |
+| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Skapar en ny `FileGdbCoordinatePrecisionGrid` så att alla värden inom en rektangel kan representeras. |
 
-### Anmärkningar
+## Anmärkningar
 
-Koordinatprecisionsrutnätet definierar den giltiga domänen och upplösningen av koordinater i FileGDB-lagret. Origin definierar sökvägen för att koordinera precisionsrutnätet i rymden. Skala definierar upplösningen (ju större skalan är, desto mer exakta värden skrivs). Precisionsrutnät anger det giltiga värdeintervallet för koordinater: Varje koordinat i[`VectorLayer`](../../aspose.gis/vectorlayer/)måste vara inom detta intervall. Koordinater som ligger utanför intervallet kan orsaka läsfel senare och kommer att bearbetas fel av ArcGIS. Om du inte anger några egenskaper (behåll dem`null` ) standardvärdena kommer att användas. Standardvärden beror på[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) av[`VectorLayer`](../../aspose.gis/vectorlayer/) . För geografisk[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) standardvärden är: För projicerad[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) standardvärden är: var`XYTolerans` ,`ZTolerans` och`MTolerans` är värden från[`FileGdbOptions`](../filegdboptions/) .
+Koordinatprecisionsgallret definierar det giltiga området och upplösningen för koordinater i ett FileGDB-lager. Ursprung definierar sökvägen till koordinatprecisionsgallret i rymden. Skala definierar upplösningen (ju större skala, desto mer precisa värden skrivs). Precisionsgallret specificerar det giltiga värdeintervallet för koordinater:
 
 ```csharp
 XMin = XOrigin
@@ -53,6 +53,8 @@ ZMax = ZOrigin + 9e+15 / ZScale
 MMax = MOrigin + 9e+15 / MScale
 ```
 
+Varje koordinat i [`VectorLayer`](../../aspose.gis/vectorlayer/) måste ligga inom detta intervall. Koordinater som ligger utanför intervallet kan orsaka läsfel senare och kommer att behandlas felaktigt av ArcGIS. Om du inte anger några egenskaper (lämna dem `null`) kommer standardvärdena att användas. Standardvärdena beror på [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) för [`VectorLayer`](../../aspose.gis/vectorlayer/). För geografiska [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) är standardvärdena:
+
 ```csharp
 XOrigin = -400
 YOrigin = -400
@@ -62,6 +64,8 @@ XYScale = 1e9
 ZScale  = 1 / ZTolerance * 10
 MScale  = 1 / MTolerance * 10
 ```
+
+För projicerade [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) är standardvärdena:
 
 ```csharp
 XOrigin = -2147483647
@@ -73,9 +77,11 @@ ZScale  = 1 / ZTolerance  * 10
 MScale  = 1 / MTolerance  * 10
 ```
 
+där `XYTolerance`, `ZTolerance` och `MTolerance` är värden från [`FileGdbOptions`](../filegdboptions/).
+
 ### Se även
 
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
+* assembly [Aspose.GIS](../../)
 
 

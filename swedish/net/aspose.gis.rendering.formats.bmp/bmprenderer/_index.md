@@ -1,14 +1,14 @@
 ---
-title: Class BmpRenderer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer klass. ARenderer som återgerMap till BMPfil.
+title: "Klass BmpRenderer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer-klass. En renderare som renderar Map till BMP-fil"
 type: docs
-weight: 1560
+weight: 4010
 url: /sv/net/aspose.gis.rendering.formats.bmp/bmprenderer/
 ---
 ## BmpRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) som återger[`Map`](../../aspose.gis.rendering/map/) till BMP-fil.
+En [`Renderer`](../../aspose.gis.rendering/renderer/) som renderar [`Map`](../../aspose.gis.rendering/map/) till BMP-fil.
 
 ```csharp
 public class BmpRenderer : Renderer
@@ -16,15 +16,15 @@ public class BmpRenderer : Renderer
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Återger kartan. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Återger kartan. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Renderar karta. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Renderar karta. |
 
 ### Se även
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* namnutrymme [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
+* assembly [Aspose.GIS](../../)
 
 

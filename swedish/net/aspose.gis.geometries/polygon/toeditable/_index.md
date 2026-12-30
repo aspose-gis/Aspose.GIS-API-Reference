@@ -1,14 +1,14 @@
 ---
-title: Polygon.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon metod. Får en redigerbar kopia av denna geometri.
+title: "Polygon.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 160
 url: /sv/net/aspose.gis.geometries/polygon/toeditable/
 ---
 ## Polygon.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public Polygon ToEditable()
@@ -21,7 +21,7 @@ En redigerbar kopia av denna geometri.
 ### Se även
 
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

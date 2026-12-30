@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Scale
-second_title: Aspose.GIS för .NET API Referens
-description: BursaWolfParameters fast egendom. Skala i delar per miljon.
+title: "BursaWolfParameters.Scale"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "BursaWolfParameters egenskap. Skala i delar per miljon"
 type: docs
 weight: 100
 url: /sv/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
@@ -17,7 +17,7 @@ public double Scale { get; }
 ### Se även
 
 * class [BursaWolfParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

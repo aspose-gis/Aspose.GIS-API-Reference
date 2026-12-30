@@ -1,14 +1,14 @@
 ---
-title: CircularString.Item
-second_title: Aspose.GIS för .NET API Referens
-description: CircularString fast egendom. Hämtar eller ställer inIPoint vid angivet index.
+title: "CircularString.Item"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CircularString egenskap. Hämtar eller anger IPoint vid det angivna indexet"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis.geometries/circularstring/item/
 ---
 ## CircularString indexer
 
-Hämtar eller ställer in[`IPoint`](../../ipoint/) vid angivet index.
+Hämtar eller anger [`IPoint`](../../ipoint/) vid det angivna indexet.
 
 ```csharp
 public IPoint this[int index] { get; set; }
@@ -18,24 +18,24 @@ public IPoint this[int index] { get; set; }
 | --- | --- |
 | index | Indexet. |
 
-### Fastighetsvärde
+### Property Value
 
-Den[`IPoint`](../../ipoint/) .
+Den [`IPoint`](../../ipoint/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Index är utanför intervallet. |
-| ArgumentNullException | Värdet är`null`. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
+| ArgumentNullException | Värdet är `null`. |
 | ArgumentException | Punkten är tom. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av denna geometri och[`SpatialReferenceSystem`](../spatialreferencesystem/) av argument är båda inte`null` och är inte lika med varandra. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för denna geometri och [`SpatialReferenceSystem`](../spatialreferencesystem/) för argumentet är båda inte `null` och är inte lika varandra. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../circularstring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

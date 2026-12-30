@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.TryCreateTransformationTo
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Skapar transformation från dettaSpatialReferenceSystem till en annanSpatialReferenceSystem .
+title: "SpatialReferenceSystem.TryCreateTransformationTo"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Skapar transformation från detta SpatialReferenceSystem till ett annat SpatialReferenceSystem"
 type: docs
 weight: 230
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/
 ---
 ## SpatialReferenceSystem.TryCreateTransformationTo method
 
-Skapar transformation från detta`SpatialReferenceSystem` till en annan`SpatialReferenceSystem` .
+Skapar transformation från detta `SpatialReferenceSystem` till ett annat `SpatialReferenceSystem`.
 
 ```csharp
 public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs, 
@@ -17,21 +17,21 @@ public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Annan`SpatialReferenceSystem`. |
-| value | SpatialReferenceSystemTransformation& | När denna metod returnerar`true` , innehåller en transformation; annars innehåller`null` . |
+| targetSrs | SpatialReferenceSystem | Ett annat `SpatialReferenceSystem`. |
+| värde | SpatialReferenceSystemTransformation& | När den här metoden returnerar `true` innehåller den en transformation; annars innehåller den `null`. |
 
 ### Returvärde
 
-Förvandling från detta`SpatialReferenceSystem` till en annan`SpatialReferenceSystem`.
+Transformation från detta `SpatialReferenceSystem` till ett annat `SpatialReferenceSystem`.
 
-`true` om transformationen skapades framgångsrikt;`false` annat.
+`true` om transformationen skapades framgångsrikt; `false` annars.
 
 ### Se även
 
 * method [CreateTransformationTo](../createtransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

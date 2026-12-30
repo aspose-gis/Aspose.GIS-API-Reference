@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Aspose.GIS för .NET API Referens
-description: GeoGenerator metod. Skapar en matris med punkter som tillhör det angivna området.
+title: "GeoGenerator.ProducePoints"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoGenerator metod. Skapar en array av punkter som tillhör det specificerade området"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geotools/geogenerator/producepoints/
 ---
 ## GeoGenerator.ProducePoints method
 
-Skapar en matris med punkter som tillhör det angivna området.
+Skapar en array av punkter som tillhör det angivna området.
 
 ```csharp
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
@@ -16,19 +16,19 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Extent | Specificerat område (se[`Utsträckning`](../../../aspose.gis/extent/)). |
-| options | PointGeneratorOptions | Alternativ för att skapa punkt (se[`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
+| rect | Extent | Specificerat område (se [`Extent`](../../../aspose.gis/extent/)). |
+| options | PointGeneratorOptions | Punkt‑skapandealternativ (se [`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
 
 ### Returvärde
 
-Array av punkter (se uppräkning av[`IGeometri`](../../../aspose.gis.geometries/igeometry/)).
+Array av punkter (se uppräkning av [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Antalet poäng måste vara rivjärn än ett. |
-| NullReferenceException | Omfattning måste ha ett värde (inte vara NULL). |
+| ArgumentOutOfRangeException | Antalet punkter måste vara större än ett. |
+| NullReferenceException | Omfånget måste ha ett värde (får inte vara NULL). |
 
 ### Se även
 
@@ -36,7 +36,7 @@ Array av punkter (se uppräkning av[`IGeometri`](../../../aspose.gis.geometries/
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../geogenerator/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

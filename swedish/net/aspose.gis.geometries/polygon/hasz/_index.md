@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasZ
-second_title: Aspose.GIS för .NET API Referens
-description: Polygon fast egendom. Får ett värde som indikerar om denna instans har Zkoordinat.
+title: "Polygon.HasZ"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Polygon-egenskap. Hämtar ett värde som indikerar om denna instans har Z-koordinat."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.geometries/polygon/hasz/
 ---
 ## Polygon.HasZ property
 
-Får ett värde som indikerar om denna instans har Z-koordinat.
+Hämtar ett värde som anger om detta objekt har Z-koordinat.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` om denna instans har Z-koordinat; annat,`false` .
+`true` om detta objekt har Z-koordinat; annars `false`.
 
 ### Se även
 
 * class [Polygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../polygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Struct RasterExpressionContext
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Raster.RasterExpressionContext struktur. Den här klassen beskriver värdekontexten när den läser raster ett band.
+title: "Struktur RasterExpressionContext"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Raster.RasterExpressionContext-struct. Denna klass beskriver värdekontexten när den läser ett rasterband"
 type: docs
-weight: 1380
+weight: 3820
 url: /sv/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
 
-Den här klassen beskriver värdekontexten när den läser raster ett band.
+Denna klass beskriver värdekontexten när den läser ett rasterband.
 
 ```csharp
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
@@ -16,29 +16,29 @@ public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Skapa en instans av`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Skapa en instans av `RasterExpressionContext` |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Hämtar eller ställer in kolumnvärde (x-koordinat). Numreringen börjar på 0. |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Hämtar eller ställer in radvärde (y-koordinat). Numreringen börjar på 0. |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Hämtar eller anger kolumnvärde (x-koordinat). Numrering börjar på 0. |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Hämtar eller anger radvärde (y-koordinat). Numrering börjar på 0. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Anger om denna instans och ett specificerat objekt är lika. |
-| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Anger om det aktuella objektet är lika med ett annat objekt av samma typ. |
+| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Indikerar om den här instansen och ett angivet objekt är lika. |
+| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Indikerar om det aktuella objektet är lika med ett annat objekt av samma typ. |
 | override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Returnerar hashkoden för den här instansen. |
-| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Returnerar det fullständigt kvalificerade typnamnet för denna instans. |
+| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Returnerar det fullständigt kvalificerade typnamnet för den här instansen. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

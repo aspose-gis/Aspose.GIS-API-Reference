@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.SplitTo
-second_title: Aspose.GIS för .NET API Referens
-description: FeaturesSequence metod. Dela upp funktioner efter geometrityp.
+title: "FeaturesSequence.SplitTo"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeaturesSequence method. Dela funktioner efter geometrityp"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis/featuressequence/splitto/
 ---
 ## FeaturesSequence.SplitTo method
 
-Dela upp funktioner efter geometrityp.
+Dela upp objekt efter geometrityp.
 
 ```csharp
 public VectorLayer[] SplitTo()
@@ -16,19 +16,19 @@ public VectorLayer[] SplitTo()
 
 ### Returvärde
 
-Lager med samma typ av geometri.
+Lager med samma geometrityp.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| [GisException](../../gisexception/) | Det gick inte att läsa eller skriva funktionen till/från filen. |
+| [GisException](../../gisexception/) | Fel vid läsning eller skrivning av funktionen till/från filen. |
 
 ### Se även
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FeaturesSequence](../)
-* namnutrymme [Aspose.Gis](../../featuressequence/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

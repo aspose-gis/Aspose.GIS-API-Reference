@@ -1,14 +1,14 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.GIS för .NET API Referens
-description: Metered metod. Får förbrukningsfilstorlek
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Metered metod. Hämtar förbrukningsfilens storlek"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-Får förbrukningsfilstorlek
+Hämtar konsumtionsfilens storlek
 
 ```csharp
 public static decimal GetConsumptionQuantity()
@@ -16,12 +16,12 @@ public static decimal GetConsumptionQuantity()
 
 ### Returvärde
 
-konsumtionsmängd
+förbrukningskvantitet
 
 ### Se även
 
 * class [Metered](../)
-* namnutrymme [Aspose.Gis](../../metered/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

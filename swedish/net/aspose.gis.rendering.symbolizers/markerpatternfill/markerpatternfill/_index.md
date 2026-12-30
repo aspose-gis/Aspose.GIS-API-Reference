@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: Aspose.GIS för .NET API Referens
-description: MarkerPatternFill byggare. Initierar en ny instans avMarkerPatternFill class.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MarkerPatternFill-konstruktor. Initierar en ny instans av MarkerPatternFill-klassen."
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-Initierar en ny instans av[`MarkerPatternFill`](../) class.
+Initierar en ny instans av [`MarkerPatternFill`](../)-klassen.
 
 ```csharp
 public MarkerPatternFill()
@@ -17,14 +17,14 @@ public MarkerPatternFill()
 ### Se även
 
 * class [MarkerPatternFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-Initierar en ny instans av[`MarkerPatternFill`](../) class.
+Initierar en ny instans av [`MarkerPatternFill`](../)-klassen.
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
@@ -32,18 +32,18 @@ public MarkerPatternFill(MarkerPatternFill other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | MarkerPatternFill | Den andra[`MarkerPatternFill`](../) att kopiera data från. |
+| other | MarkerPatternFill | Den andra [`MarkerPatternFill`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [MarkerPatternFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GpxOptions.GpxOptions
-second_title: Aspose.GIS för .NET API Referens
-description: GpxOptions byggare. Skapa ny instans.
+title: "GpxOptions.GpxOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GpxOptions konstruktor. Skapa en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
@@ -17,7 +17,7 @@ public GpxOptions()
 ### Se även
 
 * class [GpxOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

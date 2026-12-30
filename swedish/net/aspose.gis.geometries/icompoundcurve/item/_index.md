@@ -1,14 +1,14 @@
 ---
-title: ICompoundCurve.Item
-second_title: Aspose.GIS för .NET API Referens
-description: ICompoundCurve fast egendom. FårICurve vid angivet index.
+title: "ICompoundCurve.Item"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ICompoundCurve‑egenskap. Hämtar ICurve på det angivna indexet"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/icompoundcurve/item/
 ---
 ## ICompoundCurve indexer
 
-Får[`ICurve`](../../icurve/) vid angivet index.
+Hämtar [`ICurve`](../../icurve/) på det angivna indexet.
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -18,15 +18,15 @@ public ICurve this[int index] { get; }
 | --- | --- |
 | index | Indexet. |
 
-### Fastighetsvärde
+### Property Value
 
-Den[`ICurve`](../../icurve/) .
+Den [`ICurve`](../../icurve/).
 
 ### Se även
 
 * interface [ICurve](../../icurve/)
 * interface [ICompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../icompoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

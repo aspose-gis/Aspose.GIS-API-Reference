@@ -1,7 +1,7 @@
 ---
-title: Renderers.Bmp
-second_title: Aspose.GIS för .NET API Referens
-description: Renderers fast egendom. En renderare som renderar till BMPformatet.
+title: "Renderers.Bmp"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Renderers-egenskap. En renderare som renderar till BMP-formatet"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering/renderers/bmp/
@@ -18,7 +18,7 @@ public static BmpRenderer Bmp { get; }
 
 * class [BmpRenderer](../../../aspose.gis.rendering.formats.bmp/bmprenderer/)
 * class [Renderers](../)
-* namnutrymme [Aspose.Gis.Rendering](../../renderers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: Aspose.GIS för .NET API Referens
-description: TopoJsonOptions fast egendom. Anger kvantiseringsnummer som ska användas för att kvantisera koordinater och deltakoda bågar i utdata TopoJSON.
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "TopoJsonOptions-egenskap. Anger kvantiseringsnummer som ska användas för att kvantisera koordinater och delta-koda bågar i utgående TopoJSON"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-Anger kvantiseringsnummer som ska användas för att kvantisera koordinater och delta-koda bågar i utdata TopoJSON.
+Anger kvantiseringsnummer som ska användas för att kvantisera koordinater och delta-koda bågar i utdata-TopoJSON.
 
 ```csharp
 public int? QuantizationNumber { get; set; }
@@ -16,18 +16,18 @@ public int? QuantizationNumber { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är mindre än två. |
 
-### Anmärkningar
+## Anmärkningar
 
-Det här är skrivalternativ - det påverkar inte läsningen. Det här alternativet utesluter varandra med[`Transform`](../transform/) - endast ett av dessa två alternativ kan inte vara det`null` . Om detta inte är det`null` - Output TopoJSON-koordinater kvantiseras och bågar deltakodas med det specificerade kvantiseringsnumret. Kvantiseringsnummer bestämmer det maximala antalet uttryckbara värden per dimension i de resulterande kvantiserade koordinaterna; vanligtvis väljs en tiopotens. Standard till`null` .
+Detta är ett skrivalternativ – det påverkar inte läsning. Detta alternativ är ömsesidigt uteslutande med [`Transform`](../transform/) – endast ett av dessa två alternativ kan vara icke-`null`. Om detta inte är `null` – kvantiseras utgående TopoJSON-koordinater och bågar delta-kodas med det angivna kvantiseringsnumret. Kvantiseringsnumret bestämmer det maximala antalet uttryckbara värden per dimension i de resulterande kvantiserade koordinaterna; vanligtvis väljs en tiopotens. Standardvärdet är `null`.
 
 ### Se även
 
 * class [TopoJsonOptions](../)
-* namnutrymme [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

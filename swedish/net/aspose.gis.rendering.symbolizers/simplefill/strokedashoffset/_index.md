@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeDashOffset
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleFill fast egendom. Anger avståndet från början av en linje till början av ett streckmönster.
+title: "SimpleFill.StrokeDashOffset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleFill‑egenskap. Anger avståndet från början av en linje till starten av ett streckmönster."
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/
@@ -18,7 +18,7 @@ public Measurement StrokeDashOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

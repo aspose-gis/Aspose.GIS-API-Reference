@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Covers
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Bestämmer om denna geometri täcker en specificerad geometri.
+title: "IGeometry.Covers"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry metod. Avgör om denna geometri täcker en specificerad geometri"
 type: docs
 weight: 150
 url: /sv/net/aspose.gis.geometries/igeometry/covers/
@@ -16,23 +16,23 @@ public bool Covers(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri. |
+| annan | IGeometry | En geometri. |
 
 ### Returvärde
 
-`true` om denna geometri är "spatialt täcker" en annan geometri.`false` annars.
+`true` om denna geometri "rumsligt täcker" en annan geometri. `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod testar om en geometri täcker en annan i termer av DE-9IM skärningsmatris. En geometri täcker en annan, om geometrin innehåller varje punkt i en annan geometri. Denna metod liknar[`SpatiallyContains`](../spatiallycontains/) , men återvänder`true` oftare, eftersom den inte skiljer mellan inre och gränspunkter. Så, om geometri A ligger på gränsen för geometri B,[`SpatiallyContains`](../spatiallycontains/) returnerar`false` , medan denna metod returnerar`true`. Denna metod motsvarar:
+Denna metod testar om en geometri täcker en annan med avseende på DE-9IM-intersectionsmatrisen. En geometri täcker en annan om geometrin innehåller varje punkt i den andra geometrin. Denna metod liknar [`SpatiallyContains`](../spatiallycontains/), men returnerar `true` oftare, eftersom den inte skiljer mellan inre och gränspunkter. Så, om geometri A ligger på gränsen av geometri B, returnerar [`SpatiallyContains`](../spatiallycontains/) `false`, medan denna metod returnerar `true`. Denna metod är ekvivalent med:
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
@@ -43,7 +43,7 @@ this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relat
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

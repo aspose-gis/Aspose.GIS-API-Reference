@@ -1,35 +1,35 @@
 ---
-title: Enum AxisDirection
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.SpatialReferencing.AxisDirection uppräkning. Axelriktning definierar den riktning mot vilken axeln pekar.
+title: "Enum AxisDirection"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.SpatialReferencing.AxisDirection enum. Axelriktning definierar den riktning som axeln pekar mot"
 type: docs
-weight: 2040
+weight: 4490
 url: /sv/net/aspose.gis.spatialreferencing/axisdirection/
 ---
 ## AxisDirection enumeration
 
-Axelriktning definierar den riktning mot vilken axeln pekar.
+Axelriktning definierar den riktning som axeln pekar mot.
 
 ```csharp
 public enum AxisDirection
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
 | Invalid | `0` | Standardvärde. |
-| North | `1` | Axeln pekar mot norr. |
-| South | `2` | Axel som pekar mot söder. |
-| East | `3` | Axel som pekar mot öster. |
-| West | `4` | Axeln pekar mot väster. |
-| Up | `5` | Axeln pekar uppåt. |
-| Down | `6` | Axeln pekar nedåt. |
-| Other | `7` | Axel som pekar i någon annan riktning. Detta kan vara 'X'-axeln i geocentrisk SRS (den pekar på nollmeridianen). |
+| North | `1` | Axel pekar mot norr. |
+| South | `2` | Axel pekar mot söder. |
+| East | `3` | Axel pekar mot öster. |
+| West | `4` | Axel pekar mot väster. |
+| Up | `5` | Axel pekar uppåt. |
+| Down | `6` | Axel pekar nedåt. |
+| Other | `7` | Axel pekar i någon annan riktning. Detta kan vara 'X'-axeln i geocentrisk SRS (den pekar mot nollmeridianen). |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

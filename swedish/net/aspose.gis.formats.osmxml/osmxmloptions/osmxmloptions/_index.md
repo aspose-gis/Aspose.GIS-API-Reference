@@ -1,7 +1,7 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: Aspose.GIS för .NET API Referens
-description: OsmXmlOptions byggare. Skapa ny instans.
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "OsmXmlOptions-konstruktor. Skapa ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
@@ -17,7 +17,7 @@ public OsmXmlOptions()
 ### Se även
 
 * class [OsmXmlOptions](../)
-* namnutrymme [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

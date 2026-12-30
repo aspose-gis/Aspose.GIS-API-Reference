@@ -1,14 +1,14 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: Aspose.GIS för .NET API Referens
-description: Projection fast egendom. Enhet som används för vinkelparametrar.
+title: "Projection.AngularParametersUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Projection egenskap. Enhet som används för vinkulära parametrar"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
 ---
 ## Projection.AngularParametersUnit property
 
-Enhet som används för vinkelparametrar.
+Enhet som används för vinkulära parametrar.
 
 ```csharp
 public Unit AngularParametersUnit { get; }
@@ -18,7 +18,7 @@ public Unit AngularParametersUnit { get; }
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

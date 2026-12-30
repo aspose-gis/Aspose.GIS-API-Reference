@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.AddElseRule
-second_title: Aspose.GIS för .NET API Referens
-description: RuleBasedSymbolizer metod. Lägger till en symboliserare som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
+title: "RuleBasedSymbolizer.AddElseRule"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RuleBasedSymbolizer-metod. Lägger till en symboliserare som kommer att tillämpas på objekt som inte matchar någon filtreringsregel"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/
 ---
 ## RuleBasedSymbolizer.AddElseRule method
 
-Lägger till en symboliserare som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
+Lägger till en symbolizer som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel.
 
 ```csharp
 public void AddElseRule(VectorSymbolizer symbolizer)
@@ -20,15 +20,15 @@ public void AddElseRule(VectorSymbolizer symbolizer)
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

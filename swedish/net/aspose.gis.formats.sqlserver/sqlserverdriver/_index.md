@@ -1,9 +1,9 @@
 ---
-title: Class SqlServerDriver
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.SqlServer.SqlServerDriver klass. En drivrutin för SQL Serverdatabasen.
+title: "Klass SqlServerDriver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.SqlServer.SqlServerDriver-klass. En drivrutin för SQL Server-databasen"
 type: docs
-weight: 680
+weight: 2330
 url: /sv/net/aspose.gis.formats.sqlserver/sqlserverdriver/
 ---
 ## SqlServerDriver class
@@ -16,14 +16,14 @@ public class SqlServerDriver : DatabaseDriver
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | override [OpenDataset](../../aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/)(IDbConnection) | Öppnar datasetet. |
 
 ### Se även
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* namnutrymme [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
+* assembly [Aspose.GIS](../../)
 
 

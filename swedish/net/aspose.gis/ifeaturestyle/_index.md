@@ -1,14 +1,14 @@
 ---
-title: Interface IFeatureStyle
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.IFeatureStyle gränssnitt. Gränssnittsrotklassen för funktionsstilshierarkin.
+title: "Gränssnitt IFeatureStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.IFeatureStyle-gränssnitt. Gränssnittets rotklass för hierarkin av funktionsstilar"
 type: docs
-weight: 1260
+weight: 3040
 url: /sv/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-Gränssnittsrotklassen för funktionsstilshierarkin.
+Den rotklass för gränssnittet i hierarkin av feature-stilar.
 
 ```csharp
 public interface IFeatureStyle
@@ -16,7 +16,7 @@ public interface IFeatureStyle
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

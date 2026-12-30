@@ -1,14 +1,14 @@
 ---
-title: ICompoundCurve.Count
-second_title: Aspose.GIS för .NET API Referens
-description: ICompoundCurve fast egendom. Får antalet kurvor iICompoundCurve .
+title: "ICompoundCurve.Count"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ICompoundCurve‑egenskap. Hämtar antalet kurvor i ICompoundCurve"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geometries/icompoundcurve/count/
 ---
 ## ICompoundCurve.Count property
 
-Får antalet kurvor i[`ICompoundCurve`](../) .
+Hämtar antalet kurvor i [`ICompoundCurve`](../).
 
 ```csharp
 public int Count { get; }
@@ -17,7 +17,7 @@ public int Count { get; }
 ### Se även
 
 * interface [ICompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../icompoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

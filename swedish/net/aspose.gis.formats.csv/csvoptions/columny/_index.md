@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnY
-second_title: Aspose.GIS för .NET API Referens
-description: CsvOptions fast egendom. Hämtar eller ställer in ett namn på kolumn innehåller Ykoordinatvärde. Standard ärnull .
+title: "CsvOptions.ColumnY"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvOptions-egenskap. Hämtar eller anger ett namn på kolumn som innehåller Y‑koordinatvärdet. Standard är null."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.formats.csv/csvoptions/columny/
 ---
 ## CsvOptions.ColumnY property
 
-Hämtar eller ställer in ett namn på kolumn innehåller Y-koordinatvärde. Standard är`null` .
+Hämtar eller anger ett namn på kolumn som innehåller Y-koordinatvärde. Standard är `null`.
 
 ```csharp
 public string ColumnY { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-Om kolumnvärdet är`null` eller`empty string` en punktgeometri kommer inte att skapas.
+Om kolumnvärdet är `null` eller `tom sträng` kommer en Point‑geometri inte att skapas.
 
 ### Se även
 
 * class [CsvOptions](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

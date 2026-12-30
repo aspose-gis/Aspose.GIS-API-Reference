@@ -1,9 +1,9 @@
 ---
-title: Class GeoConvert
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.GeoConvert klass. Konverterar koordinater till/från de olika formaten.
+title: "Klass GeoConvert"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.GeoConvert-klass. Konverterar koordinater till/från de olika formaten"
 type: docs
-weight: 760
+weight: 2430
 url: /sv/net/aspose.gis/geoconvert/
 ---
 ## GeoConvert class
@@ -16,16 +16,16 @@ public static class GeoConvert
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext)(IPoint, PointFormats) | Returnerar den beräknade positionen som en sträng i det angivna formatet. |
 | static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext_1)(double, double, PointFormats) | Returnerar den beräknade positionen som en sträng i det angivna formatet. |
-| static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Konverterar strängen som innehåller сordinater till IPoint-objekt. |
-| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Konverterar strängen som innehåller koordinater till IPoint-objekt. Ett returvärde anger om konverteringen lyckades eller misslyckades. |
+| static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Konverterar strängen som innehåller koordinater till ett IPoint-objekt. |
+| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Konverterar strängen som innehåller koordinater till ett IPoint-objekt. Ett returvärde indikerar om konverteringen lyckades eller misslyckades. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

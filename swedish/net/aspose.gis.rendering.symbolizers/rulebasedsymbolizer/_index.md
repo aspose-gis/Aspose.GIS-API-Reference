@@ -1,14 +1,14 @@
 ---
-title: Class RuleBasedSymbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer klass. Tillämpar en symboliserare för funktionsgeometrier enligt användardefinierade regler.
+title: "Klass RuleBasedSymbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer class. Tillämpar en symbolizer på funktionsgeometrier enligt användardefinierade regler"
 type: docs
-weight: 1930
+weight: 4380
 url: /sv/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ---
 ## RuleBasedSymbolizer class
 
-Tillämpar en symboliserare för funktionsgeometrier enligt användardefinierade regler.
+Tillämpar en symbolizer på funktionsgeometrier enligt användardefinierade regler.
 
 ```csharp
 public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
@@ -16,31 +16,31 @@ public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [RuleBasedSymbolizer](rulebasedsymbolizer/)() | Default_Constructor |
+| [RuleBasedSymbolizer](rulebasedsymbolizer/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/) { get; } | Får antalet regler. |
-| [Item](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/) { get; } | Hämtar regeln vid det angivna indexet. |
+| [Count](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/) { get; } | Hämtar antalet regler. |
+| [Item](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/) { get; } | Hämtar regeln på det angivna indexet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add)(Rule) | Lägger till en regel. |
-| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Lägger till nytt[`Rule`](../rule/) . |
-| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | Lägger till en symboliserare som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | Returnerar en uppräkning som itererar genom regler. |
+| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Lägger till ny [`Rule`](../rule/). |
+| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | Lägger till en symbolizer som kommer att tillämpas på funktioner som inte matchar någon filtreringsregel. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | Returnerar en enumerator som itererar genom regler. |
 
 ### Se även
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
 * class [Rule](../rule/)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Aspose.GIS för .NET API Referens
-description: AbstractPath metod. Returnerar filnamnet och filtillägget för dettaAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "AbstractPath-metod. Returnerar filnamnet och filändelsen för detta AbstractPath"
 type: docs
 weight: 80
 url: /sv/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-Returnerar filnamnet och filtillägget för detta[`AbstractPath`](../) .
+Returnerar filnamnet och filändelsen för detta [`AbstractPath`](../).
 
 ```csharp
 public string GetFileName()
@@ -16,16 +16,16 @@ public string GetFileName()
 
 ### Returvärde
 
-Tecknen efter den sista[`Separator`](../separator/) karaktär i[`Location`](../location/) . Om det sista tecknet är[`Separator`](../separator/) tecken, returneras en tom sträng. Om det inte finns no [`Separator`](../separator/) tecken i[`Location`](../location/) , den[`Location`](../location/) sig returneras.
+Tecknen efter det sista [`Separator`](../separator/)‑tecknet i [`Location`](../location/). Om det sista tecknet är [`Separator`](../separator/)‑tecknet returneras en tom sträng. Om det inte finns några [`Separator`](../separator/)‑tecken i [`Location`](../location/), returneras själva [`Location`](../location/).
 
-### Exempel
+## Exempel
 
-För en`AbstractPath` med[`Location`](../location/) lika med`"/katalog/fil.txt"` och[`Separator`](../separator/) lika med`/'` , returnerar den här metoden`"file.txt"` .
+För ett `AbstractPath` med [`Location`](../location/) lika med `"/directory/file.txt"` och [`Separator`](../separator/) lika med `'/'`, returnerar denna metod `"file.txt"`.
 
 ### Se även
 
 * class [AbstractPath](../)
-* namnutrymme [Aspose.Gis](../../abstractpath/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

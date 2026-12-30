@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS för .NET API Referens
-description: GeocentricSpatialReferenceSystemParameters fast egendom. Namn på geocentrisk SRS. Standard är Unamed.
+title: "GeocentricSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeocentricSpatialReferenceSystemParameters-egenskap. Namn på geocentrisk SRS. Standard är Unnamed"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-Namn på geocentrisk SRS. Standard är "Unamed".
+Namn på geocentriskt SRS. Standard är "Unnamed".
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Se även
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

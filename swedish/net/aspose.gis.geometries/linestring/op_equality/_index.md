@@ -1,7 +1,7 @@
 ---
-title: LineString.op_Equality
-second_title: Aspose.GIS för .NET API Referens
-description: LineString metod. Implementerar operatorn .
+title: "LineString.op_Equality"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineString-metod. Implementerar operatorn"
 type: docs
 weight: 190
 url: /sv/net/aspose.gis.geometries/linestring/op_equality/
@@ -26,7 +26,7 @@ Resultatet av operatorn.
 ### Se även
 
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

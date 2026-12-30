@@ -1,14 +1,14 @@
 ---
-title: RasterExpressionContext.RasterExpressionContext
-second_title: Aspose.GIS för .NET API Referens
-description: RasterExpressionContext byggare. Skapa en instans avRasterExpressionContext
+title: "RasterExpressionContext.RasterExpressionContext"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterExpressionContext konstruktor. Skapa en instans av RasterExpressionContext"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.raster/rasterexpressioncontext/rasterexpressioncontext/
 ---
 ## RasterExpressionContext constructor
 
-Skapa en instans av[`RasterExpressionContext`](../)
+Skapa en instans av [`RasterExpressionContext`](../)
 
 ```csharp
 public RasterExpressionContext(int cellX, int cellY)
@@ -22,7 +22,7 @@ public RasterExpressionContext(int cellX, int cellY)
 ### Se även
 
 * struct [RasterExpressionContext](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

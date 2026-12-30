@@ -1,7 +1,7 @@
 ---
-title: IPoint.Z
-second_title: Aspose.GIS för .NET API Referens
-description: IPoint fast egendom. Hämtar zkoordinaten.
+title: "IPoint.Z"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IPoint egenskap. Hämtar z-koordinaten"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/ipoint/z/
@@ -17,7 +17,7 @@ public double Z { get; }
 ### Se även
 
 * interface [IPoint](../)
-* namnutrymme [Aspose.Gis.Geometries](../../ipoint/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

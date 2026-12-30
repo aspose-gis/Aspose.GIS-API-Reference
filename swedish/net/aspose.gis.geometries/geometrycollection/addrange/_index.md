@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.AddRange
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryCollection metod. Lägger till de angivna geometrierna till samlingen.
+title: "GeometryCollection.AddRange"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryCollection metod. Lägger till de angivna geometrierna i samlingen"
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.geometries/geometrycollection/addrange/
 ---
 ## GeometryCollection.AddRange method
 
-Lägger till de angivna geometrierna till samlingen.
+Lägger till de angivna geometrierna i samlingen.
 
 ```csharp
 public void AddRange(IEnumerable<IGeometry> geometries)
@@ -16,20 +16,20 @@ public void AddRange(IEnumerable<IGeometry> geometries)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| geometries | IEnumerable`1 | Geometrierna att lägga till. |
+| geometrier | IEnumerable`1 | Geometrierna att lägga till. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 | ArgumentException | Samlingen accepterar inte geometrier av denna typ. |
 
 ### Se även
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

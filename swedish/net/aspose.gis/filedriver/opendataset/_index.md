@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Aspose.GIS för .NET API Referens
-description: FileDriver metod. Öppnar datasetet.
+title: "FileDriver.OpenDataset"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileDriver-metod. Öppnar datasetet."
 type: docs
 weight: 80
 url: /sv/net/aspose.gis/filedriver/opendataset/
@@ -16,27 +16,27 @@ public Dataset OpenDataset(string path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
+| sökväg | String | Sökväg till datamängden. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public Dataset OpenDataset(AbstractPath path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public Dataset OpenDataset(string path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till datasetet. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till datamängden. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,22 +122,22 @@ public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till datasetet. |
-| options | DriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till datamängden. |
+| alternativ | DriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`Dataset`](../../dataset/).
+En instans av [`Dataset`](../../dataset/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| [GisException](../../gisexception/) | Det gick inte att läsa datauppsättningen. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna datauppsättningar (se[`CanOpenDatasets`](../canopendatasets/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| [GisException](../../gisexception/) | Fel vid läsning av datasetet. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna datamängder (se [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Se även
 
@@ -145,7 +145,7 @@ Ett exempel på[`Dataset`](../../dataset/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namnutrymme [Aspose.Gis](../../filedriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

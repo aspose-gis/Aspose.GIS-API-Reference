@@ -1,27 +1,27 @@
 ---
-title: FileGdbDriver.CanCreateDatasets
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbDriver fast egendom. Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+title: "FileGdbDriver.CanCreateDatasets"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbDriver egenskap. Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.filegdb/filegdbdriver/cancreatedatasets/
 ---
 ## FileGdbDriver.CanCreateDatasets property
 
-Får ett värde som indikerar om den här drivrutinen kan skapa datauppsättningar.
+Hämtar ett värde som indikerar om denna drivrutin kan skapa dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
-`true` , om den här drivrutinen kan skapa datauppsättningar; annat,`false` .
+`true`, om denna drivrutin kan skapa dataset; annars, `false`.
 
 ### Se även
 
 * class [FileGdbDriver](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Feature.SetValues
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Anger nya värden för alla attribut. Överväg också att användaCopyValues metod för att effektivisera inställningsvärden i ett anrop.
+title: "Feature.SetValues"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature-metod. Anger nya värden för alla attribut. Överväg även att använda CopyValues-metoden för att effektivisera att sätta värden i ett anrop"
 type: docs
 weight: 120
 url: /sv/net/aspose.gis/feature/setvalues/
 ---
 ## Feature.SetValues method
 
-Anger nya värden för alla attribut. Överväg också att använda[`CopyValues`](../copyvalues/) metod för att effektivisera inställningsvärden i ett anrop.
+Anger nya värden för alla attribut. Överväg även att använda [`CopyValues`](../copyvalues/) metod för att effektivisera att sätta värden i ett anrop.
 
 ```csharp
 public int SetValues(object[] values)
@@ -16,31 +16,31 @@ public int SetValues(object[] values)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| values | Object[] | En rad nya värderingar. |
+| värden | Object[] | Arrayen med nya värden. |
 
 ### Returvärde
 
-Antalet angivna attributvärden.
+Antalet attributvärden som satts.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument kan inte vara`null`. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
+| ArgumentNullException | Argumentet får inte vara `null`. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidCastException | Typen av värdet implementerar inteIConvertible. |
-| FormatException | Konverteringen misslyckades eftersom värdet är i felaktigt format. |
-| OverflowException | Konverteringen misslyckades på grund av spill. |
+| InvalidCastException | Typen av värdet implementerar inte IConvertible. |
+| FormatException | Konverteringen misslyckades eftersom värdet har fel format. |
+| OverflowException | Konverteringen misslyckades på grund av overflow. |
 
-### Anmärkningar
+## Anmärkningar
 
-Denna metod konverterar varje värde automatiskt till typen av attribut.  Längden på värdematrisen behöver inte matcha antalet attribut i funktionen. Om matrislängden är större än antalet attribut, kopieras alla matrisvärden till attributen; om den är mindre, endast arraylängden antal värden kopieras in i attributen, med början på attributvärdet med ordningen 0.
+Denna metod konverterar varje värde automatiskt till attributets typ. Längden på värdearrayen behöver inte matcha antalet attribut i funktionen. Om arrayens längd är större än antalet attribut kopieras alla arrayvärden till attributen; om den är kortare kopieras endast så många värden som arrayens längd till attributen, med början vid attributvärdet med ordinal 0.
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicSpatialReferenceSystem fast egendom. Enhet används för vinkelmått i denna SRS.
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicSpatialReferenceSystem egenskap. Enhet som används för vinkeldimensioner i detta SRS"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-Enhet, används för vinkelmått, i denna SRS.
+Enhet, används för vinkeldimensioner, i detta SRS.
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

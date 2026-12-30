@@ -1,7 +1,7 @@
 ---
-title: GeographicDatum.GeographicDatum
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicDatum byggare. Skapar ny instans.
+title: "GeographicDatum.GeographicDatum"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicDatum konstruktor. Skapar en ny instans"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.spatialreferencing/geographicdatum/geographicdatum/
@@ -17,16 +17,16 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namn på denna datum. |
-| ellipsoid | Ellipsoid | Ellipsoid av detta datum. Kan inte vara null. |
-| toWgs84Parameters | BursaWolfParameters | Parametrar, som kan ges till bursa wolf-formel, för att konvertera koordinater i detta datum till koordinater i WGS84 datum. Om detta datum är nära WGS84 och ingen transformation behövs, skicka bursa wolf-parametrar med alla värden inställda på 0. Om null, kommer ToWgs84 att ställas in på[`IsNull`](../../bursawolfparameters/isnull/) parametrar. |
-| identifier | Identifier | Identifierare för detta datum. |
+| namn | String | Namn på detta datum. |
+| ellipsoid | Ellipsoid | Ellipsoid för detta datum. Får inte vara null. |
+| toWgs84Parameters | BursaWolfParameters | Parametrar som kan ges till bursa wolf-formeln för att konvertera koordinater i detta datum till koordinater i WGS84 datum. Om detta datum är nära WGS84 och ingen transformation behövs, skicka bursa wolf-parametrar med alla värden satta till 0. Om null kommer ToWgs84 att sättas till [`IsNull`](../../bursawolfparameters/isnull/) parametrar. |
+| identifierare | Identifierare | Identifierare för detta datum. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | ellipsoid är inget. |
+| ArgumentNullException | ellipsoid är null. |
 
 ### Se även
 
@@ -34,7 +34,7 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [Identifier](../../identifier/)
 * class [GeographicDatum](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

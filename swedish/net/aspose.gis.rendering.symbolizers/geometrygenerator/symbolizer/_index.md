@@ -1,14 +1,14 @@
 ---
-title: GeometryGenerator.Symbolizer
-second_title: Aspose.GIS för .NET API Referens
-description: GeometryGenerator fast egendom. Anger en symboliserare som ska tillämpas på den modifierade geometrin. Standard ärNullVectorSymbolizer .
+title: "GeometryGenerator.Symbolizer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeometryGenerator property. Anger en symboliserare att tillämpa på den modifierade geometrin. Standard är NullVectorSymbolizer"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/
 ---
 ## GeometryGenerator.Symbolizer property
 
-Anger en symboliserare som ska tillämpas på den modifierade geometrin. Standard är`NullVectorSymbolizer` .
+Anger en symboliserare att tillämpa på den modifierade geometrin. Standard är `NullVectorSymbolizer`.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Symbolizer { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [GeometryGenerator](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

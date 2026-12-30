@@ -1,9 +1,9 @@
 ---
-title: Class NumericFormat
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.NumericFormat klass. NumericFormat används för att formatera vanliga numeriska typer i text.
+title: "Klass NumericFormat"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.NumericFormat-klass. NumericFormat används för att formatera vanliga numeriska typer i text"
 type: docs
-weight: 1290
+weight: 3440
 url: /sv/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
@@ -16,24 +16,24 @@ public abstract class NumericFormat
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Konverterar och försöker säkerställa att ett numeriskt värde som konverteras till en sträng tolkas tillbaka till samma numeriska värde. |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Konverterar och försöker säkerställa att ett numeriskt värde som konverteras till en sträng kan parsas tillbaka till samma numeriska värde. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Konverterar ett tal till en fast punkttext utan en vetenskaplig notation. |
-| static [General](../../aspose.gis/numericformat/general/)(int) | Konverterar ett tal till det mer kompakta av antingen fixpunkts- eller vetenskaplig notation, beroende på typen av siffra och om en precisionsspecifikator finns. Rekommenderas att använda. |
+| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Konverterar ett tal till fastpunktstext utan vetenskaplig notation. |
+| static [General](../../aspose.gis/numericformat/general/)(int) | Konverterar ett tal till den mer kompakta av antingen fastpunkt- eller vetenskaplig notation, beroende på talets typ och om en precision specificerare finns. Rekommenderas att använda. |
 
-### Anmärkningar
+## Anmärkningar
 
-Det finns tre typer av`NumericFormat` :  Allmänt - fast punkt eller vetenskaplig notation. Ett visst antal siffror är signifikanta. RoundTrip - fast punkt eller vetenskaplig notation. Max antal siffror är signifikanta. Platt - fast punktnotation. Ett visst antal siffror är signifikanta. A`NumericFormat` kan ställas in på[`IGeometry`](../../aspose.gis.geometries/igeometry/) via[`AsText`](../../aspose.gis.geometries/igeometry/astext/) för att specificera det numeriska formatet vid översättning av geometri till dess välkända text (WKT) representation.
+Det finns tre typer av `NumericFormat`: General - fastpunkt eller vetenskaplig notation. Ett visst antal siffror är signifikanta. RoundTrip - fastpunkt eller vetenskaplig notation. Max antal siffror är signifikanta. Flat - fastpunktnotation. Ett visst antal siffror är signifikanta.  En `NumericFormat` kan sättas till [`IGeometry`](../../aspose.gis.geometries/igeometry/) via [`AsText`](../../aspose.gis.geometries/igeometry/astext/) för att ange det numeriska formatet när geometrin översätts till dess Well-Known Text (WKT)-representation.
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

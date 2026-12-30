@@ -1,14 +1,14 @@
 ---
-title: Geometry.AsImage
-second_title: Aspose.GIS för .NET API Referens
-description: Geometry metod. Exportera denna geometri till en bildrepresentation.
+title: "Geometry.AsImage"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Geometri‑metod. Exportera denna geometri till en bildrepresentation"
 type: docs
 weight: 120
 url: /sv/net/aspose.gis.geometries/geometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-Exportera denna geometri till en bildrepresentation.
+Exporterar denna geometri till en bildrepresentation.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
@@ -17,20 +17,20 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| outputPath | AbstractPath | Sökväg till utdatabilden. |
-| width | Measurement | Kartans bredd. |
-| height | Measurement | Kartans höjd. |
-| renderer | Renderer | Renderer att använda. |
-| symbolizer | VectorSymbolizer | En symboliserare att använda för rendering. Om`null`, standardsymboliseraren används. |
+| outputPath | AbstractPath | Sökväg till utdata‑bilden. |
+| width | Measurement | Bredd på kartan. |
+| height | Measurement | Höjd på kartan. |
+| renderer | Renderare | Renderare att använda. |
+| symbolizer | VectorSymbolizer | En symbolizer att använda för rendering. Om `null` används standard‑symbolizer. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vilket argument som helst`null`. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../../aspose.gis/gisexception/) | Ett fel vid bearbetning eller läsning av GIS-data. |
-| ArgumentException | Enhet för bredd eller höjd är!:Unit.MapUnits . |
+| ArgumentNullException | Något argument `null`. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../../aspose.gis/gisexception/) | Ett fel uppstod vid bearbetning eller läsning av GIS‑data. |
+| ArgumentException | Enhet för bredd eller höjd är !:Unit.MapUnits. |
 | ArgumentOutOfRangeException | Bredd eller höjd är negativ eller noll. |
 
 ### Se även
@@ -40,14 +40,14 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-Exportera denna geometri till en bildrepresentation.
+Exporterar denna geometri till en bildrepresentation.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
@@ -56,20 +56,20 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| outputPath | String | Sökväg till utdatabilden. |
-| width | Measurement | Kartans bredd. |
-| height | Measurement | Kartans höjd. |
-| renderer | Renderer | Renderer att använda. |
-| symbolizer | VectorSymbolizer | En symboliserare att använda för rendering. Om`null`, standardsymboliseraren används. |
+| outputPath | String | Sökväg till utdata‑bilden. |
+| width | Measurement | Bredd på kartan. |
+| height | Measurement | Höjd på kartan. |
+| renderer | Renderare | Renderare att använda. |
+| symbolizer | VectorSymbolizer | En symbolizer att använda för rendering. Om `null` används standard‑symbolizer. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vilket argument som helst`null`. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../../aspose.gis/gisexception/) | Ett fel vid bearbetning eller läsning av GIS-data. |
-| ArgumentException | Enhet för bredd eller höjd är!:Unit.MapUnits . |
+| ArgumentNullException | Något argument `null`. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../../aspose.gis/gisexception/) | Ett fel uppstod vid bearbetning eller läsning av GIS‑data. |
+| ArgumentException | Enhet för bredd eller höjd är !:Unit.MapUnits. |
 | ArgumentOutOfRangeException | Bredd eller höjd är negativ eller noll. |
 
 ### Se även
@@ -78,14 +78,14 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-Exportera denna geometri till en bildrepresentation.
+Exporterar denna geometri till en bildrepresentation.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
@@ -94,10 +94,10 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| width | Measurement | Kartans bredd. |
-| height | Measurement | Kartans höjd. |
-| renderer | Renderer | Renderer att använda. |
-| symbolizer | VectorSymbolizer | En symboliserare att använda för rendering. Om`null`, standardsymboliseraren används. |
+| width | Measurement | Bredd på kartan. |
+| height | Measurement | Höjd på kartan. |
+| renderer | Renderare | Renderare att använda. |
+| symbolizer | VectorSymbolizer | En symbolizer att använda för rendering. Om `null` används standard‑symbolizer. |
 
 ### Returvärde
 
@@ -105,12 +105,12 @@ Bilden som ström
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Vilket argument som helst`null`. |
-| IOException | Ett I/O-fel uppstod. |
-| [GisException](../../../aspose.gis/gisexception/) | Ett fel vid bearbetning eller läsning av GIS-data. |
-| ArgumentException | Enhet för bredd eller höjd är!:Unit.MapUnits . |
+| ArgumentNullException | Något argument `null`. |
+| IOException | Ett I/O‑fel inträffade. |
+| [GisException](../../../aspose.gis/gisexception/) | Ett fel uppstod vid bearbetning eller läsning av GIS‑data. |
+| ArgumentException | Enhet för bredd eller höjd är !:Unit.MapUnits. |
 | ArgumentOutOfRangeException | Bredd eller höjd är negativ eller noll. |
 
 ### Se även
@@ -119,7 +119,7 @@ Bilden som ström
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../geometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

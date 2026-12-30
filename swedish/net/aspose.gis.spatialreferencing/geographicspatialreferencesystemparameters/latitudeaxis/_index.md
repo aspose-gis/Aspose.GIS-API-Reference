@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LatitudeAxis
-second_title: Aspose.GIS för .NET API Referens
-description: GeographicSpatialReferenceSystemParameters fast egendom. Axel som beskriver latitud. Standard är axel med nordlig riktning.
+title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeographicSpatialReferenceSystemParameters-egenskap. Axel som beskriver latitud. Standard är en axel med norriktning."
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LatitudeAxis property
 
-Axel som beskriver latitud. Standard är axel med nordlig riktning.
+Axel som beskriver latitud. Standard är en axel med norriktning.
 
 ```csharp
 public Axis LatitudeAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis LatitudeAxis { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Kastas från ställaren om axelriktningen inte är detNorth ellerSouth . |
+| ArgumentException | Kastas från settern om axelns riktning inte är Nord eller Syd. |
 
 ### Se även
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

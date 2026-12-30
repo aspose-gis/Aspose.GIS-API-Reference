@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.AsGeographic
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Returnera geografisk representation av denna SRS. Om denna sammansatta SRS verkligen representerar en geografisk SRS kommer resultatet att vara tredimensionell geografisk SRS med dimensioner longitud latitud höjd. Annars kommer ett undantag att skapas.
+title: "CompoundSpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Returnera den geografiska representationen av detta SRS. Om detta sammansatta SRS faktiskt representerar ett geografiskt SRS blir resultatet ett tredimensionellt geografiskt SRS med longitud‑latitud‑höjddimensioner. Annars kastas ett undantag."
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asgeographic/
 ---
 ## CompoundSpatialReferenceSystem.AsGeographic property
 
-Returnera geografisk representation av denna SRS. Om denna sammansatta SRS verkligen representerar en geografisk SRS kommer resultatet att vara tredimensionell geografisk SRS (med dimensioner longitud, latitud, höjd). Annars kommer ett undantag att skapas.
+Returnera geografisk representation av detta SRS. Om detta sammansatta SRS faktiskt representerar ett geografiskt SRS blir resultatet ett tredimensionellt geografiskt SRS (med longitud-, latitud- och höjddimensioner). Annars kastas ett undantag.
 
 ```csharp
 public override GeographicSpatialReferenceSystem AsGeographic { get; }
@@ -18,7 +18,7 @@ public override GeographicSpatialReferenceSystem AsGeographic { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

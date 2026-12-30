@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Aspose.GIS för .NET API Referens
-description: CurvePolygon metod. Hittar en punkt som garanterat finns på denna krökta polygon.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CurvePolygon metod. Hittar en punkt som garanterat ligger på detta böjda polygon"
 type: docs
 weight: 150
 url: /sv/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-Hittar en punkt som garanterat finns på denna krökta polygon.
+Hittar en punkt som garanterat ligger på denna krökta polygon.
 
 ```csharp
 public override IPoint GetPointOnSurface()
@@ -16,19 +16,19 @@ public override IPoint GetPointOnSurface()
 
 ### Returvärde
 
-En punkt på denna krökta polygon. En tom punkt om denna krökta polygon inte har något inre.
+En punkt på detta böjda polygon. En tom punkt om detta böjda polygon saknar inre
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| InvalidOperationException | krökt polygon är ogiltig på ett sådant sätt att operationen inte kan slutföras. |
+| InvalidOperationException | kurvad polygon är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* namnutrymme [Aspose.Gis.Geometries](../../curvepolygon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

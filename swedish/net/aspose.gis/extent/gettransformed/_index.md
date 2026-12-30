@@ -1,14 +1,14 @@
 ---
-title: Extent.GetTransformed
-second_title: Aspose.GIS för .NET API Referens
-description: Extent metod. Returnerar ny utsträckning i specificeradSpatialReferenceSystem som innehåller denna utsträckning.
+title: "Extent.GetTransformed"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-metod. Returnerar ett nytt omfång i angivet SpatialReferenceSystem som innehåller detta omfång"
 type: docs
 weight: 150
 url: /sv/net/aspose.gis/extent/gettransformed/
 ---
 ## Extent.GetTransformed method
 
-Returnerar ny utsträckning i specificerad[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) som innehåller denna utsträckning.
+Returnerar ett nytt omfång i angivet [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) som innehåller detta omfång.
 
 ```csharp
 public Extent GetTransformed(SpatialReferenceSystem targetSrs)
@@ -16,26 +16,26 @@ public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) att förvandla till. |
+| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) att transformeras till. |
 
 ### Returvärde
 
-Resultatet av transformation i denna utsträckning till specificerad SRS.
+Resultatet av transformationen av detta omfång till det angivna SRS.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null` . |
-| NotSupportedException | Transformation till den medföljande SRS stöds inte. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformationen misslyckades. |
-| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av denna omfattning är`null` . |
+| ArgumentNullException | Argumentet är `null`. |
+| NotSupportedException | Transformation till den angivna SRS:en stöds inte. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation misslyckades. |
+| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för detta område är `null`. |
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

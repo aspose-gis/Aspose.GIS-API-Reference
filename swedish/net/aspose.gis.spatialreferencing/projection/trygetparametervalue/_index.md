@@ -1,14 +1,14 @@
 ---
-title: Projection.TryGetParameterValue
-second_title: Aspose.GIS för .NET API Referens
-description: Projection metod. Hämtar parameter med specificerat namn på denna projektion. Om det inte finns någon sådan parameter  returnerasnull .
+title: "Projection.TryGetParameterValue"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Projection metod. Hämtar parameter med angivet namn för denna projektion. Om det inte finns någon sådan parameter returneras null"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.spatialreferencing/projection/trygetparametervalue/
 ---
 ## Projection.TryGetParameterValue method
 
-Hämtar parameter med specificerat namn på denna projektion. Om det inte finns någon sådan parameter - returneras`null` .
+Hämtar parameter med angivet namn för denna projektion. Om det inte finns någon sådan parameter returneras `null`.
 
 ```csharp
 public double? TryGetParameterValue(string name, ParameterType type = ParameterType.Other)
@@ -16,24 +16,24 @@ public double? TryGetParameterValue(string name, ParameterType type = ParameterT
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namn på parameter. |
-| type | ParameterType | Typ av parameter. Definierar enhetsfaktor som kommer att tas bort: om typen ärLinear sedan[`LinearParametersUnit`](../linearparametersunit/) kommer att tas bort och resultatet kommer att vara i meter. om typ ärAngular sedan[`AngularParametersUnit`](../angularparametersunit/) kommer att avappliceras och resultatet kommer att vara i radianer. om typen ärOtherparametervärdet kommer att returneras "som det är". |
+| namn | String | Namn på parameter. |
+| type | ParameterType | Typ av parameter. Definierar enhetsfaktor som kommer att avlägsnas: om typen är Linear så kommer [`LinearParametersUnit`](../linearparametersunit/) att avlägsnas och resultatet blir i meter. om typen är Angular så kommer [`AngularParametersUnit`](../angularparametersunit/) att avlägsnas och resultatet blir i radianer. om typen är Other så returneras parametervärdet 'as is'. |
 
 ### Returvärde
 
-Parameter med angivet namn eller`null` om det inte finns.
+Parameter med angivet namn eller `null` om den inte finns.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är ogiltigt. |
+| ArgumentNullException | Argumentet är null. |
 
 ### Se även
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

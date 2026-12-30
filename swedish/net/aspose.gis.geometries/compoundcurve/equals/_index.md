@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.Equals
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundCurve metod. Bestämmer om det angivna objektet är lika med det aktuella objektet.
+title: "CompoundCurve.Equals"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundCurve method. Avgör om det angivna objektet är lika med det aktuella objektet."
 type: docs
 weight: 140
 url: /sv/net/aspose.gis.geometries/compoundcurve/equals/
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj | Object | Objektet som ska jämföras med det aktuella objektet. |
+| obj | Object | Objektet att jämföra med det aktuella objektet. |
 
 ### Returvärde
 
-sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
+Sant om det angivna objektet är lika med det aktuella objektet; annars falskt.
 
 ### Se även
 
 * class [CompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../compoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ICompoundCurve) {#equals}
 
-Anger om det aktuella objektet är lika med ett annat objekt av samma typ.
+Indikerar om det aktuella objektet är lika med ett annat objekt av samma typ.
 
 ```csharp
 public bool Equals(ICompoundCurve other)
@@ -40,17 +40,17 @@ public bool Equals(ICompoundCurve other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | ICompoundCurve | Ett objekt att jämföra med detta objekt. |
+| annan | ICompoundCurve | Ett objekt att jämföra med detta objekt. |
 
 ### Returvärde
 
-sant om det aktuella objektet är lika med*other* parameter; annars falskt.
+Sant om det aktuella objektet är lika med *other* parametern; annars falskt.
 
 ### Se även
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../compoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

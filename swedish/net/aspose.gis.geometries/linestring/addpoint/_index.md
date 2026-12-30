@@ -1,14 +1,14 @@
 ---
-title: LineString.AddPoint
-second_title: Aspose.GIS för .NET API Referens
-description: LineString metod. Lägger till en punkt i slutet av raden.
+title: "LineString.AddPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineString‑metod. Lägger till en punkt i slutet av linjen"
 type: docs
 weight: 110
 url: /sv/net/aspose.gis.geometries/linestring/addpoint/
 ---
 ## AddPoint(IPoint) {#addpoint}
 
-Lägger till en punkt i slutet av raden.
+Lägger till en punkt i slutet av linjen.
 
 ```csharp
 public void AddPoint(IPoint point)
@@ -16,28 +16,28 @@ public void AddPoint(IPoint point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | IPoint | Poängen att tillägga. |
+| punkt | IPoint | Punkten att lägga till. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
-| ArgumentException | Argumentet är tomt (dess[`IsEmpty`](../../igeometry/isempty/) är`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) av denna geometri och[`SpatialReferenceSystem`](../spatialreferencesystem/) av argument är båda inte`null` och är inte lika med varandra. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | Argumentet är tomt (dess [`IsEmpty`](../../igeometry/isempty/) är `true`). |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) för denna geometri och [`SpatialReferenceSystem`](../spatialreferencesystem/) för argumentet är båda inte `null` och är inte lika varandra. |
 
 ### Se även
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double) {#addpoint_1}
 
-Lägger till en punkt i slutet av raden.
+Lägger till en punkt i slutet av linjen.
 
 ```csharp
 public void AddPoint(double x, double y)
@@ -51,14 +51,14 @@ public void AddPoint(double x, double y)
 ### Se även
 
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double) {#addpoint_2}
 
-Lägger till en punkt i slutet av raden.
+Lägger till en punkt i slutet av linjen.
 
 ```csharp
 public void AddPoint(double x, double y, double z)
@@ -68,19 +68,19 @@ public void AddPoint(double x, double y, double z)
 | --- | --- | --- |
 | x | Double | Värdet för X-koordinaten. |
 | y | Double | Värdet för Y-koordinaten. |
-| z | Double | Värdet för Z-koordinat. |
+| z | Double | Värdet för Z-koordinaten. |
 
 ### Se även
 
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double, double) {#addpoint_3}
 
-Lägger till en punkt i slutet av raden.
+Lägger till en punkt i slutet av linjen.
 
 ```csharp
 public void AddPoint(double x, double y, double z, double m)
@@ -90,13 +90,13 @@ public void AddPoint(double x, double y, double z, double m)
 | --- | --- | --- |
 | x | Double | Värdet för X-koordinaten. |
 | y | Double | Värdet för Y-koordinaten. |
-| z | Double | Värdet för Z-koordinat. |
-| m | Double | Värdet för M-koordinat. |
+| z | Double | Värdet för Z-koordinaten. |
+| m | Double | Värdet för M-koordinaten. |
 
 ### Se även
 
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,0 +1,21 @@
+---
+title: "GdbBinaryReaderExtensions.ReadVarUInt64"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GdbBinaryReaderExtensions metod."
+type: docs
+weight: 40
+url: /sv/net/aspose.gis.common.formats.gdbtable/gdbbinaryreaderextensions/readvaruint64/
+---
+## GdbBinaryReaderExtensions.ReadVarUInt64 method
+
+```csharp
+public static ulong ReadVarUInt64(this BinaryReader reader)
+```
+
+### Se även
+
+* class [GdbBinaryReaderExtensions](../)
+* namespace [Aspose.Gis.Common.Formats.GdbTable](../../gdbbinaryreaderextensions/)
+* assembly [Aspose.GIS](../../../)
+
+

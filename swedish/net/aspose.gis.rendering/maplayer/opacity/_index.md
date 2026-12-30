@@ -1,7 +1,7 @@
 ---
-title: MapLayer.Opacity
-second_title: Aspose.GIS för .NET API Referens
-description: MapLayer fast egendom. Opacitet för lagret.
+title: "MapLayer.Opacity"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MapLayer egenskap. Opacitet för lagret"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering/maplayer/opacity/
@@ -16,14 +16,14 @@ public double Opacity { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumentet är mindre än 0 eller större än 1. |
 
 ### Se även
 
 * class [MapLayer](../)
-* namnutrymme [Aspose.Gis.Rendering](../../maplayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

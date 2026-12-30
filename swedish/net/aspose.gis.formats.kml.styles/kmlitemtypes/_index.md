@@ -1,31 +1,31 @@
 ---
-title: Enum KmlItemTypes
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemTypes uppräkning. Anger hur en kmlFunktion och dess innehåll ska visas som objekt i en listvy.
+title: "Enum KmlItemTypes"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlItemTypes enum. Anger hur en kmlFeature och dess innehåll ska visas som objekt i en listvy"
 type: docs
-weight: 520
+weight: 2160
 url: /sv/net/aspose.gis.formats.kml.styles/kmlitemtypes/
 ---
 ## KmlItemTypes enumeration
 
-Anger hur en kml:Funktion och dess innehåll ska visas som objekt i en listvy.
+Anger hur en kml:Feature och dess innehåll ska visas som objekt i en listvy.
 
 ```csharp
 public enum KmlItemTypes
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| RadioFolder | `0` | Endast en av föremålen ska vara synlig åt gången. |
-| Check | `1` | Synligheten är knuten till dess objekts kryssruta |
-| CheckHideChildren | `2` | Använd en normal kryssruta för synlighet men visa inte objektets underordnade i listvyn. |
-| CheckOffOnly | `3` | Förhindrar att alla objekt görs synliga på en gång – det vill säga användaren kan stänga av allt i containergruppen men kan inte slå på allt samtidigt. |
+| RadioFolder | `0` | Endast ett av objekten ska vara synligt åt gången. |
+| Check | `1` | Synligheten är knuten till objektets kryssruta |
+| CheckHideChildren | `2` | Använd en vanlig kryssruta för synlighet men visa inte objektets underobjekt i listvyn. |
+| CheckOffOnly | `3` | Förhindrar att alla objekt blir synliga samtidigt—det vill säga, användaren kan stänga av allt i Container Group men kan inte slå på allt på samma gång. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

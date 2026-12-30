@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.NoDataValues
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer fast egendom. Hämtar värdena som representerar bakgrund eller ingen data för rastret.
+title: "RasterLayer.NoDataValues"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer-egenskap. Hämtar de värden som representerar bakgrund eller ingen data i rasterlagret"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.raster/rasterlayer/nodatavalues/
 ---
 ## RasterLayer.NoDataValues property
 
-Hämtar värdena som representerar bakgrund eller "ingen data" för rastret.
+Hämtar värdena som representerar bakgrund eller 'ingen data' för rastern.
 
 ```csharp
 public abstract IRasterValues NoDataValues { get; }
@@ -18,7 +18,7 @@ public abstract IRasterValues NoDataValues { get; }
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

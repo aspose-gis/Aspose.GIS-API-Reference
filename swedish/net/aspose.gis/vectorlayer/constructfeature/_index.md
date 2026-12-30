@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.ConstructFeature
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Skapar men lägger inte till i lagret en ny funktion med attribut som matchar samlingen av attribut för detta lager. När du är klar med att ställa in data för funktionen användAdd för att lägga till funktionen i lagret.
+title: "VectorLayer.ConstructFeature"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer metod. Skapar men lägger inte till lagret ett nytt objekt med attribut som matchar samlingen av attribut i detta lager. När du är klar med att sätta data för objektet, använd Add för att lägga till objektet i lagret."
 type: docs
 weight: 100
 url: /sv/net/aspose.gis/vectorlayer/constructfeature/
 ---
 ## VectorLayer.ConstructFeature method
 
-Skapar (men lägger inte till i lagret) en ny funktion med attribut som matchar samlingen av attribut för detta lager. När du är klar med att ställa in data för funktionen, använd[`Add`](../add/) för att lägga till funktionen i lagret.
+Skapar (men lägger inte till lagret) ett nytt objekt med attribut som matchar samlingen av attribut i detta lager. När du är klar med att sätta data för objektet, använd [`Add`](../add/) för att lägga till objektet i lagret.
 
 ```csharp
 public Feature ConstructFeature()
@@ -16,17 +16,17 @@ public Feature ConstructFeature()
 
 ### Returvärde
 
-En ny funktion.
+Ett nytt objekt.
 
-### Anmärkningar
+## Anmärkningar
 
-Ändrar till[`Attributes`](../attributes/) är inte tillåtna efter anrop av den här metoden.
+Ändringar i [`Attributes`](../attributes/) är inte tillåtna efter att ha anropat denna metod.
 
 ### Se även
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

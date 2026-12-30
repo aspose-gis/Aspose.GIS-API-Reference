@@ -1,14 +1,14 @@
 ---
-title: NumericFormat.Flat
-second_title: Aspose.GIS för .NET API Referens
-description: NumericFormat metod. Konverterar ett tal till en fast punkttext utan en vetenskaplig notation.
+title: "NumericFormat.Flat"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "NumericFormat-metoden. Konverterar ett tal till en fastpunktstext utan vetenskaplig notation"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-Konverterar ett tal till en fast punkttext utan en vetenskaplig notation.
+Konverterar ett tal till fastpunktstext utan vetenskaplig notation.
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
@@ -20,22 +20,22 @@ public static NumericFormat Flat(int significantDigits)
 
 ### Returvärde
 
-Avrundningsprecisionsspecifikationen.
+Avrundningsprecisionens specifikator.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentOutOfRangeException | Antal signifikanta siffror är mindre än 0 eller fler än 308. |
+| ArgumentOutOfRangeException | Antalet signifikanta siffror är mindre än 0 eller större än 308. |
 
-### Anmärkningar
+## Anmärkningar
 
-Internt genererar kod nummersträngar för WKT via: coordinate.ToString("0.##..", CultureInfo.InvariantCulture) decision.
+Intern kod genererar talsträngar för WKT via: coordinate.ToString("0.##..", CultureInfo.InvariantCulture) beslut.
 
 ### Se även
 
 * class [NumericFormat](../)
-* namnutrymme [Aspose.Gis](../../numericformat/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimplifySegmentsOptions.SimplifySegmentsOptions
-second_title: Aspose.GIS för .NET API Referens
-description: SimplifySegmentsOptions byggare. Skapa en instans med initfält som standard.
+title: "SimplifySegmentsOptions.SimplifySegmentsOptions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimplifySegmentsOptions konstruktor. Skapa en instans med initiala fält som standard"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.geotools/simplifysegmentsoptions/simplifysegmentsoptions/
@@ -17,14 +17,14 @@ public SimplifySegmentsOptions()
 ### Se även
 
 * class [SimplifySegmentsOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimplifySegmentsOptions(SimplifySegmentsOptions) {#constructor_1}
 
-Skapa kopia av instans[`SimplifySegmentsOptions`](../) .
+Skapa en kopia av instansen [`SimplifySegmentsOptions`](../).
 
 ```csharp
 public SimplifySegmentsOptions(SimplifySegmentsOptions source)
@@ -32,12 +32,12 @@ public SimplifySegmentsOptions(SimplifySegmentsOptions source)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| source | SimplifySegmentsOptions | Källobjektet. |
+| källa | SimplifySegmentsOptions | Källobjektet. |
 
 ### Se även
 
 * class [SimplifySegmentsOptions](../)
-* namnutrymme [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

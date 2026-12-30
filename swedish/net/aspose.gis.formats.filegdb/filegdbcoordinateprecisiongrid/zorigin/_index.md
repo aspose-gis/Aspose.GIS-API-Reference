@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZOrigin
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbCoordinatePrecisionGrid fast egendom. Hämtar eller ställer in ursprunget för Zkoordinaten. Om inställt pånull standarden används.
+title: "FileGdbCoordinatePrecisionGrid.ZOrigin"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbCoordinatePrecisionGrid‑egenskap. Hämtar eller anger ursprunget för Z‑koordinaten. Om den sätts till null används standardvärdet."
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZOrigin property
 
-Hämtar eller ställer in ursprunget för Z-koordinaten. Om inställt på`null` standarden används.
+Hämtar eller anger ursprunget för Z-koordinaten. Om den sätts till `null` används standardvärdet.
 
 ```csharp
 public double? ZOrigin { get; set; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
 Standardvärdet är -1e5.
 
 ### Se även
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

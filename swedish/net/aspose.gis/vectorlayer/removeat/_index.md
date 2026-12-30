@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.RemoveAt
-second_title: Aspose.GIS för .NET API Referens
-description: VectorLayer metod. Ta bortFeature vid angivet index.
+title: "VectorLayer.RemoveAt"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "VectorLayer-metod. Ta bort Feature på det angivna indexet"
 type: docs
-weight: 160
+weight: 180
 url: /sv/net/aspose.gis/vectorlayer/removeat/
 ---
 ## VectorLayer.RemoveAt method
 
-Ta bort[`Feature`](../../feature/) vid angivet index.
+Ta bort [`Feature`](../../feature/) på det angivna indexet.
 
 ```csharp
 public virtual void RemoveAt(int index)
@@ -16,20 +16,20 @@ public virtual void RemoveAt(int index)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| index | Int32 | Funktionens index. |
+| index | Int32 | Indexet för feature. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | kastas om lagret inte är redigerbart. |
-| ArgumentOutOfRangeException | Index är utanför intervallet. |
-| IOException | Ett I/O-fel uppstod. |
+| ArgumentOutOfRangeException | Indexet är utanför intervallet. |
+| IOException | Ett I/O‑fel inträffade. |
 
 ### Se även
 
 * class [VectorLayer](../)
-* namnutrymme [Aspose.Gis](../../vectorlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

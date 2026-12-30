@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Skapa geografisk SRS från anpassade parametrar.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Skapa geografiskt SRS från anpassade parametrar"
 type: docs
 weight: 360
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
@@ -17,12 +17,12 @@ public static GeographicSpatialReferenceSystem CreateGeographic(
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| parameters | GeographicSpatialReferenceSystemParameters | Parametrar att skapa från. |
-| identifier | Identifier | Identifierare, som kommer att kopplas till SRS. Att bifoga en identifierare kommer inte att ändra andra SRS-parametrar. Det är upp till dig att säkerställa överensstämmelse mellan identifierare och SRS-parametrar. |
+| parametrar | GeographicSpatialReferenceSystemParameters | Parametrar att skapa från. |
+| identifierare | Identifierare | Identifierare som kommer att bifogas till SRS. Att bifoga en Identifierare kommer inte att ändra andra SRS‑parametrar. Det är upp till dig att säkerställa konsistens mellan identifierare och SRS‑parametrar. |
 
 ### Returvärde
 
-Ny Geographic SRS.
+Nytt geografiskt SRS.
 
 ### Se även
 
@@ -30,7 +30,7 @@ Ny Geographic SRS.
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

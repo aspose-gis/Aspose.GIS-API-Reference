@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: Aspose.GIS för .NET API Referens
-description: SpatialReferenceSystem metod. Bestäm om denna SRS är giltig.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SpatialReferenceSystem-metod. Bestäm om detta SRS är giltigt"
 type: docs
 weight: 240
 url: /sv/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
 ---
 ## SpatialReferenceSystem.Validate method
 
-Bestäm om denna SRS är giltig.
+Bestäm om detta SRS är giltigt.
 
 ```csharp
 public abstract bool Validate(out string errorMessage)
@@ -16,20 +16,20 @@ public abstract bool Validate(out string errorMessage)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| errorMessage | String& | Om metoden returnerar`false` då är detta en beskrivning av ogiltighet. |
+| errorMessage | String& | Om metoden returnerar `false`, är detta beskrivning av ogiltigheten. |
 
 ### Returvärde
 
-`true` om SRS är giltigt,`false` annat.
+`true` om SRS är giltig, `false` annars.
 
-### Anmärkningar
+## Anmärkningar
 
-Giltig SRS måste ha en giltig ellipsoid. - Geografisk SRS måste ha exakt en öst/väst-axel, exakt en nord/syd-axel och valfri Upp/Ner-axel (valfri axel finns när geografisk SRS är en sammansättning av 2D geografisk SRS och 2D vertikal SRS). - Projicerad SRS måste ha exakt en öst/västlig axel, exakt en nord/sydlig axel och valfri Upp/Ner axel (valfri axel finns när projicerad SRS är en sammansättning av 2D geografisk SRS och vertikal SRS). - Geocentrisk SRS måste ha exakt en öst/väst-axel, exakt en nord/syd-axel och exakt en annan axel. - Vertikal SRS måste ha exakt en upp/ner-axel. - Lokal SRS måste ha minst en axel. Axelriktningarna mäter inte. - Sammansatt SRS måste vara en kombination av en giltig Geografisk/Projicerad och en giltig Vertikal SRS.
+En giltig SRS måste ha en giltig ellipsoid. - Geographic SRS måste ha exakt en öst/väst-axel, exakt en nord/syd-axel och en valfri upp/ned-axel (den valfria axeln finns när Geographic SRS är en sammansatt av 2D Geographic SRS och vertikal SRS). - Projected SRS måste ha exakt en öst/väst-axel, exakt en nord/syd-axel och en valfri upp/ned-axel (den valfria axeln finns när Projected SRS är en sammansatt av 2D Geographic SRS och vertikal SRS). - Geocentric SRS måste ha exakt en öst/väst-axel, exakt en nord/syd-axel och exakt en annan axel. - Vertical SRS måste ha exakt en upp/ned-axel. - Local SRS måste ha minst en axel. Axlarnas riktningar räknas inte. - Compound SRS måste vara en kombination av en giltig Geographic/Projected och en giltig Vertical SRS.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

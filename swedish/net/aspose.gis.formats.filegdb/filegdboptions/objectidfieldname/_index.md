@@ -1,9 +1,9 @@
 ---
-title: FileGdbOptions.ObjectIdFieldName
-second_title: Aspose.GIS för .NET API Referens
-description: FileGdbOptions fast egendom. Namn på objektIDfältet.
+title: "FileGdbOptions.ObjectIdFieldName"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FileGdbOptions egenskap. Namn på objekt-ID-fältet"
 type: docs
-weight: 60
+weight: 90
 url: /sv/net/aspose.gis.formats.filegdb/filegdboptions/objectidfieldname/
 ---
 ## FileGdbOptions.ObjectIdFieldName property
@@ -16,18 +16,18 @@ public string ObjectIdFieldName { get; set; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentException | Värdet är inte ett giltigt fältnamn. Ett giltigt fältnamn måste:  Vara inte`null` och inte tomtBörja med latinsk bokstav eller understreckInnehåller endast latinska bokstäver, siffror eller understreck |
+| ArgumentException | Värdet är inte ett giltigt fältnamn. Ett giltigt fältnamn måste: Inte vara `null` och inte vara tomt, börja med en latinsk bokstav eller understreck, samt endast innehålla latinska bokstäver, siffror eller understreck. |
 
-### Anmärkningar
+## Anmärkningar
 
-Detta är ett skapande alternativ och det påverkar inte läsning. Definierar namnet på objekt-ID-fältet (kolumn). Standardinställningen är "OBJECTID". Om något attribut i[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) har ett namn som är lika med värdet på den här egenskapen, då döps om detta attribut.
+Detta är ett skapandealternativ och påverkar inte läsning och redigering. Definierar namnet på objekt-ID-fältet (kolumnen). Standard är "OBJECTID". Om någon attribut i [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) har namn som är lika med värdet för denna egenskap, kommer detta attribut att bytas namn.
 
 ### Se även
 
 * class [FileGdbOptions](../)
-* namnutrymme [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

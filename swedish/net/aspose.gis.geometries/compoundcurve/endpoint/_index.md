@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.EndPoint
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundCurve fast egendom. Returnerar en kopia av kurvans slutpunkt.
+title: "CompoundCurve.EndPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundCurve-egenskap. Returnerar en kopia av kurvans slutpunkt."
 type: docs
 weight: 30
 url: /sv/net/aspose.gis.geometries/compoundcurve/endpoint/
@@ -16,7 +16,7 @@ public override IPoint EndPoint { get; }
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Geometrin är tom. |
 
@@ -24,7 +24,7 @@ public override IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../compoundcurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.IPolygon gränssnitt. AICurvePolygon vars gränser definieras av linjära ringar.
+title: "Gränssnitt IPolygon"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.IPolygon‑gränssnitt. En IPolygon vars gränser definieras av linjära ringar"
 type: docs
-weight: 1100
+weight: 2880
 url: /sv/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/) vars gränser definieras av linjära ringar.
+`IPolygon` vars gränser definieras av linjära ringar.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -16,21 +16,21 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Får den yttre ringen. |
+| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Hämtar den yttre ringen. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Får den inre ringen genom dess index. |
-| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Hämtar den inre ringen efter dess index. |
+| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
 ### Se även
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Class AttributesConverterActions
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.AttributesConverterActions klass. Valfria åtgärder med attribut för destinationslagret.
+title: "Klass AttributesConverterActions"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.AttributesConverterActions-klass. Valfria åtgärder med attribut för destinationslagret"
 type: docs
 weight: 30
 url: /sv/net/aspose.gis/attributesconverteractions/
@@ -16,19 +16,19 @@ public class AttributesConverterActions
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AttributesConverterActions](attributesconverteractions/)() | Default_Constructor |
+| [AttributesConverterActions](attributesconverteractions/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Sets`true` för att utesluta attributet från destinationslagret. Det initiala värdet är`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Sätter `true` för att utesluta attributet från destinationslagret. Standardvärdet är `false`. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis](../../aspose.gis/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

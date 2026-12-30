@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Disjoint
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometry metod. Bestämmer om denna geometri är osammanhängande från en specificerad geometri.
+title: "IGeometry.Disjoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometry-metod. Avgör om denna geometri är disjunkt från en specificerad geometri"
 type: docs
 weight: 180
 url: /sv/net/aspose.gis.geometries/igeometry/disjoint/
 ---
 ## IGeometry.Disjoint method
 
-Bestämmer om denna geometri är osammanhängande från en specificerad geometri.
+Bestämmer om denna geometri är disjunkt från en specificerad geometri.
 
 ```csharp
 public bool Disjoint(IGeometry other)
@@ -16,33 +16,35 @@ public bool Disjoint(IGeometry other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | IGeometry | En geometri. |
+| annan | IGeometry | En geometri. |
 
 ### Returvärde
 
-`true` om denna geometri är "spatialt osammanhängande" från en annan geometri.`false` annars.
+`true` om denna geometri "rumsligt disjunkt" från en annan geometri. `false` annars.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argument är`null`. |
-| ArgumentException | En av geometrierna är ogiltig på ett sådant sätt att operationen inte kan avslutas. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) av geometrier är inte likvärdiga. Du kan använda[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
+| ArgumentNullException | Argumentet är `null`. |
+| ArgumentException | En av geometrierna är ogiltig på ett sätt som gör att operationen inte kan slutföras. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) för geometrier är inte ekvivalenta. Du kan använda [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) för att konvertera geometrier till samma rumsliga referenssystem. |
 
-### Anmärkningar
+## Anmärkningar
 
-Den här metoden testar om geometrier är disjunkta i termer av DE-9IM skärningsmatris. I grund och botten testar den att två geometrier inte har några gemensamma punkter. Denna metod motsvarar: Se OpenGIS Simple Features Specification för mer information om DE-9IM.
+Denna metod testar om geometrier är disjunkta enligt DE-9IM-skärningsmatrisen. I grund och botten testar den att två geometrier inte har några gemensamma punkter. Denna metod är ekvivalent med:
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
+Se OpenGIS Simple Features Specification för mer detaljer om DE-9IM.
+
 ### Se även
 
 * method [Intersects](../intersects/)
 * interface [IGeometry](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometry/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

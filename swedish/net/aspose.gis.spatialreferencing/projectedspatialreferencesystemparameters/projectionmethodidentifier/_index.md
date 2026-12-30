@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier
-second_title: Aspose.GIS för .NET API Referens
-description: ProjectedSpatialReferenceSystemParameters fast egendom. Identifierare av projektionsmetod. Det finns inget standardvärde du kan ställa in den här parametern till intenull värde om du vill bifoga identifierare till projektion. Om du gör det  det är upp till dig att se till att identifieraren i konsekvent projektionsmetod namn projektionsmetodnamnet kommer inte att ändras när du ställer in den här egenskapen.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "ProjectedSpatialReferenceSystemParameters egenskap. Identifierare för projektionmetod. Det finns inget standardvärde; du kan sätta detta parameter till ett icke‑null‑värde om du vill bifoga identifieraren till projektionen. Om du gör det är det upp till dig att säkerställa att identifieraren i en konsekvent projektionmetodnamn inte förändras när du sätter denna egenskap."
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodidentifier/
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier property
 
-Identifierare av projektionsmetod. Det finns inget standardvärde, du kan ställa in den här parametern till inte`null` värde, om du vill bifoga identifierare till projektion. Om du gör det - det är upp till dig att se till att identifieraren i konsekvent projektionsmetod namn (projektionsmetodnamnet kommer inte att ändras när du ställer in den här egenskapen).
+Identifierare för projektionens metod. Det finns inget standardvärde, du kan sätta denna parameter till ett icke‑`null`‑värde om du vill bifoga en identifierare till projektionen. Om du gör det är det upp till dig att säkerställa att identifieraren är konsekvent med projektionens metodnamn (metodnamnet kommer inte att ändras när du sätter denna egenskap).
 
 ```csharp
 public Identifier ProjectionMethodIdentifier { get; set; }
@@ -18,7 +18,7 @@ public Identifier ProjectionMethodIdentifier { get; set; }
 
 * class [Identifier](../../identifier/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

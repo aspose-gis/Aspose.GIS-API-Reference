@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleMarker byggare. Initierar en ny instans avSimpleMarker class.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleMarker-konstruktor. Initierar en ny instans av SimpleMarker-klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-Initierar en ny instans av[`SimpleMarker`](../) class.
+Initierar en ny instans av [`SimpleMarker`](../)-klassen.
 
 ```csharp
 public SimpleMarker()
@@ -17,14 +17,14 @@ public SimpleMarker()
 ### Se även
 
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-Initierar en ny instans av[`SimpleMarker`](../) class.
+Initierar en ny instans av [`SimpleMarker`](../)-klassen.
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
@@ -32,18 +32,18 @@ public SimpleMarker(SimpleMarker other)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| other | SimpleMarker | Den andra[`SimpleMarker`](../) att kopiera data från. |
+| other | SimpleMarker | Den andra [`SimpleMarker`](../) att kopiera data från. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Argumentet är`null`. |
+| ArgumentNullException | Argumentet är `null`. |
 
 ### Se även
 
 * class [SimpleMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

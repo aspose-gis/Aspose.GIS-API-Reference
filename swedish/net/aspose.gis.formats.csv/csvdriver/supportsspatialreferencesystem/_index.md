@@ -1,14 +1,14 @@
 ---
-title: CsvDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: CsvDriver metod. Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+title: "CsvDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CsvDriver-metod. Avgör om angivet rumsligt referenssystem stöds av drivrutinen"
 type: docs
 weight: 70
 url: /sv/net/aspose.gis.formats.csv/csvdriver/supportsspatialreferencesystem/
 ---
 ## CsvDriver.SupportsSpatialReferenceSystem method
 
-Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+Bestämmer om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Booleskt värde, som indikerar om specificerat rumsligt referenssystem stöds av föraren.
+Booleskt värde som indikerar om angivet spatial referenssystem stöds av drivrutinen.
 
-### Anmärkningar
+## Anmärkningar
 
-För CSV är det enda rumsliga referenssystemet som stöds WGS84.
+För CSV är det enda stödjade rumsliga referenssystemet WGS84.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

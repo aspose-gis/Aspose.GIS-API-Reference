@@ -1,14 +1,14 @@
 ---
-title: GmlDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS för .NET API Referens
-description: GmlDriver metod. Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+title: "GmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GmlDriver‑metod. Avgör om angivet rumsligt referenssystem stöds av drivrutinen"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.formats.gml/gmldriver/supportsspatialreferencesystem/
 ---
 ## GmlDriver.SupportsSpatialReferenceSystem method
 
-Bestämmer om specificerat rumsligt referenssystem stöds av drivrutinen.
+Bestämmer om det angivna rumsliga referenssystemet stöds av drivrutinen.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,17 +16,17 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Rumsligt referenssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial referenssystem. |
 
 ### Returvärde
 
-Booleskt värde, som indikerar om specificerat rumsligt referenssystem stöds av föraren.
+Booleskt värde som indikerar om angivet spatial referenssystem stöds av drivrutinen.
 
 ### Se även
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GmlDriver](../)
-* namnutrymme [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

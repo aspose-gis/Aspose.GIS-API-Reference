@@ -1,9 +1,9 @@
 ---
-title: Drivers.SqlServer
-second_title: Aspose.GIS för .NET API Referens
-description: Drivers fast egendom. En drivrutin för SQL Serverdatabasen.
+title: "Drivers.SqlServer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Drivers egenskap. En drivrutin för SQL Server-databasen"
 type: docs
-weight: 170
+weight: 220
 url: /sv/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
@@ -18,7 +18,7 @@ public static SqlServerDriver SqlServer { get; }
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* namnutrymme [Aspose.Gis](../../drivers/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

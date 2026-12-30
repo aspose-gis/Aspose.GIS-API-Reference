@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.FeatureAttribute
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute byggare. Initierar en ny instans avFeatureAttribute class.
+title: "FeatureAttribute.FeatureAttribute"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute konstruktor. Initierar en ny instans av FeatureAttribute-klassen"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-Initierar en ny instans av[`FeatureAttribute`](../) class.
+Initierar en ny instans av [`FeatureAttribute`](../)-klassen.
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
@@ -16,21 +16,21 @@ public FeatureAttribute(string name, AttributeDataType dataType)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namnet på attributet. |
-| dataType | AttributeDataType | Attributets datatyp. |
+| namn | String | Namnet på attributet. |
+| dataType | AttributeDataType | Datatypen för attributet. |
 
 ### Se även
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-Initierar en ny instans av[`FeatureAttribute`](../) class.
+Initierar en ny instans av [`FeatureAttribute`](../)-klassen.
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
@@ -38,21 +38,21 @@ public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| name | String | Namnet på attributet. |
-| dataType | AttributeDataType | Attributets datatyp. |
-| canBeNull | Boolean | `true` om denna instans kan vara null; annat,`false`. |
+| namn | String | Namnet på attributet. |
+| dataType | AttributeDataType | Datatypen för attributet. |
+| canBeNull | Boolean | `true` om den här instansen kan vara null; annars `false`. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
+| ArgumentNullException | Attributnamnet är `null`. |
 
 ### Se även
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

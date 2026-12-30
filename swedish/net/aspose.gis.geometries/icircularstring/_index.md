@@ -1,14 +1,14 @@
 ---
-title: Interface ICircularString
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Geometries.ICircularString gränssnitt. En kurva med flera vertex med cirkulär interpolation mellan punkter.
+title: "Gränssnitt ICircularString"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Geometries.ICircularString-gränssnitt. En multivertexkurva med cirkulär interpolering mellan punkter."
 type: docs
-weight: 960
+weight: 2740
 url: /sv/net/aspose.gis.geometries/icircularstring/
 ---
 ## ICircularString interface
 
-En kurva med flera vertex med cirkulär interpolation mellan punkter.
+En kurva med flera hörn med cirkulär interpolering mellan punkterna.
 
 ```csharp
 public interface ICircularString : ICurve, IEquatable<ICircularString>, IReadOnlyList<IPoint>
@@ -16,19 +16,19 @@ public interface ICircularString : ICurve, IEquatable<ICircularString>, IReadOnl
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icircularstring/toeditable/)() | Får en redigerbar kopia av denna geometri. |
+| [ToEditable](../../aspose.gis.geometries/icircularstring/toeditable/)() | Hämtar en redigerbar kopia av den här geometrin. |
 
-### Anmärkningar
+## Anmärkningar
 
-Den`CircularString` består av ett eller flera cirkelbågssegment anslutna ände till ände. De första tre punkterna definierar det första segmentet. Den första punkten är startpunkten för bågen. Den andra punkten är vilken som helst mellanpunkt på bågen förutom start- eller slutpunkten. Den tredje punkten är slutet av bågen. Efterföljande bågar definieras endast av deras mellanliggande och slutpunkter, eftersom startpunkten implicit definieras som det föregående segmentets slutpunkt.
+Den `CircularString` består av ett eller flera cirkulära bågsegment som är kopplade ende till annan. De första tre punkterna definierar det första segmentet. Den första punkten är startpunkten för bågen. Den andra punkten är någon mellanliggande punkt på bågen som inte är start- eller slutpunkt. Den tredje punkten är slutet av bågen. Efterföljande bågar definieras endast av sina mellanliggande och slutpunkter, eftersom startpunkten implicit definieras som föregående segments slutpunkt.
 
 ### Se även
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* namnutrymme [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

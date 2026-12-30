@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.PostGis
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.PostGis namnområdet tillhandahåller klasser för att arbeta med PostGISdatabasen.
+title: "Aspose.Gis.Formats.PostGis"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.PostGis namespace tillhandahåller klasser för att arbeta med PostGIS-databas"
 type: docs
-weight: 170
+weight: 410
 url: /sv/net/aspose.gis.formats.postgis/
 ---
-`Aspose.Gis.Formats.PostGis` namnområdet tillhandahåller klasser för att arbeta med PostGIS-databasen.
+`Aspose.Gis.Formats.PostGis` namnrymd tillhandahåller klasser för att arbeta med PostGIS-databas.
 
 ## Klasser
 

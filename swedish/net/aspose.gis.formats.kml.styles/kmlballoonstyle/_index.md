@@ -1,9 +1,9 @@
 ---
-title: Class KmlBalloonStyle
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle klass. Anger hur beskrivningsballongen ritas.
+title: "Klass KmlBalloonStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle klass. Anger hur beskrivningsballongen ritas"
 type: docs
-weight: 430
+weight: 2070
 url: /sv/net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ---
 ## KmlBalloonStyle class
@@ -16,22 +16,22 @@ public class KmlBalloonStyle
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [KmlBalloonStyle](kmlballoonstyle/)() | Default_Constructor |
+| [KmlBalloonStyle](kmlballoonstyle/)() | Standardkonstruktören. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet ärWhite . |
-| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Styr om ballongen visas eller döljs. Standardvärdet ärShow |
-| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Anger texten som visas i ballongen. Standardvärdet är`null` . |
-| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Anger textens förgrundsfärg. Standardvärdet ärBlack . |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Anger bakgrundsfärgen för det grafiska elementet. Standardvärdet är Vit. |
+| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Styr om ballongen visas eller döljs. Standardvärdet är Visa |
+| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Anger texten som visas i ballongen. Standardvärdet är `null`. |
+| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Anger förgrundsfärgen för texten. Standardvärdet är Svart. |
 
 ### Se även
 
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

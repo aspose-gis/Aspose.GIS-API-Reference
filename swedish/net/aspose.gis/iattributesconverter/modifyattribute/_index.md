@@ -1,14 +1,14 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Aspose.GIS för .NET API Referens
-description: IAttributesConverter metod. Justerar enFeatureAttribute efter behov för mållagret.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IAttributesConverter‑metod. Justerar ett FeatureAttribute efter behov för mål‑lagret"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-Justerar en[`FeatureAttribute`](../../featureattribute/) efter behov för mållagret.
+Justerar ett [`FeatureAttribute`](../../featureattribute/) efter behov för mål‑lagret.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
@@ -16,15 +16,15 @@ public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActio
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attribute | FeatureAttribute | En kopia av ett attribut för källlagret. |
-| actions | AttributesConverterActions | Anger valfria åtgärder med attribut för destinationslagret. Låter oss till exempel utesluta vårt attribut. |
+| attribut | FeatureAttribute | En kopia av ett attribut från käll‑lagret. |
+| åtgärder | AttributesConverterActions | Anger valfria åtgärder med attribut för destinationslagret. Till exempel tillåter det att utesluta vårt attribut. |
 
 ### Se även
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* namnutrymme [Aspose.Gis](../../iattributesconverter/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

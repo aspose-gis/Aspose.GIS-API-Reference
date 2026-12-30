@@ -1,14 +1,14 @@
 ---
-title: KmlItemIcon.KmlItemIcon
-second_title: Aspose.GIS för .NET API Referens
-description: KmlItemIcon byggare. Default_Constructor
+title: "KmlItemIcon.KmlItemIcon"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "KmlItemIcon konstruktor. Standardkonstruktorn"
 type: docs
 weight: 10
 url: /sv/net/aspose.gis.formats.kml.styles/kmlitemicon/kmlitemicon/
 ---
 ## KmlItemIcon constructor
 
-Default_Constructor
+Standardkonstruktören.
 
 ```csharp
 public KmlItemIcon()
@@ -17,7 +17,7 @@ public KmlItemIcon()
 ### Se även
 
 * class [KmlItemIcon](../)
-* namnutrymme [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.CapStyle
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLine fast egendom. Anger hur linjer renderas i ändarna.
+title: "SimpleLine.CapStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLine property. Anger hur linjer renderas i sina ändar"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.rendering.symbolizers/simpleline/capstyle/
 ---
 ## SimpleLine.CapStyle property
 
-Anger hur linjer renderas i ändarna.
+Anger hur linjer renderas i sina ändar.
 
 ```csharp
 public CapStyle CapStyle { get; set; }
@@ -18,7 +18,7 @@ public CapStyle CapStyle { get; set; }
 
 * enum [CapStyle](../../../aspose.gis.rendering/capstyle/)
 * class [SimpleLine](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

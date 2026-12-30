@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.VerticalAnchorPoint
-second_title: Aspose.GIS för .NET API Referens
-description: RasterImageMarker fast egendom. Anger vilken sida av en markörform som kommer att justeras vertikalt med punktplatsen.
+title: "RasterImageMarker.VerticalAnchorPoint"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterImageMarker‑egenskap. Anger vilken sida av en markörform som ska justeras vertikalt med punktens position."
 type: docs
 weight: 80
 url: /sv/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/
 ---
 ## RasterImageMarker.VerticalAnchorPoint property
 
-Anger vilken sida av en markörform som kommer att justeras vertikalt med punktplatsen.
+Anger vilken sida av en markörform som ska justeras vertikalt med punktens position.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [RasterImageMarker](../)
-* namnutrymme [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

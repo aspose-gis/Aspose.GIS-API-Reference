@@ -1,20 +1,20 @@
 ---
-title: LineString.GeometryType
-second_title: Aspose.GIS för .NET API Referens
-description: LineString fast egendom. Hämtar typen av geometri.
+title: "LineString.GeometryType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LineString-egenskap. Hämtar geometrins typ"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.geometries/linestring/geometrytype/
 ---
 ## LineString.GeometryType property
 
-Hämtar typen av geometri.
+Hämtar geometrins typ.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Typen av geometri.
 
@@ -22,7 +22,7 @@ Typen av geometri.
 
 * enum [GeometryType](../../geometrytype/)
 * class [LineString](../)
-* namnutrymme [Aspose.Gis.Geometries](../../linestring/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.SqlServer
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.SqlServernamnområdet tillhandahåller klasser för att arbeta med SQL Server.
+title: "Aspose.Gis.Formats.SqlServer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.SqlServer namnutrymme tillhandahåller klasser för att arbeta med SQL Server"
 type: docs
-weight: 190
+weight: 430
 url: /sv/net/aspose.gis.formats.sqlserver/
 ---
-`Aspose.Gis.Formats.SqlServer`namnområdet tillhandahåller klasser för att arbeta med SQL Server.
+`Aspose.Gis.Formats.SqlServer` namnrymd tillhandahåller klasser för att arbeta med SQL Server.
 
 ## Klasser
 
 | Klass | Beskrivning |
 | --- | --- |
 | [SqlServerDriver](./sqlserverdriver/) | En drivrutin för SQL Server-databasen. |
-| [SqlServerOptions](./sqlserveroptions/) | Drivrutinsspecifika alternativ för SqlServer-format. För närvarande tillhandahåller drivrutinen inga anpassningsbara alternativ. |
+| [SqlServerOptions](./sqlserveroptions/) | Drivrutinsspecifika alternativ för SqlServer-format. För närvarande erbjuder drivrutinen inga anpassningsbara alternativ. |
 
 

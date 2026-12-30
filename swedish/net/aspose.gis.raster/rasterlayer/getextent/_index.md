@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetExtent
-second_title: Aspose.GIS för .NET API Referens
-description: RasterLayer metod. Beräknar en rumslig utsträckning av detta lager.
+title: "RasterLayer.GetExtent"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "RasterLayer-metod. Beräknar ett rumsligt omfång för detta lager"
 type: docs
 weight: 140
 url: /sv/net/aspose.gis.raster/rasterlayer/getextent/
 ---
 ## RasterLayer.GetExtent method
 
-Beräknar en rumslig utsträckning av detta lager.
+Beräknar ett rumsligt omfång för detta lager.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,13 +16,13 @@ public virtual Extent GetExtent()
 
 ### Returvärde
 
-En rumslig utsträckning av detta lager.
+Ett rumsligt omfång för detta lager.
 
 ### Se även
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [RasterLayer](../)
-* namnutrymme [Aspose.Gis.Raster](../../rasterlayer/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

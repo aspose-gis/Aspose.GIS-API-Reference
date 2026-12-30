@@ -1,7 +1,7 @@
 ---
-title: GeoTiffDriver.OpenLayer
-second_title: Aspose.GIS för .NET API Referens
-description: GeoTiffDriver metod. Öppnar lagret för läsning.
+title: "GeoTiffDriver.OpenLayer"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "GeoTiffDriver metod. Öppnar lagret för läsning"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.formats.geotiff/geotiffdriver/openlayer/
@@ -16,21 +16,21 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | RasterDriverOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | RasterDriverOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+En instans av [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | ArgumentException | Options-objektet har en felaktig typ för den här drivrutinen. |
-| ArgumentNullException | Vägen är`null`. |
-| IOException | Ett I/O-fel uppstod. |
-| NotSupportedException | Drivrutinen kan inte öppna rasterlager (se[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Sökvägen är `null`. |
+| IOException | Ett I/O‑fel inträffade. |
+| NotSupportedException | Drivrutin kan inte öppna rasterlager (se [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Se även
 
@@ -38,8 +38,8 @@ Ett exempel på[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterDriverOptions](../../../aspose.gis/rasterdriveroptions/)
 * class [GeoTiffDriver](../)
-* namnutrymme [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,20 +53,20 @@ public RasterLayer OpenLayer(string path, GeoTiffOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | String | Sökväg till filen. |
-| options | GeoTiffOptions | Förarspecifika alternativ. |
+| sökväg | String | Sökväg till filen. |
+| alternativ | GeoTiffOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+En instans av [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Se även
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [GeoTiffOptions](../../geotiffoptions/)
 * class [GeoTiffDriver](../)
-* namnutrymme [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,12 +80,12 @@ public RasterLayer OpenLayer(AbstractPath path, GeoTiffOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | AbstractPath | Sökväg till filen. |
-| options | GeoTiffOptions | Förarspecifika alternativ. |
+| sökväg | AbstractPath | Sökväg till filen. |
+| alternativ | GeoTiffOptions | Drivrutinsspecifika alternativ. |
 
 ### Returvärde
 
-Ett exempel på[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+En instans av [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Se även
 
@@ -93,7 +93,7 @@ Ett exempel på[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GeoTiffOptions](../../geotiffoptions/)
 * class [GeoTiffDriver](../)
-* namnutrymme [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Extent.YMax
-second_title: Aspose.GIS för .NET API Referens
-description: Extent fast egendom. Maximalt värde för Ykoordinaten.
+title: "Extent.YMax"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Extent-egenskap. Maximalt värde för Y-koordinaten"
 type: docs
 weight: 90
 url: /sv/net/aspose.gis/extent/ymax/
@@ -17,7 +17,7 @@ public double YMax { get; set; }
 ### Se även
 
 * class [Extent](../)
-* namnutrymme [Aspose.Gis](../../extent/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

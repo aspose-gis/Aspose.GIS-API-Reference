@@ -1,14 +1,14 @@
 ---
-title: Feature.GetValueOrDefault
-second_title: Aspose.GIS för .NET API Referens
-description: Feature metod. Hämtar värdet av ett attribut ellerDefaultValue om värdet är inställt ellernull .
+title: "Feature.GetValueOrDefault"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Feature-metod. Hämtar värdet för ett attribut eller DefaultValue om värdet inte är satt eller är null"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/feature/getvalueordefault/
 ---
 ## GetValueOrDefault&lt;T&gt;(string) {#getvalueordefault_1}
 
-Hämtar värdet av ett attribut, eller[`DefaultValue`](../../featureattribute/defaultvalue/) om värdet är inställt eller`null` .
+Hämtar värdet för ett attribut, eller [`DefaultValue`](../../featureattribute/defaultvalue/) om värdet inte är satt eller `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName)
@@ -17,40 +17,40 @@ public T GetValueOrDefault<T>(string attributeName)
 | Parameter | Beskrivning |
 | --- | --- |
 | T | Önskad typ för värdet. |
-| attributeName | Namn på attributet. |
+| attributeName | Namnet på attributet. |
 
 ### Returvärde
 
-Värdet på attributet.
+Värde för attributet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
+| ArgumentNullException | Attributnamnet är `null`. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidOperationException | Värdet på det här attributet är inte inställt för den här funktionen. |
-| InvalidCastException | Den begärda typen implementeras inteIConvertible. |
-| InvalidCastException | Värdet på attributet är`null`, men den begärda typen är en värdetyp. |
-| FormatException | Konverteringen misslyckades eftersom värdet är i felaktigt format. |
-| OverflowException | Konverteringen misslyckades på grund av spill. |
+| InvalidOperationException | Värdet för detta attribut är inte satt för denna funktion. |
+| InvalidCastException | Den begärda typen implementerar inte IConvertible. |
+| InvalidCastException | Värdet för attributet är `null`, men den begärda typen är en värdetyp. |
+| FormatException | Konverteringen misslyckades eftersom värdet har fel format. |
+| OverflowException | Konverteringen misslyckades på grund av overflow. |
 
-### Anmärkningar
+## Anmärkningar
 
-Den här metoden konverterar värdet automatiskt till den typ som efterfrågas i den generiska typparametern.
+Denna metod konverterar värdet automatiskt till den typ som begärs i den generiska typparametern.
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault(string, object) {#getvalueordefault}
 
-Hämtar värdet av ett attribut, eller[`DefaultValue`](../../featureattribute/defaultvalue/) om värdet är inställt eller`null` .
+Hämtar värdet för ett attribut, eller [`DefaultValue`](../../featureattribute/defaultvalue/) om värdet inte är satt eller `null`.
 
 ```csharp
 public object GetValueOrDefault(string attributeName, object defaultValue = null)
@@ -58,33 +58,33 @@ public object GetValueOrDefault(string attributeName, object defaultValue = null
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| attributeName | String | Namn på attributet. |
-| defaultValue | Object | Värdet som ska returneras om attributvärdet saknas. Standardvärdet är`null` . |
+| attributeName | String | Namnet på attributet. |
+| defaultValue | Object | Värdet att returnera om attributvärdet saknas. Standardvärdet är `null`. |
 
 ### Returvärde
 
-Värdet på attributet.
+Värde för attributet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
+| ArgumentNullException | Attributnamnet är `null`. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidOperationException | Värdet på det här attributet är inte inställt för den här funktionen. |
+| InvalidOperationException | Värdet för detta attribut är inte satt för denna funktion. |
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault&lt;T&gt;(string, object) {#getvalueordefault_2}
 
-Hämtar värdet av ett attribut, eller[`DefaultValue`](../../featureattribute/defaultvalue/) om värdet är inställt eller`null` .
+Hämtar värdet för ett attribut, eller [`DefaultValue`](../../featureattribute/defaultvalue/) om värdet inte är satt eller `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName, object defaultValue)
@@ -93,34 +93,34 @@ public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 | Parameter | Beskrivning |
 | --- | --- |
 | T | Önskad typ för värdet. |
-| attributeName | Namn på attributet. |
-| defaultValue | Värdet som ska returneras om attributvärdet saknas. |
+| attributeName | Namnet på attributet. |
+| defaultValue | Värdet att returnera om attributvärdet saknas. |
 
 ### Returvärde
 
-Värdet på attributet.
+Värde för attributet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | Attributnamnet är`null`. |
-| ArgumentException | Attributet med detta namn finns inte i det här lagret. |
+| ArgumentNullException | Attributnamnet är `null`. |
+| ArgumentException | Attributet med detta namn finns inte i detta lager. |
 | InvalidOperationException | Attributet är inte låst. |
-| InvalidOperationException | Värdet på det här attributet är inte inställt för den här funktionen. |
-| InvalidCastException | Den begärda typen implementeras inteIConvertible. |
-| InvalidCastException | Värdet på attributet är`null`, men den begärda typen är en värdetyp. |
-| FormatException | Konverteringen misslyckades eftersom värdet är i felaktigt format. |
-| OverflowException | Konverteringen misslyckades på grund av spill. |
+| InvalidOperationException | Värdet för detta attribut är inte satt för denna funktion. |
+| InvalidCastException | Den begärda typen implementerar inte IConvertible. |
+| InvalidCastException | Värdet för attributet är `null`, men den begärda typen är en värdetyp. |
+| FormatException | Konverteringen misslyckades eftersom värdet har fel format. |
+| OverflowException | Konverteringen misslyckades på grund av overflow. |
 
-### Anmärkningar
+## Anmärkningar
 
-Den här metoden konverterar värdet automatiskt till den typ som efterfrågas i den generiska typparametern.
+Denna metod konverterar värdet automatiskt till den typ som begärs i den generiska typparametern.
 
 ### Se även
 
 * class [Feature](../)
-* namnutrymme [Aspose.Gis](../../feature/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

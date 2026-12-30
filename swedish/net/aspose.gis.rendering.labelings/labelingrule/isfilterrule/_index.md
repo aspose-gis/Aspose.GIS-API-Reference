@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsFilterRule
-second_title: Aspose.GIS för .NET API Referens
-description: LabelingRule fast egendom. Får ett värde som indikerar om denna regel är filterregel.
+title: "LabelingRule.IsFilterRule"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "LabelingRule-egenskap. Hämtar ett värde som indikerar om denna regel är ett filterregel"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.rendering.labelings/labelingrule/isfilterrule/
 ---
 ## LabelingRule.IsFilterRule property
 
-Får ett värde som indikerar om denna regel är "filter-regel".
+Hämtar ett värde som indikerar om denna regel är "filter-rule".
 
 ```csharp
 public bool IsFilterRule { get; }
 ```
 
-### Anmärkningar
+## Anmärkningar
 
-"filter-regel" tillämpar märkning på en funktion if[`Filter`](../filter/) returnerar`true` för funktionen.
+"filter-rule" tillämpar märkning på ett objekt om [`Filter`](../filter/) returnerar `true` för objektet.
 
 ### Se även
 
 * class [LabelingRule](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

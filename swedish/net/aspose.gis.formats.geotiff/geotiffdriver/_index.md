@@ -1,14 +1,14 @@
 ---
-title: Class GeoTiffDriver
-second_title: Aspose.GIS för .NET API Referens
-description: Aspose.Gis.Formats.GeoTiff.GeoTiffDriver klass. En drivrutin för Geo TIFFrastret.
+title: "Klass GeoTiffDriver"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "Aspose.Gis.Formats.GeoTiff.GeoTiffDriver klass. En drivrutin för Geo TIFF-raster"
 type: docs
-weight: 320
+weight: 1930
 url: /sv/net/aspose.gis.formats.geotiff/geotiffdriver/
 ---
 ## GeoTiffDriver class
 
-En drivrutin för Geo TIFF-rastret.
+En drivrutin för Geo TIFF-raster.
 
 ```csharp
 public class GeoTiffDriver : RasterDriver
@@ -16,13 +16,13 @@ public class GeoTiffDriver : RasterDriver
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Får ett värde som indikerar om den här drivrutinen kan öppna rasterlager. |
+| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Hämtar ett värde som indikerar om den här drivrutinen kan öppna rasterlager. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(AbstractPath) | Öppnar lagret för läsning. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | Öppnar lagret för läsning. |
@@ -34,7 +34,7 @@ public class GeoTiffDriver : RasterDriver
 ### Se även
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* namnutrymme [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
-* hopsättning [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
+* assembly [Aspose.GIS](../../)
 
 

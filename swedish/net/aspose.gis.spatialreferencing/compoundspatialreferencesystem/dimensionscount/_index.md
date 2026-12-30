@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS för .NET API Referens
-description: CompoundSpatialReferenceSystem fast egendom. Antal dimensioner. För sammansatt SRS är detta summan av antalet dimensioner av underliggande SRS.
+title: "CompoundSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "CompoundSpatialReferenceSystem egenskap. Antal dimensioner. För ett sammansatt SRS är detta summan av antalet dimensioner i underliggande SRS"
 type: docs
 weight: 40
 url: /sv/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/dimensionscount/
 ---
 ## CompoundSpatialReferenceSystem.DimensionsCount property
 
-Antal dimensioner. För sammansatt SRS är detta summan av antalet dimensioner av underliggande SRS.
+Antal dimensioner. För ett sammansatt SRS är detta summan av antalet dimensioner i de underliggande SRS:erna.
 
 ```csharp
 public override int DimensionsCount { get; }
@@ -17,7 +17,7 @@ public override int DimensionsCount { get; }
 ### Se även
 
 * class [CompoundSpatialReferenceSystem](../)
-* namnutrymme [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

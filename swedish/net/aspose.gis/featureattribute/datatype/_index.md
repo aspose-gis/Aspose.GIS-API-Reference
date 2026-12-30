@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Aspose.GIS för .NET API Referens
-description: FeatureAttribute fast egendom. Hämtar datatypen för attributet.
+title: "FeatureAttribute.DataType"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "FeatureAttribute egenskap. Hämtar datatypen för attributet."
 type: docs
 weight: 40
 url: /sv/net/aspose.gis/featureattribute/datatype/
@@ -14,13 +14,13 @@ Hämtar datatypen för attributet.
 public AttributeDataType DataType { get; set; }
 ```
 
-### Fastighetsvärde
+### Property Value
 
 Datatypen för attributet.
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
 | InvalidOperationException | Attributet är låst. |
 
@@ -28,7 +28,7 @@ Datatypen för attributet.
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* namnutrymme [Aspose.Gis](../../featureattribute/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

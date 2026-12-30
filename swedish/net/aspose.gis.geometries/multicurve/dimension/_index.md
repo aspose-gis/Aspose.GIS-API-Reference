@@ -1,14 +1,14 @@
 ---
-title: MultiCurve.Dimension
-second_title: Aspose.GIS för .NET API Referens
-description: MultiCurve fast egendom. Får den topologiska dimensionen av dettaGeometry .
+title: "MultiCurve.Dimension"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "MultiCurve property. Hämtar den topologiska dimensionen för denna geometri"
 type: docs
 weight: 20
 url: /sv/net/aspose.gis.geometries/multicurve/dimension/
 ---
 ## MultiCurve.Dimension property
 
-Får den topologiska dimensionen av detta[`Geometry`](../../geometry/) .
+Hämtar den topologiska dimensionen för denna [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiCurve](../)
-* namnutrymme [Aspose.Gis.Geometries](../../multicurve/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

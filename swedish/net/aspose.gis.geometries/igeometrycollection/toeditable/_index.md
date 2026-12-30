@@ -1,14 +1,14 @@
 ---
-title: IGeometryCollection.ToEditable
-second_title: Aspose.GIS för .NET API Referens
-description: IGeometryCollection metod. Får en redigerbar kopia av denna geometri.
+title: "IGeometryCollection.ToEditable"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "IGeometryCollection-metod. Hämtar en redigerbar kopia av denna geometri"
 type: docs
 weight: 50
 url: /sv/net/aspose.gis.geometries/igeometrycollection/toeditable/
 ---
 ## IGeometryCollection.ToEditable method
 
-Får en redigerbar kopia av denna geometri.
+Hämtar en redigerbar kopia av den här geometrin.
 
 ```csharp
 public GeometryCollection ToEditable()
@@ -22,7 +22,7 @@ En redigerbar kopia av denna geometri.
 
 * class [GeometryCollection](../../geometrycollection/)
 * interface [IGeometryCollection](../)
-* namnutrymme [Aspose.Gis.Geometries](../../igeometrycollection/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

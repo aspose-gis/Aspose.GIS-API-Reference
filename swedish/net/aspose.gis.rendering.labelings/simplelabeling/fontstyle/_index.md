@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: Aspose.GIS för .NET API Referens
-description: SimpleLabeling fast egendom. Stil att tillämpa på text.
+title: "SimpleLabeling.FontStyle"
+second_title: "Aspose.GIS för .NET API-referens"
+description: "SimpleLabeling-egenskap. Stil att tillämpa på text"
 type: docs
 weight: 60
 url: /sv/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
 ---
 ## SimpleLabeling.FontStyle property
 
-Stil att tillämpa på text.
+Stil som ska tillämpas på texten.
 
 ```csharp
 public FontStyle FontStyle { get; set; }
@@ -18,7 +18,7 @@ public FontStyle FontStyle { get; set; }
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* namnutrymme [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* hopsättning [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 
