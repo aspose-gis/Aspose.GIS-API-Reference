@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem mülk. AtarInvalidOperationException  Dikey SRSnin coğrafi verisi olmadığı için.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem özelliği. Vertical SRS coğrafi datum içermediği için InvalidOperationException fırlatır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-AtarInvalidOperationException , Dikey SRS'nin coğrafi verisi olmadığı için.
+Vertical SRS coğrafi datum içermediği için InvalidOperationException fırlatır.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: EsriJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS for .NET API Referansı
-description: EsriJsonOptions mülk. İç içe özniteliklerin bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan değer _.
+title: "EsriJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "EsriJsonOptions özelliği. İç içe öznitelik bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan _"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.esrijson/esrijsonoptions/nestedpropertiesseparator/
 ---
 ## EsriJsonOptions.NestedPropertiesSeparator property
 
-İç içe özniteliklerin bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan değer "_".
+İç içe özellik bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu okuma seçeneğidir - yazmayı etkilemez.
+Bu bir okuma seçeneğidir - yazmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [EsriJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.IsSphere
-second_title: Aspose.GIS for .NET API Referansı
-description: Ellipsoid mülk. Bu elipsoidin bir küre olup olmadığını algılar.
+title: "Ellipsoid.IsSphere"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Ellipsoid özelliği. Bu elipsoidin bir küre olup olmadığını algılar"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/ellipsoid/issphere/
@@ -14,10 +14,10 @@ Bu elipsoidin bir küre olup olmadığını algılar.
 public bool IsSphere { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Ellipsoid](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

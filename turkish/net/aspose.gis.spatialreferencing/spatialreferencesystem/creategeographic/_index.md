@@ -1,36 +1,36 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Özel parametrelerden coğrafi SRS oluşturun.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Özel parametrelerden coğrafi SRS oluşturur"
 type: docs
 weight: 360
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
 ---
 ## SpatialReferenceSystem.CreateGeographic method
 
-Özel parametrelerden coğrafi SRS oluşturun.
+Özel parametrelerden coğrafi SRS oluştur.
 
 ```csharp
 public static GeographicSpatialReferenceSystem CreateGeographic(
     GeographicSpatialReferenceSystemParameters parameters, Identifier identifier = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| parameters | GeographicSpatialReferenceSystemParameters | Oluşturulacak parametreler. |
-| identifier | Identifier | Tanımlayıcı, SRS'ye eklenecek. Tanımlayıcı eklemek, diğer SRS parametrelerini değiştirmeyecektir. Tanımlayıcı ve SRS parametrelerinin tutarlılığını sağlamak size kalmıştır. |
+| parametreler | GeographicSpatialReferenceSystemParameters | Oluşturulacak parametreler. |
+| tanımlayıcı | Tanımlayıcı | SRS'ye eklenecek tanımlayıcı. Bir tanımlayıcı eklemek diğer SRS parametrelerini değiştirmez. Tanımlayıcı ve SRS parametrelerinin tutarlılığını sağlamak size kalmıştır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Yeni Coğrafi SRS.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

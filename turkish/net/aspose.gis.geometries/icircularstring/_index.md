@@ -1,34 +1,34 @@
 ---
-title: Interface ICircularString
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.ICircularString arayüz. Noktalar arasında dairesel enterpolasyona sahip çok köşeli bir eğri.
+title: "Arayüz ICircularString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.ICircularString arayüzü. Noktalar arasında dairesel ara değerleme ile çoklu köşe eğrisi."
 type: docs
-weight: 960
+weight: 2740
 url: /tr/net/aspose.gis.geometries/icircularstring/
 ---
 ## ICircularString interface
 
-Noktalar arasında dairesel enterpolasyona sahip çok köşeli bir eğri.
+Noktalar arasında dairesel ara değerleme (interpolasyon) içeren çoklu köşeli bir eğri.
 
 ```csharp
 public interface ICircularString : ICurve, IEquatable<ICircularString>, IReadOnlyList<IPoint>
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/icircularstring/toeditable/)() | Bu geometrinin düzenlenebilir bir kopyasını alır. |
 
-### Notlar
+## Açıklamalar
 
-`dairesel dize` uç uca bağlı bir veya daha fazla dairesel yay parçasından oluşur. İlk üç nokta, ilk bölümü tanımlar. İlk nokta, yayın başlangıç noktasıdır. İkinci nokta, yayın başlangıç veya bitiş noktası dışındaki herhangi bir ara noktasıdır. Üçüncü nokta, yayın sonudur. Sonraki yaylar yalnızca ara ve bitiş noktalarıyla tanımlanır, çünkü başlangıç noktası dolaylı olarak önceki bölümün bitiş noktası olarak tanımlanır.
+`CircularString`, uç uca bağlanan bir veya daha fazla dairesel yay segmentinden oluşur. İlk üç nokta ilk segmenti tanımlar. İlk nokta yayının başlangıç noktasıdır. İkinci nokta, başlangıç ya da bitiş noktası olmayan yay üzerindeki herhangi bir ara noktadır. Üçüncü nokta yayının bitiş noktasıdır. Sonraki yaylar yalnızca ara ve bitiş noktalarıyla tanımlanır, çünkü başlangıç noktası önceki segmentin bitiş noktası olarak örtük şekilde tanımlanır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

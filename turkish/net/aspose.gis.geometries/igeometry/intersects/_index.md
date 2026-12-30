@@ -1,79 +1,81 @@
 ---
-title: IGeometry.Intersects
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin belirli bir kapsamla kesişip kesişmediğini belirler.
+title: "IGeometry.Intersects"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometrinin belirtilen bir kapsamla kesişip kesişmediğini belirler."
 type: docs
 weight: 270
 url: /tr/net/aspose.gis.geometries/igeometry/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Bu geometrinin belirli bir kapsamla kesişip kesişmediğini belirler.
+Bu geometrinin belirtilen kapsamla kesişip kesişmediğini belirler.
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| extent | Extent | kapsam. |
+| kapsam | Kapsam | Kapsam. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` bu geometri uzantıyı kesiyorsa;`false` aksi halde.
+`true` eğer bu geometri kapsamla kesişiyorsa; aksi takdirde `false`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Bu geometri ile belirli bir geometrinin kesişip kesişmediğini belirler.
+Bu geometri ile belirtilen geometrinin kesişip kesişmediğini belirler.
 
 ```csharp
 public bool Intersects(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` eğer bu geometri başka bir geometriyi "uzaysal olarak kesiyorsa".`false` aksi halde.
+`true` eğer bu geometri başka bir geometriyle "mekansal olarak kesişiyorsa". Aksi takdirde `false`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem şuna eşdeğerdir: Bu,[`Disjoint`](../disjoint/) . Görmek[`Disjoint`](../disjoint/) daha fazla ayrıntı için.
+Bu yöntem şuna eşittir:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
-### Ayrıca bakınız
+Bu, [`Disjoint`](../disjoint/) ifadesinin olumsuzudur. Daha fazla ayrıntı için [`Disjoint`](../disjoint/) bakınız.
+
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Point.HasM
-second_title: Aspose.GIS for .NET API Referansı
-description: Point mülk. Bu örneğin bir M koordinatına sahip olup olmadığını gösteren bir değer alır.
+title: "Point.HasM"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point özelliği. Bu örneğin bir M koordinatına sahip olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/point/hasm/
 ---
 ## Point.HasM property
 
-Bu örneğin bir M koordinatına sahip olup olmadığını gösteren bir değer alır.
+Bu örneğin bir M koordinatına sahip olup olmadığını gösteren bir değeri alır.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örneğin bir M koordinatı varsa; aksi takdirde,`false` .
+`true` eğer bu örnek bir M koordinatına sahipse; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Geometry.ReplacePolygonsByLines
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Bu geometrinin çizgileri olarak temsil edilen çokgenleri alır.
+title: "Geometry.ReplacePolygonsByLines"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bu geometrinin çizgileri olarak temsil edilen çokgenleri alır"
 type: docs
 weight: 310
 url: /tr/net/aspose.gis.geometries/geometry/replacepolygonsbylines/
@@ -14,21 +14,21 @@ Bu geometrinin çizgileri olarak temsil edilen çokgenleri alır.
 public IGeometry ReplacePolygonsByLines()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Poligon geometrisi olmayan bir geometri. Aşağıdaki dönüşüm uygulanır: Polygon s doğrusallaştırılır (şuna dönüştürülür:LineStringS)MultiPolygon s birleştirilirMultiLineStringS
+Poligon geometrileri olmayan bir geometri. Aşağıdaki dönüşümler uygulanır: Polygons doğrusal hale getirilir (LineStrings'e dönüştürülür) MultiPolygons MultiLineStrings'e birleştirilir.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

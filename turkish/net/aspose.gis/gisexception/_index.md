@@ -1,9 +1,9 @@
 ---
-title: Class GisException
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GisException sınıf. GIS veri işleme sırasında bir hata oluştuğunda atılan istisna.
+title: "Class GisException"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GisException sınıfı. GIS veri işleme sırasında bir hata oluştuğunda atılan istisna."
 type: docs
-weight: 1240
+weight: 3020
 url: /tr/net/aspose.gis/gisexception/
 ---
 ## GisException class
@@ -14,17 +14,17 @@ GIS veri işleme sırasında bir hata oluştuğunda atılan istisna.
 public class GisException : Exception
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | Yeni bir örneğini başlatır.`GisException` sınıf. |
-| [GisException](gisexception/#constructor_1)(string) | Yeni bir örneğini başlatır.`GisException` sınıf. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | Yeni bir örneğini başlatır.`GisException` sınıf. |
+| [GisException](gisexception/#constructor)() | `GisException` sınıfının yeni bir örneğini başlatır. |
+| [GisException](gisexception/#constructor_1)(string) | `GisException` sınıfının yeni bir örneğini başlatır. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | `GisException` sınıfının yeni bir örneğini başlatır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

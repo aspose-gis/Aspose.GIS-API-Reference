@@ -1,31 +1,31 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: Map mülk. SpatialReferenceSystem haritanın.
+title: "Map.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map özelliği. Haritanın SpatialReferenceSystem'i."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.rendering/map/spatialreferencesystem/
 ---
 ## Map.SpatialReferenceSystem property
 
-`SpatialReferenceSystem` haritanın.
+Haritanın `SpatialReferenceSystem`'i.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Değer değilProjected veyaGeographic . |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Değer Projected veya Geographic değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

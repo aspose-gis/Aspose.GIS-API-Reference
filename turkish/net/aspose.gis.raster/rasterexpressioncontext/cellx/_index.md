@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.CellX
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterExpressionContext mülk. Sütun değerini xkoordinatı alır veya ayarlar. Numaralandırma 0dan başlar.
+title: "RasterExpressionContext.CellX"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterExpressionContext özelliği. Sütun değeri x koordinatını alır veya ayarlar. Numaralandırma 0'dan başlar"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.raster/rasterexpressioncontext/cellx/
@@ -14,10 +14,10 @@ Sütun değerini (x-koordinatı) alır veya ayarlar. Numaralandırma 0'dan başl
 public int CellX { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [RasterExpressionContext](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

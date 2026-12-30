@@ -1,28 +1,28 @@
 ---
-title: WebTile.GetExtent
-second_title: Aspose.GIS for .NET API Referansı
-description: WebTile yöntem. Bu katmanın uzamsal bir kapsamını sunar.
+title: "WebTile.GetExtent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WebTile yöntemi. Bu katmanın uzamsal kapsamını sunar"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.raster.web/webtile/getextent/
 ---
 ## WebTile.GetExtent method
 
-Bu katmanın uzamsal bir kapsamını sunar.
+Bu katmanın uzamsal kapsamını sunar.
 
 ```csharp
 public abstract Extent GetExtent()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu katmanın uzamsal bir uzantısı.
+Bu katmanın uzamsal kapsamı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WebTile](../)
-* ad alanı [Aspose.Gis.Raster.Web](../../webtile/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

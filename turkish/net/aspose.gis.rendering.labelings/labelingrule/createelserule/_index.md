@@ -1,32 +1,32 @@
 ---
-title: LabelingRule.CreateElseRule
-second_title: Aspose.GIS for .NET API Referansı
-description: LabelingRule yöntem. Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni kural oluşturur.
+title: "LabelingRule.CreateElseRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LabelingRule yöntemi. Herhangi bir filtre kuralına uymadığında özelliğe etiket uygulayan yeni bir kural oluşturur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.labelings/labelingrule/createelserule/
 ---
 ## LabelingRule.CreateElseRule method
 
-Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni kural oluşturur.
+Filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur.
 
 ```csharp
 public static LabelingRule CreateElseRule(Labeling labeling)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| labeling | Labeling | Uygulanacak etiketleme. |
+| etiketleme | Etiketleme | Uygulanacak etiketleme. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Yeni LabelingRule nesnesi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

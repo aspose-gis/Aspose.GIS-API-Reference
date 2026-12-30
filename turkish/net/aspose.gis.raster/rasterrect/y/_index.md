@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Y
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterRect mülk. Başlangıç satırını ykoordinatı alır.
+title: "RasterRect.Y"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterRect özelliği. Başlangıç satırı y koordinatını alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.raster/rasterrect/y/
 ---
 ## RasterRect.Y property
 
-Başlangıç satırını (y-koordinatı) alır.
+Başlangıç satırını (y koordinatı) al.
 
 ```csharp
 public int Y { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterRect](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterrect/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

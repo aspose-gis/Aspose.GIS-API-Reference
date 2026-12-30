@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontColor
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Metnin rengini belirler.
+title: "SimpleLabeling.FontColor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Metnin rengini belirler."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/fontcolor/
@@ -14,10 +14,10 @@ Metnin rengini belirler.
 public Color FontColor { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystem.Type
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystem mülk. İadeGeographic .
+title: "GeographicSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystem özelliği. Geographic döndürür"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/type/
 ---
 ## GeographicSpatialReferenceSystem.Type property
 
-İadeGeographic .
+Geographic'i döndürür.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeographicSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

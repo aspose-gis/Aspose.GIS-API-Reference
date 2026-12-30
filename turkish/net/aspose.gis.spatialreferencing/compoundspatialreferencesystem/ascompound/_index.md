@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundSpatialReferenceSystem mülk. Bunu iade et.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundSpatialReferenceSystem özelliği. Bunu döndürür"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
 ---
 ## CompoundSpatialReferenceSystem.AsCompound property
 
-Bunu iade et.
+Bunu döndür.
 
 ```csharp
 public override CompoundSpatialReferenceSystem AsCompound { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CompoundSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

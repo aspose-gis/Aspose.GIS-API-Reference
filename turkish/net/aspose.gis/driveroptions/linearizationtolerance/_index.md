@@ -1,31 +1,31 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. Eğri geometrilerini doğrusallaştırmak için kullanılacak bir tolerans.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Eğri geometrileri doğrusal hâle getirmek için kullanılacak bir tolerans."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis/driveroptions/linearizationtolerance/
 ---
 ## DriverOptions.LinearizationTolerance property
 
-Eğri geometrilerini doğrusallaştırmak için kullanılacak bir tolerans.
+Eğri geometrileri doğrusal hale getirmek için kullanılacak bir tolerans.
 
 ```csharp
 public double LinearizationTolerance { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geçilecek tolerans[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) geometrileri eklemeden önce.
+Geometriler eklenmeden önce [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) fonksiyonuna geçirilecek tolerans.
 
-### Notlar
+## Açıklamalar
 
-Bu bir oluşturma seçeneğidir - açılmasını etkilemez. Sürücü doğrusal olmayan geometrileri desteklemiyorsa, bunlar otomatik olarak doğrusallaştırılır. Bu özellik,[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) doğrusallaştırma için kullanılan yöntemi.
+This is a creation options - it does not affect opening. If driver does not support non-linear geometries they are automatically linearized. This property specifies an argument to the [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) method that is used for linearization.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

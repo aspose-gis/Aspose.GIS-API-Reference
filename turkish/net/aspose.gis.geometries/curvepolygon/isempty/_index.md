@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.IsEmpty
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon mülk. Bu örneğin boş olup olmadığını gösteren bir değer alır.
+title: "CurvePolygon.IsEmpty"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon özelliği. Bu örneğin boş olup olmadığını gösteren bir değeri alır"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.geometries/curvepolygon/isempty/
@@ -14,14 +14,14 @@ Bu örneğin boş olup olmadığını gösteren bir değer alır.
 public override bool IsEmpty { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örnek boşsa; aksi takdirde,`false` .
+`true` eğer bu örnek boşsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

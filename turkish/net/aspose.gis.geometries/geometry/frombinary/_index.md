@@ -1,79 +1,79 @@
 ---
-title: Geometry.FromBinary
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. İyi Bilinen İkili temsilinden bir geometri oluşturur.
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Bir geometrinin WellKnown Binary temsili üzerinden oluşturulmasını sağlar"
 type: docs
-weight: 460
+weight: 470
 url: /tr/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-İyi Bilinen İkili temsilinden bir geometri oluşturur.
+Bir geometriyi Well-Known Binary temsilinden oluşturur.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wkb | Byte[] | Bir geometrinin İyi Bilinen İkili gösterimi. |
+| wkb | Byte[] | Bir geometrinin Well-Known Binary temsili. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bağımsız değişken tarafından temsil edilen bir geometri.
+Argüman tarafından temsil edilen bir geometri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
-| NotSupportedException | Bağımsız değişken, desteklenmeyen türde bir geometriyi temsil ediyor. |
-| FormatException | Argüman geçerli bir İyi Bilinen İkili Dosya değil. |
+| ArgumentNullException | Argüman null. |
+| NotSupportedException | Argüman desteklenmeyen bir tipte bir geometriyi temsil ediyor. |
+| FormatException | Argüman geçerli bir Well-Known Binary değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-İyi Bilinen İkili temsilinden bir geometri oluşturur.
+Bir geometriyi Well-Known Binary temsilinden oluşturur.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wkb | Byte[] | Bir geometrinin İyi Bilinen İkili gösterimi. |
+| wkb | Byte[] | Bir geometrinin Well-Known Binary temsili. |
 | spatialReferenceSystem | SpatialReferenceSystem | Geometriye atanacak Uzamsal Referans Sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bağımsız değişken tarafından temsil edilen bir geometri.
+Argüman tarafından temsil edilen bir geometri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
-| NotSupportedException | Bağımsız değişken, desteklenmeyen türde bir geometriyi temsil ediyor. |
-| FormatException | Argüman geçerli bir İyi Bilinen İkili Dosya değil. |
+| ArgumentNullException | Argüman null. |
+| NotSupportedException | Argüman desteklenmeyen bir tipte bir geometriyi temsil ediyor. |
+| FormatException | Argüman geçerli bir Well-Known Binary değil. |
 
-### Notlar
+## Açıklamalar
 
-Geometri a'dan sonra fazladan bayt varsaFormatException istisna atıldı.
+Geometri sonrasında fazladan bayt varsa, bir FormatException istisnası fırlatılır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

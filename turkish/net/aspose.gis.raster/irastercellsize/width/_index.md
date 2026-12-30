@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterCellSize mülk. Her zaman pozitif olan hücre veya piksel genişliğini alır.
+title: "IRasterCellSize.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterCellSize özelliği. Hücre veya piksel genişliğini alır; her zaman pozitiftir."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.raster/irastercellsize/width/
 ---
 ## IRasterCellSize.Width property
 
-Her zaman pozitif olan hücre veya piksel genişliğini alır.
+Hücre veya piksel genişliğini alır, her zaman pozitif.
 
 ```csharp
 public double Width { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterCellSize](../)
-* ad alanı [Aspose.Gis.Raster](../../irastercellsize/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

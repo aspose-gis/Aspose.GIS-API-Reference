@@ -1,41 +1,41 @@
 ---
-title: Extent.GetTransformed
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Belirtilen yeni kapsamı döndürürSpatialReferenceSystem bu kapsamı içeren.
+title: "Extent.GetTransformed"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Bu kapsamı içeren, belirtilen SpatialReferenceSystem içinde yeni bir kapsam döndürür."
 type: docs
 weight: 150
 url: /tr/net/aspose.gis/extent/gettransformed/
 ---
 ## Extent.GetTransformed method
 
-Belirtilen yeni kapsamı döndürür[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) bu kapsamı içeren.
+Bu kapsamı içeren, belirtilen [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) içinde yeni bir kapsam döndürür.
 
 ```csharp
 public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dönüştürmek için. |
+| targetSrs | SpatialReferenceSystem | Dönüştürülecek [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/). |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen SRS'ye bu ölçüde dönüştürmenin sonucu.
+Bu kapsamın belirtilen SRS'ye dönüşümünün sonucu.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null` . |
-| NotSupportedException | Sağlanan SRS'ye dönüştürme desteklenmiyor. |
+| ArgumentNullException | Argüman `null`. |
+| NotSupportedException | Sağlanan SRS'ye dönüşüm desteklenmiyor. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Dönüşüm başarısız oldu. |
-| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu ölçüde`null` . |
+| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu kapsamın `null` değeridir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

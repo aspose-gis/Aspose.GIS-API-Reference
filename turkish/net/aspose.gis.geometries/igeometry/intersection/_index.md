@@ -1,39 +1,39 @@
 ---
-title: IGeometry.Intersection
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometri ile belirtilen bir geometri arasında bir kesişim oluşturur.
+title: "IGeometry.Intersection"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry metodu. Bu geometri ile belirtilen geometri arasında bir kesişim oluşturur"
 type: docs
 weight: 260
 url: /tr/net/aspose.gis.geometries/igeometry/intersection/
 ---
 ## IGeometry.Intersection method
 
-Bu geometri ile belirtilen bir geometri arasında bir kesişim oluşturur.
+Bu geometri ile belirtilen geometri arasında bir kesişim oluşturur.
 
 ```csharp
 public IGeometry Intersection(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Kesişimi hesaplamak için bir geometri. |
+| diğer | IGeometry | Kesişimi hesaplamak için bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin ve bir bağımsız değişkenin kesişimini temsil eden bir geometri. Sonuç geometrisi, hem bu geometride hem de bir bağımsız değişkende bulunan, içeren nokta kümesini içerir.
+Bu geometri ile bir argümanın kesişimini temsil eden bir geometri. Sonuç geometri, bu geometri ve argümanda bulunan nokta kümesini içerir.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | *other* dır-dir`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | *other* `null` değerindedir. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

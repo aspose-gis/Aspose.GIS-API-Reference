@@ -1,24 +1,24 @@
 ---
-title: Drivers.TopoJson
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. TopoJSON biçimi için bir sürücü.
+title: "Drivers.TopoJson"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. TopoJSON formatı için bir sürücü"
 type: docs
-weight: 180
+weight: 240
 url: /tr/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
 
-TopoJSON biçimi için bir sürücü.
+TopoJSON formatı için bir sürücü.
 
 ```csharp
 public static TopoJsonDriver TopoJson { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Measurement.Millimeters
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm milimetre cinsinden uzunluğu temsil eder.
+title: "Measurement.Millimeters"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Milimetre cinsinden uzunluğu temsil eden yeni bir Measurement örneği döndürür"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-Yeni bir örneğini döndürür`Ölçüm` milimetre cinsinden uzunluğu temsil eder.
+`Measurement`'in milimetre cinsinden uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static Measurement Millimeters(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Milimetre sayısı. |
+| değer | Double | Milimetre sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: FeatureAttribute.Lock
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute yöntem. Bu özelliği kilitler.
+title: "FeatureAttribute.Lock"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute metodu. Bu özniteliği kilitler"
 type: docs
-weight: 110
+weight: 120
 url: /tr/net/aspose.gis/featureattribute/lock/
 ---
 ## FeatureAttribute.Lock method
 
-Bu özelliği kilitler.
+Bu özniteliği kilitler.
 
 ```csharp
 public void Lock()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

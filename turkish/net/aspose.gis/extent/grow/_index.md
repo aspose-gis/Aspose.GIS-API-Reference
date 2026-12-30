@@ -1,59 +1,59 @@
 ---
-title: Extent.Grow
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Argümanı içerecek şekilde bu kapsamı büyütür.
+title: "Extent.Grow"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Bu kapsamı, argümanı içerecek şekilde büyütür."
 type: docs
 weight: 160
 url: /tr/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Argümanı içerecek şekilde bu kapsamı büyütür.
+Bu kapsamı, argümanı içerecek şekilde genişletir.
 
 ```csharp
 public void Grow(Extent extent)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| extent | Extent | Diğer ölçüde. |
+| kapsam | Kapsam | Diğer kapsam. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu ölçüde ve argümanın her ikisi de değil`null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) bu extent'in ve argümanın her ikisi de `null` değildir ve birbirine eşit değildir. |
 
-### Notlar
+## Açıklamalar
 
-Eğer[`SpatialReferenceSystem`](../spatialreferencesystem/) bu SRS'nin`null` sonra argümanın SRS'si ile güncellenir.
+Eğer bu SRS'nin [`SpatialReferenceSystem`](../spatialreferencesystem/) `null` ise, argümanın SRS'siyle güncellenir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Belirtilen noktayı içerecek şekilde bu ölçüde büyür.
+Bu kapsamı, belirtilen noktayı içerecek şekilde genişletir.
 
 ```csharp
 public void Grow(double x, double y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | Double | Eklenecek X koordinatı. |
+| x | Double | Dahil edilecek X koordinatı. |
 | y | Double | Dahil edilecek Y koordinatı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

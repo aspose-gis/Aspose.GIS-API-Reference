@@ -1,7 +1,7 @@
 ---
-title: Dataset.Open
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset yöntem. Veri kümesini açar.
+title: "Dataset.Open"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset yöntemi. Veri kümesini açar"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/dataset/open/
@@ -14,29 +14,29 @@ Veri kümesini açar.
 public static Dataset Open(string path, FileDriver driver)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Veri kümesinin yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
+| yol | String | Veri kümesinin yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../).
+Bir örnek [`Dataset`](../).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,30 +48,30 @@ Veri kümesini açar.
 public static Dataset Open(AbstractPath path, FileDriver driver)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Veri kümesinin yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
+| yol | AbstractPath | Veri kümesinin yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../).
+Bir örnek [`Dataset`](../).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,32 +83,32 @@ Veri kümesini açar.
 public static Dataset Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Veri kümesinin yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | String | Veri kümesinin yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../).
+Bir örnek [`Dataset`](../).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,33 +120,33 @@ Veri kümesini açar.
 public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Veri kümesinin yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Veri kümesinin yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../).
+Bir örnek [`Dataset`](../).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -158,29 +158,29 @@ Veri kümesini açar.
 public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| connection | IDbConnection | Veritabanı bağlantısı açıldı. |
-| driver | DatabaseDriver | Kullanılacak sürücü. |
+| bağlantı | IDbConnection | Veritabanına açılmış bağlantı. |
+| sürücü | DatabaseDriver | Kullanılacak sürücü. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../).
+Bir örnek [`Dataset`](../).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

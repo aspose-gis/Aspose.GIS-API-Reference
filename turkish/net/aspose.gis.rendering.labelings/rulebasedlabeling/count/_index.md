@@ -1,27 +1,27 @@
 ---
-title: RuleBasedLabeling.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedLabeling mülk. Kural sayısını alır.
+title: "RuleBasedLabeling.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedLabeling özelliği. Kural sayısını alır."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
 ---
 ## RuleBasedLabeling.Count property
 
-Kural sayısını alır.
+Kuralların sayısını alır.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Kural sayısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

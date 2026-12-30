@@ -1,58 +1,58 @@
 ---
-title: FeatureAttribute.FeatureAttribute
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute inşaatçı. Yeni bir örneğini başlatır.FeatureAttribute sınıf.
+title: "FeatureAttribute.FeatureAttribute"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute yapıcı. FeatureAttribute sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-Yeni bir örneğini başlatır.[`FeatureAttribute`](../) sınıf.
+[`FeatureAttribute`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Özniteliğin adı. |
-| dataType | AttributeDataType | Özniteliğin veri türü. |
+| ad | String | Öznitelik adı. |
+| dataType | AttributeDataType | Özniteliğin veri tipi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`FeatureAttribute`](../) sınıf.
+[`FeatureAttribute`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Özniteliğin adı. |
-| dataType | AttributeDataType | Özniteliğin veri türü. |
-| canBeNull | Boolean | `true` eğer bu örnek boş olabilirse; aksi takdirde,`false`. |
+| ad | String | Öznitelik adı. |
+| dataType | AttributeDataType | Özniteliğin veri tipi. |
+| canBeNull | Boolean | `true` eğer bu örnek null olabilir; aksi takdirde `false`. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
+| ArgumentNullException | Öznitelik adı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

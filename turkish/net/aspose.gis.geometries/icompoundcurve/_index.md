@@ -1,36 +1,36 @@
 ---
-title: Interface ICompoundCurve
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.ICompoundCurve arayüz. Bitişik eğrilerin bitiş noktalarında birleştirildiği bir dizi bitişik eğriyi temsil eden bir eğri.
+title: "Arayüz ICompoundCurve"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.ICompoundCurve arayüzü. Ardışık eğrilerin bir dizisini temsil eden bir eğri; komşu eğriler uç noktalarında birleşir."
 type: docs
-weight: 970
+weight: 2750
 url: /tr/net/aspose.gis.geometries/icompoundcurve/
 ---
 ## ICompoundCurve interface
 
-Bitişik eğrilerin bitiş noktalarında birleştirildiği bir dizi bitişik eğriyi temsil eden bir eğri.
+Ardışık eğrilerin bir dizisini temsil eden ve komşu eğrilerin uç noktalarında birleştiği bir eğri.
 
 ```csharp
 public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompoundCurve>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Eğri sayısını alır`ICompoundCurve` . |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Şunu alır:[`ICurve`](../icurve/) belirtilen dizinde. |
+| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | `ICompoundCurve` içindeki eğri sayısını alır. |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Belirtilen indeksteki [`ICurve`](../icurve/) öğesini alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Bu geometrinin düzenlenebilir bir kopyasını alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../icurve/)
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

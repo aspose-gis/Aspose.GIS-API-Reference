@@ -1,36 +1,36 @@
 ---
-title: Class SavingOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SavingOptions sınıf. Kaydetme seçenekleriFeaturesSequence dosyaya.
+title: "Sınıf SavingOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SavingOptions sınıfı. FeaturesSequence'i dosyaya kaydetmek için seçenekler"
 type: docs
-weight: 2010
+weight: 4460
 url: /tr/net/aspose.gis/savingoptions/
 ---
 ## SavingOptions class
 
-Kaydetme seçenekleri[`FeaturesSequence`](../featuressequence/) dosyaya.
+[`FeaturesSequence`](../featuressequence/) dosyaya kaydetmek için seçenekler.
 
 ```csharp
 public class SavingOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [SavingOptions](savingoptions/)() | Default_Constructor |
+| [SavingOptions](savingoptions/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Nitelikler için özel bir dönüştürücü. Değilse`null` , kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirmesi beklenir. |
-| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Çıkış katmanı için sürücüye özel seçenekler. |
-| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Çıkış katmanı için sürücüye özel seçenekler. |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Öznitelikler için özel bir dönüştürücü. `null` değilse, kaynak katmanın her özniteliği için çağrılır ve gerekirse değiştirilmesi beklenir. |
+| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Çıktı katmanı için sürücüye özgü seçenekler. |
+| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Çıktı katmanı için sürücüye özgü seçenekler. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

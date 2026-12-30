@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.XmlResolver
-second_title: Aspose.GIS for .NET API Referansı
-description: GmlOptions mülk. birXmlResolver dış kaynakları çözmek için kullanılır. varsayılanXmlUrlResolver .
+title: "GmlOptions.XmlResolver"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GmlOptions özelliği. Harici kaynakları çözmek için kullanılan bir XmlResolver. Varsayılan değer XmlUrlResolver'dır."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.formats.gml/gmloptions/xmlresolver/
 ---
 ## GmlOptions.XmlResolver property
 
-bir`XmlResolver` dış kaynakları çözmek için kullanılır. varsayılanXmlUrlResolver .
+Harici kaynakları çözmek için kullanılan bir `XmlResolver`. Varsayılan değer XmlUrlResolver'dır.
 
 ```csharp
 public XmlResolver XmlResolver { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GmlOptions](../)
-* ad alanı [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

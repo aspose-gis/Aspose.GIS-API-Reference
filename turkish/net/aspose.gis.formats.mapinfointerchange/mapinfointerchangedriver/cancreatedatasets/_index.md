@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CanCreateDatasets
-second_title: Aspose.GIS for .NET API Referansı
-description: MapInfoInterchangeDriver mülk. Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır.
+title: "MapInfoInterchangeDriver.CanCreateDatasets"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapInfoInterchangeDriver özelliği. Bu sürücünün veri setleri oluşturup oluşturamayacağını gösteren bir değeri alır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/cancreatedatasets/
 ---
 ## MapInfoInterchangeDriver.CanCreateDatasets property
 
-Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır.
+Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , bu sürücü veri kümeleri oluşturabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü veri kümeleri oluşturabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapInfoInterchangeDriver](../)
-* ad alanı [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

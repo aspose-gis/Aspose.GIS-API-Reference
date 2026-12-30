@@ -1,34 +1,34 @@
 ---
-title: RuleBasedSymbolizer.AddElseRule
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedSymbolizer yöntem. Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir simgeleyici ekler.
+title: "RuleBasedSymbolizer.AddElseRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedSymbolizer yöntemi. Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir sembolizatör ekler."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/
 ---
 ## RuleBasedSymbolizer.AddElseRule method
 
-Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir simgeleyici ekler.
+Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir sembolizör ekler.
 
 ```csharp
 public void AddElseRule(VectorSymbolizer symbolizer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Bir sembolleştirici. |
+| symbolizer | VectorSymbolizer | Bir sembolizatör. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

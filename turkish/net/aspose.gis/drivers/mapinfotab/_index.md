@@ -1,24 +1,24 @@
 ---
-title: Drivers.MapInfoTab
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. MapInfo Sekmesi formatı için bir sürücü.
+title: "Drivers.MapInfoTab"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. MapInfo Tab formatı için bir sürücü"
 type: docs
-weight: 130
+weight: 170
 url: /tr/net/aspose.gis/drivers/mapinfotab/
 ---
 ## Drivers.MapInfoTab property
 
-MapInfo Sekmesi formatı için bir sürücü.
+MapInfo Tab formatı için bir sürücü.
 
 ```csharp
 public static MapInfoTabDriver MapInfoTab { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapInfoTabDriver](../../../aspose.gis.formats.mapinfotab/mapinfotabdriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

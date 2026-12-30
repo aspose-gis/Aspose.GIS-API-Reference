@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer mülk. Bir uzamsal raster referans sistemi alır. Olabilirnull bilinmiyorsa.
+title: "RasterLayer.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer özelliği. Rasterin bir uzamsal referans sistemini alır. Bilinmiyorsa null olabilir"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.raster/rasterlayer/spatialreferencesystem/
 ---
 ## RasterLayer.SpatialReferenceSystem property
 
-Bir uzamsal raster referans sistemi alır. Olabilir`null` bilinmiyorsa.
+Rasterin uzamsal referans sistemini alır. Bilinmiyorsa `null` olabilir.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

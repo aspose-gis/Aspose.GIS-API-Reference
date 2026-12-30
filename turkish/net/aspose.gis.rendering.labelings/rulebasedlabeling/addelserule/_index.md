@@ -1,34 +1,34 @@
 ---
-title: RuleBasedLabeling.AddElseRule
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedLabeling yöntem. Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir etiketleme ekler.
+title: "RuleBasedLabeling.AddElseRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedLabeling yöntemi. Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir etiketleme ekler"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/
 ---
 ## RuleBasedLabeling.AddElseRule method
 
-Herhangi bir filtreleme kuralına uymayan özelliklere uygulanacak bir etiketleme ekler.
+Filtreleme kuralına uymayan özelliklere uygulanacak bir etiketleme ekler.
 
 ```csharp
 public void AddElseRule(Labeling labeling)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| labeling | Labeling | Bir etiketleme |
+| etiketleme | Etiketleme | Bir etiketleme. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

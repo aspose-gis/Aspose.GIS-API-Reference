@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.RotateMarkers
-second_title: Aspose.GIS for .NET API Referansı
-description: MarkerLine mülk. İşaretçilerin çizgi boyunca döndürülüp döndürülmeyeceğini belirtir.
+title: "MarkerLine.RotateMarkers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MarkerLine özelliği. İşaretleyicilerin çizgi boyunca döndürülüp döndürülmeyeceğini belirtir"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering.symbolizers/markerline/rotatemarkers/
@@ -14,10 +14,10 @@ url: /tr/net/aspose.gis.rendering.symbolizers/markerline/rotatemarkers/
 public bool RotateMarkers { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MarkerLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

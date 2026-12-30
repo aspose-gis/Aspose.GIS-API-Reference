@@ -1,36 +1,36 @@
 ---
-title: Class GeometryGenerator
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.GeometryGenerator sınıf. Oluşturmadan önce özelliğin geometrisini değiştirmek için bir simgeleyici süsleyin.
+title: "Sınıf GeometryGenerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.GeometryGenerator sınıfı. Renderlamadan önce özelliklerin geometrisini değiştirmek için bir sembolizatörü süsler."
 type: docs
-weight: 1810
+weight: 4260
 url: /tr/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-Oluşturmadan önce özelliğin geometrisini değiştirmek için bir simgeleyici süsleyin.
+Render edilmeden önce özelliğin geometrisini değiştirmek için bir sembolizatörü süsleyin.
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [GeometryGenerator](geometrygenerator/)() | Default_Constructor |
+| [GeometryGenerator](geometrygenerator/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Özellik geometrisini bir sembolleştirici için değiştirilmiş olanla değiştirmenin bir yolunu sağlar. Varsayılan:`null` (olduğu gibi özellik geometrisini kullanın). |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Değiştirilen geometriye uygulanacak bir simgeleyici belirtir. Varsayılan değer:`NullVectorSymbolizer` . |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Bir sembolizatör için değiştirilmiş bir geometriyle özellik geometrisini değiştirme yolu sağlar. Varsayılan `null`'dır (özellik geometrisini olduğu gibi kullan). |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Değiştirilmiş geometriye uygulanacak bir sembolizatör belirtir. Varsayılan `NullVectorSymbolizer`'dır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

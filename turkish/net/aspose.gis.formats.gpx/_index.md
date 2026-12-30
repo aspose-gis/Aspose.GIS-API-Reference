@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Gpx
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Gpx ad alanı GPX format. ile çalışmak için sınıflar sağlar
+title: "Aspose.Gis.Formats.Gpx"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Gpx ad alanı, GPX formatı ile çalışmak için sınıflar sağlar."
 type: docs
-weight: 100
+weight: 310
 url: /tr/net/aspose.gis.formats.gpx/
 ---
-`Aspose.Gis.Formats.Gpx` ad alanı, GPX format. ile çalışmak için sınıflar sağlar
+`Aspose.Gis.Formats.Gpx` ad alanı, GPX formatı ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [GpxDriver](./gpxdriver/) | GPX biçimi için bir sürücü. |
-| [GpxOptions](./gpxoptions/) | GPX biçimi için sürücüye özgü seçenekler. |
+| [GpxDriver](./gpxdriver/) | GPX formatı için bir sürücü. |
+| [GpxOptions](./gpxoptions/) | GPX formatı için sürücüye özgü seçenekler. |
 
 

@@ -1,32 +1,32 @@
 ---
-title: GeometryOperations.CreateMidpoints
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryOperations yöntem. Her segmentin ortasına yeni bir nokta ekleyerek orta noktalar oluşturun.
+title: "GeometryOperations.CreateMidpoints"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryOperations yöntemi. Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur"
 type: docs
-weight: 20
+weight: 30
 url: /tr/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-Her segmentin ortasına yeni bir nokta ekleyerek orta noktalar oluşturun.
+Her segmente ortada yeni bir nokta ekleyerek orta noktalar oluştur.
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | İşleme için geometri. |
+| geometri | IGeometry | İşleme için geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-İşlemden sonraki geometri.
+İşleme sonrası geometri.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* ad alanı [Aspose.Gis.GeoTools](../../geometryoperations/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: LocalSpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: LocalSpatialReferenceSystem mülk. İadefalse çünkü Yerel SRSnin coğrafi verisi yoktur.
+title: "LocalSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LocalSpatialReferenceSystem özelliği. Local SRS'nin coğrafi datum içermediği için false döndürür."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasgeographicdatum/
 ---
 ## LocalSpatialReferenceSystem.HasGeographicDatum property
 
-İade`false` çünkü Yerel SRS'nin coğrafi verisi yoktur.
+`false` döndürür, çünkü Yerel SRS coğrafi datum içermez.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LocalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

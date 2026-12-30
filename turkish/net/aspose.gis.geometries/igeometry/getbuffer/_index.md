@@ -1,39 +1,39 @@
 ---
-title: IGeometry.GetBuffer
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometri etrafında bir tampon bölge hesaplar.
+title: "IGeometry.GetBuffer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometrinin etrafında bir tampon bölgesi hesaplar"
 type: docs
 weight: 200
 url: /tr/net/aspose.gis.geometries/igeometry/getbuffer/
 ---
 ## IGeometry.GetBuffer method
 
-Bu geometri etrafında bir tampon bölge hesaplar.
+Bu geometrinin etrafında bir tampon bölge hesaplar.
 
 ```csharp
 public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| distance | Double | Tampon bölge genişliği (Uzamsal Referans birimleri cinsinden). |
-| quadrantSegments | Int32 | 90 derecelik bir eğriliğe yaklaşmak için kullanılan segment sayısı. Bu sayı ne kadar büyük olursa, eğriler o kadar iyi tahmin edilir. Varsayılan değer 30. |
+| distance | Double | Tampon bölgesi genişliği (Mekansal Referans birimlerinde). |
+| quadrantSegments | Int32 | 90 derecelik eğriliği yaklaşık olarak temsil etmek için kullanılan segment sayısı. Bu sayı ne kadar büyük olursa, eğrilerin o kadar iyi yaklaştırılması sağlanır. Varsayılan değer 30'dur. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometriden belirli bir mesafe içindeki tüm noktaları temsil eden bir geometri. Sonucun türü ya[`Null`](../../geometry/null/) ,[`IPolygon`](../../ipolygon/) veya[`IMultiPolygon`](../../imultipolygon/) .
+Bu geometriden belirli bir mesafe içinde olan tüm noktaları temsil eden bir geometri. Sonuç türü ya [`Null`](../../geometry/null/), [`IPolygon`](../../ipolygon/) ya da [`IMultiPolygon`](../../imultipolygon/) olabilir.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Bu geometri, işlemin tamamlanamayacağı şekilde geçersizdir. |
-| ArgumentOutOfRangeException | Çeyrek segmentler, 0. 'den küçük veya eşittir |
+| InvalidOperationException | Bu geometri, işlemin tamamlanamamasına neden olacak şekilde geçersizdir. |
+| ArgumentOutOfRangeException | Quadrant segments 0'dan küçük veya eşittir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

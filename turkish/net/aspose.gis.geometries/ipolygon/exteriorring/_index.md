@@ -1,7 +1,7 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: IPolygon mülk. Dış halkayı alır.
+title: "IPolygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IPolygon özelliği. Dış halkayı alır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/ipolygon/exteriorring/
@@ -14,15 +14,19 @@ Dış halkayı alır.
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Mülk değeri
+### Dönüş Değeri
 
 Dış halka.
 
-### Ayrıca bakınız
+### Property Value
+
+Dış halka.
+
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../ipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

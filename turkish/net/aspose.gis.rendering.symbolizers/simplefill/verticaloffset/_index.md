@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.VerticalOffset
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleFill mülk. Çokgen konumundan işlenen şekle dikey kaymayı belirtir.
+title: "SimpleFill.VerticalOffset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleFill özelliği. Çokgen konumundan oluşturulan şekle dikey offseti belirtir"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.rendering.symbolizers/simplefill/verticaloffset/
 ---
 ## SimpleFill.VerticalOffset property
 
-Çokgen konumundan işlenen şekle dikey kaymayı belirtir.
+Bir çokgen konumundan render edilen şekle dikey offseti belirtir.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,40 +1,40 @@
 ---
-title: Rule.CreateFilterRule
-second_title: Aspose.GIS for .NET API Referansı
-description: Rule yöntem. Filter. özelliğini her geçtiğinde özelliğe bir sembol uygulayan yeni kural oluşturur.
+title: "Rule.CreateFilterRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Rule yöntemi. Filtreyi geçtiğinde bir sembolleyiciyi özelliğe uygulayan yeni bir kural oluşturur"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering.symbolizers/rule/createfilterrule/
 ---
 ## Rule.CreateFilterRule method
 
-Filter. özelliğini her geçtiğinde özelliğe bir sembol uygulayan yeni kural oluşturur.
+Filtreyi geçtiğinde her zaman bir sembolleyiciyi özelliğe uygulayan yeni bir kural oluşturur.
 
 ```csharp
 public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filter | Func`2 | Sembolleştiricinin ne zaman kullanılması gerektiğini belirler. |
-| symbolizer | VectorSymbolizer | Uygulanacak simgeleştirici. |
+| filtre | Func`2 | Sembolleyicinin ne zaman kullanılacağını belirler. |
+| symbolizer | VectorSymbolizer | Uygulanacak sembolleyici. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni Kural nesnesi.
+Yeni Rule nesnesi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Filtre`null`. |
+| ArgumentNullException | Filtre `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

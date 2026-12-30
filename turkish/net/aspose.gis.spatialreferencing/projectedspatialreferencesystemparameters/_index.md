@@ -1,48 +1,48 @@
 ---
-title: Class ProjectedSpatialReferenceSystemParameters
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.ProjectedSpatialReferenceSystemParameters sınıf. Projeksiyonlu SRS oluşturmak için parametreler. Bazı parametrelerin varsayılanları vardır. Bazı parametrelerin makul varsayılanları vardır bu nedenle yalnızca bunları atamanız gerekmez. Eğer atarsanıznull bu parametreler için varsayılan bir değer kullanılacaktır. ProjectionMethodName VeBase varsayılanlarınız yok  bazı olmayanları atamanız gerekirnull bu özelliklere değer.
+title: "Sınıf ProjectedSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.ProjectedSpatialReferenceSystemParameters sınıfı. Projected SRS oluşturmak için parametreler. Bazı parametrelerin varsayılanları vardır. Bazı parametrelerin makul varsayılanları vardır, bu yüzden yalnızca onları atamanıza gerek yoktur. Bu parametrelere `null` atarsanız, varsayılan bir değer kullanılacaktır. ProjectionMethodName ve Base varsayılan değere sahip değildir; bu özelliklere `null` olmayan bir değer atamanız gerekir."
 type: docs
-weight: 2230
+weight: 4680
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters class
 
-Projeksiyonlu SRS oluşturmak için parametreler. Bazı parametrelerin varsayılanları vardır. Bazı parametrelerin makul varsayılanları vardır, bu nedenle yalnızca bunları atamanız gerekmez. Eğer atarsanız`null` bu parametreler için varsayılan bir değer kullanılacaktır. [`ProjectionMethodName`](./projectionmethodname/) Ve[`Base`](./base/) varsayılanlarınız yok - bazı olmayanları atamanız gerekir`null` bu özelliklere değer.
+Projected SRS oluşturmak için parametreler. Bazı parametrelerin varsayılanları vardır. Bazı parametrelerin makul varsayılanları vardır, bu yüzden yalnızca onları atamanıza gerek yoktur. Bu parametrelere `null` atarsanız, varsayılan bir değer kullanılacaktır. [`ProjectionMethodName`](./projectionmethodname/) ve [`Base`](./base/) varsayılan değere sahip değildir - bu özelliklere `null` olmayan bir değer atamanız gerekir.
 
 ```csharp
 public class ProjectedSpatialReferenceSystemParameters
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ProjectedSpatialReferenceSystemParameters](projectedspatialreferencesystemparameters/)() | Default_Constructor |
+| [ProjectedSpatialReferenceSystemParameters](projectedspatialreferencesystemparameters/)() | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AxisesOrder](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/) { get; set; } | Eksen sırası. varsayılanlarXY . |
-| [Base](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/) { get; set; } | Temel coğrafi SRS (projeksiyonun uygulandığı SRS). Bu özelliği değil olarak ayarlamanız GEREKİR`null` geçerli bir SRS oluşturmak için değer, bu özelliğin herhangi bir öndeğeri yoktur. |
-| [LinearUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/linearunit/) { get; set; } | Bu SRS'de kullanılacak birimler. varsayılan[`Meter`](../unit/meter/) . |
-| [Name](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/) { get; set; } | Öngörülen SRS'nin adı. Varsayılan "Adsız"dır. |
-| [ProjectionMethodIdentifier](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodidentifier/) { get; set; } | Projeksiyon yönteminin tanımlayıcısı. Varsayılan bir değer yoktur, bu parametreyi değil olarak ayarlayabilirsiniz.`null` Projeksiyona tanımlayıcı eklemek istiyorsanız, value, . Bunu yaparsanız - tanımlayıcının tutarlı projeksiyonda olmasını sağlamak size kalmış method name (bu özelliği ayarladığınızda projeksiyon yöntemi adı değişmeyecektir). |
-| [ProjectionMethodName](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/) { get; set; } | Projeksiyon yönteminin adı. Varsayılan yoktur ve bu parametreyi değil olarak ayarlamanız GEREKİR.`null` değer, çünkü projeksiyon adı olmadan öngörülen SRS işe yaramaz. |
-| [XAxis](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/) { get; set; } | X (yatay) boyutunu açıklayan eksen. Varsayılan olarak doğu yönüne sahip eksendir. |
-| [YAxis](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/) { get; set; } | Y (dikey) boyutunu tanımlayan eksen. Varsayılan olarak kuzey yönüne sahip eksendir. |
+| [AxisesOrder](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/) { get; set; } | Eksenlerin sırası. Varsayılan olarak XY. |
+| [Base](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/) { get; set; } | Temel coğrafi SRS (projeksiyonun uygulandığı SRS). Geçerli bir SRS oluşturmak için bu özelliği `null` olmayan bir değere MUTLAKA ayarlamalısınız, bu özelliğin varsayılanı yoktur. |
+| [LinearUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/linearunit/) { get; set; } | Bu SRS'de kullanılacak birimler. Varsayılan [`Meter`](../unit/meter/) dir. |
+| [Name](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/) { get; set; } | Projected SRS'nin adı. Varsayılan "Unnamed". |
+| [ProjectionMethodIdentifier](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodidentifier/) { get; set; } | Projeksiyon yönteminin tanımlayıcısı. Varsayılan bir değer yoktur, bu parametreyi `null` olmayan bir değere ayarlayabilirsiniz, eğer projeksiyona bir tanımlayıcı eklemek istiyorsanız. Bunu yaparsanız, tanımlayıcının tutarlı bir projeksiyon yöntemi adıyla eşleştiğinden emin olmanız size kalmıştır (projeksiyon yöntemi adı, bu özelliği ayarladığınızda değişmez). |
+| [ProjectionMethodName](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/) { get; set; } | Projeksiyon yönteminin adı. Varsayılan bir değer yoktur ve bu parametreyi `null` olmayan bir değere AYARLAMALISINIZ, çünkü projeksiyon adı olmayan bir projected SRS işe yaramaz. |
+| [XAxis](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/) { get; set; } | X (yatay) boyutunu tanımlayan eksen. Varsayılan olarak doğuya yönlü eksen. |
+| [YAxis](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/) { get; set; } | Y (dikey) boyutunu tanımlayan eksen. Varsayılan olarak kuzeye yönlü eksen. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AddProjectionParameter](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/addprojectionparameter/)(string, double) | Bu SRS'ye projeksiyon parametresi ekler. Bu ada sahip parametre zaten eklenmişse - güncelleyin. |
-| [GetProjectionParameter](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/)(string) | Belirtilen ada sahip projeksiyon parametresini alır. |
+| [AddProjectionParameter](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/addprojectionparameter/)(string, double) | Bu SRS'ye projeksiyon parametresi ekler. Aynı isimde bir parametre zaten eklenmişse - günceller. |
+| [GetProjectionParameter](../../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/)(string) | Belirtilen isimdeki projeksiyon parametresini alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

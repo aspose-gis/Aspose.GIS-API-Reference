@@ -1,7 +1,7 @@
 ---
-title: Extent.op_Equality
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem.  operatörünü uygular.
+title: "Extent.op_Equality"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Eşitsizlik operatörünü uygular."
 type: docs
 weight: 230
 url: /tr/net/aspose.gis/extent/op_equality/
@@ -14,19 +14,19 @@ url: /tr/net/aspose.gis/extent/op_equality/
 public static bool operator ==(Extent left, Extent right)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| left | Extent | İlk argüman. |
-| right | Extent | İkinci argüman. |
+| sol | Kapsam | İlk argüman. |
+| sağ | Kapsam | İkinci argüman. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bağımsız değişkenlerin eşit olup olmadığını gösteren değer.
+Argümanların eşit olup olmadığını gösteren değer.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

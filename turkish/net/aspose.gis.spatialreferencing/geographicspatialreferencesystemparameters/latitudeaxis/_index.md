@@ -1,30 +1,30 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LatitudeAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystemParameters mülk. Enlemi tanımlayan eksen. Varsayılanlar kuzey yönüne sahip eksendir.
+title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystemParameters özelliği. Enlemi tanımlayan eksen. Varsayılan, kuzey yönünde bir eksendir."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LatitudeAxis property
 
-Enlemi tanımlayan eksen. Varsayılanlar, kuzey yönüne sahip eksendir.
+Enlemi tanımlayan eksen. Varsayılan, kuzey yönünde bir eksendir.
 
 ```csharp
 public Axis LatitudeAxis { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Eksen yönü doğru değilse ayarlayıcıdan atılırNorth veyaSouth . |
+| ArgumentException | Eksen yönü Kuzey veya Güney değilse ayarlayıcıdan fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

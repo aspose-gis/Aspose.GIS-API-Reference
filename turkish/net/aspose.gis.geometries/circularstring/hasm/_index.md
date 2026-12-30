@@ -1,7 +1,7 @@
 ---
-title: CircularString.HasM
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString mülk. Bu örneğin M koordinatına sahip olup olmadığını gösteren bir değer alır.
+title: "CircularString.HasM"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString özelliği. Bu örneğin M koordinatına sahip olup olmadığını gösteren bir değeri alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/circularstring/hasm/
@@ -14,14 +14,14 @@ Bu örneğin M koordinatına sahip olup olmadığını gösteren bir değer alı
 public bool HasM { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örneğin M koordinatı varsa; aksi takdirde,`false` .
+`true` eğer bu örnek M koordinatına sahipse; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

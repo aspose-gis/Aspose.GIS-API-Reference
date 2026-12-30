@@ -1,29 +1,29 @@
 ---
-title: Measurement.Measurement
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement inşaatçı. Yeni örnek oluşturur.
+title: "Measurement.Measurement"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering/measurement/measurement/
 ---
 ## Measurement constructor
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public Measurement(double value, Unit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Ölçümün uzunluğunu gösteren bir sayı. |
-| unit | Unit | Bir ölçü birimi. |
+| değer | Double | Ölçümün uzunluğunu gösteren bir sayı. |
+| birim | Birim | Bir ölçü birimi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

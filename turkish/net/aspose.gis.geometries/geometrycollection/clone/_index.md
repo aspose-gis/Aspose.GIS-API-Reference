@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Bu örneği klonlar.
+title: "GeometryCollection.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Bu örneği klonlar"
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.geometries/geometrycollection/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

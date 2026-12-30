@@ -1,9 +1,9 @@
 ---
-title: Class GeoConvert
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoConvert sınıf. Koordinatları farklı formatlara/formatlardan dönüştürür.
+title: "GeoConvert sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoConvert sınıfı. Koordinatları farklı formatlar arasında dönüştürür"
 type: docs
-weight: 760
+weight: 2430
 url: /tr/net/aspose.gis/geoconvert/
 ---
 ## GeoConvert class
@@ -14,18 +14,18 @@ Koordinatları farklı formatlara/formatlardan dönüştürür.
 public static class GeoConvert
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext)(IPoint, PointFormats) | Hesaplanan konumu belirtilen biçimde bir dize olarak döndürür. |
-| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext_1)(double, double, PointFormats) | Hesaplanan konumu belirtilen biçimde bir dize olarak döndürür. |
-| static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Koordinatları içeren dizgiyi IPoint nesnesine dönüştürür. |
-| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Koordinatları içeren dizgiyi IPoint nesnesine dönüştürür. Dönüş değeri, dönüştürmenin başarılı olup olmadığını gösterir. |
+| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext)(IPoint, PointFormats) | Hesaplanan konumu belirtilen formatta bir dize olarak döndürür. |
+| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext_1)(double, double, PointFormats) | Hesaplanan konumu belirtilen formatta bir dize olarak döndürür. |
+| static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Koordinatları içeren dizeyi IPoint nesnesine dönüştürür. |
+| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Koordinatları içeren dizeyi IPoint nesnesine dönüştürür. Döndürülen değer, dönüşümün başarılı olup olmadığını gösterir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

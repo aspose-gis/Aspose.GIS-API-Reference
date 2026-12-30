@@ -1,41 +1,41 @@
 ---
-title: Class MarkerLine
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.MarkerLine sınıf. İşaret çizgisi sembolleştiricisi.
+title: "Sınıf MarkerLine"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerLine sınıfı. İşaretçi çizgi sembolleyicisi"
 type: docs
-weight: 1850
+weight: 4300
 url: /tr/net/aspose.gis.rendering.symbolizers/markerline/
 ---
 ## MarkerLine class
 
-İşaret çizgisi sembolleştiricisi.
+İşaretçi çizgi sembolizatörü.
 
 ```csharp
 public class MarkerLine : VectorSymbolizer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MarkerLine](markerline/#constructor)() | Yeni bir örneğini başlatır.`MarkerLine` sınıf. |
-| [MarkerLine](markerline/#constructor_1)(MarkerLine) | Yeni bir örneğini başlatır.`MarkerLine` sınıf. |
+| [MarkerLine](markerline/#constructor)() | `MarkerLine` sınıfının yeni bir örneğini başlatır. |
+| [MarkerLine](markerline/#constructor_1)(MarkerLine) | `MarkerLine` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/markerline/featurebasedconfiguration/) { get; set; } | Bir özelliği oluşturmadan önce bu sembolleştiriciyi yapılandırmak için kullanılan bir geri çağırma. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/markerline/featurebasedconfiguration/) { get; set; } | Bu sembolleyiciyi bir özelliği işleme almadan önce yapılandırmak için kullanılan bir geri çağırma. |
 | [Interval](../../aspose.gis.rendering.symbolizers/markerline/interval/) { get; set; } | Çizgi boyunca işaretçiler arasındaki aralığı belirtir. |
-| [Marker](../../aspose.gis.rendering.symbolizers/markerline/marker/) { get; set; } | Çizgi boyunca işaretleyici sembolleştiriciyi belirtir. |
-| [Offset](../../aspose.gis.rendering.symbolizers/markerline/offset/) { get; set; } | Orijinal satırdan ofseti belirtir. Pozitif mesafe için ofset giriş satırının sol tarafında olacaktır (hat yönüne göre). Negatif bir mesafe için sağ tarafta olacaktır. |
-| [OffsetAlongLine](../../aspose.gis.rendering.symbolizers/markerline/offsetalongline/) { get; set; } | İlk işaretçi için çizgi boyunca ötelemeyi belirtir. |
+| [Marker](../../aspose.gis.rendering.symbolizers/markerline/marker/) { get; set; } | Çizgi boyunca işaretçi sembolleyicisini belirtir. |
+| [Offset](../../aspose.gis.rendering.symbolizers/markerline/offset/) { get; set; } | Orijinal çizgiden ofseti belirtir. Pozitif mesafe için ofset, giriş çizgisinin sol tarafında (çizgi yönüne göre) olacaktır. Negatif mesafe için ise sağ tarafında olacaktır. |
+| [OffsetAlongLine](../../aspose.gis.rendering.symbolizers/markerline/offsetalongline/) { get; set; } | İlk işaretçi için çizgi boyunca ofseti belirtir. |
 | [RotateMarkers](../../aspose.gis.rendering.symbolizers/markerline/rotatemarkers/) { get; set; } | İşaretçilerin çizgi boyunca döndürülüp döndürülmeyeceğini belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

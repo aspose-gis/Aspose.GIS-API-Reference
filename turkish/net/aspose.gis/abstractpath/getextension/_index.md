@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetExtension
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. Bunun uzantısını döndürürAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bu AbstractPath'in uzantısını döndürür."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-Bunun uzantısını döndürür[`AbstractPath`](../) .
+Bu [`AbstractPath`](../) öğesinin uzantısını döndürür.
 
 ```csharp
 public string GetExtension()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bunun uzantısı[`AbstractPath`](../) ("." noktası dahil) veya boş bir dize, eğer[`AbstractPath`](../) uzantısı yok.
+Bu [`AbstractPath`](../) öğesinin uzantısı (nokta \".\" dahil) veya [`AbstractPath`](../) öğesinin uzantısı yoksa boş bir dize.
 
-### Örnekler
+## Örnekler
 
-için`ÖzetYol` ile[`Location`](../location/) eşittir`"/dizin/dosya.txt"` this özelliği döndürür`".txt"` .
+`AbstractPath` için [`Location`](../location/) `"/directory/file.txt"` olduğunda bu özellik `".txt"` döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

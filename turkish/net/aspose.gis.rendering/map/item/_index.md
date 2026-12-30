@@ -1,38 +1,38 @@
 ---
-title: Map.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: Map mülk. Katmanı belirtilen dizinde alır.
+title: "Map.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map özelliği. Belirtilen indeksteki katmanı alır."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering/map/item/
 ---
 ## Map indexer
 
-Katmanı belirtilen dizinde alır.
+Belirtilen indeksteki katmanı alır.
 
 ```csharp
 public MapLayer this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | Alınacak katmanın dizini. |
+| indeks | Alınacak katmanın indeksi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen dizindeki katman.
+Belirtilen indeksteki katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

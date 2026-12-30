@@ -1,38 +1,38 @@
 ---
-title: Class KmlPolygonStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlPolygonStyle sınıf. Bir Çokgen için çizim stilini belirtir  bir Çokgen ve bir kmlPolygon veya LineStringin ekstrüze edilmiş kısmı dahil.
+title: "Sınıf KmlPolygonStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlPolygonStyle sınıfı. Bir Çokgen için çizim stilini, Çokgeni ve kmlPolygon ya da LineString'in dışa çıkarılan kısmını içererek belirtir"
 type: docs
-weight: 560
+weight: 2200
 url: /tr/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ---
 ## KmlPolygonStyle class
 
-Bir Çokgen için çizim stilini belirtir, , bir Çokgen ve bir kml:Polygon veya LineString'in ekstrüze edilmiş kısmı dahil.
+Bir Çokgen için çizim stilini, Çokgeni ve bir kml:Polygon veya LineString'in dışarı uzatılmış kısmını da içerecek şekilde belirtir.
 
 ```csharp
 public class KmlPolygonStyle : KmlAbstractColorStyle
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [KmlPolygonStyle](kmlpolygonstyle/)() | Default_Constructor |
+| [KmlPolygonStyle](kmlpolygonstyle/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Grafik öğesinin rengini belirtir. Varsayılan değerWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Grafik öğesinin renk modunu belirtir. Varsayılan Değer: normal. |
-| [Fill](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/fill/) { get; set; } | Çokgenin doldurulup doldurulmayacağını belirtir. Varsayılan değer:`true`. |
-| [Outline](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/) { get; set; } | Çokgenin ana hattının çizilip çizilmeyeceğini belirtir. Varsayılan değer:`true`. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Grafik öğesinin rengini belirtir. Varsayılan değer Beyaz. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Grafik öğesinin renk modunu belirtir. Varsayılan değer: normal. |
+| [Fill](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/fill/) { get; set; } | Çokgenin doldurulup doldurulmayacağını belirtir. Varsayılan değer `true`dır. |
+| [Outline](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/) { get; set; } | Çokgenin kenarlığının çizilip çizilmeyeceğini belirtir. Varsayılan değer `true`dır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

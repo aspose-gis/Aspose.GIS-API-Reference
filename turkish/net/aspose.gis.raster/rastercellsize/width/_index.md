@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterCellSize mülk. Piksel genişliğini hesaplayın.
+title: "RasterCellSize.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterCellSize özelliği. Piksel genişliğini hesaplar"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.raster/rastercellsize/width/
 ---
 ## RasterCellSize.Width property
 
-Piksel genişliğini hesaplayın.
+Piksel genişliğini hesapla.
 
 ```csharp
 public double Width { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterCellSize](../)
-* ad alanı [Aspose.Gis.Raster](../../rastercellsize/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

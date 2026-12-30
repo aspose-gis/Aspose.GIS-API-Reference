@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Opacity
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterImageMarker mülk. Katmanın opaklığı. Varsayılan değer 1.0dır.
+title: "RasterImageMarker.Opacity"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterImageMarker özelliği. Katmanın opaklığı. Varsayılan değer 1.0."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
@@ -14,16 +14,16 @@ Katmanın opaklığı. Varsayılan değer 1.0'dır.
 public double Opacity { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | ArgumentOutOfRangeException | Argüman 0'dan küçük veya 1'den büyük. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterImageMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

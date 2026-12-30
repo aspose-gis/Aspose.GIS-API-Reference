@@ -1,31 +1,31 @@
 ---
-title: Enum AltitudeModes
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.AltitudeModes Sıralama. KML geometrileri için Yükseklik modu.
+title: "Enum AltitudeModes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.AltitudeModes enum. KML geometrileri için yükseklik modu"
 type: docs
-weight: 390
+weight: 2030
 url: /tr/net/aspose.gis.formats.kml/altitudemodes/
 ---
 ## AltitudeModes enumeration
 
-KML geometrileri için Yükseklik modu.
+KML geometrileri için irtifa modu.
 
 ```csharp
 public enum AltitudeModes
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | None | `0` | Yükseklik modu olmadan. |
-| RelativeToGround | `1` | Rakımı yerden metre cinsinden bir değer olarak yorumlar. |
-| ClampToGround | `2` | Bir kamera için, bu ayar aynı zamanda kamerayı zemine göreli olarak yerleştirir, çünkü kamerayı tam olarak arazi yüksekliğine getirmek gözün araziyi keseceği anlamına gelir (ve görüş engellenir). |
-| Absolute | `3` | Rakımı deniz seviyesinden metre cinsinden bir değer olarak yorumlar. |
+| RelativeToGround | `1` | Yüksekliği, yerin üzerindeki metre cinsinden bir değer olarak yorumlar. |
+| ClampToGround | `2` | Bir kamera için, bu ayar ayrıca kamerayı relativeToGround konumuna yerleştirir, çünkü kamerayı tam olarak arazi yüksekliğine koymak, gözün araziyle kesişeceği (ve görüntünün engelleneceği) anlamına gelir. |
+| Absolute | `3` | Yüksekliği, deniz seviyesinin üzerindeki metre cinsinden bir değer olarak yorumlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
+* assembly [Aspose.GIS](../../)
 
 

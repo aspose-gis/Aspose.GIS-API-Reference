@@ -1,7 +1,7 @@
 ---
-title: FileGdbDriver.CreateDataset
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbDriver yöntem. Bir veri kümesi oluşturur.
+title: "FileGdbDriver.CreateDataset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbDriver yöntemi. Bir veri kümesi oluşturur"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.filegdb/filegdbdriver/createdataset/
@@ -14,33 +14,33 @@ Bir veri kümesi oluşturur.
 public Dataset CreateDataset(string path, FileGdbOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Veri kümesinin yolu. |
-| options | FileGdbOptions | Sürücüye özel seçenekler. |
+| yol | String | Veri kümesinin yolu. |
+| seçenekler | FileGdbOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../../aspose.gis/dataset/).
+Bir [`Dataset`](../../../aspose.gis/dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -52,34 +52,34 @@ Bir veri kümesi oluşturur.
 public override Dataset CreateDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Veri kümesinin yolu. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Veri kümesinin yolu. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../../aspose.gis/dataset/).
+Bir [`Dataset`](../../../aspose.gis/dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -91,33 +91,33 @@ Bir veri kümesi oluşturur.
 public Dataset CreateDataset(AbstractPath path, FileGdbOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Veri kümesinin yolu. |
-| options | FileGdbOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Veri kümesinin yolu. |
+| seçenekler | FileGdbOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../../aspose.gis/dataset/).
+Bir [`Dataset`](../../../aspose.gis/dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Sürücü veri kümelerini açamaz (bkz.[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Veri kümesi zaten var. |
+| NotSupportedException | Sürücü veri kümelerini açamaz (bkz. [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Veri kümesi zaten mevcut. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

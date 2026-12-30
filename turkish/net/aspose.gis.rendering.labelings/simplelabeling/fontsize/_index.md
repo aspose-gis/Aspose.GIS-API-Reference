@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontSize
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Metnin boyutu.
+title: "SimpleLabeling.FontSize"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Metnin boyutu"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
@@ -14,17 +14,17 @@ Metnin boyutu.
 public Measurement FontSize { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | ArgumentException | Değer pozitif değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

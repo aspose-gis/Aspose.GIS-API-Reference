@@ -1,38 +1,38 @@
 ---
-title: Class LabelingRule
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.LabelingRule sınıf. için kullanıcı tanımlı bir kuralRuleBasedLabeling .
+title: "Sınıf LabelingRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.LabelingRule sınıfı. RuleBasedLabeling için kullanıcı tanımlı bir kural"
 type: docs
-weight: 1630
+weight: 4080
 url: /tr/net/aspose.gis.rendering.labelings/labelingrule/
 ---
 ## LabelingRule class
 
-için kullanıcı tanımlı bir kural[`RuleBasedLabeling`](../rulebasedlabeling/) .
+[`RuleBasedLabeling`](../rulebasedlabeling/) için kullanıcı tanımlı bir kural.
 
 ```csharp
 public class LabelingRule
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Filter](../../aspose.gis.rendering.labelings/labelingrule/filter/) { get; } | "Filtre kuralı"nın özelliğe etiketleme uygulayıp uygulamayacağını belirler. Dönerse`true` etiketleme kullanılır; aksi halde özellik atlanır. |
+| [Filter](../../aspose.gis.rendering.labelings/labelingrule/filter/) { get; } | Belirler "filter-rule" özelliğe etiket uygulayıp uygulamayacağını. `true` dönerse etiketleme kullanılır; aksi takdirde özellik atlanır. |
 | [IsElseRule](../../aspose.gis.rendering.labelings/labelingrule/iselserule/) { get; } | Bu kuralın "else-rule" olup olmadığını gösteren bir değer alır. |
 | [IsFilterRule](../../aspose.gis.rendering.labelings/labelingrule/isfilterrule/) { get; } | Bu kuralın "filter-rule" olup olmadığını gösteren bir değer alır. |
 | [Labeling](../../aspose.gis.rendering.labelings/labelingrule/labeling/) { get; } | Özelliğe uygulanacak etiketleme. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [CreateElseRule](../../aspose.gis.rendering.labelings/labelingrule/createelserule/)(Labeling) | Herhangi bir filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni kural oluşturur. |
-| static [CreateFilterRule](../../aspose.gis.rendering.labelings/labelingrule/createfilterrule/)(Func&lt;Feature, bool&gt;, Labeling) | Filtreyi her geçtiğinde özelliğe bir etiketleme uygulayan yeni kural oluşturur. |
+| static [CreateElseRule](../../aspose.gis.rendering.labelings/labelingrule/createelserule/)(Labeling) | Filtre kuralıyla eşleşmediğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur. |
+| static [CreateFilterRule](../../aspose.gis.rendering.labelings/labelingrule/createfilterrule/)(Func&lt;Feature, bool&gt;, Labeling) | Filtreyi geçtiğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

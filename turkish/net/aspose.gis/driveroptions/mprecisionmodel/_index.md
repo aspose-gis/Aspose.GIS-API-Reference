@@ -1,24 +1,24 @@
 ---
-title: DriverOptions.MPrecisionModel
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. birPrecisionModel geometriler eklendiğinde M koordinatına uygulanacakVectorLayer veya sayfadan okunduklarındaVectorLayer . Varsayılan değerExact .
+title: "DriverOptions.MPrecisionModel"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Geometriler VectorLayer'a eklendiğinde veya VectorLayer'dan okunduğunda M koordinatına uygulanacak bir PrecisionModel. Varsayılan değer Exact."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/driveroptions/mprecisionmodel/
 ---
 ## DriverOptions.MPrecisionModel property
 
-bir[`PrecisionModel`](../../precisionmodel/) geometriler eklendiğinde M koordinatına uygulanacak[`VectorLayer`](../../vectorlayer/) veya sayfadan okunduklarında[`VectorLayer`](../../vectorlayer/) . Varsayılan değer:[`Exact`](../../precisionmodel/exact/) .
+M koordinatına, geometriler [`VectorLayer`](../../vectorlayer/) eklendiğinde veya [`VectorLayer`](../../vectorlayer/) dan okunduğunda uygulanacak bir [`PrecisionModel`](../../precisionmodel/). Varsayılan değer [`Exact`](../../precisionmodel/exact/).
 
 ```csharp
 public PrecisionModel MPrecisionModel { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

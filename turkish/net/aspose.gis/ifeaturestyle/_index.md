@@ -1,9 +1,9 @@
 ---
-title: Interface IFeatureStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.IFeatureStyle arayüz. Özellik stilleri hiyerarşisinin arayüz kök sınıfı.
+title: "Arayüz IFeatureStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.IFeatureStyle arayüzü. Özellik stilleri hiyerarşisinin kök sınıfı arayüzü."
 type: docs
-weight: 1260
+weight: 3040
 url: /tr/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
@@ -14,9 +14,9 @@ url: /tr/net/aspose.gis/ifeaturestyle/
 public interface IFeatureStyle
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

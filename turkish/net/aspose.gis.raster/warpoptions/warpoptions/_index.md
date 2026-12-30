@@ -1,23 +1,23 @@
 ---
-title: WarpOptions.WarpOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: WarpOptions inşaatçı. Default_Constructor
+title: "WarpOptions.WarpOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WarpOptions yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.raster/warpoptions/warpoptions/
 ---
 ## WarpOptions constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public WarpOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [WarpOptions](../)
-* ad alanı [Aspose.Gis.Raster](../../warpoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

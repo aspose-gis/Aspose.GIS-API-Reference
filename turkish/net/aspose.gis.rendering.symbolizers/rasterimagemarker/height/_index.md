@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Height
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterImageMarker mülk. İşaretçinin yüksekliğini belirtir.
+title: "RasterImageMarker.Height"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterImageMarker özelliği. İşaretçinin yüksekliğini belirtir."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
@@ -14,17 +14,17 @@ url: /tr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
 public Measurement Height { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Değer sıfırdan küçük. |
+| ArgumentOutOfRangeException | Değer sıfırdan küçüktür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

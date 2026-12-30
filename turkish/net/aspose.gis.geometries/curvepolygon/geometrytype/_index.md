@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon mülk. Geometrinin türünü alır.
+title: "CurvePolygon.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon özelliği. Geometrinin tipini alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/curvepolygon/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

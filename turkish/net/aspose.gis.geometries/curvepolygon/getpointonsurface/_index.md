@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon yöntem. Bu eğri çokgen üzerinde olması garanti olan bir nokta bulur.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon yöntemi. Bu eğimli çokgen üzerinde kesin olarak bulunacak bir nokta bulur"
 type: docs
 weight: 150
 url: /tr/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-Bu eğri çokgen üzerinde olması garanti olan bir nokta bulur.
+Bu eğimli çokgenin üzerinde olması garantilen bir noktayı bulur.
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu eğri çokgen üzerinde bir nokta. Bu eğri çokgenin içi yoksa boş bir nokta.
+Bu eğimli çokgen üzerindeki bir nokta. Bu eğimli çokgenin içi yoksa boş bir nokta.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | kavisli çokgen, işlemi tamamlayamayacak şekilde geçersizdir. |
+| InvalidOperationException | Eğimli çokgen, işlemin tamamlanamamasına neden olacak şekilde geçersizdir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

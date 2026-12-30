@@ -1,29 +1,29 @@
 ---
-title: Class Renderer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Renderer sınıf. İşleyiciler için bir temel sınıf.
+title: "Sınıf Renderer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Renderer sınıfı. Renderlayıcılar için temel bir sınıf."
 type: docs
-weight: 1770
+weight: 4220
 url: /tr/net/aspose.gis.rendering/renderer/
 ---
 ## Renderer class
 
-İşleyiciler için bir temel sınıf.
+Renderlayıcılar için temel bir sınıf.
 
 ```csharp
 public abstract class Renderer
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Haritayı oluşturur. |
-| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Haritayı oluşturur. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Haritayı render eder. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Haritayı render eder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

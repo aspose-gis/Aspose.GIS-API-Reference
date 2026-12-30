@@ -1,41 +1,41 @@
 ---
-title: Class TopoJsonTransform
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.TopoJson.TopoJsonTransform sınıf. Bir TopoJSON dosyası yazarken koordinatları ölçmek için kullanılabilen bir dönüştürme nesnesi.
+title: "TopoJsonTransform sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.TopoJson.TopoJsonTransform sınıfı. TopoJSON dosyası yazarken koordinatları nicelleştirmek için kullanılabilecek bir dönüşüm nesnesi."
 type: docs
-weight: 720
+weight: 2380
 url: /tr/net/aspose.gis.formats.topojson/topojsontransform/
 ---
 ## TopoJsonTransform class
 
-Bir TopoJSON dosyası yazarken koordinatları ölçmek için kullanılabilen bir dönüştürme nesnesi.
+TopoJSON dosyası yazarken koordinatları nicelleştirmek için kullanılabilecek bir dönüşüm nesnesi.
 
 ```csharp
 public class TopoJsonTransform
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Yeni örneğini oluştur`TopoJsonTransform` . |
+| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | `TopoJsonTransform` yeni bir örnek oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | X koordinatına uygulamak için ölçeklendirin. |
-| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | X koordinatına uygulamak için çevir. |
-| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Y koordinatına uygulamak için ölçeklendirin. |
-| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Y koordinatına uygulamak için çevir. |
+| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | X koordinatına uygulanacak ölçek. |
+| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | X koordinatına uygulanacak çeviri. |
+| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Y koordinatına uygulanacak ölçek. |
+| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Y koordinatına uygulanacak çeviri. |
 
-### Notlar
+## Açıklamalar
 
 Dönüştürme nesnesi hakkında daha fazla ayrıntı için TopoJSON spesifikasyonuna bakın.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
+* assembly [Aspose.GIS](../../)
 
 

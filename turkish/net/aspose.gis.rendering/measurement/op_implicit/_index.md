@@ -1,31 +1,31 @@
 ---
-title: Measurement.op_Implicit
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm uzunluğu piksel cinsinden temsil eder.
+title: "Measurement.op_Implicit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Uzunluğu piksel cinsinden temsil eden yeni bir Measurement örneği döndürür."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.rendering/measurement/op_implicit/
 ---
 ## Measurement Implicit operator
 
-Yeni bir örneğini döndürür`Ölçüm` uzunluğu piksel cinsinden temsil eder.
+`Measurement`'in piksel cinsinden uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static implicit operator Measurement(double pixels)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pixels | Double | Piksel sayısı. |
+| piksel | Double | Piksel sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

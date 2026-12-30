@@ -1,37 +1,37 @@
 ---
-title: SpatialReferenceSystem.TryCreateTransformationTo
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Bundan dönüşüm oluştururMekansal Referans Sistemi başka birMekansal Referans Sistemi .
+title: "SpatialReferenceSystem.TryCreateTransformationTo"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Bu SpatialReferenceSystem'ten başka bir SpatialReferenceSystem'e dönüşüm oluşturur"
 type: docs
 weight: 230
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/
 ---
 ## SpatialReferenceSystem.TryCreateTransformationTo method
 
-Bundan dönüşüm oluşturur`Mekansal Referans Sistemi` başka bir`Mekansal Referans Sistemi` .
+Bu `SpatialReferenceSystem`'den başka bir `SpatialReferenceSystem`'e dönüşüm oluşturur.
 
 ```csharp
 public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs, 
     out SpatialReferenceSystemTransformation value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Bir diğer`Mekansal Referans Sistemi`. |
-| value | SpatialReferenceSystemTransformation& | Bu yöntem geri döndüğünde`true` , bir dönüşüm içerir; Aksi takdirde, içerir`null` . |
+| targetSrs | SpatialReferenceSystem | Başka bir `SpatialReferenceSystem`. |
+| değer | SpatialReferenceSystemTransformation& | Bu yöntem `true` döndürdüğünde bir dönüşüm içerir; aksi takdirde `null` içerir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bundan dönüşüm`Mekansal Referans Sistemi` başka bir`Mekansal Referans Sistemi`.
+Bu `SpatialReferenceSystem`'den başka bir `SpatialReferenceSystem`'e dönüşüm.
 
-`true` dönüşüm başarıyla oluşturulduysa;`false` aksi takdirde.
+`true` dönüşüm başarıyla oluşturulduysa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [CreateTransformationTo](../createtransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: IdentifiableObject yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "IdentifiableObject.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IdentifiableObject yöntemi. Geçerli nesneyi temsil eden bir dize döndürür."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [IdentifiableObject](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

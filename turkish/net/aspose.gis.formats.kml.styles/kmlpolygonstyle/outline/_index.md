@@ -1,23 +1,23 @@
 ---
-title: KmlPolygonStyle.Outline
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlPolygonStyle mülk. Çokgenin ana hattının çizilip çizilmeyeceğini belirtir. Varsayılan değertrue.
+title: "KmlPolygonStyle.Outline"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlPolygonStyle özelliği. Çokgenin kenarlığını çizip çizmeyeceğini belirtir. Varsayılan değer true"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/
 ---
 ## KmlPolygonStyle.Outline property
 
-Çokgenin ana hattının çizilip çizilmeyeceğini belirtir. Varsayılan değer:`true`.
+Çokgenin kenarlığının çizilip çizilmeyeceğini belirtir. Varsayılan değer `true`dır.
 
 ```csharp
 public bool Outline { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlPolygonStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

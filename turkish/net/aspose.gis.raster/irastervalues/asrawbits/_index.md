@@ -1,27 +1,27 @@
 ---
-title: IRasterValues.AsRawBits
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterValues yöntem. Tüm bant değerlerinin ham bitlerini alın.
+title: "IRasterValues.AsRawBits"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterValues yöntemi. Tüm band değerlerinin ham bitlerini alır"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.raster/irastervalues/asrawbits/
 ---
 ## IRasterValues.AsRawBits method
 
-Tüm bant değerlerinin ham bitlerini alın.
+Tüm bant değerlerinin ham bitlerini al.
 
 ```csharp
 public BitArray AsRawBits()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Ham parçalar.
+Ham bitler.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterValues](../)
-* ad alanı [Aspose.Gis.Raster](../../irastervalues/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Drivers.Gpx
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. GPX biçimi için bir sürücü.
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. GPX formatı için bir sürücü"
 type: docs
-weight: 90
+weight: 110
 url: /tr/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
 
-GPX biçimi için bir sürücü.
+GPX formatı için bir sürücü.
 
 ```csharp
 public static GpxDriver Gpx { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

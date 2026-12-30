@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Max
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterStatistics mülk. Sayılan hücrelerin veya piksel değerlerinin maksimum değeri.
+title: "RasterStatistics.Max"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterStatistics özelliği. Sayılan hücre veya piksel değerlerinin maksimum değeri"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.raster/rasterstatistics/max/
@@ -14,10 +14,10 @@ Sayılan hücrelerin veya piksel değerlerinin maksimum değeri.
 public double? Max { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterStatistics](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterstatistics/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Shapefile
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Shapefile ad alanı Shapefile format. ile çalışmak için sınıflar sağlar
+title: "Aspose.Gis.Formats.Shapefile"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Shapefile ad alanı, Shapefile formatı ile çalışmak için sınıflar sağlar"
 type: docs
-weight: 180
+weight: 420
 url: /tr/net/aspose.gis.formats.shapefile/
 ---
-`Aspose.Gis.Formats.Shapefile` ad alanı, Shapefile format. ile çalışmak için sınıflar sağlar
+`Aspose.Gis.Formats.Shapefile` ad alanı, Shapefile formatı ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
 | [ShapefileDriver](./shapefiledriver/) | Shapefile formatı için bir sürücü. |
-| [ShapefileOptions](./shapefileoptions/) | Shapefile formatı için sürücüye özgü seçenekler. Şu anda, sürücü hiçbir özelleştirilebilir seçenek sunmuyor. |
+| [ShapefileOptions](./shapefileoptions/) | Shapefile formatı için sürücüye özgü seçenekler. Şu anda, sürücü özelleştirilebilir seçenekler sunmamaktadır. |
 
 

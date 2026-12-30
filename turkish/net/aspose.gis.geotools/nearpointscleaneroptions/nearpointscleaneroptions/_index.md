@@ -1,43 +1,43 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: NearPointsCleanerOptions inşaatçı. Varsayılan olarak başlangıç alanlarıyla bir örnek oluşturun.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "NearPointsCleanerOptions yapıcı. Varsayılan olarak başlangıç alanlarıyla bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-Varsayılan olarak başlangıç alanlarıyla bir örnek oluşturun.
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ```csharp
 public NearPointsCleanerOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [NearPointsCleanerOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-Örneğin kopyasını oluştur[`NearPointsCleanerOptions`](../) .
+Örneğin bir kopyasını oluştur [`NearPointsCleanerOptions`](../).
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | Kaynak nesne. |
+| kaynak | NearPointsCleanerOptions | Kaynak nesnesi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [NearPointsCleanerOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

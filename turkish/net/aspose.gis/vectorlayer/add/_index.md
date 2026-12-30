@@ -1,65 +1,65 @@
 ---
-title: VectorLayer.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. tarafından destekleniyorsa katmana yeni bir özellik ekler.VectorLayer SDriver .
+title: "VectorLayer.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. VectorLayers Driver destekliyorsa katmana yeni bir özellik ekler."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-tarafından destekleniyorsa, katmana yeni bir özellik ekler.[`VectorLayer`](../) S[`Driver`](../driver/) .
+Katmana yeni bir özellik ekler, eğer [`VectorLayer`](../)'ın [`Driver`](../driver/) tarafından destekleniyorsa.
 
 ```csharp
-public void Add(Feature feature)
+public virtual void Add(Feature feature)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | feature | Feature | Eklenecek özellik. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman salt okunur ise atılır. |
+| InvalidOperationException | Katman yalnızca okunabilir olduğunda fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-tarafından destekleniyorsa, katmana belirtilen stille yeni bir özellik ekler.[`VectorLayer`](../) S[`Driver`](../driver/) .
+Belirtilen stil ile yeni bir özelliği katmana ekler, eğer [`VectorLayer`](../)'ın [`Driver`](../driver/) tarafından destekleniyorsa.
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | feature | Feature | Eklenecek özellik. |
-| style | IFeatureStyle | Özellik stili. Kullanmak`null` eksik stili belirtmek için. |
+| style | IFeatureStyle | Özellik stili. Eksik stil için `null` kullanın. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman stilleri desteklemiyorsa veya katman salt okunursa atılır. |
-| InvalidOperationException | düzenlenebilir katmanlar stilleri desteklemiyorsa atılır. |
-| ArgumentException | stil, sürücü tipiyle eşleşmiyorsa atılır. |
+| InvalidOperationException | Katman stilleri desteklemiyorsa veya katman yalnızca okunabilir ise fırlatılır. |
+| InvalidOperationException | Düzenlenebilir katman stilleri desteklemiyorsa fırlatılır. |
+| ArgumentException | Stil sürücü türüyle eşleşmiyorsa fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../feature/)
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

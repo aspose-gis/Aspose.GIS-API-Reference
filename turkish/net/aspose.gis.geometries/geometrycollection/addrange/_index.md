@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.AddRange
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Belirtilen geometrileri koleksiyona ekler.
+title: "GeometryCollection.AddRange"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Belirtilen geometrileri koleksiyona ekler"
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.geometries/geometrycollection/addrange/
@@ -14,22 +14,22 @@ Belirtilen geometrileri koleksiyona ekler.
 public void AddRange(IEnumerable<IGeometry> geometries)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometries | IEnumerable`1 | Eklenecek geometriler. |
+| geometriler | IEnumerable`1 | Eklenecek geometriler. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | Koleksiyon, bu türden geometrileri kabul etmez. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Koleksiyon bu türdeki geometrileri kabul etmiyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

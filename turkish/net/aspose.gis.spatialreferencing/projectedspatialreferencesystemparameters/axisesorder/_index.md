@@ -1,30 +1,30 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters mülk. Eksen sırası. varsayılanlarXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters özelliği. Eksenlerin sırası. Varsayılan XY."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Eksen sırası. varsayılanlarXY .
+Eksenlerin sırası. Varsayılan olarak XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Argüman geçerli bir enum üyesi olmadığında ayarlayıcıya atılır. |
+| ArgumentException | Argüman geçerli bir enum üyesi değilse ayarlayıcıda fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

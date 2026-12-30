@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Projection
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystem mülk. Uygulanan ProjeksiyonBase bu SRS. yi almak için
+title: "ProjectedSpatialReferenceSystem.Projection"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystem özelliği. Bu SRS'yi elde etmek için Base'e uygulanan Projection."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-Uygulanan Projeksiyon[`Base`](../base/) bu SRS. 'yi almak için
+Bu SRS'yi elde etmek için [`Base`](../base/) üzerine uygulanan Projection.
 
 ```csharp
 public abstract Projection Projection { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Projection](../../projection/)
 * class [ProjectedSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

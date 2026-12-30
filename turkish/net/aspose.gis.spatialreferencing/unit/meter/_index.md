@@ -1,23 +1,23 @@
 ---
-title: Unit.Meter
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit mülk. Metreleri temsil eden Birimi alın.
+title: "Unit.Meter"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit özelliği. Metreleri temsil eden Unit'i al"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/unit/meter/
 ---
 ## Unit.Meter property
 
-Metreleri temsil eden Birimi alın.
+Metreleri temsil eden Birimi al.
 
 ```csharp
 public static Unit Meter { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

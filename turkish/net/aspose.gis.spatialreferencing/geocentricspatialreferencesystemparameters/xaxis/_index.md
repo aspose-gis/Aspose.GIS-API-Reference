@@ -1,30 +1,30 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.XAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystemParameters mülk. X boyutunu tanımlayan yer merkezli SRS ekseni başlangıç meridyeni gösteren eksen.
+title: "GeocentricSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystemParameters özelliği. Baş meridyene işaret eden X boyut eksenini tanımlayan coğrafi merkezli SRS ekseni."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/xaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.XAxis property
 
-'X' boyutunu tanımlayan yer merkezli SRS ekseni (başlangıç meridyeni gösteren eksen).
+Geocentrik SRS'nin 'X' boyutunu tanımlayan eksen (baş meridyene işaret eden eksen).
 
 ```csharp
 public Axis XAxis { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | eksen yönü değilOther . |
+| ArgumentException | Eksen yönü Other değildir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Dx
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters mülk. Metre cinsinden Dx.
+title: "BursaWolfParameters.Dx"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters özelliği. Dx metre cinsinden"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/dx/
 ---
 ## BursaWolfParameters.Dx property
 
-Metre cinsinden Dx.
+Dx metre cinsinden.
 
 ```csharp
 public double Dx { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: PrecisionModel.op_Equality
-second_title: Aspose.GIS for .NET API Referansı
-description: PrecisionModel yöntem. . operatörünü uygular
+title: "PrecisionModel.op_Equality"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PrecisionModel yöntemi. Operatörü uygular."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/precisionmodel/op_equality/
 ---
 ## PrecisionModel Equality operator
 
-==. operatörünü uygular
+== operatörünü uygular.
 
 ```csharp
 public static bool operator ==(PrecisionModel a, PrecisionModel b)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | a | PrecisionModel | A örneği. |
 | b | PrecisionModel | B örneği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Operatörün sonucu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../)
-* ad alanı [Aspose.Gis](../../precisionmodel/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

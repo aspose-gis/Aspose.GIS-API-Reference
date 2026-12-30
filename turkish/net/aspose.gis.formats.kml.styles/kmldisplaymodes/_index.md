@@ -1,29 +1,29 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes Sıralama. Öğenin görüntülenip görüntülenmediğini kontrol eder.
+title: "Enum KmlDisplayModes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum. Öğenin görüntülenip görüntülenmeyeceğini kontrol eder"
 type: docs
-weight: 460
+weight: 2100
 url: /tr/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
 
-Öğenin görüntülenip görüntülenmediğini kontrol eder.
+Öğenin görüntülenip görüntülenmeyeceğini kontrol eder.
 
 ```csharp
 public enum KmlDisplayModes
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| Show | `0` | Öğenin gösterilmesini belirtir (kml belirtiminde 'varsayılan' olarak bilinir). |
-| Hide | `1` | Öğenin gizleneceğini belirtir. |
+| Show | `0` | Öğenin gösterilmesini belirtir (kml spesifikasyonunda 'default' olarak bilinir). |
+| Hide | `1` | Öğenin gizlenmesini belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

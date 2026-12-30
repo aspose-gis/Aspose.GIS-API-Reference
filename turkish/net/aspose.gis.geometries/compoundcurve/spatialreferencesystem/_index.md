@@ -1,24 +1,24 @@
 ---
-title: CompoundCurve.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve mülk. Bu örneğin SpatialReferenceSystemını alır. Bu özellik şu şekilde olabilirnull  SpatialReferenceSystem ayarlanmamışsa. Yeni SpatialReferenceSystem atandığında herhangi bir koordinat dönüşümü gerçekleştirilmez sadece referans değişir.
+title: "CompoundCurve.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve özelliği. Bu örneğin SpatialReferenceSystem'ini alır. SpatialReferenceSystem ayarlanmamışsa bu özellik null olabilir. Yeni bir SpatialReferenceSystem atandığında herhangi bir koordinat dönüşümü yapılmaz, sadece referans değişir."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.geometries/compoundcurve/spatialreferencesystem/
 ---
 ## CompoundCurve.SpatialReferenceSystem property
 
-Bu örneğin SpatialReferenceSystem'ını alır. Bu özellik şu şekilde olabilir:`null` , SpatialReferenceSystem ayarlanmamışsa. Yeni SpatialReferenceSystem atandığında herhangi bir koordinat dönüşümü gerçekleştirilmez, sadece referans değişir.
+Bu örneğin SpatialReferenceSystem'ini alır. Bu özellik `null` olabilir, eğer SpatialReferenceSystem ayarlanmamışsa. Yeni bir SpatialReferenceSystem atamak herhangi bir koordinat dönüşümü yapmaz, sadece referans değişir.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

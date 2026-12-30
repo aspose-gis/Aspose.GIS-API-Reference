@@ -1,32 +1,32 @@
 ---
-title: Measurement.op_Division
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Ölçümü faktöre bölün.
+title: "Measurement.op_Division"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Ölçümü faktörle böl."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis.rendering/measurement/op_division/
 ---
 ## Measurement Division operator
 
-Ölçümü faktöre bölün.
+Ölçümü faktörle böl.
 
 ```csharp
 public static Measurement operator /(Measurement measurement, double factor)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| measurement | Measurement | Çarpmak için ölçüm. |
+| measurement | Measurement | Çarpılacak ölçüm. |
 | factor | Double | Bölünecek faktör. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ile bir ölçüm[`Value`](../value/) faktöre bölünür.
+Faktörle bölünmüş [`Value`](../value/) içeren bir ölçüm.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

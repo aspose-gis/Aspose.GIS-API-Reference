@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Icon
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlFeatureStyle mülk. Nokta Yer İşaretleri için simgelerin nasıl çizildiğini belirtir. Kullanımnull eksik bir stili belirtmek için. Varsayılan Değernull .
+title: "KmlFeatureStyle.Icon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlFeatureStyle özelliği. Nokta Yer İşaretleri için simgelerin nasıl çizildiğini belirtir. Eksik bir stil göstermek için null kullanın. Varsayılan değer null'dur."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/
 ---
 ## KmlFeatureStyle.Icon property
 
-Nokta Yer İşaretleri için simgelerin nasıl çizildiğini belirtir. Kullanım`null` eksik bir stili belirtmek için. Varsayılan Değer:`null` .
+Nokta Yer işaretleri için simgelerin nasıl çizildiğini belirtir. Eksik bir stil göstermek için `null` kullanın. Varsayılan değer `null`dır.
 
 ```csharp
 public KmlIconStyle Icon { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlIconStyle](../../kmliconstyle/)
 * class [KmlFeatureStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

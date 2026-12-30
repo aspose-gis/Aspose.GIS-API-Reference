@@ -1,23 +1,23 @@
 ---
-title: MultiPolygon.MultiPolygon
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiPolygon inşaatçı. Yeni bir örneğini başlatır.MultiPolygon sınıf.
+title: "MultiPolygon.MultiPolygon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiPolygon yapıcı. MultiPolygon sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/multipolygon/multipolygon/
 ---
 ## MultiPolygon constructor
 
-Yeni bir örneğini başlatır.[`MultiPolygon`](../) sınıf.
+[`MultiPolygon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public MultiPolygon()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MultiPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../multipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

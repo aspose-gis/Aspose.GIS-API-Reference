@@ -1,23 +1,23 @@
 ---
-title: Dataset.Dispose
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset yöntem. tarafından kullanılan kaynakları serbest bırakır.Dataset .
+title: "Dataset.Dispose"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset yöntemi. Dataset tarafından kullanılan kaynakları serbest bırakır"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/dataset/dispose/
 ---
 ## Dataset.Dispose method
 
-tarafından kullanılan kaynakları serbest bırakır.[`Dataset`](../) .
+[`Dataset`](../) tarafından kullanılan kaynakları serbest bırakır
 
 ```csharp
 public void Dispose()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

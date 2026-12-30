@@ -1,31 +1,31 @@
 ---
-title: RuleBasedSymbolizer.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedSymbolizer yöntem. Yeni eklerRule .
+title: "RuleBasedSymbolizer.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedSymbolizer yöntemi. Yeni Rule ekler."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, VectorSymbolizer) {#add_1}
 
-Yeni ekler[`Rule`](../../rule/) .
+Yeni [`Rule`](../../rule/) ekler.
 
 ```csharp
 public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filter | Func`2 | Bir özelliğe sembolleştiricinin ne zaman uygulanması gerektiğini belirler. |
-| symbolizer | VectorSymbolizer | Ne zaman bir özelliğe uygulanacak sembolleştirici*filter* doğru döndürür. |
+| filtre | Func`2 | Sembolizatörün bir özelliğe ne zaman uygulanacağını belirler. |
+| symbolizer | VectorSymbolizer | *filter* true döndüğünde bir özelliğe uygulanacak sembolizatör. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,21 +37,21 @@ Bir kural ekler.
 public void Add(Rule rule)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rule | Rule | Eklenecek kural. |
+| kural | Rule | Eklenecek kural. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

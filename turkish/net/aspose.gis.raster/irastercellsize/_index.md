@@ -1,33 +1,33 @@
 ---
-title: Interface IRasterCellSize
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.IRasterCellSize arayüz. Bir haritadaki raster hücrenin boyutunu ölçeğini ve dönüşünü tanımlar.
+title: "Arayüz IRasterCellSize"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.IRasterCellSize arayüzü. Haritada bir raster hücresinin boyut ölçeğini ve dönüşünü tanımlar"
 type: docs
-weight: 1340
+weight: 3780
 url: /tr/net/aspose.gis.raster/irastercellsize/
 ---
 ## IRasterCellSize interface
 
-Bir haritadaki raster hücrenin boyutunu, ölçeğini ve dönüşünü tanımlar.
+Haritadaki bir raster hücresinin boyutunu, ölçeğini ve dönüşünü tanımlar.
 
 ```csharp
 public interface IRasterCellSize
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Her zaman pozitif olan hücre veya piksel yüksekliğini alır. |
-| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Hücrenin x bileşenini veya piksel genişliğini (x ölçeği) alır. |
-| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Hücrenin y bileşenini veya piksel yüksekliğini (y ölçeği) alır, genellikle negatiftir. |
-| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Hücrenin x bileşenini veya piksel yüksekliğini (x çarpıklığı) alır. |
-| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Hücrenin y bileşenini veya piksel genişliğini (y-eğriliği) alır. |
-| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Her zaman pozitif olan hücre veya piksel genişliğini alır. |
+| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Hücre veya piksel yüksekliğini alır, her zaman pozitif. |
+| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Hücre veya piksel genişliğinin x bileşenini (x-ölçeği) alır. |
+| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Hücre veya piksel yüksekliğinin y bileşenini (y-ölçeği) alır, genellikle negatif. |
+| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Hücre veya piksel yüksekliğinin x bileşenini (x-eğimi) alır. |
+| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Hücre veya piksel genişliğinin y bileşenini (y-eğimi) alır. |
+| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Hücre veya piksel genişliğini alır, her zaman pozitif. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

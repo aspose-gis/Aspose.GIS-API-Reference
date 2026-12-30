@@ -1,38 +1,38 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters yöntem. Belirtilen ada sahip projeksiyon parametresini alır.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters yöntemi. Belirtilen adla projeksiyon parametresini alır"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-Belirtilen ada sahip projeksiyon parametresini alır.
+Belirtilen isimdeki projeksiyon parametresini alır.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | parameterName | String | Parametrenin adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Projeksiyon parametre değeri.
+Projeksiyon parametresi değeri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Parametre adı boş. |
-| InvalidOperationException | Bu ada sahip parametre ayarlanmadı. |
+| ArgumentNullException | Parametre adı null. |
+| InvalidOperationException | Bu isimdeki parametre ayarlanmamış. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

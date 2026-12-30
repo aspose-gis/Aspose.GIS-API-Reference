@@ -1,27 +1,27 @@
 ---
-title: TopoJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS for .NET API Referansı
-description: TopoJsonOptions mülk. İç içe özniteliklerin bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan değer _.
+title: "TopoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "TopoJsonOptions özelliği. İç içe öznitelik bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan değer _"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.topojson/topojsonoptions/nestedpropertiesseparator/
 ---
 ## TopoJsonOptions.NestedPropertiesSeparator property
 
-İç içe özniteliklerin bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan değer "_".
+İç içe özellik bileşenlerini ayırmak için kullanılan bir dizeyi alır veya ayarlar. Varsayılan "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu okuma seçeneğidir - yazmayı etkilemez.
+Bu bir okuma seçeneğidir - yazmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TopoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

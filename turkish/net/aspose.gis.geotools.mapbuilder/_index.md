@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.GeoTools.MapBuilder
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools ad alanı coğrafi araçları temsil eden sınıflar içerir.
+title: "Aspose.Gis.GeoTools.MapBuilder"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools ad alanı, coğrafi araçları temsil eden sınıflar içerir."
 type: docs
-weight: 240
+weight: 520
 url: /tr/net/aspose.gis.geotools.mapbuilder/
 ---
-`Aspose.Gis.GeoTools` ad alanı coğrafi araçları temsil eden sınıflar içerir.
+`Aspose.Gis.GeoTools` ad alanı, coğrafi araçları temsil eden sınıflar içerir.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | Yüzey veya alan üzerinde geometri üretme seçenekleri. |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | Yüzey veya alan üzerinde geometriler üretmek için seçenekler. |
 | [MapLayersGenerator](./maplayersgenerator/) | Harita katmanları oluşturucu |
 
 

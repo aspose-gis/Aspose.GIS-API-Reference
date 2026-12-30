@@ -1,38 +1,38 @@
 ---
-title: SpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. AlAxis bu boyutu tanımlar.
+title: "SpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Boyutu tanımlayan Ekseni al"
 type: docs
 weight: 200
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/
 ---
 ## SpatialReferenceSystem.GetAxis method
 
-Al[`Axis`](../../axis/) bu, boyutu tanımlar.
+Al [`Axis`](../../axis/) boyutu tanımlayan.
 
 ```csharp
 public abstract Axis GetAxis(int dimension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dimension | Int32 | Boyut sayısı. |
+| boyut | Int32 | Boyut sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Boyutu tanımlayan eksen.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0'dan küçük veya daha büyük veya eşittir[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *boyut* 0'dan küçük veya [`DimensionsCount`](../dimensionscount/) eşit ya da büyük |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

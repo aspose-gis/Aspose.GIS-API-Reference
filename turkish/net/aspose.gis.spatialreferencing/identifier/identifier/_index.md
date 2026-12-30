@@ -1,34 +1,34 @@
 ---
-title: Identifier.Identifier
-second_title: Aspose.GIS for .NET API Referansı
-description: Identifier inşaatçı. Yeni örnek oluştur.
+title: "Identifier.Identifier"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Identifier yapıcı. Yeni bir örnek oluştur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/identifier/identifier/
 ---
 ## Identifier constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public Identifier(string authorityName, string authorityUniqueIdentifier)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| authorityName | String | [`AuthorityName`](../authorityname/) . |
-| authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) . |
+| authorityName | String | [`AuthorityName`](../authorityname/). |
+| authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | *authorityName* veya*authorityUniqueIdentifier* dır-dir`null` . |
+| ArgumentNullException | *authorityName* veya *authorityUniqueIdentifier* `null` değerindedir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../identifier/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

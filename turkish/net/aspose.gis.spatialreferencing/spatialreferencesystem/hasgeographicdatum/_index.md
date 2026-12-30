@@ -1,23 +1,23 @@
 ---
-title: SpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Bu SRSnin coğrafi veriye sahip olup olmadığını belirler. Bu her coğrafi öngörülen ve yer merkezli SRS için geçerlidir.
+title: "SpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'nin coğrafi datum içerip içermediğini belirler. Bu, her coğrafi projeksiyonlu ve jeosantrik SRS için doğrudur."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/hasgeographicdatum/
 ---
 ## SpatialReferenceSystem.HasGeographicDatum property
 
-Bu SRS'nin coğrafi veriye sahip olup olmadığını belirler. Bu, her coğrafi, öngörülen ve yer merkezli SRS için geçerlidir.
+Bu SRS'nin coğrafi datum içerip içermediğini belirler. Bu, her coğrafi, projeksiyon ve geocentric SRS için doğrudur.
 
 ```csharp
 public abstract bool HasGeographicDatum { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

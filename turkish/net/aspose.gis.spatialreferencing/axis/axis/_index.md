@@ -1,29 +1,29 @@
 ---
-title: Axis.Axis
-second_title: Aspose.GIS for .NET API Referansı
-description: Axis inşaatçı. Yeni örnek oluşturur.
+title: "Axis.Axis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Axis yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/axis/axis/
 ---
 ## Axis constructor
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public Axis(string name, AxisDirection direction)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Eksenin adı. |
-| direction | AxisDirection | Eksenin yönü. |
+| ad | String | Eksenin adı. |
+| yön | AxisDirection | Eksenin yönü. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../axis/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

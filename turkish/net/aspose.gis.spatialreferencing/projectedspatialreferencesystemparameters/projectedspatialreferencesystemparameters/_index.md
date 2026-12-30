@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters inşaatçı. Default_Constructor
+title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters constructor
 
-Default_Constructor
+Yeni bir örnek oluşturur.
 
 ```csharp
 public ProjectedSpatialReferenceSystemParameters()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

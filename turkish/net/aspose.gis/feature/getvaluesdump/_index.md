@@ -1,42 +1,42 @@
 ---
-title: Feature.GetValuesDump
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Bir dizideki tüm özniteliklerin değerlerini döndürür. Kullanmayı düşününGetValues ek bellek ayırmayı önleme yöntemi.
+title: "Feature.GetValuesDump"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Tüm özniteliklerin değerlerini bir dizi içinde döndürür. Ek bellek tahsisinden kaçınmak için GetValues yöntemini kullanmayı düşünün."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/feature/getvaluesdump/
 ---
 ## Feature.GetValuesDump method
 
-Bir dizideki tüm özniteliklerin değerlerini döndürür. Kullanmayı düşünün[`GetValues`](../getvalues/) ek bellek ayırmayı önleme yöntemi.
+Tüm özniteliklerin değerlerini bir dizi içinde döndürür. Ek bellek tahsisinden kaçınmak için [`GetValues`](../getvalues/) yöntemini kullanmayı düşünün.
 
 ```csharp
 public object[] GetValuesDump(object defaultValue = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| defaultValue | Object | Öznitelik değeri eksikse (ayarlanmamışsa) döndürülecek değer. Varsayılan değer:`null`. ' kullanmayı düşününDBNull'ayarsız' ve 'ayırmak için .değer'`null` değerler. |
+| defaultValue | Object | Öznitelik değeri eksik (ayarlanmamış) ise döndürülecek değer. Varsayılan değer `null`'dır. 'unset' ve '`null`' değerlerini ayırmak için 'DBNull.Value' kullanılmasını düşünün. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Nitelik değerlerinin kopyalanacağı yeni bir dizi.
+Öznitelik değerlerini kopyalamak için yeni bir dizi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 | InvalidOperationException | Öznitelik kilitli değil. |
 
-### Notlar
+## Açıklamalar
 
-Özelliğin Value öznitelikleri, parametre olarak iletilen değerler dizisine kopyalanır. Unset değeri olan öznitelikler için, belirtilen 'unsetValue' parametresi döndürülür.
+Özelliğin değer öznitelikleri, parametre olarak geçirilen değerler dizisine kopyalanır. Değeri ayarlanmamış öznitelikler için belirtilen 'unsetValue' parametresi döndürülür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

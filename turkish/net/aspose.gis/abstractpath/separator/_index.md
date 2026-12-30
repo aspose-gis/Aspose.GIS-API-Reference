@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath mülk. Dizin düzeylerini ayırmak için kullanılan bir ayırıcı karakter alır.Location sicim.
+title: "AbstractPath.Separator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath özelliği. Location dizesinin dizin seviyelerini ayırmak için kullanılan ayırıcı karakteri alır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-Dizin düzeylerini ayırmak için kullanılan bir ayırıcı karakter alır.[`Location`](../location/) sicim.
+[`Location`](../location/) dizesinin dizin seviyelerini ayırmak için kullanılan ayırıcı karakteri alır.
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Dizin düzeylerini ayırmak için kullanılan bir ayırıcı karakter.[`Location`](../location/) sicim.
+[`Location`](../location/) dizesinin dizin seviyelerini ayırmak için kullanılan bir ayırıcı karakter.
 
-### Notlar
+## Açıklamalar
 
-Genellikle bu, ileri '/' veya ters eğik çizgi '\\'ye eşittir.
+Genellikle bu, ileri '/' veya geri ters eğik çizgi '\\\\' ile eşittir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

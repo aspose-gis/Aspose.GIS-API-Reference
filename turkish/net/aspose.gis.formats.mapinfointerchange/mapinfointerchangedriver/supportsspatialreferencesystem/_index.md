@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: MapInfoInterchangeDriver yöntem. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler.
+title: "MapInfoInterchangeDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapInfoInterchangeDriver yöntemi. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/supportsspatialreferencesystem/
@@ -14,19 +14,19 @@ Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip destekl
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösteren Boole değeri.
+Boolean değer, belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* ad alanı [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

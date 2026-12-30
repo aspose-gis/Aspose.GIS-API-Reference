@@ -1,44 +1,44 @@
 ---
-title: Feature.SetValue
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Bir özellik için yeni bir değer ayarlar.
+title: "Feature.SetValue"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Bir öznitelik için yeni bir değer ayarlar."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis/feature/setvalue/
 ---
 ## Feature.SetValue&lt;T&gt; method
 
-Bir özellik için yeni bir değer ayarlar.
+Bir öznitelik için yeni bir değer ayarlar.
 
 ```csharp
 public void SetValue<T>(string attributeName, T value)
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| T | Değerin türü. |
-| attributeName | Özniteliğin adı. |
-| value | Özelliğin değeri. |
+| T | Değerin tipi. |
+| attributeName | Öznitelik adı. |
+| değer | Özelliğin değeri. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
+| ArgumentNullException | Öznitelik adı `null`. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| InvalidCastException | Değerin türü uygulanmıyorIConvertible. |
-| FormatException | Değer yanlış biçimde olduğundan dönüştürme başarısız oldu. |
-| OverflowException | Taşma nedeniyle dönüştürme başarısız oldu. |
+| InvalidCastException | Değerin türü IConvertible arayüzünü uygulamıyor. |
+| FormatException | Değer hatalı formatta olduğu için dönüşüm başarısız oldu. |
+| OverflowException | Taşma nedeniyle dönüşüm başarısız oldu. |
 
-### Notlar
+## Açıklamalar
 
 Bu yöntem, değeri otomatik olarak özelliğin türüne dönüştürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

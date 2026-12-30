@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem mülk. Dikey SRS her zaman tek boyutlu olduğundan 1 döndürür.
+title: "VerticalSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem özelliği. Dikey SRS her zaman tek boyutlu olduğu için 1 döndürür"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/dimensionscount/
@@ -14,10 +14,10 @@ Dikey SRS her zaman tek boyutlu olduğundan 1 döndürür.
 public override int DimensionsCount { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

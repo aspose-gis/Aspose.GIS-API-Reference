@@ -1,7 +1,7 @@
 ---
-title: Geometry.IsEmpty
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Bu örneğin boş olup olmadığını gösteren bir değer alır.
+title: "Geometry.IsEmpty"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Bu örneğin boş olup olmadığını gösteren bir değer alır."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.geometries/geometry/isempty/
@@ -14,14 +14,14 @@ Bu örneğin boş olup olmadığını gösteren bir değer alır.
 public virtual bool IsEmpty { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örnek boşsa; aksi takdirde,`false` .
+`true` eğer bu örnek boşsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

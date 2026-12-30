@@ -1,61 +1,61 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoConvert yöntem. Hesaplanan konumu belirtilen biçimde bir dize olarak döndürür.
+title: "GeoConvert.AsPointText"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoConvert yöntemi. Hesaplanan konumu belirtilen formatta bir dize olarak döndürür."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/geoconvert/aspointtext/
 ---
 ## AsPointText(double, double, PointFormats) {#aspointtext_1}
 
-Hesaplanan konumu belirtilen biçimde bir dize olarak döndürür.
+Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
 
 ```csharp
 public static string AsPointText(double latitude, double longitude, PointFormats format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| latitude | Double | Konum enlemi. |
-| longitude | Double | Konum boylamı. |
-| format | PointFormats | Sonucun biçimi. |
+| enlem | Double | Pozisyon enlemi. |
+| boylam | Double | Pozisyon boylamı. |
+| biçim | PointFormats | Sonucun formatı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Dize olarak konumlandırın.
+Pozisyon dize olarak.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* ad alanı [Aspose.Gis](../../geoconvert/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsPointText(IPoint, PointFormats) {#aspointtext}
 
-Hesaplanan konumu belirtilen biçimde bir dize olarak döndürür.
+Hesaplanan konumu belirtilen formatta bir dize olarak döndürür.
 
 ```csharp
 public static string AsPointText(IPoint point, PointFormats format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | IPoint | IPoint nesnesi. |
-| format | PointFormats | Sonucun biçimi. |
+| nokta | IPoint | IPoint nesnesi. |
+| biçim | PointFormats | Sonucun formatı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Dize olarak konumlandırın.
+Pozisyon dize olarak.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* ad alanı [Aspose.Gis](../../geoconvert/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

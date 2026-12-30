@@ -1,41 +1,41 @@
 ---
-title: SpatialReferenceSystemTransformation.Transform
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystemTransformation yöntem. Geometriyi kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür.
+title: "SpatialReferenceSystemTransformation.Transform"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystemTransformation yöntemi. Geometrileri kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
 ---
 ## SpatialReferenceSystemTransformation.Transform method
 
-Geometriyi kaynak uzamsal referans sisteminden hedef uzamsal referans sistemine dönüştürür.
+Geometrileri kaynak mekansal referans sisteminden hedef mekansal referans sistemine dönüştürür.
 
 ```csharp
 public Geometry Transform(IGeometry geometry)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Dönüşüm için geometri. |
+| geometri | IGeometry | Dönüştürülecek geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Hedef uzamsal referans sisteminde yeni geometri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | geometri`null` . |
-| ArgumentException | Geometriler[`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) değil`null` ve ile eşdeğer değildir[`Source`](../source/) |
+| ArgumentNullException | Geometri `null`. |
+| ArgumentException | Geometriler [`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) `null` değil ve [`Source`](../source/) ile eşdeğer değil |
 | [TransformationException](../../transformationexception/) | Dönüşüm başarısız oldu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../../aspose.gis.geometries/geometry/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SpatialReferenceSystemTransformation](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

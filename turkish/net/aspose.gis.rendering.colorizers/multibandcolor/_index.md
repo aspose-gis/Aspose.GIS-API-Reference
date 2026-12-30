@@ -1,38 +1,38 @@
 ---
-title: Class MultiBandColor
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor sınıf. Çok bantlı renklendirici raster için kırmızı yeşil ve mavi bileşenleri belirtir.
+title: "Sınıf MultiBandColor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Colorizers.MultiBandColor sınıfı. Çok bantlı renkleyici bir raster için kırmızı, yeşil ve mavi bileşenlerini belirtir."
 type: docs
-weight: 1510
+weight: 3960
 url: /tr/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Çok bantlı renklendirici, raster için kırmızı, yeşil ve mavi bileşenleri belirtir.
+Multiband renkleyici, bir raster için kırmızı, yeşil ve mavi bileşenleri belirtir.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Default_Constructor |
+| [MultiBandColor](multibandcolor/)() | `MultiBandColor` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Rasterimiz için alfa bileşenini belirtir. |
-| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Taramamız için mavi bileşeni belirtir. |
-| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Taramamız için yeşil bileşeni belirtir. |
-| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Rasterimiz için kırmızı bileşeni belirtir. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Rasterımız için alfa bileşenini belirtir. |
+| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Rasterımız için mavi bileşenini belirtir. |
+| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Rasterımız için yeşil bileşenini belirtir. |
+| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Rasterımız için kırmızı bileşenini belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterColorizer](../rastercolorizer/)
-* ad alanı [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

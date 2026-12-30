@@ -1,56 +1,56 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Aspose.GIS for .NET API Referansı
-description: Ellipsoid yöntem. İki elipsoidin eşdeğer olup olmadığını belirler. Elipsoid A elipsoid Bye eşdeğerse aynı yarı ana eksene ve ters düzleşmeye sahiptirler.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Elipsoit yöntemi. İki elipsoidin eşdeğer olup olmadığını belirler. Eğer elipsoid A, elipsoid B'ye eşdeğer ise aynı yarı büyük eksene ve ters yassılığa sahiptir."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-İki elipsoidin eşdeğer olup olmadığını belirler. Elipsoid A, elipsoid B'ye eşdeğerse, aynı yarı ana eksene ve ters düzleşmeye sahiptirler.
+İki elipsoidin eşdeğer olup olmadığını belirler. Elipsoid A, elipsoid B ile eşdeğer ise, aynı yarı büyük eksene ve ters yassılaşmaya sahiptirler.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | ellipsoid1 | Ellipsoid | İlk elipsoid. |
 | ellipsoid2 | Ellipsoid | İkinci elipsoid. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-iki elipsoidin eşdeğer olup olmadığını gösteren bool değeri.
+bool değer, iki elipsoidin eşdeğer olup olmadığını gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Ellipsoid](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-İki elipsoidin eşdeğer olup olmadığını belirler. Elipsoid A, elipsoid B'ye eşdeğerse, aynı yarı ana eksene ve ters düzleşmeye sahiptirler.
+İki elipsoidin eşdeğer olup olmadığını belirler. Elipsoid A, elipsoid B ile eşdeğer ise, aynı yarı büyük eksene ve ters yassılaşmaya sahiptirler.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | Ellipsoid | Diğer elipsoid. |
+| diğer | Ellipsoid | Diğer elipsoid. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-iki elipsoidin eşdeğer olup olmadığını gösteren bool değeri.
+bool değer, iki elipsoidin eşdeğer olup olmadığını gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Ellipsoid](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

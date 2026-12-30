@@ -1,9 +1,9 @@
 ---
-title: Enum AxisDirection
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.AxisDirection Sıralama. Eksen yönü eksenin işaret ettiği yönü tanımlar.
+title: "AxisDirection Enum'ı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.AxisDirection enum. Eksen yönü, eksenin işaret ettiği yönü tanımlar."
 type: docs
-weight: 2040
+weight: 4490
 url: /tr/net/aspose.gis.spatialreferencing/axisdirection/
 ---
 ## AxisDirection enumeration
@@ -14,22 +14,22 @@ Eksen yönü, eksenin işaret ettiği yönü tanımlar.
 public enum AxisDirection
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Invalid | `0` | Varsayılan değer. |
-| North | `1` | Eksen kuzeyi gösteriyor. |
-| South | `2` | Eksen güneyi gösteriyor. |
-| East | `3` | Eksen doğuyu gösteriyor. |
-| West | `4` | Eksen batıyı gösteriyor. |
-| Up | `5` | Eksen yukarıyı gösteriyor. |
-| Down | `6` | Eksen aşağıyı gösteriyor. |
-| Other | `7` | Eksen başka bir yönü gösteriyor. Bu yer merkezli SRS'de 'X' ekseni olabilir (başlangıç meridyeni gösterir). |
+| North | `1` | Kuzeye işaret eden eksen. |
+| South | `2` | Güneye işaret eden eksen. |
+| East | `3` | Doğuya işaret eden eksen. |
+| West | `4` | Batıya işaret eden eksen. |
+| Up | `5` | Yukarı işaret eden eksen. |
+| Down | `6` | Aşağı işaret eden eksen. |
+| Other | `7` | Başka bir yönü işaret eden eksen. Bu, jeocentrik SRS'de 'X' ekseni olabilir (baş meridyene işaret eder). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

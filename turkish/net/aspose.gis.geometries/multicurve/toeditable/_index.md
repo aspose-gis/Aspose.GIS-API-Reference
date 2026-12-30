@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiCurve yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "MultiCurve.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiCurve yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/multicurve/toeditable/
@@ -14,14 +14,14 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public MultiCurve ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MultiCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../multicurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

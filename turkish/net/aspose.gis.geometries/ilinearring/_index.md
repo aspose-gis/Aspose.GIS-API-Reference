@@ -1,30 +1,30 @@
 ---
-title: Interface ILinearRing
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.ILinearRing arayüz. Çok köşeli bir halka.
+title: "Arayüz ILinearRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.ILinearRing arayüzü. Çoklu köşeli bir halka."
 type: docs
-weight: 1030
+weight: 2810
 url: /tr/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
 
-Çok köşeli bir halka.
+Çoklu köşe halkası.
 
 ```csharp
 public interface ILinearRing : ILineString
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Halkanın saat yönünde sarımı olup olmadığını belirler |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Halkanın saat yönünde sarılıp sarılmadığını belirler |
 | [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Bu geometrinin düzenlenebilir bir kopyasını alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILineString](../ilinestring/)
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

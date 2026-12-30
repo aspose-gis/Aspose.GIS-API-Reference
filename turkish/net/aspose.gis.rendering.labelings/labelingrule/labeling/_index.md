@@ -1,7 +1,7 @@
 ---
-title: LabelingRule.Labeling
-second_title: Aspose.GIS for .NET API Referansı
-description: LabelingRule mülk. Özelliğe uygulanacak etiketleme.
+title: "LabelingRule.Labeling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LabelingRule özelliği. Özelliğe uygulanacak etiketleme"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering.labelings/labelingrule/labeling/
@@ -14,11 +14,11 @@ url: /tr/net/aspose.gis.rendering.labelings/labelingrule/labeling/
 public Labeling Labeling { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

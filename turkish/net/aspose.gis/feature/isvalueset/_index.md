@@ -1,39 +1,39 @@
 ---
-title: Feature.IsValueSet
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Bu özellikte özellik değerinin ayarlanıp ayarlanmadığını kontrol eder.
+title: "Feature.IsValueSet"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Öznitelik değerinin bu özellikte ayarlanıp ayarlanmadığını kontrol eder."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-Bu özellikte özellik değerinin ayarlanıp ayarlanmadığını kontrol eder.
+Bu özellikte öznitelik değerinin ayarlanıp ayarlanmadığını kontrol eder.
 
 ```csharp
 public bool IsValueSet(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attributeName | String | Özelliğin adı. |
+| attributeName | String | Öznitelik adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true`belirtilen öznitelik için değer ayarlanmışsa; aksi takdirde,`false` .
+`true` eğer belirtilen öznitelik için değer ayarlanmışsa; aksi takdirde `false`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
-| ArgumentNullException | öznitelik adı`null`. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
+| ArgumentNullException | Öznitelik adı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

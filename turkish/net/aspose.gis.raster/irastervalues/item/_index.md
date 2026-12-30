@@ -1,35 +1,35 @@
 ---
-title: IRasterValues.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterValues mülk. Bant değerini şu şekilde alırdouble yazın.
+title: "IRasterValues.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterValues özelliği. Band değerini double tipinde alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-Bant değerini şu şekilde alır:`double` yazın.
+Bant değerini `double` türünde alır.
 
 ```csharp
 public double this[int bandIndex] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| bandIndex | Grubun indeksi. Numaralandırma 0'dan başlar. |
+| bandIndex | Bandın indeksi. Numaralandırma 0'dan başlar. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Dönüştürülen değerler.
+Dönüştürülmüş değerler.
 
-### Notlar
+## Açıklamalar
 
-Eğer bant tipiRawBits kullanmayı düşün[`AsRawBits`](../asrawbits/) istisnalardan kaçınma yöntemi.
+Bant tipi RawBits ise istisnalardan kaçınmak için [`AsRawBits`](../asrawbits/) yöntemini kullanmayı düşünün.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterValues](../)
-* ad alanı [Aspose.Gis.Raster](../../irastervalues/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,55 +1,55 @@
 ---
-title: PrecisionModel.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: PrecisionModel yöntem. Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+title: "PrecisionModel.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PrecisionModel yöntemi. Mevcut nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/precisionmodel/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir.
 
 ```csharp
 public override bool Equals(object other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | Object | Bu nesneyle karşılaştırılacak bir nesne. |
+| diğer | Object | Bu nesneyle karşılaştırmak için bir nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-geçerli nesne şuna eşitse true*other* parametre; Aksi takdirde, yanlış.
+true eğer mevcut nesne *other* parametresine eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../)
-* ad alanı [Aspose.Gis](../../precisionmodel/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(PrecisionModel) {#equals}
 
-Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir.
 
 ```csharp
 public bool Equals(PrecisionModel other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | PrecisionModel | Bu nesneyle karşılaştırılacak bir nesne. |
+| diğer | PrecisionModel | Bu nesneyle karşılaştırmak için bir nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-geçerli nesne şuna eşitse true*other* parametre; Aksi takdirde, yanlış.
+true eğer mevcut nesne *other* parametresine eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../)
-* ad alanı [Aspose.Gis](../../precisionmodel/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,39 +1,39 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Belirtilen EPSG kodunu temel alan bir uzamsal referans sistemi oluşturun.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Belirtilen EPSG koduna dayalı bir mekansal referans sistemi oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
 ---
 ## SpatialReferenceSystem.CreateFromEpsg method
 
-Belirtilen EPSG kodunu temel alan bir uzamsal referans sistemi oluşturun.
+Belirtilen EPSG koduna dayalı bir uzamsal referans sistemi oluştur.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | epsg | Int32 | Mekansal referans sisteminin EPSG kodu. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen EPSG koduyla yeni bir uzamsal referans sistemi.
+Belirtilen EPSG koduyla yeni bir mekansal referans sistemi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Argüman olumlu değil. |
+| ArgumentOutOfRangeException | Argüman pozitif değil. |
 | NotSupportedException | Belirtilen EPSG kodu bilinmiyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

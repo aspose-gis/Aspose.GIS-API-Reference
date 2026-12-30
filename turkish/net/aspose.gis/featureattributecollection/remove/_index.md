@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttributeCollection yöntem. Özniteliği koleksiyondan kaldırır.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttributeCollection yöntemi. Özniteliği koleksiyondan kaldırır"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis/featureattributecollection/remove/
@@ -14,22 +14,22 @@ url: /tr/net/aspose.gis/featureattributecollection/remove/
 public void Remove(string name)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Özelliğin adı. |
+| ad | String | Öznitelik adı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| InvalidOperationException | Koleksiyon kilitlendi. |
+| ArgumentNullException | Argüman `null`. |
+| InvalidOperationException | Koleksiyon kilitlenmiştir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,21 +41,21 @@ public void Remove(string name)
 public void Remove(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | Öznitelik dizini. |
+| indeks | Int32 | Öznitelik indeksi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Koleksiyon kilitlendi. |
-| ArgumentOutOfRangeException | Endeks aralığın dışında. |
+| InvalidOperationException | Koleksiyon kilitlenmiştir. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttributeCollection](../)
-* ad alanı [Aspose.Gis](../../featureattributecollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

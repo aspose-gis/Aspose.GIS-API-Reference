@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlDriver yöntem. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler.
+title: "KmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlDriver yöntemi. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip destekl
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösteren Boole değeri.
+Boolean değer, belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösterir.
 
-### Notlar
+## Açıklamalar
 
-KML için desteklenen tek uzamsal referans sistemi WGS84. 'dir.
+KML için desteklenen tek uzamsal referans sistemi WGS84'tür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* ad alanı [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

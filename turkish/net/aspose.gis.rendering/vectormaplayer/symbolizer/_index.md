@@ -1,24 +1,24 @@
 ---
-title: VectorMapLayer.Symbolizer
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorMapLayer mülk. Katmanın özelliklerini oluşturmak için kullanılacak Simgeleştirici.
+title: "VectorMapLayer.Symbolizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorMapLayer özelliği. Katmanın özelliklerini renderlamak için kullanılacak Symbolizer"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering/vectormaplayer/symbolizer/
 ---
 ## VectorMapLayer.Symbolizer property
 
-Katmanın özelliklerini oluşturmak için kullanılacak Simgeleştirici.
+Katmanın özelliklerini render etmek için kullanılacak sembolleyici.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* ad alanı [Aspose.Gis.Rendering](../../vectormaplayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundSpatialReferenceSystem mülk. İlk temel SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundSpatialReferenceSystem özelliği. İlk temel SRS."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
 ---
 ## CompoundSpatialReferenceSystem.Head property
 
-İlk temel SRS.
+İlk alt SRS.
 
 ```csharp
 public SpatialReferenceSystem Head { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

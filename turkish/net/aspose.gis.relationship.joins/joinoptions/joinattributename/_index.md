@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinAttributeName
-second_title: Aspose.GIS for .NET API Referansı
-description: JoinOptions mülk. Değerin kullanılacağı birleştirilmiş katmanın öznitelik adını belirtir.ConditionComparer.
+title: "JoinOptions.JoinAttributeName"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "JoinOptions özelliği. Birleştirilen katmanın, ConditionComparer içinde kullanılacak değerine sahip bir öznitelik adını belirtir."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.relationship.joins/joinoptions/joinattributename/
 ---
 ## JoinOptions.JoinAttributeName property
 
-Değerin kullanılacağı birleştirilmiş katmanın öznitelik adını belirtir.[`ConditionComparer`](../conditioncomparer/).
+Birleştirilen katmanın, [`ConditionComparer`](../conditioncomparer/) içinde kullanılacak değerine sahip bir öznitelik adını belirtir.
 
 ```csharp
 public string JoinAttributeName { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [JoinOptions](../)
-* ad alanı [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

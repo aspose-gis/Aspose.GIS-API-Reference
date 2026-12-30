@@ -1,7 +1,7 @@
 ---
-title: LinearRing.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: LinearRing yöntem. Bu örneği klonlar.
+title: "LinearRing.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LinearRing yöntemi. Bu örneği klonlar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/linearring/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [LinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../linearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

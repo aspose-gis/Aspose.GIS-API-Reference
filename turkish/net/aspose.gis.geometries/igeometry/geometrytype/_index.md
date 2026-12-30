@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry mülk. Geometrinin türünü alır.
+title: "IGeometry.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry özelliği. Geometrinin tipini alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/igeometry/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

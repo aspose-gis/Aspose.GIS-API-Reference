@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem mülk. AtarInvalidOperationException  çünkü Dikey SRSde başlangıç meridyeni yoktur.
+title: "VerticalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem özelliği. Dikey SRS'nin baş meridyeni olmadığı için InvalidOperationException fırlatır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/primemeridian/
 ---
 ## VerticalSpatialReferenceSystem.PrimeMeridian property
 
-AtarInvalidOperationException , çünkü Dikey SRS'de başlangıç meridyeni yoktur.
+Vertical SRS baş meridyeni içermediği için InvalidOperationException fırlatır.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LinearRing.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: LinearRing yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "LinearRing.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LinearRing yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/linearring/toeditable/
@@ -14,14 +14,14 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public LinearRing ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../linearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

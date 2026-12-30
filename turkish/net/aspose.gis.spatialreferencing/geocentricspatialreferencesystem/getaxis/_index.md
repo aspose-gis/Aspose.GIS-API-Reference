@@ -1,38 +1,38 @@
 ---
-title: GeocentricSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystem yöntem. AlAxis bu boyutu tanımlar.
+title: "GeocentricSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystem yöntemi. Boyutu tanımlayan ekseni al"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/getaxis/
 ---
 ## GeocentricSpatialReferenceSystem.GetAxis method
 
-Al[`Axis`](../../axis/) bu, boyutu tanımlar.
+Al [`Axis`](../../axis/) boyutu tanımlayan.
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dimension | Int32 | Boyut sayısı. |
+| boyut | Int32 | Boyut sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Boyutu tanımlayan eksen.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0'dan küçük veya daha büyük veya eşittir[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *boyut* 0'dan küçük veya [`DimensionsCount`](../dimensionscount/) eşit ya da büyük |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

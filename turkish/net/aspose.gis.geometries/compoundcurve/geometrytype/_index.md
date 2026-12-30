@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve mülk. Geometrinin türünü alır.
+title: "CompoundCurve.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve özelliği. Geometrinin tipini alır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/compoundcurve/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

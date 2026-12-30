@@ -1,28 +1,28 @@
 ---
-title: Class Labeling
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.Labeling sınıf. Etiketler için soyut kök sınıf özelliklerin üzerine etiketlerin nasıl yerleştirileceğini açıklayan sınıflar.
+title: "Sınıf Labeling"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.Labeling sınıfı. Özelliklere etiket yerleştirmenin nasıl yapılacağını tanımlayan etiketleme sınıfları için soyut kök sınıf."
 type: docs
-weight: 1620
+weight: 4070
 url: /tr/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
 
-Etiketler için soyut kök sınıf, özelliklerin üzerine etiketlerin nasıl yerleştirileceğini açıklayan sınıflar.
+Etiketlemeler için soyut kök sınıf, etiketlerin özellikler üzerine nasıl yerleştirileceğini tanımlayan sınıflar.
 
 ```csharp
 public abstract class Labeling
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | örneğini alır[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | [`NullLabeling`](../nulllabeling/) örneğini alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

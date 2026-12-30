@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Belirtilen geometriyi koleksiyondan kaldırır.
+title: "GeometryCollection.RemoveAt"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Belirtilen geometriyi koleksiyondan kaldırır."
 type: docs
 weight: 180
 url: /tr/net/aspose.gis.geometries/geometrycollection/removeat/
@@ -14,20 +14,20 @@ Belirtilen geometriyi koleksiyondan kaldırır.
 public void RemoveAt(int index)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| index | Int32 | Kaldırılacak geometri dizini. |
+| indeks | Int32 | Kaldırılacak geometrinin indeksi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

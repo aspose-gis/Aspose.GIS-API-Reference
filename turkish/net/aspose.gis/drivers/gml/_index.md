@@ -1,9 +1,9 @@
 ---
-title: Drivers.Gml
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. GML formatı için bir sürücü.
+title: "Drivers.Gml"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. GML formatı için bir sürücü"
 type: docs
-weight: 80
+weight: 100
 url: /tr/net/aspose.gis/drivers/gml/
 ---
 ## Drivers.Gml property
@@ -14,11 +14,11 @@ GML formatı için bir sürücü.
 public static GmlDriver Gml { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GmlDriver](../../../aspose.gis.formats.gml/gmldriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

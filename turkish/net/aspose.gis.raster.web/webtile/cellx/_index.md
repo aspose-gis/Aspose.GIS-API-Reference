@@ -1,23 +1,23 @@
 ---
-title: WebTile.CellX
-second_title: Aspose.GIS for .NET API Referansı
-description: WebTile mülk. Bir döşemenin X Sütunu.
+title: "WebTile.CellX"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WebTile özelliği. Bir döşemenin XColumn"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.raster.web/webtile/cellx/
 ---
 ## WebTile.CellX property
 
-Bir döşemenin X Sütunu.
+Bir karonun X-Sütunu.
 
 ```csharp
 public abstract int CellX { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [WebTile](../)
-* ad alanı [Aspose.Gis.Raster.Web](../../webtile/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanCreateDatasets
-second_title: Aspose.GIS for .NET API Referansı
-description: GpxDriver mülk. Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır.
+title: "GpxDriver.CanCreateDatasets"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GpxDriver özelliği. Bu sürücünün veri setleri oluşturup oluşturamayacağını gösteren bir değer alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.gpx/gpxdriver/cancreatedatasets/
 ---
 ## GpxDriver.CanCreateDatasets property
 
-Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer alır.
+Bu sürücünün veri kümeleri oluşturup oluşturamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , bu sürücü veri kümeleri oluşturabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü veri kümeleri oluşturabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GpxDriver](../)
-* ad alanı [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

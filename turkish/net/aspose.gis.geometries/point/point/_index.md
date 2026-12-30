@@ -1,116 +1,116 @@
 ---
-title: Point.Point
-second_title: Aspose.GIS for .NET API Referansı
-description: Point inşaatçı. Yeni bir örneğini başlatır.Point sınıf.
+title: "Point.Point"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point yapıcı. Point sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-Yeni bir örneğini başlatır.[`Point`](../) sınıf.
+`[`Point`](../)` sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Point()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`Point`](../) sınıf.
+`[`Point`](../)` sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Point(double x, double y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Double | X koordinatı için değer. |
 | y | Double | Y koordinatı için değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double) {#constructor_3}
 
-Yeni bir örneğini başlatır.[`Point`](../) sınıf.
+`[`Point`](../)` sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Point(double x, double y, double z)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Double | X koordinatı için değer. |
 | y | Double | Y koordinatı için değer. |
 | z | Double | Z koordinatı için değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double, double) {#constructor_4}
 
-Yeni bir örneğini başlatır.[`Point`](../) sınıf.
+`[`Point`](../)` sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Point(double x, double y, double z, double m)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Double | X koordinatı için değer. |
 | y | Double | Y koordinatı için değer. |
 | z | Double | Z koordinatı için değer. |
 | m | Double | M koordinatı için değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(IPoint) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`Point`](../) sınıf.
+`[`Point`](../)` sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Point(IPoint other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IPoint | diğer[`IPoint`](../../ipoint/) veri kopyalamak için. |
+| other | IPoint | Veri kopyalanacak diğer [`IPoint`](../../ipoint/). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

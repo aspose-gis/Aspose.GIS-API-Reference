@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute mülk. Bu öznitelik için önceden tanımlanmış varsayılan değerin özel bir değerle geçersiz kılınıp kılınmadığını gösteren bir değer alır.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute özelliği. Bu öznitelik için önceden tanımlı varsayılan değerin özel bir değerle geçersiz kılınıp kılınmadığını gösteren bir değeri alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Bu öznitelik için önceden tanımlanmış varsayılan değerin özel bir değerle geçersiz kılınıp kılınmadığını gösteren bir değer alır.
+Bu öznitelik için önceden tanımlı varsayılan değerin özel bir değerle geçersiz kılınıp kılınmadığını gösteren bir değeri alır.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`doğru` bu örneğin özel bir varsayılan değeri varsa; aksi takdirde,`YANLIŞ` .
+`true` eğer bu örnek özel bir varsayılan değere sahipse; aksi takdirde `false`.
 
-### Notlar
+## Açıklamalar
 
-süreceObject) çağrıldı, bu özelliğin değeri`YANLIŞ` .
+Object) çağrılmadıkça, bu özelliğin değeri `false` olur.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

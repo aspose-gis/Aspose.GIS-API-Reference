@@ -1,23 +1,23 @@
 ---
-title: DriverOptions.CreateMidpoints
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. Her bir geometri parçasının ortasına yeni bir nokta eklenip eklenmeyeceğini belirler. varsayılanlarfalse .
+title: "DriverOptions.CreateMidpoints"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Geometri her segmentine ortada yeni bir nokta eklenip eklenmeyeceğini belirler. Varsayılan değer false."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/driveroptions/createmidpoints/
 ---
 ## DriverOptions.CreateMidpoints property
 
-Her bir geometri parçasının ortasına yeni bir nokta eklenip eklenmeyeceğini belirler. varsayılanlar`false` .
+Geometrinin her segmentine ortada yeni bir nokta ekleyip eklemeyeceğini belirler. Varsayılan `false`.
 
 ```csharp
 public bool CreateMidpoints { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

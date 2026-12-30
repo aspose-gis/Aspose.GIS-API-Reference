@@ -1,28 +1,28 @@
 ---
-title: SimpleFill.FeatureBasedConfiguration
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleFill mülk. Bir özelliği oluşturmadan önce bu sembolleştiriciyi yapılandırmak için kullanılan bir geri çağırma.
+title: "SimpleFill.FeatureBasedConfiguration"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleFill özelliği. Bir geri çağırma, bir özelliği render etmeden önce bu sembolleyiciyi yapılandırmak için kullanılır."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/
 ---
 ## SimpleFill.FeatureBasedConfiguration property
 
-Bir özelliği oluşturmadan önce bu sembolleştiriciyi yapılandırmak için kullanılan bir geri çağırma.
+Bu sembolleyiciyi bir özelliği işleme almadan önce yapılandırmak için kullanılan bir geri çağırma.
 
 ```csharp
 public Action<Feature, SimpleFill> FeatureBasedConfiguration { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu geri arama, her özellik işlenmeden önce çağrılır. Oluşturulmak üzere olan bir özelliği ve bu simgeleyicinin bir klonunu kabul eder. Klonun özelliklerini değiştirerek, özelliğin özniteliklerine dayalı olarak sembolleştiricinin davranışını güncellemek mümkündür.
+Bu geri çağırma, her özelliği render etmeden önce çağrılır. Render edilmek üzere olan bir özelliği ve bu sembolleyicinin bir klonunu kabul eder. Klonun özelliklerini değiştirerek, sembolleyicinin davranışı özelliklerin niteliklerine göre güncellenebilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

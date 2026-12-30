@@ -1,28 +1,28 @@
 ---
-title: RasterBand.RasterBand
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterBand inşaatçı. Bir örneğini oluşturunRasterBand .
+title: "RasterBand.RasterBand"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterBand yapıcı. RasterBand'in bir örneğini oluşturur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.raster/rasterband/rasterband/
 ---
 ## RasterBand constructor
 
-Bir örneğini oluşturun[`RasterBand`](../) .
+Bir [`RasterBand`](../) örneği oluşturun.
 
 ```csharp
 public RasterBand(BandTypes dataType)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dataType | BandTypes | Her pikselde veya hücrede depolanan değerlerin türünü ve boyutunu belirtir. |
+| dataType | BandTypes | Her piksel veya hücrede depolanan değerlerin tipini ve boyutunu belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterband/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

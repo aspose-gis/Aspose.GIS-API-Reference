@@ -1,7 +1,7 @@
 ---
-title: Axis.Name
-second_title: Aspose.GIS for .NET API Referansı
-description: Axis mülk. Bu eksenin adı.
+title: "Axis.Name"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Axis özelliği. Bu eksenin adı"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/axis/name/
@@ -14,10 +14,10 @@ Bu eksenin adı.
 public string Name { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../axis/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

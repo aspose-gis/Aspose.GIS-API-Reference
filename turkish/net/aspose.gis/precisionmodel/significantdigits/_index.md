@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.SignificantDigits
-second_title: Aspose.GIS for .NET API Referansı
-description: PrecisionModel mülk. Yuvarlıyorsa hassas modelde bir dizi önemli basamak alır.
+title: "PrecisionModel.SignificantDigits"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PrecisionModel özelliği. Eğer yuvarlama yapıyorsa, bir hassasiyet modelindeki anlamlı basamak sayısını alır."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis/precisionmodel/significantdigits/
 ---
 ## PrecisionModel.SignificantDigits property
 
-Yuvarlıyorsa, hassas modelde bir dizi önemli basamak alır.
+Yuvarlama ise bir hassasiyet modelindeki anlamlı basamak sayısını alır.
 
 ```csharp
 public abstract int SignificantDigits { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Bu, yuvarlatılmış bir kesinlik modeliyse anlamlı basamak sayısı. -1, bu tam bir kesinlik modeliyse.
+Yuvarlanmış bir hassasiyet modeli ise anlamlı basamak sayısı. Tam bir hassasiyet modeli ise -1.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../)
-* ad alanı [Aspose.Gis](../../precisionmodel/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

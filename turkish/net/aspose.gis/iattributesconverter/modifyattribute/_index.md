@@ -1,30 +1,30 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Aspose.GIS for .NET API Referansı
-description: IAttributesConverter yöntem. BirFeatureAttribute hedef katman için gerektiği kadar.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IAttributesConverter yöntemi. Hedef katman için gerekli olduğunda bir FeatureAttribute'ı ayarlar."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-Bir[`FeatureAttribute`](../../featureattribute/) hedef katman için gerektiği kadar.
+Hedef katman için gerekli olduğunda bir [`FeatureAttribute`](../../featureattribute/) ayarlar.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Kaynak katmanın bir özniteliğinin kopyası. |
-| actions | AttributesConverterActions | Hedef katmanın nitelikleriyle isteğe bağlı eylemleri belirtir. Örneğin, özniteliğimizi hariç tutmamıza izin verir. |
+| öznitelik | FeatureAttribute | Kaynak katmanın bir özniteliğinin kopyası. |
+| eylemler | AttributesConverterActions | Hedef katmanın öznitelikleriyle ilgili isteğe bağlı eylemleri belirtir. Örneğin, özniteliğimizi dışlamamıza izin verir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* ad alanı [Aspose.Gis](../../iattributesconverter/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

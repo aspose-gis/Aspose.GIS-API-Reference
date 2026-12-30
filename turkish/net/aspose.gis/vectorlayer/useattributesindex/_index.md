@@ -1,73 +1,73 @@
 ---
-title: VectorLayer.UseAttributesIndex
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. gibi filtre yöntemlerinde öznitelik değerine göre filtrelemeyi hızlandırmak için öznitelik dizini yüklerWhereGreater. Dizin yoksa önce onu oluşturur. KullanmakforceRebuild dizin oluşturmayı zorlamak için.
+title: "VectorLayer.UseAttributesIndex"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. WhereGreater gibi filtre yöntemlerinde öznitelik değerine göre filtrelemeyi hızlandırmak için öznitelik indeksini yükler. İndeks yoksa önce oluşturur. İndeksi yeniden oluşturmak için forceRebuild kullanın."
 type: docs
-weight: 180
+weight: 200
 url: /tr/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-gibi filtre yöntemlerinde öznitelik değerine göre filtrelemeyi hızlandırmak için öznitelik dizini yükler[`WhereGreater`](../../featuressequence/wheregreater/). Dizin yoksa önce onu oluşturur. Kullanmak*forceRebuild* dizin oluşturmayı zorlamak için.
+Öznitelik indeksini yükler, böylece [`WhereGreater`](../../featuressequence/wheregreater/) gibi filtre yöntemlerinde öznitelik değerlerine göre filtrelemeyi hızlandırır. İndeks mevcut değilse önce oluşturur. *forceRebuild* kullanarak indeksi yeniden oluşturmayı zorlayabilirsiniz.
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | indexPath | String | İndeks dosyasının yolu. |
-| attributeName | String | Üzerinde dizin oluşturulacak özelliğin adı. |
-| forceRebuild | Boolean | Dizin zaten mevcut olsa bile yeniden oluşturulup oluşturulmayacağı. |
+| attributeName | String | İndeksin oluşturulacağı öznitelik adı. |
+| forceRebuild | Boolean | İndeks zaten mevcut olsa bile yeniden oluşturulup oluşturulmayacağını belirler. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Katmanda böyle bir ada sahip öznitelik yok. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Bu isimde bir öznitelik katmanda bulunamadı. |
 | IOException | Bir G/Ç hatası oluştu. |
-| InvalidOperationException | Bu katman için önceden yüklenmiş olan belirtilen öznitelik için dizin. |
-| [GisException](../../gisexception/) | Dosya var ve Aspose.GIS tarafından oluşturulmuş bir öznitelik dizin dosyası değil. |
+| InvalidOperationException | Belirtilen öznitelik için indeks bu katman için zaten yüklendi. |
+| [GisException](../../gisexception/) | Dosya mevcut ancak Aspose.GIS tarafından oluşturulan bir öznitelik indeksi dosyası değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-gibi filtre yöntemlerinde öznitelik değerine göre filtrelemeyi hızlandırmak için öznitelik dizini yükler[`WhereGreater`](../../featuressequence/wheregreater/). Dizin yoksa önce onu oluşturur. Kullanmak*forceRebuild* dizin oluşturmayı zorlamak için.
+Öznitelik indeksini yükler, böylece [`WhereGreater`](../../featuressequence/wheregreater/) gibi filtre yöntemlerinde öznitelik değerlerine göre filtrelemeyi hızlandırır. İndeks mevcut değilse önce oluşturur. *forceRebuild* kullanarak indeksi yeniden oluşturmayı zorlayabilirsiniz.
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
     bool forceRebuild = false)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | indexPath | AbstractPath | İndeks dosyasının yolu. |
-| attributeName | String | Üzerinde dizin oluşturulacak özelliğin adı. |
-| forceRebuild | Boolean | Dizin zaten mevcut olsa bile yeniden oluşturulup oluşturulmayacağı. |
+| attributeName | String | İndeksin oluşturulacağı öznitelik adı. |
+| forceRebuild | Boolean | İndeks zaten mevcut olsa bile yeniden oluşturulup oluşturulmayacağını belirler. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Katmanda böyle bir ada sahip öznitelik yok. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Bu isimde bir öznitelik katmanda bulunamadı. |
 | IOException | Bir G/Ç hatası oluştu. |
-| InvalidOperationException | Bu katman için önceden yüklenmiş olan belirtilen öznitelik için dizin. |
-| [GisException](../../gisexception/) | Dosya var ve Aspose.GIS tarafından oluşturulmuş bir öznitelik dizin dosyası değil. |
+| InvalidOperationException | Belirtilen öznitelik için indeks bu katman için zaten yüklendi. |
+| [GisException](../../gisexception/) | Dosya mevcut ancak Aspose.GIS tarafından oluşturulan bir öznitelik indeksi dosyası değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

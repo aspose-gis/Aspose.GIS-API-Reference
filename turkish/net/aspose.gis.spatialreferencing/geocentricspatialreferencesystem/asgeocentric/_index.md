@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.AsGeocentric
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystem mülk. Bunu iade et.
+title: "GeocentricSpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystem özelliği. Bunu döndürür"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asgeocentric/
 ---
 ## GeocentricSpatialReferenceSystem.AsGeocentric property
 
-Bunu iade et.
+Bunu döndür.
 
 ```csharp
 public override GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,66 +1,66 @@
 ---
-title: Renderer.Render
-second_title: Aspose.GIS for .NET API Referansı
-description: Renderer yöntem. Haritayı oluşturur.
+title: "Renderer.Render"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Renderer yöntemi. Haritayı render eder"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering/renderer/render/
 ---
 ## Render(Map, string) {#render_1}
 
-Haritayı oluşturur.
+Haritayı render eder.
 
 ```csharp
 public void Render(Map map, string outputPath)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| map | Map | Oluşturulacak harita. |
+| harita | Harita | Render edilecek harita. |
 | outputPath | String | Çıktı dosyasının yolu. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Herhangi bir argüman`null`. |
+| ArgumentNullException | Herhangi bir argüman `null`dır. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Map](../../map/)
 * class [Renderer](../)
-* ad alanı [Aspose.Gis.Rendering](../../renderer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Render(Map, AbstractPath) {#render}
 
-Haritayı oluşturur.
+Haritayı render eder.
 
 ```csharp
 public void Render(Map map, AbstractPath outputPath)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| map | Map | Oluşturulacak harita. |
+| harita | Harita | Render edilecek harita. |
 | outputPath | AbstractPath | Çıktı dosyasının yolu. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Herhangi bir argüman`null`. |
+| ArgumentNullException | Herhangi bir argüman `null`dır. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Map](../../map/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../)
-* ad alanı [Aspose.Gis.Rendering](../../renderer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderer/)
+* assembly [Aspose.GIS](../../../)
 
 

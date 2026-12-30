@@ -1,81 +1,83 @@
 ---
-title: IGeometry.Within
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometrinin belirli bir kapsam içinde olup olmadığını belirler.
+title: "IGeometry.Within"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry yöntemi. Bu geometrinin belirtilen bir kapsam içinde olup olmadığını belirler"
 type: docs
 weight: 380
 url: /tr/net/aspose.gis.geometries/igeometry/within/
 ---
 ## Within(Extent) {#within}
 
-Bu geometrinin belirli bir kapsam içinde olup olmadığını belirler.
+Bu geometrinin belirtilen kapsam içinde olup olmadığını belirler.
 
 ```csharp
 public bool Within(Extent extent)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| extent | Extent | kapsam. |
+| kapsam | Kapsam | Kapsam. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` bu geometri kapsam içindeyse;`false` aksi halde.
+`true` eğer bu geometri kapsam içindeyse; `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [Contains](../../../aspose.gis/extent/contains/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Within(IGeometry) {#within_1}
 
-Bu geometrinin belirli bir geometri içinde olup olmadığını belirler.
+Bu geometrinin belirtilen geometri içinde olup olmadığını belirler.
 
 ```csharp
 public bool Within(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Bir geometri. |
+| diğer | IGeometry | Bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` eğer bu geometri başka bir geometrinin "mekansal olarak içindeyse".`false` aksi halde.
+`true` eğer bu geometri başka bir geometriye "spatially within" ise. `false` aksi takdirde.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | Geometrilerden biri, işlemin tamamlanamayacağı şekilde geçersiz. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Geometrilerden biri, işlemin tamamlanamamasına neden olacak şekilde geçersiz. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem, DE-9IM kesişim matrisi açısından bir geometrinin diğerinin içinde olup olmadığını test eder. Bir geometri, geometrinin her noktasını içeriyorsa ve geometriler içleri kesişiyorsa, bir geometri diğerinin içindedir. Bu yöntem şuna eşdeğerdir: DE-9IM ve "uzaysal olarak" ilişkisi hakkında daha fazla ayrıntı için OpenGIS Basit Özellikler Spesifikasyonuna bakın.
+Bu yöntem, bir geometrinin DE-9IM kesişim matrisi açısından başka bir geometri içinde olup olmadığını test eder. Bir geometri, diğer bir geometri her noktasını içeriyorsa ve geometri içleri kesişiyorsa, bir geometri diğerinin içinde kabul edilir. Bu yöntem şuna eşittir:
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
 
-### Ayrıca bakınız
+DE-9IM ve "spatially within" ilişkisi hakkında daha fazla detay için OpenGIS Simple Features Specification'a bakın.
+
+### Ayrıca Bakınız
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,41 +1,41 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions sınıf. Yüzey veya alan üzerinde geometri üretme seçenekleri.
+title: "Sınıf MapGeneratorOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions sınıf. Yüzeyde veya alanda geometriler üretmek için seçenekler"
 type: docs
-weight: 810
+weight: 2570
 url: /tr/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Yüzey veya alan üzerinde geometri üretme seçenekleri.
+Yüzey veya alan üzerinde geometriler üretmek için seçenekler.
 
 ```csharp
 public class MapGeneratorOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Default_Constructor |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Varsayılan seçenekleri kullanarak bir örnek oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Haritanın yüksekliği (satır sayısı). |
 | [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Haritanın genişliği (sütun sayısı). |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Nesneyi birbirine klonlayın. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Nesneyi birbirine klonla. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

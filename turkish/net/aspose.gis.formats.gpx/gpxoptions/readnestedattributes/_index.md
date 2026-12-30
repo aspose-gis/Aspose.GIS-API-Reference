@@ -1,23 +1,23 @@
 ---
-title: GpxOptions.ReadNestedAttributes
-second_title: Aspose.GIS for .NET API Referansı
-description: GpxOptions mülk. trkpt ve rtept gibi GPX noktalarının iç nitelikler içerip içermediğini ve okunması gerekip gerekmediğini belirler. varsayılanlarfalse .
+title: "GpxOptions.ReadNestedAttributes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GpxOptions özelliği. GPX noktalarının (ör. trkpt ve rtept) iç özellikler içerip içermediğini ve okunup okunmayacağını belirler. Varsayılan değer false."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.formats.gpx/gpxoptions/readnestedattributes/
 ---
 ## GpxOptions.ReadNestedAttributes property
 
-'trkpt' ve 'rtept' gibi GPX noktalarının iç nitelikler içerip içermediğini ve okunması gerekip gerekmediğini belirler. varsayılanlar`false` .
+GPX noktalarının ('trkpt' ve 'rtept' gibi) iç öznitelik içerip içermediğini ve okunup okunmayacağını belirler. Varsayılan değer `false`.
 
 ```csharp
 public bool ReadNestedAttributes { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GpxOptions](../)
-* ad alanı [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

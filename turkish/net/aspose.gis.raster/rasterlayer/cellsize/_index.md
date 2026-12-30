@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.CellSize
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer mülk. Taramanın hücre veya piksel boyutunu alır.
+title: "RasterLayer.CellSize"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer özelliği. Rasterin hücre veya piksel boyutunu alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster/rasterlayer/cellsize/
 ---
 ## RasterLayer.CellSize property
 
-Taramanın hücre veya piksel boyutunu alır.
+Rasterin hücre veya piksel boyutunu alır.
 
 ```csharp
 public abstract IRasterCellSize CellSize { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterCellSize](../../irastercellsize/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

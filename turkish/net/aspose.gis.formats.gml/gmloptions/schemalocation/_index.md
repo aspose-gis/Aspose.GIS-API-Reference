@@ -1,31 +1,31 @@
 ---
-title: GmlOptions.SchemaLocation
-second_title: Aspose.GIS for .NET API Referansı
-description: GmlOptions mülk. URI çiftlerinin boşlukla ayrılmış listesi. Her çiftteki ilk URI ad alanının bir URIsidir ikinci URI ad alanının XML Yolu şemasıdır. Olarak ayarlanırsanull GmlDriver belgenin kök öğesinden schemaLocation okumayı deneyecek. Varsayılannull .
+title: "GmlOptions.SchemaLocation"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GmlOptions özelliği. Boşlukla ayrılmış URI çiftleri listesi. Her çiftin ilk URI'si ad alanının URI'si, ikinci URI ise ad alanının XML şemasının yolu. null olarak ayarlanırsa GmlDriver, belge kök öğesinden schemaLocation'ı okumayı deneyecektir. Varsayılan değer null'dur."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.gml/gmloptions/schemalocation/
 ---
 ## GmlOptions.SchemaLocation property
 
-URI çiftlerinin boşlukla ayrılmış listesi. Her çiftteki ilk URI, ad alanının bir URI'sidir, ikinci URI, ad alanının XML Yolu şemasıdır. Olarak ayarlanırsa`null` ,[`GmlDriver`](../../gmldriver/) belgenin kök öğesinden schemaLocation okumayı deneyecek. Varsayılan:`null` .
+Boşlukla ayrılmış URI çiftleri listesi. Her çiftin ilk URI'si ad alanının URI'si, ikinci URI ise ad alanının XML şemasının yoludur. `null` olarak ayarlanırsa, [`GmlDriver`](../../gmldriver/) belge kök öğesinden schemaLocation'ı okumayı deneyecektir. Varsayılan değer `null`.
 
 ```csharp
 public string SchemaLocation { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Aspose.GIS, oluşturmak için GML dosyasının XML şemasını kullanır.[`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) Varsayılan olarak, şema konumu, schemaLocation özniteliğinden çıkarılan 'dir. Böyle bir öznitelik yoksa veya geçersiz konuma işaret ediyorsa, Aspose.GIS, GML dosyasını okuyamaz. Bu durumda - Aspose.GIS'in schema. dosyasını yükleyebilmesi için bu seçeneği ayarlayın
+Aspose.GIS, GML dosyasının XML şemasını [`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) oluşturmak için kullanır. Varsayılan olarak, şema konumu schemaLocation özniteliğinden çıkarılır. Böyle bir öznitelik yoksa veya geçersiz bir konuma işaret ediyorsa, Aspose.GIS GML dosyasını okuyamaz. Bu durumda bu seçeneği ayarlayın, böylece Aspose.GIS şemayı yükleyebilir.
 
-### Örnekler
+## Örnekler
 
 "http://site.com/namespace http://site.com/schema.xsd"
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GmlOptions](../)
-* ad alanı [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

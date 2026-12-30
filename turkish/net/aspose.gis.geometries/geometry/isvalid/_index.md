@@ -1,7 +1,7 @@
 ---
-title: Geometry.IsValid
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Bu örneğin geçerli olup olmadığını gösteren bir değer alır.
+title: "Geometry.IsValid"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Bu örneğin geçerli olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.geometries/geometry/isvalid/
@@ -14,10 +14,10 @@ Bu örneğin geçerli olup olmadığını gösteren bir değer alır.
 public bool IsValid { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

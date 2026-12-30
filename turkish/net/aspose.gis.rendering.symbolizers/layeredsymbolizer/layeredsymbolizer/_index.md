@@ -1,44 +1,44 @@
 ---
-title: LayeredSymbolizer.LayeredSymbolizer
-second_title: Aspose.GIS for .NET API Referansı
-description: LayeredSymbolizer inşaatçı. Yeni örnek oluşturur.
+title: "LayeredSymbolizer.LayeredSymbolizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LayeredSymbolizer yapıcı. Yeni bir örnek oluşturur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/layeredsymbolizer/
 ---
 ## LayeredSymbolizer() {#constructor}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public LayeredSymbolizer()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LayeredSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LayeredSymbolizer(RenderingOrder) {#constructor_1}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public LayeredSymbolizer(RenderingOrder renderingOrder)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| renderingOrder | RenderingOrder | İşleme sırasını belirler. ByFeatures - özelliği tüm sembollerle birlikte işleyin, ardından bir sonraki özelliğe geçin.ByLayers - tüm özellikleri bir sembolleştirici ile işleyin, ardından özellikleri bir sonraki sembolleştiriciye çizmeye devam edin. |
+| renderingOrder | RenderingOrder | İşleme sırasını belirler. ByFeatures - tüm sembolizatörlerle özelliği işler, ardından bir sonraki özelliğe geçer. ByLayers - bir sembolizatörle tüm özellikleri işler, ardından bir sonraki sembolizatöre geçmek için özellik çizmeye devam eder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

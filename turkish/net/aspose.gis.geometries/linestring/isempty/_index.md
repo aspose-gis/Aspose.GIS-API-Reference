@@ -1,7 +1,7 @@
 ---
-title: LineString.IsEmpty
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString mülk. Bu örneğin boş olup olmadığını gösteren bir değer alır.
+title: "LineString.IsEmpty"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString özelliği. Bu örneğin boş olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.geometries/linestring/isempty/
@@ -14,14 +14,14 @@ Bu örneğin boş olup olmadığını gösteren bir değer alır.
 public override bool IsEmpty { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örnek boşsa; aksi takdirde,`false` .
+`true` eğer bu örnek boşsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

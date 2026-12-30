@@ -1,49 +1,49 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleFill inşaatçı. Yeni örnek oluşturur.
+title: "SimpleFill.SimpleFill"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleFill yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
 ---
 ## SimpleFill() {#constructor}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public SimpleFill()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`SimpleFill`](../) sınıf.
+Yeni bir [`SimpleFill`](../) sınıfının örneğini başlatır.
 
 ```csharp
 public SimpleFill(SimpleFill other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SimpleFill | diğer[`SimpleFill`](../) veri kopyalamak için. |
+| other | SimpleFill | Veri kopyalanacak diğer [`SimpleFill`](../). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystemParameters mülk. Yer merkezli SRSnin adı. Varsayılan Adsızdır.
+title: "GeocentricSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystemParameters özelliği. Coğrafi merkezli SRS'nin adı. Varsayılanı İsimsiz."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-Yer merkezli SRS'nin adı. Varsayılan "Adsız"dır.
+Geocentrik SRS'nin adı. Varsayılan değer "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

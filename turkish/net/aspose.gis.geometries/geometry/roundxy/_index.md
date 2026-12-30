@@ -1,7 +1,7 @@
 ---
-title: Geometry.RoundXY
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. X ve Y koordinatlarını belirtilen sayıda kesirli basamağa yuvarlar.
+title: "Geometry.RoundXY"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. X ve Y koordinatlarını belirtilen sayıda kesirli basamağa yuvarlar."
 type: docs
 weight: 330
 url: /tr/net/aspose.gis.geometries/geometry/roundxy/
@@ -14,20 +14,20 @@ X ve Y koordinatlarını belirtilen sayıda kesirli basamağa yuvarlar.
 public void RoundXY(int digits)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| digits | Int32 | Kesirli basamak sayısı. |
+| basamak | Int32 | Kesirli basamak sayısı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | *digits* 0'dan küçük veya 15. 'den büyük |
+| ArgumentOutOfRangeException | *digits* 0'dan küçük veya 15'ten büyük. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

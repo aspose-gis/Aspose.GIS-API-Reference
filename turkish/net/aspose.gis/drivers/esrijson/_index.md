@@ -1,24 +1,24 @@
 ---
-title: Drivers.EsriJson
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. EsriJson biçimi için bir sürücü.
+title: "Drivers.EsriJson"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. EsriJson formatı için bir sürücü"
 type: docs
-weight: 30
+weight: 40
 url: /tr/net/aspose.gis/drivers/esrijson/
 ---
 ## Drivers.EsriJson property
 
-EsriJson biçimi için bir sürücü.
+EsriJson formatı için bir sürücü.
 
 ```csharp
 public static EsriJsonDriver EsriJson { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [EsriJsonDriver](../../../aspose.gis.formats.esrijson/esrijsondriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

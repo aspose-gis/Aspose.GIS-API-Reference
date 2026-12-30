@@ -1,49 +1,49 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Aspose.GIS for .NET API Referansı
-description: PointLabelPlacement inşaatçı. Yeni örnek oluşturur.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointLabelPlacement yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
 ---
 ## PointLabelPlacement() {#constructor}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public PointLabelPlacement()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PointLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## PointLabelPlacement(PointLabelPlacement) {#constructor_1}
 
-Yeni örnek oluşturur.
+Yeni bir örnek oluşturur.
 
 ```csharp
 public PointLabelPlacement(PointLabelPlacement other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | PointLabelPlacement | diğer[`PointLabelPlacement`](../) veri kopyalamak için. |
+| other | PointLabelPlacement | Kopyalanacak verilerin bulunduğu diğer [`PointLabelPlacement`](../). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PointLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

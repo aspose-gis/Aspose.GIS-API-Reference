@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystemParameters inşaatçı. Default_Constructor
+title: "GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystemParameters yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/geographicspatialreferencesystemparameters/
 ---
 ## GeographicSpatialReferenceSystemParameters constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public GeographicSpatialReferenceSystemParameters()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

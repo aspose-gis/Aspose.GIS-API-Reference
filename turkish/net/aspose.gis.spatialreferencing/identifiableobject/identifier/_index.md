@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Identifier
-second_title: Aspose.GIS for .NET API Referansı
-description: IdentifiableObject mülk. Bu tanımlanabilir nesnenin tanımlayıcısı.
+title: "IdentifiableObject.Identifier"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IdentifiableObject özelliği. Bu tanımlanabilir nesnenin tanımlayıcısı."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/identifiableobject/identifier/
@@ -14,11 +14,11 @@ Bu tanımlanabilir nesnenin tanımlayıcısı.
 public Identifier Identifier { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../../identifier/)
 * class [IdentifiableObject](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SimpleLabeling.LabelAttribute
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Etiketlerin kaynağı olarak kullanılacak öznitelik adı. yoksayıldıysaLabelExpression set. Her ikisi deLabelAttribute veyaLabelExpression oluşturulmadan önce ayarlanmalıdır InvalidOperationException aksi takdirde atılır.
+title: "SimpleLabeling.LabelAttribute"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Etiketlerin kaynağı olarak kullanılacak öznitelik adı. LabelExpression ayarlanmışsa göz ardı edilir. Render edilmeden önce LabelAttribute veya LabelExpression ayarlanmalıdır; aksi takdirde InvalidOperationException fırlatılır."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/labelattribute/
 ---
 ## SimpleLabeling.LabelAttribute property
 
-Etiketlerin kaynağı olarak kullanılacak öznitelik adı. yoksayıldıysa[`LabelExpression`](../labelexpression/) set. Her ikisi de`LabelAttribute` veya[`LabelExpression`](../labelexpression/) oluşturulmadan önce ayarlanmalıdır; InvalidOperationException aksi takdirde atılır.
+Etiketlerin kaynağı olarak kullanılacak öznitelik adı. [`LabelExpression`](../labelexpression/) ayarlanmışsa göz ardı edilir. Render edilmeden önce `LabelAttribute` veya [`LabelExpression`](../labelexpression/) ayarlanmalıdır; aksi takdirde InvalidOperationException fırlatılır.
 
 ```csharp
 public string LabelAttribute { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

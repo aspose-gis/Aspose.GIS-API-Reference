@@ -1,23 +1,23 @@
 ---
-title: CircularString.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString mülk. İçindeki puan sayısını alır.CircularString .
+title: "CircularString.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString özelliği. CircularString içindeki nokta sayısını alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/circularstring/count/
 ---
 ## CircularString.Count property
 
-İçindeki puan sayısını alır.[`CircularString`](../) .
+[`CircularString`](../) içindeki nokta sayısını alır.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

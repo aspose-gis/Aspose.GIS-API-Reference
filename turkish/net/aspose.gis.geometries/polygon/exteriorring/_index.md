@@ -1,7 +1,7 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon mülk. Dış halkayı alır.
+title: "Polygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon özelliği. Dış halkayı alır."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/polygon/exteriorring/
@@ -14,21 +14,25 @@ Dış halkayı alır.
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### Mülk değeri
+### Dönüş Değeri
 
-Dış halka.
+Dış halka. [`ILinearRing`](../../ilinearring/) döndürür.
 
-### istisnalar
+### Property Value
 
-| istisna | şart |
+Dış halka. [`ILinearRing`](../../ilinearring/) döndürür.
+
+### İstisnalar
+
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometri ve[`SpatialReferenceSystem`](../spatialreferencesystem/) tartışmanın ikisi de değil`null` ve birbirine eşit değil. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` bu geometri için ve argümanın `[`SpatialReferenceSystem`](../spatialreferencesystem/)` ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,34 +1,34 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Aspose.GIS for .NET API Referansı
-description: FeatureAttribute mülk. Özniteliğin veri türünü alır.
+title: "FeatureAttribute.DataType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeatureAttribute özelliği. Özniteliğin veri tipini alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/featureattribute/datatype/
 ---
 ## FeatureAttribute.DataType property
 
-Özniteliğin veri türünü alır.
+Öznitelik veri tipini alır.
 
 ```csharp
 public AttributeDataType DataType { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Özniteliğin veri türü.
+Özniteliğin veri tipi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Öznitelik kilitli. |
+| InvalidOperationException | Öznitelik kilitlidir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* ad alanı [Aspose.Gis](../../featureattribute/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

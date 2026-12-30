@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.YOrigin
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbCoordinatePrecisionGrid mülk. Y koordinatının orijinini alır veya ayarlar. olarak ayarlanırsanull varsayılan kullanılır.
+title: "FileGdbCoordinatePrecisionGrid.YOrigin"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbCoordinatePrecisionGrid özelliği. Y koordinatının başlangıç noktasını alır veya ayarlar. Null olarak ayarlanırsa varsayılan kullanılır"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.YOrigin property
 
-Y koordinatının orijinini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır.
+Y koordinatının başlangıç noktasını alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır.
 
 ```csharp
 public double? YOrigin { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-için varsayılan değer -400'dür.[`VectorLayer`](../../../aspose.gis/vectorlayer/)coğrafi ile[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) ve -2147483647 için[`VectorLayer`](../../../aspose.gis/vectorlayer/) öngörülen ile[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+Varsayılan değer, coğrafi [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) ile [`VectorLayer`](../../../aspose.gis/vectorlayer/) için -400 ve projeksiyonlu [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) ile [`VectorLayer`](../../../aspose.gis/vectorlayer/) için -2147483647.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

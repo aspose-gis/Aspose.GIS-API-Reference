@@ -1,31 +1,31 @@
 ---
-title: SimpleMarker.StrokeDashPattern
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleMarker mülk. Kesik çizgilerle değişen tirelerin ve boşlukların uzunluklarını belirten bir uzaklık dizisini belirtir.
+title: "SimpleMarker.StrokeDashPattern"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleMarker özelliği. Kesikli çizgilerde alternatif çizgi ve boşluk uzunluklarını belirten bir mesafe dizisini belirtir."
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashpattern/
 ---
 ## SimpleMarker.StrokeDashPattern property
 
-Kesik çizgilerle değişen tirelerin ve boşlukların uzunluklarını belirten bir uzaklık dizisini belirtir.
+Kesikli çizgilerde dönüşümlü tire ve boşluk uzunluklarını belirten bir mesafe dizisini belirtir.
 
 ```csharp
 public IEnumerable<Measurement> StrokeDashPattern { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizideki herhangi bir değer sıfırdan küçük veya ona eşittir. |
-| ArgumentNullException | bağımsız değişken`null` . |
+| ArgumentOutOfRangeException | Dizideki herhangi bir değer sıfırdan küçük veya eşittir. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

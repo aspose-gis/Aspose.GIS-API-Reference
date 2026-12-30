@@ -1,33 +1,33 @@
 ---
-title: SpatialReferenceSystem.TryCreateFromEpsg
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Belirtilen EPSG kodunu temel alan bir uzamsal referans sistemi oluşturun.
+title: "SpatialReferenceSystem.TryCreateFromEpsg"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. Belirtilen EPSG koduna dayalı bir mekansal referans sistemi oluşturur"
 type: docs
 weight: 400
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromepsg/
 ---
 ## SpatialReferenceSystem.TryCreateFromEpsg method
 
-Belirtilen EPSG kodunu temel alan bir uzamsal referans sistemi oluşturun.
+Belirtilen EPSG koduna dayalı bir uzamsal referans sistemi oluştur.
 
 ```csharp
 public static bool TryCreateFromEpsg(int epsg, out SpatialReferenceSystem value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | epsg | Int32 | Mekansal referans sisteminin EPSG kodu. |
-| value | SpatialReferenceSystem& | Bu yöntem geri döndüğünde`true` , belirtilen EPSG koduna sahip bir SRS içerir; aksi takdirde, şunları içerir:`null` . |
+| değer | SpatialReferenceSystem& | Bu yöntem `true` döndürdüğünde, belirtilen EPSG koduna sahip bir SRS içerir; aksi takdirde `null` içerir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` belirtilen EPSG kodu biliniyorsa ve SRS oluşturulduysa;`false` aksi takdirde.
+`true` eğer belirtilen EPSG kodu biliniyorsa ve SRS oluşturulduysa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [CreateFromEpsg](../createfromepsg/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

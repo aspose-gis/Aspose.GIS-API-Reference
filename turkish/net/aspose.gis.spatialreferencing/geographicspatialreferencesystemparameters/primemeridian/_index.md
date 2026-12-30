@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystemParameters mülk. Bu SRSnin başlangıç meridyeni. varsayılanGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystemParameters özelliği. Bu SRS'nin baş meridyeni. Varsayılan Greenwich'tir."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-Bu SRS'nin başlangıç meridyeni. varsayılan[`Greenwich`](../../primemeridian/greenwich/) .
+Bu SRS'nin baş meridyeni. Varsayılan [`Greenwich`](../../primemeridian/greenwich/).
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

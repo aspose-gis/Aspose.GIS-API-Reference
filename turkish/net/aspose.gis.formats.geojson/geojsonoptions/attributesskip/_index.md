@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.AttributesSkip
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoJsonOptions mülk. özniteliklerin çevirisini kontrol eder evet  tüm öznitelikleri atla
+title: "GeoJsonOptions.AttributesSkip"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoJsonOptions özelliği. özniteliklerin çevirisini kontrol eder evet tüm öznitelikleri atlar"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.geojson/geojsonoptions/attributesskip/
 ---
 ## GeoJsonOptions.AttributesSkip property
 
-özniteliklerin çevirisini kontrol eder: evet - tüm öznitelikleri atla
+özelliklerin çevirisini kontrol eder: evet - tüm özellikleri atla
 
 ```csharp
 public bool AttributesSkip { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

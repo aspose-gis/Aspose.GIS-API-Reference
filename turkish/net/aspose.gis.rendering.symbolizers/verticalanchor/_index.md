@@ -1,9 +1,9 @@
 ---
-title: Enum VerticalAnchor
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.VerticalAnchor Sıralama. Dikey olarak hizalanacak tarafı belirtir.
+title: "Enum VerticalAnchor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Dikey olarak hizalanacak tarafı belirtir"
 type: docs
-weight: 1980
+weight: 4430
 url: /tr/net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 ## VerticalAnchor enumeration
@@ -14,17 +14,17 @@ Dikey olarak hizalanacak tarafı belirtir.
 public enum VerticalAnchor
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Center | `0` | Merkezlerin hizalanacağını belirtir. |
-| Top | `1` | Üst kenarların hizalanacağını belirtir. |
-| Bottom | `2` | Alt kenarların hizalanacağını belirtir |
+| Top | `1` | Üst tarafların hizalanacağını belirtir. |
+| Bottom | `2` | Alt tarafların hizalanacağını belirtir |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

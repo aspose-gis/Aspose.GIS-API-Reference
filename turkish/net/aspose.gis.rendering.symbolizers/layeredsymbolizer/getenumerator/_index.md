@@ -1,28 +1,28 @@
 ---
-title: LayeredSymbolizer.GetEnumerator
-second_title: Aspose.GIS for .NET API Referansı
-description: LayeredSymbolizer yöntem. Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür.
+title: "LayeredSymbolizer.GetEnumerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LayeredSymbolizer yöntemi. Koleksiyon içinde yineleme yapan bir enumeratör döndürür."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/
 ---
 ## LayeredSymbolizer.GetEnumerator method
 
-Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür.
+Koleksiyon içinde yineleme yapan bir enumerator döndürür.
 
 ```csharp
 public IEnumerator<VectorSymbolizer> GetEnumerator()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Koleksiyon boyunca yineleme yapmak için kullanılabilecek bir Numaralandırıcı.
+Koleksiyon içinde yineleme yapmak için kullanılabilecek bir enumerator.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

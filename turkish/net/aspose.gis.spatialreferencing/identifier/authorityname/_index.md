@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityName
-second_title: Aspose.GIS for .NET API Referansı
-description: Identifier mülk. Veren bir otorite adıAuthorityUniqueIdentifier .
+title: "Identifier.AuthorityName"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Identifier özelliği. AuthorityUniqueIdentifier sağlayan otoritenin adı"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/identifier/authorityname/
 ---
 ## Identifier.AuthorityName property
 
-Veren bir otorite adı[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) .
+AuthorityUniqueIdentifier sağlayan otoritenin adı.
 
 ```csharp
 public string AuthorityName { get; }
 ```
 
-### Örnekler
+## Örnekler
 
 EPSG
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../identifier/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

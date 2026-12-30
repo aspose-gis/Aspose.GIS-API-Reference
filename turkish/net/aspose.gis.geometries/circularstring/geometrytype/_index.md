@@ -1,7 +1,7 @@
 ---
-title: CircularString.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString mülk. Geometrinin türünü alır.
+title: "CircularString.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString özelliği. Geometrinin tipini alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.geometries/circularstring/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

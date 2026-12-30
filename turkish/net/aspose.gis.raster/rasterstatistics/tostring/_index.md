@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterStatistics yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "RasterStatistics.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterStatistics yöntemi. Geçerli nesneyi temsil eden bir dize döndürür."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.raster/rasterstatistics/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterStatistics](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterstatistics/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: WarpOptions.Height
-second_title: Aspose.GIS for .NET API Referansı
-description: WarpOptions mülk. Çıktı raster yüksekliğini piksel ve sütun cinsinden belirtir. Değer 0 olarak ayarlanırsa yükseklik otomatik olarak hesaplanır. Varsayılan değer 0dır.
+title: "WarpOptions.Height"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WarpOptions özelliği. Çıktı raster yüksekliğini piksel ve sütun olarak belirtir. Değer 0 olarak ayarlanırsa yükseklik otomatik olarak hesaplanır. Varsayılan değer 0'dır."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.raster/warpoptions/height/
@@ -14,14 +14,14 @@ url: /tr/net/aspose.gis.raster/warpoptions/height/
 public int Height { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Yükseklik 0 olarak ayarlanırsa, değer orijinal yükseklikten alınır veya şu değerden hesaplanır:[`CellHeight`](../cellheight/) . Şuna dikkat edin`Height` ile kullanılamaz[`CellHeight`](../cellheight/) .
+Yükseklik 0 olarak ayarlanırsa, değer orijinal yükseklikten alınır veya [`CellHeight`](../cellheight/) üzerinden hesaplanır. `Height`'ın [`CellHeight`](../cellheight/) ile birlikte kullanılamayacağını unutmayın.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [WarpOptions](../)
-* ad alanı [Aspose.Gis.Raster](../../warpoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicDatum.Ellipsoid
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicDatum mülk. Elipsoid bu veride Dünyaya yaklaşmak için kullanıldı.
+title: "GeographicDatum.Ellipsoid"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicDatum özelliği. Bu datumda Dünya'yı yaklaşık olarak temsil etmek için kullanılan elipsoit"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/geographicdatum/ellipsoid/
 ---
 ## GeographicDatum.Ellipsoid property
 
-Elipsoid, bu veride Dünya'ya yaklaşmak için kullanıldı.
+Ellipsoid, bu datumda Dünya'yı yaklaşık olarak temsil etmek için kullanılır.
 
 ```csharp
 public Ellipsoid Ellipsoid { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Ellipsoid](../../ellipsoid/)
 * class [GeographicDatum](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

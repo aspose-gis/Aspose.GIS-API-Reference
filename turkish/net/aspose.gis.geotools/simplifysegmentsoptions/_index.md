@@ -1,41 +1,41 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions sınıf. için seçeneklerSimplifySegments .
+title: "SimplifySegmentsOptions sınıfı"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.SimplifySegmentsOptions sınıfı. SimplifySegments için seçenekler."
 type: docs
-weight: 860
+weight: 2620
 url: /tr/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-için seçenekler[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+[`SimplifySegments`](../geometryoperations/simplifysegments/) için seçenekler.
 
 ```csharp
 public class SimplifySegmentsOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Varsayılan olarak başlangıç alanlarıyla bir örnek oluşturun. |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Örneğin kopyasını oluştur`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Varsayılan olarak başlatma alanlarıyla bir örnek oluştur. |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | `SimplifySegmentsOptions` örneğinin bir kopyasını oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Kontrol için parametre çizgi segmentine yakın noktadır. Varsayılan değer 0. |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Kontrol parametresi, çizgi segmentine yakın nokta olup olmadığıdır. Varsayılan değer 0. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Nesnenin kopyasını oluştur. |
+| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Nesnenin bir kopyasını oluştur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: VectorMapLayer.Dispose
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorMapLayer yöntem. Kaynakları atar.
+title: "VectorMapLayer.Dispose"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorMapLayer yöntemi. Kaynakları serbest bırakır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering/vectormaplayer/dispose/
 ---
 ## VectorMapLayer.Dispose method
 
-Kaynakları atar.
+Kaynakları serbest bırakır.
 
 ```csharp
 public override void Dispose()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorMapLayer](../)
-* ad alanı [Aspose.Gis.Rendering](../../vectormaplayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

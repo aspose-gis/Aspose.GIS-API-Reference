@@ -1,27 +1,27 @@
 ---
-title: Extent.GrowX
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Belirtilen değeri içermesi için bu kapsamı X ekseni boyunca büyütür.
+title: "Extent.GrowX"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Bu extent'i X ekseni boyunca büyütür, böylece belirtilen değeri içerir"
 type: docs
 weight: 170
 url: /tr/net/aspose.gis/extent/growx/
 ---
 ## Extent.GrowX method
 
-Belirtilen değeri içermesi için bu kapsamı X ekseni boyunca büyütür.
+Bu kapsamı X ekseni boyunca, belirtilen değeri içerecek şekilde genişletir.
 
 ```csharp
 public void GrowX(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Dahil edilecek değer. |
+| değer | Double | Eklenecek değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: VectorLayer.Dispose
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. tarafından kullanılan kaynakları serbest bırakır.VectorLayer .
+title: "VectorLayer.Dispose"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. VectorLayer tarafından kullanılan kaynakları serbest bırakır."
 type: docs
 weight: 120
 url: /tr/net/aspose.gis/vectorlayer/dispose/
 ---
 ## VectorLayer.Dispose method
 
-tarafından kullanılan kaynakları serbest bırakır.[`VectorLayer`](../) .
+[`VectorLayer`](../) tarafından kullanılan kaynakları serbest bırakır.
 
 ```csharp
 public void Dispose()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

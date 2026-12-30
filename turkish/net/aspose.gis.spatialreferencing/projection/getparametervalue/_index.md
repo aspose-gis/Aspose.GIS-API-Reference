@@ -1,40 +1,40 @@
 ---
-title: Projection.GetParameterValue
-second_title: Aspose.GIS for .NET API Referansı
-description: Projection yöntem. Bu projeksiyonun belirtilen adına sahip parametreyi alır.
+title: "Projection.GetParameterValue"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Projection yöntemi. Bu projeksiyonun belirtilen adındaki parametreyi alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.spatialreferencing/projection/getparametervalue/
 ---
 ## Projection.GetParameterValue method
 
-Bu projeksiyonun belirtilen adına sahip parametreyi alır.
+Bu projeksiyonun belirtilen adındaki parametreyi alır.
 
 ```csharp
 public double GetParameterValue(string name, ParameterType type = ParameterType.Other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | Parametrenin adı. |
-| type | ParameterType | Parametre türü. Uygulanmayacak birim faktörünü tanımlar: , eğer tür iseLinear Daha sonra[`LinearParametersUnit`](../linearparametersunit/) tip ise uygulamadan kaldırılacak ve sonuç metre cinsinden olacaktır. Angular Daha sonra[`AngularParametersUnit`](../angularparametersunit/) tip ise uygulamadan kaldırılacak ve sonuç radyan cinsinden olacaktır. Otherparametre değeri 'olduğu gibi' döndürülecektir. |
+| ad | String | Parametrenin adı. |
+| type | ParameterType | Parametrenin türü. Uygulanacak birim çarpanını tanımlar: tip Linear ise [`LinearParametersUnit`](../linearparametersunit/) uygulanmayacak ve sonuç metre cinsinden olacaktır. tip Angular ise [`AngularParametersUnit`](../angularparametersunit/) uygulanmayacak ve sonuç radyan cinsinden olacaktır. tip Other ise parametre değeri olduğu gibi döndürülecektir. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Belirtilen ada sahip parametre.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman boş. |
-| InvalidOperationException | Bu ada sahip bir parametre yok. |
+| ArgumentNullException | Argüman null. |
+| InvalidOperationException | Bu adla bir parametre yok. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

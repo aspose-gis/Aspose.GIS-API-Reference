@@ -1,7 +1,7 @@
 ---
-title: IMultiSurface.ToEditable
-second_title: Aspose.GIS for .NET API Referansı
-description: IMultiSurface yöntem. Bu geometrinin düzenlenebilir bir kopyasını alır.
+title: "IMultiSurface.ToEditable"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IMultiSurface yöntemi. Bu geometrinin düzenlenebilir bir kopyasını alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/imultisurface/toeditable/
@@ -14,15 +14,15 @@ Bu geometrinin düzenlenebilir bir kopyasını alır.
 public MultiSurface ToEditable()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu geometrinin düzenlenebilir bir kopyası.
+Bu geometry'nin düzenlenebilir bir kopyası.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MultiSurface](../../multisurface/)
 * interface [IMultiSurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../imultisurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

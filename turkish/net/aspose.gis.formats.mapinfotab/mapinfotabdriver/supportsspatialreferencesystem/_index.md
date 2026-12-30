@@ -1,7 +1,7 @@
 ---
-title: MapInfoTabDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: MapInfoTabDriver yöntem. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler.
+title: "MapInfoTabDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapInfoTabDriver yöntemi. Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini belirler."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/supportsspatialreferencesystem/
@@ -14,19 +14,19 @@ Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip destekl
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösteren Boole değeri.
+Boolean değer, belirtilen uzamsal referans sisteminin sürücü tarafından desteklenip desteklenmediğini gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoTabDriver](../)
-* ad alanı [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

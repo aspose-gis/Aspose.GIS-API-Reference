@@ -1,7 +1,7 @@
 ---
-title: Curve.Reverse
-second_title: Aspose.GIS for .NET API Referansı
-description: Curve yöntem. Bu eğriyi tersine çevirir.
+title: "Curve.Reverse"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Curve yöntemi. Bu eğriyi tersine çevirir."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/curve/reverse/
@@ -14,10 +14,10 @@ Bu eğriyi tersine çevirir.
 public abstract void Reverse()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Curve](../)
-* ad alanı [Aspose.Gis.Geometries](../../curve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

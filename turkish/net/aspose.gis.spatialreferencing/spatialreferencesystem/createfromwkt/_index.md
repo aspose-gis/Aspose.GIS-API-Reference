@@ -1,40 +1,40 @@
 ---
-title: SpatialReferenceSystem.CreateFromWkt
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Yeni bir tane oluştururMekansal Referans Sistemi WKT İyi Bilinen Metin string. ye dayalı
+title: "SpatialReferenceSystem.CreateFromWkt"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem yöntemi. WKT WellKnown Text dizesine dayalı yeni bir SpatialReferenceSystem oluşturur"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromwkt/
 ---
 ## SpatialReferenceSystem.CreateFromWkt method
 
-Yeni bir tane oluşturur`Mekansal Referans Sistemi` WKT (İyi Bilinen Metin) string. 'ye dayalı
+Yeni bir `SpatialReferenceSystem` oluşturur, WKT (Well-Known Text) dizesine dayanarak.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromWkt(string wkt)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| wkt | String | WKT dizisi. |
+| wkt | String | WKT dizesi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni`Mekansal Referans Sistemi` .
+Yeni `SpatialReferenceSystem`.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null` . |
-| FormatException | Wkt değerlerinin hiyerarşisi, sıralaması veya türleri yanlış. |
-| NotSupportedException | WKT kök öğesi desteklenmiyor (örnekler için FITTED_CS'dir). |
+| ArgumentNullException | Argüman `null`. |
+| FormatException | wkt değerlerinin hiyerarşisi, sırası veya türleri yanlış. |
+| NotSupportedException | WKT kök öğesi desteklenmiyor (örnek olarak FITTED_CS'dir). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * method [TryCreateFromWkt](../trycreatefromwkt/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

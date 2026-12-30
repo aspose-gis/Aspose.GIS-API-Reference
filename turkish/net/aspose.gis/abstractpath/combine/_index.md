@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Combine
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. Bunu birleştirirAbstractPath belirtilen yol bileşenleriyle.
+title: "AbstractPath.Combine"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Bu AbstractPath'i belirtilen yol bileşenleriyle birleştirir."
 type: docs
 weight: 50
 url: /tr/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-Bunu birleştirir[`AbstractPath`](../) belirtilen yol bileşenleriyle.
+Bu [`AbstractPath`](../) öğesini belirtilen yol bileşenleriyle birleştirir.
 
 ```csharp
 public virtual AbstractPath Combine(string location)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| location | String | Buna eklenecek bir yol bileşeni[`AbstractPath`](../). |
+| location | String | Bu [`AbstractPath`](../)'a eklenecek bir yol bileşeni. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni bir[`AbstractPath`](../) işaret eden[`Location`](../location/) bu, bunun konumlarının bir kombinasyonudur[`AbstractPath`](../)and bağımsız değişken.
+Bu [`AbstractPath`](../) ve argümanın konumlarının birleşiminden oluşan bir [`Location`](../location/) gösteren yeni bir [`AbstractPath`](../).
 
-### Notlar
+## Açıklamalar
 
-Genellikle bu yöntem bir mirasçı tarafından geçersiz kılınmamalıdır. Varsayılan implementasyon bunu birleştirir[`Location`](../location/) argüman ile ve çağırır[`WithLocation`](../withlocation/) Argüman olarak birleştirilmiş dize ile yöntemi. Kombinasyon sonucu şu şekilde tanımlanır:  Argüman ile başlıyorsa[`Separator`](../separator/), kombinasyon sonucu bağımsız değişkene eşittir; Aksi takdirde, eğer[`Location`](../location/) ile biter[`Separator`](../separator/) , kombinasyon sonucu şuna eşittir:` +`; Aksi takdirde, sonuç şuna eşittir:` + +`
+Genellikle bu yöntem bir türev tarafından geçersiz kılınmamalıdır. Varsayılan uygulama, bu [`Location`](../location/) değerini argümanla birleştirir ve birleştirilmiş dizeyi argüman olarak [`WithLocation`](../withlocation/) yöntemine çağırır. Birleşim sonucu aşağıdaki şekilde tanımlanır: Argüman [`Separator`](../separator/) ile başlıyorsa, birleşim sonucu argümana eşittir; Aksi takdirde, eğer [`Location`](../location/) [`Separator`](../separator/) ile bitiyorsa, birleşim sonucu ` + ` olur; Aksi takdirde, sonuç ` + + ` olur.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MapLayersGenerator.MapLayersGenerator
-second_title: Aspose.GIS for .NET API Referansı
-description: MapLayersGenerator inşaatçı. Default_Constructor
+title: "MapLayersGenerator.MapLayersGenerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MapLayersGenerator yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerator/
 ---
 ## MapLayersGenerator constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public MapLayersGenerator()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapLayersGenerator](../)
-* ad alanı [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

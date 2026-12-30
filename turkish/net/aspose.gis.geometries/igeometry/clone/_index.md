@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu örneği klonlar.
+title: "IGeometry.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry metodu. Bu örneği klonlar"
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.geometries/igeometry/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

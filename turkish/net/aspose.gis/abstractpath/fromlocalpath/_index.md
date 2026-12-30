@@ -1,37 +1,37 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Aspose.GIS for .NET API Referansı
-description: AbstractPath yöntem. oluştururAbstractPath bu yerel dosya sistemindeki bir konumu temsil eder.
+title: "AbstractPath.FromLocalPath"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "AbstractPath yöntemi. Yerel dosya sisteminde bir konumu temsil eden bir AbstractPath oluşturur."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-oluşturur[`AbstractPath`](../) bu, yerel dosya sistemindeki bir konumu temsil eder.
+Yerel dosya sisteminde bir konumu temsil eden bir [`AbstractPath`](../) oluşturur.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Yerel dosya sistemindeki bir yol, örneğin`"C:\\dosya.shp"` veya`"D:\\dizin\\"`. |
+| yol | String | Yerel dosya sistemindeki bir yol, örneğin `"C:\\file.shp"` veya `"D:\\directory\\"`. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir[`AbstractPath`](../) tarafından tanımlanan konumu temsil eder.*path* .
+*path* tarafından tanımlanan konumu temsil eden bir [`AbstractPath`](../).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../)
-* ad alanı [Aspose.Gis](../../abstractpath/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

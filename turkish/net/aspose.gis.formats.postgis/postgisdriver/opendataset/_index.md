@@ -1,9 +1,9 @@
 ---
-title: PostGisDriver.OpenDataset
-second_title: Aspose.GIS for .NET API Referansı
-description: PostGisDriver yöntem. Veri kümesini açar.
+title: "PostGisDriver.OpenDataset"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PostGisDriver yöntemi. Veri kümesini açar"
 type: docs
-weight: 10
+weight: 30
 url: /tr/net/aspose.gis.formats.postgis/postgisdriver/opendataset/
 ---
 ## PostGisDriver.OpenDataset method
@@ -14,27 +14,27 @@ Veri kümesini açar.
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| connection | IDbConnection | Veritabanı bağlantısı açıldı. |
+| bağlantı | IDbConnection | Veritabanına açılmış bağlantı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`Dataset`](../../../aspose.gis/dataset/).
+Bir [`Dataset`](../../../aspose.gis/dataset/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağlantı`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Veri kümesi okunurken hata oluştu. |
+| ArgumentNullException | Bağlantı `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Veri seti okunurken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [PostGisDriver](../)
-* ad alanı [Aspose.Gis.Formats.PostGis](../../postgisdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

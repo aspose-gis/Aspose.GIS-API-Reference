@@ -1,41 +1,41 @@
 ---
-title: Class MixedGeometrySymbolizer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer sınıf. Geometri türüne göre bir özellik geometrisine doğru sembolleştiriciyi uygular.
+title: "Sınıf MixedGeometrySymbolizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer sınıfı. Geometri tipine göre bir özellik geometrisine doğru sembolleyiciyi uygular."
 type: docs
-weight: 1880
+weight: 4330
 url: /tr/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer class
 
-Geometri türüne göre bir özellik geometrisine doğru sembolleştiriciyi uygular.
+Bir özelliğin geometrisine, geometrik tipine göre doğru sembolizatörü uygular.
 
 ```csharp
 public class MixedGeometrySymbolizer : VectorSymbolizer
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Default_Constructor |
+| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Katmandaki çizgi geometrileri için kullanılacak bir simgeleyici belirtir. |
-| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Katmandaki nokta geometrileri için kullanılacak bir sembolleştirici belirtir. |
-| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Katmandaki çokgen geometrileri için kullanılacak bir simgeleyici belirtir. |
+| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Katmandaki çizgi geometrileri için kullanılacak bir sembolleyiciyi belirtir. |
+| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Katmandaki nokta geometrileri için kullanılacak bir sembolleyiciyi belirtir. |
+| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Katmandaki çokgen geometrileri için kullanılacak bir sembolleyiciyi belirtir. |
 
-### Notlar
+## Açıklamalar
 
-Bu, Karışık geometri türündeki katmanlar veya geometri koleksiyonları içeren katmanlar için kullanışlıdır.
+Bu, Mixed geometry türündeki katmanlar veya geometri koleksiyonları içeren katmanlar için faydalıdır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

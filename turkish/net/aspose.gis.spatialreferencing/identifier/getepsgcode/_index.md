@@ -1,27 +1,27 @@
 ---
-title: Identifier.GetEpsgCode
-second_title: Aspose.GIS for .NET API Referansı
-description: Identifier yöntem. Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa örn.  yetki adı EPSG ve yetki benzersiz tanımlayıcısı tam sayıdır  onu döndürür. Aksi takdirde  1. döndür
+title: "Identifier.GetEpsgCode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Identifier yöntemi. Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa, örneğin otorite adı EPSG ve otorite benzersiz tanımlayıcısı bir tamsayı ise, onu döndür. Aksi takdirde 1 döndür."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/identifier/getepsgcode/
 ---
 ## Identifier.GetEpsgCode method
 
-Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa (örn. - yetki adı "EPSG" ve yetki benzersiz tanımlayıcısı tam sayıdır) - onu döndürür. Aksi takdirde - -1. döndür
+Bu nesne geçerli bir EPSG tanımlayıcısını temsil ediyorsa (ör. - yetki adı "EPSG" ve yetki benzersiz tanımlayıcısı bir tamsayıdır) - onu döndür. Aksi takdirde -1 döndür.
 
 ```csharp
 public int GetEpsgCode()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu nesne tarafından temsil edilen EPSG tanımlayıcısı. Bu nesne bir EPSG tanımlayıcısını temsil etmiyorsa - -1. döndür
+Bu nesne tarafından temsil edilen EPSG tanımlayıcısı. Nesne bir EPSG tanımlayıcısını temsil etmiyorsa -1 döndür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../identifier/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

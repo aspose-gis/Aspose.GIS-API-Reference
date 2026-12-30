@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.GetHashCode
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection yöntem. Varsayılan karma işlevi olarak işlev görür.
+title: "GeometryCollection.GetHashCode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection yöntemi. Varsayılan hash işlevi olarak hizmet eder"
 type: docs
 weight: 160
 url: /tr/net/aspose.gis.geometries/geometrycollection/gethashcode/
 ---
 ## GeometryCollection.GetHashCode method
 
-Varsayılan karma işlevi olarak işlev görür.
+Varsayılan hash işlevi olarak hizmet verir.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Geçerli nesne için bir karma kod.
+Mevcut nesne için bir hash kodu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

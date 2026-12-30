@@ -1,30 +1,30 @@
 ---
-title: Map.Padding
-second_title: Aspose.GIS for .NET API Referansı
-description: Map mülk. Kapsama eklenecek dolguyu belirtir.
+title: "Map.Padding"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map özelliği. Kapsama eklenecek dolguyu belirtir."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-Kapsama eklenecek dolguyu belirtir.
+Kapsama eklemek için dolgu miktarını belirtir.
 
 ```csharp
 public Measurement Padding { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Değer negatif. |
+| ArgumentOutOfRangeException | Değer negatiftir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

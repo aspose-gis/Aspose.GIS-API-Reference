@@ -1,30 +1,30 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LongitudeAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystemParameters mülk. Boylamı tanımlayan eksen. Varsayılan doğu yönüne sahip eksendir.
+title: "GeographicSpatialReferenceSystemParameters.LongitudeAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystemParameters özelliği. Boylamı tanımlayan eksen. Varsayılan, doğu yönünde bir eksendir."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LongitudeAxis property
 
-Boylamı tanımlayan eksen. Varsayılan, doğu yönüne sahip eksendir.
+Boylamı tanımlayan eksen. Varsayılan, doğu yönünde bir eksendir.
 
 ```csharp
 public Axis LongitudeAxis { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Eksen yönü doğru değilse ayarlayıcıdan atılırEast veyaWest . |
+| ArgumentException | Eksen yönü Doğu veya Batı değilse ayarlayıcıdan fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

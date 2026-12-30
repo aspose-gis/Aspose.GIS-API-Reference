@@ -1,40 +1,40 @@
 ---
-title: Class KmlIconStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconStyle sınıf. Bir kmlPoint geometrisine sahip kmlYer İşaretleri ve kmlPhotoOverlay simgelerinin bir dünya tarayıcısının listesinde ve coğrafi görünümlerde nasıl çizildiğini belirtir.
+title: "Sınıf KmlIconStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconStyle sınıfı. kmlPlacemarks ve kmlPoint geometrisine sahip kmlPhotoOverlay için simgelerin bir earth browsers listesinde ve coğrafi görünümlerde nasıl çizildiğini belirtir."
 type: docs
-weight: 490
+weight: 2130
 url: /tr/net/aspose.gis.formats.kml.styles/kmliconstyle/
 ---
 ## KmlIconStyle class
 
-Bir kml:Point geometrisine sahip kml:Yer İşaretleri ve kml:PhotoOverlay simgelerinin bir dünya tarayıcısının listesinde ve coğrafi görünümlerde nasıl çizildiğini belirtir.
+Bir earth tarayıcısının liste ve coğrafi görünümlerinde kml:Placemarks ve kml:PhotoOverlay için kml:Point geometrisiyle ikonların nasıl çizildiğini belirtir.
 
 ```csharp
 public class KmlIconStyle : KmlAbstractColorStyle
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [KmlIconStyle](kmliconstyle/)() | Default_Constructor |
+| [KmlIconStyle](kmliconstyle/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Grafik öğesinin rengini belirtir. Varsayılan değerWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Grafik öğesinin renk modunu belirtir. Varsayılan Değer: normal. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Grafik öğesinin rengini belirtir. Varsayılan değer Beyaz. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Grafik öğesinin renk modunu belirtir. Varsayılan değer: normal. |
 | [Heading](../../aspose.gis.formats.kml.styles/kmliconstyle/heading/) { get; set; } | Yön (Kuzey, Güney, Doğu, Batı), ondalık derece cinsinden. Değerler 0 (Kuzey) ile 360 derece arasında değişir. Varsayılan Değer '0'dır. |
-| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Yer İşaretinde belirtilen Noktaya sabitlenen simge üzerindeki referans noktasının konumunu belirtir. Varsayılan değer:`null` HotSpot'un kaçırıldığı anlamına gelir. |
-| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | Kaynak konumunu belirtir. Varsayılan değer:`null` Simgenin kaçırıldığı anlamına gelir. |
-| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | Grafik öğeye uygulanacak bir ölçek faktörünü belirtir. Varsayılan Değer '1'dir. |
+| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Placemark içinde belirtilen Noktaya sabitlenen simge üzerindeki referans noktasının konumunu belirtir. Varsayılan değer `null` ise HotSpot eksiktir. |
+| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | Kaynak konumunu belirtir. Varsayılan değer `null` ise Simge eksiktir. |
+| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | Grafik öğesine uygulanacak bir ölçek faktörünü belirtir. Varsayılan Değer '1'dir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

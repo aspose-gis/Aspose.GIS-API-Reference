@@ -1,52 +1,52 @@
 ---
-title: Class GeographicDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.GeographicDatum sınıf. Coğrafi veri dünyadaki belirli bir yerle enlem ve boylamı ilişkilendirir.
+title: "Sınıf GeographicDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.GeographicDatum sınıfı. Geographic datum, boylam ve enlemi yeryüzündeki belirli bir konuma ilişkilendirir"
 type: docs
-weight: 2120
+weight: 4570
 url: /tr/net/aspose.gis.spatialreferencing/geographicdatum/
 ---
 ## GeographicDatum class
 
-Coğrafi veri, dünyadaki belirli bir yerle enlem ve boylamı ilişkilendirir.
+Coğrafi datum, uzunluk ve enlemi dünyadaki belirli bir konumla ilişkilendirir.
 
 ```csharp
 public class GeographicDatum : IdentifiableObject
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [GeographicDatum](geographicdatum/)(string, Ellipsoid, BursaWolfParameters, Identifier) | Yeni örnek oluşturur. |
+| [GeographicDatum](geographicdatum/)(string, Ellipsoid, BursaWolfParameters, Identifier) | Yeni bir örnek oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Etrs89](../../aspose.gis.spatialreferencing/geographicdatum/etrs89/) { get; } | ETRS 89 verisi. |
-| static [Nad83](../../aspose.gis.spatialreferencing/geographicdatum/nad83/) { get; } | NAD 83 verisi. |
-| static [Osgb36](../../aspose.gis.spatialreferencing/geographicdatum/osgb36/) { get; } | OSGB 1936 verisi. |
-| static [Wgs72](../../aspose.gis.spatialreferencing/geographicdatum/wgs72/) { get; } | WGS 72 verisi. |
-| static [Wgs84](../../aspose.gis.spatialreferencing/geographicdatum/wgs84/) { get; } | WGS 84 verisi. |
-| [Ellipsoid](../../aspose.gis.spatialreferencing/geographicdatum/ellipsoid/) { get; } | Elipsoid, bu veride Dünya'ya yaklaşmak için kullanıldı. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Bu nesne tanımlayıcı EPSG tanımlayıcı ise - kodunu döndürün. Aksi takdirde - -1. döndür |
+| static [Etrs89](../../aspose.gis.spatialreferencing/geographicdatum/etrs89/) { get; } | ETRS 89 datum. |
+| static [Nad83](../../aspose.gis.spatialreferencing/geographicdatum/nad83/) { get; } | NAD 83 datum. |
+| static [Osgb36](../../aspose.gis.spatialreferencing/geographicdatum/osgb36/) { get; } | OSGB 1936 datum. |
+| static [Wgs72](../../aspose.gis.spatialreferencing/geographicdatum/wgs72/) { get; } | WGS 72 datum. |
+| static [Wgs84](../../aspose.gis.spatialreferencing/geographicdatum/wgs84/) { get; } | WGS 84 datum. |
+| [Ellipsoid](../../aspose.gis.spatialreferencing/geographicdatum/ellipsoid/) { get; } | Ellipsoid, bu datumda Dünya'yı yaklaşık olarak temsil etmek için kullanılır. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Eğer bu nesnenin tanımlayıcısı EPSG tanımlayıcısı ise kodunu döndürür. Aksi takdirde -1 döndürür. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Bu tanımlanabilir nesnenin tanımlayıcısı. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Bu nesnenin adı. |
-| [ToWgs84Parameters](../../aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/) { get; } | Bu verideki koordinatları WGS84 verisindeki koordinatlara dönüştürmek için kullanılabilecek BursaWolfParamters. |
+| [ToWgs84Parameters](../../aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/) { get; } | BursaWolfParamters, bu datumdaki koordinatları WGS84 datumundaki koordinatlara dönüştürmek için kullanılabilir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum) | İki datumun eşdeğer olup olmadığını belirler. Eşdeğer datumların aynı koordinatları Dünya'daki aynı yerle eşleşir. Eşdeğer datumların bazı parametreleri farklı olabilir, örneğin[`Name`](../identifiableobject/name/) . |
+| [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum) | İki datumun eşdeğer olup olmadığını belirler. Eşdeğer datumların aynı koordinatları, Dünya üzerindeki aynı yeri eşleştirir. Eşdeğer datumların bazı parametreleri farklı olabilir, örneğin [`Name`](../identifiableobject/name/). |
 | override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
-| static [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum, GeographicDatum) | İki datumun eşdeğer olup olmadığını belirler. Eşdeğer datumların aynı koordinatları Dünya'daki aynı yerle eşleşir. Eşdeğer datumların bazı parametreleri farklı olabilir, örneğin[`Name`](../identifiableobject/name/) . |
+| static [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum, GeographicDatum) | İki datumun eşdeğer olup olmadığını belirler. Eşdeğer datumların aynı koordinatları, Dünya üzerindeki aynı yeri eşleştirir. Eşdeğer datumların bazı parametreleri farklı olabilir, örneğin [`Name`](../identifiableobject/name/). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [IdentifiableObject](../identifiableobject/)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

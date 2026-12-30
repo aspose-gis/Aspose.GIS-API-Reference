@@ -1,7 +1,7 @@
 ---
-title: CircularString.StartPoint
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString mülk. Eğrinin başlangıç noktasının bir kopyasını döndürür.
+title: "CircularString.StartPoint"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString özelliği. Eğrinin başlangıç noktasının bir kopyasını döndürür"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.geometries/circularstring/startpoint/
@@ -14,17 +14,17 @@ Eğrinin başlangıç noktasının bir kopyasını döndürür.
 public override IPoint StartPoint { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Geometri boş. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

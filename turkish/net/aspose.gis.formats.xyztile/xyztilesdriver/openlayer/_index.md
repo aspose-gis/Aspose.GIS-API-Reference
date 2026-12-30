@@ -1,39 +1,39 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: XyzTilesDriver yöntem. Döşeme setini açar.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "XyzTilesDriver yöntemi. Döşeme kümesini açar"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
 ---
 ## XyzTilesDriver.OpenLayer method
 
-Döşeme setini açar.
+Döşeme kümesini açar.
 
 ```csharp
 public XyzTiles OpenLayer(XyzConnection connection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| connection | XyzConnection | XyzTiles formatı için bir bağlantı. |
+| bağlantı | XyzConnection | XyzTiles formatı için bir bağlantı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`XyzTiles`](../../xyztiles/).
+Bir [`XyzTiles`](../../xyztiles/) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağlantı`null`. |
+| ArgumentNullException | Bağlantı `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

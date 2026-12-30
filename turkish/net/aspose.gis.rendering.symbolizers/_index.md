@@ -1,37 +1,37 @@
 ---
-title: Aspose.Gis.Rendering.Symbolizers
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers ad alanı işleme vektör özelliklerini yapılandırmak için sınıflar sağlar.
+title: "Aspose.Gis.Rendering.Symbolizers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers ad alanı, vektör özelliklerinin render edilmesini yapılandırmak için sınıflar sağlar."
 type: docs
-weight: 360
+weight: 740
 url: /tr/net/aspose.gis.rendering.symbolizers/
 ---
-`Aspose.Gis.Rendering.Symbolizers` ad alanı, işleme vektör özelliklerini yapılandırmak için sınıflar sağlar.
+`Aspose.Gis.Rendering.Symbolizers` ad alanı, vektör özelliklerinin render edilmesini yapılandırmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [GeometryGenerator](./geometrygenerator/) | Oluşturmadan önce özelliğin geometrisini değiştirmek için bir simgeleyici süsleyin. |
-| [LayeredSymbolizer](./layeredsymbolizer/) | Diğer birçok sembolleştiriciyi oluşturan bir sembol. |
-| [MarkerCluster](./markercluster/) | İşaret kümesi sembolleştiricisi. |
-| [MarkerLine](./markerline/) | İşaret çizgisi sembolleştiricisi. |
-| [MarkerPatternFill](./markerpatternfill/) | İşaretleyici desen dolgu sembolleştiricisi. |
-| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Geometri türüne göre bir özellik geometrisine doğru sembolleştiriciyi uygular. |
-| [NullVectorSymbolizer](./nullvectorsymbolizer/) | `NullSymbolizer` hiçbir şey çizmez ve uygulandığı bir geometrinin oluşturulmasını etkili bir şekilde atlar. |
-| [RasterImageMarker](./rasterimagemarker/) | Bu simgeleyici, sağlanan bir raster görüntüyü oluşturur. |
-| [Rule](./rule/) | için kullanıcı tanımlı bir kural[`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) . |
-| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Kullanıcı tanımlı kurallara göre özellik geometrilerine bir sembolleştirici uygular. |
-| [SimpleFill](./simplefill/) | Basit çokgen simgeleyici. |
-| [SimpleLine](./simpleline/) | Basit çizgi simgeleyici. |
-| [SimpleMarker](./simplemarker/) | Basit nokta sembolleştiricisi. |
-| [VectorSymbolizer](./vectorsymbolizer/) | Vektör özelliklerini oluşturan semboller için soyut kök sınıf. |
-## numaralandırma
+| [GeometryGenerator](./geometrygenerator/) | Render edilmeden önce özelliğin geometrisini değiştirmek için bir sembolizatörü süsleyin. |
+| [LayeredSymbolizer](./layeredsymbolizer/) | Birden fazla diğer sembolizatörü render eden bir sembolizatör. |
+| [MarkerCluster](./markercluster/) | İşaretçi küme sembolizatörü. |
+| [MarkerLine](./markerline/) | İşaretçi çizgi sembolizatörü. |
+| [MarkerPatternFill](./markerpatternfill/) | İşaretçi desen dolgu sembolizatörü. |
+| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Bir özelliğin geometrisine, geometrik tipine göre doğru sembolizatörü uygular. |
+| [NullVectorSymbolizer](./nullvectorsymbolizer/) | `NullSymbolizer` hiçbir şey çizmez ve uygulandığı geometriyi etkili bir şekilde işleme atlar. |
+| [RasterImageMarker](./rasterimagemarker/) | Bu sembolizatör sağlanan bir raster görüntüyü işler. |
+| [Rule](./rule/) | Kullanıcı tanımlı bir kural [`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/). |
+| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Kullanıcı tanımlı kurallara göre bir sembolizatörü özellik geometrilerine uygular. |
+| [SimpleFill](./simplefill/) | Basit çokgen sembolizatörü. |
+| [SimpleLine](./simpleline/) | Basit çizgi sembolizatörü. |
+| [SimpleMarker](./simplemarker/) | Basit nokta sembolizatörü. |
+| [VectorSymbolizer](./vectorsymbolizer/) | Vektör özelliklerini işleyen sembolizatörler için soyut kök sınıf. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
 | [HorizontalAnchor](./horizontalanchor/) | Yatay olarak hizalanacak tarafı belirtir. |
-| [MarkerShapeType](./markershapetype/) | İşaretçinin bir şekil türü. |
+| [MarkerShapeType](./markershapetype/) | İşaretçinin şekil türü. |
 | [RenderingOrder](./renderingorder/) | İşleme sırasını belirler. |
 | [VerticalAnchor](./verticalanchor/) | Dikey olarak hizalanacak tarafı belirtir. |
 

@@ -1,44 +1,44 @@
 ---
-title: Class FeatureAttributeCollection
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.FeatureAttributeCollection sınıf. birFeatureAttributeCollection için hangi özelliklerin kullanılabileceğini tanımlar.Feature .
+title: "Sınıf FeatureAttributeCollection"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.FeatureAttributeCollection sınıfı. Bir FeatureAttributeCollection, bir Özellik için hangi özniteliklerin mevcut olduğunu tanımlar."
 type: docs
-weight: 150
+weight: 1640
 url: /tr/net/aspose.gis/featureattributecollection/
 ---
 ## FeatureAttributeCollection class
 
-bir`FeatureAttributeCollection` için hangi özelliklerin kullanılabileceğini tanımlar.[`Feature`](../feature/) .
+`FeatureAttributeCollection` bir [`Feature`](../feature/) için hangi özniteliklerin mevcut olduğunu tanımlar.
 
 ```csharp
 public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | Bir dosyadaki özelliklerin sayısını alır.[`Feature`](../feature/) . |
-| [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | Bu özellik koleksiyonunun kilitli olup olmadığını gösteren bir değer alır. |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | Şunu alır veya ayarlar:[`FeatureAttribute`](../featureattribute/) belirtilen dizinde. |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | Şunu alır veya ayarlar:[`FeatureAttribute`](../featureattribute/) belirtilen bir adla. |
+| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | [`Feature`](../feature/) içindeki öznitelik sayısını alır. |
+| [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | Bu öznitelik koleksiyonunun kilitli olup olmadığını gösteren bir değeri alır. |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | Belirtilen indeksteki [`FeatureAttribute`](../featureattribute/) alır veya ayarlar. |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | Belirtilen bir adla [`FeatureAttribute`](../featureattribute/) alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Add](../../aspose.gis/featureattributecollection/add/)(FeatureAttribute) | Koleksiyona bir öznitelik ekler. |
 | [Contains](../../aspose.gis/featureattributecollection/contains/)(string) | Öznitelik koleksiyonunun belirtilen ada sahip bir öznitelik içerip içermediğini belirler. |
-| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür. |
-| [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | Özniteliği arar ve sıfır tabanlı dizinini döndürür. |
-| [Lock](../../aspose.gis/featureattributecollection/lock/)() | Daha fazla değişikliği önlemek için bu öznitelik koleksiyonunu kilitler. |
+| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | Koleksiyon içinde yineleme yapan bir enumerator döndürür. |
+| [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | Özniteliği arar ve sıfır tabanlı indeksini döndürür. |
+| [Lock](../../aspose.gis/featureattributecollection/lock/)() | Bu öznitelik koleksiyonunu kilitleyerek daha fazla değişikliği önler. |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove)(int) | Özniteliği koleksiyondan kaldırır. |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove_1)(string) | Özniteliği koleksiyondan kaldırır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttribute](../featureattribute/)
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Class WebTiles
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.Web.WebTiles sınıf. Web döşemelerine erişim sağlar.
+title: "Sınıf WebTiles"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.Web.WebTiles sınıfı. Web karolarına erişim sağlar"
 type: docs
-weight: 1450
+weight: 3890
 url: /tr/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-Web döşemelerine erişim sağlar.
+Web döşemelere erişim sağlar.
 
 ```csharp
 public abstract class WebTiles : IDisposable
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Yönetilmeyen kaynakları serbest bırakma, serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Uygulama tanımlı, yönetilmeyen kaynakları serbest bırakma, bırakma veya sıfırlama ile ilişkili görevleri gerçekleştirir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

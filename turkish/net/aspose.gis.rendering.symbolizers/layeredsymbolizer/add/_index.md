@@ -1,28 +1,28 @@
 ---
-title: LayeredSymbolizer.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: LayeredSymbolizer yöntem. Belirtilen sembolleştiriciyi ekler.
+title: "LayeredSymbolizer.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LayeredSymbolizer yöntemi. Belirtilen sembolizatörü ekler"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
 ---
 ## LayeredSymbolizer.Add method
 
-Belirtilen sembolleştiriciyi ekler.
+Belirtilen sembolleyiciyi ekler.
 
 ```csharp
 public void Add(VectorSymbolizer symbolizer)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Eklenecek simge. |
+| symbolizer | VectorSymbolizer | Eklenecek sembolizatör. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

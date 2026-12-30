@@ -1,28 +1,28 @@
 ---
-title: Interface IAttributesConverter
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.IAttributesConverter arayüz. Katman nitelikleri için özel dönüştürücü.
+title: "Arayüz IAttributesConverter"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.IAttributesConverter arayüzü. Katman öznitelikleri için özel bir dönüştürücü"
 type: docs
-weight: 1250
+weight: 3030
 url: /tr/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-Katman nitelikleri için özel dönüştürücü.
+Katman öznitelikleri için özel bir dönüştürücü.
 
 ```csharp
 public interface IAttributesConverter
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Bir[`FeatureAttribute`](../featureattribute/) hedef katman için gerektiği kadar. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Hedef katman için gerekli olduğunda bir [`FeatureAttribute`](../featureattribute/) ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

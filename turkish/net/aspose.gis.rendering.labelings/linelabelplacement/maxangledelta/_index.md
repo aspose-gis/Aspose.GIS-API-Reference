@@ -1,29 +1,29 @@
 ---
-title: LineLabelPlacement.MaxAngleDelta
-second_title: Aspose.GIS for .NET API Referansı
-description: LineLabelPlacement mülk. ile kullanıldığındaCurvedkavisli bir etikette iki sonraki karakter arasındaki derece cinsinden maksimum açıyı ayarlar. Varsayılan 25.
+title: "LineLabelPlacement.MaxAngleDelta"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineLabelPlacement özelliği. Curved ile kullanıldığında, eğimli bir etikette ardışık iki karakter arasındaki maksimum açıyı derece cinsinden ayarlar. Varsayılan 25'tir."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/
 ---
 ## LineLabelPlacement.MaxAngleDelta property
 
-ile kullanıldığındaCurvedkavisli bir etikette iki sonraki karakter arasındaki derece cinsinden maksimum açıyı ayarlar. Varsayılan 25.
+Curved ile kullanıldığında, eğimli bir etikette iki ardışık karakter arasındaki maksimum açı (derece) ayarlar. Varsayılan 25'tir.
 
 ```csharp
 public double MaxAngleDelta { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Değer negatif. |
+| ArgumentException | Değer negatiftir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

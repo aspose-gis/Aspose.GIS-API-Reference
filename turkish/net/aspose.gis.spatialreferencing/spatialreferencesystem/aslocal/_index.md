@@ -1,30 +1,30 @@
 ---
-title: SpatialReferenceSystem.AsLocal
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Dönüştürülmüş bu SRSyi döndürürLocalSpatialReferenceSystem . KullanımType dönüşümün mümkün olup olmadığını öğrenmek için.
+title: "SpatialReferenceSystem.AsLocal"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'yi LocalSpatialReferenceSystem'e dönüştürülmüş olarak döndürür. Dönüşümün mümkün olup olmadığını öğrenmek için Type kullanın"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/
 ---
 ## SpatialReferenceSystem.AsLocal property
 
-Dönüştürülmüş bu SRS'yi döndürür[`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . Kullanım[`Type`](../type/) dönüşümün mümkün olup olmadığını öğrenmek için.
+Bu SRS'yi [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) olarak dönüştürür. Dönüşümün mümkün olup olmadığını öğrenmek için [`Type`](../type/) kullanın.
 
 ```csharp
 public virtual LocalSpatialReferenceSystem AsLocal { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | InvalidOperationException | Dönüşüm mümkün değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

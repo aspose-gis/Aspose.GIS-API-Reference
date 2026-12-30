@@ -1,30 +1,30 @@
 ---
-title: Unit.Unit
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit inşaatçı. Yeni örnek oluştur.
+title: "Unit.Unit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit yapıcı. Yeni bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/unit/unit/
 ---
 ## Unit constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public Unit(string name, double factor, Identifier identifier = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| name | String | birimin adı. |
-| factor | Double | Uzunluk birimi ise metreyi veya bu açı birimiyse radyanı çarpanlara ayırın. |
-| identifier | Identifier | Birim tanımlayıcısı. |
+| ad | String | Unit'in adı. |
+| factor | Double | Metreye faktör, eğer bu bir uzunluk birimi ise, ya da radyana faktör, eğer bu bir açı birimi ise. |
+| tanımlayıcı | Tanımlayıcı | Unit'in tanımlayıcısı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

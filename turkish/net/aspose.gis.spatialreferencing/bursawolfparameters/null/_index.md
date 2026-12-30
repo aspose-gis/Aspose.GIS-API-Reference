@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Null
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters mülk. Parametrelerin bilinmediğini gösteren özel değer.
+title: "BursaWolfParameters.Null"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters özelliği. Parametrelerin bilinmediğini gösteren özel değer"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/null/
@@ -14,10 +14,10 @@ Parametrelerin bilinmediğini gösteren özel değer.
 public static BursaWolfParameters Null { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

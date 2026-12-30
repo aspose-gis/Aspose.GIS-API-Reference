@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence mülk. Buradaki özellikler için özel özniteliklerin koleksiyonunu alırVectorLayer .
+title: "FeaturesSequence.Attributes"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence özelliği. Bu VectorLayer içindeki özellikler için özel özniteliklerin koleksiyonunu alır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-Buradaki özellikler için özel özniteliklerin koleksiyonunu alır[`VectorLayer`](../../vectorlayer/) .
+Bu [`VectorLayer`](../../vectorlayer/) içindeki özellikler için özel özniteliklerin koleksiyonunu alır.
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Özniteliklerin toplanması.
+Niteliklerin koleksiyonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

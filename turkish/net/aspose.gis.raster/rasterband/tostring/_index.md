@@ -1,7 +1,7 @@
 ---
-title: RasterBand.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterBand yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "RasterBand.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterBand yöntemi. Geçerli nesneyi temsil eden bir dize döndürür."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster/rasterband/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterBand](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterband/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

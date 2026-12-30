@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.PathToTempFile
-second_title: Aspose.GIS for .NET API Referansı
-description: GdalOptions mülk. Geçici dosyaların yolu.
+title: "GdalOptions.PathToTempFile"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GdalOptions özelliği. Geçici dosyaların yolu"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.gdal/gdaloptions/pathtotempfile/
@@ -14,10 +14,10 @@ Geçici dosyaların yolu.
 public string PathToTempFile { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GdalOptions](../)
-* ad alanı [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

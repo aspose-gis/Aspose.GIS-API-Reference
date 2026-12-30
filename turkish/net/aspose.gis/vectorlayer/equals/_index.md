@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
+title: "VectorLayer.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler"
 type: docs
 weight: 130
 url: /tr/net/aspose.gis/vectorlayer/equals/
@@ -14,18 +14,18 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public override bool Equals(object obj)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | obj | Object | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-true belirtilen nesne geçerli nesneye eşitse; Aksi takdirde, yanlış.
+true eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

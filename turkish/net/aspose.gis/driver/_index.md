@@ -1,22 +1,22 @@
 ---
-title: Class Driver
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Driver sınıf. CBS verilerine giden sürücüler için bir temel sınıf.
+title: "Sınıf Driver"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Driver sınıfı. GIS verileri için sürücüler için temel sınıf"
 type: docs
-weight: 90
+weight: 1440
 url: /tr/net/aspose.gis/driver/
 ---
 ## Driver class
 
-CBS verilerine giden sürücüler için bir temel sınıf.
+GIS verileri için sürücülerin temel sınıfı.
 
 ```csharp
 public abstract class Driver
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

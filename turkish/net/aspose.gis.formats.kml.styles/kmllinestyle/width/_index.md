@@ -1,23 +1,23 @@
 ---
-title: KmlLineStyle.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlLineStyle mülk. Çizginin piksel cinsinden genişliği. Varsayılan Değer 1dir.
+title: "KmlLineStyle.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlLineStyle özelliği. Çizginin piksel cinsinden genişliği. Varsayılan değer 1."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.kml.styles/kmllinestyle/width/
 ---
 ## KmlLineStyle.Width property
 
-Çizginin piksel cinsinden genişliği. Varsayılan Değer '1'dir.
+Çizginin genişliği, piksel cinsinden. Varsayılan Değer '1'dir.
 
 ```csharp
 public double Width { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlLineStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

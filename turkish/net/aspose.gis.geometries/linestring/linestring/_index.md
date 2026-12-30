@@ -1,78 +1,78 @@
 ---
-title: LineString.LineString
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString inşaatçı. Yeni bir örneğini başlatır.LineString sınıf.
+title: "LineString.LineString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString yapıcı. LineString sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/linestring/linestring/
 ---
 ## LineString() {#constructor}
 
-Yeni bir örneğini başlatır.[`LineString`](../) sınıf.
+[`LineString`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public LineString()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`LineString`](../) sınıf.
+[`LineString`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public LineString(IEnumerable<IPoint> collection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Puanların toplanması. |
+| koleksiyon | IEnumerable`1 | Noktaların koleksiyonu. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | Herhangi bir nokta boş (onun[`IsEmpty`](../../igeometry/isempty/) dır-dir`true`). |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | Herhangi bir nokta boşsa (onun [`IsEmpty`](../../igeometry/isempty/) `true` olur). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(ILineString) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`LineString`](../) sınıf.
+[`LineString`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public LineString(ILineString other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | ILineString | Verilerin kopyalanacağı diğer satır. |
+| diğer | ILineString | Veri kopyalanacak diğer çizgi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

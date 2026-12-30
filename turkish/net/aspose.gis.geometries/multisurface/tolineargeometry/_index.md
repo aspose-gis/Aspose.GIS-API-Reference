@@ -1,66 +1,66 @@
 ---
-title: MultiSurface.ToLinearGeometry
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiSurface yöntem. Varsayılanı kullanarak bu geometrinin yaklaşık veya eşdeğer eğri olmayan sürümünü alırhata payı .
+title: "MultiSurface.ToLinearGeometry"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiSurface yöntemi. Bu geometrinin varsayılan tolerans kullanılarak yaklaşık veya eşdeğer eğrisiz sürümünü alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/multisurface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_4}
 
-Varsayılanı kullanarak bu geometrinin yaklaşık veya eşdeğer eğri olmayan sürümünü alır`hata payı` .
+Bu geometrinin varsayılan `tolerance` kullanılarak yaklaşık veya eşdeğer eğri olmayan sürümünü alır.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir[`IMultiPolygon`](../../imultipolygon/) buna yaklaşan veya buna eşdeğer olan[`IMultiSurface`](../../imultisurface/). Bu şuna eşdeğerdir:[`ToLinearGeometry`](../../imultisurface/tolineargeometry/) with varsayılan`hata payı` . Varsayılan`hata payı` s değeri bağlıdır[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) Bu geometrinin 'si:  Öngörülen SRS Toleransı için 0,001 metredir (SRS birimlerinde) Coğrafi SRS Toleransı için`1e-5` derece (SRS birimlerinde) Bilinmeyen SRS Toleransı için`1e-5` Hangi dönüşümlerin uygulandığına ilişkin daha fazla ayrıntı için bkz.[`ToLinearGeometry`](../../imultisurface/tolineargeometry/) belirtim.
+Bu [`IMultiPolygon`](../../imultipolygon/) [`IMultiSurface`](../../imultisurface/) nesnesine yaklaşık veya eşdeğer bir nesnedir. Bu, varsayılan `tolerance` ile [`ToLinearGeometry`](../../imultisurface/tolineargeometry/) eşdeğeridir. Varsayılan `tolerance` değeri bu geometrinin [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) değerine bağlıdır:  Projeksiyonlu SRS için Tolerans 0.001 metre (SRS birimlerinde)  Coğrafi SRS için Tolerans `1e-5` derece (SRS birimlerinde)  Bilinmeyen SRS için Tolerans `1e-5`  Uygulanan dönüşümler hakkında daha fazla ayrıntı için [`ToLinearGeometry`](../../imultisurface/tolineargeometry/) spesifikasyonuna bakınız.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Bu geometri o kadar geçersiz ki işlem tamamlanamıyor. |
+| InvalidOperationException | Bu geometri, işlemin tamamlanamamasına neden olacak şekilde geçersizdir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IMultiPolygon](../../imultipolygon/)
 * class [MultiSurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../multisurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_5}
 
-Belirtilen geometriyi kullanarak bu geometrinin yaklaşık veya eşdeğer eğri olmayan versiyonunu alır.`hata payı` .
+Bu geometrinin belirtilen `tolerance` kullanılarak yaklaşık veya eşdeğer eğri olmayan sürümünü alır.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry(double tolerance)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| tolerance | Double | `hata payı`kullanmak. Sonucun şundan daha az olması garanti edilir:`hata payı` geometriyi lineerleştirmek için gereken nokta sayısı kadran başına maksimum değeri aşmadığı sürece, şu anda 10000 noktaya eşittir. |
+| tolerans | Double | Kullanılacak `tolerance`. Sonuç, eğrisel geometriye olan mesafesi `tolerance` değerinden daha az olacak şekilde garantilenir, ancak geometrinin doğrusal hale getirilmesi için gereken nokta sayısı, şu anda 10000 nokta olan dörtgen başına maksimum değeri aşarsa bu garanti geçerli olmaz. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bir[`IMultiPolygon`](../../imultipolygon/) buna yaklaşan veya buna eşdeğer olan[`IMultiSurface`](../../imultisurface/) :  Bu nesne ise[`IMultiPolygon`](../../imultipolygon/) kendisi sonuç bu object ile eşdeğerdir Bu nesne değilse[`IMultiPolygon`](../../imultipolygon/) - tüm yüzeyler doğrusallaştırılmış ve yeni`IMultiPolygon` oluşturuldu
+Bu [`IMultiPolygon`](../../imultipolygon/) [`IMultiSurface`](../../imultisurface/) nesnesine yaklaşık veya eşdeğer bir nesnedir:  Eğer bu nesne kendisi bir [`IMultiPolygon`](../../imultipolygon/) ise sonuç bu nesneye eşdeğerdir. Eğer bu nesne bir [`IMultiPolygon`](../../imultipolygon/) değilse - tüm yüzeyler doğrusal hale getirilir ve yeni bir `IMultiPolygon` oluşturulur
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | `hata payı` küçüktür veya eşittir`0` . |
-| InvalidOperationException | Bu geometri o kadar geçersiz ki işlem tamamlanamıyor. |
+| ArgumentOutOfRangeException | `tolerance` `0`'a eşit veya daha küçüktür. |
+| InvalidOperationException | Bu geometri, işlemin tamamlanamamasına neden olacak şekilde geçersizdir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IMultiPolygon](../../imultipolygon/)
 * class [MultiSurface](../)
-* ad alanı [Aspose.Gis.Geometries](../../multisurface/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

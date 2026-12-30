@@ -1,9 +1,9 @@
 ---
-title: Drivers.SqlServer
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. SQL Server veritabanı için bir sürücü.
+title: "Drivers.SqlServer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. SQL Server veritabanı için bir sürücü"
 type: docs
-weight: 170
+weight: 220
 url: /tr/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
@@ -14,11 +14,11 @@ SQL Server veritabanı için bir sürücü.
 public static SqlServerDriver SqlServer { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

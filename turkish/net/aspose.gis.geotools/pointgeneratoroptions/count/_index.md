@@ -1,7 +1,7 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: PointGeneratorOptions mülk. Oluşturulacak nokta sayısı.
+title: "PointGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointGeneratorOptions özelliği. Oluşturulacak nokta sayısı"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geotools/pointgeneratoroptions/count/
@@ -14,10 +14,10 @@ Oluşturulacak nokta sayısı.
 public int Count { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PointGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

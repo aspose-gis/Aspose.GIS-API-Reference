@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterCellSize yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "RasterCellSize.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterCellSize yöntemi. Geçerli nesneyi temsil eden bir dize döndürür"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.raster/rastercellsize/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterCellSize](../)
-* ad alanı [Aspose.Gis.Raster](../../rastercellsize/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

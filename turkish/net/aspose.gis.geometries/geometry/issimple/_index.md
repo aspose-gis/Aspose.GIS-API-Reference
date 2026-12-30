@@ -1,7 +1,7 @@
 ---
-title: Geometry.IsSimple
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry mülk. Bu örneğin SFA açısından basit olup olmadığını gösteren bir değer alır.
+title: "Geometry.IsSimple"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry özelliği. Bu örneğin SFA bakış açısından basit olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.geometries/geometry/issimple/
@@ -14,10 +14,10 @@ Bu örneğin SFA açısından basit olup olmadığını gösteren bir değer al�
 public bool IsSimple { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

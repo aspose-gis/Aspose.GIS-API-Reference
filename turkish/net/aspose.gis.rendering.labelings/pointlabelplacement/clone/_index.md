@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: PointLabelPlacement yöntem. Bu örneği klonlar.
+title: "PointLabelPlacement.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PointLabelPlacement yöntemi. Bu örneği klonlar"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering.labelings/pointlabelplacement/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override LabelPlacement Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin bir klonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelPlacement](../../labelplacement/)
 * class [PointLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

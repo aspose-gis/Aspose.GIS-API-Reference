@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleFill yöntem. Bu örneği klonlar.
+title: "SimpleFill.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleFill metodu. Bu örneği klonlar."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.rendering.symbolizers/simplefill/clone/
@@ -14,14 +14,14 @@ Bu örneği klonlar.
 public SimpleFill Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin bir klonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

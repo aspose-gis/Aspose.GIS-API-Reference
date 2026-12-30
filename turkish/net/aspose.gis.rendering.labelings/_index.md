@@ -1,31 +1,31 @@
 ---
-title: Aspose.Gis.Rendering.Labelings
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings ad alanı etiketleme vektör özelliklerini yapılandırmak için sınıflar sağlar.
+title: "Aspose.Gis.Rendering.Labelings"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings ad alanı, vektör özelliklerinin etiketlenmesini yapılandırmak için sınıflar sağlar."
 type: docs
-weight: 340
+weight: 720
 url: /tr/net/aspose.gis.rendering.labelings/
 ---
-`Aspose.Gis.Rendering.Labelings` ad alanı, etiketleme vektör özelliklerini yapılandırmak için sınıflar sağlar.
+`Aspose.Gis.Rendering.Labelings` ad alanı, vektör özelliklerinin etiketlenmesini yapılandırmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [Labeling](./labeling/) | Etiketler için soyut kök sınıf, özelliklerin üzerine etiketlerin nasıl yerleştirileceğini açıklayan sınıflar. |
-| [LabelingRule](./labelingrule/) | için kullanıcı tanımlı bir kural[`RuleBasedLabeling`](../aspose.gis.rendering.labelings/rulebasedlabeling/) . |
-| [LabelPlacement](./labelplacement/) | Etiket yerleşimi, etiketlerin özelliğin geometrisine göre nasıl yerleştirildiğini belirtir. |
-| [LineLabelPlacement](./linelabelplacement/) | Satır etiketi yerleşimi, etiketleri hat boyunca yerleştirir. |
-| [NullLabeling](./nulllabeling/) | [`NullLabeling`](../aspose.gis.rendering.labelings/nulllabeling/) uygulandığı bir geometrinin etiketlemesini atlar. |
-| [PointLabelPlacement](./pointlabelplacement/) | Nokta etiketi yerleşimi, etiketleri geometri merkezlerinin yakınına yerleştirir. |
-| [RuleBasedLabeling](./rulebasedlabeling/) | Kullanıcı tanımlı kurallara göre özelliğe bir etiketleme uygular. |
-| [SimpleLabeling](./simplelabeling/) | Basit bir etiketleme, etiketi her özelliğin üzerine yerleştirir. |
-## numaralandırma
+| [Labeling](./labeling/) | Etiketlemeler için soyut kök sınıf, etiketlerin özellikler üzerine nasıl yerleştirileceğini tanımlayan sınıflar. |
+| [LabelingRule](./labelingrule/) | Kullanıcı tanımlı bir kural, [`RuleBasedLabeling`](../aspose.gis.rendering.labelings/rulebasedlabeling/) için. |
+| [LabelPlacement](./labelplacement/) | Etiket yerleşimi, etiketlerin özelliğin geometrisine göre nasıl konumlandırıldığını belirtir. |
+| [LineLabelPlacement](./linelabelplacement/) | Çizgi etiket yerleşimi, etiketleri çizgi boyunca yerleştirir. |
+| [NullLabeling](./nulllabeling/) | Bu [`NullLabeling`](../aspose.gis.rendering.labelings/nulllabeling/) bir geometrinin etiketlenmesini atlar. |
+| [PointLabelPlacement](./pointlabelplacement/) | Nokta etiket yerleşimi, etiketleri geometrilerin merkezlerine yakın konumlandırır. |
+| [RuleBasedLabeling](./rulebasedlabeling/) | Kullanıcı tanımlı kurallara göre bir özelliğe etiketleme uygular. |
+| [SimpleLabeling](./simplelabeling/) | Basit bir etiketleme, her özelliğe etiket yerleştirir. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
 | [FontStyle](./fontstyle/) | Metne uygulanacak stili belirtir. |
-| [LineLabelAlignment](./linelabelalignment/) | Etiketin satırla nasıl hizalandığını belirtir. |
-| [MultipartMode](./multipartmode/) | Çok parçalı geometriler içeren unsurlar için etiketlerin nasıl oluşturulduğunu belirtir. |
+| [LineLabelAlignment](./linelabelalignment/) | Etiketin çizgiye nasıl hizalanacağını belirtir. |
+| [MultipartMode](./multipartmode/) | Çok parçalı geometriler içeren özellikler için etiketlerin nasıl render edildiğini belirtir. |
 
 

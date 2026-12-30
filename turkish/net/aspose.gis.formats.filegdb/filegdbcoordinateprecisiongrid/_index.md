@@ -1,46 +1,46 @@
 ---
-title: Class FileGdbCoordinatePrecisionGrid
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid sınıf. Bir FileGDB katmanı içinde bir koordinat kesinlik ızgarası.
+title: "Sınıf FileGdbCoordinatePrecisionGrid"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid sınıfı. Bir FileGDB katmanı içindeki koordinat hassasiyet ızgarası"
 type: docs
-weight: 250
+weight: 1840
 url: /tr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ---
 ## FileGdbCoordinatePrecisionGrid class
 
-Bir FileGDB katmanı içinde bir koordinat kesinlik ızgarası.
+Bir FileGDB katmanı içinde koordinat hassasiyet ızgarası.
 
 ```csharp
 public sealed class FileGdbCoordinatePrecisionGrid
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | Default_Constructor |
+| [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | M koordinatının orijinini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
-| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | M koordinatının ölçeğini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
-| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | X koordinatının orijinini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
-| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | X ve Y koordinatlarının ölçeğini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
-| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Y koordinatının orijinini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
-| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Z koordinatının orijinini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
-| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Z koordinatının ölçeğini alır veya ayarlar. olarak ayarlanırsa`null` varsayılan kullanılır. |
+| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | M koordinatının başlangıç noktasını alır veya ayarlar. `null` olarak ayarlanırsa varsayılan kullanılır. |
+| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | M koordinatının ölçeğini alır veya ayarlar. `null` olarak ayarlanırsa varsayılan kullanılır. |
+| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | X koordinatının başlangıç noktasını alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır. |
+| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | X ve Y koordinatlarının ölçeğini alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır. |
+| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Y koordinatının başlangıç noktasını alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır. |
+| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Z koordinatının başlangıç noktasını alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır. |
+| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Z koordinatının ölçeğini alır veya ayarlar. `null` olarak ayarlanırsa varsayılan değer kullanılır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Yeni oluşturur`FileGdbCoordinatePrecisionGrid` öyle ki bir dikdörtgen içindeki tüm değerler temsil edilebilir. |
+| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | `FileGdbCoordinatePrecisionGrid` oluşturur, böylece bir dikdörtgen içindeki tüm değerler temsil edilebilir. |
 
-### Notlar
+## Açıklamalar
 
-Koordinat kesinlik ızgarası, FileGDB katmanındaki koordinatların geçerli etki alanını ve çözünürlüğünü tanımlar. Kaynak, uzayda koordinat kesinlik ızgarasının yolunu tanımlar. Ölçek, çözünürlüğü tanımlar (ölçek ne kadar büyükse, değerler o kadar kesin yazılır). Kesinlik ızgarası, koordinatlar için geçerli değer aralığını belirtir: Her koordinat[`VectorLayer`](../../aspose.gis/vectorlayer/)bu aralık içinde olmalıdır. Aralık dışında kalan koordinatlar daha sonra okuma hatalarına neden olabilir ve ArcGIS tarafından yanlış işlenir. Herhangi bir özellik belirtmezseniz (bunları saklayın)`null` ) varsayılan değerler kullanılacaktır. Varsayılan değerler şunlara bağlıdır:[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) arasında[`VectorLayer`](../../aspose.gis/vectorlayer/) . Coğrafi için[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) varsayılanlar: Öngörülen için[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) varsayılanlar: nerede`XY Toleransı` ,`ZTolerans` Ve`MTolerans` gelen değerler[`FileGdbOptions`](../filegdboptions/) .
+Koordinat hassasiyet ızgarası, FileGDB katmanındaki koordinatların geçerli alanını ve çözünürlüğünü tanımlar. Başlangıç, uzaydaki koordinat hassasiyet ızgarasının yolunu tanımlar. Ölçek, çözünürlüğü tanımlar (ölçek ne kadar büyükse, değerler o kadar hassas yazılır). Hassasiyet ızgarası, koordinatlar için geçerli değer aralığını belirtir:
 
 ```csharp
 XMin = XOrigin
@@ -53,6 +53,8 @@ ZMax = ZOrigin + 9e+15 / ZScale
 MMax = MOrigin + 9e+15 / MScale
 ```
 
+`[`VectorLayer`](../../aspose.gis/vectorlayer/)` içindeki her koordinat bu aralıkta olmalıdır. Aralığın dışındaki koordinatlar daha sonra okuma hatalarına neden olabilir ve ArcGIS tarafından yanlış işlenir. Herhangi bir özellik belirtmezseniz (`null` tutarsanız) varsayılan değerler kullanılacaktır. Varsayılan değerler, [`VectorLayer`](../../aspose.gis/vectorlayer/)`in [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/)`ine bağlıdır. Coğrafi [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) için varsayılanlar:
+
 ```csharp
 XOrigin = -400
 YOrigin = -400
@@ -62,6 +64,8 @@ XYScale = 1e9
 ZScale  = 1 / ZTolerance * 10
 MScale  = 1 / MTolerance * 10
 ```
+
+Projeksiyonlu [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) için varsayılanlar:
 
 ```csharp
 XOrigin = -2147483647
@@ -73,9 +77,11 @@ ZScale  = 1 / ZTolerance  * 10
 MScale  = 1 / MTolerance  * 10
 ```
 
-### Ayrıca bakınız
+`XYTolerance`, `ZTolerance` ve `MTolerance` değerleri [`FileGdbOptions`](../filegdboptions/)`dan alınan değerlerdir.
 
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
-* toplantı [Aspose.GIS](../../)
+### Ayrıca Bakınız
+
+* namespace [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
+* assembly [Aspose.GIS](../../)
 
 

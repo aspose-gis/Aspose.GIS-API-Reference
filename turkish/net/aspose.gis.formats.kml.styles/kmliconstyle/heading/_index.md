@@ -1,7 +1,7 @@
 ---
-title: KmlIconStyle.Heading
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlIconStyle mülk. Yön Kuzey Güney Doğu Batı ondalık derece cinsinden. Değerler 0 Kuzey ile 360 derece arasında değişir. Varsayılan Değer 0dır.
+title: "KmlIconStyle.Heading"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlIconStyle özelliği. Kuzey, Güney, Doğu, Batı yönleri ondalık derecelerde. Değerler 0 Kuzey'ten 360 dereceye kadar. Varsayılan değer 0."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.formats.kml.styles/kmliconstyle/heading/
@@ -14,10 +14,10 @@ Yön (Kuzey, Güney, Doğu, Batı), ondalık derece cinsinden. Değerler 0 (Kuze
 public double Heading { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlIconStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

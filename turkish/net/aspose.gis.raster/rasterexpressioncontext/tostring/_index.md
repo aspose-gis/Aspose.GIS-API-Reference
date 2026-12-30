@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterExpressionContext yöntem. Bu örneğin tam nitelikli tür adını döndürür.
+title: "RasterExpressionContext.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterExpressionContext yöntemi. Bu örneğin tam nitelikli tip adını döndürür"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.raster/rasterexpressioncontext/tostring/
@@ -14,14 +14,14 @@ Bu örneğin tam nitelikli tür adını döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Tam nitelikli tür adı.
+Tam nitelikli tip adı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [RasterExpressionContext](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

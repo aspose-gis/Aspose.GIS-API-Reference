@@ -1,24 +1,24 @@
 ---
-title: Point.Dimension
-second_title: Aspose.GIS for .NET API Referansı
-description: Point mülk. Bunun topolojik boyutunu alırGeometry .
+title: "Point.Dimension"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point özelliği. Bu Geometry'nin topolojik boyutunu alır"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/point/dimension/
 ---
 ## Point.Dimension property
 
-Bunun topolojik boyutunu alır[`Geometry`](../../geometry/) .
+Bu [`Geometry`](../../geometry/) nesnesinin topolojik boyutunu alır.
 
 ```csharp
 public override GeometryDimension Dimension { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

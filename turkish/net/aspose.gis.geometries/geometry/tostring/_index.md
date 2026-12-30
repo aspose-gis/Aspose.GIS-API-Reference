@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToString
-second_title: Aspose.GIS for .NET API Referansı
-description: Geometry yöntem. Geçerli nesneyi temsil eden bir dize döndürür.
+title: "Geometry.ToString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Geometry yöntemi. Geçerli nesneyi temsil eden bir dize döndürür"
 type: docs
 weight: 410
 url: /tr/net/aspose.gis.geometries/geometry/tostring/
@@ -14,14 +14,14 @@ Geçerli nesneyi temsil eden bir dize döndürür.
 public override string ToString()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Geçerli nesneyi temsil eden bir dize.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

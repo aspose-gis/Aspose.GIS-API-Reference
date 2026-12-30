@@ -1,33 +1,33 @@
 ---
-title: VectorLayer.Count
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer mülk. Bu katmandaki özelliklerin sayısını alır.
+title: "VectorLayer.Count"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer özelliği. Bu katmandaki özellik sayısını alır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-Bu katmandaki özelliklerin sayısını alır.
+Bu katmandaki özellik sayısını alır.
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Bu katmandaki özelliklerin sayısı.
+Bu katmandaki özellik sayısı.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman salt yazılır açılırsa atılır. |
+| InvalidOperationException | Katman yalnızca yazma olarak açılırsa fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

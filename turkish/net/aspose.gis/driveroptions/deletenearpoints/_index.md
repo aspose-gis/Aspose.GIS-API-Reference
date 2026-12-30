@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPoints
-second_title: Aspose.GIS for .NET API Referansı
-description: DriverOptions mülk. Her bir geometrideki yakın noktaların silinip silinmediğini belirler. varsayılanlarfalse .
+title: "DriverOptions.DeleteNearPoints"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "DriverOptions özelliği. Her geometride yakın noktaların silinip silinmeyeceğini belirler. Varsayılan değer false."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/driveroptions/deletenearpoints/
 ---
 ## DriverOptions.DeleteNearPoints property
 
-Her bir geometrideki yakın noktaların silinip silinmediğini belirler. varsayılanlar`false` .
+Her geometri içinde yakın noktaları silip silmeyeceğini belirler. Varsayılan `false`.
 
 ```csharp
 public bool DeleteNearPoints { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Bu bir açma seçeneğidir - oluşturmayı etkilemez.
+Bu bir açılış seçeneğidir - oluşturmayı etkilemez.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [DriverOptions](../)
-* ad alanı [Aspose.Gis](../../driveroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

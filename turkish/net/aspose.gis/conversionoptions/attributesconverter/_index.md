@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Aspose.GIS for .NET API Referansı
-description: ConversionOptions mülk. Nitelikler için özel bir dönüştürücü. Hedef niteliklerini yeniden adlandırmamıza veya hariç tutmamıza izin verir. Değilsenull kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirmesi beklenir.
+title: "ConversionOptions.AttributesConverter"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ConversionOptions özelliği. Öznitelikler için özel bir dönüştürücü. Hedef öznitelikleri yeniden adlandırmamıza veya hariç tutmamıza izin verir. Null değilse, kaynak katmanın her özniteliği için çağrılır ve gerekirse değiştirilmesi beklenir."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-Nitelikler için özel bir dönüştürücü. Hedef niteliklerini yeniden adlandırmamıza veya hariç tutmamıza izin verir. Değilse`null` kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirmesi beklenir.
+Özellikler için özel bir dönüştürücü. Hedef özellikleri yeniden adlandırmamıza veya hariç tutmamıza olanak tanır. `null` değilse, kaynak katmanın her özelliği için çağrılır ve gerekirse değiştirilmesi beklenir.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Öznitelik veri türü de değiştirilebilir.
+Öznitelik veri tipi de değiştirilebilir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* ad alanı [Aspose.Gis](../../conversionoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

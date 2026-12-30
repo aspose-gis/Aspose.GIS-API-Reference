@@ -1,30 +1,30 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters mülk. X yatay boyutunu açıklayan eksen. Varsayılan olarak doğu yönüne sahip eksendir.
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters özelliği. X yatay boyutunu tanımlayan eksen. Varsayılan olarak doğu yönündeki eksen."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-X (yatay) boyutunu açıklayan eksen. Varsayılan olarak doğu yönüne sahip eksendir.
+X (yatay) boyutunu tanımlayan eksen. Varsayılan olarak doğuya yönlü eksen.
 
 ```csharp
 public Axis XAxis { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Eksen yönü doğru değilse ayarlayıcıdan atılırEast veyaWest . |
+| ArgumentException | Eksen yönü Doğu veya Batı değilse ayarlayıcıdan fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

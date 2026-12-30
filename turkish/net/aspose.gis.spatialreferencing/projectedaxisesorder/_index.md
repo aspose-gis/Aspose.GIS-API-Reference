@@ -1,30 +1,30 @@
 ---
-title: Enum ProjectedAxisesOrder
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder Sıralama. Coğrafi SRSde eksen sırasını temsil eder.
+title: "Enum ProjectedAxisesOrder"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder enum. Coğrafi SRS'deki eksen sırasını temsil eder"
 type: docs
-weight: 2210
+weight: 4660
 url: /tr/net/aspose.gis.spatialreferencing/projectedaxisesorder/
 ---
 ## ProjectedAxisesOrder enumeration
 
-Coğrafi SRS'de eksen sırasını temsil eder.
+Coğrafi SRS'deki eksenlerin sırasını temsil eder.
 
 ```csharp
 public enum ProjectedAxisesOrder
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| Invalid | `-1` | Öngörülen SRS geçersiz ve eksen sırası belirlenemiyor. |
-| XY | `0` | Sıra (X, Y). (X yataydır (Doğu, Batı), Y dikeydir (Kuzey, Güney)). |
-| YX | `1` | Sıra (Y, X). (X yatay eksendir (Doğu, Batı), Y dikey eksendir (Kuzey, Güney)). |
+| Invalid | `-1` | Projected SRS geçersiz ve eksen sırası belirlenemiyor. |
+| XY | `0` | Sıra (X, Y) dir. (X yatay (Doğu, Batı), Y dikey (Kuzey, Güney)). |
+| YX | `1` | Sıra (Y, X) dir. (X yatay eksen (Doğu, Batı), Y dikey eksen (Kuzey, Güney)). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

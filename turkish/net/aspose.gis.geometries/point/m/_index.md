@@ -1,29 +1,29 @@
 ---
-title: Point.M
-second_title: Aspose.GIS for .NET API Referansı
-description: Point mülk. mkoordinatı için bir değer alır veya ayarlar.
+title: "Point.M"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point özelliği. m koordinatı için bir değer alır veya ayarlar"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/point/m/
 ---
 ## Point.M property
 
-m-koordinatı için bir değer alır veya ayarlar.
+m-koordinatı için bir değeri alır veya ayarlar.
 
 ```csharp
 public double M { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Geometrinin bir M koordinatı yoktur. |
+| InvalidOperationException | Geometri bir M koordinatına sahip değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

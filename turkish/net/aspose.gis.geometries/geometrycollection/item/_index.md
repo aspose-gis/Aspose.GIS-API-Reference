@@ -1,38 +1,38 @@
 ---
-title: GeometryCollection.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: GeometryCollection mülk. Bir alırIGeometry belirtilen dizinde.
+title: "GeometryCollection.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeometryCollection özelliği. Belirtilen indeksteki bir IGeometry alır"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.geometries/geometrycollection/item/
 ---
 ## GeometryCollection indexer
 
-Bir alır[`IGeometry`](../../igeometry/) belirtilen dizinde.
+Belirtilen indeksteki bir [`IGeometry`](../../igeometry/) alır.
 
 ```csharp
 public IGeometry this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | İçerik. |
+| indeks | İndeks. |
 
-### Mülk değeri
+### Property Value
 
-[`IGeometry`](../../igeometry/) .
+Bu [`IGeometry`](../../igeometry/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* ad alanı [Aspose.Gis.Geometries](../../geometrycollection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

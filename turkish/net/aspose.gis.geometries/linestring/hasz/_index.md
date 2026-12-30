@@ -1,7 +1,7 @@
 ---
-title: LineString.HasZ
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString mülk. Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alır.
+title: "LineString.HasZ"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString özelliği. Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/linestring/hasz/
@@ -14,14 +14,14 @@ Bu örneğin Z koordinatına sahip olup olmadığını gösteren bir değer alı
 public bool HasZ { get; set; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örneğin Z koordinatı varsa; aksi takdirde,`false` .
+`true` bu örnek Z koordinatına sahipse; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Feature.Geometry
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature mülk. Özelliğin geometrisini alır veya ayarlar. Olamaznull  kullanmakNull eksik geometriyi belirtmek için.
+title: "Feature.Geometry"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature özelliği. Özelliğin geometrisini alır veya ayarlar. Boş olamaz, eksik geometriyi göstermek için null kullanın."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/feature/geometry/
 ---
 ## Feature.Geometry property
 
-Özelliğin geometrisini alır veya ayarlar. Olamaz`null` , kullanmak[`Null`](../../../aspose.gis.geometries/geometry/null/) eksik geometriyi belirtmek için.
+Özelliğin geometrisini alır veya ayarlar. `null` olamaz, eksik geometriyi göstermek için [`Null`](../../../aspose.gis.geometries/geometry/null/) kullanın.
 
 ```csharp
 public IGeometry Geometry { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | değer`null`. |
+| ArgumentNullException | Değer `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

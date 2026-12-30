@@ -1,30 +1,30 @@
 ---
-title: Enum CapStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.CapStyle Sıralama. Çizgilerin uçlarında nasıl işlendiğini belirtir.
+title: "Enum CapStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.CapStyle enum. Çizgilerin uçlarında nasıl render edildiğini belirtir."
 type: docs
-weight: 1490
+weight: 3940
 url: /tr/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-Çizgilerin uçlarında nasıl işlendiğini belirtir.
+Çizgilerin uçlarında nasıl renderlandığını belirtir.
 
 ```csharp
 public enum CapStyle
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Butt | `0` | Keskin kare kenar. |
-| Round | `1` | Yuvarlak kenar. |
+| Round | `1` | Yuvarlatılmış kenar. |
 | Square | `2` | Hafifçe uzatılmış kare kenar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,34 +1,34 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AddProjectionParameter
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystemParameters yöntem. Bu SRSye projeksiyon parametresi ekler. Bu ada sahip parametre zaten eklenmişse  güncelleyin.
+title: "ProjectedSpatialReferenceSystemParameters.AddProjectionParameter"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystemParameters yöntemi. Bu SRS'ye projeksiyon parametresi ekler. Aynı isimde bir parametre zaten eklenmişse, günceller."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/addprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AddProjectionParameter method
 
-Bu SRS'ye projeksiyon parametresi ekler. Bu ada sahip parametre zaten eklenmişse - güncelleyin.
+Bu SRS'ye projeksiyon parametresi ekler. Aynı isimde bir parametre zaten eklenmişse - günceller.
 
 ```csharp
 public void AddProjectionParameter(string parameterName, double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | parameterName | String | Projeksiyon parametresinin adı. |
-| value | Double | Parametre değeri. Değer birimi içinde olmalıdır[`LinearUnit`](../linearunit/) veya[`AngularUnit`](../../geographicspatialreferencesystem/angularunit/) ile ilgili[`Base`](../base/) . |
+| value | Double | Parametrenin değeri. Değer birimi, [`LinearUnit`](../linearunit/) veya [`AngularUnit`](../../geographicspatialreferencesystem/angularunit/) olmalı ve [`Base`](../base/) içinde olmalıdır. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | *parameterName* boş. |
+| ArgumentNullException | *parameterName* null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Measurement.MapUnits
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm haritalarda uzunluğu temsil eden Uzamsal Referans birimleri.
+title: "Measurement.MapUnits"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Uzunluğu haritaların Uzamsal Referans birimlerinde temsil eden yeni bir Measurement örneği döndürür."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering/measurement/mapunits/
 ---
 ## Measurement.MapUnits method
 
-Yeni bir örneğini döndürür`Ölçüm` haritalarda uzunluğu temsil eden Uzamsal Referans birimleri.
+`Measurement`'in haritaların Uzamsal Referans birimlerinde uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static Measurement MapUnits(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Birim sayısı. |
+| değer | Double | Birim sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

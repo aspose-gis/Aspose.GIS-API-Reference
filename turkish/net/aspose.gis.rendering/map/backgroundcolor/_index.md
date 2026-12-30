@@ -1,27 +1,27 @@
 ---
-title: Map.BackgroundColor
-second_title: Aspose.GIS for .NET API Referansı
-description: Map mülk. Haritanın arka plan rengi. varsayılanlarTransparent .
+title: "Map.BackgroundColor"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map özelliği. Haritanın arka plan rengi. Varsayılan olarak Transparent."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering/map/backgroundcolor/
 ---
 ## Map.BackgroundColor property
 
-Haritanın arka plan rengi. varsayılanlarTransparent .
+Haritanın arka plan rengi. Varsayılan olarak Şeffaf.
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Saydam arka plan çıktı biçimi tarafından desteklenmiyorsa, arka plan rengi beyaz olarak ayarlanır.
+Çıktı formatı şeffaf arka planı desteklemiyorsa, arka plan rengi beyaz olarak ayarlanır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

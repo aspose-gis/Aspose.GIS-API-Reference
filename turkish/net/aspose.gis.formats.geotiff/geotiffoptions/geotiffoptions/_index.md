@@ -1,23 +1,23 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: GeoTiffOptions inşaatçı. Yeni örnek oluştur.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeoTiffOptions yapıcı. Yeni bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
 ---
 ## GeoTiffOptions constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public GeoTiffOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoTiffOptions](../)
-* ad alanı [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Extent.Equals
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+title: "Extent.Equals"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Mevcut nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis/extent/equals/
 ---
 ## Equals(Extent) {#equals}
 
-Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir.
+Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir.
 
 ```csharp
 public bool Equals(Extent other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | Extent | Bu nesneyle karşılaştırılacak bir nesne. |
+| diğer | Kapsam | Bu nesneyle karşılaştırmak için bir nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` geçerli nesne şuna eşitse*other* parametre; aksi takdirde,`false`.
+`true` eğer mevcut nesne *other* parametresine eşitse; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler.
 public override bool Equals(object obj)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | obj | Object | Geçerli nesneyle karşılaştırılacak nesne. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`true` belirtilen nesne mevcut nesneye eşitse; aksi takdirde,`false`.
+`true` eğer belirtilen nesne mevcut nesneye eşitse; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

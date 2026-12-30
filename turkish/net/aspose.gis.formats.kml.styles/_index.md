@@ -1,36 +1,36 @@
 ---
-title: Aspose.Gis.Formats.Kml.Styles
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles ad alanı KML stilleriyle çalışmak için sınıflar sağlar.
+title: "Aspose.Gis.Formats.Kml.Styles"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles ad alanı, KML stilleriyle çalışmak için sınıflar sağlar."
 type: docs
-weight: 130
+weight: 360
 url: /tr/net/aspose.gis.formats.kml.styles/
 ---
-`Aspose.Gis.Formats.Kml.Styles` ad alanı, KML stilleriyle çalışmak için sınıflar sağlar.
+`Aspose.Gis.Formats.Kml.Styles` ad alanı, KML stilleri ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [KmlAbstractColorStyle](./kmlabstractcolorstyle/) | Kendisinden türetilen stil türlerinin renk ve renk modunu belirtmek için öğeler sağlar. |
+| [KmlAbstractColorStyle](./kmlabstractcolorstyle/) | Bundan türetilen stil türlerinin renk ve renk kipini belirtmek için öğeler sağlar. |
 | [KmlBalloonStyle](./kmlballoonstyle/) | Açıklama balonunun nasıl çizileceğini belirtir. |
-| [KmlCoordinate](./kmlcoordinate/) | Bir görüntü koordinat sistemi belirtir. |
-| [KmlFeatureStyle](./kmlfeaturestyle/) | Stiller, Geometrinin nasıl sunulduğunu etkiler. Bu stiller, belge bölümünde kodlanır ve her stil için benzersiz bir tanımlayıcıya sahiptir. Bunlar, kml belirtiminde 'paylaşılan stiller' olarak bilinir. |
+| [KmlCoordinate](./kmlcoordinate/) | Bir görüntü koordinat sistemini belirtir. |
+| [KmlFeatureStyle](./kmlfeaturestyle/) | Stiller, Geometri'nin nasıl sunulduğunu etkiler. Bu stiller belge bölümünde kodlanır ve her stil için benzersiz bir tanımlayıcıya sahiptir. Bunlar kml spesifikasyonunda 'paylaşılan stiller' olarak bilinir. |
 | [KmlIconResource](./kmliconresource/) | Bir simge kaynağı konumunu belirtir |
-| [KmlIconStyle](./kmliconstyle/) | Bir kml:Point geometrisine sahip kml:Yer İşaretleri ve kml:PhotoOverlay simgelerinin bir dünya tarayıcısının listesinde ve coğrafi görünümlerde nasıl çizildiğini belirtir. |
-| [KmlItemIcon](./kmlitemicon/) | Listedeki bir simge kaynağı konumunu belirtir. |
-| [KmlLabelStyle](./kmllabelstyle/) | Etiketin coğrafi görünümde nasıl çizileceğini belirtir. |
-| [KmlLineStyle](./kmllinestyle/) | Bir kml:AbstractFeatureGroup adının coğrafi görünümde nasıl çizildiğini belirtir. |
-| [KmlListStyle](./kmlliststyle/) | Bir Özelliğin liste görünümünde nasıl görüntüleneceğini belirtir. |
-| [KmlPolygonStyle](./kmlpolygonstyle/) | Bir Çokgen için çizim stilini belirtir, , bir Çokgen ve bir kml:Polygon veya LineString'in ekstrüze edilmiş kısmı dahil. |
-## numaralandırma
+| [KmlIconStyle](./kmliconstyle/) | Bir earth tarayıcısının liste ve coğrafi görünümlerinde kml:Placemarks ve kml:PhotoOverlay için kml:Point geometrisiyle ikonların nasıl çizildiğini belirtir. |
+| [KmlItemIcon](./kmlitemicon/) | Listede bir ikon kaynağı konumunu belirtir. |
+| [KmlLabelStyle](./kmllabelstyle/) | Coğrafi görünümde etiketin nasıl çizildiğini belirtir. |
+| [KmlLineStyle](./kmllinestyle/) | Coğrafi görünümde bir kml:AbstractFeatureGroup adının nasıl çizildiğini belirtir. |
+| [KmlListStyle](./kmlliststyle/) | Bir Feature'ın liste görünümünde nasıl görüntülendiğini belirtir. |
+| [KmlPolygonStyle](./kmlpolygonstyle/) | Bir Çokgen için çizim stilini, Çokgeni ve bir kml:Polygon veya LineString'in dışarı uzatılmış kısmını da içerecek şekilde belirtir. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
 | [KmlColorModes](./kmlcolormodes/) | Bir grafik öğesi için renk modunu belirtir. |
-| [KmlDisplayModes](./kmldisplaymodes/) | Öğenin görüntülenip görüntülenmediğini kontrol eder. |
+| [KmlDisplayModes](./kmldisplaymodes/) | Öğenin görüntülenip görüntülenmeyeceğini kontrol eder. |
 | [KmlItemIconStates](./kmlitemiconstates/) | Bir kml:NetworkLink veya kml:Folder'ın mevcut durumunu belirtir. |
 | [KmlItemTypes](./kmlitemtypes/) | Bir kml:Feature ve içeriğinin liste görünümünde öğeler olarak nasıl görüntüleneceğini belirtir. |
-| [KmlUnits](./kmlunits/) | Bir görüntü koordinat sisteminin birimlerini belirtir. |
+| [KmlUnits](./kmlunits/) | Bir görüntü koordinat sistemi için birimleri belirtir. |
 
 

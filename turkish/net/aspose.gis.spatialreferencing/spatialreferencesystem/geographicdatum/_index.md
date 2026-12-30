@@ -1,30 +1,30 @@
 ---
-title: SpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Bu SRSnin coğrafi verisini verir.
+title: "SpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'nin coğrafi datumunu döndürür"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/
 ---
 ## SpatialReferenceSystem.GeographicDatum property
 
-Bu SRS'nin coğrafi verisini verir.
+Bu SRS'nin coğrafi datumunu döndürür.
 
 ```csharp
 public abstract GeographicDatum GeographicDatum { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Bu SRS'nin coğrafi verisi yok.[`HasGeographicDatum`](../hasgeographicdatum/) |
+| InvalidOperationException | Bu SRS'nin coğrafi datumu yoktur. [`HasGeographicDatum`](../hasgeographicdatum/) |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,38 +1,38 @@
 ---
-title: VerticalSpatialReferenceSystem.GetUnit
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem yöntem. AlUnitboyut.
+title: "VerticalSpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem yöntemi. Boyutun birimini alın"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getunit/
 ---
 ## VerticalSpatialReferenceSystem.GetUnit method
 
-Al[`Unit`](../../unit/)boyut.
+Boyutun [`Unit`](../../unit/) birimini alın.
 
 ```csharp
 public override Unit GetUnit(int dimension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dimension | Int32 | Boyut sayısı. |
+| boyut | Int32 | Boyut sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Boyut birimi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0'dan küçük veya daha büyük veya eşittir[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *boyut* 0'dan küçük veya [`DimensionsCount`](../dimensionscount/) eşit ya da büyük |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

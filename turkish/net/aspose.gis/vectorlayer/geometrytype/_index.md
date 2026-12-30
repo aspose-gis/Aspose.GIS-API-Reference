@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer mülk. Katman için geometri türünü alır.
+title: "VectorLayer.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer özelliği. Katman için geometrinin tipini alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Katman için geometri türünü alır.
+Katman için geometri tipini alır.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | katman salt yazılır açılırsa atılır. |
+| InvalidOperationException | Katman yalnızca yazma olarak açılırsa fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

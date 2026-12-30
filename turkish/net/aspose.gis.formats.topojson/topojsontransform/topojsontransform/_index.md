@@ -1,36 +1,36 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: Aspose.GIS for .NET API Referansı
-description: TopoJsonTransform inşaatçı. Yeni örneğini oluşturTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "TopoJsonTransform yapıcı. Yeni bir TopoJsonTransform örneği oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-Yeni örneğini oluştur[`TopoJsonTransform`](../) .
+Yeni bir [`TopoJsonTransform`](../) örneği oluştur.
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| xTranslate | Double | X koordinatına uygulamak için çevirin. |
-| yTranslate | Double | Y koordinatına uygulamak için çevirin. |
-| xScale | Double | X koordinatına uygulamak için ölçeklendirin. |
-| yScale | Double | koordinatına uygulamak için ölçeklendirin. |
+| xTranslate | Double | X koordinatına uygulanacak çeviri. |
+| yTranslate | Double | Y koordinatına uygulanacak çeviri. |
+| xScale | Double | X koordinatına uygulanacak ölçek. |
+| yScale | Double | Y koordinatına uygulanacak ölçek. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
 | ArgumentException | Ölçeklerden biri 0'a eşittir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TopoJsonTransform](../)
-* ad alanı [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.LineGeneratorOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: LineGeneratorOptions inşaatçı. Default_Constructor
+title: "LineGeneratorOptions.LineGeneratorOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineGeneratorOptions yapıcı. Varsayılan olarak başlangıç alanlarıyla bir örnek oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geotools/linegeneratoroptions/linegeneratoroptions/
 ---
 ## LineGeneratorOptions constructor
 
-Default_Constructor
+Varsayılan olarak başlatma alanlarıyla bir örnek oluştur.
 
 ```csharp
 public LineGeneratorOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineGeneratorOptions](../)
-* ad alanı [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,41 +1,41 @@
 ---
-title: VectorMapLayer.ImportSldFromString
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorMapLayer yöntem. Belirtilen Tarzlı Katman Tanımlayıcı dizesinden stili içe aktarır.
+title: "VectorMapLayer.ImportSldFromString"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorMapLayer yöntemi. Belirtilen Styled Layer Descriptor dizesinden stili içe aktarır."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering/vectormaplayer/importsldfromstring/
 ---
 ## VectorMapLayer.ImportSldFromString method
 
-Belirtilen Tarzlı Katman Tanımlayıcı dizesinden stili içe aktarır.
+Belirtilen Styled Layer Descriptor dizesinden stili içe aktarır.
 
 ```csharp
 public void ImportSldFromString(string sld, SldImportOptions options = null)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| sld | String | Tarz Katman Tanımlayıcısı. |
-| options | SldImportOptions | İçe aktarma seçenekleri. |
+| sld | String | Styled Layer Descriptor. |
+| seçenekler | SldImportOptions | İçe aktarma seçenekleri. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 | XmlException | XML ayrıştırılırken bir hata oluştu. |
-| FormatException | XML'de SLD stili bulunamadı. |
+| FormatException | XML içinde SLD stili bulunamadı. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem,[`Symbolizer`](../symbolizer/) özellik.
+Bu yöntem, [`Symbolizer`](../symbolizer/) özelliğinin değerini üzerine yazar.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* ad alanı [Aspose.Gis.Rendering](../../vectormaplayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

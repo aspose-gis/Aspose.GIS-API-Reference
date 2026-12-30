@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.LocalDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: LocalSpatialReferenceSystem mülk. Ölçüm yöntemini açıklayan veri.
+title: "LocalSpatialReferenceSystem.LocalDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LocalSpatialReferenceSystem özelliği. Ölçüm yöntemini tanımlayan datum."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/localdatum/
 ---
 ## LocalSpatialReferenceSystem.LocalDatum property
 
-Ölçüm yöntemini açıklayan veri.
+Ölçüm yöntemini tanımlayan datum.
 
 ```csharp
 public LocalDatum LocalDatum { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LocalDatum](../../localdatum/)
 * class [LocalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

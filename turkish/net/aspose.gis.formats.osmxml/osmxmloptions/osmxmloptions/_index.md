@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: Aspose.GIS for .NET API Referansı
-description: OsmXmlOptions inşaatçı. Yeni örnek oluştur.
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "OsmXmlOptions yapıcı. Yeni bir örnek oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
 ---
 ## OsmXmlOptions constructor
 
-Yeni örnek oluştur.
+Yeni bir örnek oluştur.
 
 ```csharp
 public OsmXmlOptions()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [OsmXmlOptions](../)
-* ad alanı [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

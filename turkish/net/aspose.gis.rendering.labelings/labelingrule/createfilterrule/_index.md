@@ -1,40 +1,40 @@
 ---
-title: LabelingRule.CreateFilterRule
-second_title: Aspose.GIS for .NET API Referansı
-description: LabelingRule yöntem. Filtreyi her geçtiğinde özelliğe bir etiketleme uygulayan yeni kural oluşturur.
+title: "LabelingRule.CreateFilterRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LabelingRule yöntemi. Filtreyi geçtiğinde özelliğe etiket uygulayan yeni bir kural oluşturur."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.rendering.labelings/labelingrule/createfilterrule/
 ---
 ## LabelingRule.CreateFilterRule method
 
-Filtreyi her geçtiğinde özelliğe bir etiketleme uygulayan yeni kural oluşturur.
+Filtreyi geçtiğinde özelliğe bir etiketleme uygulayan yeni bir kural oluşturur.
 
 ```csharp
 public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filter | Func`2 | Etiketlemenin ne zaman kullanılması gerektiğini belirler. |
-| labeling | Labeling | Uygulanacak etiketleme. |
+| filtre | Func`2 | Etiketlemenin ne zaman kullanılacağını belirler. |
+| etiketleme | Etiketleme | Uygulanacak etiketleme. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Yeni LabelingRule nesnesi.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Filtre`null`. |
+| ArgumentNullException | Filtre `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

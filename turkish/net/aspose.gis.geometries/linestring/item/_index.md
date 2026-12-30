@@ -1,41 +1,41 @@
 ---
-title: LineString.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: LineString mülk. Şunu alır veya ayarlarIPoint belirtilen dizinde.
+title: "LineString.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineString özelliği. Belirtilen indeksteki IPoint'i alır veya ayarlar"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.geometries/linestring/item/
 ---
 ## LineString indexer
 
-Şunu alır veya ayarlar:[`IPoint`](../../ipoint/) belirtilen dizinde.
+Belirtilen indeksteki [`IPoint`](../../ipoint/) alır veya ayarlar.
 
 ```csharp
 public IPoint this[int index] { get; set; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | İçerik. |
+| indeks | İndeks. |
 
-### Mülk değeri
+### Property Value
 
-[`IPoint`](../../ipoint/) .
+İlgili [`IPoint`](../../ipoint/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
-| ArgumentNullException | değer`null`. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
+| ArgumentNullException | Değer `null`. |
 | ArgumentException | Nokta boş. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometri ve[`SpatialReferenceSystem`](../spatialreferencesystem/) tartışmanın ikisi de değil`null` ve birbirine eşit değil. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` bu geometri için ve argümanın `[`SpatialReferenceSystem`](../spatialreferencesystem/)` ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ad alanı [Aspose.Gis.Geometries](../../linestring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.GetHashCode
-second_title: Aspose.GIS for .NET API Referansı
-description: PrecisionModel yöntem. Varsayılan karma işlevi olarak işlev görür.
+title: "PrecisionModel.GetHashCode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "PrecisionModel yöntemi. Varsayılan hash işlevi olarak hizmet eder."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/precisionmodel/gethashcode/
 ---
 ## PrecisionModel.GetHashCode method
 
-Varsayılan karma işlevi olarak işlev görür.
+Varsayılan hash işlevi olarak hizmet verir.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Geçerli nesne için bir karma kod.
+Mevcut nesne için bir hash kodu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrecisionModel](../)
-* ad alanı [Aspose.Gis](../../precisionmodel/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

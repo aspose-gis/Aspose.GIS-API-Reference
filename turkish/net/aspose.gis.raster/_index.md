@@ -1,40 +1,40 @@
 ---
-title: Aspose.Gis.Raster
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster ad alanı tarama biçimleriyle çalışmak için sınıflar sağlar.
+title: "Aspose.Gis.Raster"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster ad alanı raster formatlarıyla çalışmak için sınıflar sağlar"
 type: docs
-weight: 250
+weight: 630
 url: /tr/net/aspose.gis.raster/
 ---
-`Aspose.Gis.Raster` ad alanı, tarama biçimleriyle çalışmak için sınıflar sağlar.
+`Aspose.Gis.Raster` ad alanı, raster formatları ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [RasterBand](./rasterband/) | Tarama Bandı hakkında veri içerir. |
-| [RasterCellSize](./rastercellsize/) | Bir haritadaki raster hücrenin boyutunu, ölçeğini ve dönüşünü tanımlar. |
-| [RasterLayer](./rasterlayer/) | Bir tarama katmanını temsil eder. |
-| [RasterReadExpression](./rasterreadexpression/) | İfadeyi okuyan bir temsilciyi temsil eder. |
+| [RasterBand](./rasterband/) | Bir raster Bandı hakkında veri içerir. |
+| [RasterCellSize](./rastercellsize/) | Haritadaki bir raster hücresinin boyutunu, ölçeğini ve dönüşünü tanımlar. |
+| [RasterLayer](./rasterlayer/) | Bir raster katmanı temsil eder. |
+| [RasterReadExpression](./rasterreadexpression/) | İfade okuyan bir temsilciyi temsil eder. |
 | [RasterRect](./rasterrect/) | Raster hücre bloğu. |
-| [RasterStatistics](./rasterstatistics/) | Herhangi bir tarama katmanı için istatistikler. |
-| [WarpOptions](./warpoptions/) | Raster çarpıtma için seçenekler. |
-## Yapılar
+| [RasterStatistics](./rasterstatistics/) | Herhangi bir raster katmanı için istatistikler. |
+| [WarpOptions](./warpoptions/) | Raster çarpıtma seçenekleri. |
+## Structures
 
-| Yapı | Tanım |
+| Yapı | Açıklama |
 | --- | --- |
-| [RasterExpressionContext](./rasterexpressioncontext/) | Bu sınıf, raster bir bant okuduğunda değer bağlamını tanımlar. |
+| [RasterExpressionContext](./rasterexpressioncontext/) | Bu sınıf, bir raster bandını okurken değer bağlamını tanımlar. |
 ## Arayüzler
 
-| Arayüz | Tanım |
+| Arayüz | Açıklama |
 | --- | --- |
-| [IRasterBand](./irasterband/) | Tarama bandı hakkında meta veriler içerir. |
-| [IRasterCellSize](./irastercellsize/) | Bir haritadaki raster hücrenin boyutunu, ölçeğini ve dönüşünü tanımlar. |
-| [IRasterValues](./irastervalues/) | Tarama bantlarının değerlerine erişim sağlar. |
-## numaralandırma
+| [IRasterBand](./irasterband/) | Bir raster bandı hakkında meta verileri içerir. |
+| [IRasterCellSize](./irastercellsize/) | Haritadaki bir raster hücresinin boyutunu, ölçeğini ve dönüşünü tanımlar. |
+| [IRasterValues](./irastervalues/) | Raster bantlarının değerlerine erişim sağlar. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
-| [BandTypes](./bandtypes/) | Tarama bandı türleri. |
+| [BandTypes](./bandtypes/) | Bir raster bandının türleri. |
 
 

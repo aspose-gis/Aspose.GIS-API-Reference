@@ -1,31 +1,31 @@
 ---
-title: Unit.Apply
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit yöntem. Bağımsız değişkeni bu örnek tarafından açıklanan birime dönüştürür.
+title: "Unit.Apply"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit yöntemi. Argümanı bu örnek tarafından tanımlanan birime dönüştürür"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-Bağımsız değişkeni bu örnek tarafından açıklanan birime dönüştürür.
+Bu örnek tarafından tanımlanan birime argümanı dönüştürür.
 
 ```csharp
 public double Apply(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Dönüştürülecek değer. Radyan veya metre cinsinden olmalıdır. |
+| değer | Double | Dönüştürülecek değer. Radyan veya metre olmalıdır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu birime dönüştürülen değer.
+Bu birime dönüştürülmüş değer.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

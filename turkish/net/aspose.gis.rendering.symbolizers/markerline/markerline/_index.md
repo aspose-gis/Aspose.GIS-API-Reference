@@ -1,49 +1,49 @@
 ---
-title: MarkerLine.MarkerLine
-second_title: Aspose.GIS for .NET API Referansı
-description: MarkerLine inşaatçı. Yeni bir örneğini başlatır.MarkerLine sınıf.
+title: "MarkerLine.MarkerLine"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MarkerLine yapıcı. MarkerLine sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-Yeni bir örneğini başlatır.[`MarkerLine`](../) sınıf.
+[`MarkerLine`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public MarkerLine()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MarkerLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`MarkerLine`](../) sınıf.
+[`MarkerLine`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public MarkerLine(MarkerLine other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | MarkerLine | diğer[`MarkerLine`](../) veri kopyalamak için. |
+| other | MarkerLine | Veri kopyalanacak diğer [`MarkerLine`](../) |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MarkerLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.LinearUnit
-second_title: Aspose.GIS for .NET API Referansı
-description: ProjectedSpatialReferenceSystem mülk. Bu SRSdeki doğrusal boyutlar ve aşağıdakilerin doğrusal parametreleri için kullanılan birimProjection .
+title: "ProjectedSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "ProjectedSpatialReferenceSystem özelliği. Bu SRS'deki doğrusal boyutlar ve Projection'ın doğrusal parametreleri için kullanılan birim."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/
 ---
 ## ProjectedSpatialReferenceSystem.LinearUnit property
 
-Bu SRS'deki doğrusal boyutlar ve aşağıdakilerin doğrusal parametreleri için kullanılan birim[`Projection`](../projection/) .
+Bu SRS'deki doğrusal boyutlar ve [`Projection`](../projection/) parametreleri için kullanılan birim.
 
 ```csharp
 public abstract Unit LinearUnit { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

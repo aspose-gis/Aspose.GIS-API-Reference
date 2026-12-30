@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoTiff
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. GeoTIFF veya TIFF raster formatı için bir sürücü.
+title: "Drivers.GeoTiff"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. GeoTIFF veya TIFF raster formatı için bir sürücü"
 type: docs
-weight: 70
+weight: 90
 url: /tr/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
@@ -14,11 +14,11 @@ GeoTIFF veya TIFF raster formatı için bir sürücü.
 public static GeoTiffDriver GeoTiff { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

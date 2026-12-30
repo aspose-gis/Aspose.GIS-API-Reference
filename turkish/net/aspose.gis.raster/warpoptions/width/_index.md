@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.Width
-second_title: Aspose.GIS for .NET API Referansı
-description: WarpOptions mülk. Çıktı raster genişliğini piksel ve sütun cinsinden belirtir. Değer 0 olarak ayarlanırsa genişlik otomatik olarak hesaplanır. Varsayılan değer 0dır.
+title: "WarpOptions.Width"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "WarpOptions özelliği. Çıktı raster genişliğini piksel ve sütun olarak belirtir. Değer 0 olarak ayarlanırsa genişlik otomatik olarak hesaplanır. Varsayılan değer 0'dır."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.raster/warpoptions/width/
 ---
 ## WarpOptions.Width property
 
-Çıktı raster genişliğini piksel ve sütun cinsinden belirtir. Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0"dır.
+Çıktı rasterinin genişliğini piksel ve sütun olarak belirtir. Değer 0 olarak ayarlanırsa, genişlik otomatik olarak hesaplanır. Varsayılan değer "0"dır.
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Notlar
+## Açıklamalar
 
-Genişlik 0 olarak ayarlanırsa, değer orijinal genişlikten alınır veya şu değerden hesaplanır:[`CellWidth`](../cellwidth/) . Şuna dikkat edin`Width` ile kullanılamaz[`CellWidth`](../cellwidth/) .
+Genişlik 0 olarak ayarlanırsa, değer orijinal genişlikten alınır veya [`CellWidth`](../cellwidth/) üzerinden hesaplanır. `Width`'ın [`CellWidth`](../cellwidth/) ile birlikte kullanılamayacağını unutmayın.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [WarpOptions](../)
-* ad alanı [Aspose.Gis.Raster](../../warpoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Projection.ParametersNames
-second_title: Aspose.GIS for .NET API Referansı
-description: Projection mülk. Bu projeksiyona verilen parametrelerin adlarının numaralandırılabilir bir koleksiyonunu alır
+title: "Projection.ParametersNames"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Projection özelliği. Bu projeksiyona verilen parametre adlarının yinelenebilir bir koleksiyonunu alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/projection/parametersnames/
 ---
 ## Projection.ParametersNames property
 
-Bu projeksiyona verilen parametrelerin adlarının numaralandırılabilir bir koleksiyonunu alır
+Bu projeksiyona verilen parametre adlarının sayılabilir bir koleksiyonunu alır
 
 ```csharp
 public IList<string> ParametersNames { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Projection](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../projection/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

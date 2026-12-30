@@ -1,27 +1,27 @@
 ---
-title: FileGdbDriver.CanOpenDatasets
-second_title: Aspose.GIS for .NET API Referansı
-description: FileGdbDriver mülk. Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer alır.
+title: "FileGdbDriver.CanOpenDatasets"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FileGdbDriver özelliği. Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.formats.filegdb/filegdbdriver/canopendatasets/
 ---
 ## FileGdbDriver.CanOpenDatasets property
 
-Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer alır.
+Bu sürücünün veri kümelerini açıp açamayacağını gösteren bir değer döndürür.
 
 ```csharp
 public override bool CanOpenDatasets { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , bu sürücü veri kümelerini açabiliyorsa; aksi takdirde,`false` .
+`true`, bu sürücü veri setlerini açabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileGdbDriver](../)
-* ad alanı [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

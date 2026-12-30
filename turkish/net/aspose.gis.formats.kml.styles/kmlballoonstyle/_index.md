@@ -1,9 +1,9 @@
 ---
-title: Class KmlBalloonStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle sınıf. Açıklama balonunun nasıl çizileceğini belirtir.
+title: "Sınıf KmlBalloonStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle sınıfı. Açıklama balonunun nasıl çizildiğini belirtir"
 type: docs
-weight: 430
+weight: 2070
 url: /tr/net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ---
 ## KmlBalloonStyle class
@@ -14,24 +14,24 @@ Açıklama balonunun nasıl çizileceğini belirtir.
 public class KmlBalloonStyle
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [KmlBalloonStyle](kmlballoonstyle/)() | Default_Constructor |
+| [KmlBalloonStyle](kmlballoonstyle/)() | Varsayılan yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Grafik öğesinin arka plan rengini belirtir. Varsayılan değer:White . |
-| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Balonun görüntülenmesini veya gizlenmesini kontrol eder. Varsayılan değer:Show |
-| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Balonda görüntülenen metni belirtir. Varsayılan değer:`null` . |
-| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Metnin ön plan rengini belirtir. Varsayılan değer:Black . |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Grafik öğesinin arka plan rengini belirtir. Varsayılan değer Beyazdır. |
+| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Balonun görüntülenip gizleneceğini kontrol eder. Varsayılan değer Göster'dir. |
+| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Balonda görüntülenen metni belirtir. Varsayılan değer `null`dır. |
+| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Metnin ön plan rengini belirtir. Varsayılan değer Siyah'tır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

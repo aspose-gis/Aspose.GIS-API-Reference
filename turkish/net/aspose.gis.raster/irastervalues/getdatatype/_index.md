@@ -1,32 +1,32 @@
 ---
-title: IRasterValues.GetDataType
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterValues yöntem. Değer türünü alır.
+title: "IRasterValues.GetDataType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterValues yöntemi. Değerlerin türünü alır"
 type: docs
 weight: 110
 url: /tr/net/aspose.gis.raster/irastervalues/getdatatype/
 ---
 ## IRasterValues.GetDataType method
 
-Değer türünü alır.
+Değerlerin tipini alır.
 
 ```csharp
 public BandTypes GetDataType(int bandIndex = 0)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bandIndex | Int32 | Grubun indeksi. Numaralandırma 0'dan başlar. |
+| bandIndex | Int32 | Bandın indeksi. Numaralandırma 0'dan başlar. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Değerlerin türü.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterValues](../)
-* ad alanı [Aspose.Gis.Raster](../../irastervalues/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

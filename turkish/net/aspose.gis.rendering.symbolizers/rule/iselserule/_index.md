@@ -1,7 +1,7 @@
 ---
-title: Rule.IsElseRule
-second_title: Aspose.GIS for .NET API Referansı
-description: Rule mülk. Bu kuralın elserule olup olmadığını gösteren bir değer alır.
+title: "Rule.IsElseRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Rule özelliği. Bu kuralın elserule olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.symbolizers/rule/iselserule/
@@ -14,14 +14,14 @@ Bu kuralın "else-rule" olup olmadığını gösteren bir değer alır.
 public bool IsElseRule { get; }
 ```
 
-### Notlar
+## Açıklamalar
 
-"Başka kural", özellik herhangi bir filtre kuralıyla eşleşmiyorsa, bir özelliğe sembolleştirici uygular.
+"Else-rule" özelliğe, özelliğin herhangi bir filter rule ile eşleşmemesi durumunda sembolleyiciyi uygular.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Rule](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

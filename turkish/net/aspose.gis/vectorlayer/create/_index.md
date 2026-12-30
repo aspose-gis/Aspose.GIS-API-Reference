@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Create
-second_title: Aspose.GIS for .NET API Referansı
-description: VectorLayer yöntem. Katmanı oluşturur ve yeni özellikler eklemek için açar.
+title: "VectorLayer.Create"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VectorLayer yöntemi. Katmanı oluşturur ve yeni özellikler eklemek için açar"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis/vectorlayer/create/
@@ -14,30 +14,30 @@ Katmanı oluşturur ve yeni özellikler eklemek için açar.
 public static VectorLayer Create(string path, FileDriver driver)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
+| yol | String | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Salt yazılır bir katman.
+Yalnızca yazılabilir bir katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
 | [GisException](../../gisexception/) | Özelliği dosyaya yazarken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,32 +49,32 @@ Katmanı oluşturur ve yeni özellikler eklemek için açar.
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | String | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Salt yazılır bir katman.
+Yalnızca yazılabilir bir katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
 | [GisException](../../gisexception/) | Özelliği dosyaya yazarken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -86,31 +86,31 @@ Katmanı oluşturur ve yeni özellikler eklemek için açar.
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
+| yol | AbstractPath | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Salt yazılır bir katman.
+Yalnızca yazılabilir bir katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
 | [GisException](../../gisexception/) | Özelliği dosyaya yazarken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,192 +122,192 @@ Katmanı oluşturur ve yeni özellikler eklemek için açar.
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
+| yol | AbstractPath | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Salt yazılır bir katman.
+Yalnızca yazılabilir bir katman.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
+| ArgumentNullException | Yol `null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
 | [GisException](../../gisexception/) | Özelliği dosyaya yazarken hata oluştu. |
 | IOException | Bir G/Ç hatası oluştu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, SpatialReferenceSystem) {#create_7}
 
-Katmanı oluşturur ve eklemek için açar.
+Katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | String | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../).
+Bir [`VectorLayer`](../) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Özelliği dosyaya/dosyadan okurken veya yazarken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Özelliği dosyaya okuma veya yazma hatası. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Uzamsal referans sistemi sürücü tarafından desteklenmiyor. Kullanım[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) uzamsal referans sisteminin desteklenip desteklenmediğini kontrol etmek için. |
+| NotSupportedException | Sürücü, mekansal referans sistemini desteklemiyor. Mekansal referans sisteminin desteklenip desteklenmediğini kontrol etmek için [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) kullanın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, SpatialReferenceSystem) {#create_3}
 
-Katmanı oluşturur ve eklemek için açar.
+Katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | AbstractPath | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../).
+Bir [`VectorLayer`](../) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| [GisException](../../gisexception/) | Özelliği dosyaya/dosyadan okurken veya yazarken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| [GisException](../../gisexception/) | Özelliği dosyaya okuma veya yazma hatası. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Uzamsal referans sistemi sürücü tarafından desteklenmiyor. Kullanım[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) uzamsal referans sisteminin desteklenip desteklenmediğini kontrol etmek için. |
+| NotSupportedException | Sürücü, mekansal referans sistemini desteklemiyor. Mekansal referans sisteminin desteklenip desteklenmediğini kontrol etmek için [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) kullanın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_6}
 
-Katmanı oluşturur ve eklemek için açar.
+Katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | String | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | String | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../).
+Bir [`VectorLayer`](../) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| [GisException](../../gisexception/) | Özelliği dosyaya/dosyadan okurken veya yazarken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| [GisException](../../gisexception/) | Özelliği dosyaya okuma veya yazma hatası. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Uzamsal referans sistemi sürücü tarafından desteklenmiyor. Kullanım[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) uzamsal referans sisteminin desteklenip desteklenmediğini kontrol etmek için. |
+| NotSupportedException | Sürücü, mekansal referans sistemini desteklemiyor. Mekansal referans sisteminin desteklenip desteklenmediğini kontrol etmek için [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) kullanın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_2}
 
-Katmanı oluşturur ve eklemek için açar.
+Katmanı oluşturur ve ekleme için açar.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | AbstractPath | Dosyanın yolu. |
-| driver | FileDriver | Kullanılacak sürücü. |
-| options | DriverOptions | Sürücüye özel seçenekler. |
-| spatialReferenceSystem | SpatialReferenceSystem | Mekansal referans sistemi. |
+| yol | AbstractPath | Dosyanın yolu. |
+| sürücü | FileDriver | Kullanılacak sürücü. |
+| seçenekler | DriverOptions | Sürücüye özgü seçenekler. |
+| spatialReferenceSystem | SpatialReferenceSystem | Uzamsal referans sistemi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bir örneği[`VectorLayer`](../).
+Bir [`VectorLayer`](../) örneği.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | yol`null`. |
-| ArgumentException | Seçenekler nesnesi bu sürücü için yanlış bir türe sahip. |
-| [GisException](../../gisexception/) | Özelliği dosyaya/dosyadan okurken veya yazarken hata oluştu. |
+| ArgumentNullException | Yol `null`. |
+| ArgumentException | Seçenekler nesnesi bu sürücü için hatalı bir türe sahip. |
+| [GisException](../../gisexception/) | Özelliği dosyaya okuma veya yazma hatası. |
 | IOException | Bir G/Ç hatası oluştu. |
-| NotSupportedException | Uzamsal referans sistemi sürücü tarafından desteklenmiyor. Kullanım[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) uzamsal referans sisteminin desteklenip desteklenmediğini kontrol etmek için. |
+| NotSupportedException | Sürücü, mekansal referans sistemini desteklemiyor. Mekansal referans sisteminin desteklenip desteklenmediğini kontrol etmek için [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) kullanın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ad alanı [Aspose.Gis](../../vectorlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

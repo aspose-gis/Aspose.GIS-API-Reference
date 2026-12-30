@@ -1,9 +1,9 @@
 ---
-title: Class FeatureStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.FeatureStyle sınıf. Özellik stilleri hiyerarşisinin soyut kök sınıfı.
+title: "Sınıf FeatureStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.FeatureStyle sınıfı. Özellik stilleri hiyerarşisinin soyut kök sınıfı"
 type: docs
-weight: 160
+weight: 1650
 url: /tr/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
@@ -14,16 +14,16 @@ url: /tr/net/aspose.gis/featurestyle/
 public abstract class FeatureStyle : IFeatureStyle
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | null stilinin bir örneğini alır. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Null stilinin bir örneğini alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* ad alanı [Aspose.Gis](../../aspose.gis/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Measurement.Points
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm bu noktaların uzunluğunu temsil eder.
+title: "Measurement.Points"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Uzunluğu puan cinsinden temsil eden yeni bir Measurement örneği döndürür."
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.rendering/measurement/points/
 ---
 ## Measurement.Points method
 
-Yeni bir örneğini döndürür`Ölçüm` bu, noktaların uzunluğunu temsil eder.
+`Measurement`'in nokta cinsinden uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static Measurement Points(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Puan sayısı. |
+| değer | Double | Puan sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

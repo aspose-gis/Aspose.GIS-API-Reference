@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.Driver
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer mülk. Şunu alırDriver bu katmanı başlatan.
+title: "RasterLayer.Driver"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer özelliği. Bu katmanı oluşturan Driver'ı alır"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-Şunu alır:`Driver` bu katmanı başlatan.
+Bu katmanı oluşturan `Driver`'ı alır.
 
 ```csharp
 public abstract Driver Driver { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Driver](../../../aspose.gis/driver/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

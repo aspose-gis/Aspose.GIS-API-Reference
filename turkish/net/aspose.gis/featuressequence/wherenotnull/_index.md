@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereNotNull
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Özniteliği null değerine eşit olmayan özellikleri seçer.
+title: "FeaturesSequence.WhereNotNull"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Özniteliği null olmayan özellikleri seçer"
 type: docs
-weight: 120
+weight: 130
 url: /tr/net/aspose.gis/featuressequence/wherenotnull/
 ---
 ## FeaturesSequence.WhereNotNull method
 
-Özniteliği null değerine eşit olmayan özellikleri seçer.
+Özelliği null olmayan öğeleri seçer.
 
 ```csharp
 public virtual FeaturesSequence WhereNotNull(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | attributeName | String | Filtrelenecek öznitelik. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Öznitelik değeri null değerine eşit olmayan özellikler.
+Öznitelik değeri null olmayan özellikler.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Bu özellikler dizisinde böyle bir ada sahip hiçbir özellik mevcut değil. |
+| ArgumentException | Bu özellik dizisinde böyle bir ada sahip öznitelik bulunmuyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

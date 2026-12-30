@@ -1,24 +1,24 @@
 ---
-title: Drivers.GeoJson
-second_title: Aspose.GIS for .NET API Referansı
-description: Drivers mülk. GeoJSON biçimi için bir sürücü.
+title: "Drivers.GeoJson"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Drivers özelliği. GeoJSON formatı için bir sürücü"
 type: docs
-weight: 60
+weight: 70
 url: /tr/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
 
-GeoJSON biçimi için bir sürücü.
+GeoJSON formatı için bir sürücü.
 
 ```csharp
 public static GeoJsonDriver GeoJson { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* ad alanı [Aspose.Gis](../../drivers/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

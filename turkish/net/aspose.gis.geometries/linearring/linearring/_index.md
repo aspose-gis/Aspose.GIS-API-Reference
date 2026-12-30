@@ -1,77 +1,77 @@
 ---
-title: LinearRing.LinearRing
-second_title: Aspose.GIS for .NET API Referansı
-description: LinearRing inşaatçı. Yeni bir örneğini başlatır.LinearRing sınıf.
+title: "LinearRing.LinearRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LinearRing yapıcı. LinearRing sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.geometries/linearring/linearring/
 ---
 ## LinearRing() {#constructor}
 
-Yeni bir örneğini başlatır.[`LinearRing`](../) sınıf.
+Yeni bir [`LinearRing`](../) sınıfı örneği başlatır.
 
 ```csharp
 public LinearRing()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../linearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(ILineString) {#constructor_1}
 
-Yeni bir örneğini başlatır.[`LinearRing`](../) sınıf.
+Yeni bir [`LinearRing`](../) sınıfı örneği başlatır.
 
 ```csharp
 public LinearRing(ILineString other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | ILineString | Verilerin kopyalanacağı diğer satır. |
+| diğer | ILineString | Veri kopyalanacak diğer çizgi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ILineString](../../ilinestring/)
 * class [LinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../linearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Yeni bir örneğini başlatır.[`LinearRing`](../) sınıf.
+Yeni bir [`LinearRing`](../) sınıfı örneği başlatır.
 
 ```csharp
 public LinearRing(IEnumerable<IPoint> collection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Puanların toplanması. |
+| koleksiyon | IEnumerable`1 | Noktaların koleksiyonu. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [LinearRing](../)
-* ad alanı [Aspose.Gis.Geometries](../../linearring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

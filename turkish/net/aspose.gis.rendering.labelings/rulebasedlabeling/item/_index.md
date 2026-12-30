@@ -1,32 +1,32 @@
 ---
-title: RuleBasedLabeling.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedLabeling mülk. Belirtilen dizindeki kuralı alır.
+title: "RuleBasedLabeling.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedLabeling özelliği. Belirtilen indeksteki kuralı alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/item/
 ---
 ## RuleBasedLabeling indexer
 
-Belirtilen dizindeki kuralı alır.
+Belirtilen indeksteki kuralı alır.
 
 ```csharp
 public LabelingRule this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | Alınacak kuralın sıfır tabanlı dizini. |
+| indeks | Alınacak kuralın sıfır tabanlı indeksi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Belirtilen dizindeki kural.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

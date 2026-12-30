@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.HorizontalInterval
-second_title: Aspose.GIS for .NET API Referansı
-description: MarkerPatternFill mülk. İşaretçiler arasındaki yatay aralığı belirtir.
+title: "MarkerPatternFill.HorizontalInterval"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MarkerPatternFill özelliği. İşaretçiler arasındaki yatay aralığı belirtir"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterval/
@@ -14,11 +14,11 @@ url: /tr/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterv
 public Measurement HorizontalInterval { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

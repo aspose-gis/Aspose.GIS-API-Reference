@@ -1,7 +1,7 @@
 ---
-title: Dataset.LayersCount
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset mülk. Bu veri kümesindeki katman sayısını alır.
+title: "Dataset.LayersCount"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset özelliği. Bu veri kümesindeki katman sayısını alır"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis/dataset/layerscount/
@@ -14,10 +14,10 @@ Bu veri kümesindeki katman sayısını alır.
 public abstract int LayersCount { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

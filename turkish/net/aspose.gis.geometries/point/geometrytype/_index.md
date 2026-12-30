@@ -1,7 +1,7 @@
 ---
-title: Point.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: Point mülk. Geometrinin türünü alır.
+title: "Point.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Point özelliği. Geometrinin tipini alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/point/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [Point](../)
-* ad alanı [Aspose.Gis.Geometries](../../point/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

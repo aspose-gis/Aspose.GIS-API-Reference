@@ -1,27 +1,27 @@
 ---
-title: Extent.GetHashCode
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Varsayılan karma işlevi olarak işlev görür.
+title: "Extent.GetHashCode"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Varsayılan hash fonksiyonu olarak hizmet verir."
 type: docs
 weight: 140
 url: /tr/net/aspose.gis/extent/gethashcode/
 ---
 ## Extent.GetHashCode method
 
-Varsayılan karma işlevi olarak işlev görür.
+Varsayılan hash işlevi olarak hizmet verir.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Geçerli nesne için bir karma kod.
+Mevcut nesne için bir hash kodu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

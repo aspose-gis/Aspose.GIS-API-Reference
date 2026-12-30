@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsSingle
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Bu SRSnin tek olup olmadığını döndürür iki SRSnin birleşimi değil.
+title: "SpatialReferenceSystem.IsSingle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'nin iki SRS'nin birleşimi değil tek bir SRS olup olmadığını döndürür."
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/issingle/
 ---
 ## SpatialReferenceSystem.IsSingle property
 
-Bu SRS'nin tek olup olmadığını döndürür (iki SRS'nin birleşimi değil).
+Bu SRS'nin tek (iki SRS'nin birleşimi olmayan) olup olmadığını döndürür.
 
 ```csharp
 public bool IsSingle { get; }
 ```
 
-### Notlar
+## Açıklamalar
 
-WKT'de bu, COMPD_CS. dışında herhangi bir koordinat sistemidir.
+WKT'de bu, COMPD_CS dışındaki herhangi bir koordinat sistemidir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

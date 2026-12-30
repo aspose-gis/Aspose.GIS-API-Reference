@@ -1,17 +1,18 @@
 ---
-title: Aspose.Gis.Relationship.Joins
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Relationship.Joins ad alanı katmanlara katılmak için sınıflar sağlar.
+title: "Aspose.Gis.Relationship.Joins"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Relationship.Joins ad alanı katmanları birleştirmek için sınıflar sağlar."
 type: docs
-weight: 270
+weight: 650
 url: /tr/net/aspose.gis.relationship.joins/
 ---
-`Aspose.Gis.Relationship.Joins` ad alanı, katmanlara katılmak için sınıflar sağlar.
+`Aspose.Gis.Relationship.Joins` ad alanı, katmanları birleştirmek için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [JoinOptions](./joinoptions/) | Katılan katmanlar için seçenekler. |
+| [JoinByGeometryOptions](./joinbygeometryoptions/) | Katmanları birleştirme seçenekleri. |
+| [JoinOptions](./joinoptions/) | Katmanları birleştirme seçenekleri. |
 
 

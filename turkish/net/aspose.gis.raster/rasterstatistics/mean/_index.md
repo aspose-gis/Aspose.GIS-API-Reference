@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Mean
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterStatistics mülk. Sayılan tüm hücrelerin veya piksel değerlerinin aritmetik ortalaması.
+title: "RasterStatistics.Mean"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterStatistics özelliği. Sayılan tüm hücre veya piksel değerlerinin aritmetik ortalaması"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.raster/rasterstatistics/mean/
@@ -14,10 +14,10 @@ Sayılan tüm hücrelerin veya piksel değerlerinin aritmetik ortalaması.
 public double? Mean { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterStatistics](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterstatistics/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

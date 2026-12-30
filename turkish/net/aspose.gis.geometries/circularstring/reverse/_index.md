@@ -1,23 +1,23 @@
 ---
-title: CircularString.Reverse
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString yöntem. Buradaki noktaların sırasını tersine çevirirCircularString .
+title: "CircularString.Reverse"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString yöntemi. Bu CircularString içindeki nokta sırasını tersine çevirir"
 type: docs
 weight: 170
 url: /tr/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-Buradaki noktaların sırasını tersine çevirir[`CircularString`](../) .
+Bu [`CircularString`](../) içindeki nokta sırasını tersine çevirir.
 
 ```csharp
 public override void Reverse()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

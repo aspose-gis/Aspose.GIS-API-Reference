@@ -1,33 +1,33 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: Aspose.GIS for .NET API Referansı
-description: TopoJsonOptions mülk. TopoJSON. çıktısında koordinatları nicelemek ve yayları delta kodlamak için kullanılacak niceleme sayısını belirtir
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "TopoJsonOptions özelliği. Çıktı TopoJSON'da koordinatları kuantize etmek ve yayları deltaencode kullanmak için kullanılacak kuantizasyon sayısını belirtir"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-TopoJSON. çıktısında koordinatları nicelemek ve yayları delta kodlamak için kullanılacak niceleme sayısını belirtir
+Çıktı TopoJSON'da koordinatları kantitlemek ve yayları delta kodlamak için kullanılacak kantitleme sayısını belirtir.
 
 ```csharp
 public int? QuantizationNumber { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Bağımsız değişken ikiden küçüktür. |
+| ArgumentOutOfRangeException | Argüman iki'den küçüktür. |
 
-### Notlar
+## Açıklamalar
 
-Bu yazma seçeneğidir - okumayı etkilemez. Bu seçenek ile birbirini dışlar[`Transform`](../transform/) - bu iki seçenekten sadece biri olamaz`null` . Bu değilse`null` - çıktı TopoJSON koordinatları nicelenir ve yaylar, belirtilen niceleme numarasıyla delta kodlanır. Niceleme sayısı, ortaya çıkan nicelenmiş koordinatlarda her boyut için maksimum ifade edilebilir değer sayısını belirler; tipik olarak on'un katı seçilir. Varsayılanlar`null` .
+Bu bir yazma seçeneğidir - okuma üzerinde etkisi yoktur. Bu seçenek, [`Transform`](../transform/) ile karşılıklı olarak birbirini dışlar - bu iki seçenekten yalnız biri `null` olmamalıdır. Eğer bu `null` değilse - çıktı TopoJSON koordinatları belirtilen kuantizasyon sayısı ile kuantize edilir ve yaylar delta-encoded olur. Kuantizasyon sayısı, ortaya çıkan kuantize koordinatlarda boyut başına ifade edilebilir maksimum değer sayısını belirler; genellikle onun bir katı seçilir. Varsayılan değer `null`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [TopoJsonOptions](../)
-* ad alanı [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

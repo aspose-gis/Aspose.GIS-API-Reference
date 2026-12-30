@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.AsVertical
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem mülk. Bu SRSyi döndürür.
+title: "VerticalSpatialReferenceSystem.AsVertical"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem özelliği. Bu SRS'yi döndürür"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/asvertical/
@@ -14,10 +14,10 @@ Bu SRS'yi döndürür.
 public override VerticalSpatialReferenceSystem AsVertical { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

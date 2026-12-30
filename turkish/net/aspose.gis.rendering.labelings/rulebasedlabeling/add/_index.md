@@ -1,31 +1,31 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedLabeling yöntem. Yeni eklerLabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedLabeling yöntemi. Yeni bir LabelingRule ekler"
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-Yeni ekler[`LabelingRule`](../../labelingrule/) .
+Yeni bir [`LabelingRule`](../../labelingrule/) ekler.
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filter | Func`2 | Bir özelliğe etiketlemenin ne zaman uygulanması gerektiğini belirler. |
-| labeling | Labeling | Ne zaman bir özelliğe uygulanacak etiketleme*filter* doğru döndürür. |
+| filtre | Func`2 | Etiketlemenin bir özelliğe ne zaman uygulanacağını belirler. |
+| etiketleme | Etiketleme | *filter* true döndürdüğünde bir özelliğe uygulanacak etiketleme. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,21 +37,21 @@ Bir kural ekler.
 public void Add(LabelingRule rule)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rule | LabelingRule | Eklenecek kural. |
+| kural | LabelingRule | Eklenecek kural. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

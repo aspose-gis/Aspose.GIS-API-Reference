@@ -1,7 +1,7 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry mülk. Bu örneğin boş olup olmadığını gösteren bir değer alır boş nokta kümesini temsil eder.
+title: "IGeometry.IsEmpty"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry özelliği. Bu örneğin boş olup olmadığını gösteren bir değer alır ve boş nokta kümesini temsil eder."
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.geometries/igeometry/isempty/
@@ -14,14 +14,14 @@ Bu örneğin boş olup olmadığını gösteren bir değer alır (boş nokta kü
 public bool IsEmpty { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` bu örnek boşsa; aksi takdirde,`false` .
+`true` eğer bu örnek boşsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

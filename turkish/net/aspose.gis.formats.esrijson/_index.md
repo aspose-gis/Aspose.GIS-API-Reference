@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriJson
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.EsriJson ad alanı EsriJson format. ile çalışmak için sınıflar sağlar
+title: "Aspose.Gis.Formats.EsriJson"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.EsriJson ad alanı, EsriJson formatı ile çalışmak için sınıflar sağlar."
 type: docs
-weight: 40
+weight: 240
 url: /tr/net/aspose.gis.formats.esrijson/
 ---
-`Aspose.Gis.Formats.EsriJson` ad alanı, EsriJson format. ile çalışmak için sınıflar sağlar
+`Aspose.Gis.Formats.EsriJson` ad alanı, EsriJson formatı ile çalışmak için sınıflar sağlar.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [EsriJsonDriver](./esrijsondriver/) | EsriJson biçimi için bir sürücü. |
-| [EsriJsonOptions](./esrijsonoptions/) | EsriJson biçimi için sürücüye özgü seçenekler. |
+| [EsriJsonDriver](./esrijsondriver/) | EsriJson formatı için bir sürücü. |
+| [EsriJsonOptions](./esrijsonoptions/) | EsriJson formatı için sürücüye özgü seçenekler. |
 
 

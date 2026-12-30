@@ -1,7 +1,7 @@
 ---
-title: Measurement.Value
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement mülk. Ölçümün uzunluğunu gösteren bir sayı.
+title: "Measurement.Value"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement özelliği. Ölçümün uzunluğunu belirten bir sayı"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.rendering/measurement/value/
@@ -14,10 +14,10 @@ url: /tr/net/aspose.gis.rendering/measurement/value/
 public double Value { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

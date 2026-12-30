@@ -1,28 +1,28 @@
 ---
-title: XyzTiles.XyzTiles
-second_title: Aspose.GIS for .NET API Referansı
-description: XyzTiles inşaatçı. Bir örneğini oluşturunXyzTiles .
+title: "XyzTiles.XyzTiles"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "XyzTiles yapıcı. Bir XyzTiles örneği oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.xyztile/xyztiles/xyztiles/
 ---
 ## XyzTiles constructor
 
-Bir örneğini oluşturun[`XyzTiles`](../) .
+Bir [`XyzTiles`](../) örneği oluşturun.
 
 ```csharp
 public XyzTiles(XyzConnection connection)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| connection | XyzConnection | Web seçeneklerini içeren bir bağlantı. |
+| bağlantı | XyzConnection | Web seçeneklerini içeren bir bağlantı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTiles](../)
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

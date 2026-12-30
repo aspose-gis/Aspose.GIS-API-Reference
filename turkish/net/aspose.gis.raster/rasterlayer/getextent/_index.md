@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetExtent
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterLayer yöntem. Bu katmanın uzamsal kapsamını hesaplar.
+title: "RasterLayer.GetExtent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterLayer yöntemi. Bu katmanın mekansal kapsamını hesaplar"
 type: docs
 weight: 140
 url: /tr/net/aspose.gis.raster/rasterlayer/getextent/
@@ -14,15 +14,15 @@ Bu katmanın uzamsal kapsamını hesaplar.
 public virtual Extent GetExtent()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu katmanın uzamsal bir uzantısı.
+Bu katmanın uzamsal kapsamı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [RasterLayer](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterlayer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

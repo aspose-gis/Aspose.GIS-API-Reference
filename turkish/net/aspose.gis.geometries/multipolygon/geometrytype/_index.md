@@ -1,7 +1,7 @@
 ---
-title: MultiPolygon.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiPolygon mülk. Geometrinin türünü alır.
+title: "MultiPolygon.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiPolygon özelliği. Geometrinin türünü alır."
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.geometries/multipolygon/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../multipolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LabelingRule.IsFilterRule
-second_title: Aspose.GIS for .NET API Referansı
-description: LabelingRule mülk. Bu kuralın filterrule olup olmadığını gösteren bir değer alır.
+title: "LabelingRule.IsFilterRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LabelingRule özelliği. Bu kuralın filterrule olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.labelings/labelingrule/isfilterrule/
@@ -14,14 +14,14 @@ Bu kuralın "filter-rule" olup olmadığını gösteren bir değer alır.
 public bool IsFilterRule { get; }
 ```
 
-### Notlar
+## Açıklamalar
 
-"filtre kuralı" şu durumlarda bir özelliğe etiketleme uygular:[`Filter`](../filter/) İadeler`true` özellik için.
+"filter-rule" bir özelliğe etiketleme uygular eğer [`Filter`](../filter/) özellik için `true` döndürürse.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelingRule](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

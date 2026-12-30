@@ -1,30 +1,30 @@
 ---
-title: RasterRect.RasterRect
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterRect inşaatçı. Bir örneğini oluşturunRasterRect .
+title: "RasterRect.RasterRect"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterRect yapıcı. RasterRect'in bir örneğini oluştur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.raster/rasterrect/rasterrect/
 ---
 ## RasterRect constructor
 
-Bir örneğini oluşturun[`RasterRect`](../) .
+[`RasterRect`](../) bir örnek oluştur.
 
 ```csharp
 public RasterRect(int x, int y, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | Int32 | Sol üst köşenin x koordinatı (başlangıç sütunu). Numaralandırma 0'dan başlar. |
-| y | Int32 | Sol üst köşenin y koordinatı (başlangıç satırı). Numaralandırma 0'dan başlar. |
+| x | Int32 | Üst sol köşenin x koordinatı (başlangıç sütunu). Numaralandırma 0'dan başlar. |
+| y | Int32 | Üst sol köşenin y koordinatı (başlangıç satırı). Numaralandırma 0'dan başlar. |
 | width | Int32 | Genişlik değeri (sütun sayısı). |
 | height | Int32 | Yükseklik değeri (satır sayısı). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterRect](../)
-* ad alanı [Aspose.Gis.Raster](../../rasterrect/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

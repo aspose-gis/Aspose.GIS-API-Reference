@@ -1,38 +1,38 @@
 ---
-title: IGeometry.GetDistanceTo
-second_title: Aspose.GIS for .NET API Referansı
-description: IGeometry yöntem. Bu geometri ile belirli bir geometri arasındaki minimum mesafeyi hesaplar.
+title: "IGeometry.GetDistanceTo"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IGeometry metodu. Bu geometri ile belirtilen geometri arasındaki minimum mesafeyi hesaplar"
 type: docs
 weight: 230
 url: /tr/net/aspose.gis.geometries/igeometry/getdistanceto/
 ---
 ## IGeometry.GetDistanceTo method
 
-Bu geometri ile belirli bir geometri arasındaki minimum mesafeyi hesaplar.
+Bu geometri ile belirtilen bir geometri arasındaki minimum mesafeyi hesaplar.
 
 ```csharp
 public double GetDistanceTo(IGeometry other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | IGeometry | Mesafeyi bulmak için bir geometri. |
+| diğer | IGeometry | Mesafenin bulunacağı bir geometri. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Her iki geometri de değilse[`IsEmpty`](../isempty/) - geometrilerin en yakın noktaları arasındaki mesafe. En az bir geometri boşsa -1 döndürülür.
+Her iki geometri de [`IsEmpty`](../isempty/) değilse - geometrilerin en yakın noktaları arasındaki mesafe. En az bir geometri boşsa -1 döndürülür.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerin eşdeğer değil. Kullanabilirsiniz[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) geometrileri aynı uzamsal referans sistemine dönüştürmek için. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometrilerinin eşdeğer olmadığı görülmektedir. Geometrileri aynı uzamsal referans sistemine dönüştürmek için [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) kullanabilirsiniz. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../)
-* ad alanı [Aspose.Gis.Geometries](../../igeometry/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

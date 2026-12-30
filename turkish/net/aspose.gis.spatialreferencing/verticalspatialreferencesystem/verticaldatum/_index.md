@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalDatum
-second_title: Aspose.GIS for .NET API Referansı
-description: VerticalSpatialReferenceSystem mülk. Bu SRSde kullanılan veri.
+title: "VerticalSpatialReferenceSystem.VerticalDatum"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "VerticalSpatialReferenceSystem özelliği. Bu SRS'de kullanılan datum"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticaldatum/
 ---
 ## VerticalSpatialReferenceSystem.VerticalDatum property
 
-Bu SRS'de kullanılan veri.
+Bu SRS'de kullanılan datum.
 
 ```csharp
 public VerticalDatum VerticalDatum { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VerticalDatum](../../verticaldatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

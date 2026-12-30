@@ -1,39 +1,39 @@
 ---
-title: FeaturesSequence.WhereGreater
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Özellik değeri sağlanan değerden daha büyük olan özellikleri seçer.
+title: "FeaturesSequence.WhereGreater"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Sağlanan değerden büyük öznitelik değerine sahip özellikleri seçer"
 type: docs
 weight: 80
 url: /tr/net/aspose.gis/featuressequence/wheregreater/
 ---
 ## FeaturesSequence.WhereGreater&lt;T&gt; method
 
-Özellik değeri sağlanan değerden daha büyük olan özellikleri seçer.
+Sağlanan değerden büyük özellik değerine sahip öğeleri seçer.
 
 ```csharp
 public virtual FeaturesSequence WhereGreater<T>(string attributeName, T value)
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
 | T | Karşılaştırılacak değerin türü. |
 | attributeName | Filtrelenecek öznitelik. |
-| value | Karşılaştırılacak değer. |
+| değer | Karşılaştırılacak değer. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Özellik değeri sağlanan değerden büyük olan özellikler.
+Sağlanan değerden büyük öznitelik değerine sahip özellikler.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Bu özellikler dizisinde böyle bir ada sahip hiçbir özellik mevcut değil. |
+| ArgumentException | Bu özellik dizisinde böyle bir ada sahip öznitelik bulunmuyor. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

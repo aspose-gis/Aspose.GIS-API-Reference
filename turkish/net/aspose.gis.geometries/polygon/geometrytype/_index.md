@@ -1,7 +1,7 @@
 ---
-title: Polygon.GeometryType
-second_title: Aspose.GIS for .NET API Referansı
-description: Polygon mülk. Geometrinin türünü alır.
+title: "Polygon.GeometryType"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Polygon özelliği. Geometrinin türünü alır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.geometries/polygon/geometrytype/
@@ -14,15 +14,15 @@ Geometrinin türünü alır.
 public override GeometryType GeometryType { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-Geometrinin türü.
+Geometry'nin tipi.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeometryType](../../geometrytype/)
 * class [Polygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../polygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

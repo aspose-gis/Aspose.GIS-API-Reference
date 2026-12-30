@@ -1,29 +1,29 @@
 ---
-title: Interface IMultiPolygon
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Geometries.IMultiPolygon arayüz. birIMultiPolygon tek boyutlu bir IGeometryCollection elementleri olanIPolygon s.
+title: "Arayüz IMultiPolygon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Geometries.IMultiPolygon arayüzü. Bir IMultiPolygon, elemanları IPolygons olan tek boyutlu bir IGeometryCollection'dır."
 type: docs
-weight: 1070
+weight: 2850
 url: /tr/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-bir`IMultiPolygon` tek boyutlu bir [`IGeometryCollection`](../igeometrycollection/) elementleri olan[`IPolygon`](../ipolygon/) s.
+Bir `IMultiPolygon`, elemanları [`IPolygon`](../ipolygon/) olan tek boyutlu bir [`IGeometryCollection`](../igeometrycollection/)dır.
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
 ```
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | Bu geometrinin düzenlenebilir bir kopyasını alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IMultiSurface](../imultisurface/)
-* ad alanı [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

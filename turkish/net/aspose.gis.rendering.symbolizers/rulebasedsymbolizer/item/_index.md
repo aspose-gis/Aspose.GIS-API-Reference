@@ -1,32 +1,32 @@
 ---
-title: RuleBasedSymbolizer.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: RuleBasedSymbolizer mülk. Belirtilen dizindeki kuralı alır.
+title: "RuleBasedSymbolizer.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RuleBasedSymbolizer özelliği. Belirtilen indeksteki kuralı alır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/
 ---
 ## RuleBasedSymbolizer indexer
 
-Belirtilen dizindeki kuralı alır.
+Belirtilen indeksteki kuralı alır.
 
 ```csharp
 public Rule this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | Alınacak kuralın sıfır tabanlı dizini. |
+| indeks | Alınacak kuralın sıfır tabanlı indeksi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Belirtilen dizindeki kural.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

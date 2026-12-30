@@ -1,28 +1,28 @@
 ---
-title: Map.GetEnumerator
-second_title: Aspose.GIS for .NET API Referansı
-description: Map yöntem. Haritadaki katmanlar arasında yinelenen bir Numaralandırıcı döndürür.
+title: "Map.GetEnumerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Map yöntemi. Haritadaki katmanlar arasında yineleme yapan bir enumerator döndürür."
 type: docs
 weight: 130
 url: /tr/net/aspose.gis.rendering/map/getenumerator/
 ---
 ## Map.GetEnumerator method
 
-Haritadaki katmanlar arasında yinelenen bir Numaralandırıcı döndürür.
+Haritadaki katmanlar arasında yineleme yapan bir enumerator döndürür.
 
 ```csharp
 public IEnumerator<MapLayer> GetEnumerator()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Haritadaki katmanları yinelemek için kullanılabilecek bir numaralandırıcı.
+Haritadaki katmanlar arasında yineleme yapmak için kullanılabilecek bir enumerator.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* ad alanı [Aspose.Gis.Rendering](../../map/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

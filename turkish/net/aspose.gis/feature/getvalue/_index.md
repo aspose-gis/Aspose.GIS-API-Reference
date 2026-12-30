@@ -1,86 +1,86 @@
 ---
-title: Feature.GetValue
-second_title: Aspose.GIS for .NET API Referansı
-description: Feature yöntem. Bir niteliğin değerini alır.
+title: "Feature.GetValue"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Feature yöntemi. Bir öznitelik değerini alır"
 type: docs
 weight: 30
 url: /tr/net/aspose.gis/feature/getvalue/
 ---
-## GetValue&lt;T&gt;(string) {#getvalue_1}
-
-Bir niteliğin değerini alır.
-
-```csharp
-public T GetValue<T>(string attributeName)
-```
-
-| Parametre | Tanım |
-| --- | --- |
-| T | Değer için istenen tür. |
-| attributeName | Özelliğin adı. |
-
-### Geri dönüş değeri
-
-Özelliğin değeri.
-
-### istisnalar
-
-| istisna | şart |
-| --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
-| InvalidOperationException | Öznitelik kilitli değil. |
-| InvalidOperationException | Bu özelliğin değeri, bu özellik için ayarlanmadı. |
-| InvalidCastException | İstenen tür uygulanmıyorIConvertible. |
-| InvalidCastException | Özelliğin değeri:`null`, ancak istenen tür bir değer türüdür. |
-| FormatException | Değer yanlış biçimde olduğundan dönüştürme başarısız oldu. |
-| OverflowException | Taşma nedeniyle dönüştürme başarısız oldu. |
-
-### Notlar
-
-Bu yöntem, değeri otomatik olarak genel tür parametresinde istenen türe dönüştürür.  Katman, özelliklerinin katman için tanımlanan tüm nitelikler için değerlere sahip olmasını gerektirmiyorsa, bu yöntem başarısız olabilirInvalidOperationException eksik bir değer istendiğinde. Bu tür katmanlarla çalışırken kullanmayı düşünün[`GetValueOrDefault`](../getvalueordefault/) .
-
-### Ayrıca bakınız
-
-* class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
-
----
-
 ## GetValue(string) {#getvalue}
 
-Bir niteliğin değerini alır.
+Bir öznitelik değerini alır.
 
 ```csharp
 public object GetValue(string attributeName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| attributeName | String | Özelliğin adı. |
+| attributeName | String | Öznitelik adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Özelliğin değeri.
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | öznitelik adı`null`. |
-| ArgumentException | Bu ada sahip özellik bu katmanda mevcut değil. |
+| ArgumentNullException | Öznitelik adı `null`. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
 | InvalidOperationException | Öznitelik kilitli değil. |
-| InvalidOperationException | Bu özelliğin değeri, bu özellik için ayarlanmadı. |
+| InvalidOperationException | Bu öznitelik için değer bu özellikte ayarlanmamış. |
 
-### Notlar
+## Açıklamalar
 
-Katman, özelliklerinin katman için tanımlanan tüm nitelikler için değerlere sahip olmasını gerektirmiyorsa, bu yöntem başarısız olabilirInvalidOperationException eksik bir değer istendiğinde. Bu tür katmanlarla çalışırken kullanmayı düşünün[`GetValueOrDefault`](../getvalueordefault/) .
+Katman, katman için tanımlanan tüm öznitelikler için özelliklerinin değerler içermesini zorunlu kılmıyorsa, eksik bir değer istendiğinde bu yöntem InvalidOperationException hatasıyla başarısız olabilir. Böyle katmanlarla çalışırken [`GetValueOrDefault`](../getvalueordefault/) kullanmayı düşünün.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Feature](../)
-* ad alanı [Aspose.Gis](../../feature/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## GetValue&lt;T&gt;(string) {#getvalue_1}
+
+Bir öznitelik değerini alır.
+
+```csharp
+public T GetValue<T>(string attributeName)
+```
+
+| Parametre | Açıklama |
+| --- | --- |
+| T | Değer için istenen tür. |
+| attributeName | Öznitelik adı. |
+
+### Dönüş Değeri
+
+Özelliğin değeri.
+
+### İstisnalar
+
+| istisna | koşul |
+| --- | --- |
+| ArgumentNullException | Öznitelik adı `null`. |
+| ArgumentException | Bu isimdeki öznitelik bu katmanda mevcut değil. |
+| InvalidOperationException | Öznitelik kilitli değil. |
+| InvalidOperationException | Bu öznitelik için değer bu özellikte ayarlanmamış. |
+| InvalidCastException | Talep edilen tip IConvertible arayüzünü uygulamıyor. |
+| InvalidCastException | Öznitelik değeri `null`, ancak talep edilen tip bir değer tipidir. |
+| FormatException | Değer hatalı formatta olduğu için dönüşüm başarısız oldu. |
+| OverflowException | Taşma nedeniyle dönüşüm başarısız oldu. |
+
+## Açıklamalar
+
+Bu yöntem, değeri otomatik olarak jenerik tip parametresinde istenen türe dönüştürür. Katman, katman için tanımlanan tüm öznitelikler için özelliklerinin değerler içermesini zorunlu kılmıyorsa, eksik bir değer istendiğinde bu yöntem InvalidOperationException hatasıyla başarısız olabilir. Böyle katmanlarla çalışırken [`GetValueOrDefault`](../getvalueordefault/) kullanmayı düşünün.
+
+### Ayrıca Bakınız
+
+* class [Feature](../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

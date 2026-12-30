@@ -1,23 +1,23 @@
 ---
-title: KmlAbstractColorStyle.KmlAbstractColorStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlAbstractColorStyle inşaatçı. Default_Constructor
+title: "KmlAbstractColorStyle.KmlAbstractColorStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlAbstractColorStyle yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public KmlAbstractColorStyle()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlAbstractColorStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

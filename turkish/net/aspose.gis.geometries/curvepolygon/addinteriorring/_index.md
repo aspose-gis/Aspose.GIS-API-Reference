@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: Aspose.GIS for .NET API Referansı
-description: CurvePolygon yöntem. Bir iç halka ekler.
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CurvePolygon yöntemi. Bir iç halka ekler"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -14,22 +14,22 @@ Bir iç halka ekler.
 public void AddInteriorRing(ICurve ring)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| ring | ICurve | Eklenecek yüzük. |
+| halka | ICurve | Eklenecek halka. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) bu geometri ve[`SpatialReferenceSystem`](../spatialreferencesystem/) bağımsız değişkenin ikisi de değil `null` ve birbirine eşit değil. |
+| ArgumentNullException | Argüman `null`. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` bu geometri için ve argümanın `[`SpatialReferenceSystem`](../spatialreferencesystem/)` ikisi de `null` değil ve birbirine eşit değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* ad alanı [Aspose.Gis.Geometries](../../curvepolygon/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

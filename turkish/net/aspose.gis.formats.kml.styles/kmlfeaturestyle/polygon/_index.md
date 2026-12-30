@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Polygon
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlFeatureStyle mülk. Çokgen ekstrüzyonları ve çizgi ekstrüzyonları dahil tüm çokgenler için çizim stilini belirtir. Kullanımnull eksik bir stili belirtmek için. Varsayılan Değernull .
+title: "KmlFeatureStyle.Polygon"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlFeatureStyle özelliği. Tüm çokgenler için çizim stilini, çokgen ekstrüzyonları ve çizgi ekstrüzyonları dahil, belirtir. Eksik bir stil göstermek için null kullanın. Varsayılan değer null'dur."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/
 ---
 ## KmlFeatureStyle.Polygon property
 
-Çokgen ekstrüzyonları ve çizgi ekstrüzyonları dahil tüm çokgenler için çizim stilini belirtir. Kullanım`null` eksik bir stili belirtmek için. Varsayılan Değer:`null` .
+Poligon ekstrüzyonları ve çizgi ekstrüzyonları dahil olmak üzere tüm çokgenler için çizim stilini belirtir. Eksik bir stil göstermek için `null` kullanın. Varsayılan Değer `null`dır.
 
 ```csharp
 public KmlPolygonStyle Polygon { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlPolygonStyle](../../kmlpolygonstyle/)
 * class [KmlFeatureStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,38 +1,38 @@
 ---
-title: CompoundCurve.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: CompoundCurve mülk. Şunu alırICurve belirtilen dizinde.
+title: "CompoundCurve.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CompoundCurve özelliği. Belirtilen indeksteki ICurve'yi alır."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.geometries/compoundcurve/item/
 ---
 ## CompoundCurve indexer
 
-Şunu alır:[`ICurve`](../../icurve/) belirtilen dizinde.
+Belirtilen indeksteki [`ICurve`](../../icurve/) alır.
 
 ```csharp
 public ICurve this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | İçerik. |
+| indeks | İndeks. |
 
-### Mülk değeri
+### Property Value
 
-[`ICurve`](../../icurve/) .
+Bu [`ICurve`](../../icurve/).
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentOutOfRangeException | Dizin aralığın dışında. |
+| ArgumentOutOfRangeException | İndeks aralık dışında. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../compoundcurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Rule.IsFilterRule
-second_title: Aspose.GIS for .NET API Referansı
-description: Rule mülk. Bu kuralın filterrule olup olmadığını gösteren bir değer alır.
+title: "Rule.IsFilterRule"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Rule özelliği. Bu kuralın filterrule olup olmadığını gösteren bir değer alır"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.symbolizers/rule/isfilterrule/
@@ -14,14 +14,14 @@ Bu kuralın "filter-rule" olup olmadığını gösteren bir değer alır.
 public bool IsFilterRule { get; }
 ```
 
-### Notlar
+## Açıklamalar
 
-"filtre-rule" şu durumlarda bir özelliğe sembolleştirici uygular:[`Filter`](../filter/) İadeler`true` özellik için.
+"filter-rule" bir özelliğe sembolizer uygular, eğer [`Filter`](../filter/) `true` döndürürse.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Rule](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

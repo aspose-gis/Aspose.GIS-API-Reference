@@ -1,24 +1,24 @@
 ---
-title: CircularString.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString mülk. Bu örneğin SpatialReferenceSystemını alır. Bu özellik şu şekilde olabilirnull  SpatialReferenceSystem ayarlanmamışsa. Yeni SpatialReferenceSystem atandığında herhangi bir koordinat dönüşümü gerçekleştirilmez sadece referans değişir.
+title: "CircularString.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString özelliği. Bu örneğin SpatialReferenceSystem değerini alır. SpatialReferenceSystem ayarlanmamışsa bu özellik null olabilir. Yeni bir SpatialReferenceSystem atamak herhangi bir koordinat dönüşümü yapmaz, yalnızca referans değişir."
 type: docs
 weight: 100
 url: /tr/net/aspose.gis.geometries/circularstring/spatialreferencesystem/
 ---
 ## CircularString.SpatialReferenceSystem property
 
-Bu örneğin SpatialReferenceSystem'ını alır. Bu özellik şu şekilde olabilir:`null` , SpatialReferenceSystem ayarlanmamışsa. Yeni SpatialReferenceSystem atandığında herhangi bir koordinat dönüşümü gerçekleştirilmez, sadece referans değişir.
+Bu örneğin SpatialReferenceSystem'ini alır. Bu özellik `null` olabilir, eğer SpatialReferenceSystem ayarlanmamışsa. Yeni bir SpatialReferenceSystem atamak herhangi bir koordinat dönüşümü yapmaz, sadece referans değişir.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

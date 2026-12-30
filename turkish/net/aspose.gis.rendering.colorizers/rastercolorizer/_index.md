@@ -1,28 +1,28 @@
 ---
-title: Class RasterColorizer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Colorizers.RasterColorizer sınıf. Bir raster oluşturan renklendirici için soyut kök sınıf.
+title: "Sınıf RasterColorizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Colorizers.RasterColorizer sınıfı. Raster'ı işleyen renkleyici için soyut kök sınıf."
 type: docs
-weight: 1530
+weight: 3980
 url: /tr/net/aspose.gis.rendering.colorizers/rastercolorizer/
 ---
 ## RasterColorizer class
 
-Bir raster oluşturan renklendirici için soyut kök sınıf.
+Raster render eden renkleyici için soyut kök sınıf.
 
 ```csharp
 public abstract class RasterColorizer
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | [`NullColorizer`](../nullcolorizer/) hiçbir şey çizmez ve uygulandığı hücrelerin oluşturulmasını etkili bir şekilde atlar. |
+| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | Bu [`NullColorizer`](../nullcolorizer/) hiçbir şey çizmez ve uygulandığı hücrelerin işlenmesini etkili bir şekilde atlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

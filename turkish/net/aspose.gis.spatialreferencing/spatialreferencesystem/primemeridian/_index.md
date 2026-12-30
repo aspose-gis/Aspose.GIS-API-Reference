@@ -1,30 +1,30 @@
 ---
-title: SpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Bu SRSnin ana meridyenini verir.
+title: "SpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'nin baş meridyenini döndürür"
 type: docs
 weight: 160
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
 ---
 ## SpatialReferenceSystem.PrimeMeridian property
 
-Bu SRS'nin ana meridyenini verir.
+Bu SRS'nin ana meridyenini döndürür.
 
 ```csharp
 public abstract PrimeMeridian PrimeMeridian { get; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| InvalidOperationException | Bu SRS'de başlangıç meridyeni yoktur.[`HasPrimeMeridian`](../hasprimemeridian/) |
+| InvalidOperationException | Bu SRS'nin baş meridyeni yok. [`HasPrimeMeridian`](../hasprimemeridian/) |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

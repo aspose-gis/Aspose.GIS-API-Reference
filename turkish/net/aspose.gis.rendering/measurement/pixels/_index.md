@@ -1,31 +1,31 @@
 ---
-title: Measurement.Pixels
-second_title: Aspose.GIS for .NET API Referansı
-description: Measurement yöntem. Yeni bir örneğini döndürürÖlçüm uzunluğu piksel cinsinden temsil eder.
+title: "Measurement.Pixels"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Measurement yöntemi. Uzunluğu piksel cinsinden temsil eden yeni bir Measurement örneği döndürür."
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.rendering/measurement/pixels/
 ---
 ## Measurement.Pixels method
 
-Yeni bir örneğini döndürür`Ölçüm` uzunluğu piksel cinsinden temsil eder.
+`Measurement`'in piksel cinsinden uzunluğu temsil eden yeni bir örneğini döndürür.
 
 ```csharp
 public static Measurement Pixels(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Piksel sayısı. |
+| değer | Double | Piksel sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Yeni örneği`Ölçüm` sınıf.
+Yeni `Measurement` sınıfı örneği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * struct [Measurement](../)
-* ad alanı [Aspose.Gis.Rendering](../../measurement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

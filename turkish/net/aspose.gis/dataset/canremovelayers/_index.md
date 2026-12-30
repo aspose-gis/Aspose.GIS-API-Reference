@@ -1,7 +1,7 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Aspose.GIS for .NET API Referansı
-description: Dataset mülk. Bu veri kümesinin vektör katmanlarını kaldırıp kaldıramayacağını gösteren bir değer alır.
+title: "Dataset.CanRemoveLayers"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Dataset özelliği. Bu veri kümesinin vektör katmanlarını kaldırıp kaldıramayacağını gösteren bir değer alır."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis/dataset/canremovelayers/
@@ -14,14 +14,14 @@ Bu veri kümesinin vektör katmanlarını kaldırıp kaldıramayacağını göst
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Mülk değeri
+### Property Value
 
-`true` , eğer bu veri kümesi vektör katmanlarını kaldırabiliyorsa; aksi takdirde,`false` .
+`true`, bu veri kümesi vektör katmanlarını kaldırabiliyorsa; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Dataset](../)
-* ad alanı [Aspose.Gis](../../dataset/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

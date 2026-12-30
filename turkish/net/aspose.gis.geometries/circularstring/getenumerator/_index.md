@@ -1,28 +1,28 @@
 ---
-title: CircularString.GetEnumerator
-second_title: Aspose.GIS for .NET API Referansı
-description: CircularString yöntem. Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür.
+title: "CircularString.GetEnumerator"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "CircularString yöntemi. Koleksiyon içinde dolaşan bir enumerator döndürür"
 type: docs
 weight: 150
 url: /tr/net/aspose.gis.geometries/circularstring/getenumerator/
 ---
 ## CircularString.GetEnumerator method
 
-Koleksiyon boyunca yinelenen bir Numaralandırıcı döndürür.
+Koleksiyon içinde yineleme yapan bir enumerator döndürür.
 
 ```csharp
 public IEnumerator<IPoint> GetEnumerator()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Koleksiyon boyunca yineleme yapmak için kullanılabilecek bir Numaralandırıcı.
+Koleksiyon içinde yineleme yapmak için kullanılabilecek bir enumerator.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ad alanı [Aspose.Gis.Geometries](../../circularstring/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

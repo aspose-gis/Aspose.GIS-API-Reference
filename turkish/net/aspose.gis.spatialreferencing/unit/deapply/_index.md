@@ -1,31 +1,31 @@
 ---
-title: Unit.Deapply
-second_title: Aspose.GIS for .NET API Referansı
-description: Unit yöntem. Bu örnek tarafından açıklanan birimden bağımsız değişkeni radyana veya metreye dönüştürür.
+title: "Unit.Deapply"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Unit yöntemi. Argümanı bu örnek tarafından tanımlanan birimden radyan veya metreye dönüştürür"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis.spatialreferencing/unit/deapply/
 ---
 ## Unit.Deapply method
 
-Bu örnek tarafından açıklanan birimden bağımsız değişkeni radyana veya metreye dönüştürür.
+Bu örnek tarafından tanımlanan birimden argümanı radyanlara veya metreye dönüştürür.
 
 ```csharp
 public double Deapply(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Dönüştürülecek değer. |
+| değer | Double | Dönüştürülecek değer. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Radyan veya metreye dönüştürülen değer.
+Radyan veya metreye dönüştürülmüş değer.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Unit](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../unit/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

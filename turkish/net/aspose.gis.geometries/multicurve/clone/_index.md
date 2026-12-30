@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: MultiCurve yöntem. Bu örneği klonlar.
+title: "MultiCurve.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "MultiCurve yöntemi. Bu örneği klonlar"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.geometries/multicurve/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override Geometry Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin klonu
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Geometry](../../geometry/)
 * class [MultiCurve](../)
-* ad alanı [Aspose.Gis.Geometries](../../multicurve/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

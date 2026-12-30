@@ -1,29 +1,29 @@
 ---
-title: Enum GeneratorPlaces
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.GeoTools.GeneratorPlaces Sıralama. tarafından kullanılan nesne yerlerini açıklar.GeoGenerator .
+title: "Enum GeneratorPlaces"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.GeoTools.GeneratorPlaces enum. GeoGenerator tarafından kullanılan nesne konumlarını tanımlar."
 type: docs
-weight: 770
+weight: 2450
 url: /tr/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-tarafından kullanılan nesne yerlerini açıklar.[`GeoGenerator`](../geogenerator/) .
+[`GeoGenerator`](../geogenerator/) tarafından kullanılan nesne konumlarını tanımlar.
 
 ```csharp
 public enum GeneratorPlaces
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
-| Random | `0` | Yerler rastgele. |
-| Regular | `1` | Merkezlerdeki yerler |
+| Random | `0` | Rastgele yerler. |
+| Regular | `1` | Merkezlerdeki yerler. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

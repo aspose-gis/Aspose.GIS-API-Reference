@@ -1,53 +1,53 @@
 ---
-title: Class BursaWolfParameters
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.SpatialReferencing.BursaWolfParameters sınıf. Başka bir veriye dönüştürmek için BursaKurt formülünün parametrelerini içeren sınıf.
+title: "Sınıf BursaWolfParameters"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.SpatialReferencing.BursaWolfParameters sınıfı. Başka bir datum'a dönüştürmek için BursaWolf formülünün parametrelerini içeren sınıf."
 type: docs
-weight: 2050
+weight: 4500
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/
 ---
 ## BursaWolfParameters class
 
-Başka bir veriye dönüştürmek için Bursa-Kurt formülünün parametrelerini içeren sınıf.
+Başka bir datum'a dönüştürmek için Bursa-Wolf formülünün parametrelerini içeren sınıf.
 
 ```csharp
 public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Yeni örneğini oluşturur`BursaWolfParameters` . |
-| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Yeni örneğini oluşturur`BursaWolfParameters` . |
+| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | `BursaWolfParameters`'in yeni bir örneğini oluşturur. |
+| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | `BursaWolfParameters`'in yeni bir örneğini oluşturur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | Parametrelerin bilinmediğini gösteren özel değer. |
-| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Metre cinsinden Dx. |
-| [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Metre cinsinden Dy. |
+| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Dx metre cinsinden. |
+| [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Dy metre cinsinden. |
 | [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Dz metre cinsinden. |
-| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Bu örneğin olup olmadığını belirleyin[`Null`](./null/) . |
-| [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Saniyeler içinde Rx. |
-| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Saniyeler içinde Ry. |
-| [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Saniyeler içinde rz. |
-| [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | Milyonda parça olarak ölçeklendirin. |
+| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Bu örneğin [`Null`](./null/) olup olmadığını belirleyin. |
+| [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Rx saniye cinsinden. |
+| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Ry saniye cinsinden. |
+| [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Rz saniye cinsinden. |
+| [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | Milyonda birim olarak ölçek. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals)(BursaWolfParameters) | Geçerli nesnenin aynı türden başka bir nesneye eşit olup olmadığını gösterir. |
+| [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals)(BursaWolfParameters) | Geçerli nesnenin aynı türdeki başka bir nesneye eşit olup olmadığını gösterir. |
 | override [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals_1)(object) | Belirtilen nesnenin geçerli nesneye eşit olup olmadığını belirler. |
-| override [GetHashCode](../../aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/)() | Varsayılan karma işlevi olarak işlev görür. |
-| [operator ==](../../aspose.gis.spatialreferencing/bursawolfparameters/op_equality/) | ==. operatörünü uygular |
-| [operator !=](../../aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/) | !=. operatörünü uygular |
+| override [GetHashCode](../../aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/)() | Varsayılan hash işlevi olarak hizmet verir. |
+| [operator ==](../../aspose.gis.spatialreferencing/bursawolfparameters/op_equality/) | == operatörünü uygular. |
+| [operator !=](../../aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/) | != operatörünü uygular. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

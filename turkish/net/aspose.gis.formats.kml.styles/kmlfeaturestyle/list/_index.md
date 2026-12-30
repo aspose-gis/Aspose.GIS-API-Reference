@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.List
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlFeatureStyle mülk. Bir Özelliğin liste görünümünde nasıl görüntüleneceğini belirtir. Kullanımnull eksik bir stili belirtmek için. Varsayılan Değernull .
+title: "KmlFeatureStyle.List"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlFeatureStyle özelliği. Bir Özelliğin liste görünümünde nasıl gösterileceğini belirtir. Eksik bir stili göstermek için null kullanın. Varsayılan değer null"
 type: docs
 weight: 60
 url: /tr/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/list/
 ---
 ## KmlFeatureStyle.List property
 
-Bir Özelliğin liste görünümünde nasıl görüntüleneceğini belirtir. Kullanım`null` eksik bir stili belirtmek için. Varsayılan Değer:`null` .
+Bir Özelliğin liste görünümünde nasıl görüntülendiğini belirtir. Eksik bir stil göstermek için `null` kullanın. Varsayılan Değer `null`dır.
 
 ```csharp
 public KmlListStyle List { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlListStyle](../../kmlliststyle/)
 * class [KmlFeatureStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

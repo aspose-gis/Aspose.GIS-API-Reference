@@ -1,29 +1,29 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLabeling mülk. Metni işlemek için kullanılacak yazı tipi ailesi. Varsayılan sisteme bağlı değerdir.
+title: "SimpleLabeling.FontFamily"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLabeling özelliği. Metni render etmek için kullanılacak yazı tipi ailesi. Varsayılan değer sistem bağımlı bir değerdir."
 type: docs
 weight: 40
 url: /tr/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-Metni işlemek için kullanılacak yazı tipi ailesi. Varsayılan, sisteme bağlı değerdir.
+Metni renderlemek için kullanılacak yazı tipi ailesi. Varsayılan, sistem bağımlı bir değerdir.
 
 ```csharp
 public string FontFamily { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bağımsız değişken`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLabeling](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

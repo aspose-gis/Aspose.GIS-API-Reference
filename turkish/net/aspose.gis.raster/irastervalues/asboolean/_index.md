@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.AsBoolean
-second_title: Aspose.GIS for .NET API Referansı
-description: IRasterValues yöntem. Belirtilen bant verilerini birbool değer.
+title: "IRasterValues.AsBoolean"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "IRasterValues yöntemi. Belirtilen band verisini bool bir değere dönüştürür"
 type: docs
 weight: 20
 url: /tr/net/aspose.gis.raster/irastervalues/asboolean/
 ---
 ## IRasterValues.AsBoolean method
 
-Belirtilen bant verilerini bir`bool` değer.
+Belirtilen bant verisini `bool` değerine dönüştürür.
 
 ```csharp
 public bool AsBoolean(int bandIndex = 0)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bandIndex | Int32 | Grubun indeksi. Numaralandırma 0'dan başlar. |
+| bandIndex | Int32 | Bandın indeksi. Numaralandırma 0'dan başlar. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Dönüştürülen değer.
+Dönüştürülmüş değer.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IRasterValues](../)
-* ad alanı [Aspose.Gis.Raster](../../irastervalues/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.Clone
-second_title: Aspose.GIS for .NET API Referansı
-description: LineLabelPlacement yöntem. Bu örneği klonlar.
+title: "LineLabelPlacement.Clone"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LineLabelPlacement yöntemi. Bu örneği klonlar"
 type: docs
 weight: 50
 url: /tr/net/aspose.gis.rendering.labelings/linelabelplacement/clone/
@@ -14,15 +14,15 @@ Bu örneği klonlar.
 public override LabelPlacement Clone()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
 Bu örneğin bir klonu.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LabelPlacement](../../labelplacement/)
 * class [LineLabelPlacement](../)
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

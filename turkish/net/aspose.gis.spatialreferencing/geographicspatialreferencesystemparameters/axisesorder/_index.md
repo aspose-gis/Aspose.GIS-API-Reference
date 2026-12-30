@@ -1,30 +1,30 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS for .NET API Referansı
-description: GeographicSpatialReferenceSystemParameters mülk. Eksen sırası. varsayılanlarLongitudeLatitude .
+title: "GeographicSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeographicSpatialReferenceSystemParameters özelliği. Eksenlerin sırası. Varsayılan LongitudeLatitude'dır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/
 ---
 ## GeographicSpatialReferenceSystemParameters.AxisesOrder property
 
-Eksen sırası. varsayılanlarLongitudeLatitude .
+Eksenlerin sırası. Varsayılan değer LongitudeLatitude.
 
 ```csharp
 public GeographicAxisesOrder AxisesOrder { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Argüman geçerli bir enum üyesi olmadığında ayarlayıcıya atılır. |
+| ArgumentException | Argüman geçerli bir enum üyesi değilse ayarlayıcıda fırlatılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [GeographicAxisesOrder](../../geographicaxisesorder/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

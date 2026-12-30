@@ -1,32 +1,32 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Aspose.GIS for .NET API Referansı
-description: LayeredSymbolizer mülk. Sembolleştiriciyi belirtilen dizinde alır.
+title: "LayeredSymbolizer.Item"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "LayeredSymbolizer özelliği. Belirtilen indeksteki sembolizatörü alır."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
 ---
 ## LayeredSymbolizer indexer
 
-Sembolleştiriciyi belirtilen dizinde alır.
+Belirtilen dizindeki sembolleyiciyi alır.
 
 ```csharp
 public VectorSymbolizer this[int index] { get; }
 ```
 
-| Parametre | Tanım |
+| Parametre | Açıklama |
 | --- | --- |
-| index | Alınacak simgeleyicinin sıfır tabanlı dizini. |
+| indeks | Alınacak sembolizatörün sıfır tabanlı indeksi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen dizindeki sembolleştirici.
+Belirtilen indeksteki sembolizatör.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

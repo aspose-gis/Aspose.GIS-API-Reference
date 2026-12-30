@@ -1,23 +1,23 @@
 ---
-title: SpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem mülk. Bu SRSdeki boyutların sayısını verir.
+title: "SpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem özelliği. Bu SRS'deki boyut sayısını döndürür"
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/dimensionscount/
 ---
 ## SpatialReferenceSystem.DimensionsCount property
 
-Bu SRS'deki boyutların sayısını verir.
+Bu SRS'deki boyut sayısını döndürür.
 
 ```csharp
 public abstract int DimensionsCount { get; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

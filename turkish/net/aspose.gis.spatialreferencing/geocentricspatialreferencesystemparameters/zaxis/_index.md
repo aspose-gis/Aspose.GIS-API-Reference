@@ -1,30 +1,30 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.ZAxis
-second_title: Aspose.GIS for .NET API Referansı
-description: GeocentricSpatialReferenceSystemParameters mülk. Z boyutunu tanımlayan jeosantrik SRS ekseni kuzey veya güney kutbunu işaret eden eksen. Varsayılan olarak eksenNorth yön.
+title: "GeocentricSpatialReferenceSystemParameters.ZAxis"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "GeocentricSpatialReferenceSystemParameters özelliği. Kuzey ya da güney kutbuna işaret eden Z boyut eksenini tanımlayan jeosantrik SRS ekseni. Varsayılan olarak Kuzey yönündeki eksen."
 type: docs
 weight: 90
 url: /tr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/zaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.ZAxis property
 
-'Z' boyutunu tanımlayan jeosantrik SRS ekseni (kuzey veya güney kutbunu işaret eden eksen). Varsayılan olarak eksenNorth yön.
+Geocentrik SRS'nin 'Z' boyutunu tanımlayan eksen (kuzey ya da güney kutbuna işaret eden eksen). Varsayılan değer Kuzey yönündeki eksendir.
 
 ```csharp
 public Axis ZAxis { get; set; }
 ```
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentException | Eksen yönü değilNorth veyaSouth . |
+| ArgumentException | Eksen yönü Kuzey ya da Güney değil. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

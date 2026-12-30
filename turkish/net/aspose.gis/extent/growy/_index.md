@@ -1,27 +1,27 @@
 ---
-title: Extent.GrowY
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent yöntem. Belirtilen değeri içerecek şekilde bu kapsamı Y ekseni boyunca büyütür.
+title: "Extent.GrowY"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent yöntemi. Bu kapsamı Y ekseni boyunca, belirtilen değeri içerecek şekilde büyütür."
 type: docs
 weight: 180
 url: /tr/net/aspose.gis/extent/growy/
 ---
 ## Extent.GrowY method
 
-Belirtilen değeri içerecek şekilde bu kapsamı Y ekseni boyunca büyütür.
+Bu kapsamı Y ekseni boyunca, belirtilen değeri içerecek şekilde genişletir.
 
 ```csharp
 public void GrowY(double value)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| value | Double | Dahil edilecek değer. |
+| değer | Double | Eklenecek değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,56 +1,56 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: Aspose.GIS for .NET API Referansı
-description: BursaWolfParameters inşaatçı. Yeni örneğini oluştururBursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "BursaWolfParameters yapıcı. Yeni bir BursaWolfParameters örneği oluşturur"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-Yeni örneğini oluşturur[`BursaWolfParameters`](../) .
+Yeni bir [`BursaWolfParameters`](../) örneği oluşturur.
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dx | Double | Metre cinsinden Dx. |
-| dy | Double | Metre cinsinden Dy. |
+| dx | Double | Dx metre cinsinden. |
+| dy | Double | Dy metre cinsinden. |
 | dz | Double | Dz metre cinsinden. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-Yeni örneğini oluşturur[`BursaWolfParameters`](../) .
+Yeni bir [`BursaWolfParameters`](../) örneği oluşturur.
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
     double scale = 0m)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dx | Double | Metre cinsinden Dx. |
-| dy | Double | Metre cinsinden Dy. |
+| dx | Double | Dx metre cinsinden. |
+| dy | Double | Dy metre cinsinden. |
 | dz | Double | Dz metre cinsinden. |
-| rx | Double | Saniyeler içinde Rx. |
-| ry | Double | Saniyeler içinde Ry. |
-| rz | Double | Saniyeler içinde rz. |
-| scale | Double | Milyonda parça olarak ölçeklendirin. |
+| rx | Double | Rx saniye cinsinden. |
+| ry | Double | Ry saniye cinsinden. |
+| rz | Double | Rz saniye cinsinden. |
+| scale | Double | Milyonda birim olarak ölçek. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [BursaWolfParameters](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

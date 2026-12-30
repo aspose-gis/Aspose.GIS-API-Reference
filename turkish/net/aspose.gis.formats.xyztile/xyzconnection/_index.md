@@ -1,9 +1,9 @@
 ---
-title: Class XyzConnection
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Formats.XyzTile.XyzConnection sınıf. XyzTiles formatı için bir bağlantı.
+title: "Sınıf XyzConnection"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Formats.XyzTile.XyzConnection sınıfı. XyzTiles formatı için bir bağlantı"
 type: docs
-weight: 730
+weight: 2400
 url: /tr/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
@@ -14,21 +14,21 @@ XyzTiles formatı için bir bağlantı.
 public class XyzConnection
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [XyzConnection](xyzconnection/)(string) | Yeni bir örnek oluştur`XyzConnection` . |
+| [XyzConnection](xyzconnection/)(string) | `XyzConnection`'ın yeni bir örneğini oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | URL şablonu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,34 +1,34 @@
 ---
-title: Class MapLayer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.MapLayer sınıf. AHarita Katmanı içindeki katmanlar için bir temel sınıftır.Map.
+title: "Sınıf MapLayer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.MapLayer sınıfı. MapLayer, Harita içindeki katmanlar için temel bir sınıftır."
 type: docs
-weight: 1730
+weight: 4180
 url: /tr/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-A`Harita Katmanı` içindeki katmanlar için bir temel sınıftır.[`Map`](../map/).
+Bir `MapLayer`, [`Map`](../map/) içindeki katmanlar için temel bir sınıftır.
 
 ```csharp
 public abstract class MapLayer : IDisposable
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Katmanın opaklığı. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Kaynakları bertaraf eder. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Kaynakları serbest bırakır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

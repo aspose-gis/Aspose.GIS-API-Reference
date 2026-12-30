@@ -1,23 +1,23 @@
 ---
-title: KmlPolygonStyle.KmlPolygonStyle
-second_title: Aspose.GIS for .NET API Referansı
-description: KmlPolygonStyle inşaatçı. Default_Constructor
+title: "KmlPolygonStyle.KmlPolygonStyle"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "KmlPolygonStyle yapıcı. Varsayılan yapıcı"
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/kmlpolygonstyle/
 ---
 ## KmlPolygonStyle constructor
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public KmlPolygonStyle()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [KmlPolygonStyle](../)
-* ad alanı [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

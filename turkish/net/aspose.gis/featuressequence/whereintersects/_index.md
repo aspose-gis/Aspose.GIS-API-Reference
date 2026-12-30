@@ -1,81 +1,81 @@
 ---
-title: FeaturesSequence.WhereIntersects
-second_title: Aspose.GIS for .NET API Referansı
-description: FeaturesSequence yöntem. Unsurları diğer unsurlar dizisindeki tüm geometrilerin birleşimine göre filtreler.
+title: "FeaturesSequence.WhereIntersects"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "FeaturesSequence yöntemi. Diğer özellik dizisindeki tüm geometrilerin birleşimine göre ögeleri filtreler"
 type: docs
 weight: 100
 url: /tr/net/aspose.gis/featuressequence/whereintersects/
 ---
 ## WhereIntersects(FeaturesSequence) {#whereintersects_1}
 
-Unsurları, diğer unsurlar dizisindeki tüm geometrilerin birleşimine göre filtreler.
+Diğer özellik dizisindeki tüm geometrilerin birleşimine göre özellikleri filtreler.
 
 ```csharp
 public FeaturesSequence WhereIntersects(FeaturesSequence sequence)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| sequence | FeaturesSequence | Diğer özellikler sırası. |
+| dizi | FeaturesSequence | Diğer özellik dizisi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Diğer özellikler dizisindeki tüm geometrilerin birleşimi ile kesişen unsurlar.
+Diğer özellik dizisindeki tüm geometrilerin birleşimiyle kesişen ögeler.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(IGeometry) {#whereintersects_2}
 
-Sağlanan geometriye göre unsurları filtreler.
+Sağlanan geometriye göre özellikleri filtreler.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(IGeometry geometry)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| geometry | IGeometry | Filtre geometrisi. |
+| geometri | IGeometry | Geometriyi filtrele. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Sağlanan geometri ile kesişen unsurlar.
+Sağlanan geometriyle kesişen özellikler.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(Extent) {#whereintersects}
 
-Kapsama göre özellikleri filtreler.
+Özellikleri kapsamına göre filtreler.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(Extent extent)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| extent | Extent | Filtre kapsamı. |
+| kapsam | Kapsam | Filtre kapsamı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Sağlanan geometri ile kesişen unsurlar.
+Sağlanan geometriyle kesişen özellikler.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* ad alanı [Aspose.Gis](../../featuressequence/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

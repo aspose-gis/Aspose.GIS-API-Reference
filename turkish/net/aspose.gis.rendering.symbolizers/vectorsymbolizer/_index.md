@@ -1,28 +1,28 @@
 ---
-title: Class VectorSymbolizer
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer sınıf. Vektör özelliklerini oluşturan semboller için soyut kök sınıf.
+title: "Sınıf VectorSymbolizer"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer sınıfı. Vektör özelliklerini render eden sembolleyiciler için soyut kök sınıf."
 type: docs
-weight: 1970
+weight: 4420
 url: /tr/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/
 ---
 ## VectorSymbolizer class
 
-Vektör özelliklerini oluşturan semboller için soyut kök sınıf.
+Vektör özelliklerini işleyen sembolizatörler için soyut kök sınıf.
 
 ```csharp
 public abstract class VectorSymbolizer
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | [`NullVectorSymbolizer`](../nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı bir geometrinin oluşturulmasını etkili bir şekilde atlar. |
+| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | Bu [`NullVectorSymbolizer`](../nullvectorsymbolizer/) hiçbir şey çizmez ve uygulandığı geometrinin render edilmesini etkili bir şekilde atlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

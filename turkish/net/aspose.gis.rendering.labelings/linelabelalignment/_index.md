@@ -1,30 +1,30 @@
 ---
-title: Enum LineLabelAlignment
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Rendering.Labelings.LineLabelAlignment Sıralama. Etiketin satırla nasıl hizalandığını belirtir.
+title: "Enum LineLabelAlignment"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelAlignment enum. Etiketin çizgiye nasıl hizalandığını belirtir."
 type: docs
-weight: 1640
+weight: 4090
 url: /tr/net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 ## LineLabelAlignment enumeration
 
-Etiketin satırla nasıl hizalandığını belirtir.
+Etiketin çizgiye nasıl hizalanacağını belirtir.
 
 ```csharp
 public enum LineLabelAlignment
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | Horizontal | `0` | Hizalama yok. Etiket yataydır. |
-| Parallel | `1` | Etiket çizgiye paralel. |
-| Curved | `2` | Etiket, çizginin şeklini takip eder. |
+| Parallel | `1` | Etiket çizgiye paraleldir. |
+| Curved | `2` | Etiket çizginin şeklini takip eder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

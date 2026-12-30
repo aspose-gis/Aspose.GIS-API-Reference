@@ -1,74 +1,74 @@
 ---
-title: RasterImageMarker.RasterImageMarker
-second_title: Aspose.GIS for .NET API Referansı
-description: RasterImageMarker inşaatçı. Yeni bir örneğini başlatırRasterImageMarker sınıf.
+title: "RasterImageMarker.RasterImageMarker"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "RasterImageMarker yapıcı. RasterImageMarker sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rasterimagemarker/
 ---
 ## RasterImageMarker(string) {#constructor_2}
 
-Yeni bir örneğini başlatır[`RasterImageMarker`](../) sınıf.
+Yeni bir [`RasterImageMarker`](../) sınıfının örneğini başlatır.
 
 ```csharp
 public RasterImageMarker(string imagePath)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | imagePath | String | Dosyanın yolu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterImageMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(AbstractPath) {#constructor}
 
-Yeni bir örneğini başlatır[`RasterImageMarker`](../) sınıf.
+Yeni bir [`RasterImageMarker`](../) sınıfının örneğini başlatır.
 
 ```csharp
 public RasterImageMarker(AbstractPath imagePath)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | imagePath | AbstractPath | Dosyanın yolu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterImageMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(RasterImageMarker) {#constructor_1}
 
-Yeni bir örneğini başlatır[`RasterImageMarker`](../) sınıf.
+Yeni bir [`RasterImageMarker`](../) sınıfının örneğini başlatır.
 
 ```csharp
 public RasterImageMarker(RasterImageMarker other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | RasterImageMarker | diğer[`RasterImageMarker`](../) veri kopyalamak için. |
+| other | RasterImageMarker | Veri kopyalanacak diğer [`RasterImageMarker`](../). |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | Argüman`null`. |
+| ArgumentNullException | Argüman `null`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RasterImageMarker](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

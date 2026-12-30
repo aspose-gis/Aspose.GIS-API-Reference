@@ -1,9 +1,9 @@
 ---
-title: Class RasterRect
-second_title: Aspose.GIS for .NET API Referansı
-description: Aspose.Gis.Raster.RasterRect sınıf. Raster hücre bloğu.
+title: "Sınıf RasterRect"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Aspose.Gis.Raster.RasterRect sınıfı. Raster hücre bloğu"
 type: docs
-weight: 1410
+weight: 3850
 url: /tr/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
@@ -14,30 +14,30 @@ Raster hücre bloğu.
 public class RasterRect
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | Bir örneğini oluşturun`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | `RasterRect` örneği oluştur. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Yüksekliği (satır sayısı) alır. |
-| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Genişliği alır (sütun sayısı). |
-| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Başlangıç sütununu (x-koordinatı) alır. |
-| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Başlangıç satırını (y-koordinatı) alır. |
+| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Yüksekliği (satır sayısını) al. |
+| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Genişliği (sütun sayısını) al. |
+| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Başlangıç sütununu (x koordinatı) al. |
+| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Başlangıç satırını (y koordinatı) al. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Geçerli nesneyi temsil eden bir dize döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* toplantı [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Extent.XMax
-second_title: Aspose.GIS for .NET API Referansı
-description: Extent mülk. X koordinatının maksimum değeri.
+title: "Extent.XMax"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "Extent özelliği. X koordinatının maksimum değeri"
 type: docs
 weight: 70
 url: /tr/net/aspose.gis/extent/xmax/
@@ -14,10 +14,10 @@ X koordinatının maksimum değeri.
 public double XMax { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Extent](../)
-* ad alanı [Aspose.Gis](../../extent/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

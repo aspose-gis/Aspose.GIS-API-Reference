@@ -1,23 +1,23 @@
 ---
-title: SimpleLine.Color
-second_title: Aspose.GIS for .NET API Referansı
-description: SimpleLine mülk. Çizgiye verilen rengi ve saydamlığı belirtir.
+title: "SimpleLine.Color"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SimpleLine özelliği. Çizgiye verilen renk ve şeffaflığı belirtir."
 type: docs
 weight: 30
 url: /tr/net/aspose.gis.rendering.symbolizers/simpleline/color/
 ---
 ## SimpleLine.Color property
 
-Çizgiye verilen rengi ve saydamlığı belirtir.
+Çizgiye verilen renk ve şeffaflığı belirtir.
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SimpleLine](../)
-* ad alanı [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

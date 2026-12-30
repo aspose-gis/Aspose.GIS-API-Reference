@@ -1,56 +1,56 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS for .NET API Referansı
-description: SpatialReferenceSystem yöntem. Bu SRSnin diğer SRSye eşdeğer olup olmadığını tespit eder. .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS for .NET API Referansı"
+description: "SpatialReferenceSystem metodu. Bu SRS'nin diğer SRS'ye eşit olup olmadığını algılar."
 type: docs
 weight: 220
 url: /tr/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-Bu SRS'nin diğer SRS'ye eşdeğer olup olmadığını tespit eder. .
+Bu SRS'nin diğer SRS ile eşdeğer olup olmadığını algılar.
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Diğer SRS. |
+| diğer | SpatialReferenceSystem | Diğer SRS. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-bool değeri, bu SRS'nin diğer SRS'ye eşdeğer olup olmadığını gösterir.
+bool değer, bu SRS'nin diğer SRS ile eşdeğer olup olmadığını gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-İki SRS'nin eşdeğer olup olmadığını belirler. Eşdeğer SRS'nin aynı koordinatları Dünya'daki aynı yerle eşleşir. Eşdeğer SRS'nin bazı parametreleri farklı olabilir, örneğin[`Name`](../../identifiableobject/name/) .
+İki SRS'nin eşit olup olmadığını belirler. Eşit SRS'lerin aynı koordinatları Dünya üzerindeki aynı yeri gösterir. Eşit SRS'lerin bazı parametreleri farklı olabilir, örneğin [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | srs1 | SpatialReferenceSystem | İlk SRS. |
 | srs2 | SpatialReferenceSystem | İkinci SRS. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-iki SRS'nin eşdeğer olup olmadığını gösteren bool değeri.
+bool değer, iki SRS'nin eşit olup olmadığını gösterir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SpatialReferenceSystem](../)
-* ad alanı [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* toplantı [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 
