@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MapInfoException()](#MapInfoException__1) | Initialisiert eine neue Instanz der MapInfoException-Klasse |
-| [MapInfoException(message)](#MapInfoException_message_2) | Initialisiert eine neue Instanz der MapInfoException-Klasse |
+| [MapInfoException()](#MapInfoException__1) | Initialisiert eine neue Instanz der MapInfoException Klasse |
+| [MapInfoException(message)](#MapInfoException_message_2) | Initialisiert eine neue Instanz der MapInfoException Klasse |
 
 
 ### Constructor: MapInfoException() {#MapInfoException__1}
@@ -27,7 +27,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/mapinfoexception/
  MapInfoException() 
 ```
 
-Initialisiert eine neue Instanz der MapInfoException-Klasse
+Initialisiert eine neue Instanz der MapInfoException Klasse
 
 ### Constructor: MapInfoException(message) {#MapInfoException_message_2}
 
@@ -36,11 +36,11 @@ Initialisiert eine neue Instanz der MapInfoException-Klasse
  MapInfoException(message) 
 ```
 
-Initialisiert eine neue Instanz der MapInfoException-Klasse
+Initialisiert eine neue Instanz der MapInfoException Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Nachricht | string |  |
+| message | string |  |
 

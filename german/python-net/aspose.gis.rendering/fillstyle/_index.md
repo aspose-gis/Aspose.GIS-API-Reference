@@ -21,6 +21,6 @@ Gibt ein Füllmuster an.
 | DIAGONAL_CROSS_HATCH | Ein Muster aus gekreuzten diagonalen Linien. |
 | FORWARD_DIAGONAL_HATCH | Ein Muster aus Linien auf einer Diagonalen von oben links nach unten rechts. |
 | HORIZONTAL_HATCH | Ein Muster aus horizontalen Linien. |
-| KEINE | Nicht füllen. |
-| SOLID | Feste Füllung. |
+| NONE | Nicht füllen. |
+| SOLID | Durchgehende Füllung. |
 | VERTICAL_HATCH | Ein Muster aus vertikalen Linien. |

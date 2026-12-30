@@ -17,7 +17,7 @@ url: /de/python-net/aspose.gis.formats.database/databaseexternalsrssettingsbuild
 | **Name** | **Beschreibung** |
 | :- | :- |
 | [end_external_srs()](#end_external_srs__1) | Vervollständigen Sie die Konfiguration des externen srs und geben Sie den übergeordneten Kontext zurück. |
-| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Gibt spezielle Feldnamen an, aus denen Informationen über zusätzlich angeforderte räumliche Referenzsysteme gelesen werden können. |
+| [external_srs_fields(auth_srid_field, sr_text_field)](#external_srs_fields_auth_srid_field_sr_text_field_2) | Gibt spezielle Feldnamen an, aus denen Informationen über zusätzlich angeforderte räumliche Referenzsysteme gelesen werden. |
 
 
 ### Method: end_external_srs() {#end_external_srs__1}
@@ -43,7 +43,7 @@ Vervollständigen Sie die Konfiguration des externen srs und geben Sie den über
  external_srs_fields(auth_srid_field, sr_text_field) 
 ```
 
-Gibt spezielle Feldnamen an, aus denen Informationen über zusätzlich angeforderte räumliche Referenzsysteme gelesen werden können.
+Gibt spezielle Feldnamen an, aus denen Informationen über zusätzlich angeforderte räumliche Referenzsysteme gelesen werden.
 
 **Parameters:**
 

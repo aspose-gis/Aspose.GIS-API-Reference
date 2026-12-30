@@ -22,7 +22,7 @@ url: /de/python-net/aspose.gis.rendering/rastermaplayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer, der zum Rendern der Zellen des Rasters verwendet wird. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer, der zum Rendern der Rasterzellen verwendet wird. |
 | Deckkraft | double | r/w | Deckkraft der Ebene. |
 | resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Gibt Verzerrungsoptionen der Ebene auf einer Karte an. |
 
@@ -41,6 +41,6 @@ Erstellt eine neue Instanz.
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Rasterebene. |
-| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer, der zum Rendern der Ebene verwendet wird. Wenn <see langword="null" />, wird der Standard‑Colorizer verwendet. |
-| keep_open | bool | <see langword="true" /> um die Ebene nach dem Entsorgen des [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) Objekts offen zu lassen; andernfalls, <see langword="false" />. |
+| colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer, der zum Rendern der Ebene verwendet wird. Wenn <see langword=\"null\" />, wird der Standard-Colorizer verwendet. |
+| keep_open | bool | <see langword=\"true\" /> um die Ebene nach dem Entsorgen des [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) Objekts offen zu lassen; andernfalls <see langword=\"false\" />. |
 

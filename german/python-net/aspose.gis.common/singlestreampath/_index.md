@@ -64,7 +64,7 @@ Initialisiert eine neue Instanz der SingleStreamPath-Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 
@@ -162,7 +162,7 @@ Initialisiert eine neue Instanz der SingleStreamPath-Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 

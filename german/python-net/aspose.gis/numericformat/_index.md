@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis/numericformat/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Konvertiert und versucht sicherzustellen, dass ein numerischer Wert, der in eine<br/>            Zeichenkette konvertiert wird, wieder in denselben numerischen Wert geparst wird. |
+| round_trip [static] | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | r | Konvertiert und versucht sicherzustellen, dass ein numerischer Wert, der in<br/>            einen String konvertiert wird, wieder in denselben numerischen Wert geparst wird. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
 | [flat(significant_digits)](#flat_significant_digits_1) | Konvertiert eine Zahl in einen Festkomma-Text ohne wissenschaftliche Notation. |
-| [general(precision)](#general_precision_2) | Konvertiert eine Zahl in die kompaktere Darstellung, entweder Festkomma- oder wissenschaftliche Notation,<br/>            abhängig vom Typ der Zahl und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden. |
+| [general(precision)](#general_precision_2) | Konvertiert eine Zahl in die kompaktere Form, entweder Festkomma- oder wissenschaftliche Notation,<br/>            abhängig vom Typ der Zahl und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden. |
 
 
 ### Method: flat(significant_digits)  [static] {#flat_significant_digits_1}
@@ -43,7 +43,7 @@ Konvertiert eine Zahl in einen Festkomma-Text ohne wissenschaftliche Notation.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Der Rundungspräzisions‑Spezifizierer. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Der Rundungspräzisionsspezifizierer. |
 
 
 ### Method: general(precision)  [static] {#general_precision_2}
@@ -53,18 +53,18 @@ Konvertiert eine Zahl in einen Festkomma-Text ohne wissenschaftliche Notation.
  general(precision) 
 ```
 
-Konvertiert eine Zahl in die kompaktere Darstellung, entweder Festkomma- oder wissenschaftliche Notation,<br/>            abhängig vom Typ der Zahl und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden.
+Konvertiert eine Zahl in die kompaktere Form, entweder Festkomma- oder wissenschaftliche Notation,<br/>            abhängig vom Typ der Zahl und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| precision | int | Die Präzision definiert die maximale Anzahl signifikanter Stellen, die im Ergebnis‑String erscheinen können.<br/>            Wenn die Präzision null ist, wird der Wert "15" verwendet. Die maximal verfügbare Präzision beträgt "17". |
+| precision | int | Die Präzision definiert die maximale Anzahl signifikanter Stellen, die im Ergebnis-String erscheinen können.<br/>            Wenn die Präzision null ist, wird der Wert "15" verwendet. Die maximal verfügbare Präzision beträgt "17". |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Der allgemeine Format‑Spezifizierer. |
+| [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Der allgemeine Format-Spezifizierer. |
 
 

@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.raster/rasterstatistics/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Anzahl | Nullable<double> | r | Anzahl der für die Zusammenfassungsstatistik gezählten Zellen oder Pixel. |
+| Anzahl | Nullable<double> | r | Anzahl der für die zusammenfassenden Statistiken gezählten Zellen oder Pixel. |
 | max | Nullable<double> | r | Maximalwert der gezählten Zellen- oder Pixelwerte. |
 | Mittelwert | Nullable<double> | r | Arithmetisches Mittel aller gezählten Zellen- oder Pixelwerte. |
 | min | Nullable<double> | r | Minimalwert der gezählten Zellen- oder Pixelwerte. |

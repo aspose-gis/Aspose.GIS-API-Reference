@@ -21,8 +21,8 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinat
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| coordinates_count | int | r |  |
-| holes_count | int | r |  |
+| koordinaten_anzahl | int | r |  |
+| löcher_anzahl | int | r |  |
 
 
 ### Constructor: MapCoordinatesSection() {#MapCoordinatesSection__1}
@@ -47,6 +47,6 @@ Initialisiert eine neue Instanz der MapCoordinatesSection Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| coordinates_count | int |  |
-| holes_count | int |  |
+| koordinaten_anzahl | int |  |
+| löcher_anzahl | int |  |
 

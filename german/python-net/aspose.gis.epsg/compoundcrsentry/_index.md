@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.epsg/compoundcrsentry/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | horizontal_crs_code | int | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 | vertical_crs_code | int | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -51,7 +51,7 @@ Initialisiert eine neue Instanz der CompoundCrsEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | horizontal_crs_code | int |  |
 | vertical_crs_code | int |  |
 

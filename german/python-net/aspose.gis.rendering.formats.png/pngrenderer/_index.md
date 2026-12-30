@@ -18,8 +18,8 @@ url: /de/python-net/aspose.gis.rendering.formats.png/pngrenderer/
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [render(map, output_path)](#render_map_output_path_1) | Rendert Karte. |
-| [render(map, output_path)](#render_map_output_path_2) | Rendert Karte. |
+| [render(map, output_path)](#render_map_output_path_1) | Rendert die Karte. |
+| [render(map, output_path)](#render_map_output_path_2) | Rendert die Karte. |
 
 
 ### Method: render(map, output_path) {#render_map_output_path_1}
@@ -29,7 +29,7 @@ url: /de/python-net/aspose.gis.rendering.formats.png/pngrenderer/
  render(map, output_path) 
 ```
 
-Rendert Karte.
+Rendert die Karte.
 
 **Parameters:**
 
@@ -45,7 +45,7 @@ Rendert Karte.
  render(map, output_path) 
 ```
 
-Rendert Karte.
+Rendert die Karte.
 
 **Parameters:**
 

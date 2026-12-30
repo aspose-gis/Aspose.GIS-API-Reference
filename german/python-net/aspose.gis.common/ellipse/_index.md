@@ -1,5 +1,5 @@
 ---
-title: "Ellipse Klasse"
+title: "Ellipse-Klasse"
 type: docs
 weight: 260
 url: /de/python-net/aspose.gis.common/ellipse/
@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.common/ellipse/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| Drehung | double | r |  |
+| Rotation | double | r |  |
 | x_radius | double | r |  |
 | y_radius | double | r |  |
 ## **Methods**
@@ -49,7 +49,7 @@ Initialisiert eine neue Instanz der Ellipse-Klasse
 | center | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) |  |
 | x_radius | double |  |
 | y_radius | double |  |
-| Drehung | double |  |
+| Rotation | double |  |
 
 ### Method: get_angle(coordinate) {#get_angle_coordinate_1}
 

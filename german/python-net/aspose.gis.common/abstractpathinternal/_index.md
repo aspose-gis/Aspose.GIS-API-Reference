@@ -43,7 +43,7 @@ url: /de/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 
@@ -141,7 +141,7 @@ url: /de/python-net/aspose.gis.common/abstractpathinternal/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 **Returns**
 

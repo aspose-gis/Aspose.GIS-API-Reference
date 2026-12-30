@@ -5,7 +5,7 @@ weight: 110
 url: /de/python-net/aspose.gis.rendering.labelings/multipartmode/
 ---
 
-Gibt an, wie Beschriftungen für Features gerendert werden, die mehrteilige Geometrien enthalten.
+Gibt an, wie Etiketten für Features gerendert werden, die mehrteilige Geometrien enthalten.
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 
@@ -16,6 +16,6 @@ Gibt an, wie Beschriftungen für Features gerendert werden, die mehrteilige Geom
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| ALL | Platziert ein Etikett in der Nähe jedes Teils der Geometrie, solange Platz in der Nähe des Teils vorhanden ist. |
-| ANY | Platziert ein Etikett für die gesamte Geometrie. |
-| LARGEST | Platziert ein Etikett für das größte Teil der Geometrie, solange Platz für das Etikett vorhanden ist. |
+| ALL | Platziert eine Beschriftung in der Nähe jedes Teils der Geometrie, solange Platz in der Nähe des Teils vorhanden ist. |
+| ANY | Platziert eine Beschriftung für die gesamte Geometrie. |
+| LARGEST | Platziert eine Beschriftung für den größten Teil der Geometrie, solange Platz für die Beschriftung vorhanden ist. |

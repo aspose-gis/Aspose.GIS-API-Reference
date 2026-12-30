@@ -29,7 +29,7 @@ url: /de/python-net/aspose.gis.common/circulararc/
 | is_line | bool | r |  |
 | is_minor | bool | r |  |
 | is_point | bool | r |  |
-| Länge | double | r |  |
+| length | double | r |  |
 | mid | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | Radius | double | r |  |
 | start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |

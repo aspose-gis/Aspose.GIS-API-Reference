@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Initialisiert eine neue Instanz der TrackingXmlReader-Klasse |
+| [TrackingXmlReader(stream, dispose_stream)](#TrackingXmlReader_stream_dispose_stream_1) | Initialisiert eine neue Instanz der TrackingXmlReader Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | file_offset | long | r |  |
-| zeilennummer | int | r |  |
+| line_number | int | r |  |
 | line_position | int | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.common.formats.xml/trackingxmlreader/
  TrackingXmlReader(stream, dispose_stream) 
 ```
 
-Initialisiert eine neue Instanz der TrackingXmlReader-Klasse
+Initialisiert eine neue Instanz der TrackingXmlReader Klasse
 
 **Parameters:**
 

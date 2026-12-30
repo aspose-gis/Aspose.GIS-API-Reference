@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.painting/painter/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Painter(engine)](#Painter_engine_1) | Initialisiert eine neue Instanz der Painter-Klasse |
+| [Painter(engine)](#Painter_engine_1) | Initialisiert eine neue Instanz der Painter Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -55,7 +55,7 @@ url: /de/python-net/aspose.gis.painting/painter/
  Painter(engine) 
 ```
 
-Initialisiert eine neue Instanz der Painter-Klasse
+Initialisiert eine neue Instanz der Painter Klasse
 
 **Parameters:**
 

@@ -16,28 +16,28 @@ url: /de/python-net/aspose.gis.raster/rasterlayer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| band_count | int | r | Gibt die Anzahl der Bänder im Rasterlayer zurück. |
-| bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Gibt die Rastergrenzen zurück. |
-| cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Gibt die Zell- oder Pixelgröße des Rasters zurück. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Gibt den [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/) zurück, der diesen Layer instanziiert hat. |
-| Höhe | int | r | Gibt die Höhe des Rasters in Pixeln zurück. Außerdem ist sie als Zeilenanzahl bekannt. |
-| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Gibt die Werte zurück, die den Hintergrund oder 'keine Daten' des Rasters darstellen. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Gibt ein räumliches Referenzsystem des Rasters zurück.<br/>            Kann <see langword=\"null\" /> sein, wenn es unbekannt ist. |
-| upper_left_x | double | r | Gibt die x-Koordinate der oberen linken Ecke des Rasters zurück. |
-| upper_left_y | double | r | Gibt die y-Koordinate der oberen linken Ecke des Rasters zurück. |
-| width | int | r | Gibt die Breite des Rasters in Pixeln zurück. Außerdem ist sie als Spaltenanzahl bekannt. |
+| band_count | int | r | Liefert die Anzahl der Bänder im Rasterlayer. |
+| bounds | [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect) | r | Liefert die Rastergrenzen. |
+| cell_size | [IRasterCellSize](/psd/python-net/aspose.gis.raster/irastercellsize) | r | Liefert die Zell- oder Pixelgröße des Rasters. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Liefert den [RasterLayer.driver](/psd/python-net/aspose.gis.raster/rasterlayer/), der diese Ebene instanziiert hat. |
+| Höhe | int | r | Liefert die Höhe des Rasters in Pixeln. Außerdem ist sie als Zeilenanzahl bekannt. |
+| no_data_values | [IRasterValues](/psd/python-net/aspose.gis.raster/irastervalues) | r | Liefert die Werte, die den Hintergrund oder 'keine Daten' des Rasters darstellen. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r | Liefert ein räumliches Referenzsystem des Rasters.<br/>            Kann <see langword="null" /> sein, wenn es unbekannt ist. |
+| upper_left_x | double | r | Liefert die x-Koordinate der oberen linken Ecke des Rasters. |
+| upper_left_y | double | r | Liefert die y-Koordinate der oberen linken Ecke des Rasters. |
+| Breite | int | r | Liefert die Breite des Rasters in Pixeln. Außerdem ist sie als Spaltenanzahl bekannt. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [crop(geometry, masks)](#crop_geometry_masks_1) | Beschneidet den Rasterlayer mit einer Form (und Bandmaske). |
-| [crop(masks)](#crop_masks_2) | Beschneidet den Rasterlayer mit einer Bandmaske). |
-| [get_band(index)](#get_band_index_3) | Gibt ein Band anhand des angegebenen Index zurück. |
+| [crop(geometry, masks)](#crop_geometry_masks_1) | Schneidet das Rasterlayer mit einer Form (und Bandmaske) zu. |
+| [crop(masks)](#crop_masks_2) | Schneidet das Rasterlayer mit einer Bandmaske zu). |
+| [get_band(index)](#get_band_index_3) | Liefert ein Band anhand des angegebenen Index. |
 | [get_extent()](#get_extent__4) | Berechnet den räumlichen Umfang dieses Layers. |
-| [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Wandelt die angegebene Spalte und Zeile in die räumliche Koordinate um. |
+| [get_spatial_point(cell_x, cell_y)](#get_spatial_point_cell_x_cell_y_5) | Konvertiert die angegebene Spalte und Zeile in die räumliche Koordinate. |
 | [get_statistics(band_index, exclude_nodata_value)](#get_statistics_band_index_exclude_nodata_value_6) | Berechnet zusammenfassende Statistiken bestehend aus Anzahl, Summe, Mittelwert, Minimum, Maximum. |
 | [get_values(cell_x, cell_y)](#get_values_cell_x_cell_y_7) | Liest die Werte in der angegebenen Zelle. |
 | [get_values_dump(rect)](#get_values_dump_rect_8) | Liest die Werte im angegebenen Block als eindimensionales Array. |
-| [warp(options)](#warp_options_9) | Verformt den Rasterlayer zu einem anderen. |
+| [warp(options)](#warp_options_9) | Verzerrt das Rasterlayer zu einem anderen. |
 
 
 ### Method: crop(geometry, masks) {#crop_geometry_masks_1}
@@ -47,20 +47,20 @@ url: /de/python-net/aspose.gis.raster/rasterlayer/
  crop(geometry, masks) 
 ```
 
-Beschneidet den Rasterlayer mit einer Form (und Bandmaske).
+Schneidet das Rasterlayer mit einer Form (und Bandmaske) zu.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | geometry | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry/) | Geometrie stellt die Form dar. |
-| Masken | double | Maske für Beschneidungsebene |
+| Masken | double | Maske für das zugeschnittene Layer |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Die beschnittene Rasterebene. Wenn keine Schnittpunkte gefunden werden, wird <see langword="null" /> zurückgegeben. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Das zugeschnittene Rasterlayer. Wenn keine Schnittpunkte gefunden werden, wird <see langword="null" /> zurückgegeben. |
 
 
 ### Method: crop(masks) {#crop_masks_2}
@@ -70,19 +70,19 @@ Beschneidet den Rasterlayer mit einer Form (und Bandmaske).
  crop(masks) 
 ```
 
-Beschneidet den Rasterlayer mit einer Bandmaske).
+Schneidet das Rasterlayer mit einer Bandmaske zu).
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Masken | double | Maske für Beschneidungsebene |
+| Masken | double | Maske für das zugeschnittene Layer |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Die beschnittene Rasterebene. Wenn keine Schnittpunkte gefunden werden, wird <see langword="null" /> zurückgegeben. |
+| [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer) | Das zugeschnittene Rasterlayer. Wenn keine Schnittpunkte gefunden werden, wird <see langword="null" /> zurückgegeben. |
 
 
 ### Method: get_band(index) {#get_band_index_3}
@@ -92,13 +92,13 @@ Beschneidet den Rasterlayer mit einer Bandmaske).
  get_band(index) 
 ```
 
-Gibt ein Band anhand des angegebenen Index zurück.
+Liefert ein Band anhand des angegebenen Index.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| index | int | Bandnummern beginnen bei 0 und das Band wird angenommen, dass es 0 ist, wenn nicht angegeben. |
+| index | int | Bandnummern beginnen bei 0 und ein Band wird als 0 angenommen, wenn es nicht angegeben ist. |
 
 **Returns**
 
@@ -120,7 +120,7 @@ Berechnet den räumlichen Umfang dieses Layers.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Ein räumlicher Ausdehnungsbereich dieser Ebene. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ein räumlicher Ausdehnungsbereich dieser Schicht. |
 
 
 ### Method: get_spatial_point(cell_x, cell_y) {#get_spatial_point_cell_x_cell_y_5}
@@ -130,7 +130,7 @@ Berechnet den räumlichen Umfang dieses Layers.
  get_spatial_point(cell_x, cell_y) 
 ```
 
-Wandelt die angegebene Spalte und Zeile in die räumliche Koordinate um.
+Konvertiert die angegebene Spalte und Zeile in die räumliche Koordinate.
 
 **Parameters:**
 
@@ -221,13 +221,13 @@ Liest die Werte im angegebenen Block als eindimensionales Array.
  warp(options) 
 ```
 
-Verformt den Rasterlayer zu einem anderen.
+Verzerrt das Rasterlayer zu einem anderen.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| options | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions) | Optionen für das Reprojektionsverfahren. |
+| options | [WarpOptions](/psd/python-net/aspose.gis.raster/warpoptions) | Optionen für das Reprojektionverfahren. |
 
 **Returns**
 

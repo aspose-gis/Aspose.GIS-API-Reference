@@ -1,5 +1,5 @@
 ---
-title: "ImageData Klasse"
+title: "ImageData-Klasse"
 type: docs
 weight: 20
 url: /de/python-net/aspose.gis.imagemetadata/imagedata/
@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.imagemetadata/imagedata/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Künstler | string | r | EXIF-Tag Artist |
-| Beschreibung | string | r | EXIF-Tag ImageDescription |
+| Künstler | string | r | EXIF-Tag Künstler |
+| Beschreibung | string | r | EXIF-Tag Bildbeschreibung |
 | geo_location | [GeoLocation](/psd/python-net/aspose.gis.imagemetadata/geolocation) | r | EXIF-Tags GPSLatitude, GPSLongitude |
 | image_size | [ImageSize](/psd/python-net/aspose.gis.imagemetadata/imagesize) | r | EXIF-Tags ImageWidth und ImageHeight |
 | modify_date | datetime | r | EXIF-Tag ModifyDate (DataTime) |

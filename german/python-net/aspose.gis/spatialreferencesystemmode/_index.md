@@ -16,6 +16,6 @@ Gibt einen Modus für das Schreiben des Spatial Reference System (SRS) in die Da
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| SETUP_TO_ZERO | Setze die SRID einer Geometrie auf 'null', wenn es ein unbekanntes SRS für die Datenbank ist. |
-| THROW_EXCEPTION | Wirf Ausnahmen, wenn es ein unbekanntes SRS für die Datenbank ist. |
-| WRITE_IN_SYSTEM_TABLE | Schreibe SRS-Informationen in die Systemtabelle, wenn es ein unbekanntes SRS für die Datenbank ist. |
+| SETUP_TO_ZERO | Setzt die SRID einer Geometrie auf 'null', wenn sie ein unbekanntes SRS für die Datenbank ist. |
+| THROW_EXCEPTION | Wirft Ausnahmen, wenn es ein unbekanntes SRS für die Datenbank ist. |
+| WRITE_IN_SYSTEM_TABLE | Schreibt SRS-Informationen in die Systemtabelle, wenn es ein unbekanntes SRS für die Datenbank ist. |

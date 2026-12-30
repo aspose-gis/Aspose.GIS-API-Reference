@@ -31,18 +31,18 @@ url: /de/python-net/aspose.gis.formats.gml/gmldriver/
 | [create_dataset(path, options)](#create_dataset_path_options_4) | Erstellt einen Datensatz. |
 | [create_layer(path)](#create_layer_path_5) | Erstellt das Layer und öffnet es zum Anhängen. |
 | [create_layer(path)](#create_layer_path_6) | Erstellt das Layer und öffnet es zum Anhängen. |
-| [create_layer(path, options)](#create_layer_path_options_7) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options)](#create_layer_path_options_8) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options)](#create_layer_path_options_9) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options)](#create_layer_path_options_10) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
-| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_14) | Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features. |
+| [create_layer(path, options)](#create_layer_path_options_7) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options)](#create_layer_path_options_8) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options)](#create_layer_path_options_9) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options)](#create_layer_path_options_10) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_11) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_12) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_13) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
+| [create_layer(path, options, spatial_reference_system)](#create_layer_path_options_spatial_reference_system_14) | Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_15) | Erstellt das Layer und öffnet es zum Anhängen. |
 | [create_layer(path, spatial_reference_system)](#create_layer_path_spatial_reference_system_16) | Erstellt das Layer und öffnet es zum Anhängen. |
-| [edit_layer(path, options)](#edit_layer_path_options_17) | Öffnet eine Ebene zum Bearbeiten. |
-| [edit_layer(path, options)](#edit_layer_path_options_18) | Öffnet eine Ebene zum Bearbeiten. |
+| [edit_layer(path, options)](#edit_layer_path_options_17) | Öffnet ein Layer zum Bearbeiten. |
+| [edit_layer(path, options)](#edit_layer_path_options_18) | Öffnet ein Layer zum Bearbeiten. |
 | [open_dataset(path)](#open_dataset_path_19) | Öffnet den Datensatz. |
 | [open_dataset(path)](#open_dataset_path_20) | Öffnet den Datensatz. |
 | [open_dataset(path, options)](#open_dataset_path_options_21) | Öffnet den Datensatz. |
@@ -69,7 +69,7 @@ Erstellt einen Datensatz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 
 **Returns**
 
@@ -113,7 +113,7 @@ Erstellt einen Datensatz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -159,7 +159,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 
 **Returns**
 
@@ -197,13 +197,13 @@ Erstellt das Layer und öffnet es zum Anhängen.
  create_layer(path, options) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [GmlOptions](/psd/python-net/aspose.gis.formats.gml/gmloptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -220,7 +220,7 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
@@ -243,13 +243,13 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -266,7 +266,7 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
@@ -289,7 +289,7 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
@@ -313,13 +313,13 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [GmlOptions](/psd/python-net/aspose.gis.formats.gml/gmloptions) | Treiber-spezifische Optionen. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem. |
 
@@ -337,7 +337,7 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
@@ -361,13 +361,13 @@ Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
  create_layer(path, options, spatial_reference_system) 
 ```
 
-Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
+Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem. |
 
@@ -391,7 +391,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem. |
 
 **Returns**
@@ -431,13 +431,13 @@ Erstellt das Layer und öffnet es zum Anhängen.
  edit_layer(path, options) 
 ```
 
-Öffnet eine Ebene zum Bearbeiten.
+Öffnet ein Layer zum Bearbeiten.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -454,7 +454,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
  edit_layer(path, options) 
 ```
 
-Öffnet eine Ebene zum Bearbeiten.
+Öffnet ein Layer zum Bearbeiten.
 
 **Parameters:**
 
@@ -483,7 +483,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 
 **Returns**
 
@@ -527,7 +527,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -573,7 +573,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 
 **Returns**
 
@@ -617,7 +617,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [GmlOptions](/psd/python-net/aspose.gis.formats.gml/gmloptions) | Treiber-spezifische Optionen. |
 
 **Returns**
@@ -686,7 +686,7 @@ Erstellt das Layer und öffnet es zum Anhängen.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zur Datei. |
+| Pfad | string | Pfad zur Datei. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
 **Returns**

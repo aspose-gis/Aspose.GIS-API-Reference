@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.io/indexablestreamreader/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | Initialisiert eine neue Instanz der IndexableStreamReader Klasse |
+| [IndexableStreamReader(stream)](#IndexableStreamReader_stream_1) | Initialisiert eine neue Instanz der IndexableStreamReader-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.common.io/indexablestreamreader/
  IndexableStreamReader(stream) 
 ```
 
-Initialisiert eine neue Instanz der IndexableStreamReader Klasse
+Initialisiert eine neue Instanz der IndexableStreamReader-Klasse
 
 **Parameters:**
 

@@ -17,24 +17,24 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 | **Membername** | **Beschreibung** |
 | :- | :- |
 | ARC |  |
-| SAMMLUNG |  |
-| BENUTZERDEFINIERTER_PUNKT |  |
+| COLLECTION |  |
+| CUSTOM_POINT |  |
 | ELLIPSE |  |
-| SCHRIFT_PUNKT |  |
+| FONT_POINT |  |
 | LINE |  |
 | MULTI_POINT |  |
-| MEHRFACH_POLYLINE |  |
-| KEINE |  |
+| MULTI_POLYLINE |  |
+| NONE |  |
 | POINT |  |
 | POLYLINE |  |
 | RECTANGLE |  |
 | REGION |  |
 | ROUNDED_RECTANGLE |  |
 | TEXT |  |
-| UNBEKANNT1 |  |
+| UNKNOWN1 |  |
 | V450_MULTI_POLYLINE |  |
 | V450_REGION |  |
-| V800_SAMMLUNG |  |
-| V800_MEHRFACH_PUNKT |  |
-| V800_MEHRFACH_POLYLINE |  |
+| V800_COLLECTION |  |
+| V800_MULTI_POINT |  |
+| V800_MULTI_POLYLINE |  |
 | V800_REGION |  |

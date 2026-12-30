@@ -1,5 +1,5 @@
 ---
-title: "GeoConvert Klasse"
+title: "Klasse GeoConvert"
 type: docs
 weight: 1140
 url: /de/python-net/aspose.gis/geoconvert/
@@ -82,7 +82,7 @@ Konvertiert die Zeichenkette, die Koordinaten enthält, in ein IPoint-Objekt.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| text | string | Eine Zeichenkette, die zu konvertierende Koordinaten enthält.<br/>            Die Zeichenkette sollte sowohl den Breitengrad als auch den Längengrad enthalten.<br/>            Koordinaten sollten durch Leerzeichen, Komma oder Semikolon getrennt sein. |
+| text | string | Eine Zeichenkette, die zu konvertierende Koordinaten enthält.<br/>            Die Zeichenkette sollte sowohl den Breitengrad als auch den Längengrad enthalten.<br/>            Koordinaten sollten durch Leerzeichen, Komma oder Semikolon getrennt werden. |
 
 **Returns**
 
@@ -104,7 +104,7 @@ Konvertiert die Zeichenkette, die Koordinaten enthält, in ein IPoint-Objekt. De
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| text | string | Eine Zeichenkette, die zu konvertierende Koordinaten enthält.<br/>            Die Zeichenkette sollte sowohl den Breitengrad als auch den Längengrad enthalten.<br/>            Koordinaten sollten durch Leerzeichen, Komma oder Semikolon getrennt sein. |
+| text | string | Eine Zeichenkette, die zu konvertierende Koordinaten enthält.<br/>            Die Zeichenkette sollte sowohl den Breitengrad als auch den Längengrad enthalten.<br/>            Koordinaten sollten durch Leerzeichen, Komma oder Semikolon getrennt werden. |
 | point | [IPoint[]](/psd/python-net/aspose.gis.geometries/ipoint/) | Wenn diese Methode zurückkehrt, enthält sie das IPoint-Objekt mit den geparsten Koordinaten, falls die Konvertierung erfolgreich war, oder null, falls die Konvertierung fehlgeschlagen ist. |
 
 **Returns**

@@ -16,14 +16,14 @@ url: /de/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [KmlBalloonStyle()](#KmlBalloonStyle__1) | Initialisiert eine neue Instanz der KmlBalloonStyle-Klasse |
+| [KmlBalloonStyle()](#KmlBalloonStyle__1) | Initialisiert eine neue Instanz der KmlBalloonStyle Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| background_color | System.Drawing.Color | r/w | Gibt die Hintergrundfarbe des grafischen Elements an. Der Standardwert ist . |
-| display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Steuert, ob der Ballon angezeigt oder ausgeblendet wird. Der Standardwert ist [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | r/w | Gibt den im Ballon angezeigten Text an. Der Standardwert ist <see langword=\"null\" />. |
-| text_color | System.Drawing.Color | r/w | Gibt die Vordergrundfarbe des Textes an. Der Standardwert ist . |
+| background_color | System.Drawing.Color | r/w | Gibt die Hintergrundfarbe des grafischen Elements an. Standardwert ist . |
+| display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Steuert, ob der Ballon angezeigt oder ausgeblendet wird. Standardwert ist [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
+| text | string | r/w | Gibt den im Ballon angezeigten Text an. Standardwert ist <see langword=\"null\" />. |
+| text_color | System.Drawing.Color | r/w | Gibt die Vordergrundfarbe des Textes an. Standardwert ist . |
 
 
 ### Constructor: KmlBalloonStyle() {#KmlBalloonStyle__1}
@@ -33,5 +33,5 @@ url: /de/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
  KmlBalloonStyle() 
 ```
 
-Initialisiert eine neue Instanz der KmlBalloonStyle-Klasse
+Initialisiert eine neue Instanz der KmlBalloonStyle Klasse
 

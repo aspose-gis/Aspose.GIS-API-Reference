@@ -16,13 +16,13 @@ url: /de/python-net/aspose.gis.epsg/projectionparametervalueentry/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | Initialisiert eine neue Instanz der ProjectionParameterValueEntry Klasse |
-| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | Initialisiert eine neue Instanz der ProjectionParameterValueEntry Klasse |
+| [ProjectionParameterValueEntry()](#ProjectionParameterValueEntry__1) | Initialisiert eine neue Instanz der Klasse ProjectionParameterValueEntry |
+| [ProjectionParameterValueEntry(parameter_code, value)](#ProjectionParameterValueEntry_parameter_code_value_2) | Initialisiert eine neue Instanz der Klasse ProjectionParameterValueEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | parameter_code | int | r |  |
-| value | double | r |  |
+| Wert | double | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.epsg/projectionparametervalueentry/
  ProjectionParameterValueEntry() 
 ```
 
-Initialisiert eine neue Instanz der ProjectionParameterValueEntry Klasse
+Initialisiert eine neue Instanz der Klasse ProjectionParameterValueEntry
 
 ### Constructor: ProjectionParameterValueEntry(parameter_code, value) {#ProjectionParameterValueEntry_parameter_code_value_2}
 
@@ -45,14 +45,14 @@ Initialisiert eine neue Instanz der ProjectionParameterValueEntry Klasse
  ProjectionParameterValueEntry(parameter_code, value) 
 ```
 
-Initialisiert eine neue Instanz der ProjectionParameterValueEntry Klasse
+Initialisiert eine neue Instanz der Klasse ProjectionParameterValueEntry
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| Wert | double |  |
 
 ### Method: create(parameter_code, value)  [static] {#create_parameter_code_value_1}
 
@@ -68,7 +68,7 @@ Initialisiert eine neue Instanz der ProjectionParameterValueEntry Klasse
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | parameter_code | int |  |
-| value | double |  |
+| Wert | double |  |
 
 **Returns**
 

@@ -16,16 +16,16 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | Initialisiert eine neue Instanz der GdbFieldDescription-Klasse |
+| [GdbFieldDescription(type)](#GdbFieldDescription_type_1) | Initialisiert eine neue Instanz der GdbFieldDescription Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Alias | string | r/w |  |
 | default_value | object | r/w |  |
 | field_type | [GdbFieldType](/psd/python-net/aspose.gis.common.formats.gdbtable/gdbfieldtype) | r |    |
-| is_nullable | bool | r/w |  |
-| Name | string | r/w |  |
-| width | uint | r/w |  |
+| ist_nullable | bool | r/w |  |
+| name | string | r/w |  |
+| Breite | uint | r/w |  |
 
 
 ### Constructor: GdbFieldDescription(type) {#GdbFieldDescription_type_1}
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.common.formats.gdbtable/gdbfielddescription/
  GdbFieldDescription(type) 
 ```
 
-Initialisiert eine neue Instanz der GdbFieldDescription-Klasse
+Initialisiert eine neue Instanz der GdbFieldDescription Klasse
 
 **Parameters:**
 

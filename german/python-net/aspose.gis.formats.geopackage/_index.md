@@ -13,4 +13,4 @@ url: /de/python-net/aspose.gis.formats.geopackage/
 | :- | :- |
 | [GeoPackageDataset](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) | Stellt eine Sammlung von Feature-Ebenen und Kachel-Ebenen im GeoPackage-Format dar. |
 | [GeoPackageDriver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedriver/) | Ein Treiber für das GPKG-Dateiformat. |
-| [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions/) | Treiber-spezifische Optionen für das GPKG-Format. |
+| [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions/) | Treiberspezifische Optionen für das GPKG-Format. |

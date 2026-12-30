@@ -18,13 +18,13 @@ url: /de/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [KmlLabelStyle()](#KmlLabelStyle__1) | Initialisiert eine neue Instanz der KmlLabelStyle‑Klasse |
+| [KmlLabelStyle()](#KmlLabelStyle__1) | Initialisiert eine neue Instanz der KmlLabelStyle Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Farbe | System.Drawing.Color | r/w | Gibt die Farbe des grafischen Elements an. Standardwert . |
+| color | System.Drawing.Color | r/w | Gibt die Farbe des grafischen Elements an. Standardwert . |
 | color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Gibt den Farbmodus des grafischen Elements an. Standardwert: normal. |
-| scale | double | r/w | Gibt einen Skalierungsfaktor an, der auf das Etikett angewendet wird. Der Standardwert ist '1'. |
+| scale | double | r/w | Gibt einen Skalierungsfaktor an, der auf das Etikett angewendet wird. Standardwert ist '1'. |
 
 
 ### Constructor: KmlLabelStyle() {#KmlLabelStyle__1}
@@ -34,5 +34,5 @@ url: /de/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
  KmlLabelStyle() 
 ```
 
-Initialisiert eine neue Instanz der KmlLabelStyle‑Klasse
+Initialisiert eine neue Instanz der KmlLabelStyle Klasse
 

@@ -1,5 +1,5 @@
 ---
-title: "Farbklasse"
+title: "Color Klasse"
 type: docs
 weight: 20
 url: /de/python-net/aspose.gis.common.formats.mapinfo.styling/color/
@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.styling/color/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Color()](#Color__1) | Initialisiert eine neue Instanz der Farbklasse |
-| [Color(r, g, b)](#Color_r_g_b_2) | Initialisiert eine neue Instanz der Farbklasse |
+| [Color()](#Color__1) | Initialisiert eine neue Instanz der Color‑Klasse |
+| [Color(r, g, b)](#Color_r_g_b_2) | Initialisiert eine neue Instanz der Color‑Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -33,7 +33,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.styling/color/
  Color() 
 ```
 
-Initialisiert eine neue Instanz der Farbklasse
+Initialisiert eine neue Instanz der Color‑Klasse
 
 ### Constructor: Color(r, g, b) {#Color_r_g_b_2}
 
@@ -42,7 +42,7 @@ Initialisiert eine neue Instanz der Farbklasse
  Color(r, g, b) 
 ```
 
-Initialisiert eine neue Instanz der Farbklasse
+Initialisiert eine neue Instanz der Color‑Klasse
 
 **Parameters:**
 

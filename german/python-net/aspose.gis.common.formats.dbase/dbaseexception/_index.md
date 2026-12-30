@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbaseexception/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [DBaseException()](#DBaseException__1) | Initialisiert eine neue Instanz der DBaseException Klasse |
-| [DBaseException(message)](#DBaseException_message_2) | Initialisiert eine neue Instanz der DBaseException Klasse |
+| [DBaseException()](#DBaseException__1) | Initialisiert eine neue Instanz der DBaseException-Klasse |
+| [DBaseException(message)](#DBaseException_message_2) | Initialisiert eine neue Instanz der DBaseException-Klasse |
 
 
 ### Constructor: DBaseException() {#DBaseException__1}
@@ -27,7 +27,7 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbaseexception/
  DBaseException() 
 ```
 
-Initialisiert eine neue Instanz der DBaseException Klasse
+Initialisiert eine neue Instanz der DBaseException-Klasse
 
 ### Constructor: DBaseException(message) {#DBaseException_message_2}
 
@@ -36,11 +36,11 @@ Initialisiert eine neue Instanz der DBaseException Klasse
  DBaseException(message) 
 ```
 
-Initialisiert eine neue Instanz der DBaseException Klasse
+Initialisiert eine neue Instanz der DBaseException-Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Nachricht | string |  |
+| message | string |  |
 

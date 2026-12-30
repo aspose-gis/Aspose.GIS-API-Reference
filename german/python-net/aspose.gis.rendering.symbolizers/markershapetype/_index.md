@@ -19,6 +19,6 @@ Ein Formtyp des Markers.
 | CIRCLE | Kreisform. |
 | CROSS | Kreuzform. |
 | SQUARE | Quadratform. |
-| STAR | Sternform. |
+| Stern | Sternform. |
 | TRIANGLE | Dreiecksform. |
-| X | 'X'-Buchstabenform. |
+| X | 'X' Buchstabenform. |

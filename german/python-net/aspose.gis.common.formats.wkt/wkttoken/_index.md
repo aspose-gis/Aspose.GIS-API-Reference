@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.common.formats.wkt/wkttoken/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Position | int | r |  |
+| position | int | r |  |
 | text | string | r |  |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) | r |    |
 ## **Methods**
@@ -54,7 +54,7 @@ Initialisiert eine neue Instanz der WktToken-Klasse
 | :- | :- | :- |
 | type | [WktTokenType](/psd/python-net/aspose.gis.common.formats.wkt/wkttokentype) |  |
 | text | string |  |
-| Position | int |  |
+| position | int |  |
 
 ### Method: is_keyword_with_text(text) {#is_keyword_with_text_text_1}
 

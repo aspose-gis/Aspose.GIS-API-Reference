@@ -1,5 +1,5 @@
 ---
-title: "BaseFeatureAttributeCollection Klasse"
+title: "Klasse BaseFeatureAttributeCollection"
 type: docs
 weight: 90
 url: /de/python-net/aspose.gis/basefeatureattributecollection/
@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis/basefeatureattributecollection/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| count | int | r | Gibt die Anzahl der Attribute in einem [Feature](/psd/python-net/aspose.gis/feature/) zurück. |
-| is_locked | bool | r | Gibt einen Wert zurück, der angibt, ob diese Attributsammlung gesperrt ist. |
+| count | int | r | Ermittelt die Anzahl der Attribute in einem [Feature](/psd/python-net/aspose.gis/feature/). |
+| is_locked | bool | r | Ermittelt einen Wert, der angibt, ob diese Attributsammlung gesperrt ist. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -57,7 +57,7 @@ Bestimmt, ob die Attributsammlung ein Attribut mit dem angegebenen Namen enthäl
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Attributs. |
+| name | string | Name des Attributs. |
 
 **Returns**
 
@@ -79,7 +79,7 @@ Durchsucht das Attribut und gibt dessen nullbasierten Index zurück.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Attributs. |
+| name | string | Name des Attributs. |
 
 **Returns**
 
@@ -116,5 +116,5 @@ Entfernt das Attribut aus der Sammlung.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name des Attributs. |
+| name | string | Name des Attributs. |
 

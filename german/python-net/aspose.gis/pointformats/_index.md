@@ -18,12 +18,12 @@ url: /de/python-net/aspose.gis/pointformats/
 | :- | :- |
 | DECIMAL_DEGREES | Dezimalgrad (DD)-Format. |
 | DEGREE_DECIMAL_MINUTES | Grad Dezimalminuten (DDM)-Format. |
-| DEGREE_MINUTES_SECONDS | Grad-Minuten-Sekunden (DMS) Format. |
+| DEGREE_MINUTES_SECONDS | Grad Minuten Sekunden (DMS)-Format. |
 | GARS | Globales Flächenreferenzsystem |
-| GEO_REF | Weltweites geografisches Referenzsystem. |
-| MAIDENHEAD | Das Maidenhead-Lokatorsystem (auch bekannt als QTH-Lokator und IARU-Lokator) |
+| GEO_REF | Weltesystem für geografische Referenz. |
+| MAIDENHEAD | Das Maidenhead-Lokatorsystem (auch bekannt als QTH-Locator und IARU-Locator) |
 | MGRS | Militärisches Gitterreferenzsystem mit WGS‑84-Datum. |
 | PLUS_CODE | Der Open Location Code (OLC) oder Plus Code |
 | UPS | Universelles polares stereografisches Koordinatensystem |
 | USNG | Nationales Raster der Vereinigten Staaten mit WGS‑84-Datum. |
-| UTM | Universelles Transversales Mercator |
+| UTM | Universeller transversaler Mercator |

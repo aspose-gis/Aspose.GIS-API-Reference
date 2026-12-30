@@ -1,5 +1,5 @@
 ---
-title: "AltitudeModes Aufzählung"
+title: "Aufzählung AltitudeModes"
 type: docs
 weight: 230
 url: /de/python-net/aspose.gis.formats.kml/altitudemodes/
@@ -17,6 +17,6 @@ Höhenmodus für KML-Geometrien.
 | **Membername** | **Beschreibung** |
 | :- | :- |
 | ABSOLUTE | Interpretiert die Höhe als einen Wert in Metern über dem Meeresspiegel. |
-| CLAMP_TO_GROUND | Für eine Kamera positioniert diese Einstellung die Kamera relativ zum Boden, <br/>            da das Platzieren der Kamera exakt auf der Geländehöhe bedeuten würde, dass <br/>            das Auge das Terrain durchschneiden würde (und die Sicht blockiert wäre). |
-| KEINE | Ohne Höhenmodus. |
+| CLAMP_TO_GROUND | Für eine Kamera positioniert diese Einstellung die Kamera relativ zum Boden, <br/>            da das Platzieren der Kamera exakt auf der Geländehöhe bedeuten würde, dass <br/>            das Auge das Gelände durchschneidet (und die Sicht blockiert wäre). |
+| NONE | Ohne Höhenmodus. |
 | RELATIVE_TO_GROUND | Interpretiert die Höhe als einen Wert in Metern über dem Boden. |

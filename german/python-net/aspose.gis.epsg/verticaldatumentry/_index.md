@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.epsg/verticaldatumentry/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [VerticalDatumEntry()](#VerticalDatumEntry__1) | Initialisiert eine neue Instanz der VerticalDatumEntry Klasse |
-| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | Initialisiert eine neue Instanz der VerticalDatumEntry Klasse |
+| [VerticalDatumEntry()](#VerticalDatumEntry__1) | Initialisiert eine neue Instanz der Klasse VerticalDatumEntry |
+| [VerticalDatumEntry(name)](#VerticalDatumEntry_name_2) | Initialisiert eine neue Instanz der Klasse VerticalDatumEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Name | string | r |  |
+| name | string | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.epsg/verticaldatumentry/
  VerticalDatumEntry() 
 ```
 
-Initialisiert eine neue Instanz der VerticalDatumEntry Klasse
+Initialisiert eine neue Instanz der Klasse VerticalDatumEntry
 
 ### Constructor: VerticalDatumEntry(name) {#VerticalDatumEntry_name_2}
 
@@ -44,13 +44,13 @@ Initialisiert eine neue Instanz der VerticalDatumEntry Klasse
  VerticalDatumEntry(name) 
 ```
 
-Initialisiert eine neue Instanz der VerticalDatumEntry Klasse
+Initialisiert eine neue Instanz der Klasse VerticalDatumEntry
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 
 ### Method: create(name)  [static] {#create_name_1}
 
@@ -65,7 +65,7 @@ Initialisiert eine neue Instanz der VerticalDatumEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 
 **Returns**
 

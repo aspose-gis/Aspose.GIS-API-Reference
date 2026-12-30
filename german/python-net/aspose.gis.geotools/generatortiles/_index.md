@@ -72,7 +72,7 @@ Kacheln mit Zoom in das Ausgabeverzeichnis generieren
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Ebenen | System.Collections.Generic.IEnumerable<VectorLayer> | Eingabeschichten |
+| Layer | System.Collections.Generic.IEnumerable<VectorLayer> | Eingabelayer |
 | out_directory | string | Ausgabeverzeichnis |
 | zoom | int | Zoomstufe für Kacheln |
 | extent | [Extent](/psd/python-net/aspose.gis/extent) | Der Begrenzungsrahmen zum Rendern von Kacheln |
@@ -91,7 +91,7 @@ Kacheln mit Zoom in das Ausgabeverzeichnis generieren
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Ebenen | System.Collections.Generic.IEnumerable<VectorLayer> | Eingabeschichten |
+| Layer | System.Collections.Generic.IEnumerable<VectorLayer> | Eingabelayer |
 | out_directory | string | Ausgabeverzeichnis |
 | zoom | int | Zoomstufe für Kacheln |
 | options | [GeneratorTilesRenderOptions](/psd/python-net/aspose.gis.geotools/generatortilesrenderoptions) | Optionen zum Rendern von Kacheln |

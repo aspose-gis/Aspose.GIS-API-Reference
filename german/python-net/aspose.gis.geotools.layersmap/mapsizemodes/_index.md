@@ -17,5 +17,5 @@ Karten-Größenmodi für [LayersMapBuilder](/psd/python-net/aspose.gis.geotools.
 | **Membername** | **Beschreibung** |
 | :- | :- |
 | AUTO | Automatische Kartengrößen. |
-| CUSTOM | Verwenden Sie Größen aus den Optionen [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) und [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |
-| KEINE | Unbekannter Größenmodus. |
+| CUSTOM | Verwende Größen aus den Optionen [MapOptions.width](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/) und [MapOptions.height](/psd/python-net/aspose.gis.geotools.layersmap/mapoptions/). |
+| NONE | Unbekannter Größenmodus. |

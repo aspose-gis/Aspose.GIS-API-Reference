@@ -49,7 +49,7 @@ Initialisiert eine neue Instanz der LocalFilePath Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 
 ### Method: combine(filename) {#combine_filename_1}
 
@@ -64,7 +64,7 @@ Initialisiert eine neue Instanz der LocalFilePath Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Dateiname | string |  |
+| filename | string |  |
 
 **Returns**
 

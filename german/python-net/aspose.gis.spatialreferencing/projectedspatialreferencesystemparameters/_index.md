@@ -1,5 +1,5 @@
 ---
-title: "ProjectedSpatialReferenceSystemParameters-Klasse"
+title: "Klasse ProjectedSpatialReferenceSystemParameters"
 type: docs
 weight: 160
 url: /de/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/
@@ -21,17 +21,17 @@ url: /de/python-net/aspose.gis.spatialreferencing/projectedspatialreferencesyste
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | axises_order | [ProjectedAxisesOrder](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder) | r/w | Reihenfolge der Achsen. Standard ist [ProjectedAxisesOrder.XY](/psd/python-net/aspose.gis.spatialreferencing/projectedaxisesorder/). |
-| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Basis-geografisches SRS (SRS, auf das die Projektion angewendet wird).<br/>            Sie MÜSSEN diese Eigenschaft auf einen Wert ungleich <see langword="null" /> setzen, um ein gültiges SRS zu erstellen,<br/>            diese Eigenschaft hat keinen Standardwert. |
+| base | [GeographicSpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/geographicspatialreferencesystem) | r/w | Basis-Geodaten-SRS (SRS, auf das die Projektion angewendet wird).<br/>            Sie MÜSSEN diese Eigenschaft auf einen Wert ungleich <see langword=\"null\" /> setzen, um ein gültiges SRS zu erstellen,<br/>            diese Eigenschaft hat keinen Standardwert. |
 | linear_unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r/w | Einheiten, die in diesem SRS verwendet werden. Standard ist [Unit.meter](/psd/python-net/aspose.gis.spatialreferencing/unit/). |
-| Name | string | r/w | Name des projizierten SRS. Standard ist "Unnamed". |
-| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Bezeichner der Projektionsmethode. Es gibt keinen Standardwert, Sie können diesen Parameter auf einen Wert ungleich <see langword="null" /> setzen,<br/>            wenn Sie der Projektion einen Bezeichner zuweisen möchten. Wenn Sie dies tun – liegt es an Ihnen, sicherzustellen, dass der Bezeichner in einer konsistenten Projektionsmethode<br/>            bleibt (der Name der Projektionsmethode ändert sich nicht, wenn Sie diese Eigenschaft setzen). |
-| projection_method_name | string | r/w | Name der Projektionsmethode. Es gibt keinen Standardwert und Sie MÜSSEN diesen Parameter auf einen Wert ungleich <see langword="null" /> setzen, da<br/>            ein projiziertes SRS ohne Projektionsnamen nutzlos ist. |
-| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Achse, die die X (horizontal) Dimension beschreibt. Standardmäßig die Achse mit Ost‑Richtung. |
-| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Achse, die die Y (vertical) Dimension beschreibt. Standardmäßig die Achse mit Nord‑Richtung. |
+| name | string | r/w | Name des projizierten SRS. Standard ist \"Unnamed\". |
+| projection_method_identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r/w | Bezeichner der Projektionsmethode. Es gibt keinen Standardwert, Sie können diesen Parameter auf einen Wert ungleich <see langword=\"null\" /> setzen,<br/>            wenn Sie den Bezeichner an die Projektion anhängen möchten. Wenn Sie dies tun – liegt es an Ihnen, sicherzustellen, dass der Bezeichner in einem konsistenten Projektionsmethoden‑Namen bleibt<br/>            (der Name der Projektionsmethode ändert sich nicht, wenn Sie diese Eigenschaft setzen). |
+| projection_method_name | string | r/w | Name der Projektionsmethode. Es gibt keinen Standardwert und Sie MÜSSEN diesen Parameter auf einen Wert ungleich <see langword=\"null\" /> setzen, da<br/>            ein projiziertes SRS ohne Projektionsnamen nutzlos ist. |
+| x_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Achse, die die X‑ (horizontal) Dimension beschreibt. Standard ist die Achse mit östlicher Richtung. |
+| y_axis | [Axis](/psd/python-net/aspose.gis.spatialreferencing/axis) | r/w | Achse, die die Y‑ (vertikal) Dimension beschreibt. Standard ist die Achse mit nördlicher Richtung. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [add_projection_parameter(parameter_name, value)](#add_projection_parameter_parameter_name_value_1) | Fügt dem SRS einen Projektionsparameter hinzu. Wenn ein Parameter mit diesem Namen bereits hinzugefügt wurde – aktualisieren Sie ihn. |
+| [add_projection_parameter(parameter_name, value)](#add_projection_parameter_parameter_name_value_1) | Fügt diesem SRS einen Projektionsparameter hinzu. Wenn ein Parameter mit diesem Namen bereits hinzugefügt wurde – aktualisieren Sie ihn. |
 | [get_projection_parameter(parameter_name)](#get_projection_parameter_parameter_name_2) | Ruft den Projektionsparameter mit dem angegebenen Namen ab. |
 
 
@@ -51,7 +51,7 @@ Erstellt eine neue Instanz.
  add_projection_parameter(parameter_name, value) 
 ```
 
-Fügt dem SRS einen Projektionsparameter hinzu. Wenn ein Parameter mit diesem Namen bereits hinzugefügt wurde – aktualisieren Sie ihn.
+Fügt diesem SRS einen Projektionsparameter hinzu. Wenn ein Parameter mit diesem Namen bereits hinzugefügt wurde – aktualisieren Sie ihn.
 
 **Parameters:**
 

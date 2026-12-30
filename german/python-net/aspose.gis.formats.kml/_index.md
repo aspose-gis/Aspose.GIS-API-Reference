@@ -13,7 +13,7 @@ url: /de/python-net/aspose.gis.formats.kml/
 | :- | :- |
 | [KmlDriver](/psd/python-net/aspose.gis.formats.kml/kmldriver/) | Ein Treiber für das KML-Format |
 | [KmlLayer](/psd/python-net/aspose.gis.formats.kml/kmllayer/) | Stellt eine Kml-Ebene mit nicht-destruktivem Verhalten dar, das das gleichzeitige Lesen und Schreiben von Features und Attributen unterstützt.<br/>            Eine Kml-Ebene ist eine Sammlung geografischer Features, die in einer Datei gespeichert sind. |
-| [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | Treiber-spezifische Optionen für das KML-Format. |
+| [KmlOptions](/psd/python-net/aspose.gis.formats.kml/kmloptions/) | Treiberspezifische Optionen für das KML-Format. |
 ## **Enumerations**
 | **Aufzählung** | **Beschreibung** |
 | :- | :- |

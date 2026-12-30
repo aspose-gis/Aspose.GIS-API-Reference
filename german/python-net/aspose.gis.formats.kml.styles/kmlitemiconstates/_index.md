@@ -21,5 +21,5 @@ Gibt den aktuellen Zustand eines kml:NetworkLink oder kml:Folder an.
 | FETCHING0 | Abrufstatus 0. |
 | FETCHING1 | Abrufstatus 1. |
 | FETCHING2 | Abrufstatus 2. |
-| KEINE | Undefiniert (keine). |
-| ÖFFNEN | Ordner öffnen. |
+| NONE | Undefiniert (keine). |
+| OPEN | Ordner öffnen. |

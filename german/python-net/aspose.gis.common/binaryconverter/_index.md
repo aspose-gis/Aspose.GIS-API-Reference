@@ -57,7 +57,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | bool |  |
+| Wert | bool |  |
 
 **Returns**
 
@@ -79,7 +79,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | short |  |
+| Wert | short |  |
 
 **Returns**
 
@@ -101,7 +101,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | int |  |
+| Wert | int |  |
 
 **Returns**
 
@@ -123,7 +123,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | long |  |
+| Wert | long |  |
 
 **Returns**
 
@@ -145,7 +145,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | char |  |
+| Wert | char |  |
 
 **Returns**
 
@@ -167,7 +167,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | ushort |  |
+| Wert | ushort |  |
 
 **Returns**
 
@@ -189,7 +189,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | uint |  |
+| Wert | uint |  |
 
 **Returns**
 
@@ -211,7 +211,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | ulong |  |
+| Wert | ulong |  |
 
 **Returns**
 
@@ -233,7 +233,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | float |  |
+| Wert | float |  |
 
 **Returns**
 
@@ -255,7 +255,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double |  |
+| Wert | double |  |
 
 **Returns**
 
@@ -277,7 +277,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -300,7 +300,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -323,7 +323,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -346,7 +346,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -369,7 +369,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -392,7 +392,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -415,7 +415,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 
 **Returns**
 
@@ -437,7 +437,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -460,7 +460,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -483,7 +483,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**
@@ -506,7 +506,7 @@ url: /de/python-net/aspose.gis.common/binaryconverter/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | byte |  |
+| Wert | byte |  |
 | start_index | int |  |
 
 **Returns**

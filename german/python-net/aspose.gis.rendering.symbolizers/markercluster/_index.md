@@ -18,13 +18,13 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/markercluster/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MarkerCluster(distance)](#MarkerCluster_distance_1) | Initialisiert eine neue Instanz der Klasse [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/). |
-| [MarkerCluster(other)](#MarkerCluster_other_2) | Initialisiert eine neue Instanz der Klasse [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/). |
+| [MarkerCluster(distance)](#MarkerCluster_distance_1) | Initialisiert eine neue Instanz der [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) Klasse. |
+| [MarkerCluster(other)](#MarkerCluster_other_2) | Initialisiert eine neue Instanz der [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) Klasse. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Gibt den Marker‑Symbolisierer im Clusterzentrum an. |
-| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Gibt den Marker‑Symbolisierer für verschachtelte Clusterpunkte an. Der Standardwert ist [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Gibt den Markersymbolisierer im Clusterzentrum an. |
+| nested_marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Gibt den Markersymbolisierer für verschachtelte Clusterpunkte an. Der Standard ist [VectorSymbolizer.null](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer/). |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Der [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) zeichnet nichts und überspringt effektiv das Rendern einer Geometrie, auf die er angewendet wird. |
 
 
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/markercluster/
  MarkerCluster(distance) 
 ```
 
-Initialisiert eine neue Instanz der Klasse [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/).
+Initialisiert eine neue Instanz der [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) Klasse.
 
 **Parameters:**
 
@@ -50,11 +50,11 @@ Initialisiert eine neue Instanz der Klasse [MarkerCluster](/psd/python-net/aspos
  MarkerCluster(other) 
 ```
 
-Initialisiert eine neue Instanz der Klasse [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/).
+Initialisiert eine neue Instanz der [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) Klasse.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | Das andere [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/), aus dem Daten kopiert werden sollen. |
+| other | [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster) | Der andere [MarkerCluster](/psd/python-net/aspose.gis.rendering.symbolizers/markercluster/) zum Kopieren von Daten. |
 

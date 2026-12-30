@@ -17,5 +17,5 @@ Gibt die Einheiten eines Bildkoordinatensystems an.
 | **Membername** | **Beschreibung** |
 | :- | :- |
 | FRACTION | Gibt an, dass der x-Wert ein Bruchteil des Symbols ist. |
-| INSET_PIXELS | Gibt den Abstand vom rechten Rand des Symbols an. |
-| PIXEL | Gibt den x-Wert in Pixeln an. |
+| INSET_PIXELS | Gibt den Abstand von der rechten Kante des Symbols an. |
+| PIXELS | Gibt den x-Wert in Pixeln an. |

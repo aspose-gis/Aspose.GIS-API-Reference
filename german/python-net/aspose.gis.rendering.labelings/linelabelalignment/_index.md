@@ -16,6 +16,6 @@ Gibt an, wie das Etikett mit der Linie ausgerichtet ist.
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| CURVED | Das Etikett folgt der Form der Linie. |
-| HORIZONTAL | Keine Ausrichtung. Das Etikett ist horizontal. |
-| PARALLEL | Das Etikett ist parallel zur Linie. |
+| CURVED | Die Beschriftung folgt der Form der Linie. |
+| HORIZONTAL | Keine Ausrichtung. Die Beschriftung ist horizontal. |
+| PARALLEL | Die Beschriftung ist parallel zur Linie. |

@@ -16,15 +16,15 @@ url: /de/python-net/aspose.gis.raster.web/webtile/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| cell_x | int | r | Die X-Spalte einer Kachel. |
-| cell_y | int | r | Die Y-Zeile einer Kachel. |
+| cell_x | int | r | Die X-Spalte eines Tiles. |
+| cell_y | int | r | Die Y-Zeile eines Tiles. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
 | [as_binary()](#as_binary__1) | Gibt die Bild-Bytefolge zurück |
-| [as_path()](#as_path__2) | Stellt den Kachelinhalt als URL oder Pfad zu einer Datei dar. |
-| [as_raster()](#as_raster__3) | Stellt den Kachelinhalt als Raster-Layer dar. |
-| [get_extent()](#get_extent__4) | Stellt die räumliche Ausdehnung dieser Ebene dar. |
+| [as_path()](#as_path__2) | Stellt den Tile-Inhalt als Url oder Pfad zu einer Datei dar. |
+| [as_raster()](#as_raster__3) | Stellt den Tile-Inhalt als Raster-Layer dar. |
+| [get_extent()](#get_extent__4) | Stellt einen räumlichen Umfang dieses Layers dar. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -50,13 +50,13 @@ Gibt die Bild-Bytefolge zurück
  as_path() 
 ```
 
-Stellt den Kachelinhalt als URL oder Pfad zu einer Datei dar.
+Stellt den Tile-Inhalt als Url oder Pfad zu einer Datei dar.
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| string | URL oder Pfad zu einer Datei |
+| string | Url oder Pfad zu einer Datei |
 
 
 ### Method: as_raster() {#as_raster__3}
@@ -66,7 +66,7 @@ Stellt den Kachelinhalt als URL oder Pfad zu einer Datei dar.
  as_raster() 
 ```
 
-Stellt den Kachelinhalt als Raster-Layer dar.
+Stellt den Tile-Inhalt als Raster-Layer dar.
 
 **Returns**
 
@@ -82,12 +82,12 @@ Stellt den Kachelinhalt als Raster-Layer dar.
  get_extent() 
 ```
 
-Stellt die räumliche Ausdehnung dieser Ebene dar.
+Stellt einen räumlichen Umfang dieses Layers dar.
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Extent](/psd/python-net/aspose.gis/extent) | Ein räumlicher Ausdehnungsbereich dieser Ebene. |
+| [Extent](/psd/python-net/aspose.gis/extent) | Ein räumlicher Ausdehnungsbereich dieser Schicht. |
 
 

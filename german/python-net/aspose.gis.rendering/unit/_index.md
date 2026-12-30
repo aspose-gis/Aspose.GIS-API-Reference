@@ -1,5 +1,5 @@
 ---
-title: "Einheiten-Aufzählung"
+title: "Einheit Aufzählung"
 type: docs
 weight: 510
 url: /de/python-net/aspose.gis.rendering/unit/
@@ -17,8 +17,8 @@ Eine Maßeinheit.
 | **Membername** | **Beschreibung** |
 | :- | :- |
 | INCHES | Gibt Zoll an. Ein Zoll entspricht 25,4 Millimetern. |
-| MAP_UNITS | Gibt kartenspezifische Einheiten der räumlichen Referenz an. |
+| MAP_UNITS | Gibt kartenspezifische Einheiten der Spatial Reference an. |
 | METERS_ON_EARTH | Gibt eine Länge in tatsächlichen Metern auf der Erde an, unabhängig davon, was das [Map.spatial_reference_system](/psd/python-net/aspose.gis.rendering/map/) ist. |
 | MILLIMETERS | Gibt Millimeter an. |
-| PIXEL | Gibt Pixel an. |
+| PIXELS | Gibt Pixel an. |
 | POINTS | Gibt Punkte an. Es gibt 72 Punkte pro Zoll. |

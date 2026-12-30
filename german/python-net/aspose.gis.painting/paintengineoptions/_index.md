@@ -23,7 +23,7 @@ url: /de/python-net/aspose.gis.painting/paintengineoptions/
 | background_color | System.Drawing.Color | r/w |  |
 | Höhe | int | r/w |  |
 | Auflösung | int | r/w |  |
-| width | int | r/w |  |
+| Breite | int | r/w |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |

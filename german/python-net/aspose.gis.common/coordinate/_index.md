@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.common/coordinate/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Coordinate()](#Coordinate__1) | Initialisiert eine neue Instanz der Coordinate Klasse |
-| [Coordinate(x, y)](#Coordinate_x_y_2) | Initialisiert eine neue Instanz der Coordinate Klasse |
+| [Coordinate()](#Coordinate__1) | Initialisiert eine neue Instanz der Coordinate-Klasse |
+| [Coordinate(x, y)](#Coordinate_x_y_2) | Initialisiert eine neue Instanz der Coordinate-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -40,7 +40,7 @@ url: /de/python-net/aspose.gis.common/coordinate/
  Coordinate() 
 ```
 
-Initialisiert eine neue Instanz der Coordinate Klasse
+Initialisiert eine neue Instanz der Coordinate-Klasse
 
 ### Constructor: Coordinate(x, y) {#Coordinate_x_y_2}
 
@@ -49,7 +49,7 @@ Initialisiert eine neue Instanz der Coordinate Klasse
  Coordinate(x, y) 
 ```
 
-Initialisiert eine neue Instanz der Coordinate Klasse
+Initialisiert eine neue Instanz der Coordinate-Klasse
 
 **Parameters:**
 

@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.painting/svgoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [SvgOptions()](#SvgOptions__1) | Initialisiert eine neue Instanz der SvgOptions-Klasse |
+| [SvgOptions()](#SvgOptions__1) | Initialisiert eine neue Instanz der SvgOptions Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -25,7 +25,7 @@ url: /de/python-net/aspose.gis.painting/svgoptions/
 | pixel_height | double | r/w |  |
 | pixel_width | double | r/w |  |
 | view_box | Nullable<Aspose.Gis.Common.Rectangle> | r/w |  |
-| width | string | r/w |  |
+| Breite | string | r/w |  |
 
 
 ### Constructor: SvgOptions() {#SvgOptions__1}
@@ -35,5 +35,5 @@ url: /de/python-net/aspose.gis.painting/svgoptions/
  SvgOptions() 
 ```
 
-Initialisiert eine neue Instanz der SvgOptions-Klasse
+Initialisiert eine neue Instanz der SvgOptions Klasse
 

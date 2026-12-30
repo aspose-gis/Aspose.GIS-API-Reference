@@ -1,5 +1,5 @@
 ---
-title: "ImageSize Klasse"
+title: "ImageSize-Klasse"
 type: docs
 weight: 40
 url: /de/python-net/aspose.gis.imagemetadata/imagesize/
@@ -17,6 +17,6 @@ url: /de/python-net/aspose.gis.imagemetadata/imagesize/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Höhe | int | r | Höhe des Bildes |
-| width | int | r | Breite des Bildes |
+| Breite | int | r | Breite des Bildes |
 
 

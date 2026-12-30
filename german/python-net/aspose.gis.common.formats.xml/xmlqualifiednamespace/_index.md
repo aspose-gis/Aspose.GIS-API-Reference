@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Initialisiert eine neue Instanz der XmlQualifiedNamespace-Klasse |
+| [XmlQualifiedNamespace()](#XmlQualifiedNamespace__1) | Initialisiert eine neue Instanz der XmlQualifiedNamespace Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -31,5 +31,5 @@ url: /de/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
  XmlQualifiedNamespace() 
 ```
 
-Initialisiert eine neue Instanz der XmlQualifiedNamespace-Klasse
+Initialisiert eine neue Instanz der XmlQualifiedNamespace Klasse
 

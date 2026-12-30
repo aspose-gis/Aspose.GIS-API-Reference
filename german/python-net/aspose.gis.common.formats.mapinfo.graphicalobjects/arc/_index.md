@@ -1,5 +1,5 @@
 ---
-title: "Arc Klasse"
+title: "Arc-Klasse"
 type: docs
 weight: 10
 url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/

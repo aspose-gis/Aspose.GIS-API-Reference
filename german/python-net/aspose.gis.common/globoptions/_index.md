@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common/globoptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [GlobOptions()](#GlobOptions__1) | Initialisiert eine neue Instanz der GlobOptions-Klasse |
+| [GlobOptions()](#GlobOptions__1) | Initialisiert eine neue Instanz der GlobOptions Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /de/python-net/aspose.gis.common/globoptions/
  GlobOptions() 
 ```
 
-Initialisiert eine neue Instanz der GlobOptions-Klasse
+Initialisiert eine neue Instanz der GlobOptions Klasse
 

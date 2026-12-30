@@ -16,11 +16,11 @@ url: /de/python-net/aspose.gis/attributesconverteractions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [AttributesConverterActions()](#AttributesConverterActions__1) | Initialisiert eine neue Instanz der AttributesConverterActions Klasse |
+| [AttributesConverterActions()](#AttributesConverterActions__1) | Initialisiert eine neue Instanz der AttributesConverterActions-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| ausschließen | bool | r/w | Setzt <see langword="true" /> um das Attribut von der Zielschicht auszuschließen. Der Anfangswert ist <see langword="false" />. |
+| ausschließen | bool | r/w | Setzt <see langword=\"true\" />, um das Attribut von der Zielschicht auszuschließen. Der Anfangswert ist <see langword=\"false\" />. |
 
 
 ### Constructor: AttributesConverterActions() {#AttributesConverterActions__1}
@@ -30,5 +30,5 @@ url: /de/python-net/aspose.gis/attributesconverteractions/
  AttributesConverterActions() 
 ```
 
-Initialisiert eine neue Instanz der AttributesConverterActions Klasse
+Initialisiert eine neue Instanz der AttributesConverterActions-Klasse
 

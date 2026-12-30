@@ -1,5 +1,5 @@
 ---
-title: "PrimeMeridian Klasse"
+title: "Klasse PrimeMeridian"
 type: docs
 weight: 140
 url: /de/python-net/aspose.gis.spatialreferencing/primemeridian/
@@ -22,11 +22,11 @@ url: /de/python-net/aspose.gis.spatialreferencing/primemeridian/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| epsg_code | int | r | Wenn der Bezeichner dieses Objekts ein EPSG‑Bezeichner ist – geben Sie dessen Code zurück. Andernfalls - geben Sie -1 zurück. |
+| epsg_code | int | r | Wenn der Bezeichner dieses Objekts ein EPSG‑Bezeichner ist – wird sein Code zurückgegeben. Andernfalls wird -1 zurückgegeben. |
 | greenwich [static] | [PrimeMeridian](/psd/python-net/aspose.gis.spatialreferencing/primemeridian) | r | Greenwich-Meridian. |
 | identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | r | Bezeichner dieses identifizierbaren Objekts. |
-| Längengrad | double | r | Entfernung vom Greenwich-Meridian zum Primärmeridian in Grad. |
-| Name | string | r | Name dieses Objekts. |
+| Längengrad | double | r | Entfernung vom Greenwich-Meridian zum Nullmeridian in Grad. |
+| name | string | r | Name dieses Objekts. |
 
 
 ### Constructor: PrimeMeridian(name, longitude, identifier) {#PrimeMeridian_name_longitude_identifier_1}
@@ -42,7 +42,7 @@ Erstellt eine neue Instanz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name dieses Primärmeridians. |
-| Längengrad | double | Längengrad des Primärmeridians relativ zu Greenwich in Grad. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Bezeichner des Primärmeridians. |
+| name | string | Name dieses Nullmeridians. |
+| Längengrad | double | Länge des Nullmeridians relativ zu Greenwich in Grad. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | Bezeichner des Nullmeridians. |
 

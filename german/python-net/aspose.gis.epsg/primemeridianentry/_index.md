@@ -16,13 +16,13 @@ url: /de/python-net/aspose.gis.epsg/primemeridianentry/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | Initialisiert eine neue Instanz der PrimeMeridianEntry Klasse |
-| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | Initialisiert eine neue Instanz der PrimeMeridianEntry Klasse |
+| [PrimeMeridianEntry()](#PrimeMeridianEntry__1) | Initialisiert eine neue Instanz der Klasse PrimeMeridianEntry |
+| [PrimeMeridianEntry(name, longitude_in_degrees)](#PrimeMeridianEntry_name_longitude_in_degrees_2) | Initialisiert eine neue Instanz der Klasse PrimeMeridianEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | longitude_in_degrees | double | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.epsg/primemeridianentry/
  PrimeMeridianEntry() 
 ```
 
-Initialisiert eine neue Instanz der PrimeMeridianEntry Klasse
+Initialisiert eine neue Instanz der Klasse PrimeMeridianEntry
 
 ### Constructor: PrimeMeridianEntry(name, longitude_in_degrees) {#PrimeMeridianEntry_name_longitude_in_degrees_2}
 
@@ -45,13 +45,13 @@ Initialisiert eine neue Instanz der PrimeMeridianEntry Klasse
  PrimeMeridianEntry(name, longitude_in_degrees) 
 ```
 
-Initialisiert eine neue Instanz der PrimeMeridianEntry Klasse
+Initialisiert eine neue Instanz der Klasse PrimeMeridianEntry
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | longitude_in_degrees | double |  |
 
 ### Method: create(name, longitude_in_degrees)  [static] {#create_name_longitude_in_degrees_1}
@@ -67,7 +67,7 @@ Initialisiert eine neue Instanz der PrimeMeridianEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | longitude_in_degrees | double |  |
 
 **Returns**

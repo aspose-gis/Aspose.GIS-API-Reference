@@ -1,5 +1,5 @@
 ---
-title: "GisException Klasse"
+title: "Klasse GisException"
 type: docs
 weight: 1380
 url: /de/python-net/aspose.gis/gisexception/
@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis/gisexception/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [GisException()](#GisException__1) | Initialisiert eine neue Instanz der [GisException](/psd/python-net/aspose.gis/gisexception/) Klasse. |
-| [GisException(message)](#GisException_message_2) | Initialisiert eine neue Instanz der [GisException](/psd/python-net/aspose.gis/gisexception/) Klasse. |
+| [GisException()](#GisException__1) | Initialisiert eine neue Instanz der Klasse [GisException](/psd/python-net/aspose.gis/gisexception/). |
+| [GisException(message)](#GisException_message_2) | Initialisiert eine neue Instanz der Klasse [GisException](/psd/python-net/aspose.gis/gisexception/). |
 
 
 ### Constructor: GisException() {#GisException__1}
@@ -27,7 +27,7 @@ url: /de/python-net/aspose.gis/gisexception/
  GisException() 
 ```
 
-Initialisiert eine neue Instanz der [GisException](/psd/python-net/aspose.gis/gisexception/) Klasse.
+Initialisiert eine neue Instanz der Klasse [GisException](/psd/python-net/aspose.gis/gisexception/).
 
 ### Constructor: GisException(message) {#GisException_message_2}
 
@@ -36,11 +36,11 @@ Initialisiert eine neue Instanz der [GisException](/psd/python-net/aspose.gis/gi
  GisException(message) 
 ```
 
-Initialisiert eine neue Instanz der [GisException](/psd/python-net/aspose.gis/gisexception/) Klasse.
+Initialisiert eine neue Instanz der Klasse [GisException](/psd/python-net/aspose.gis/gisexception/).
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Nachricht | string | Die Meldung, die den Fehler beschreibt. |
+| message | string | Die Meldung, die den Fehler beschreibt. |
 

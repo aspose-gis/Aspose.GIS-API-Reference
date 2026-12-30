@@ -22,11 +22,11 @@ url: /de/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| can_create_layers | bool | r | Gibt einen Wert zurück, der angibt, ob dieses Dataset Vektorlayer erstellen kann. |
-| can_remove_layers | bool | r | Gibt einen Wert zurück, der angibt, ob dieses Dataset Vektorlayer entfernen kann. |
-| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Liefert den [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/), der diesen Datensatz erstellt hat. |
-| layers_count | int | r | Gibt die Anzahl der Layer in diesem Dataset zurück. |
-| tile_layers_count | int | r | Liefert die Anzahl der Kachelebenen in diesem Datensatz. |
+| can_create_layers | bool | r | Gibt einen Wert zurück, der angibt, ob dieser Datensatz Vektorebenen erstellen kann. |
+| can_remove_layers | bool | r | Gibt einen Wert zurück, der angibt, ob dieser Datensatz Vektorebenen entfernen kann. |
+| driver | [Driver](/psd/python-net/aspose.gis/driver) | r | Ruft den [GeoPackageDataset.driver](/psd/python-net/aspose.gis.formats.geopackage/geopackagedataset/) ab, der diesen Datensatz erstellt hat. |
+| layers_count | int | r | Gibt die Anzahl der Ebenen in diesem Datensatz zurück. |
+| tile_layers_count | int | r | Ruft die Anzahl der Kachelebenen in diesem Datensatz ab. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -35,28 +35,28 @@ url: /de/python-net/aspose.gis.formats.geopackage/geopackagedataset/
 | [create(path, driver, options)](#create_path_driver_options_3) | Erstellt einen Datensatz. |
 | [create(path, driver, options)](#create_path_driver_options_4) | Erstellt einen Datensatz. |
 | [create_layer()](#create_layer__5) | Erstellt eine neue Vektorebene und öffnet sie zum Anhängen. |
-| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Erstellt eine neue Vektorebene mit angegebenem Namen und öffnet sie zum Anhängen. |
-| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Erstellt eine neue Vektorebene mit angegebenem Namen und öffnet sie zum Anhängen. |
+| [create_layer(name, options, spatial_reference_system)](#create_layer_name_options_spatial_reference_system_6) | Erstellt eine neue Vektorebene mit dem angegebenen Namen und öffnet sie zum Anhängen. |
+| [create_layer(name, spatial_reference_system)](#create_layer_name_spatial_reference_system_7) | Erstellt eine neue Vektorebene mit dem angegebenen Namen und öffnet sie zum Anhängen. |
 | [create_layer(options, spatial_reference_system)](#create_layer_options_spatial_reference_system_8) | Erstellt eine neue Vektorebene und öffnet sie zum Anhängen. |
 | [create_layer(spatial_reference_system)](#create_layer_spatial_reference_system_9) | Erstellt eine neue Vektorebene und öffnet sie zum Anhängen. |
 | [edit_layer(name, options, spatial_reference_system)](#edit_layer_name_options_spatial_reference_system_10) | Diese Methode befindet sich noch in der Entwicklung. |
 | [edit_layer_at(index, options, spatial_reference_system)](#edit_layer_at_index_options_spatial_reference_system_11) | Diese Methode befindet sich noch in der Entwicklung. |
 | [get_layer_name(index)](#get_layer_name_index_12) | Gibt den Namen der Ebene am angegebenen Index zurück. |
-| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Liefert den Namen der Kachelebene am angegebenen Index. |
-| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Prüft, ob das aktuelle Dataset eine Ebene mit einem bestimmten Namen hat |
+| [get_tile_layer_name(index)](#get_tile_layer_name_index_13) | Ruft den Namen der Kachelebene am angegebenen Index ab. |
+| [has_layer_with_name(name)](#has_layer_with_name_name_14) | Prüft, ob der aktuelle Datensatz eine Ebene mit einem bestimmten Namen hat |
 | [open(path, driver)](#open_path_driver_15) | Öffnet den Datensatz. |
 | [open(path, driver)](#open_path_driver_16) | Öffnet den Datensatz. |
 | [open(path, driver, options)](#open_path_driver_options_17) | Öffnet den Datensatz. |
 | [open(path, driver, options)](#open_path_driver_options_18) | Öffnet den Datensatz. |
-| [open(path, options)](#open_path_options_19) | Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei. |
-| [open_layer(name, options)](#open_layer_name_options_20) | Öffnet die Ebene mit angegebenem Namen zum Lesen. |
+| [open(path, options)](#open_path_options_19) | Factory-Methode zum Erstellen eines Datensatzes aus einer gpkg-Datei. |
+| [open_layer(name, options)](#open_layer_name_options_20) | Öffnet die Ebene mit dem angegebenen Namen zum Lesen. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_21) | Öffnet die Ebene am angegebenen Index zum Lesen. |
 | [open_layer_at(index, options)](#open_layer_at_index_options_22) | Öffnet die Ebene am angegebenen Index zum Lesen. |
 | [open_tile_layer(name, options)](#open_tile_layer_name_options_23) | Öffnet die Kachelebene mit dem angegebenen Namen zum Lesen. |
 | [open_tile_layer_at(index, options)](#open_tile_layer_at_index_options_24) | Öffnet die Kachelebene am angegebenen Index zum Lesen. |
-| [remove_layer(name)](#remove_layer_name_25) | Entfernt die Vektorebene mit angegebenem Namen. |
+| [remove_layer(name)](#remove_layer_name_25) | Entfernt die Vektorebene mit dem angegebenen Namen. |
 | [remove_layer_at(index)](#remove_layer_at_index_26) | Entfernt die Vektorebene am angegebenen Index. |
-| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | Ebene im Dataset umbenennen |
+| [rename_layer(current_name, new_name)](#rename_layer_current_name_new_name_27) | Ebene im Datensatz umbenennen |
 
 
 ### Constructor: GeoPackageDataset(path, options) {#GeoPackageDataset_path_options_1}
@@ -72,8 +72,8 @@ Erstellt eine neue Instanz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pfad zur Datei gpkg. |
-| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Einstellungen bezüglich der Besonderheiten beim Lesen der gpkg‑Datei. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pfad zur gpkg-Datei. |
+| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Einstellungen bezüglich der Besonderheiten beim Lesen der gpkg-Datei. |
 
 ### Method: create(path, driver)  [static] {#create_path_driver_1}
 
@@ -88,7 +88,7 @@ Erstellt einen Datensatz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Zu verwendender Treiber. |
 
 **Returns**
@@ -134,7 +134,7 @@ Erstellt einen Datensatz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Zu verwendender Treiber. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
@@ -182,7 +182,7 @@ Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ein [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
 
 
 ### Method: create_layer(name, options, spatial_reference_system) {#create_layer_name_options_spatial_reference_system_6}
@@ -192,13 +192,13 @@ Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
  create_layer(name, options, spatial_reference_system) 
 ```
 
-Erstellt eine neue Vektorebene mit angegebenem Namen und öffnet sie zum Anhängen.
+Erstellt eine neue Vektorebene mit dem angegebenen Namen und öffnet sie zum Anhängen.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der Ebene. |
+| name | string | Name der Ebene. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öffnungsoptionen. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem der neuen Ebene. |
 
@@ -206,7 +206,7 @@ Erstellt eine neue Vektorebene mit angegebenem Namen und öffnet sie zum Anhäng
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ein [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
 
 
 ### Method: create_layer(name, spatial_reference_system) {#create_layer_name_spatial_reference_system_7}
@@ -216,20 +216,20 @@ Erstellt eine neue Vektorebene mit angegebenem Namen und öffnet sie zum Anhäng
  create_layer(name, spatial_reference_system) 
 ```
 
-Erstellt eine neue Vektorebene mit angegebenem Namen und öffnet sie zum Anhängen.
+Erstellt eine neue Vektorebene mit dem angegebenen Namen und öffnet sie zum Anhängen.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der Ebene. |
+| name | string | Name der Ebene. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem der neuen Ebene. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ein [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
 
 
 ### Method: create_layer(options, spatial_reference_system) {#create_layer_options_spatial_reference_system_8}
@@ -252,7 +252,7 @@ Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ein [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
 
 
 ### Method: create_layer(spatial_reference_system) {#create_layer_spatial_reference_system_9}
@@ -274,7 +274,7 @@ Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Ein [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Eine [VectorLayer](/psd/python-net/aspose.gis/vectorlayer/) zum Schreiben geöffnet. |
 
 
 ### Method: edit_layer(name, options, spatial_reference_system) {#edit_layer_name_options_spatial_reference_system_10}
@@ -290,7 +290,7 @@ Diese Methode befindet sich noch in der Entwicklung.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der zu bearbeitenden Ebene. |
+| name | string | Name der zu bearbeitenden Ebene. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öffnungsoptionen. |
 | spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | Räumliches Referenzsystem für neue Geometrien. |
 
@@ -354,7 +354,7 @@ Gibt den Namen der Ebene am angegebenen Index zurück.
  get_tile_layer_name(index) 
 ```
 
-Liefert den Namen der Kachelebene am angegebenen Index.
+Ruft den Namen der Kachelebene am angegebenen Index ab.
 
 **Parameters:**
 
@@ -376,13 +376,13 @@ Liefert den Namen der Kachelebene am angegebenen Index.
  has_layer_with_name(name) 
 ```
 
-Prüft, ob das aktuelle Dataset eine Ebene mit einem bestimmten Namen hat
+Prüft, ob der aktuelle Datensatz eine Ebene mit einem bestimmten Namen hat
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der Ebene |
+| name | string | Name der Ebene |
 
 **Returns**
 
@@ -404,7 +404,7 @@ Prüft, ob das aktuelle Dataset eine Ebene mit einem bestimmten Namen hat
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Zu verwendender Treiber. |
 
 **Returns**
@@ -450,7 +450,7 @@ Prüft, ob das aktuelle Dataset eine Ebene mit einem bestimmten Namen hat
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string | Pfad zum Datensatz. |
+| Pfad | string | Pfad zum Datensatz. |
 | driver | [FileDriver](/psd/python-net/aspose.gis/filedriver) | Zu verwendender Treiber. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Treiber-spezifische Optionen. |
 
@@ -492,14 +492,14 @@ Prüft, ob das aktuelle Dataset eine Ebene mit einem bestimmten Namen hat
  open(path, options) 
 ```
 
-Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei.
+Factory-Methode zum Erstellen eines Datensatzes aus einer gpkg-Datei.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pfad zur Datei gpkg. |
-| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Einstellungen bezüglich der Besonderheiten beim Lesen der gpkg‑Datei. |
+| path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pfad zur gpkg-Datei. |
+| options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Einstellungen bezüglich der Besonderheiten beim Lesen der gpkg-Datei. |
 
 **Returns**
 
@@ -515,20 +515,20 @@ Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei.
  open_layer(name, options) 
 ```
 
-Öffnet die Ebene mit angegebenem Namen zum Lesen.
+Öffnet die Ebene mit dem angegebenen Namen zum Lesen.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der zu öffnenden Ebene. |
+| name | string | Name der zu öffnenden Ebene. |
 | options | [DriverOptions](/psd/python-net/aspose.gis/driveroptions) | Öffnungsoptionen. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die zum Lesen geöffnete Ebene. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die Ebene wurde zum Lesen geöffnet. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_21}
@@ -551,7 +551,7 @@ Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die zum Lesen geöffnete Ebene. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die Ebene wurde zum Lesen geöffnet. |
 
 
 ### Method: open_layer_at(index, options) {#open_layer_at_index_options_22}
@@ -574,7 +574,7 @@ Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die zum Lesen geöffnete Ebene. |
+| [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | Die Ebene wurde zum Lesen geöffnet. |
 
 
 ### Method: open_tile_layer(name, options) {#open_tile_layer_name_options_23}
@@ -590,14 +590,14 @@ Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der zu öffnenden Ebene. |
+| name | string | Name der zu öffnenden Ebene. |
 | options | [GeoPackageOptions](/psd/python-net/aspose.gis.formats.geopackage/geopackageoptions) | Öffnungsoptionen. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Der Tile-Layer wurde zum Lesen geöffnet. |
+| [XyzTiles](/psd/python-net/aspose.gis.formats.xyztile/xyztiles/) | Die zum Lesen geöffnete Kachelebene. |
 
 
 ### Method: open_tile_layer_at(index, options) {#open_tile_layer_at_index_options_24}
@@ -630,13 +630,13 @@ Factory‑Methode zum Erstellen eines Datensatzes aus einer gpkg‑Datei.
  remove_layer(name) 
 ```
 
-Entfernt die Vektorebene mit angegebenem Namen.
+Entfernt die Vektorebene mit dem angegebenen Namen.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string | Name der Ebene |
+| name | string | Name der Ebene |
 
 ### Method: remove_layer_at(index) {#remove_layer_at_index_26}
 
@@ -660,7 +660,7 @@ Entfernt die Vektorebene am angegebenen Index.
  rename_layer(current_name, new_name) 
 ```
 
-Ebene im Dataset umbenennen
+Ebene im Datensatz umbenennen
 
 **Parameters:**
 

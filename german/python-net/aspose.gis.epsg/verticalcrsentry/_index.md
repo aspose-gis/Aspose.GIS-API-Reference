@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.epsg/verticalcrsentry/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 | unit_code | int | r |  |
 | nach oben | bool | r |  |
 ## **Methods**
@@ -52,7 +52,7 @@ Initialisiert eine neue Instanz der VerticalCrsEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | unit_code | int |  |
 | datum_code | int |  |
 | nach oben | bool |  |

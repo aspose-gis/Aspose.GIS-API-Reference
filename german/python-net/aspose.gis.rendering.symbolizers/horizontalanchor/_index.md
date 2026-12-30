@@ -1,11 +1,11 @@
 ---
-title: "HorizontalAnchor Aufzählung"
+title: "HorizontalAnchor Enumeration"
 type: docs
 weight: 150
 url: /de/python-net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 
-Gibt die Seite an, die horizontal ausgerichtet werden soll.
+Legt die Seite fest, die horizontal ausgerichtet werden soll.
 
 **Module:** [aspose.gis.rendering.symbolizers](/psd/python-net/aspose.gis.rendering.symbolizers/)
 
@@ -16,6 +16,6 @@ Gibt die Seite an, die horizontal ausgerichtet werden soll.
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| MITTE | Gibt an, dass Zentren ausgerichtet werden. |
-| LINKS | Gibt an, dass linke Seiten ausgerichtet werden. |
-| RECHTS | Gibt an, dass rechte Seiten ausgerichtet werden. |
+| CENTER | Gibt an, dass Zentren ausgerichtet werden. |
+| LEFT | Gibt an, dass linke Seiten ausgerichtet werden. |
+| RIGHT | Gibt an, dass rechte Seiten ausgerichtet werden. |

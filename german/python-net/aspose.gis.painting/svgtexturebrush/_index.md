@@ -18,7 +18,7 @@ url: /de/python-net/aspose.gis.painting/svgtexturebrush/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Initialisiert eine neue Instanz der SvgTextureBrush-Klasse |
+| [SvgTextureBrush(url_pattern_id)](#SvgTextureBrush_url_pattern_id_1) | Initialisiert eine neue Instanz der SvgTextureBrush Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.painting/svgtexturebrush/
  SvgTextureBrush(url_pattern_id) 
 ```
 
-Initialisiert eine neue Instanz der SvgTextureBrush-Klasse
+Initialisiert eine neue Instanz der SvgTextureBrush Klasse
 
 **Parameters:**
 

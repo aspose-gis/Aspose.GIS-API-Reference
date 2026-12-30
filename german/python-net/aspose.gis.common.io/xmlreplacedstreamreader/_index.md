@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Initialisiert eine neue Instanz der XmlReplacedStreamReader-Klasse |
-| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Initialisiert eine neue Instanz der XmlReplacedStreamReader-Klasse |
+| [XmlReplacedStreamReader(stream)](#XmlReplacedStreamReader_stream_1) | Initialisiert eine neue Instanz der XmlReplacedStreamReader Klasse |
+| [XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks)](#XmlReplacedStreamReader_stream_encoding_detect_encoding_from_byte_order_marks_2) | Initialisiert eine neue Instanz der XmlReplacedStreamReader Klasse |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /de/python-net/aspose.gis.common.io/xmlreplacedstreamreader/
  XmlReplacedStreamReader(stream) 
 ```
 
-Initialisiert eine neue Instanz der XmlReplacedStreamReader-Klasse
+Initialisiert eine neue Instanz der XmlReplacedStreamReader Klasse
 
 **Parameters:**
 
@@ -46,13 +46,13 @@ Initialisiert eine neue Instanz der XmlReplacedStreamReader-Klasse
  XmlReplacedStreamReader(stream, encoding, detect_encoding_from_byte_order_marks) 
 ```
 
-Initialisiert eine neue Instanz der XmlReplacedStreamReader-Klasse
+Initialisiert eine neue Instanz der XmlReplacedStreamReader Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | Stream | _io.BufferedRandom |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 | detect_encoding_from_byte_order_marks | bool |  |
 

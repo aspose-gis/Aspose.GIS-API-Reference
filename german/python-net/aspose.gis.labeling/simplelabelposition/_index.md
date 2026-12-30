@@ -18,7 +18,7 @@ url: /de/python-net/aspose.gis.labeling/simplelabelposition/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | Initialisiert eine neue Instanz der SimpleLabelPosition Klasse |
+| [SimpleLabelPosition(rectangle, rotation, cost)](#SimpleLabelPosition_rectangle_rotation_cost_1) | Initialisiert eine neue Instanz der SimpleLabelPosition-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -26,7 +26,7 @@ url: /de/python-net/aspose.gis.labeling/simplelabelposition/
 | bounding_rectangle | [BoundingRectangle](/psd/python-net/aspose.gis.common/boundingrectangle/) | r |    |
 | bounding_tetragon | [Tetragon](/psd/python-net/aspose.gis.labeling/tetragon) | r |    |
 | Kosten | double | r |  |
-| Drehung | double | r |  |
+| Rotation | double | r |  |
 
 
 ### Constructor: SimpleLabelPosition(rectangle, rotation, cost) {#SimpleLabelPosition_rectangle_rotation_cost_1}
@@ -36,13 +36,13 @@ url: /de/python-net/aspose.gis.labeling/simplelabelposition/
  SimpleLabelPosition(rectangle, rotation, cost) 
 ```
 
-Initialisiert eine neue Instanz der SimpleLabelPosition Klasse
+Initialisiert eine neue Instanz der SimpleLabelPosition-Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | rectangle | [Rectangle](/psd/python-net/aspose.gis.common/rectangle/) |  |
-| Drehung | double |  |
+| Rotation | double |  |
 | Kosten | double |  |
 

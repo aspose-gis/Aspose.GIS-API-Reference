@@ -82,7 +82,7 @@ url: /de/python-net/aspose.gis.labeling.line/linegeometryutils/
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | charter_start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
-| diameter | double |  |
+| Durchmesser | double |  |
 | segment_start | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 | segment_end | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) |  |
 

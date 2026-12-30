@@ -16,13 +16,13 @@ url: /de/python-net/aspose.gis.geotools/linegeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [LineGeneratorOptions()](#LineGeneratorOptions__1) | Erstelle eine Instanz mit Standard-Initialisierungsfeldern. |
+| [LineGeneratorOptions()](#LineGeneratorOptions__1) | Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Anzahl | int | r/w | Anzahl der zu erstellenden Linien. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Platzierungsmodus in generierten Zellen. |
-| seed | int | r/w | Eine Zahl, die verwendet wird, um den Seed-Wert für eine Sequenz von Pseudo‑Zufallszahlen zu berechnen. |
+| seed | int | r/w | Eine Zahl, die zur Berechnung des Seed-Werts für eine Sequenz von Pseudo‑Zufallszahlen verwendet wird. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.geotools/linegeneratoroptions/
  LineGeneratorOptions() 
 ```
 
-Erstelle eine Instanz mit Standard-Initialisierungsfeldern.
+Erstelle eine Instanz mit Standardwerten für die Initialisierungsfelder.
 
 ### Method: clone() {#clone__1}
 
@@ -51,6 +51,6 @@ Objekt zueinander klonen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Objekt zu einem anderen klonen [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
+| [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions) | Klonen Sie das Objekt zu einem anderen [LineGeneratorOptions](/psd/python-net/aspose.gis.geotools/linegeneratoroptions/). |
 
 

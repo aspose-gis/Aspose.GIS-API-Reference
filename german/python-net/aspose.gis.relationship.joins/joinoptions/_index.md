@@ -20,9 +20,9 @@ url: /de/python-net/aspose.gis.relationship.joins/joinoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| join_attribute_name | string | r/w | Gibt einen Attributnamen der verbundenen Ebene an, dessen Wert in [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) verwendet wird. |
-| join_attribute_names | list[str] | r/w | Gibt eine Liste von Attributnamen an, die verbunden werden sollen.<br/>            Wenn sie <see langword=\"null\" /> oder leer ist, werden alle Attribute der verbundenen Ebene verbunden. |
-| joined_attributes_prefix | string | r/w | Gibt eine Präfixzeichenfolge für die Namen der verbundenen Attribute an. Standard ist \"joined_\". |
+| join_attribute_name | string | r/w | Gibt einen Attributnamen der verknüpften Ebene an, dessen Wert in [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) verwendet wird. |
+| join_attribute_names | list[str] | r/w | Gibt eine Liste von Attributnamen an, die verknüpft werden sollen.<br/>            Wenn sie <see langword="null" /> oder leer ist, werden alle Attribute der verknüpften Ebene verknüpft. |
+| joined_attributes_prefix | string | r/w | Gibt einen Präfix-String für die Namen der verknüpften Attribute an. Standard ist "joined_". |
 | target_attribute_name | string | r/w | Gibt einen Attributnamen der Hauptebene an, dessen Wert in [None](/psd/python-net/aspose.gis.relationship.joins/joinoptions/) verwendet wird. |
 
 

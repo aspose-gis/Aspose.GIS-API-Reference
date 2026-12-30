@@ -16,19 +16,19 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo/unitid/
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| CENTIMETER |  |
-| CHAIN |  |
-| DEGREE |  |
-| EMPTY |  |
-| INCH |  |
-| INTERNATIONAL_FOOT |  |
+| ZENTIMETER |  |
+| KETTE |  |
+| GRAD |  |
+| LEER |  |
+| ZOLL |  |
+| INTERNATIONAL_FUSS |  |
 | KILOMETER |  |
 | LINK |  |
 | METER |  |
 | MEILE |  |
 | MILLIMETER |  |
-| NAUTISCHE_MEILE |  |
+| SEE_MEILE |  |
 | STANGE |  |
 | UNBEKANNT |  |
-| US_VERMESSUNGSFUSS |  |
+| US_VERMESSUNG_FUSS |  |
 | YARD |  |

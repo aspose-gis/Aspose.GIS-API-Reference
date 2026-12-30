@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.xml/xmlindex2/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [XmlIndex2(stream)](#XmlIndex2_stream_1) | Initialisiert eine neue Instanz der XmlIndex2-Klasse |
+| [XmlIndex2(stream)](#XmlIndex2_stream_1) | Initialisiert eine neue Instanz der XmlIndex2 Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.common.formats.xml/xmlindex2/
  XmlIndex2(stream) 
 ```
 
-Initialisiert eine neue Instanz der XmlIndex2-Klasse
+Initialisiert eine neue Instanz der XmlIndex2 Klasse
 
 **Parameters:**
 

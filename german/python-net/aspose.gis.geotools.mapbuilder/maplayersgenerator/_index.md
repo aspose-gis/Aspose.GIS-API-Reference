@@ -1,5 +1,5 @@
 ---
-title: "MapLayersGenerator Klasse"
+title: "MapLayersGenerator-Klasse"
 type: docs
 weight: 20
 url: /de/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MapLayersGenerator()](#MapLayersGenerator__1) | Initialisiert eine neue Instanz der MapLayersGenerator Klasse |
+| [MapLayersGenerator()](#MapLayersGenerator__1) | Initialisiert eine neue Instanz der MapLayersGenerator-Klasse |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -31,7 +31,7 @@ url: /de/python-net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
  MapLayersGenerator() 
 ```
 
-Initialisiert eine neue Instanz der MapLayersGenerator Klasse
+Initialisiert eine neue Instanz der MapLayersGenerator-Klasse
 
 ### Method: get_list_of_layers(options)  [static] {#get_list_of_layers_options_1}
 
@@ -74,6 +74,6 @@ Karte erzeugen.
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Map](/psd/python-net/aspose.gis.rendering/map/) | Die fertige Karte. |
+| [Map](/psd/python-net/aspose.gis.rendering/map/) | Die fertiggestellte Karte. |
 
 

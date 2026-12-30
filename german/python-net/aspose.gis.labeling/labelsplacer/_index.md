@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.labeling/labelsplacer/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | Initialisiert eine neue Instanz der LabelsPlacer Klasse |
-| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | Initialisiert eine neue Instanz der LabelsPlacer Klasse |
+| [LabelsPlacer(bounding_rectangle)](#LabelsPlacer_bounding_rectangle_1) | Initialisiert eine neue Instanz der LabelsPlacer-Klasse |
+| [LabelsPlacer(x_min, y_min, x_max, y_max)](#LabelsPlacer_x_min_y_min_x_max_y_max_2) | Initialisiert eine neue Instanz der LabelsPlacer-Klasse |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -33,7 +33,7 @@ url: /de/python-net/aspose.gis.labeling/labelsplacer/
  LabelsPlacer(bounding_rectangle) 
 ```
 
-Initialisiert eine neue Instanz der LabelsPlacer Klasse
+Initialisiert eine neue Instanz der LabelsPlacer-Klasse
 
 **Parameters:**
 
@@ -48,7 +48,7 @@ Initialisiert eine neue Instanz der LabelsPlacer Klasse
  LabelsPlacer(x_min, y_min, x_max, y_max) 
 ```
 
-Initialisiert eine neue Instanz der LabelsPlacer Klasse
+Initialisiert eine neue Instanz der LabelsPlacer-Klasse
 
 **Parameters:**
 

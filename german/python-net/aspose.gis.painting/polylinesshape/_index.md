@@ -16,11 +16,11 @@ url: /de/python-net/aspose.gis.painting/polylinesshape/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [PolylinesShape()](#PolylinesShape__1) | Initialisiert eine neue Instanz der PolylinesShape Klasse |
+| [PolylinesShape()](#PolylinesShape__1) | Initialisiert eine neue Instanz der PolylinesShape class |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Polylinien | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
+| polylines | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<Aspose.Gis.Common.Coordinate>> | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -35,5 +35,5 @@ url: /de/python-net/aspose.gis.painting/polylinesshape/
  PolylinesShape() 
 ```
 
-Initialisiert eine neue Instanz der PolylinesShape Klasse
+Initialisiert eine neue Instanz der PolylinesShape class
 

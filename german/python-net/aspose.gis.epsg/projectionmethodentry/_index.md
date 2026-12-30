@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.epsg/projectionmethodentry/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Name | string | r |  |
+| name | string | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -50,7 +50,7 @@ Initialisiert eine neue Instanz der ProjectionMethodEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 
 ### Method: create(name)  [static] {#create_name_1}
 
@@ -65,7 +65,7 @@ Initialisiert eine neue Instanz der ProjectionMethodEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 
 **Returns**
 

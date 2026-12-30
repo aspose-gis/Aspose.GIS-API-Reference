@@ -22,13 +22,13 @@ url: /de/python-net/aspose.gis.rendering/measurement/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | r | Eine Maßeinheit. |
-| value | double | r | Eine Zahl, die die Länge der Messung angibt. |
-| zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Eine Messung von null Länge. |
+| Wert | double | r | Eine Zahl, die die Länge der Messung angibt. |
+| zero [static] | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r | Eine Messung mit null Länge. |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
 | [inches(value)](#inches_value_1) | Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Zoll darstellt. |
-| [map_units(value)](#map_units_value_2) | Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Karten‑Spatial‑Reference‑Einheiten darstellt. |
+| [map_units(value)](#map_units_value_2) | Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in den räumlichen Referenzeinheiten der Karte darstellt. |
 | [meters_on_earth(value)](#meters_on_earth_value_3) | Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Metern auf der Erde darstellt. |
 | [millimeters(value)](#millimeters_value_4) | Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Millimetern darstellt. |
 | [pixels(value)](#pixels_value_5) | Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Pixeln darstellt. |
@@ -57,7 +57,7 @@ Erstellt eine neue Instanz.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Eine Zahl, die die Länge der Messung angibt. |
+| Wert | double | Eine Zahl, die die Länge der Messung angibt. |
 | unit | [Unit](/psd/python-net/aspose.gis.spatialreferencing/unit) | Eine Maßeinheit. |
 
 ### Method: inches(value)  [static] {#inches_value_1}
@@ -73,13 +73,13 @@ Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Zoll da
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Anzahl der Zoll. |
+| Wert | double | Anzahl der Zoll. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der <c>Measurement</c>-Klasse. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der Klasse <c>Measurement</c>. |
 
 
 ### Method: map_units(value)  [static] {#map_units_value_2}
@@ -89,19 +89,19 @@ Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Zoll da
  map_units(value) 
 ```
 
-Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Karten‑Spatial‑Reference‑Einheiten darstellt.
+Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in den räumlichen Referenzeinheiten der Karte darstellt.
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Anzahl der Einheiten. |
+| Wert | double | Anzahl der Einheiten. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der <c>Measurement</c>-Klasse. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der Klasse <c>Measurement</c>. |
 
 
 ### Method: meters_on_earth(value)  [static] {#meters_on_earth_value_3}
@@ -117,13 +117,13 @@ Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Metern 
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Anzahl der Meter. |
+| Wert | double | Anzahl der Meter. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der <c>Measurement</c>-Klasse. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der Klasse <c>Measurement</c>. |
 
 
 ### Method: millimeters(value)  [static] {#millimeters_value_4}
@@ -139,13 +139,13 @@ Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Millime
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Anzahl der Millimeter. |
+| Wert | double | Anzahl der Millimeter. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der <c>Measurement</c>-Klasse. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der Klasse <c>Measurement</c>. |
 
 
 ### Method: pixels(value)  [static] {#pixels_value_5}
@@ -161,13 +161,13 @@ Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Pixeln 
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Anzahl der Pixel. |
+| Wert | double | Anzahl der Pixel. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der <c>Measurement</c>-Klasse. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der Klasse <c>Measurement</c>. |
 
 
 ### Method: points(value)  [static] {#points_value_6}
@@ -183,12 +183,12 @@ Gibt eine neue Instanz von <c>Measurement</c> zurück, die die Länge in Punkten
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| value | double | Anzahl der Punkte. |
+| Wert | double | Anzahl der Punkte. |
 
 **Returns**
 
 | Typ | Beschreibung |
 | :- | :- |
-| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der <c>Measurement</c>-Klasse. |
+| [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | Neue Instanz der Klasse <c>Measurement</c>. |
 
 

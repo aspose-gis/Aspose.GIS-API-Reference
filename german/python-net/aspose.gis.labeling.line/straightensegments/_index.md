@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.labeling.line/straightensegments/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | longest_length | double | r |  |
-| segments | System.Collections.Generic.IReadOnlyList<MeasuredLineSegment> | r |  |
+| Segmente | System.Collections.Generic.IReadOnlyList<MeasuredLineSegment> | r |  |
 
 
 ### Constructor: StraightenSegments(measured_line) {#StraightenSegments_measured_line_1}

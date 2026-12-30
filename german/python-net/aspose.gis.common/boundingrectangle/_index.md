@@ -27,7 +27,7 @@ url: /de/python-net/aspose.gis.common/boundingrectangle/
 | Höhe | double | r |  |
 | max_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
 | min_coordinate | [Coordinate](/psd/python-net/aspose.gis.common/coordinate) | r |    |
-| width | double | r |  |
+| Breite | double | r |  |
 | x_max | double | r/w |  |
 | x_min | double | r/w |  |
 | y_max | double | r/w |  |

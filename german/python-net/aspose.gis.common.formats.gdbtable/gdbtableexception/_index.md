@@ -42,5 +42,5 @@ Initialisiert eine neue Instanz der GdbTableException Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Nachricht | string |  |
+| message | string |  |
 

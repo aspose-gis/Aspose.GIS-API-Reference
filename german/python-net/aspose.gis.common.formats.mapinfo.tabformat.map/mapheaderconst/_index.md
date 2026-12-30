@@ -16,9 +16,9 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheadercon
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| FILE_MAGIC_NUMBER [statisch] | int | r |  |
-| HEADER_OBJECT_SIZES [statisch] | byte | r |  |
-| MAP_VERSION [statisch] | short | r |  |
-| TAB_VERSION [statisch] | short | r |  |
+| FILE_MAGIC_NUMBER [static] | int | r |  |
+| HEADER_OBJECT_SIZES [static] | byte | r |  |
+| MAP_VERSION [static] | short | r |  |
+| TAB_VERSION [static] | short | r |  |
 
 

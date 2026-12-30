@@ -21,9 +21,9 @@ url: /de/python-net/aspose.gis.epsg/ellipsoidentry/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| inverse_flattening | double | r |  |
-| Name | string | r |  |
-| semi_major_axis | double | r |  |
+| inverse_abflachung | double | r |  |
+| name | string | r |  |
+| halb_hauptachse | double | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -52,9 +52,9 @@ Initialisiert eine neue Instanz der EllipsoidEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
-| semi_major_axis | double |  |
-| inverse_flattening | double |  |
+| name | string |  |
+| halb_hauptachse | double |  |
+| inverse_abflachung | double |  |
 
 ### Method: create(name, semi_major_axis, inverse_flattening)  [static] {#create_name_semi_major_axis_inverse_flattening_1}
 
@@ -69,9 +69,9 @@ Initialisiert eine neue Instanz der EllipsoidEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
-| semi_major_axis | double |  |
-| inverse_flattening | double |  |
+| name | string |  |
+| halb_hauptachse | double |  |
+| inverse_abflachung | double |  |
 
 **Returns**
 

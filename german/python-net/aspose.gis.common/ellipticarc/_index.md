@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common/ellipticarc/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [EllipticArc()](#EllipticArc__1) | Initialisiert eine neue Instanz der EllipticArc-Klasse |
+| [EllipticArc()](#EllipticArc__1) | Initialisiert eine neue Instanz der EllipticArc Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -37,5 +37,5 @@ url: /de/python-net/aspose.gis.common/ellipticarc/
  EllipticArc() 
 ```
 
-Initialisiert eine neue Instanz der EllipticArc-Klasse
+Initialisiert eine neue Instanz der EllipticArc Klasse
 

@@ -24,11 +24,11 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/markerline/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt das Intervall zwischen Markern entlang der Linie an. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Gibt den Marker-Symbolizer entlang der Linie an. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Gibt den Markersymbolisierer entlang der Linie an. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | Der [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) zeichnet nichts und überspringt effektiv das Rendern einer Geometrie, auf die er angewendet wird. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Versatz von der Originallinie an.<br/>            Für positive Entfernungen liegt der Versatz auf der linken Seite der Eingabelinie (relativ zur Linienrichtung).<br/>            Für negative Entfernungen liegt er auf der rechten Seite. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Versatz von der Originallinie an.<br/>            Bei positivem Abstand liegt der Versatz auf der linken Seite der Eingabelinie (relativ zur Linienrichtung).<br/>            Bei negativem Abstand liegt er auf der rechten Seite. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Gibt den Versatz entlang der Linie für den ersten Marker an. |
-| rotate_markers | bool | r/w | Gibt an, ob Marker entlang der Linie rotiert werden sollen. |
+| rotate_markers | bool | r/w | Gibt an, ob Marker entlang der Linie gedreht werden sollen. |
 
 
 ### Constructor: MarkerLine() {#MarkerLine__1}
@@ -53,5 +53,5 @@ Initialisiert eine neue Instanz der [MarkerLine](/psd/python-net/aspose.gis.rend
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | Der andere [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) zum Kopieren von Daten. |
+| other | [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline) | Das andere [MarkerLine](/psd/python-net/aspose.gis.rendering.symbolizers/markerline/) zum Kopieren von Daten. |
 

@@ -18,6 +18,6 @@ url: /de/python-net/aspose.gis/featurestyle/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Liefert eine Instanz eines Null-Stils. |
+| null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Ruft eine Instanz eines Null-Stils ab. |
 
 

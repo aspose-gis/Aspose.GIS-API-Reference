@@ -16,16 +16,16 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbasefield/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [DBaseField()](#DBaseField__1) | Initialisiert eine neue Instanz der DBaseField Klasse |
-| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | Initialisiert eine neue Instanz der DBaseField Klasse |
+| [DBaseField()](#DBaseField__1) | Initialisiert eine neue Instanz der DBaseField-Klasse |
+| [DBaseField(name, type, length, decimals, offset)](#DBaseField_name_type_length_decimals_offset_2) | Initialisiert eine neue Instanz der DBaseField-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Dezimalstellen | int | r |  |
-| Länge | int | r |  |
-| Name | string | r |  |
-| Versatz | int | r |  |
-| Typ | char | r |  |
+| decimals | int | r |  |
+| length | int | r |  |
+| name | string | r |  |
+| offset | int | r |  |
+| type | char | r |  |
 
 
 ### Constructor: DBaseField() {#DBaseField__1}
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbasefield/
  DBaseField() 
 ```
 
-Initialisiert eine neue Instanz der DBaseField Klasse
+Initialisiert eine neue Instanz der DBaseField-Klasse
 
 ### Constructor: DBaseField(name, type, length, decimals, offset) {#DBaseField_name_type_length_decimals_offset_2}
 
@@ -44,15 +44,15 @@ Initialisiert eine neue Instanz der DBaseField Klasse
  DBaseField(name, type, length, decimals, offset) 
 ```
 
-Initialisiert eine neue Instanz der DBaseField Klasse
+Initialisiert eine neue Instanz der DBaseField-Klasse
 
 **Parameters:**
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
-| Typ | char |  |
-| Länge | int |  |
-| Dezimalstellen | int |  |
-| Versatz | int |  |
+| name | string |  |
+| type | char |  |
+| length | int |  |
+| decimals | int |  |
+| offset | int |  |
 

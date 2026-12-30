@@ -1,5 +1,5 @@
 ---
-title: "IRasterValues Klasse"
+title: "IRasterValues-Klasse"
 type: docs
 weight: 30
 url: /de/python-net/aspose.gis.raster/irastervalues/
@@ -16,14 +16,14 @@ url: /de/python-net/aspose.gis.raster/irastervalues/
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [as_boolean(band_index)](#as_boolean_band_index_1) | Konvertiert die angegebenen Banddaten in einen <see langword="bool" /> Wert. |
-| [as_byte(band_index)](#as_byte_band_index_2) | Konvertiert die angegebenen Banddaten in einen <see langword="byte" /> Wert. |
-| [as_double(band_index)](#as_double_band_index_3) | Konvertiert die angegebenen Banddaten in einen <see langword="double" /> Wert. |
-| [as_float(band_index)](#as_float_band_index_4) | Konvertiert die angegebenen Banddaten in einen <see langword="float" /> Wert. |
-| [as_integer(band_index)](#as_integer_band_index_5) | Konvertiert die angegebenen Banddaten in einen <see langword="int" /> Wert. |
-| [as_long(band_index)](#as_long_band_index_6) | Konvertiert die angegebenen Banddaten in einen <see langword="long" /> Wert. |
-| [as_short(band_index)](#as_short_band_index_7) | Konvertiert die angegebenen Banddaten in einen <see langword="short" /> Wert. |
-| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Überprüft, ob der Wert im angegebenen Band Hintergrund oder 'keine Daten' darstellt. |
+| [as_boolean(band_index)](#as_boolean_band_index_1) | Konvertiert die angegebenen Banddaten in einen <see langword=\"bool\" />-Wert. |
+| [as_byte(band_index)](#as_byte_band_index_2) | Konvertiert die angegebenen Banddaten in einen <see langword=\"byte\" />-Wert. |
+| [as_double(band_index)](#as_double_band_index_3) | Konvertiert die angegebenen Banddaten in einen <see langword=\"double\" />-Wert. |
+| [as_float(band_index)](#as_float_band_index_4) | Konvertiert die angegebenen Banddaten in einen <see langword=\"float\" />-Wert. |
+| [as_integer(band_index)](#as_integer_band_index_5) | Konvertiert die angegebenen Banddaten in einen <see langword=\"int\" />-Wert. |
+| [as_long(band_index)](#as_long_band_index_6) | Konvertiert die angegebenen Banddaten in einen <see langword=\"long\" />-Wert. |
+| [as_short(band_index)](#as_short_band_index_7) | Konvertiert die angegebenen Banddaten in einen <see langword=\"short\" />-Wert. |
+| [equals_no_data(band_index)](#equals_no_data_band_index_8) | Überprüft, ob der Wert im angegebenen Band den Hintergrund oder 'keine Daten' darstellt. |
 | [get_data_type(band_index)](#get_data_type_band_index_9) | Ermittelt den Typ der Werte. |
 | [is_null(band_index)](#is_null_band_index_10) | Überprüft, ob der Rasterwert im angegebenen Band gesetzt ist. |
 
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.raster/irastervalues/
  as_boolean(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="bool" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"bool\" />-Wert.
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="bool" /> Wert.
  as_byte(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="byte" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"byte\" />-Wert.
 
 **Parameters:**
 
@@ -79,7 +79,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="byte" /> Wert.
  as_double(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="double" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"double\" />-Wert.
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="double" /> Wert.
  as_float(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="float" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"float\" />-Wert.
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="float" /> Wert.
  as_integer(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="int" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"int\" />-Wert.
 
 **Parameters:**
 
@@ -145,7 +145,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="int" /> Wert.
  as_long(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="long" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"long\" />-Wert.
 
 **Parameters:**
 
@@ -167,7 +167,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="long" /> Wert.
  as_short(band_index) 
 ```
 
-Konvertiert die angegebenen Banddaten in einen <see langword="short" /> Wert.
+Konvertiert die angegebenen Banddaten in einen <see langword=\"short\" />-Wert.
 
 **Parameters:**
 
@@ -189,7 +189,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="short" /> Wert.
  equals_no_data(band_index) 
 ```
 
-Überprüft, ob der Wert im angegebenen Band Hintergrund oder 'keine Daten' darstellt.
+Überprüft, ob der Wert im angegebenen Band den Hintergrund oder 'keine Daten' darstellt.
 
 **Parameters:**
 
@@ -201,7 +201,7 @@ Konvertiert die angegebenen Banddaten in einen <see langword="short" /> Wert.
 
 | Typ | Beschreibung |
 | :- | :- |
-| bool | Gibt 'true' zurück, wenn Hintergrund oder 'keine Daten' dargestellt werden. |
+| bool | Gibt 'true' zurück, wenn es den Hintergrund oder 'keine Daten' darstellt. |
 
 
 ### Method: get_data_type(band_index) {#get_data_type_band_index_9}

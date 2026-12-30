@@ -16,11 +16,11 @@ url: /de/python-net/aspose.gis.formats.kml.styles/kmliconresource/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [KmlIconResource()](#KmlIconResource__1) | Initialisiert eine neue Instanz der KmlIconResource-Klasse |
+| [KmlIconResource()](#KmlIconResource__1) | Initialisiert eine neue Instanz der KmlIconResource Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| href | string | r/w | Gibt den Speicherort der Ressource als URL an.<br/>            Der Standardwert ist <see langword=\"null\" /> bedeutet, dass href keinen Wert hat. |
+| href | string | r/w | Gibt den Speicherort der Ressource als URL an.<br/>            Standardwert ist <see langword=\"null\" /> bedeutet, dass href keiner ist. |
 
 
 ### Constructor: KmlIconResource() {#KmlIconResource__1}
@@ -30,5 +30,5 @@ url: /de/python-net/aspose.gis.formats.kml.styles/kmliconresource/
  KmlIconResource() 
 ```
 
-Initialisiert eine neue Instanz der KmlIconResource-Klasse
+Initialisiert eine neue Instanz der KmlIconResource Klasse
 

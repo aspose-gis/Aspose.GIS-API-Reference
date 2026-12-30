@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/rule/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| is_else_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel eine \"else-rule\" ist. |
-| is_filter_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel eine \"filter-rule\" ist. |
+| is_else_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel "else-rule" ist. |
+| is_filter_rule | bool | r | Gibt einen Wert zurück, der angibt, ob diese Regel "filter-rule" ist. |
 | symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Symbolizer, der auf das Feature angewendet wird. |
 ## **Methods**
 | **Name** | **Beschreibung** |

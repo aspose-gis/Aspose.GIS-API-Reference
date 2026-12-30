@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.xml/xmlname/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [XmlName(local_name)](#XmlName_local_name_1) | Initialisiert eine neue Instanz der XmlName-Klasse |
+| [XmlName(local_name)](#XmlName_local_name_1) | Initialisiert eine neue Instanz der XmlName Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /de/python-net/aspose.gis.common.formats.xml/xmlname/
  XmlName(local_name) 
 ```
 
-Initialisiert eine neue Instanz der XmlName-Klasse
+Initialisiert eine neue Instanz der XmlName Klasse
 
 **Parameters:**
 

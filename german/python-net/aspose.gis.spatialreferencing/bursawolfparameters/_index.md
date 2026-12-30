@@ -24,12 +24,12 @@ url: /de/python-net/aspose.gis.spatialreferencing/bursawolfparameters/
 | dx | double | r | Dx in Metern. |
 | dy | double | r | Dy in Metern. |
 | dz | double | r | Dz in Metern. |
-| is_null | bool | r | Bestimmen Sie, ob diese Instanz [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) ist. |
-| null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Spezialwert, der anzeigt, dass Parameter unbekannt sind. |
+| is_null | bool | r | Bestimmen, ob diese Instanz [BursaWolfParameters.null](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters/) ist. |
+| null [static] | [BursaWolfParameters](/psd/python-net/aspose.gis.spatialreferencing/bursawolfparameters) | r | Sonderwert, der anzeigt, dass Parameter unbekannt sind. |
 | rx | double | r | Rx in Sekunden. |
 | ry | double | r | Ry in Sekunden. |
 | rz | double | r | Rz in Sekunden. |
-| scale | double | r | Skalierung in Teilen pro Million. |
+| scale | double | r | Skala in Teilen pro Million. |
 
 
 ### Constructor: BursaWolfParameters(dx, dy, dz) {#BursaWolfParameters_dx_dy_dz_1}
@@ -68,5 +68,5 @@ Erstellt eine neue Instanz von [BursaWolfParameters](/psd/python-net/aspose.gis.
 | rx | double | Rx in Sekunden. |
 | ry | double | Ry in Sekunden. |
 | rz | double | Rz in Sekunden. |
-| scale | double | Skalierung in Teilen pro Million. |
+| scale | double | Skala in Teilen pro Million. |
 

@@ -16,9 +16,9 @@ url: /de/python-net/aspose.gis.indexing/valuesfiltertype/
 ## **Members**
 | **Membername** | **Beschreibung** |
 | :- | :- |
-| EQUAL |  |
-| GREATER |  |
-| GREATER_OR_EQUAL |  |
-| NOT_EQUAL |  |
-| SMALLER |  |
-| SMALLER_OR_EQUAL |  |
+| GLEICH |  |
+| GRÖßER |  |
+| GRÖßER_ODER_GLEICH |  |
+| NICHT_GLEICH |  |
+| KLEINER |  |
+| KLEINER_ODER_GLEICH |  |

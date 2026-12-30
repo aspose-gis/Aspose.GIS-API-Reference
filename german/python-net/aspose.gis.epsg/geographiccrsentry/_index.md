@@ -16,13 +16,13 @@ url: /de/python-net/aspose.gis.epsg/geographiccrsentry/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [GeographicCrsEntry()](#GeographicCrsEntry__1) | Initialisiert eine neue Instanz der GeographicCrsEntry Klasse |
+| [GeographicCrsEntry()](#GeographicCrsEntry__1) | Initialisiert eine neue Instanz der Klasse GeographicCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
 | veraltet | bool | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 | dreidimensional | bool | r |  |
 | to_wgs_84_entry_index | int | r |  |
 | unit_code | int | r |  |
@@ -39,7 +39,7 @@ url: /de/python-net/aspose.gis.epsg/geographiccrsentry/
  GeographicCrsEntry() 
 ```
 
-Initialisiert eine neue Instanz der GeographicCrsEntry Klasse
+Initialisiert eine neue Instanz der Klasse GeographicCrsEntry
 
 ### Method: create(name, to_wgs_84_entry_index, datum_code, unit_code, three_dimensional, deprecated)  [static] {#create_name_to_wgs_84_entry_index_datum_code_unit_code_three_dimensional_deprecated_1}
 
@@ -54,7 +54,7 @@ Initialisiert eine neue Instanz der GeographicCrsEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | to_wgs_84_entry_index | int |  |
 | datum_code | int |  |
 | unit_code | int |  |

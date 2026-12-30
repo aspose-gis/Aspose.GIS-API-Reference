@@ -19,10 +19,10 @@ Gibt das Dateiformat des Bildes an.
 | BMP | Bmp Bildformat |
 | EMF | Emf Bildformat |
 | EXIF | Exif Bildformat |
-| GIF | Gif Bildformat |
-| ICON | Icon Bildformat |
-| JPEG | Jpeg Bildformat |
-| MEMORY_BMP | MemoryBmp Bildformat |
-| PNG | Png Bildformat |
-| TIFF | Tiff Bildformat |
-| WMF | Wmf Bildformat |
+| GIF | Gif-Bildformat |
+| ICON | Icon-Bildformat |
+| JPEG | Jpeg-Bildformat |
+| MEMORY_BMP | MemoryBmp-Bildformat |
+| PNG | Png-Bildformat |
+| TIFF | Tiff-Bildformat |
+| WMF | Wmf-Bildformat |

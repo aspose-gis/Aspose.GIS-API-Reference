@@ -20,12 +20,12 @@ url: /de/python-net/aspose.gis.labeling.line/lineplacercontext/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| candidates_limit | double | r/w |  |
-| label_height | double | r/w |  |
-| label_width | double | r/w |  |
-| line_offset | double | r/w |  |
-| max_angle_inside | double | r/w |  |
-| max_angle_outside | double | r/w |  |
+| kandidaten_limit | double | r/w |  |
+| label_höhe | double | r/w |  |
+| label_breite | double | r/w |  |
+| linien_offset | double | r/w |  |
+| max_winkel_innen | double | r/w |  |
+| max_winkel_außen | double | r/w |  |
 
 
 ### Constructor: LinePlacerContext() {#LinePlacerContext__1}

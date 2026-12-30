@@ -16,7 +16,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MifToken()](#MifToken__1) | Initialisiert eine neue Instanz der MifToken Klasse |
+| [MifToken()](#MifToken__1) | Initialisiert eine neue Instanz der MifToken Klasse. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -43,7 +43,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
  MifToken() 
 ```
 
-Initialisiert eine neue Instanz der MifToken Klasse
+Initialisiert eine neue Instanz der MifToken Klasse.
 
 ### Method: is_keyword(keyword) {#is_keyword_keyword_1}
 

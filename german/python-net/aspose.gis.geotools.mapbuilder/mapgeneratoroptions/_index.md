@@ -1,5 +1,5 @@
 ---
-title: "MapGeneratorOptions Klasse"
+title: "MapGeneratorOptions-Klasse"
 type: docs
 weight: 10
 url: /de/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Instanz mit Standardoptionen erstellen. |
+| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Erstelle eine Instanz mit Standardoptionen. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | Höhe | int | r/w | Höhe der Karte (Anzahl der Zeilen). |
-| width | int | r/w | Breite der Karte (Anzahl der Spalten). |
+| Breite | int | r/w | Breite der Karte (Anzahl der Spalten). |
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
@@ -35,7 +35,7 @@ url: /de/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
  MapGeneratorOptions() 
 ```
 
-Instanz mit Standardoptionen erstellen.
+Erstelle eine Instanz mit Standardoptionen.
 
 ### Method: clone() {#clone__1}
 

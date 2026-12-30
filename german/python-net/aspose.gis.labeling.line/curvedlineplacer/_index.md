@@ -39,5 +39,5 @@ Initialisiert eine neue Instanz der CurvedLinePlacer Klasse
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | context | [LinePlacerContext](/psd/python-net/aspose.gis.labeling.line/lineplacercontext) |  |
-| label_widths | double |  |
+| label_breiten | double |  |
 

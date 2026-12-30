@@ -16,12 +16,12 @@ url: /de/python-net/aspose.gis.epsg/geocentriccrsentry/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | Initialisiert eine neue Instanz der GeocentricCrsEntry Klasse |
+| [GeocentricCrsEntry()](#GeocentricCrsEntry__1) | Initialisiert eine neue Instanz der Klasse GeocentricCrsEntry |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | datum_code | int | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 | unit_code | int | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -36,7 +36,7 @@ url: /de/python-net/aspose.gis.epsg/geocentriccrsentry/
  GeocentricCrsEntry() 
 ```
 
-Initialisiert eine neue Instanz der GeocentricCrsEntry Klasse
+Initialisiert eine neue Instanz der Klasse GeocentricCrsEntry
 
 ### Method: create(name, unit_code, datum_code)  [static] {#create_name_unit_code_datum_code_1}
 
@@ -51,7 +51,7 @@ Initialisiert eine neue Instanz der GeocentricCrsEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | unit_code | int |  |
 | datum_code | int |  |
 

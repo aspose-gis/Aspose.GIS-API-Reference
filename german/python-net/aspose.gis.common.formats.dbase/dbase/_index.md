@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbase/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
-| Kodierung | System.Text.Encoding | r |  |
-| Felder | System.Collections.Generic.IList<DBaseField> | r |  |
+| encoding | System.Text.Encoding | r |  |
+| fields | System.Collections.Generic.IList<DBaseField> | r |  |
 | records_count | long | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -83,7 +83,7 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
+| Pfad | string |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
 
 **Returns**
@@ -131,7 +131,7 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbase/
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
 | options | [DBaseOptions](/psd/python-net/aspose.gis.common.formats.dbase/dbaseoptions) |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 
 **Returns**
 
@@ -198,8 +198,8 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbase/
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| path | string |  |
-| Kodierung | System.Text.Encoding |  |
+| Pfad | string |  |
+| encoding | System.Text.Encoding |  |
 
 **Returns**
 
@@ -222,7 +222,7 @@ url: /de/python-net/aspose.gis.common.formats.dbase/dbase/
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| Kodierung | System.Text.Encoding |  |
+| encoding | System.Text.Encoding |  |
 
 **Returns**
 

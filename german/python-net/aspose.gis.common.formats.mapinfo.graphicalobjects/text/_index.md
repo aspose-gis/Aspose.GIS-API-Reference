@@ -1,5 +1,5 @@
 ---
-title: "Text Klasse"
+title: "Textklasse"
 type: docs
 weight: 140
 url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
@@ -18,7 +18,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Text()](#Text__1) | Initialisiert eine neue Instanz der Text Klasse |
+| [Text()](#Text__1) | Initialisiert eine neue Instanz der Textklasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /de/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/
  Text() 
 ```
 
-Initialisiert eine neue Instanz der Text Klasse
+Initialisiert eine neue Instanz der Textklasse
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

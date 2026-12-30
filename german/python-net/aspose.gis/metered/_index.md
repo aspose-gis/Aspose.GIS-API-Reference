@@ -16,8 +16,8 @@ url: /de/python-net/aspose.gis/metered/
 ## **Methods**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [get_consumption_credit()](#get_consumption_credit__1) | Liest das Verbrauchsguthaben |
-| [get_consumption_quantity()](#get_consumption_quantity__2) | Liest die Dateigröße des Verbrauchs |
+| [get_consumption_credit()](#get_consumption_credit__1) | Ermittelt Verbrauchsguthaben |
+| [get_consumption_quantity()](#get_consumption_quantity__2) | Ermittelt Verbrauchsdateigröße |
 | reset_metered_key() | Entfernt zuvor eingerichtete Lizenz |
 | [set_metered_key(public_key, private_key)](#set_metered_key_public_key_private_key_3) | Setzt gemessenen öffentlichen und privaten Schlüssel |
 
@@ -29,7 +29,7 @@ url: /de/python-net/aspose.gis/metered/
  get_consumption_credit() 
 ```
 
-Liest das Verbrauchsguthaben
+Ermittelt Verbrauchsguthaben
 
 **Returns**
 
@@ -45,7 +45,7 @@ Liest das Verbrauchsguthaben
  get_consumption_quantity() 
 ```
 
-Liest die Dateigröße des Verbrauchs
+Ermittelt Verbrauchsdateigröße
 
 **Returns**
 

@@ -16,9 +16,9 @@ url: /de/python-net/aspose.gis.labeling/tetragon/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [Tetragon()](#Tetragon__1) | Initialisiert eine neue Instanz der Tetragon Klasse |
-| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Initialisiert eine neue Instanz der Tetragon Klasse |
-| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Initialisiert eine neue Instanz der Tetragon Klasse |
+| [Tetragon()](#Tetragon__1) | Initialisiert eine neue Instanz der Tetragon-Klasse |
+| [Tetragon(rectangle, angle)](#Tetragon_rectangle_angle_2) | Initialisiert eine neue Instanz der Tetragon-Klasse |
+| [Tetragon(x, y, width, height, angle)](#Tetragon_x_y_width_height_angle_3) | Initialisiert eine neue Instanz der Tetragon-Klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -42,7 +42,7 @@ url: /de/python-net/aspose.gis.labeling/tetragon/
  Tetragon() 
 ```
 
-Initialisiert eine neue Instanz der Tetragon Klasse
+Initialisiert eine neue Instanz der Tetragon-Klasse
 
 ### Constructor: Tetragon(rectangle, angle) {#Tetragon_rectangle_angle_2}
 
@@ -51,7 +51,7 @@ Initialisiert eine neue Instanz der Tetragon Klasse
  Tetragon(rectangle, angle) 
 ```
 
-Initialisiert eine neue Instanz der Tetragon Klasse
+Initialisiert eine neue Instanz der Tetragon-Klasse
 
 **Parameters:**
 
@@ -67,7 +67,7 @@ Initialisiert eine neue Instanz der Tetragon Klasse
  Tetragon(x, y, width, height, angle) 
 ```
 
-Initialisiert eine neue Instanz der Tetragon Klasse
+Initialisiert eine neue Instanz der Tetragon-Klasse
 
 **Parameters:**
 
@@ -75,7 +75,7 @@ Initialisiert eine neue Instanz der Tetragon Klasse
 | :- | :- | :- |
 | x | double |  |
 | y | double |  |
-| width | double |  |
+| Breite | double |  |
 | Höhe | double |  |
 | Winkel | double |  |
 

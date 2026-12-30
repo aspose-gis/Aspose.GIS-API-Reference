@@ -21,7 +21,7 @@ url: /de/python-net/aspose.gis.epsg/geographicdatumentry/
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
 | ellipsoid_code | int | r |  |
-| Name | string | r |  |
+| name | string | r |  |
 | prime_meridian_code | int | r |  |
 ## **Methods**
 | **Name** | **Beschreibung** |
@@ -51,7 +51,7 @@ Initialisiert eine neue Instanz der GeographicDatumEntry Klasse
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| Name | string |  |
+| name | string |  |
 | ellipsoid_code | int |  |
 | prime_meridian_code | int |  |
 

@@ -18,7 +18,7 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ## **Constructors**
 | **Name** | **Beschreibung** |
 | :- | :- |
-| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Initialisiert eine neue Instanz der RuleBasedSymbolizer Klasse |
+| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Initialisiert eine neue Instanz der RuleBasedSymbolizer Klasse. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschreibung** |
 | :- | :- | :- | :- |
@@ -37,7 +37,7 @@ url: /de/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  RuleBasedSymbolizer() 
 ```
 
-Initialisiert eine neue Instanz der RuleBasedSymbolizer Klasse
+Initialisiert eine neue Instanz der RuleBasedSymbolizer Klasse.
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -52,7 +52,7 @@ Fügt eine Regel hinzu.
 
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
-| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Hinzu zufügende Regel. |
+| rule | [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Hinzuzufügende Regel. |
 
 ### Method: add_else_rule(symbolizer) {#add_else_rule_symbolizer_2}
 

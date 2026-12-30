@@ -48,5 +48,5 @@ Erstelle eine Instanz von [RasterExpressionContext](/psd/python-net/aspose.gis.r
 | Parameter | Typ | Beschreibung |
 | :- | :- | :- |
 | cell_x | int | Spaltenwert (x-Koordinate). |
-| cell_y | int | Zeilenwert (y-Koordinate). |
+| cell_y | int | Zeilenwert (y‑Koordinate). |
 
